@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "idolatry", "prophecy", "repentance", "the-law"]
 
 ## Scriptures Opened
 
-**[Luke 15:1-2](/bible/luke/15#v1)**  *[[15:36](https://www.youtube.com/watch?v=5ktZwObucxc&t=936s)]*
+**[Luke 15:1-2](/bible/luke/15#v1)**  *[[15:44](https://www.youtube.com/watch?v=5ktZwObucxc&t=944s)]*
 
 > <sup>[1](/bible/luke/15#v1)</sup> Then drew near unto him all the publicans and sinners for to hear him.
 >
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "idolatry", "prophecy", "repentance", "the-law"]
 - This man receiveth sinners, and eateth with them: So they were attempting to condemn Christ, for this hatred of their own people was strong. Christ ever taught in the synagogues, he always taught amongst his people, and they were trying to get on him because they said, look, he's fellowshipping with sinners.
 
 
-**[1 Timothy 1:9](/bible/1-timothy/1#v9)**  *[[16:16](https://www.youtube.com/watch?v=5ktZwObucxc&t=976s)]*
+**[1 Timothy 1:9](/bible/1-timothy/1#v9)**  *[[16:27](https://www.youtube.com/watch?v=5ktZwObucxc&t=987s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 
@@ -39,21 +39,21 @@ tags: ["IUIC in the ClassRoom", "idolatry", "prophecy", "repentance", "the-law"]
 - For the ungodly and for sinners: The law is for sinners. So they are condemning him for being amongst sinners, but it says the law is for sinners.
 
 
-**[1 Timothy 1:11](/bible/1-timothy/1#v11)**  *[[17:37](https://www.youtube.com/watch?v=5ktZwObucxc&t=1057s)]*
+**[1 Timothy 1:11](/bible/1-timothy/1#v11)**  *[[17:46](https://www.youtube.com/watch?v=5ktZwObucxc&t=1066s)]*
 
 > <sup>[11](/bible/1-timothy/1#v11)</sup> According to the glorious gospel of the blessed God, which was committed to my trust.
 
 - According to the glorious gospel of the blessed God, which was committed to my trust: See, that's part of the good news that they don't teach you. They teach you, oh you're saved, you're saved, you're saved. From what? They don't teach you identity. The law is part of the gospel, of that good news, that there is a way for you to come out of those things, to come out of those lifestyles. Many of us who are in here were once upon a time in gangs, maybe in drugs, thieving, but through the power of these holy scriptures, through repentance with our identity, we have left those things behind.
 
 
-**[1 John 3:4](/bible/1-john/3#v4)**  *[[18:28](https://www.youtube.com/watch?v=5ktZwObucxc&t=1108s)]*
+**[1 John 3:4](/bible/1-john/3#v4)**  *[[18:44](https://www.youtube.com/watch?v=5ktZwObucxc&t=1124s)]*
 
 > <sup>[4](/bible/1-john/3#v4)</sup> Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
 
 - For sin is the transgression of the law: You confound people on the street with that one. Ask them, what's sin? What is sin? Can you define sin for me? Many of them cannot. So we understand that the law was made for transgressors, for sinners, and sin is the transgression of the law.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[19:56](https://www.youtube.com/watch?v=5ktZwObucxc&t=1196s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[20:05](https://www.youtube.com/watch?v=5ktZwObucxc&t=1205s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "idolatry", "prophecy", "repentance", "the-law"]
 - Thou shalt not covet: The world today will tell you that that's okay, that that's acceptable. So how do we know what's right and wrong? But that time is over. Light is in the earth, we're in a period of Awakening. It says the law will show you what sin is.
 
 
-**[Acts 11:1-3](/bible/acts/11#v1)**  *[[22:22](https://www.youtube.com/watch?v=5ktZwObucxc&t=1342s)]*
+**[Acts 11:1-3](/bible/acts/11#v1)**  *[[22:31](https://www.youtube.com/watch?v=5ktZwObucxc&t=1351s)]*
 
 > <sup>[1](/bible/acts/11#v1)</sup> And the apostles and brethren that were in Judea heard that the Gentiles had also received the word of God.
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "idolatry", "prophecy", "repentance", "the-law"]
 - Thou wentest in to men uncircumcised, and didst eat with them: Letting you know it wasn't just the Pharisees that had that spirit. They'll see the Mexicans, the Puerto Ricans, the Dominicans, so on and so forth. That's how they're known. We know that that's dealing with Issachar, Ephraim and Simeon according to the scriptures. But even the apostles had that spirit amongst them. Why? Because of a misunderstanding, in how they forgot what was prophesied about those other tribes, what was supposed to happen in the breaking down of the middle wall of partition that Christ would accomplish, in bringing back the tribes together.
 
 
-**[Galatians 2:12](/bible/galatians/2#v12)**  *[[26:02](https://www.youtube.com/watch?v=5ktZwObucxc&t=1562s)]*
+**[Galatians 2:12](/bible/galatians/2#v12)**  *[[26:49](https://www.youtube.com/watch?v=5ktZwObucxc&t=1609s)]*
 
 > <sup>[12](/bible/galatians/2#v12)</sup> For before that certain came from James, he did eat with the Gentiles: but when they were come, he withdrew and separated himself, fearing them which were of the circumcision.
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "idolatry", "prophecy", "repentance", "the-law"]
 
 <div class="reading">
 
-Reading from SPLC on the Hebrew Israelites (on screen)  *[[28:09](https://www.youtube.com/watch?v=5ktZwObucxc&t=1689s)]*
+Reading from SPLC on the Hebrew Israelites (on screen)  *[[30:16](https://www.youtube.com/watch?v=5ktZwObucxc&t=1816s)]*
 
 > SPLC no longer refers to these groups as solely Black Hebrew Israelites as there are Latin and Indigenous members of these groups.
 
@@ -93,7 +93,7 @@ Reading from SPLC on the Hebrew Israelites (on screen)  *[[28:09](https://www.yo
 </div>
 
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[31:37](https://www.youtube.com/watch?v=5ktZwObucxc&t=1897s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[31:47](https://www.youtube.com/watch?v=5ktZwObucxc&t=1907s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
@@ -102,7 +102,7 @@ Reading from SPLC on the Hebrew Israelites (on screen)  *[[28:09](https://www.yo
 
 <div class="reading">
 
-Reading from The definition of vex (on screen)  *[[32:51](https://www.youtube.com/watch?v=5ktZwObucxc&t=1971s)]*
+Reading from The definition of vex (on screen)  *[[32:58](https://www.youtube.com/watch?v=5ktZwObucxc&t=1978s)]*
 
 > Vex: to irritate; annoy; provoke.
 
@@ -128,7 +128,7 @@ Reading from The definition of vex (on screen)  *[[32:51](https://www.youtube.co
 > <sup>[7](/bible/luke/15#v7)</sup> I say unto you, that likewise joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance.
 
 
-**[Matthew 18:10-11](/bible/matthew/18#v10)**  *[[36:12](https://www.youtube.com/watch?v=5ktZwObucxc&t=2172s)]*
+**[Matthew 18:10-11](/bible/matthew/18#v10)**  *[[36:32](https://www.youtube.com/watch?v=5ktZwObucxc&t=2192s)]*
 
 > <sup>[10](/bible/matthew/18#v10)</sup> Take heed that ye despise not one of these little ones; for I say unto you, That in heaven their angels do always behold the face of my Father which is in heaven.
 
@@ -139,21 +139,21 @@ Reading from The definition of vex (on screen)  *[[32:51](https://www.youtube.co
 - For the Son of man is come to save that which was lost: The key word is lost, because what do they talk about historically? The lost tribes. He said, I've come to save that which is lost.
 
 
-**[Matthew 18:14](/bible/matthew/18#v14)**  *[[38:38](https://www.youtube.com/watch?v=5ktZwObucxc&t=2318s)]*
+**[Matthew 18:14](/bible/matthew/18#v14)**  *[[38:26](https://www.youtube.com/watch?v=5ktZwObucxc&t=2306s)]*
 
 > <sup>[14](/bible/matthew/18#v14)</sup> Even so it is not the will of your Father which is in heaven, that one of these little ones should perish.
 
 - Even so it is not the will of your Father which is in heaven, that one of these little ones should perish: It's not God's will that one of his chosen should perish. Remember there's this vexation against the northern kingdom. That spirit should not be there, because it's not God's will that one of these should perish, meaning those of those tribes that were meant to come to repentance must come to repentance. It was always his plan. It was not his will that they should always be separate. You read this in Christianity and you think that's talking about the whole world, and that's not the case. He's using very specific terminology here.
 
 
-**[Luke 15:8](/bible/luke/15#v8)**  *[[40:32](https://www.youtube.com/watch?v=5ktZwObucxc&t=2432s)]*
+**[Luke 15:8](/bible/luke/15#v8)**  *[[40:39](https://www.youtube.com/watch?v=5ktZwObucxc&t=2439s)]*
 
 > <sup>[8](/bible/luke/15#v8)</sup> Either what woman having ten pieces of silver, if she lose one piece, doth not light a candle, and sweep the house, and seek diligently till she find it?
 
 - Either what woman having ten pieces of silver: So now he's using another example. First he used the sheep, now he's saying silver, things that are precious to their owners.
 
 
-**[Romans 11:25-26](/bible/romans/11#v25)**  *[[41:30](https://www.youtube.com/watch?v=5ktZwObucxc&t=2490s)]*
+**[Romans 11:25-26](/bible/romans/11#v25)**  *[[41:38](https://www.youtube.com/watch?v=5ktZwObucxc&t=2498s)]*
 
 > <sup>[25](/bible/romans/11#v25)</sup> For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in.
 
@@ -173,7 +173,7 @@ Reading from The definition of vex (on screen)  *[[32:51](https://www.youtube.co
 
 <div class="reading">
 
-Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtube.com/watch?v=5ktZwObucxc&t=2691s)]*
+Reading from The definition of prodigal (on screen)  *[[45:07](https://www.youtube.com/watch?v=5ktZwObucxc&t=2707s)]*
 
 > Prodigal: wastefully or recklessly extravagant.
 
@@ -182,7 +182,7 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 </div>
 
 
-**[Luke 15:11-12](/bible/luke/15#v11)**  *[[45:55](https://www.youtube.com/watch?v=5ktZwObucxc&t=2755s)]*
+**[Luke 15:11-12](/bible/luke/15#v11)**  *[[45:57](https://www.youtube.com/watch?v=5ktZwObucxc&t=2757s)]*
 
 > <sup>[11](/bible/luke/15#v11)</sup> And he said, A certain man had two sons:
 
@@ -191,7 +191,7 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 > <sup>[12](/bible/luke/15#v12)</sup> And the younger of them said to his father, Father, give me the portion of goods that falleth to me. And he divided unto them his living.
 
 
-**[Sirach 17:11-12](/bible/sirach/17#v11)**  *[[46:47](https://www.youtube.com/watch?v=5ktZwObucxc&t=2807s)]*
+**[Sirach 17:11-12](/bible/sirach/17#v11)**  *[[47:12](https://www.youtube.com/watch?v=5ktZwObucxc&t=2832s)]*
 
 > <sup>[11](/bible/sirach/17#v11)</sup> Beside this he gave them knowledge, and the law of life for an heritage.
 
@@ -218,7 +218,7 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 - I will cause thee to serve thine enemies in the land which thou knowest not: We serve our enemies here. And for people who say, oh well, you don't have chains and yokes of iron on your neck anymore, well, look at what happens when you try to profess your true heritage. You can call yourself and identify with anything except what your true nationality. That's bondage. That's captivity.
 
 
-**[Luke 15:13](/bible/luke/15#v13)**  *[[53:34](https://www.youtube.com/watch?v=5ktZwObucxc&t=3214s)]*
+**[Luke 15:13](/bible/luke/15#v13)**  *[[53:39](https://www.youtube.com/watch?v=5ktZwObucxc&t=3219s)]*
 
 > <sup>[13](/bible/luke/15#v13)</sup> And not many days after the younger son gathered all together, and took his journey into a far country, and there wasted his substance with riotous living.
 
@@ -232,70 +232,70 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 - Thy father made our yoke grievous: So Solomon had passed, and now they've come up to him and they're speaking to him. This is the northern kingdom.
 
 
-**[1 Kings 12:15](/bible/1-kings/12#v15)**  *[[57:04](https://www.youtube.com/watch?v=5ktZwObucxc&t=3424s)]*
+**[1 Kings 12:15](/bible/1-kings/12#v15)**  *[[57:12](https://www.youtube.com/watch?v=5ktZwObucxc&t=3432s)]*
 
 > <sup>[15](/bible/1-kings/12#v15)</sup> Wherefore the king hearkened not unto the people; for the cause was from the Lord, that he might perform his saying, which the Lord spake by Ahijah the Shilonite unto Jeroboam the son of Nebat.
 
 - For the cause was from the LORD, that he might perform his saying: Meaning this was prophesied, that it needed to happen this way. So he'll harden whoever he needs to harden, to not take a certain counsel, and he did this to fulfill what he needed to fulfill prophetically.
 
 
-**[1 Kings 12:20](/bible/1-kings/12#v20)**  *[[58:48](https://www.youtube.com/watch?v=5ktZwObucxc&t=3528s)]*
+**[1 Kings 12:20](/bible/1-kings/12#v20)**  *[[59:00](https://www.youtube.com/watch?v=5ktZwObucxc&t=3540s)]*
 
 > <sup>[20](/bible/1-kings/12#v20)</sup> And it came to pass, when all Israel heard that Jeroboam was come again, that they sent and called him unto the congregation, and made him king over all Israel: there was none that followed the house of David, but the tribe of Judah only.
 
 - There was none that followed the house of David, but the tribe of Judah only: So now we start to get the breakdown of when it says two sons. There was a split. One stayed with this certain man, meaning keeping the service of God, and the other departed, and he wasted it in riotous living, which goes into the idolatry that the northern kingdom was in the midst of. And you have Benjamin and Levi that were with him.
 
 
-**[1 Kings 12:24](/bible/1-kings/12#v24)**  *[[1:00:29](https://www.youtube.com/watch?v=5ktZwObucxc&t=3629s)]*
+**[1 Kings 12:24](/bible/1-kings/12#v24)**  *[[1:00:21](https://www.youtube.com/watch?v=5ktZwObucxc&t=3621s)]*
 
 > <sup>[24](/bible/1-kings/12#v24)</sup> Thus saith the Lord, Ye shall not go up, nor fight against your brethren the children of Israel: return every man to his house; for this thing is from me. They hearkened therefore to the word of the Lord, and returned to depart, according to the word of the Lord.
 
 - For this thing is from me: Meaning this thing is from God. But this part gets forgotten, or rather ignored, when you get to the New Testament. This is why you'll see this disdain for the Gentiles, because they forget that it was of God, but only for a dispensation of time that this split would happen. It was only for a certain time period, and then northern kingdom was going to return back.
 
 
-**[1 Kings 11:2](/bible/1-kings/11#v2)**  *[[1:01:11](https://www.youtube.com/watch?v=5ktZwObucxc&t=3671s)]*
+**[1 Kings 11:2](/bible/1-kings/11#v2)**  *[[1:01:30](https://www.youtube.com/watch?v=5ktZwObucxc&t=3690s)]*
 
 > <sup>[2](/bible/1-kings/11#v2)</sup> Of the nations concerning which the Lord said unto the children of Israel, Ye shall not go in to them, neither shall they come in unto you: for surely they will turn away your heart after their gods: Solomon clave unto these in love.
 
 - For surely they will turn away your heart after their gods: So we weren't supposed to mix with them, and he says one of the main reasons is they're going to turn you to idolatry.
 
 
-**[1 Kings 11:11](/bible/1-kings/11#v11)**  *[[1:02:27](https://www.youtube.com/watch?v=5ktZwObucxc&t=3747s)]*
+**[1 Kings 11:11](/bible/1-kings/11#v11)**  *[[1:02:32](https://www.youtube.com/watch?v=5ktZwObucxc&t=3752s)]*
 
 > <sup>[11](/bible/1-kings/11#v11)</sup> Wherefore the Lord said unto Solomon, Forasmuch as this is done of thee, and thou hast not kept my covenant and my statutes, which I have commanded thee, I will surely rend the kingdom from thee, and will give it to thy servant.
 
 - I will surely rend the kingdom from thee: Before Solomon died, this was what was promised. So when they say this is of the Lord, you have to go back and understand this history. This is critical information to understanding the whole New Testament when it talks about those Gentiles and who those Gentiles are. Because if not, Christianity will have you thinking that means the other nations. But we're not doing that anymore. We're standing up and showing you that both kingdoms have to come together.
 
 
-**[1 Kings 11:38](/bible/1-kings/11#v38)**  *[[1:06:24](https://www.youtube.com/watch?v=5ktZwObucxc&t=3984s)]*
+**[1 Kings 11:38](/bible/1-kings/11#v38)**  *[[1:06:27](https://www.youtube.com/watch?v=5ktZwObucxc&t=3987s)]*
 
 > <sup>[38](/bible/1-kings/11#v38)</sup> And it shall be, if thou wilt hearken unto all that I command thee, and wilt walk in my ways, and do that is right in my sight, to keep my statutes and my commandments, as David my servant did; that I will be with thee, and build thee a sure house, as I built for David, and will give Israel unto thee.
 
 - That I will be with thee, and build thee a sure house, as I built for David, and will give Israel unto thee: But that's not what happened. He did not keep the commandments. He did basically what he desired.
 
 
-**[Ecclesiastes 11:9](/bible/ecclesiastes/11#v9)**  *[[1:07:43](https://www.youtube.com/watch?v=5ktZwObucxc&t=4063s)]*
+**[Ecclesiastes 11:9](/bible/ecclesiastes/11#v9)**  *[[1:08:03](https://www.youtube.com/watch?v=5ktZwObucxc&t=4083s)]*
 
 > <sup>[9](/bible/ecclesiastes/11#v9)</sup> Rejoice, O young man, in thy youth; and let thy heart cheer thee in the days of thy youth, and walk in the ways of thine heart, and in the sight of thine eyes: but know thou, that for all these things God will bring thee into judgment.
 
 - But know thou, that for all these things God will bring thee into judgment: There's a judgment when you walk in the ways of your own heart and in the sight of your own eyes.
 
 
-**[Proverbs 14:12](/bible/proverbs/14#v12)**  *[[1:08:30](https://www.youtube.com/watch?v=5ktZwObucxc&t=4110s)]*
+**[Proverbs 14:12](/bible/proverbs/14#v12)**  *[[1:08:41](https://www.youtube.com/watch?v=5ktZwObucxc&t=4121s)]*
 
 > <sup>[12](/bible/proverbs/14#v12)</sup> There is a way which seemeth right unto a man, but the end thereof are the ways of death.
 
 - There is a way which seemeth right unto a man: It says there's a way that seems right, but those ways are the ways of death.
 
 
-**[Proverbs 3:9](/bible/proverbs/3#v9)**  *[[1:09:24](https://www.youtube.com/watch?v=5ktZwObucxc&t=4164s)]*
+**[Proverbs 3:9](/bible/proverbs/3#v9)**  *[[1:09:26](https://www.youtube.com/watch?v=5ktZwObucxc&t=4166s)]*
 
 > <sup>[9](/bible/proverbs/3#v9)</sup> Honour the Lord with thy substance, and with the firstfruits of all thine increase:
 
 - Honour the LORD with thy substance: We read in the parable, he says he took all his substance and wasted it on riotous living. He did not honor the Lord. And the irony in that is that that split happened because of Solomon's idolatry, and then they wound up doing the same thing when they split off.
 
 
-**[1 Kings 12:27-28](/bible/1-kings/12#v27)**  *[[1:10:46](https://www.youtube.com/watch?v=5ktZwObucxc&t=4246s)]*
+**[1 Kings 12:27-28](/bible/1-kings/12#v27)**  *[[1:11:22](https://www.youtube.com/watch?v=5ktZwObucxc&t=4282s)]*
 
 > <sup>[27](/bible/1-kings/12#v27)</sup> If this people go up to do sacrifice in the house of the Lord at Jerusalem, then shall the heart of this people turn again unto their lord, even unto Rehoboam king of Judah, and they shall kill me, and go again to Rehoboam king of Judah.
 
@@ -313,49 +313,49 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 - Jeroboam ordained a feast in the eighth month, on the fifteenth day of the month, like unto the feast that is in Judah: That's Tabernacles he's talking about. That's rudiments, like you read in Colossians. It's pieces of what might be true, but it's not the whole thing. It's distorted. So you can kind of see where that disdain for northern kingdom comes from now. It's like centuries and centuries of beef that was there.
 
 
-**[Luke 15:14](/bible/luke/15#v14)**  *[[1:14:24](https://www.youtube.com/watch?v=5ktZwObucxc&t=4464s)]*
+**[Luke 15:14](/bible/luke/15#v14)**  *[[1:14:46](https://www.youtube.com/watch?v=5ktZwObucxc&t=4486s)]*
 
 > <sup>[14](/bible/luke/15#v14)</sup> And when he had spent all, there arose a mighty famine in that land; and he began to be in want.
 
 - There arose a mighty famine in that land; and he began to be in want: So there was a famine of the word. Remember they were supposed to keep Levites with them to show them how to keep those laws. That started to be void.
 
 
-**[Amos 8:11](/bible/amos/8#v11)**  *[[1:14:58](https://www.youtube.com/watch?v=5ktZwObucxc&t=4498s)]*
+**[Amos 8:11](/bible/amos/8#v11)**  *[[1:15:37](https://www.youtube.com/watch?v=5ktZwObucxc&t=4537s)]*
 
 > <sup>[11](/bible/amos/8#v11)</sup> Behold, the days come, saith the Lord God, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the Lord:
 
 - Not a famine of bread, nor a thirst for water, but of hearing the words of the LORD: So they were in their area, northern kingdom, doing their own thing, and the words of the Lord were not present.
 
 
-**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:16:07](https://www.youtube.com/watch?v=5ktZwObucxc&t=4567s)]*
+**[Hosea 3:4](/bible/hosea/3#v4)**  *[[1:16:19](https://www.youtube.com/watch?v=5ktZwObucxc&t=4579s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
 - For the children of Israel shall abide many days without a king: So that's that famine. They had no understanding, they had no teachers. And this is Hosea prophesying to northern kingdom specifically.
 
 
-**[Luke 15:15](/bible/luke/15#v15)**  *[[1:16:47](https://www.youtube.com/watch?v=5ktZwObucxc&t=4607s)]*
+**[Luke 15:15](/bible/luke/15#v15)**  *[[1:16:56](https://www.youtube.com/watch?v=5ktZwObucxc&t=4616s)]*
 
 > <sup>[15](/bible/luke/15#v15)</sup> And he went and joined himself to a citizen of that country; and he sent him into his fields to feed swine.
 
 - And he went and joined himself to a citizen of that country: So more history coming out here.
 
 
-**[2 Kings 15:19](/bible/2-kings/15#v19)**  *[[1:17:30](https://www.youtube.com/watch?v=5ktZwObucxc&t=4650s)]*
+**[2 Kings 15:19](/bible/2-kings/15#v19)**  *[[1:17:43](https://www.youtube.com/watch?v=5ktZwObucxc&t=4663s)]*
 
 > <sup>[19](/bible/2-kings/15#v19)</sup> And Pul the king of Assyria came against the land: and Menahem gave Pul a thousand talents of silver, that his hand might be with him to confirm the kingdom in his hand.
 
 - That his hand might be with him to confirm the kingdom in his hand: So he went into that country and he made allegiance with the Assyrians. Where it says he joined himself to a citizen of that country, they started to make league with the Assyrians.
 
 
-**[2 Kings 15:29](/bible/2-kings/15#v29)**  *[[1:19:36](https://www.youtube.com/watch?v=5ktZwObucxc&t=4776s)]*
+**[2 Kings 15:29](/bible/2-kings/15#v29)**  *[[1:19:53](https://www.youtube.com/watch?v=5ktZwObucxc&t=4793s)]*
 
 > <sup>[29](/bible/2-kings/15#v29)</sup> In the days of Pekah king of Israel came Tiglath–pileser king of Assyria, and took Ijon, and Abel–beth–maachah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali, and carried them captive to Assyria.
 
 - And carried them captive to Assyria: So now they went into captivity. Remember it started under Menahem, that he paid them bribe money, and then now when you get down to Pekah they wound up being carried away into captivity into Assyria.
 
 
-**[2 Esdras 13:40](/bible/2-esdras/13#v40)**  *[[1:22:36](https://www.youtube.com/watch?v=5ktZwObucxc&t=4956s)]*
+**[2 Esdras 13:40](/bible/2-esdras/13#v40)**  *[[1:23:11](https://www.youtube.com/watch?v=5ktZwObucxc&t=4991s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 
@@ -369,21 +369,21 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 - Also Judah kept not the commandments of the LORD their God: Because eventually Judah wound up going off also. So the Most High wound up eventually getting them into the various captivities as well.
 
 
-**[Hosea 1:2](/bible/hosea/1#v2)**  *[[1:27:50](https://www.youtube.com/watch?v=5ktZwObucxc&t=5270s)]*
+**[Hosea 1:2](/bible/hosea/1#v2)**  *[[1:28:03](https://www.youtube.com/watch?v=5ktZwObucxc&t=5283s)]*
 
 > <sup>[2](/bible/hosea/1#v2)</sup> The beginning of the word of the Lord by Hosea. And the Lord said to Hosea, Go, take unto thee a wife of whoredoms and children of whoredoms: for the land hath committed great whoredom, departing from the Lord.
 
 - Go, take unto thee a wife of whoredoms: So he's prophesying against them in these days with the Assyrians, because at this point they started to make league with them. They weren't in captivity yet. You're all in the mix with all this idolatry.
 
 
-**[Deuteronomy 31:16](/bible/deuteronomy/31#v16)**  *[[1:28:42](https://www.youtube.com/watch?v=5ktZwObucxc&t=5322s)]*
+**[Deuteronomy 31:16](/bible/deuteronomy/31#v16)**  *[[1:28:52](https://www.youtube.com/watch?v=5ktZwObucxc&t=5332s)]*
 
 > <sup>[16](/bible/deuteronomy/31#v16)</sup> And the Lord said unto Moses, Behold, thou shalt sleep with thy fathers; and this people will rise up, and go a whoring after the gods of the strangers of the land, whither they go to be among them, and will forsake me, and break my covenant which I have made with them.
 
 - And will forsake me, and break my covenant which I have made with them: This was prophesied, that this would happen, that they would go into that idolatry.
 
 
-**[Ezekiel 16:24](/bible/ezekiel/16#v24)**  *[[1:29:18](https://www.youtube.com/watch?v=5ktZwObucxc&t=5358s)]*
+**[Ezekiel 16:24](/bible/ezekiel/16#v24)**  *[[1:29:32](https://www.youtube.com/watch?v=5ktZwObucxc&t=5372s)]*
 
 > <sup>[24](/bible/ezekiel/16#v24)</sup> That thou hast also built unto thee an eminent place, and hast made thee an high place in every street.
 
@@ -392,7 +392,7 @@ Reading from The definition of prodigal (on screen)  *[[44:51](https://www.youtu
 
 <div class="reading">
 
-Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.youtube.com/watch?v=5ktZwObucxc&t=5525s)]*
+Reading from The definition of imperious (on screen)  *[[1:32:15](https://www.youtube.com/watch?v=5ktZwObucxc&t=5535s)]*
 
 > Domineering in a haughty manner; dictatorial; overbearing.
 
@@ -408,7 +408,7 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - But thou givest thy gifts to all thy lovers: They said that you didn't even try to do it for money. You was giving it away.
 
 
-**[Jeremiah 3:8](/bible/jeremiah/3#v8)**  *[[1:35:49](https://www.youtube.com/watch?v=5ktZwObucxc&t=5749s)]*
+**[Jeremiah 3:8](/bible/jeremiah/3#v8)**  *[[1:35:56](https://www.youtube.com/watch?v=5ktZwObucxc&t=5756s)]*
 
 > <sup>[8](/bible/jeremiah/3#v8)</sup> And I saw, when for all the causes whereby backsliding Israel committed adultery I had put her away, and given her a bill of divorce; yet her treacherous sister Judah feared not, but went and played the harlot also.
 
@@ -417,14 +417,14 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - Yet her treacherous sister Judah feared not, but went and played the harlot also: So he's saying Judah saw everything I was doing to northern kingdom, and then they also wound up going off, and he says that's treacherous.
 
 
-**[Jeremiah 3:12](/bible/jeremiah/3#v12)**  *[[1:37:25](https://www.youtube.com/watch?v=5ktZwObucxc&t=5845s)]*
+**[Jeremiah 3:12](/bible/jeremiah/3#v12)**  *[[1:37:41](https://www.youtube.com/watch?v=5ktZwObucxc&t=5861s)]*
 
 > <sup>[12](/bible/jeremiah/3#v12)</sup> Go and proclaim these words toward the north, and say, Return, thou backsliding Israel, saith the Lord; and I will not cause mine anger to fall upon you: for I am merciful, saith the Lord, and I will not keep anger for ever.
 
 - I will not keep anger for ever: So this was what was forgotten, that God's anger against Israel was not going to be for ever. It was only for a dispensation of time.
 
 
-**[Hosea 1:9](/bible/hosea/1#v9)**  *[[1:40:40](https://www.youtube.com/watch?v=5ktZwObucxc&t=6040s)]*
+**[Hosea 1:9](/bible/hosea/1#v9)**  *[[1:40:57](https://www.youtube.com/watch?v=5ktZwObucxc&t=6057s)]*
 
 > <sup>[9](/bible/hosea/1#v9)</sup> Then said God, Call his name Lo–ammi: for ye are not my people, and I will not be your God.
 
@@ -442,7 +442,7 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head: So I'm trying to set the stage, as we continue to read into the parable, that it was always ordained that we will come back together, that we would be one kingdom again, that we will be one people, and that's what you're seeing now in these last days. So when I see the BS and everybody's just focusing, and, oh, how come you got those Hispanics in there, how come you got this: you're playing into the white supremacist ideology that they've implanted in us. Saying these are not my people, these are not them: it was prophesied that that was only for a time.
 
 
-**[Hosea 2:1](/bible/hosea/2#v1)**  *[[1:44:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=6246s)]*
+**[Hosea 2:1](/bible/hosea/2#v1)**  *[[1:44:08](https://www.youtube.com/watch?v=5ktZwObucxc&t=6248s)]*
 
 > <sup>[1](/bible/hosea/2#v1)</sup> Say ye unto your brethren, Ammi; and to your sisters, Ru–hamah.
 
@@ -451,7 +451,7 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - And to your sisters, Ru–hamah: Having mercy. So before it was without mercy and not my people. He says, but when you return and you unite southern and northern kingdom together, now you can say you are my people again.
 
 
-**[Luke 15:15-16](/bible/luke/15#v15)**  *[[1:45:47](https://www.youtube.com/watch?v=5ktZwObucxc&t=6347s)]*
+**[Luke 15:15-16](/bible/luke/15#v15)**  *[[1:46:07](https://www.youtube.com/watch?v=5ktZwObucxc&t=6367s)]*
 
 > <sup>[15](/bible/luke/15#v15)</sup> And he went and joined himself to a citizen of that country; and he sent him into his fields to feed swine.
 
@@ -460,21 +460,21 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 > <sup>[16](/bible/luke/15#v16)</sup> And he would fain have filled his belly with the husks that the swine did eat: and no man gave unto him.
 
 
-**[Hosea 4:17](/bible/hosea/4#v17)**  *[[1:47:17](https://www.youtube.com/watch?v=5ktZwObucxc&t=6437s)]*
+**[Hosea 4:17](/bible/hosea/4#v17)**  *[[1:47:19](https://www.youtube.com/watch?v=5ktZwObucxc&t=6439s)]*
 
 > <sup>[17](/bible/hosea/4#v17)</sup> Ephraim is joined to idols: let him alone.
 
 - Ephraim is joined to idols: let him alone: And this is why they were so vexed when they would see them dealing with the northern kingdom. But they forgot everything else that we read prior that said that they would come back.
 
 
-**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:48:45](https://www.youtube.com/watch?v=5ktZwObucxc&t=6525s)]*
+**[Ezekiel 4:13](/bible/ezekiel/4#v13)**  *[[1:49:01](https://www.youtube.com/watch?v=5ktZwObucxc&t=6541s)]*
 
 > <sup>[13](/bible/ezekiel/4#v13)</sup> And the Lord said, Even thus shall the children of Israel eat their defiled bread among the Gentiles, whither I will drive them.
 
 - Even thus shall the children of Israel eat their defiled bread among the Gentiles: Because swine is unclean. So not only were they in idolatry, they started eating unclean things amongst the nations.
 
 
-**[Luke 15:17-18](/bible/luke/15#v17)**  *[[1:49:16](https://www.youtube.com/watch?v=5ktZwObucxc&t=6556s)]*
+**[Luke 15:17-18](/bible/luke/15#v17)**  *[[1:49:19](https://www.youtube.com/watch?v=5ktZwObucxc&t=6559s)]*
 
 > <sup>[17](/bible/luke/15#v17)</sup> And when he came to himself, he said, How many hired servants of my father’s have bread enough and to spare, and I perish with hunger!
 
@@ -485,21 +485,21 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - Father, I have sinned against heaven, and before thee: This is a historical reminder that northern kingdom was supposed to come back with southern kingdom.
 
 
-**[Hosea 3:5](/bible/hosea/3#v5)**  *[[1:50:31](https://www.youtube.com/watch?v=5ktZwObucxc&t=6631s)]*
+**[Hosea 3:5](/bible/hosea/3#v5)**  *[[1:51:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=6666s)]*
 
 > <sup>[5](/bible/hosea/3#v5)</sup> Afterward shall the children of Israel return, and seek the Lord their God, and David their king; and shall fear the Lord and his goodness in the latter days.
 
 - Afterward shall the children of Israel return: This is saying northern kingdom will eventually remember this and come to their senses. What we just read in Luke, he's saying that this would be fulfilled.
 
 
-**[Proverbs 30:8](/bible/proverbs/30#v8)**  *[[1:52:52](https://www.youtube.com/watch?v=5ktZwObucxc&t=6772s)]*
+**[Proverbs 30:8](/bible/proverbs/30#v8)**  *[[1:53:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=6786s)]*
 
 > <sup>[8](/bible/proverbs/30#v8)</sup> Remove far from me vanity and lies: give me neither poverty nor riches; feed me with food convenient for me:
 
 - Feed me with food convenient for me: Remember we said there would be a famine of the word in them. Now you're saying feed me with food convenient for me. Give me these scriptures back. Let me go back and return to my true heritage.
 
 
-**[Acts 2:39](/bible/acts/2#v39)**  *[[1:53:52](https://www.youtube.com/watch?v=5ktZwObucxc&t=6832s)]*
+**[Acts 2:39](/bible/acts/2#v39)**  *[[1:54:02](https://www.youtube.com/watch?v=5ktZwObucxc&t=6842s)]*
 
 > <sup>[39](/bible/acts/2#v39)</sup> For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call.
 
@@ -524,21 +524,21 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - Now therefore ye are no more strangers and foreigners: Even though you joined yourself to a citizen of that land, starting with the Assyrians, he says now you're no more strangers and foreigners.
 
 
-**[Psalms 51:17](/bible/psalms/51#v17)**  *[[1:58:19](https://www.youtube.com/watch?v=5ktZwObucxc&t=7099s)]*
+**[Psalms 51:17](/bible/psalms/51#v17)**  *[[1:58:22](https://www.youtube.com/watch?v=5ktZwObucxc&t=7102s)]*
 
 > <sup>[17](/bible/psalms/51#v17)</sup> The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.
 
 - The sacrifices of God are a broken spirit: a broken and a contrite heart: This is the contrition that he made. He had that broken and contrite spirit, even though he went with riotous living. And he says, listen, I acknowledge that I messed this up. Father, I've sinned against you, I've sinned against heaven. And I return to you with this broken spirit.
 
 
-**[Revelation 3:5](/bible/revelation/3#v5)**  *[[1:59:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=7146s)]*
+**[Revelation 3:5](/bible/revelation/3#v5)**  *[[1:59:18](https://www.youtube.com/watch?v=5ktZwObucxc&t=7158s)]*
 
 > <sup>[5](/bible/revelation/3#v5)</sup> He that overcometh, the same shall be clothed in white raiment; and I will not blot out his name out of the book of life, but I will confess his name before my Father, and before his angels.
 
 - He that overcometh, the same shall be clothed in white raiment: Why did he tell him bring forth the best robes? Because what's going to happen is, as we read on into the parable, the oldest son, which is representative of southern kingdom, is vexed that he's celebrating. But the scripture says he who overcometh. You know how bad northern kingdom was. They was giving it away for free, and they were able to come out of that.
 
 
-**[Luke 15:10](/bible/luke/15#v10)**  *[[2:01:40](https://www.youtube.com/watch?v=5ktZwObucxc&t=7300s)]*
+**[Luke 15:10](/bible/luke/15#v10)**  *[[2:01:44](https://www.youtube.com/watch?v=5ktZwObucxc&t=7304s)]*
 
 > <sup>[10](/bible/luke/15#v10)</sup> Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repenteth.
 
@@ -554,21 +554,21 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - And asked what these things meant: It's that those promises were forgotten. This is what was forgotten in that vexation that southern kingdom had at that time towards northern kingdom. Wow, how the hell are they celebrating, when this guy squandered the promises, the birthright?
 
 
-**[Ezekiel 37:19](/bible/ezekiel/37#v19)**  *[[2:03:00](https://www.youtube.com/watch?v=5ktZwObucxc&t=7380s)]*
+**[Ezekiel 37:19](/bible/ezekiel/37#v19)**  *[[2:03:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=7386s)]*
 
 > <sup>[19](/bible/ezekiel/37#v19)</sup> Say unto them, Thus saith the Lord God; Behold, I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel his fellows, and will put them with him, even with the stick of Judah, and make them one stick, and they shall be one in mine hand.
 
 - And they shall be one in mine hand: Two sons returning back together.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[2:03:55](https://www.youtube.com/watch?v=5ktZwObucxc&t=7435s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[2:04:04](https://www.youtube.com/watch?v=5ktZwObucxc&t=7444s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
 - Will he go unto the dispersed among the Gentiles, and teach the Gentiles: So meaning they understood this, but they did not want to accept it. So if they knew about the dispersed, but they had that spirit of vexation. They didn't want that repentance for us.
 
 
-**[John 4:9](/bible/john/4#v9)**  *[[2:06:10](https://www.youtube.com/watch?v=5ktZwObucxc&t=7570s)]*
+**[John 4:9](/bible/john/4#v9)**  *[[2:06:08](https://www.youtube.com/watch?v=5ktZwObucxc&t=7568s)]*
 
 > <sup>[9](/bible/john/4#v9)</sup> Then saith the woman of Samaria unto him, How is it that thou, being a Jew, askest drink of me, which am a woman of Samaria? for the Jews have no dealings with the Samaritans.
 
@@ -582,16 +582,16 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - Art thou greater than our father Jacob: She said, oh, Father Jacob. Letting you know that that promise was always there to them. That coming back together is not dealing with the other nations. It's talking about the northern kingdom tribes that were dispersed.
 
 
-**[Luke 15:29](/bible/luke/15#v29)**  *[[2:07:44](https://www.youtube.com/watch?v=5ktZwObucxc&t=7664s)]*
+**[Luke 15:29](/bible/luke/15#v29)**  *[[2:08:09](https://www.youtube.com/watch?v=5ktZwObucxc&t=7689s)]*
 
 > <sup>[29](/bible/luke/15#v29)</sup> And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment: and yet thou never gavest me a kid, that I might make merry with my friends:
 
 - Lo, these many years do I serve thee, neither transgressed I at any time thy commandment: So he's telling him, he says, yo, these many years I served you, and I didn't transgress at any time that commandment. He said, you never gave me a feast like this, that I could party with my friends.
 
 
-*[[2:08:59](https://www.youtube.com/watch?v=5ktZwObucxc&t=7739s)]* So when he's saying in verse 29, oh, I served you, I never transgressed, letting you know that that first son is dealing with southern kingdom. It's not like I did a new thing. I just kept the promise in my contract that I always did. It goes to show you the fallacy of Christianity, that they would say that God did something new, when in all the Old Testament you never read that he changed anything.
+*[[2:09:07](https://www.youtube.com/watch?v=5ktZwObucxc&t=7747s)]* So when he's saying in verse 29, oh, I served you, I never transgressed, letting you know that that first son is dealing with southern kingdom. It's not like I did a new thing. I just kept the promise in my contract that I always did. It goes to show you the fallacy of Christianity, that they would say that God did something new, when in all the Old Testament you never read that he changed anything.
 
-**[Luke 15:31-32](/bible/luke/15#v31)**  *[[2:10:33](https://www.youtube.com/watch?v=5ktZwObucxc&t=7833s)]*
+**[Luke 15:31-32](/bible/luke/15#v31)**  *[[2:10:31](https://www.youtube.com/watch?v=5ktZwObucxc&t=7831s)]*
 
 > <sup>[31](/bible/luke/15#v31)</sup> And he said unto him, Son, thou art ever with me, and all that I have is thine.
 
@@ -602,7 +602,7 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - It was meet that we should make merry, and be glad: He's saying it was meet, it was supposed to be this way. I need to remind you, don't be salty about it.
 
 
-**[Ezekiel 37:16-17](/bible/ezekiel/37#v16)**  *[[2:11:14](https://www.youtube.com/watch?v=5ktZwObucxc&t=7874s)]*
+**[Ezekiel 37:16-17](/bible/ezekiel/37#v16)**  *[[2:11:25](https://www.youtube.com/watch?v=5ktZwObucxc&t=7885s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 
@@ -615,21 +615,21 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - And they shall become one in thine hand: It don't mean that because my other son is back that your thing is void. Y'all gonna be stronger together.
 
 
-**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[2:12:57](https://www.youtube.com/watch?v=5ktZwObucxc&t=7977s)]*
+**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[2:12:55](https://www.youtube.com/watch?v=5ktZwObucxc&t=7975s)]*
 
 > <sup>[22](/bible/ezekiel/37#v22)</sup> And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:
 
 - And one king shall be king to them all: That's going into Christ, the black Messiah.
 
 
-**[Hosea 8:8](/bible/hosea/8#v8)**  *[[2:14:39](https://www.youtube.com/watch?v=5ktZwObucxc&t=8079s)]*
+**[Hosea 8:8](/bible/hosea/8#v8)**  *[[2:14:47](https://www.youtube.com/watch?v=5ktZwObucxc&t=8087s)]*
 
 > <sup>[8](/bible/hosea/8#v8)</sup> Israel is swallowed up: now shall they be among the Gentiles as a vessel wherein is no pleasure.
 
 - Now shall they be among the Gentiles as a vessel wherein is no pleasure: He called them a vessel amongst the Gentiles. So that certain vessel that was descending unto Peter, symbolic of the northern kingdom returning, because after this they sent for him so he can go see Cornelius, who was northern kingdom.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[2:15:20](https://www.youtube.com/watch?v=5ktZwObucxc&t=8120s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[2:15:29](https://www.youtube.com/watch?v=5ktZwObucxc&t=8129s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -647,21 +647,21 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 - Wherein were all manner of fourfooted beasts of the earth: Meaning Israel is going to be diverse. The Israelites were going to be diverse. This don't mean that you can eat unclean foods.
 
 
-**[Acts 11:4](/bible/acts/11#v4)**  *[[2:17:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=8226s)]*
+**[Acts 11:4](/bible/acts/11#v4)**  *[[2:17:11](https://www.youtube.com/watch?v=5ktZwObucxc&t=8231s)]*
 
 > <sup>[4](/bible/acts/11#v4)</sup> But Peter rehearsed the matter from the beginning, and expounded it by order unto them, saying,
 
 - But Peter rehearsed the matter from the beginning: Remember we already read the first three verses of this in the beginning. The apostles came at Peter and they contended with him, meaning they started arguing with him. In other words, Ephraim's married to idols, let him alone. Peter explains what it meant in Acts 11.
 
 
-**[Acts 11:9](/bible/acts/11#v9)**  *[[2:18:27](https://www.youtube.com/watch?v=5ktZwObucxc&t=8307s)]*
+**[Acts 11:9](/bible/acts/11#v9)**  *[[2:18:25](https://www.youtube.com/watch?v=5ktZwObucxc&t=8305s)]*
 
 > <sup>[9](/bible/acts/11#v9)</sup> But the voice answered me again from heaven, What God hath cleansed, that call not thou common.
 
 - What God hath cleansed, that call not thou common: And remember, what cleanses you is what? The keeping of the commandments. So you're going to be cleansed when you start keeping the commandments.
 
 
-**[Acts 11:18](/bible/acts/11#v18)**  *[[2:20:06](https://www.youtube.com/watch?v=5ktZwObucxc&t=8406s)]*
+**[Acts 11:18](/bible/acts/11#v18)**  *[[2:20:01](https://www.youtube.com/watch?v=5ktZwObucxc&t=8401s)]*
 
 > <sup>[18](/bible/acts/11#v18)</sup> When they heard these things, they held their peace, and glorified God, saying, Then hath God also to the Gentiles granted repentance unto life.
 
@@ -670,7 +670,7 @@ Reading from The definition of imperious (on screen)  *[[1:32:05](https://www.yo
 
 ## In Closing
 
-*[[2:20:20](https://www.youtube.com/watch?v=5ktZwObucxc&t=8420s)]* If you can just grasp that parable and what we read here in Acts, then that Christian thing in your head will not remain in there, that Christ and God is for all people. It is not. There is a deep history of a division between the southern kingdom and the northern kingdom, and it was always prophesied that after a dispensation of time and captivities that we would return, and you see that Awakening now in these last days. It's not the Black Hebrew Israelites, it's Israelites. That's all it is, and it's under the black Messiah. The Israelites, all tribes coming together. That includes so-called Latinos, that includes native indigenous, that includes Jamaicans, Haitians, so-called African-Americans, all the proverbs and bywords that they give unto us. Y'all get some understanding from this.
+*[[2:20:18](https://www.youtube.com/watch?v=5ktZwObucxc&t=8418s)]* If you can just grasp that parable and what we read here in Acts, then that Christian thing in your head will not remain in there, that Christ and God is for all people. It is not. There is a deep history of a division between the southern kingdom and the northern kingdom, and it was always prophesied that after a dispensation of time and captivities that we would return, and you see that Awakening now in these last days. It's not the Black Hebrew Israelites, it's Israelites. That's all it is, and it's under the black Messiah. The Israelites, all tribes coming together. That includes so-called Latinos, that includes native indigenous, that includes Jamaicans, Haitians, so-called African-Americans, all the proverbs and bywords that they give unto us. Y'all get some understanding from this.
 
 ---
 

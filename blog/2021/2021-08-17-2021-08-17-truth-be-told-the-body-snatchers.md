@@ -28,7 +28,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
 
 *[[15:34](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=934s)]* **In The News: Footage of people running beside and clinging to a C-17 as it takes off from Kabul airport** — The captain served in Kandahar. Joe Biden just packed up and left. Jim Crow Joe is bringing Christ in so fast.
 
-**[Isaiah 13:14](/bible/isaiah/13#v14)**  *[[17:36](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1056s)]*
+**[Isaiah 13:14](/bible/isaiah/13#v14)**  *[[18:34](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1114s)]*
 
 > <sup>[14](/bible/isaiah/13#v14)</sup> And it shall be as the chased roe, and as a sheep that no man taketh up: they shall every man turn to his own people, and flee every one into his own land.
 
@@ -37,14 +37,14 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
 
 *[[19:03](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1143s)]* **In The News: Reports that the Afghan refugees will be housed in Texas and Arizona, with $500 million from the federal emergency fund** — You … ain't got nothing, and the Afghan refugees got $500 million in free housing from Jim Crow Joe, while our people get tossed out of their houses.
 
-**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[19:50](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1190s)]*
+**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[21:13](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1273s)]*
 
 > <sup>[1](/bible/proverbs/21#v1)</sup> The king’s heart is in the hand of the Lord, as the rivers of water: he turneth it whithersoever he will.
 
 - The prophecy has to fulfill, and somebody has got to do it. The king's heart is in the hand of the Lord: the heart of the president, Jim Crow Joe, is in the hand of God, and he turneth it whithersoever he will.
 
 
-**[Jeremiah 51:12](/bible/jeremiah/51#v12)**  *[[21:37](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1297s)]*
+**[Jeremiah 51:12](/bible/jeremiah/51#v12)**  *[[21:55](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1315s)]*
 
 > <sup>[12](/bible/jeremiah/51#v12)</sup> Set up the standard upon the walls of Babylon, make the watch strong, set up the watchmen, prepare the ambushes: for the Lord hath both devised and done that which he spake against the inhabitants of Babylon.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
     Surely I will fill thee with men, as with caterpillers: a caterpillar eats the tree from the inside out. All these refugees are sleeper cells, and they shall lift up a shout against thee, awaking like it says in Habakkuk 2. Ishmael takes the free trip and opens a gas station, but you're his real enemy.
 
 
-**[Isaiah 14:10](/bible/isaiah/14#v10)**  *[[25:40](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1540s)]*
+**[Isaiah 14:10](/bible/isaiah/14#v10)**  *[[26:31](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1591s)]*
 
 > <sup>[10](/bible/isaiah/14#v10)</sup> All they shall speak and say unto thee, Art thou also become weak as we? art thou become like unto us?
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
 
 *[[29:58](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1798s)]* **In The News: The Haiti earthquake: a magnitude 7.2 quake off the southwestern peninsula, the death toll near 1,300, and Tropical Storm Grace on the way** — Pray for the brothers and sisters, and Haiti, repent from that witchcraft. The Lord protected the school in Haiti.
 
-**[Matthew 24:3](/bible/matthew/24#v3)**  *[[32:10](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1930s)]*
+**[Matthew 24:3](/bible/matthew/24#v3)**  *[[32:47](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=1967s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
     For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
 
-**[Malachi 2:8](/bible/malachi/2#v8)**  *[[34:34](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2074s)]*
+**[Malachi 2:8](/bible/malachi/2#v8)**  *[[35:52](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2152s)]*
 
 > <sup>[8](/bible/malachi/2#v8)</sup> But ye are departed out of the way; ye have caused many to stumble at the law; ye have corrupted the covenant of Levi, saith the Lord of hosts.
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
     Therefore have I also made you contemptible and base before all the people, according as ye have not kept my ways, but have been partial in the law.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[40:40](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2440s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[41:03](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2463s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
 
 *[[41:26](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2486s)]* **In The News: Video of officers taking a two-day-old baby from her mother, as she pleads that she has the paperwork and the key to the city** — Thy sons and thy daughters shall be given unto another people: this is not a fairy tale book. She refused their shots, so the state came to take her baby. They didn't care how many keys to the city she had.
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[46:18](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2778s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[46:28](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2788s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
     Which will not hearken to the voice of charmers, charming never so wisely.
 
 
-**[Nehemiah 9:36](/bible/nehemiah/9#v36)**  *[[47:42](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2862s)]*
+**[Nehemiah 9:36](/bible/nehemiah/9#v36)**  *[[48:16](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=2896s)]*
 
 > <sup>[36](/bible/nehemiah/9#v36)</sup> Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
 - Get your body right so you can withstand the pestilence; you overweight brothers and sisters are at high risk. The Bishop put it out there and set the example losing weight, and whatever's bound on earth is bound in heaven, so we speak the same thing. An obese heart is all white with the fat around it, and your lungs can't work when you catch it.
 
 
-**[2 Corinthians 4:3](/bible/2-corinthians/4#v3)**  *[[56:23](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=3383s)]*
+**[2 Corinthians 4:3](/bible/2-corinthians/4#v3)**  *[[56:41](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=3401s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "health", "nations", "persecution"]
     In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them.
 
 
-**[Matthew 13:14](/bible/matthew/13#v14)**  *[[57:44](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=3464s)]*
+**[Matthew 13:14](/bible/matthew/13#v14)**  *[[58:05](https://www.youtube.com/watch?v=21F1jTEJ1EM&t=3485s)]*
 
 > <sup>[14](/bible/matthew/13#v14)</sup> And in them is fulfilled the prophecy of Esaias, which saith, By hearing ye shall hear, and shall not understand; and seeing ye shall see, and shall not perceive:
 

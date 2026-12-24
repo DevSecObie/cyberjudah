@@ -18,25 +18,25 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
 
 ## Introduction
 
-*[[14:17](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=857s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Gedaliah with Officer John and other officers, all in red for the blood, on day 14 of a 30-day apologetics blitz: the image of the gods and the fate of the oppressors. The righteous rant, France versus God, answers France's ban on IUIC keeping the commandments with the unrest God is sending on France. Then the image of the gods: Christ, his Father and his people are black, with woolly hair and feet like burnished brass, proven from the scriptures, the lexicon, their own translations and antiquity art. The fate of the oppressors is the fate of Cain and Esau, the man of blood.
+*[[15:02](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=902s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by Captain Gedaliah with Officer John and other officers, all in red for the blood, on day 14 of a 30-day apologetics blitz: the image of the gods and the fate of the oppressors. The righteous rant, France versus God, answers France's ban on IUIC keeping the commandments with the unrest God is sending on France. Then the image of the gods: Christ, his Father and his people are black, with woolly hair and feet like burnished brass, proven from the scriptures, the lexicon, their own translations and antiquity art. The fate of the oppressors is the fate of Cain and Esau, the man of blood.
 
 ## Scriptures Opened
 
-**[Psalms 71:2](/bible/psalms/71#v2)**  *[[17:17](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1037s)]*
+**[Psalms 71:2](/bible/psalms/71#v2)**  *[[17:48](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1068s)]*
 
 > <sup>[2](/bible/psalms/71#v2)</sup> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.
 
 - We ask the Lord to deliver us in his righteousness and cause us to escape the plantation, out of the hands of our oppressors. You can squawk in an echo chamber because you confounded a young brother who learned he was Israel two days ago; it won't stop the prophecies.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[22:27](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1347s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[22:30](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1350s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient fasts, or to profess himself at all to be a Jew.
 
 - The righteous rant, France versus God: France declared war on God when it declared war on IUIC, less than a hundred people in that congregation, and has a whole country shook. Under the ban, members may meet privately only with no link to IUIC, no religious teaching and no organization or hierarchy; regrouping under another name or online can bring up to three years in prison and a fine; even meeting every Saturday with former members could be seen as continuing the group. The white man hates to see black people in order. Neither was it lawful to keep sabbath days or ancient feasts or to profess himself a Jew: this is Hellenization, and it can't last if blacks, Hispanics, Native Americans and the diaspora keep God's commandments.
 
 
-**[Acts 5:38](/bible/acts/5#v38)**  *[[23:53](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1433s)]*
+**[Acts 5:38](/bible/acts/5#v38)**  *[[24:13](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1453s)]*
 
 > <sup>[38](/bible/acts/5#v38)</sup> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought:
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     But if it be of God, ye cannot overthrow it; lest haply ye be found even to fight against God.
 
 
-**[Psalms 83:1](/bible/psalms/83#v1)**  *[[25:17](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1517s)]*
+**[Psalms 83:1](/bible/psalms/83#v1)**  *[[25:55](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1555s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -70,14 +70,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;
 
 
-**[Zechariah 2:8](/bible/zechariah/2#v8)**  *[[28:08](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1688s)]*
+**[Zechariah 2:8](/bible/zechariah/2#v8)**  *[[28:11](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1691s)]*
 
 > <sup>[8](/bible/zechariah/2#v8)</sup> For thus saith the Lord of hosts; After the glory hath he sent me unto the nations which spoiled you: for he that toucheth you toucheth the apple of his eye.
 
 - He that toucheth you toucheth the apple of his eye: only one people is ever called that. A clip shows the protests across France, students, railway workers and doctors angry at Emmanuel Macron's government. Why worry about less than 100 people keeping a Sabbath day? This truth shakes kingdoms. An officer: nothing we read was illegal; they know what we teach and that their destruction is coming.
 
 
-**[Psalms 105:13](/bible/psalms/105#v13)**  *[[31:10](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1870s)]*
+**[Psalms 105:13](/bible/psalms/105#v13)**  *[[31:40](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1900s)]*
 
 > <sup>[13](/bible/psalms/105#v13)</sup> When they went from one nation to another, from one kingdom to another people;
 
@@ -98,14 +98,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Moreover he called for a famine upon the land: he brake the whole staff of bread.
 
 
-**[Judith 16:17](/bible/judith/16#v17)**  *[[33:13](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=1993s)]*
+**[Judith 16:17](/bible/judith/16#v17)**  *[[33:41](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2021s)]*
 
 > <sup>[17](/bible/judith/16#v17)</sup> Woe to the nations that rise up against my kindred! the Lord Almighty will take vengeance of them in the day of judgment, in putting fire and worms in their flesh; and they shall feel them, and weep for ever.
 
 - An officer: woe to the nations that rise up against my kindred; the Lord will take vengeance of them in the day of judgment. Before that God still judges the nations: if there's evil in the city, hath not the Lord done it?
 
 
-**[2 Esdras 16:19](/bible/2-esdras/16#v19)**  *[[34:34](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2074s)]*
+**[2 Esdras 16:19](/bible/2-esdras/16#v19)**  *[[35:00](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2100s)]*
 
 > <sup>[19](/bible/2-esdras/16#v19)</sup> Behold, famine and plague, tribulation and anguish, are sent as scourges for amendment.
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     But for all these things they shall not turn from their wickedness, nor be always mindful of the scourges.
 
 
-**[Deuteronomy 32:35](/bible/deuteronomy/32#v35)**  *[[37:05](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2225s)]*
+**[Deuteronomy 32:35](/bible/deuteronomy/32#v35)**  *[[37:12](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2232s)]*
 
 > <sup>[35](/bible/deuteronomy/32#v35)</sup> To me belongeth vengeance, and recompence; their foot shall slide in due time: for the day of their calamity is at hand, and the things that shall come upon them make haste.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     For the Lord shall judge his people, and repent himself for his servants, when he seeth that their power is gone, and there is none shut up, or left.
 
 
-**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[41:17](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2477s)]*
+**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[41:23](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2483s)]*
 
 > <sup>[16](/bible/2-esdras/15#v16)</sup> For there shall be sedition among men, and invading one another; they shall not regard their kings nor princes, and the course of their actions shall stand in their power.
 
@@ -152,14 +152,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Like as they do yet this day unto my chosen, so will I do also, and recompense in their bosom. Thus saith the Lord God;
 
 
-**[Genesis 1:26](/bible/genesis/1#v26)**  *[[43:22](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2602s)]*
+**[Genesis 1:26](/bible/genesis/1#v26)**  *[[44:16](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2656s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
 - The image of the gods: let us make man in our image. It's plural: God the Father, God the Son, and the angels, and they all look alike.
 
 
-**[Colossians 1:13](/bible/colossians/1#v13)**  *[[44:16](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2656s)]*
+**[Colossians 1:13](/bible/colossians/1#v13)**  *[[45:04](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2704s)]*
 
 > <sup>[13](/bible/colossians/1#v13)</sup> Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son:
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And he is before all things, and by him all things consist.
 
 
-**[Hebrews 1:4](/bible/hebrews/1#v4)**  *[[45:46](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2746s)]*
+**[Hebrews 1:4](/bible/hebrews/1#v4)**  *[[46:28](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2788s)]*
 
 > <sup>[4](/bible/hebrews/1#v4)</sup> Being made so much better than the angels, as he hath by inheritance obtained a more excellent name than they.
 
@@ -201,14 +201,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     But unto the Son he saith, Thy throne, O God, is for ever and ever: a sceptre of righteousness is the sceptre of thy kingdom.
 
 
-**[Revelation 3:14](/bible/revelation/3#v14)**  *[[48:33](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2913s)]*
+**[Revelation 3:14](/bible/revelation/3#v14)**  *[[49:16](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2956s)]*
 
 > <sup>[14](/bible/revelation/3#v14)</sup> And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;
 
 - The beginning of the creation of God: God's first creation was his Son, and the wisdom he imparted to his Son was used to create everything else.
 
 
-**[John 14:8](/bible/john/14#v8)**  *[[49:14](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=2954s)]*
+**[John 14:8](/bible/john/14#v8)**  *[[50:08](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3008s)]*
 
 > <sup>[8](/bible/john/14#v8)</sup> Philip saith unto him, Lord, shew us the Father, and it sufficeth us.
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     But that the world may know that I love the Father; and as the Father gave me commandment, even so I do. Arise, let us go hence.
 
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[54:54](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3294s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[55:23](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3323s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
 - A commentary on Revelation 1:14 calls the white hair the hoary head of old men, the almond tree in Ecclesiastes 12:5, and calls the description metaphors of his antiquity, wisdom and deity. It's not a metaphor; it's the revelation of Jesus Christ. They say a whole bunch to manipulate the masses.
 
 
-**[Matthew 24:4](/bible/matthew/24#v4)**  *[[59:32](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3572s)]*
+**[Matthew 24:4](/bible/matthew/24#v4)**  *[[1:00:07](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3607s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water.
 
 
-**[Matthew 5:36](/bible/matthew/5#v36)**  *[[1:04:39](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3879s)]*
+**[Matthew 5:36](/bible/matthew/5#v36)**  *[[1:05:09](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=3909s)]*
 
 > <sup>[36](/bible/matthew/5#v36)</sup> Neither shalt thou swear by thy head, because thou canst not make one hair white or black.
 
@@ -287,14 +287,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And the soldiers platted a crown of thorns, and put it on his head, and they put on him a purple robe,
 
 
-**[Revelation 1:14](/bible/revelation/1#v14)**  *[[1:09:54](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4194s)]*
+**[Revelation 1:14](/bible/revelation/1#v14)**  *[[1:10:06](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4206s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
 - Go to the versions they love. The NIV: the hair on his head was white like wool. The Berean Standard Bible: the hair of his head. The ESV: the hairs of his head. For verse 15, polished bronze refined in a furnace, as having been refined: past tense, already pulled out and cooled, black unto the ground. Daniel 10:6 is the cross reference.
 
 
-**[Daniel 10:5](/bible/daniel/10#v5)**  *[[1:12:08](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4328s)]*
+**[Daniel 10:5](/bible/daniel/10#v5)**  *[[1:12:28](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4348s)]*
 
 > <sup>[5](/bible/daniel/10#v5)</sup> Then I lifted up mine eyes, and looked, and behold a certain man clothed in linen, whose loins were girded with fine gold of Uphaz:
 
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And was transfigured before them: and his face did shine as the sun, and his raiment was white as the light.
 
 
-**[Isaiah 50:6](/bible/isaiah/50#v6)**  *[[1:17:32](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4652s)]*
+**[Isaiah 50:6](/bible/isaiah/50#v6)**  *[[1:17:55](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4675s)]*
 
 > <sup>[6](/bible/isaiah/50#v6)</sup> I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting.
 
@@ -335,14 +335,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;
 
 
-**[Song of Solomon 5:11](/bible/song-of-solomon/5#v11)**  *[[1:22:55](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4975s)]*
+**[Song of Solomon 5:11](/bible/song-of-solomon/5#v11)**  *[[1:22:50](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=4970s)]*
 
 > <sup>[11](/bible/song-of-solomon/5#v11)</sup> His head is as the most fine gold, his locks are bushy, and black as a raven.
 
 - His locks are bushy, and black as a raven: locks grow out of a negro's head. A definition gives bushy as curled. The monasteries of Bulgaria in Europe have images of a black Christ, his mother, the apostles, even the Roman guards.
 
 
-**[Psalms 82:6](/bible/psalms/82#v6)**  *[[1:25:05](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5105s)]*
+**[Psalms 82:6](/bible/psalms/82#v6)**  *[[1:25:24](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5124s)]*
 
 > <sup>[6](/bible/psalms/82#v6)</sup> I have said, Ye are gods; and all of you are children of the most High.
 
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     For he established a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, that they should make them known to their children:
 
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[1:33:01](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5581s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[1:33:17](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5597s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -396,14 +396,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Look not upon me, because I am black, because the sun hath looked upon me: my mother’s children were angry with me; they made me the keeper of the vineyards; but mine own vineyard have I not kept.
 
 
-**[Ezekiel 1:13](/bible/ezekiel/1#v13)**  *[[1:35:28](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5728s)]*
+**[Ezekiel 1:13](/bible/ezekiel/1#v13)**  *[[1:35:51](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5751s)]*
 
 > <sup>[13](/bible/ezekiel/1#v13)</sup> As for the likeness of the living creatures, their appearance was like burning coals of fire, and like the appearance of lamps: it went up and down among the living creatures; and the fire was bright, and out of the fire went forth lightning.
 
 - Antiquity art of the black hand of God holding the saints, with black angels behind. The living creatures were like burning coals of fire: a coal that's black and illuminated with fire, the skin not consumed. Early Spanish Manuscript Illumination reads: "Christ whose darkening flesh tones now give him an almost negro cast."
 
 
-**[1 Samuel 16:12](/bible/1-samuel/16#v12)**  *[[1:39:22](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=5962s)]*
+**[1 Samuel 16:12](/bible/1-samuel/16#v12)**  *[[1:40:17](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6017s)]*
 
 > <sup>[12](/bible/1-samuel/16#v12)</sup> And he sent, and brought him in. Now he was ruddy, and withal of a beautiful countenance, and goodly to look to. And the Lord said, Arise, anoint him: for this is he.
 
@@ -416,7 +416,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
 
-**[Song of Solomon 5:10](/bible/song-of-solomon/5#v10)**  *[[1:45:29](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6329s)]*
+**[Song of Solomon 5:10](/bible/song-of-solomon/5#v10)**  *[[1:46:19](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6379s)]*
 
 > <sup>[10](/bible/song-of-solomon/5#v10)</sup> My beloved is white and ruddy, the chiefest among ten thousand.
 
@@ -429,14 +429,14 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow.
 
 
-**[Colossians 3:10](/bible/colossians/3#v10)**  *[[1:50:59](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6659s)]*
+**[Colossians 3:10](/bible/colossians/3#v10)**  *[[1:51:30](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6690s)]*
 
 > <sup>[10](/bible/colossians/3#v10)</sup> And have put on the new man, which is renewed in knowledge after the image of him that created him:
 
 - An officer: they say imagery isn't important, but if he died on the cross he has a skin colour. Put on the new man, renewed in knowledge after the image of him that created him.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[1:53:24](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6804s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[1:53:49](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6829s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -457,28 +457,28 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time.
 
 
-**[Psalms 64:8](/bible/psalms/64#v8)**  *[[1:56:27](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=6987s)]*
+**[Psalms 64:8](/bible/psalms/64#v8)**  *[[1:57:09](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7029s)]*
 
 > <sup>[8](/bible/psalms/64#v8)</sup> So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
 
 - A scholar says by 1850 racial theorists were saying Jews are negroes, and European prayer books of the 13th and 14th centuries show Jews with black faces. He's a disservice to his people and an asset to us. They make their own tongue to fall upon themselves.
 
 
-**[Exodus 3:9](/bible/exodus/3#v9)**  *[[2:02:14](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7334s)]*
+**[Exodus 3:9](/bible/exodus/3#v9)**  *[[2:02:40](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7360s)]*
 
 > <sup>[9](/bible/exodus/3#v9)</sup> Now therefore, behold, the cry of the children of Israel is come unto me: and I have also seen the oppression wherewith the Egyptians oppress them.
 
 - An AI video posted by Bishop Nathanyel, made by one of the brothers, shows slave masters planning: never teach them they are the Jews; hijack their hip-hop, promote a drug culture, over-police their neighborhoods, set the woman above the man, overpay their athletes, never let them choose their own leaders. All of it is summed up in one word, oppression, and for that God brings judgment. I have seen the oppression wherewith the Egyptians oppress them.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:02:59](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7379s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[2:03:12](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7392s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
 - The great city which spiritually is called Sodom and Egypt, where also our Lord was crucified: here in America is where we learned the white Jesus. Sodom for homosexuality, Egypt for the tactics they use against us.
 
 
-**[Exodus 1:8](/bible/exodus/1#v8)**  *[[2:03:36](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7416s)]*
+**[Exodus 1:8](/bible/exodus/1#v8)**  *[[2:03:57](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7437s)]*
 
 > <sup>[8](/bible/exodus/1#v8)</sup> Now there arose up a new king over Egypt, which knew not Joseph.
 
@@ -507,7 +507,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And they made their lives bitter with hard bondage, in morter, and in brick, and in all manner of service in the field: all their service, wherein they made them serve, was with rigour.
 
 
-**[Isaiah 19:16](/bible/isaiah/19#v16)**  *[[2:05:22](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7522s)]*
+**[Isaiah 19:16](/bible/isaiah/19#v16)**  *[[2:05:46](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7546s)]*
 
 > <sup>[16](/bible/isaiah/19#v16)</sup> In that day shall Egypt be like unto women: and it shall be afraid and fear because of the shaking of the hand of the Lord of hosts, which he shaketh over it.
 
@@ -532,7 +532,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And it shall be for a sign and for a witness unto the Lord of hosts in the land of Egypt: for they shall cry unto the Lord because of the oppressors, and he shall send them a saviour, and a great one, and he shall deliver them.
 
 
-**[Revelation 17:5](/bible/revelation/17#v5)**  *[[2:07:53](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7673s)]*
+**[Revelation 17:5](/bible/revelation/17#v5)**  *[[2:07:57](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7677s)]*
 
 > <sup>[5](/bible/revelation/17#v5)</sup> And upon her forehead was a name written, MYSTERY, BABYLON THE GREAT, THE MOTHER OF HARLOTS AND ABOMINATIONS OF THE EARTH.
 
@@ -553,7 +553,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 
 
-**[Luke 4:5](/bible/luke/4#v5)**  *[[2:09:54](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7794s)]*
+**[Luke 4:5](/bible/luke/4#v5)**  *[[2:10:22](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7822s)]*
 
 > <sup>[5](/bible/luke/4#v5)</sup> And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time.
 
@@ -586,7 +586,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Therefore, as I live, saith the Lord God, I will prepare thee unto blood, and blood shall pursue thee: sith thou hast not hated blood, even blood shall pursue thee.
 
 
-**[John 8:44](/bible/john/8#v44)**  *[[2:12:40](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7960s)]*
+**[John 8:44](/bible/john/8#v44)**  *[[2:13:19](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=7999s)]*
 
 > <sup>[44](/bible/john/8#v44)</sup> Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.
 
@@ -615,7 +615,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And Esau hated Jacob because of the blessing wherewith his father blessed him: and Esau said in his heart, The days of mourning for my father are at hand; then will I slay my brother Jacob.
 
 
-**[1 John 3:10](/bible/1-john/3#v10)**  *[[2:16:35](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8195s)]*
+**[1 John 3:10](/bible/1-john/3#v10)**  *[[2:16:40](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8200s)]*
 
 > <sup>[10](/bible/1-john/3#v10)</sup> In this the children of God are manifest, and the children of the devil: whosoever doeth not righteousness is not of God, neither he that loveth not his brother.
 
@@ -644,7 +644,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And cast him into the bottomless pit, and shut him up, and set a seal upon him, that he should deceive the nations no more, till the thousand years should be fulfilled: and after that he must be loosed a little season.
 
 
-**[Psalms 59:2](/bible/psalms/59#v2)**  *[[2:18:41](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8321s)]*
+**[Psalms 59:2](/bible/psalms/59#v2)**  *[[2:19:13](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8353s)]*
 
 > <sup>[2](/bible/psalms/59#v2)</sup> Deliver me from the workers of iniquity, and save me from bloody men.
 
@@ -665,7 +665,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Thou shalt destroy them that speak leasing: the Lord will abhor the bloody and deceitful man.
 
 
-**[Exodus 23:7](/bible/exodus/23#v7)**  *[[2:20:53](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8453s)]*
+**[Exodus 23:7](/bible/exodus/23#v7)**  *[[2:21:10](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8470s)]*
 
 > <sup>[7](/bible/exodus/23#v7)</sup> Keep thee far from a false matter; and the innocent and righteous slay thou not: for I will not justify the wicked.
 
@@ -690,7 +690,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     He that taketh away his neighbour’s living slayeth him; and he that defraudeth the labourer of his hire is a bloodshedder.
 
 
-**[Isaiah 51:21](/bible/isaiah/51#v21)**  *[[2:22:58](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8578s)]*
+**[Isaiah 51:21](/bible/isaiah/51#v21)**  *[[2:23:20](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8600s)]*
 
 > <sup>[21](/bible/isaiah/51#v21)</sup> Therefore hear now this, thou afflicted, and drunken, but not with wine:
 
@@ -711,7 +711,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double.
 
 
-**[Psalms 58:10](/bible/psalms/58#v10)**  *[[2:25:03](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8703s)]*
+**[Psalms 58:10](/bible/psalms/58#v10)**  *[[2:25:44](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8744s)]*
 
 > <sup>[10](/bible/psalms/58#v10)</sup> The righteous shall rejoice when he seeth the vengeance: he shall wash his feet in the blood of the wicked.
 
@@ -732,7 +732,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     Deliver me from the oppression of man: so will I keep thy precepts.
 
 
-**[Psalms 55:3](/bible/psalms/55#v3)**  *[[2:27:10](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8830s)]*
+**[Psalms 55:3](/bible/psalms/55#v3)**  *[[2:27:27](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=8847s)]*
 
 > <sup>[3](/bible/psalms/55#v3)</sup> Because of the voice of the enemy, because of the oppression of the wicked: for they cast iniquity upon me, and in wrath they hate me.
 
@@ -757,7 +757,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
     And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them.
 
 
-**[Wisdom of Solomon 5:1](/bible/wisdom-of-solomon/5#v1)**  *[[2:30:16](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=9016s)]*
+**[Wisdom of Solomon 5:1](/bible/wisdom-of-solomon/5#v1)**  *[[2:30:42](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=9042s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -772,7 +772,7 @@ tags: ["IUIC in the ClassRoom", "angels", "satan"]
 
 ## In Closing
 
-*[[2:31:32](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=9092s)]* We over time. Follow our backup page, IUIC Raleigh 2, because after this one they may shut us down, and donate to the booster club to help the prophets into the four corners of the earth.
+*[[2:31:41](https://www.youtube.com/watch?v=4rqlf4LI8P8&t=9101s)]* We over time. Follow our backup page, IUIC Raleigh 2, because after this one they may shut us down, and donate to the booster club to help the prophets into the four corners of the earth.
 
 ---
 

@@ -22,14 +22,14 @@ tags: ["IUIC in the ClassRoom", "satan"]
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[4:13](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=253s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[4:14](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=254s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - The truth is you so-called blacks, Hispanics and Native Americans make up the 12 tribes of Israel, and you're called to repentance. Truth Be Told is here to shake up Washington, DC, Esau's headquarters, and Baltimore, the DMV and Virginia.
 
 
-**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[4:58](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=298s)]*
+**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[5:12](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=312s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 
@@ -53,9 +53,9 @@ tags: ["IUIC in the ClassRoom", "satan"]
 - Baltimore, New York, DC: Democrats run them. When Joe Biden was made president you were crying in the street singing songs to Jim Crow Joe, and he ain't done a damn thing for you but give you a party in June.
 
 
-*[[10:16](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=616s)]* **In The News: An article: Asian-American history to be taught in Illinois public schools, the first state in the US to ensure students learn about Asian-American contributions** — It will make your children empathize with Moab, while they take your money in the corner stores, the nail shops and the beauty supply. They won't have the 1619 Project, but they'll put this in. Next they'll say they made the stoplight.
+*[[10:27](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=627s)]* **In The News: An article: Asian-American history to be taught in Illinois public schools, the first state in the US to ensure students learn about Asian-American contributions** — It will make your children empathize with Moab, while they take your money in the corner stores, the nail shops and the beauty supply. They won't have the 1619 Project, but they'll put this in. Next they'll say they made the stoplight.
 
-**[1 Maccabees 1:9](/bible/1-maccabees/1#v9)**  *[[14:23](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=863s)]*
+**[1 Maccabees 1:9](/bible/1-maccabees/1#v9)**  *[[14:55](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=895s)]*
 
 > <sup>[9](/bible/1-maccabees/1#v9)</sup> And after his death they all put crowns upon themselves; so did their sons after them many years: and evils were multiplied in the earth.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "satan"]
 
 *[[15:03](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=903s)]* **In The News: A video of a choir singing to parents for Pride, that they will convert your children** — If you did this foolishness 30 years ago, you'd have got a just deserved beat down. A teacher told us on Clubhouse that the principal and most of the staff at her school push this thing subtly to our children.
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[18:05](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1085s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[18:39](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1119s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
@@ -73,9 +73,9 @@ tags: ["IUIC in the ClassRoom", "satan"]
 - When we were growing up the teachers didn't tell boys to go be with boys. Now they promote that flag all over the elementary schools to children who aren't even thinking about that. A masculine man has a target on his back.
 
 
-*[[22:22](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1342s)]* **In The News: An article: a London borough apologizes for a library event to encourage kids to read over the summer, where a performer wore an indecent monkey costume** — What has that got to do with reading? They're desensitizing the children. Esau's agenda is to turn this right back to Sodom and Gomorrah.
+*[[22:30](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1350s)]* **In The News: An article: a London borough apologizes for a library event to encourage kids to read over the summer, where a performer wore an indecent monkey costume** — What has that got to do with reading? They're desensitizing the children. Esau's agenda is to turn this right back to Sodom and Gomorrah.
 
-**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[26:48](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1608s)]*
+**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[26:51](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1611s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -92,14 +92,14 @@ tags: ["IUIC in the ClassRoom", "satan"]
     Yea, many also of the Israelites consented to his religion, and sacrificed unto idols, and profaned the sabbath.
 
 
-**[Romans 1:32](/bible/romans/1#v32)**  *[[31:20](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1880s)]*
+**[Romans 1:32](/bible/romans/1#v32)**  *[[32:04](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=1924s)]*
 
 > <sup>[32](/bible/romans/1#v32)</sup> Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them.
 
 - They which commit such things are worthy of death, and not only those that do the same, but they that have pleasure in them that do them. You fist pumping for that get the same judgment. The churches bring in the politicians that support abortion and homosexuality to get the black vote out.
 
 
-**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[35:02](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2102s)]*
+**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[35:37](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2137s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -122,14 +122,14 @@ tags: ["IUIC in the ClassRoom", "satan"]
 
 *[[41:20](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2480s)]* **In The News: Juvenile's video remaking his old song to push the vaccine** — When you go back and look at some of the 90s, a lot of these brothers was cooning back then, and we didn't realize because we were younger. The white folks interviewing him could barely get their broadcast out for laughing.
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[43:45](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2625s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[44:12](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2652s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
 - Who will rise up for me against the evildoers? Our people are going with every agenda Esau pushes: LGBT, the medicines, all of it. They come at us crazy because we stand up for the Most High against the workers of iniquity, while our people in Christianity sleep, the walking dead.
 
 
-**[Isaiah 1:9](/bible/isaiah/1#v9)**  *[[45:15](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2715s)]*
+**[Isaiah 1:9](/bible/isaiah/1#v9)**  *[[45:52](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2752s)]*
 
 > <sup>[9](/bible/isaiah/1#v9)</sup> Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom, and we should have been like unto Gomorrah.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "satan"]
 - If everybody's thinking like you, something's wrong. Think after the mind of the Bible, or you're in the crosshairs of God, and he don't miss. Even grandma who grew up in the pro-black 60s is walking around Baltimore in tight pants with a pink blonde bang.
 
 
-**[Matthew 7:13](/bible/matthew/7#v13)**  *[[49:22](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2962s)]*
+**[Matthew 7:13](/bible/matthew/7#v13)**  *[[49:27](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=2967s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "satan"]
     Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it.
 
 
-**[1 Maccabees 1:47](/bible/1-maccabees/1#v47)**  *[[52:30](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3150s)]*
+**[1 Maccabees 1:47](/bible/1-maccabees/1#v47)**  *[[52:34](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3154s)]*
 
 > <sup>[47](/bible/1-maccabees/1#v47)</sup> Set up altars, and groves, and chapels of idols, and sacrifice swine’s flesh, and unclean beasts:
 
@@ -168,30 +168,30 @@ tags: ["IUIC in the ClassRoom", "satan"]
     That they should also leave their children uncircumcised, and make their souls abominable with all manner of uncleanness and profanation.
 
 
-*[[54:02](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3242s)]* **In The News: A Florida mother tells the state board of education that critical race theory, teaching a child he is permanently oppressed because he is black, is racist** — She's coming from the Republican point of view, going the Jesse Lee Peterson route. She has a point: the Democrats want you to think you can't do for yourself, so you rely on them and never turn to your own people. But that's not for us either.
+*[[54:05](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3245s)]* **In The News: A Florida mother tells the state board of education that critical race theory, teaching a child he is permanently oppressed because he is black, is racist** — She's coming from the Republican point of view, going the Jesse Lee Peterson route. She has a point: the Democrats want you to think you can't do for yourself, so you rely on them and never turn to your own people. But that's not for us either.
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[57:52](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3472s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[58:25](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3505s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Whenever we stood up to do for ourselves, the Black Panthers or Black Wall Street, they came in and destroyed it. Gather yourselves together, O nation not desired: in Jamaica, Haiti, the Bahamas and Trinidad our people are in the ghettos while the Chinese, the East Indians and the whites live in the hills.
 
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[59:20](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3560s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[59:34](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3574s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
 - Envy thou not the oppressor: the sister said we're not oppressed, but aren't we still marching and protesting for equal rights? And choose none of his ways: the conservative, Republican route is not for us either. The key is to keep God's commandments and gather ourselves together.
 
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:00:16](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3616s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:00:18](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3618s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
 - The righteous is more excellent than his neighbour: we're bringing the truth every week across the world, but the way of the wicked seduceth them, and our people still hold on to politics and the ways of Babylon instead of repenting.
 
 
-**[Isaiah 3:9](/bible/isaiah/3#v9)**  *[[1:00:59](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3659s)]*
+**[Isaiah 3:9](/bible/isaiah/3#v9)**  *[[1:01:25](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3685s)]*
 
 > <sup>[9](/bible/isaiah/3#v9)</sup> The shew of their countenance doth witness against them; and they declare their sin as Sodom, they hide it not. Woe unto their soul! for they have rewarded evil unto themselves.
 
@@ -200,9 +200,9 @@ tags: ["IUIC in the ClassRoom", "satan"]
 
 *[[1:02:42](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=3762s)]* **In The News: The Daily Wire: parents furious after Columbia Grammar and Preparatory School in Manhattan made students take an explicit workshop on pornography without their consent** — They're corrupting the minds of the children. It's called the power of suggestion: Esau covertly gives you these evil choices from childhood, until you say it's not that bad. Twenty years ago this wasn't here.
 
-*[[1:09:17](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=4157s)]* **In The News: A video on ending the war on drugs and fully legalizing and regulating cocaine, ecstasy and heroin** — Brothers are still locked up from the 90s under Joe Biden's crime bill, and now Esau becomes millionaires off of weed. Everybody's going to be high.
+*[[1:09:48](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=4188s)]* **In The News: A video on ending the war on drugs and fully legalizing and regulating cocaine, ecstasy and heroin** — Brothers are still locked up from the 90s under Joe Biden's crime bill, and now Esau becomes millionaires off of weed. Everybody's going to be high.
 
-*[[1:13:54](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=4434s)]* **In The News: AP News, February 1, 2021: Oregon is the first state to decriminalize possession of drugs; and Baltimore will no longer prosecute drug possession, prostitution or low-level crimes** — American Gangster and Kill the Messenger show you they brought the heroin and the crack in. After they destroyed our communities, now they want to make it legal, and you still vote Democrat.
+*[[1:14:05](https://www.youtube.com/watch?v=ZPl97GmWKMU&t=4445s)]* **In The News: AP News, February 1, 2021: Oregon is the first state to decriminalize possession of drugs; and Baltimore will no longer prosecute drug possession, prostitution or low-level crimes** — American Gangster and Kill the Messenger show you they brought the heroin and the crack in. After they destroyed our communities, now they want to make it legal, and you still vote Democrat.
 
 ---
 

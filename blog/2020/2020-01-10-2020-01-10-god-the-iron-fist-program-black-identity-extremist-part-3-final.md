@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "media", "sexual-purity",
 
 <div class="reading">
 
-Reading from the 2018 FBI threat guidance on black identity extremists  *[[1:20](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=80s)]*
+Reading from the 2018 FBI threat guidance on black identity extremists  *[[1:21](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=81s)]*
 
 > It is challenging to get sources into BIE groups due to security measures.
 
@@ -54,9 +54,9 @@ Reading from the 2018 FBI threat guidance on black identity extremists  *[[1:20]
 </div>
 
 
-*[[7:37](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=457s)]* We are not to be caught up in any riots. We're not to be caught up in any protests. We've been called to come to protest, and our response is: only if we can teach the Bible. The second they say no, you can't teach the Bible at them, we're not going. We have nothing to do with it. We are the sons of God. We are the prophets of the law.
+*[[7:34](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=454s)]* We are not to be caught up in any riots. We're not to be caught up in any protests. We've been called to come to protest, and our response is: only if we can teach the Bible. The second they say no, you can't teach the Bible at them, we're not going. We have nothing to do with it. We are the sons of God. We are the prophets of the law.
 
-**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[7:50](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=470s)]*
+**[2 Timothy 2:3-4](/bible/2-timothy/2#v3)**  *[[7:58](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=478s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 >
@@ -65,11 +65,11 @@ Reading from the 2018 FBI threat guidance on black identity extremists  *[[1:20]
 - No man that warreth entangleth himself with the affairs of this life: Don't get caught up in a mob marching in a protest, because in the marching and protest you got your lesbians, you got your homosexuals, you got your drug dealers throwing rocks and all that. We have nothing to do with that.
 
 
-*[[8:19](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=499s)]* Whoever's following these snakes in the grass, these undercover: these are your alphabet boys, the online coverts. Men or women, you're following people that tried covertly to take down an organization. They failed, and you're following them saying they're a man of God. You're an idiot, and you're gonna get the same judgment they get.
+*[[8:43](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=523s)]* Whoever's following these snakes in the grass, these undercover: these are your alphabet boys, the online coverts. Men or women, you're following people that tried covertly to take down an organization. They failed, and you're following them saying they're a man of God. You're an idiot, and you're gonna get the same judgment they get.
 
 <div class="reading">
 
-Reading from the 2018 FBI threat guidance on black identity extremists  *[[9:10](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=550s)]*
+Reading from the 2018 FBI threat guidance on black identity extremists  *[[9:12](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=552s)]*
 
 > Field officers will evaluate their need for an open type 3 assessment file in regards to BIE. An open assessment file allows for greater proactive collection techniques should the BIE threat emerge in the wake of a police-involved incident that sparks potential BIE activity. The bureau appears particularly interested in ascertaining BIE groups' organizational structure as well as their alleged ties to criminal organization.
 
@@ -84,11 +84,11 @@ Reading from the 2018 FBI threat guidance on black identity extremists  *[[9:10]
 </div>
 
 
-*[[11:21](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=681s)]* So these are the things that you don't know: that we came from humble beginnings to where we are now. The hand of God was behind what you see now, and we can prove it.
+*[[11:33](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=693s)]* So these are the things that you don't know: that we came from humble beginnings to where we are now. The hand of God was behind what you see now, and we can prove it.
 
 <div class="reading">
 
-Reading from the 2018 FBI threat guidance on black identity extremists  *[[13:01](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=781s)]*
+Reading from the 2018 FBI threat guidance on black identity extremists  *[[13:05](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=785s)]*
 
 > Although the document says that many recent lethal BIE incidents have been conducted by BIE lone offenders, it does not cite any specific cases.
 
@@ -117,9 +117,9 @@ Reading from the 2018 FBI threat guidance on black identity extremists  *[[13:01
 </div>
 
 
-*[[18:52](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1132s)]* We know you are the mass murderers of the planet. How many did Timothy McVeigh kill? The Christian Timothy McVeigh, how many did he kill? I'm not asking what church he went to. Two major killings just passed, and nobody don't want to know what church they went to. You see the hypocrisy.
+*[[19:19](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1159s)]* We know you are the mass murderers of the planet. How many did Timothy McVeigh kill? The Christian Timothy McVeigh, how many did he kill? I'm not asking what church he went to. Two major killings just passed, and nobody don't want to know what church they went to. You see the hypocrisy.
 
-**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[19:46](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1186s)]*
+**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[20:00](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1200s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 
@@ -132,7 +132,7 @@ Reading from the 2018 FBI threat guidance on black identity extremists  *[[13:01
 
 <div class="reading">
 
-Reading from CBS 12 article  *[[21:36](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1296s)]*
+Reading from CBS 12 article  *[[21:52](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1312s)]*
 
 > Iowa teen accused of raping 1 year old won't do jail time
 
@@ -145,7 +145,7 @@ Reading from CBS 12 article  *[[21:36](https://www.youtube.com/watch?v=34y8sqZg3
 
 *[[22:36](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1356s)]* **In The News: Darthard Perry, an FBI informant, on how he was made to work for them: "The only way they could have known that is from my psychological profile when I went into military intelligence."** — This is Darthard Perry. He was a informant, he working on the COINTELPRO for the FBI. That's how they got him to flip on a lot of the black groups, black organizations. That's how they get you.
 
-**[Wisdom of Solomon 2:11-22](/bible/wisdom-of-solomon/2#v11)**  *[[25:38](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1538s)]*
+**[Wisdom of Solomon 2:11-22](/bible/wisdom-of-solomon/2#v11)**  *[[25:48](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1548s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/2#v11)</sup> Let our strength be the law of justice: for that which is feeble is found to be nothing worth.
 
@@ -192,7 +192,7 @@ Reading from CBS 12 article  *[[21:36](https://www.youtube.com/watch?v=34y8sqZg3
 - they knew them not: Remember in the New Testament, why did they send the men to find out where Christ was when he was an infant? Because they believed what the scriptures say concerning him. So they sent people. They said, find him, I want to know where he is. And remember, the men found him, they worship him, and they didn't go back. So you don't understand, as I said before, how spiritual this is. They got the devils and their minions out there; the Most High God, his angels out there restructuring the whole program so that his program works.
 
 
-**[Wisdom of Solomon 5:1-7](/bible/wisdom-of-solomon/5#v1)**  *[[28:44](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1724s)]*
+**[Wisdom of Solomon 5:1-7](/bible/wisdom-of-solomon/5#v1)**  *[[29:01](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1741s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -231,13 +231,13 @@ Reading from CBS 12 article  *[[21:36](https://www.youtube.com/watch?v=34y8sqZg3
 - We wearied ourselves in the way of wickedness: So you have to ask yourself who is wearying themselves now. Not a week go by without a post. You wear yourself in the way of wickedness. And that goes for you other camps also. Anytime you open your mouth, it's supposed to bring repentance to Israel, to bring our people to repent. You're being used by the devil, and you're gonna be dismissed later on, and it's gonna be revealed what type of person you really are.
 
 
-*[[33:14](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=1994s)]* Give me the next video, about the next informant, that set up Fred Hampton to be murdered. And this was Fred Hampton's friend, William O'Neal. He's the one that gave the FBI the layout and the time that Fred Hampton would be home, to murder him. And Fred Hampton was early 20s, a young man.
+*[[33:31](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2011s)]* Give me the next video, about the next informant, that set up Fred Hampton to be murdered. And this was Fred Hampton's friend, William O'Neal. He's the one that gave the FBI the layout and the time that Fred Hampton would be home, to murder him. And Fred Hampton was early 20s, a young man.
 
 *[[33:59](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2039s)]* **In The News: William O'Neal, Fred Hampton's friend, in the clip: "I just began to realize that the information that I supplied leading up to that moment, I had facilitated that raid." The narrator: "FBI headquarters authorized payment of a $300 bonus to informant William O'Neal for quote uniquely valuable services which he rendered over the past several months."** — Thirty pieces of silver. He got thirty pieces of silver for betraying his friend. He felt bad. See, these, they're gonna get a terrible judgment from the Lord, and all you men in here, you women, has got that spirit.
 
-*[[35:54](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2154s)]* Give me what Christ says. So you know that this ain't our words, it's what the Son of God said. So before you think about betraying people, like some of y'all did, this is what you need to do.
+*[[36:13](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2173s)]* Give me what Christ says. So you know that this ain't our words, it's what the Son of God said. So before you think about betraying people, like some of y'all did, this is what you need to do.
 
-**[Matthew 18:6](/bible/matthew/18#v6)**  *[[36:40](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2200s)]*
+**[Matthew 18:6](/bible/matthew/18#v6)**  *[[36:48](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2208s)]*
 
 > <sup>[6](/bible/matthew/18#v6)</sup> But whoso shall offend one of these little ones which believe in me, it were better for him that a millstone were hanged about his neck, and that he were drowned in the depth of the sea.
 
@@ -246,7 +246,7 @@ Reading from CBS 12 article  *[[21:36](https://www.youtube.com/watch?v=34y8sqZg3
 - it were better for him that a millstone were hanged about his neck: You got to clear it up. That's the newest thing: watch our whole class and edit 14 seconds, and see if it can spread like wildfire on Facebook and YouTube. You people, you are the most evil people I ever saw on this earth, and they're not Israelites. We are not all Israel. A lot of you are tares. That's why the scriptures give you the parable of the wheat and the tares. Satan just let you sit back a while. He stepped into Judas and made him betray Christ.
 
 
-**[Galatians 5:12-26](/bible/galatians/5#v12)**  *[[40:49](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2449s)]*
+**[Galatians 5:12-26](/bible/galatians/5#v12)**  *[[41:02](https://www.youtube.com/watch?v=34y8sqZg3MQ&t=2462s)]*
 
 > <sup>[12](/bible/galatians/5#v12)</sup> I would they were even cut off which trouble you.
 

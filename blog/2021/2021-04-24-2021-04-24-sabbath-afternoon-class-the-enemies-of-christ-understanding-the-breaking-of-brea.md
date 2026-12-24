@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sabbath", "wisdom", "women"
 
 ## Scriptures Opened
 
-**[1 Corinthians 11:30](/bible/1-corinthians/11#v30)**  *[[11:18](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=678s)]*
+**[1 Corinthians 11:30](/bible/1-corinthians/11#v30)**  *[[12:21](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=741s)]*
 
 > <sup>[30](/bible/1-corinthians/11#v30)</sup> For this cause many are weak and sickly among you, and many sleep.
 
@@ -45,14 +45,14 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sabbath", "wisdom", "women"
 - Neither be ye idolaters, as were some of them: So, you had some who God was not pleased with because they lusted after evil things. You had others that were idolaters and they rose up to play. Remember with Aaron when he took the golden earrings and made the calf, they went into sexual immorality. That's what it's talking about and idol worship.
 
 
-**[1 Corinthians 10:11](/bible/1-corinthians/10#v11)**  *[[15:33](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=933s)]*
+**[1 Corinthians 10:11](/bible/1-corinthians/10#v11)**  *[[15:23](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=923s)]*
 
 > <sup>[11](/bible/1-corinthians/10#v11)</sup> Now all these things happened unto them for ensamples: and they are written for our admonition, upon whom the ends of the world are come.
 
 - they are written for our admonition: So it told us neither be fornicators, neither be murderers. All these things were examples for us to learn from. And the base behind this he says was talking about idolatry.
 
 
-**[Wisdom of Solomon 14:16](/bible/wisdom-of-solomon/14#v16)**  *[[15:52](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=952s)]*
+**[Wisdom of Solomon 14:16](/bible/wisdom-of-solomon/14#v16)**  *[[16:07](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=967s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/14#v16)</sup> Thus in process of time an ungodly custom grown strong was kept as a law, and graven images were worshipped by the commandments of kings.
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sabbath", "wisdom", "women"
 - Disquieting of good men, forgetfulness of good turns: Out of all this there's one that I'm going to touch upon. Just remember what we just read in Wisdom of Solomon 14:26.
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[17:36](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1056s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[17:53](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1073s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sabbath", "wisdom", "women"
     Part of it was forgetfulness of good turns. We forgot that we came out of Egypt. The Most High showed us mercy. We was fed that spiritual meat. We had that spiritual water which was Christ. And we forgot that. What did we do? We set up idols.
 
 
-**[1 Corinthians 11:4-6](/bible/1-corinthians/11#v4)**  *[[20:10](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1210s)]*
+**[1 Corinthians 11:4-6](/bible/1-corinthians/11#v4)**  *[[20:19](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1219s)]*
 
 > <sup>[4](/bible/1-corinthians/11#v4)</sup> Every man praying or prophesying, having his head covered, dishonoureth his head.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sabbath", "wisdom", "women"
 - It doesn't really speak on if a man refuse to uncover his head. It's stressing about the woman refusing to cover her head. Why? Because of that rebellious spirit. It said, "Let it be as she was bald."
 
 
-**[Isaiah 3:16](/bible/isaiah/3#v16)**  *[[23:08](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1388s)]*
+**[Isaiah 3:16](/bible/isaiah/3#v16)**  *[[23:23](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1403s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "christ", "gossip", "sabbath", "wisdom", "women"
 
 <div class="reading">
 
-Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1435s)]*
+Reading from Definition of “haughty”, shown on screen  *[[24:15](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1455s)]*
 
 > Arrogantly superior, disdainful. Proud, arrogant, stuck-up, pompous.
 
@@ -133,14 +133,14 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - instead of well set hair baldness: God was going to plague them with baldness. Why? Because it was a shame to be bald.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[24:54](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1494s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[24:59](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1499s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
 - And in that day seven women shall take hold of one man: In what day? The day when God begins to punish this woman. So, when God begins to punish them, they're going to look to the man as their head.
 
 
-**[1 Corinthians 11:7-11](/bible/1-corinthians/11#v7)**  *[[25:20](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1520s)]*
+**[1 Corinthians 11:7-11](/bible/1-corinthians/11#v7)**  *[[25:41](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1541s)]*
 
 > <sup>[7](/bible/1-corinthians/11#v7)</sup> For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.
 
@@ -167,14 +167,14 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - Nevertheless neither is the man without the woman: So, the Lord is not unbalanced. He said, "Even though I made the man to be over the woman, nevertheless, the man is not without the woman. Neither is the woman without the man. You both need each other. Both of you play a part." What is the part we play?
 
 
-**[Malachi 2:15](/bible/malachi/2#v15)**  *[[29:07](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1747s)]*
+**[Malachi 2:15](/bible/malachi/2#v15)**  *[[29:28](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1768s)]*
 
 > <sup>[15](/bible/malachi/2#v15)</sup> And did not he make one? Yet had he the residue of the spirit. And wherefore one? That he might seek a godly seed. Therefore take heed to your spirit, and let none deal treacherously against the wife of his youth.
 
 - That he might seek a godly seed: God gave man a woman that he might seek a godly seed. He wants a husband and wife to come together to procreate, if it be his will, and bring forth a godly seed. This is the beginning of what? Us building back up a nation. Husband and wife together.
 
 
-**[Ephesians 5:32-33](/bible/ephesians/5#v32)**  *[[30:23](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1823s)]*
+**[Ephesians 5:32-33](/bible/ephesians/5#v32)**  *[[30:41](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1841s)]*
 
 > <sup>[32](/bible/ephesians/5#v32)</sup> This is a great mystery: but I speak concerning Christ and the church.
 
@@ -185,7 +185,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - the wife see that she reverence her husband: The balance. Husband, love your wife, even as you love himself. And wife, see that she reverence or respects or honor her lord, that angel, that God that's over her.
 
 
-**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[32:13](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1933s)]*
+**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[32:19](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=1939s)]*
 
 > <sup>[1](/bible/ephesians/6#v1)</sup> Children, obey your parents in the Lord: for this is right.
 
@@ -209,7 +209,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - and they two shall be one flesh: This is nation building. Now, what does this have to do with enemies of Christ? Those that are working against it. Those that trouble their own household. Those that bring forth a bad example in their household, you are working against what God is trying to set back in order. Disorders in marriages, he's trying to correct that. So, if you sit and you break bread and you are working against what God is building, meaning you are troubling your own household, be careful when you break that bread. If a wife, if she's breaking bread and she does not want to be in subjection to her husband, she better be careful. This talking about people in the body. God said, "For this cause many are weak and sickly among you and many of them died behind it. They sleep."
 
 
-**[1 Corinthians 11:11-12](/bible/1-corinthians/11#v11)**  *[[36:25](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2185s)]*
+**[1 Corinthians 11:11-12](/bible/1-corinthians/11#v11)**  *[[36:28](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2188s)]*
 
 > <sup>[11](/bible/1-corinthians/11#v11)</sup> Nevertheless neither is the man without the woman, neither the woman without the man, in the Lord.
 >
@@ -218,7 +218,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - but all things of God: But all things of God mean they're working together.
 
 
-**[1 Corinthians 10:16-17](/bible/1-corinthians/10#v16)**  *[[36:48](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2208s)]*
+**[1 Corinthians 10:16-17](/bible/1-corinthians/10#v16)**  *[[36:53](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2213s)]*
 
 > <sup>[16](/bible/1-corinthians/10#v16)</sup> The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?
 >
@@ -229,7 +229,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - for we are all partakers of that one bread: And we're all partakers. So when we take that communion, we're all subscribing or saying that we understand why Christ died. Christ dying was to gather together the 12 tribes of Israel. It begins with what? Setting their household in order. That's the first step of doing it.
 
 
-**[1 Corinthians 11:13-16](/bible/1-corinthians/11#v13)**  *[[37:45](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2265s)]*
+**[1 Corinthians 11:13-16](/bible/1-corinthians/11#v13)**  *[[37:58](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2278s)]*
 
 > <sup>[13](/bible/1-corinthians/11#v13)</sup> Judge in yourselves: is it comely that a woman pray unto God uncovered?
 
@@ -250,7 +250,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - But if any man seem to be contentious: Now comes back to the man, if any man seem to be contentious about his long hair, what is he saying? We have no such custom, neither in the churches of God. He said, "It's odd, it's a shame to see a man with long hair." But to avoid argument, what are we supposed to do?
 
 
-**[Ephesians 4:3-4](/bible/ephesians/4#v3)**  *[[39:50](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2390s)]*
+**[Ephesians 4:3-4](/bible/ephesians/4#v3)**  *[[39:52](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2392s)]*
 
 > <sup>[3](/bible/ephesians/4#v3)</sup> Endeavouring to keep the unity of the Spirit in the bond of peace.
 
@@ -261,7 +261,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 - There is one body, and one Spirit: There's one body cuz the purpose is what? Bringing people into the body. Our job, we're called to be wise master builders. So, we have to first what? Build our possession with our wife, our family. Then we have to build up brothers. The purpose is to bring the people in, get their minds right, and the ones that's not right, God is going to sift out. But you will have some that will sit amongst us that ain't right. Their minds are not right. They don't want to change. And they're going to break bread.
 
 
-**[1 Corinthians 11:16-19](/bible/1-corinthians/11#v16)**  *[[41:55](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2515s)]*
+**[1 Corinthians 11:16-19](/bible/1-corinthians/11#v16)**  *[[42:00](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2520s)]*
 
 > <sup>[16](/bible/1-corinthians/11#v16)</sup> But if any man seem to be contentious, we have no such custom, neither the churches of God.
 >
@@ -280,7 +280,7 @@ Reading from Definition of “haughty”, shown on screen  *[[23:55](https://www
 
 <div class="reading">
 
-Reading from Definition of “heresy”, shown on screen  *[[43:16](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2596s)]*
+Reading from Definition of “heresy”, shown on screen  *[[43:28](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2608s)]*
 
 > Heresy: belief or opinion contrary to orthodox religions.
 >
@@ -291,14 +291,14 @@ Reading from Definition of “heresy”, shown on screen  *[[43:16](https://www.
 </div>
 
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[44:08](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2648s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[44:11](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2651s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
 - For there must be also heresies among you: He says there's going to be people that have opinions profoundly at odds with what is generally accepted. Here's an example with us in this body. IUIC. The order is we wear purple. Sisters in purple dresses on the Sabbath, men in purple garments or black shirts. Here comes somebody who's at odds with that. Why I got to wear that? Why I got to wear that purple for? You know you're heretic, right? That's a heresy. Why? It's opinion that is profoundly at odds, you're causing a schism in the body. Going back to disorders of marriages, it's upside down. You came and found this machine moving. And now you're coming in saying why I got to wear that. Well, you don't got to wear it, you just can't be here. But you coming and you complain. So, what is a heretic? Heresy's not always teaching another doctrine. It's you going up against what's generally accepted that's come down from leadership.
 
 
-**[Jude 1:12-13](/bible/jude/1#v12)**  *[[45:44](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2744s)]*
+**[Jude 1:12-13](/bible/jude/1#v12)**  *[[46:19](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=2779s)]*
 
 > <sup>[12](/bible/jude/1#v12)</sup> These are spots in your feasts of charity, when they feast with you, feeding themselves without fear: clouds they are without water, carried about of winds; trees whose fruit withereth, without fruit, twice dead, plucked up by the roots;
 
@@ -317,7 +317,7 @@ Reading from Definition of “heresy”, shown on screen  *[[43:16](https://www.
 - wandering stars: You're wandering stars, wandering all over the place, wandering to different doctrine. You're not rooted down.
 
 
-**[Jude 1:16](/bible/jude/1#v16)**  *[[50:20](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3020s)]*
+**[Jude 1:16](/bible/jude/1#v16)**  *[[50:29](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3029s)]*
 
 > <sup>[16](/bible/jude/1#v16)</sup> These are murmurers, complainers, walking after their own lusts; and their mouth speaketh great swelling words, having men’s persons in admiration because of advantage.
 
@@ -335,14 +335,14 @@ Reading from Definition of “heresy”, shown on screen  *[[43:16](https://www.
 - building up yourselves on your most holy faith: You're building yourself for what purpose? That you can instruct others. Strengthen yourself that you can help build.
 
 
-**[1 Corinthians 3:10](/bible/1-corinthians/3#v10)**  *[[54:12](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3252s)]*
+**[1 Corinthians 3:10](/bible/1-corinthians/3#v10)**  *[[54:15](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3255s)]*
 
 > <sup>[10](/bible/1-corinthians/3#v10)</sup> According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.
 
 - as a wise masterbuilder: A wise master builder is going to know what can I do to add to this? Not what am I going to do to try to destroy this?
 
 
-**[Acts 5:38-39](/bible/acts/5#v38)**  *[[57:39](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3459s)]*
+**[Acts 5:38-39](/bible/acts/5#v38)**  *[[57:34](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3454s)]*
 
 > <sup>[38](/bible/acts/5#v38)</sup> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought:
 
@@ -353,14 +353,14 @@ Reading from Definition of “heresy”, shown on screen  *[[43:16](https://www.
 - lest haply ye be found even to fight against God: So, if you're sitting amongst a body and you are moving in the opposite direction of what God is dealing and you're going out your way to be opposed, to complain, to try to stop, to slow down, to stymie, to smear the name, man, be careful lest you find yourself fighting against God. It's not your job to do that. It's God's job to do that. He calls to be wise master builders to bring in people to the harvest. Who God don't want, God is going to get rid of. Not man. But here's the point. You have men that will sit amongst you that will break bread and be conspiring, be murmuring to destroy. You're enemy of God and you don't understand why you breaking bread or you just don't care.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[59:42](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3582s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[59:44](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3584s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
 - and despise government: They despise governments. They despise the order. Now who are these men? Presumptuous are they. They're self-willed. They are not afraid to speak of dignities or the leaders.
 
 
-**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[1:00:22](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3622s)]*
+**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[1:00:25](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3625s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -373,7 +373,7 @@ Reading from Definition of “heresy”, shown on screen  *[[43:16](https://www.
 
 <div class="reading">
 
-Reading from Definition of “pernicious”, shown on screen  *[[1:01:06](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3666s)]*
+Reading from Definition of “pernicious”, shown on screen  *[[1:01:14](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3674s)]*
 
 > Pernicious: having a harmful effect, especially in a gradual or subtle way.
 
@@ -386,7 +386,7 @@ Reading from Definition of “pernicious”, shown on screen  *[[1:01:06](https:
 </div>
 
 
-**[2 Peter 2:11-12](/bible/2-peter/2#v11)**  *[[1:02:40](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3760s)]*
+**[2 Peter 2:11-12](/bible/2-peter/2#v11)**  *[[1:03:13](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3793s)]*
 
 > <sup>[11](/bible/2-peter/2#v11)</sup> Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord.
 
@@ -399,7 +399,7 @@ Reading from Definition of “pernicious”, shown on screen  *[[1:01:06](https:
 
 <div class="reading">
 
-Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3875s)]*
+Reading from Definition of “riot”, shown on screen  *[[1:04:51](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3891s)]*
 
 > Riot: a violent disturbance of the peace by a crowd. Uproar, rampage, tumult, commotion. Disturbance.
 
@@ -408,7 +408,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 </div>
 
 
-**[2 Peter 2:13](/bible/2-peter/2#v13)**  *[[1:05:08](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3908s)]*
+**[2 Peter 2:13](/bible/2-peter/2#v13)**  *[[1:05:11](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3911s)]*
 
 > <sup>[13](/bible/2-peter/2#v13)</sup> And shall receive the reward of unrighteousness, as they that count it pleasure to riot in the day time. Spots they are and blemishes, sporting themselves with their own deceivings while they feast with you;
 
@@ -417,7 +417,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 - Spots they are and blemishes: While they feast with you. Spots. Same thing we just read earlier. Spots in your feast. They're sitting amongst you. And this class is for y'all to get your minds right. Come out of that spirit. Don't break that bread today if you know that you are working to try to overthrow, that you have a complaining murmuring spirit. You should be afraid to break that bread cuz you're eating damnation to yourself. Not discerning why Christ died.
 
 
-**[1 Corinthians 11:21-22](/bible/1-corinthians/11#v21)**  *[[1:06:13](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3973s)]*
+**[1 Corinthians 11:21-22](/bible/1-corinthians/11#v21)**  *[[1:06:28](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=3988s)]*
 
 > <sup>[21](/bible/1-corinthians/11#v21)</sup> For in eating every one taketh before other his own supper: and one is hungry, and another is drunken.
 
@@ -444,7 +444,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
     That's the same mind. He's not seeking their own profit.
 
 
-**[1 Corinthians 11:22-25](/bible/1-corinthians/11#v22)**  *[[1:10:41](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4241s)]*
+**[1 Corinthians 11:22-25](/bible/1-corinthians/11#v22)**  *[[1:10:45](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4245s)]*
 
 > <sup>[22](/bible/1-corinthians/11#v22)</sup> What? have ye not houses to eat and to drink in? or despise ye the church of God, and shame them that have not? What shall I say to you? shall I praise you in this? I praise you not.
 
@@ -461,7 +461,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 - this do ye, as oft as ye drink it, in remembrance of me: So, what is he trying to tell them? He's showing them, "Don't move like that. Don't move where you think of yourself. Where you're selfish." It goes back to the wife. When it says early in the wife, it's talking about loving your wife like you love yourself. Same premise.
 
 
-**[John 15:12-15](/bible/john/15#v12)**  *[[1:12:41](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4361s)]*
+**[John 15:12-15](/bible/john/15#v12)**  *[[1:13:29](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4409s)]*
 
 > <sup>[12](/bible/john/15#v12)</sup> This is my commandment, That ye love one another, as I have loved you.
 
@@ -478,7 +478,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 - but I have called you friends: So, we understand the will of God. We understand we're no longer servants, but we are friends of him. So, there's no greater love than a man to lay down his life. So, in turn, Christ saying, "This is my body which is broken for you."
 
 
-**[2 Corinthians 5:14-15](/bible/2-corinthians/5#v14)**  *[[1:14:42](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4482s)]*
+**[2 Corinthians 5:14-15](/bible/2-corinthians/5#v14)**  *[[1:14:53](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4493s)]*
 
 > <sup>[14](/bible/2-corinthians/5#v14)</sup> For the love of Christ constraineth us; because we thus judge, that if one died for all, then were all dead:
 
@@ -489,42 +489,42 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 - should not henceforth live unto themselves: You no longer live to yourselves. But to him that died for them, for who? For the 12 tribes, and rose again.
 
 
-**[2 Corinthians 5:19](/bible/2-corinthians/5#v19)**  *[[1:15:42](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4542s)]*
+**[2 Corinthians 5:19](/bible/2-corinthians/5#v19)**  *[[1:15:43](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4543s)]*
 
 > <sup>[19](/bible/2-corinthians/5#v19)</sup> To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation.
 
 - hath committed unto us the word of reconciliation: And that reconciliation is us coming back together. So, that's the whole purpose of us breaking bread is we understanding that Christ died to reconcile and bring us back together.
 
 
-**[1 Corinthians 11:26](/bible/1-corinthians/11#v26)**  *[[1:16:10](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4570s)]*
+**[1 Corinthians 11:26](/bible/1-corinthians/11#v26)**  *[[1:16:42](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4602s)]*
 
 > <sup>[26](/bible/1-corinthians/11#v26)</sup> For as often as ye eat this bread, and drink this cup, ye do shew the Lord’s death till he come.
 
 - ye do shew the Lord's death till he come: So, every time we get together and we have the opportunity, we remember, we keep on rehearsing what the Christ died for. Christ died to gather the 12 tribes of Israel. And you have to ask yourself, what am I doing to help build that? Or am I working privately, secretly to undermine that?
 
 
-**[Acts 9:1](/bible/acts/9#v1)**  *[[1:17:22](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4642s)]*
+**[Acts 9:1](/bible/acts/9#v1)**  *[[1:17:57](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4677s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 
 - breathing out threatenings and slaughter against the disciples of the Lord: He got letters that he can go and find all those that believed on Christ. He wanted to kill them. That's how his mind. He thought to kill them.
 
 
-**[Acts 9:5](/bible/acts/9#v5)**  *[[1:18:57](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4737s)]*
+**[Acts 9:5](/bible/acts/9#v5)**  *[[1:18:27](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4707s)]*
 
 > <sup>[5](/bible/acts/9#v5)</sup> And he said, Who art thou, Lord? And the Lord said, I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.
 
 - it is hard for thee to kick against the pricks: What did Christ come back and tell him? He said, "Saul, Saul, why kickest thou against the pricks?" In other words, all you're going to do is get yourself hurt. Why are you working against what I'm building? Don't do that. If it is not of God, let God deal with it. It ain't for man to deal with.
 
 
-**[1 Corinthians 11:28](/bible/1-corinthians/11#v28)**  *[[1:20:00](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4800s)]*
+**[1 Corinthians 11:28](/bible/1-corinthians/11#v28)**  *[[1:20:21](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4821s)]*
 
 > <sup>[28](/bible/1-corinthians/11#v28)</sup> But let a man examine himself, and so let him eat of that bread, and drink of that cup.
 
 - But let a man examine himself: When he says let a man examine himself, what is he telling you to do? Stand back and ask yourself, "Look, what part do I play? Am I a murmurer? Is my household in disorder? Am I not endeavoring to keep the unity? What am I doing?"
 
 
-**[Matthew 16:18-19](/bible/matthew/16#v18)**  *[[1:21:31](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4891s)]*
+**[Matthew 16:18-19](/bible/matthew/16#v18)**  *[[1:22:32](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=4952s)]*
 
 > <sup>[18](/bible/matthew/16#v18)</sup> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
 
@@ -537,7 +537,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 - whatsoever thou shalt loose on earth shall be loosed in heaven: That is the authority God has given man or us on this earth. Because like it or not, believe it or not, we are the prophets sent back to bring our people back to the laws of God. Now put that in your pipe and smoke it.
 
 
-**[Matthew 16:23](/bible/matthew/16#v23)**  *[[1:26:02](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5162s)]*
+**[Matthew 16:23](/bible/matthew/16#v23)**  *[[1:26:12](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5172s)]*
 
 > <sup>[23](/bible/matthew/16#v23)</sup> But he turned, and said unto Peter, Get thee behind me, Satan: thou art an offence unto me: for thou savourest not the things that be of God, but those that be of men.
 
@@ -546,7 +546,7 @@ Reading from Definition of “riot”, shown on screen  *[[1:04:35](https://www.
 
 <div class="reading">
 
-Reading from Definition of “savor”, shown on screen  *[[1:27:29](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5249s)]*
+Reading from Definition of “savor”, shown on screen  *[[1:27:51](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5271s)]*
 
 > Something that tastes or smells particular.
 
@@ -559,7 +559,7 @@ Reading from Definition of “savor”, shown on screen  *[[1:27:29](https://www
 </div>
 
 
-**[Numbers 16:1-3](/bible/numbers/16#v1)**  *[[1:29:34](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5374s)]*
+**[Numbers 16:1-3](/bible/numbers/16#v1)**  *[[1:29:57](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5397s)]*
 
 > <sup>[1](/bible/numbers/16#v1)</sup> Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took men:
 >
@@ -572,7 +572,7 @@ Reading from Definition of “savor”, shown on screen  *[[1:27:29](https://www
 - Ye take too much upon you: You know, man, that's so funny because, not funny, but you here today, oh, you all think you're better than somebody. What are you talking about? You know what it is? It's out of jealousy. Out of envy.
 
 
-**[Numbers 16:21-22](/bible/numbers/16#v21)**  *[[1:31:20](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5480s)]*
+**[Numbers 16:21-22](/bible/numbers/16#v21)**  *[[1:31:34](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5494s)]*
 
 > <sup>[21](/bible/numbers/16#v21)</sup> Separate yourselves from among this congregation, that I may consume them in a moment.
 
@@ -583,14 +583,14 @@ Reading from Definition of “savor”, shown on screen  *[[1:27:29](https://www
 - shall one man sin, and wilt thou be wroth with all the congregation: They asked, "Would one man sin and thou be wroth with the whole congregation?" That's just because of Korah starting this. And pulling men. God was going to wipe everybody out.
 
 
-**[Numbers 16:26](/bible/numbers/16#v26)**  *[[1:32:54](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5574s)]*
+**[Numbers 16:26](/bible/numbers/16#v26)**  *[[1:32:58](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5578s)]*
 
 > <sup>[26](/bible/numbers/16#v26)</sup> And he spake unto the congregation, saying, Depart, I pray you, from the tents of these wicked men, and touch nothing of theirs, lest ye be consumed in all their sins.
 
 - Depart, I pray you, from the tents of these wicked men: That's why we say leave these men alone. Stay away. Here's the warning. Judgment is going to come. Somebody sitting there with evil pernicious ways. Looking to undermine. You're an enemy. Not of me. You're an enemy of Christ. You know something, we don't believe this Bible until it start coming life and people start dropping dead. And then we like, "Oh, it's true. Okay." That's all this warning. Now it's time to get your mind right. It was time, slowly, pernicious ways. And people listen to that. And found themselves enemies.
 
 
-**[Sirach 45:16-18](/bible/sirach/45#v16)**  *[[1:34:36](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5676s)]*
+**[Sirach 45:16-18](/bible/sirach/45#v16)**  *[[1:34:54](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5694s)]*
 
 > <sup>[16](/bible/sirach/45#v16)</sup> He chose him out of all men living to offer sacrifices to the Lord, incense, and a sweet savour, for a memorial, to make reconciliation for his people.
 
@@ -617,7 +617,7 @@ Reading from Definition of “savor”, shown on screen  *[[1:27:29](https://www
 
 <div class="reading">
 
-Reading from Definition of “malign”, shown on screen  *[[1:39:40](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5980s)]*
+Reading from Definition of “malign”, shown on screen  *[[1:39:37](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=5977s)]*
 
 > Malign: evil in nature or effect; harmful, bad, hostile, destructive, malignant, injurious, spiteful.
 
@@ -626,7 +626,7 @@ Reading from Definition of “malign”, shown on screen  *[[1:39:40](https://ww
 </div>
 
 
-**[Sirach 45:19-20](/bible/sirach/45#v19)**  *[[1:40:05](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6005s)]*
+**[Sirach 45:19-20](/bible/sirach/45#v19)**  *[[1:40:20](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6020s)]*
 
 > <sup>[19](/bible/sirach/45#v19)</sup> This the Lord saw, and it displeased him, and in his wrathful indignation were they consumed: he did wonders upon them, to consume them with the fiery flame.
 
@@ -637,7 +637,7 @@ Reading from Definition of “malign”, shown on screen  *[[1:39:40](https://ww
 - But he made Aaron more honourable: With all that foolishness, he just made Aaron more honorable. Now think about it. He made them more honorable with all the malignity, with all the pernicious, with all the rioting, the despising of governments, all he did was make him more honorable. You're fighting a battle that you can't win. Listen, the nation of Israel is being built right in front of you. We're living through Bible prophecy. All these things are coming to life. The question is what side of history will you be standing on? That's the question.
 
 
-**[1 Corinthians 11:29-31](/bible/1-corinthians/11#v29)**  *[[1:41:41](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6101s)]*
+**[1 Corinthians 11:29-31](/bible/1-corinthians/11#v29)**  *[[1:41:52](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6112s)]*
 
 > <sup>[29](/bible/1-corinthians/11#v29)</sup> For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body.
 
@@ -654,7 +654,7 @@ Reading from Definition of “malign”, shown on screen  *[[1:39:40](https://ww
 
 <div class="reading">
 
-Reading from Definition of “disquieting”, shown on screen  *[[1:44:29](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6269s)]*
+Reading from Definition of “disquieting”, shown on screen  *[[1:44:44](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6284s)]*
 
 > To agitate, to upset, to unsettle, to disconnect, to bother, to ruffle.
 
@@ -663,7 +663,7 @@ Reading from Definition of “disquieting”, shown on screen  *[[1:44:29](https
 </div>
 
 
-**[Wisdom of Solomon 14:26](/bible/wisdom-of-solomon/14#v26)**  *[[1:44:51](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6291s)]*
+**[Wisdom of Solomon 14:26](/bible/wisdom-of-solomon/14#v26)**  *[[1:45:00](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6300s)]*
 
 > <sup>[26](/bible/wisdom-of-solomon/14#v26)</sup> Disquieting of good men, forgetfulness of good turns, defiling of souls, changing of kind, disorder in marriages, adultery, and shameless uncleanness.
 
@@ -674,7 +674,7 @@ Reading from Definition of “disquieting”, shown on screen  *[[1:44:29](https
 - disorder in marriages, adultery, and shameless uncleanness: The adultery, shameless uncleanness, disorders in marriages. If these spirits are in you, these things are not working to the collective of building a nation back. Those spirits have to be destroyed. They have to go.
 
 
-**[1 Corinthians 11:32-33](/bible/1-corinthians/11#v32)**  *[[1:45:49](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6349s)]*
+**[1 Corinthians 11:32-33](/bible/1-corinthians/11#v32)**  *[[1:46:01](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6361s)]*
 
 > <sup>[32](/bible/1-corinthians/11#v32)</sup> But when we are judged, we are chastened of the Lord, that we should not be condemned with the world.
 
@@ -687,7 +687,7 @@ Reading from Definition of “disquieting”, shown on screen  *[[1:44:29](https
 
 ## In Closing
 
-*[[1:47:52](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6472s)]* So, brothers and sisters, I hope the class was edifying. Thank the Most High for his mercies that I have the opportunity to be back on class and teaching with y'all. Pray that y'all was edified. Stay strong in the Lord and for those of you that this fits, I pray you repent. With that we say shalom. And we'll be on at 5:00 East Coast time for Bishop Nathanyel's class. Stay strong in the Lord.
+*[[1:47:54](https://www.youtube.com/watch?v=vGhcjMSdqlU&t=6474s)]* So, brothers and sisters, I hope the class was edifying. Thank the Most High for his mercies that I have the opportunity to be back on class and teaching with y'all. Pray that y'all was edified. Stay strong in the Lord and for those of you that this fits, I pray you repent. With that we say shalom. And we'll be on at 5:00 East Coast time for Bishop Nathanyel's class. Stay strong in the Lord.
 
 ---
 

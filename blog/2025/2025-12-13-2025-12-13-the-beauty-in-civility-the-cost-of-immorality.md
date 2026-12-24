@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 
 ## Scriptures Opened
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[13:30](https://www.youtube.com/watch?v=QczbDHIehUU&t=810s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[13:57](https://www.youtube.com/watch?v=QczbDHIehUU&t=837s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - The Lord arises on thee and his glory is seen on thee only when we get our minds right.
 
 
-**[Isaiah 13:3-5](/bible/isaiah/13#v3)**  *[[28:04](https://www.youtube.com/watch?v=QczbDHIehUU&t=1684s)]*
+**[Isaiah 13:3-5](/bible/isaiah/13#v3)**  *[[28:20](https://www.youtube.com/watch?v=QczbDHIehUU&t=1700s)]*
 
 > <sup>[3](/bible/isaiah/13#v3)</sup> I have commanded my sanctified ones, I have also called my mighty ones for mine anger, even them that rejoice in my highness.
 >
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - They come from a far country, from the end of heaven, meaning the other side of the earth: God caused these nations to build the weapons of his indignation and he is coming with them to destroy the whole land.
 
 
-**[Isaiah 13:9](/bible/isaiah/13#v9)**  *[[35:01](https://www.youtube.com/watch?v=QczbDHIehUU&t=2101s)]*
+**[Isaiah 13:9](/bible/isaiah/13#v9)**  *[[35:12](https://www.youtube.com/watch?v=QczbDHIehUU&t=2112s)]*
 
 > <sup>[9](/bible/isaiah/13#v9)</sup> Behold, the day of the Lord cometh, cruel both with wrath and fierce anger, to lay the land desolate: and he shall destroy the sinners thereof out of it.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
     Brimstone and fire from the Lord out of heaven: that is how Sodom and Gomorrah went, and that is how this Babylon goes.
 
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[56:57](https://www.youtube.com/watch?v=QczbDHIehUU&t=3417s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[57:22](https://www.youtube.com/watch?v=QczbDHIehUU&t=3442s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - People ought to be afraid to bring evil to you. If somebody is comfortable putting gossip or wickedness in your ear, check your own spirit and ask what they saw in you.
 
 
-**[Ecclesiastes 12:11](/bible/ecclesiastes/12#v11)**  *[[1:04:31](https://www.youtube.com/watch?v=QczbDHIehUU&t=3871s)]*
+**[Ecclesiastes 12:11](/bible/ecclesiastes/12#v11)**  *[[1:05:27](https://www.youtube.com/watch?v=QczbDHIehUU&t=3927s)]*
 
 > <sup>[11](/bible/ecclesiastes/12#v11)</sup> The words of the wise are as goads, and as nails fastened by the masters of assemblies, which are given from one shepherd.
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - Which are given from one shepherd: the words are Christ's, not the leaders' own.
 
 
-**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[1:12:13](https://www.youtube.com/watch?v=QczbDHIehUU&t=4333s)]*
+**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[1:12:53](https://www.youtube.com/watch?v=QczbDHIehUU&t=4373s)]*
 
 > <sup>[7](/bible/hebrews/13#v7)</sup> Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.
 
@@ -141,7 +141,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - Considering the end of their conversation means you come among us to hear godly discourse on how to keep your life right, and the same is wanted of the conversations the sisters have among themselves.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:17:08](https://www.youtube.com/watch?v=QczbDHIehUU&t=4628s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:17:24](https://www.youtube.com/watch?v=QczbDHIehUU&t=4644s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - That they may do it with joy and not with grief: the account is given either way, and if it has to be given with grief it is unprofitable for you, not for the leadership.
 
 
-**[Lamentations 4:3](/bible/lamentations/4#v3)**  *[[1:36:55](https://www.youtube.com/watch?v=QczbDHIehUU&t=5815s)]*
+**[Lamentations 4:3](/bible/lamentations/4#v3)**  *[[1:37:21](https://www.youtube.com/watch?v=QczbDHIehUU&t=5841s)]*
 
 > <sup>[3](/bible/lamentations/4#v3)</sup> Even the sea monsters draw out the breast, they give suck to their young ones: the daughter of my people is become cruel, like the ostriches in the wilderness.
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - Cruel like the ostriches in the wilderness: we throw our babies down garbage disposals and abort them, and no sea monster has ever aborted its babies.
 
 
-**[Job 39:13-15](/bible/job/39#v13)**  *[[1:38:44](https://www.youtube.com/watch?v=QczbDHIehUU&t=5924s)]*
+**[Job 39:13-15](/bible/job/39#v13)**  *[[1:39:05](https://www.youtube.com/watch?v=QczbDHIehUU&t=5945s)]*
 
 > <sup>[13](/bible/job/39#v13)</sup> Gavest thou the goodly wings unto the peacocks? or wings and feathers unto the ostrich?
 >
@@ -226,7 +226,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - Christianity tells you that you are not supposed to have that anger, and the minute somebody says something to you, you fold.
 
 
-**[2 Maccabees 7:27](/bible/2-maccabees/7#v27)**  *[[1:57:57](https://www.youtube.com/watch?v=QczbDHIehUU&t=7077s)]*
+**[2 Maccabees 7:27](/bible/2-maccabees/7#v27)**  *[[1:58:26](https://www.youtube.com/watch?v=QczbDHIehUU&t=7106s)]*
 
 > <sup>[27](/bible/2-maccabees/7#v27)</sup> But she bowing herself toward him, laughing the cruel tyrant to scorn, spake in her country language on this manner; O my son, have pity upon me that bare thee nine months in my womb, and gave thee suck three years, and nourished thee, and brought thee up unto this age, and endured the troubles of education.
 
@@ -237,7 +237,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - That is how you women have to be, instead of letting somebody talk a hole in your head.
 
 
-**[1 Maccabees 2:21-26](/bible/1-maccabees/2#v21)**  *[[1:58:44](https://www.youtube.com/watch?v=QczbDHIehUU&t=7124s)]*
+**[1 Maccabees 2:21-26](/bible/1-maccabees/2#v21)**  *[[1:59:11](https://www.youtube.com/watch?v=QczbDHIehUU&t=7151s)]*
 
 > <sup>[21](/bible/1-maccabees/2#v21)</sup> God forbid that we should forsake the law and the ordinances.
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - Like as Phinees did unto Zambri: Phinees saw the sin going on with the women of Moab, and the Lord was pleased and did not destroy Israel because of that righteous anger.
 
 
-**[1 Maccabees 2:27-30](/bible/1-maccabees/2#v27)**  *[[2:03:42](https://www.youtube.com/watch?v=QczbDHIehUU&t=7422s)]*
+**[1 Maccabees 2:27-30](/bible/1-maccabees/2#v27)**  *[[2:04:01](https://www.youtube.com/watch?v=QczbDHIehUU&t=7441s)]*
 
 > <sup>[27](/bible/1-maccabees/2#v27)</sup> And Mattathias cried throughout the city with a loud voice, saying, Whosoever is zealous of the law, and maintaineth the covenant, let him follow me.
 >
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - Whole families got up and moved, children, wives and cattle, because afflictions increased sore upon them.
 
 
-**[1 Maccabees 2:31-35](/bible/1-maccabees/2#v31)**  *[[2:04:31](https://www.youtube.com/watch?v=QczbDHIehUU&t=7471s)]*
+**[1 Maccabees 2:31-35](/bible/1-maccabees/2#v31)**  *[[2:04:55](https://www.youtube.com/watch?v=QczbDHIehUU&t=7495s)]*
 
 - It was told the king's servants that men who had broken the king's commandment were gone down into the secret places in the wilderness, so our own people told on us and were in a pact with the Greeks.
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 > <sup>[35](/bible/1-maccabees/2#v35)</sup> So then they gave them the battle with all speed.
 
 
-**[1 Maccabees 2:36-38](/bible/1-maccabees/2#v36)**  *[[2:07:38](https://www.youtube.com/watch?v=QczbDHIehUU&t=7658s)]*
+**[1 Maccabees 2:36-38](/bible/1-maccabees/2#v36)**  *[[2:07:10](https://www.youtube.com/watch?v=QczbDHIehUU&t=7630s)]*
 
 - They answered them not, neither cast they a stone, and did not even stop the places where they lay hid.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 > <sup>[38](/bible/1-maccabees/2#v38)</sup> So they rose up against them in battle on the sabbath, and they slew them, with their wives and children and their cattle, to the number of a thousand people.
 
 
-**[1 Maccabees 2:39-41](/bible/1-maccabees/2#v39)**  *[[2:11:38](https://www.youtube.com/watch?v=QczbDHIehUU&t=7898s)]*
+**[1 Maccabees 2:39-41](/bible/1-maccabees/2#v39)**  *[[2:11:53](https://www.youtube.com/watch?v=QczbDHIehUU&t=7913s)]*
 
 > <sup>[39](/bible/1-maccabees/2#v39)</sup> Now when Mattathias and his friends understood hereof, they mourned for them right sore.
 >
@@ -338,9 +338,9 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 - So they decreed that whosoever comes to make battle with us on the sabbath day, we will fight against him; neither will we die all, as our brethren that were murdered in the secret places.
 
 
-*[[2:16:22](https://www.youtube.com/watch?v=QczbDHIehUU&t=8182s)]* **In The News: Stokely Carmichael, Kwame Ture, on Dr. Martin Luther King's major assumption** — Nonviolence only works if your opponent has a conscience, and the clip as it was posted cut off the line that America has none
+*[[2:16:37](https://www.youtube.com/watch?v=QczbDHIehUU&t=8197s)]* **In The News: Stokely Carmichael, Kwame Ture, on Dr. Martin Luther King's major assumption** — Nonviolence only works if your opponent has a conscience, and the clip as it was posted cut off the line that America has none
 
-**[1 Maccabees 2:42-46](/bible/1-maccabees/2#v42)**  *[[2:18:51](https://www.youtube.com/watch?v=QczbDHIehUU&t=8331s)]*
+**[1 Maccabees 2:42-46](/bible/1-maccabees/2#v42)**  *[[2:18:41](https://www.youtube.com/watch?v=QczbDHIehUU&t=8321s)]*
 
 > <sup>[42](/bible/1-maccabees/2#v42)</sup> Then came there unto him a company of Assideans who were mighty men of Israel, even all such as were voluntarily devoted unto the law.
 >
@@ -379,7 +379,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 
 *[[2:44:32](https://www.youtube.com/watch?v=QczbDHIehUU&t=9872s)]* **In The News: A classroom video of a teacher singing the funny birthday song to a six-year-old boy, telling him he lives in the zoo and looks like a monkey** — Slide the cursor back and look at the black boy in the background who understood what he just heard; the rest of them are laughing and those two children are damaged forever
 
-*[[2:47:23](https://www.youtube.com/watch?v=QczbDHIehUU&t=10043s)]* **In The News: Malcolm X on who taught you to hate the texture of your hair and the colour of your skin, and on the man worried about somebody in a bathtub who cannot swim** — Black people are the greatest hate group against themselves; we are out in the middle of the ocean with no raft worrying about a white man in a bathtub, and that is a sick way of thinking we have to take accountability for
+*[[2:47:34](https://www.youtube.com/watch?v=QczbDHIehUU&t=10054s)]* **In The News: Malcolm X on who taught you to hate the texture of your hair and the colour of your skin, and on the man worried about somebody in a bathtub who cannot swim** — Black people are the greatest hate group against themselves; we are out in the middle of the ocean with no raft worrying about a white man in a bathtub, and that is a sick way of thinking we have to take accountability for
 
 ## Class Questions
 
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "heaven-hell", "leadership", 
 
 ## In Closing
 
-*[[2:49:33](https://www.youtube.com/watch?v=QczbDHIehUU&t=10173s)]* What Malcolm is actually saying is take accountability for your sick way of thinking. We are afraid to stand up and correct our own sick thinking and to demand righteous thinking of ourselves, and that has little or nothing to do with white folks. Christianity is a major proponent of it, along with the school system and everything else in this lesson. So when are we going to be men, recognise how sick we are, and come out of that stupidity so that we can get to some civility, to a civilised type of living? I will stop there and continue this the next time I bring it up.
+*[[2:50:01](https://www.youtube.com/watch?v=QczbDHIehUU&t=10201s)]* What Malcolm is actually saying is take accountability for your sick way of thinking. We are afraid to stand up and correct our own sick thinking and to demand righteous thinking of ourselves, and that has little or nothing to do with white folks. Christianity is a major proponent of it, along with the school system and everything else in this lesson. So when are we going to be men, recognise how sick we are, and come out of that stupidity so that we can get to some civility, to a civilised type of living? I will stop there and continue this the next time I bring it up.
 
 ## Announcements & References
 

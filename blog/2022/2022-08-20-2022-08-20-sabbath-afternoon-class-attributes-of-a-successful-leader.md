@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "leadership", "money", "wisdom"]
 
 <div class="reading">
 
-Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.com/watch?v=34WpJR4ESjg&t=636s)]*
+Reading from Definition of integrity, on screen  *[[10:43](https://www.youtube.com/watch?v=34WpJR4ESjg&t=643s)]*
 
 > Integrity: the quality of being honest and having strong moral principles.
 
@@ -34,9 +34,9 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 
 *[[11:42](https://www.youtube.com/watch?v=34WpJR4ESjg&t=702s)]* Many years ago I went by Bishop Nathanyel's place, and he bought something, and as he was opening it he broke it. He was like, damn this thing. I said, let's just put it back in the box and just send it back and get another one. And he looked at me and he said, so what you're telling me to do is to be dishonest? And my face cracked. I'm like, dude, now let's talk about something else, let's move on. And the reason why it struck me, that was more than 20 years ago. And I told Bishop, how do we fill your shoes? It's impossible, the shadow you cast. And I start thinking, why do we, at least I'm speaking for myself, why do I view him like that? And it took me back to that time. We follow Christ our King, but on earth he sent a man, and that's the man that I trust, and that's what made me think about that: his integrity. You see many leaders in many camps, but it never works, because those men don't move like that: strong moral core values. Now just imagine if all of us possess these core values, how mighty we can be, especially when we go out two by two on these streets. But if you're living a secret life in sin, you live in a secret life and deceit, you will never amount up to nothing. And whichever men do follow you, if that happens, they will eventually fall apart. Do you understand that?
 
-*[[14:30](https://www.youtube.com/watch?v=34WpJR4ESjg&t=870s)]* So how are leaders chosen? Let's begin. I want you men to consider, take some time and ponder on these scriptures as we go through it.
+*[[14:27](https://www.youtube.com/watch?v=34WpJR4ESjg&t=867s)]* So how are leaders chosen? Let's begin. I want you men to consider, take some time and ponder on these scriptures as we go through it.
 
-**[Acts 6:1-4](/bible/acts/6#v1)**  *[[14:44](https://www.youtube.com/watch?v=34WpJR4ESjg&t=884s)]*
+**[Acts 6:1-4](/bible/acts/6#v1)**  *[[14:47](https://www.youtube.com/watch?v=34WpJR4ESjg&t=887s)]*
 
 > <sup>[1](/bible/acts/6#v1)</sup> And in those days, when the number of the disciples was multiplied, there arose a murmuring of the Grecians against the Hebrews, because their widows were neglected in the daily ministration.
 >
@@ -51,7 +51,7 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 - But we will give ourselves continually to prayer, and to the ministry of the word: So they said, we have to choose men that we trust, so we can do this other business, so we can take this gospel further. Money is a small thing. We shouldn't have to micromanage people. Like stealing: that should never be named amongst us. I'm telling you, 99.99 percent of the time, I mean 100% of time, there's no need to steal. You could just ask, and if it's valid you would get. So what he says, choose out of these men. Where did he get that? Where do you get that thought process from?
 
 
-**[Deuteronomy 1:13](/bible/deuteronomy/1#v13)**  *[[18:47](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1127s)]*
+**[Deuteronomy 1:13](/bible/deuteronomy/1#v13)**  *[[19:00](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1140s)]*
 
 > <sup>[13](/bible/deuteronomy/1#v13)</sup> Take you wise men, and understanding, and known among your tribes, and I will make them rulers over you.
 
@@ -60,7 +60,7 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 
 *[[20:03](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1203s)]* By show of hands, how many people in here lie? If you don't raise your hand, you're a liar. You're lying already. Here's the thing: we know it's wrong to lie, but damn, you crazy not to acknowledge that you're a liar. If you acknowledge you're a liar, you're honest. If you acknowledge that you're a liar, that's the first step to being honest and being a good leader.
 
-**[Sirach 27:1-3](/bible/sirach/27#v1)**  *[[20:51](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1251s)]*
+**[Sirach 27:1-3](/bible/sirach/27#v1)**  *[[21:18](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1278s)]*
 
 > <sup>[1](/bible/sirach/27#v1)</sup> Many have sinned for a small matter; and he that seeketh for abundance will turn his eyes away.
 
@@ -77,9 +77,9 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 - Unless a man hold himself diligently in the fear of the Lord: You know what that means? Unless a man stand on the principles and morals that he signed up for, what will happen? He will be destroyed. You cannot move away from what brought you here. We came here to get right and be godly men. We cannot move from what we said we believed. And it doesn't matter if I know what you doing or you know what I'm doing. It's what we know what we're doing. If we're doing is wrong, are we not a people of conscience? I'm asking you men, are you not men of conscience? Sin should eat you alive.
 
 
-*[[26:04](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1564s)]* I remember in a past school, not IUIC, we had a money box in the front of the school. Negros was stealing it, was breaking it. They had a padlock on it. Dudes was in there breaking off the padlock, stealing the money at the podium. Then you wonder why they have not excelled. The core values of ethics those men lack. I'm telling you, you guys don't know this, but I know them to be liars personally. Not nobody's telling me. How do you lead if you're a liar? You will only go but so far. Unless a man hold himself diligently in the fear of the Lord, he's not going to move away from his character, his morals, his core values.
+*[[26:02](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1562s)]* I remember in a past school, not IUIC, we had a money box in the front of the school. Negros was stealing it, was breaking it. They had a padlock on it. Dudes was in there breaking off the padlock, stealing the money at the podium. Then you wonder why they have not excelled. The core values of ethics those men lack. I'm telling you, you guys don't know this, but I know them to be liars personally. Not nobody's telling me. How do you lead if you're a liar? You will only go but so far. Unless a man hold himself diligently in the fear of the Lord, he's not going to move away from his character, his morals, his core values.
 
-**[2 Corinthians 8:20-21](/bible/2-corinthians/8#v20)**  *[[28:17](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1697s)]*
+**[2 Corinthians 8:20-21](/bible/2-corinthians/8#v20)**  *[[28:24](https://www.youtube.com/watch?v=34WpJR4ESjg&t=1704s)]*
 
 > <sup>[20](/bible/2-corinthians/8#v20)</sup> Avoiding this, that no man should blame us in this abundance which is administered by us:
 
@@ -100,14 +100,14 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 - not only in the sight of the Lord, but also in the sight of men: We provide for honest things. We stand on our foundation, integrity, to move honestly, knowing that we are doing it in the sight of God and man.
 
 
-**[1 Chronicles 28:1](/bible/1-chronicles/28#v1)**  *[[37:41](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2261s)]*
+**[1 Chronicles 28:1](/bible/1-chronicles/28#v1)**  *[[37:57](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2277s)]*
 
 > <sup>[1](/bible/1-chronicles/28#v1)</sup> And David assembled all the princes of Israel, the princes of the tribes, and the captains of the companies that ministered to the king by course, and the captains over the thousands, and captains over the hundreds, and the stewards over all the substance and possession of the king, and of his sons, with the officers, and with the mighty men, and with all the valiant men, unto Jerusalem.
 
 - and the stewards over all the substance and possession of the king: You had stewards that had their hand on everything that belonged to David. These had to be honest, of good report. You think David had time to watch that? He had to have trusted men that had core values, that was not willing to waver, and do the right thing. We need to know that about you men, and we know all you men aren't going to be like that. Some of you men are going to just be reprobates, going to sit amongst us false, look the part, but that's not who you are. But for those of you that really want to be that man, be it. It's too much work to be two different people. That's extra work. If you're going to be wicked, then just be wicked. But if you're going to be righteous man, look at yourselves and make sure that you're not moving in sin, that you're being honest.
 
 
-**[Romans 7:14-22](/bible/romans/7#v14)**  *[[40:22](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2422s)]*
+**[Romans 7:14-22](/bible/romans/7#v14)**  *[[40:52](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2452s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 >
@@ -132,7 +132,7 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 
 *[[47:04](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2824s)]* So back to what I'm saying about Paul. We read in Romans, he was being honest. He talked about his struggles, but yet he was still respected. Why was he respected? Cause he was honest about it. I could respect a man that's honest to say this, what I go through, because now he's relatable.
 
-**[Galatians 4:13-14](/bible/galatians/4#v13)**  *[[47:27](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2847s)]*
+**[Galatians 4:13-14](/bible/galatians/4#v13)**  *[[47:30](https://www.youtube.com/watch?v=34WpJR4ESjg&t=2850s)]*
 
 > <sup>[13](/bible/galatians/4#v13)</sup> Ye know how through infirmity of the flesh I preached the gospel unto you at the first.
 
@@ -143,14 +143,14 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 - And my temptation which was in my flesh ye despised not: Why? Because he was honest, with men just like you. Imagine, just imagine if all of us move with that singular mind. All of us move with a mind of ethics, morals. There would be no thievery, there would be no adultery, and not because you couldn't get away with it: because your conscience. That's what I'm trying to get to. It don't matter if we don't see it, but you're gonna live with your conscience. And if you do have a conscience, it will kill you to know you walking in falsehood. Listen, right now we can hide amongst men, but when you out there two by two, and if you ain't moving right, Lord, boy, you playing the game.
 
 
-**[Galatians 4:14](/bible/galatians/4#v14)**  *[[56:14](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3374s)]*
+**[Galatians 4:14](/bible/galatians/4#v14)**  *[[56:19](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3379s)]*
 
 > <sup>[14](/bible/galatians/4#v14)</sup> And my temptation which was in my flesh ye despised not, nor rejected; but received me as an angel of God, even as Christ Jesus.
 
 - but received me as an angel of God, even as Christ Jesus: But he was still received, because he was honest.
 
 
-**[Philippians 4:8](/bible/philippians/4#v8)**  *[[56:33](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3393s)]*
+**[Philippians 4:8](/bible/philippians/4#v8)**  *[[56:57](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3417s)]*
 
 > <sup>[8](/bible/philippians/4#v8)</sup> Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things.
 
@@ -159,7 +159,7 @@ Reading from Definition of integrity, on screen  *[[10:36](https://www.youtube.c
 - think on these things: Think upon these things: how am I going to be viewed? I'm speaking for myself: I want to be viewed as a bishop, then I have to have core values that you men trust me, and I don't want to lose that trust. All of us feel like that. All of you supposed to feel like that, that when we look at you, we view you a certain way. If there's any virtue in you, if you have any standards that you stand by, which all foundation is Christ and keeping the commandments, unwavering.
 
 
-**[Philippians 4:5-6](/bible/philippians/4#v5)**  *[[59:04](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3544s)]*
+**[Philippians 4:5-6](/bible/philippians/4#v5)**  *[[59:08](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3548s)]*
 
 > <sup>[5](/bible/philippians/4#v5)</sup> Let your moderation be known unto all men. The Lord is at hand.
 
@@ -185,7 +185,7 @@ Reading from Definition of conscience, on screen  *[[1:01:53](https://www.youtub
 </div>
 
 
-**[Acts 2:44-46](/bible/acts/2#v44)**  *[[1:03:26](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3806s)]*
+**[Acts 2:44-46](/bible/acts/2#v44)**  *[[1:04:05](https://www.youtube.com/watch?v=34WpJR4ESjg&t=3845s)]*
 
 > <sup>[44](/bible/acts/2#v44)</sup> And all that believed were together, and had all things common;
 >
@@ -211,7 +211,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 </div>
 
 
-**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[1:08:16](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4096s)]*
+**[Proverbs 7:1-2](/bible/proverbs/7#v1)**  *[[1:08:22](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4102s)]*
 
 > <sup>[1](/bible/proverbs/7#v1)</sup> My son, keep my words, and lay up my commandments with thee.
 >
@@ -220,9 +220,9 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - my law as the apple of thine eye: The Lord said, let my law be the apple of your eye. Let your mind be singular to me. Let my law be the most important thing to you, because with that comes wisdom, with that comes virtue, with that comes integrity. My law is going to make you that leader that people are going to want to follow. It got to be unwavering. It can't be the smallest thing, like Deacon ain't gonna miss this pen, that's a nice pen. You gonna steal 50 bucks? You're gonna lie about some small things? Man, please. Let my law be so important to you there's nothing more important to you. God wants us to value his law above all things, that we understand that his law that he gives us is what is important on life. It is the only thing that is necessary.
 
 
-*[[1:10:50](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4250s)]* When we was here we was talking through our business, and one of the statements we was talking about is the equipment that we purchased to do God's work, to get around the world. We have to preface that with: and if you take it, we're going to prosecute you to the full sense of the law. That should be a shame for us to talk like that amongst each other. We have to warn you that we're going to call the po-po on you, man. It shouldn't be a conversational piece. Do you all understand that? Do you all get the urgency, what I'm trying to tell you?
+*[[1:10:44](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4244s)]* When we was here we was talking through our business, and one of the statements we was talking about is the equipment that we purchased to do God's work, to get around the world. We have to preface that with: and if you take it, we're going to prosecute you to the full sense of the law. That should be a shame for us to talk like that amongst each other. We have to warn you that we're going to call the po-po on you, man. It shouldn't be a conversational piece. Do you all understand that? Do you all get the urgency, what I'm trying to tell you?
 
-**[Matthew 10:37-42](/bible/matthew/10#v37)**  *[[1:11:35](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4295s)]*
+**[Matthew 10:37-42](/bible/matthew/10#v37)**  *[[1:11:38](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4298s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 >
@@ -247,7 +247,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - he shall in no wise lose his reward: So you're gonna receive that prophet because you know he's willing to lose all he has, and you're going to learn from him, and you also will become those prophets that's going to do the same thing.
 
 
-**[Luke 14:33-35](/bible/luke/14#v33)**  *[[1:16:03](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4563s)]*
+**[Luke 14:33-35](/bible/luke/14#v33)**  *[[1:16:11](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4571s)]*
 
 > <sup>[33](/bible/luke/14#v33)</sup> So likewise, whosoever he be of you that forsaketh not all that he hath, he cannot be my disciple.
 
@@ -262,14 +262,14 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - It is neither fit for the land, nor yet for the dunghill; but men cast it out: It says you're no good to God. Let me ask you a question: we're supposed to be good to God for what purpose, man? What's our purpose?
 
 
-**[Luke 14:23](/bible/luke/14#v23)**  *[[1:19:07](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4747s)]*
+**[Luke 14:23](/bible/luke/14#v23)**  *[[1:19:13](https://www.youtube.com/watch?v=34WpJR4ESjg&t=4753s)]*
 
 > <sup>[23](/bible/luke/14#v23)</sup> And the lord said unto the servant, Go out into the highways and hedges, and compel them to come in, that my house may be filled.
 
 - Go out into the highways and hedges, and compel them to come in: He says that's your job, to go out to the highways and hedges, to compel the people to come in. But you got to be good. You got to be ethical. You got to have integrity, so when they come in you can teach them and make them prophets. Our job is to compel the people to come in.
 
 
-**[Luke 14:23-24](/bible/luke/14#v23)**  *[[1:26:26](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5186s)]*
+**[Luke 14:23-24](/bible/luke/14#v23)**  *[[1:26:37](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5197s)]*
 
 > <sup>[23](/bible/luke/14#v23)</sup> And the lord said unto the servant, Go out into the highways and hedges, and compel them to come in, that my house may be filled.
 
@@ -280,7 +280,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - none of those men which were bidden shall taste of my supper: He says none of those men that were bidden, they will not taste of a supper. The man who was leading to compel them, he's unprofitable. The people he bid to come in, they will not taste. A man who's moving with integrity, he's going to teach men, and those men are going to get the reward of a righteous prophet. They're going to be prophets. Do you understand that? Do you understand it for real? You want to be profitable to God, but it only comes with integrity. You want to be trusted by the men, you got to have values.
 
 
-**[Acts 24:16](/bible/acts/24#v16)**  *[[1:28:31](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5311s)]*
+**[Acts 24:16](/bible/acts/24#v16)**  *[[1:29:27](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5367s)]*
 
 > <sup>[16](/bible/acts/24#v16)</sup> And herein do I exercise myself, to have always a conscience void of offence toward God, and toward men.
 
@@ -296,7 +296,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - Be this man that you profess you are. You know you're full of Excuse my language. You know you're full of it. Come on, man. You want people to respect you? Be this person 24 hours a day, seven days a week, 365 days, without wavering. That's the power. God will bring the people.
 
 
-**[1 Peter 3:21-22](/bible/1-peter/3#v21)**  *[[1:32:29](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5549s)]*
+**[1 Peter 3:21-22](/bible/1-peter/3#v21)**  *[[1:32:52](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5572s)]*
 
 > <sup>[21](/bible/1-peter/3#v21)</sup> The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ:
 
@@ -324,7 +324,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - when we walked in lasciviousness: Some brothers in here, Lord, I hope not in here, but some brothers in here is sexual deviance. Brothers is in here just on porn 24 hours a day. If that's you, you got to get off of that stuff, man. Acting like they don't have a problem of filthy proclivity. That means an inclination to man backside. Where's your freaking morality? Some of you know that you're a thief, that you're adulterant, and don't care, cause no man can see you. Where's that good conscience, man?
 
 
-**[Proverbs 11:1-4](/bible/proverbs/11#v1)**  *[[1:36:26](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5786s)]*
+**[Proverbs 11:1-4](/bible/proverbs/11#v1)**  *[[1:36:44](https://www.youtube.com/watch?v=34WpJR4ESjg&t=5804s)]*
 
 > <sup>[1](/bible/proverbs/11#v1)</sup> A false balance is abomination to the Lord: but a just weight is his delight.
 
@@ -348,7 +348,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - but to him that soweth righteousness shall be a sure reward: Him that soweth righteousness, he's gonna get the reward. Why did I group those scriptures together? Let me explain. We read in verse three: the integrity of the upright shall guide them, but the perverseness of transgressors shall destroy them. Your integrity, if it's right and you stand in it, it will guide you. But if you become prideful and perverse, it's going to destroy you. The next verse says what? Verse 4: riches profit not in the day of wrath. You don't want to live in moderation; now your riches is not going to protect you in a day of wrath. You fooled yourself, and moved to: now it's about money. It's not going to deliver you when wrath come. You lost your first love: to compel the people to come in, to have a good conscience, to lead this nation, to guide the people, to become a prophet and make more prophets. Now it's money. Now it's cash. Who do we see fall like that in the scriptures?
 
 
-**[Matthew 26:15](/bible/matthew/26#v15)**  *[[1:40:37](https://www.youtube.com/watch?v=34WpJR4ESjg&t=6037s)]*
+**[Matthew 26:15](/bible/matthew/26#v15)**  *[[1:40:41](https://www.youtube.com/watch?v=34WpJR4ESjg&t=6041s)]*
 
 > <sup>[15](/bible/matthew/26#v15)</sup> And said unto them, What will ye give me, and I will deliver him unto you? And they covenanted with him for thirty pieces of silver.
 
@@ -382,7 +382,7 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - and they derided him: They derided him. So if you hate to hear this about yourself, then guess what? Your spirit ain't right. You're supposed to receive this, to say, yes, that's me, that's me, and I'm going to change and be who I say I am, who I profess to be. And that pill is hard to swallow. You understand that? I understand it because I've been through it. I've been there. The pill you got to swallow if you want to be a leader, if you want to stand on integrity, if you want to build back Christ's kingdom.
 
 
-**[Colossians 3:1](/bible/colossians/3#v1)**  *[[2:03:25](https://www.youtube.com/watch?v=34WpJR4ESjg&t=7405s)]*
+**[Colossians 3:1](/bible/colossians/3#v1)**  *[[2:03:45](https://www.youtube.com/watch?v=34WpJR4ESjg&t=7425s)]*
 
 > <sup>[1](/bible/colossians/3#v1)</sup> If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God.
 
@@ -403,12 +403,12 @@ Reading from Definition of value, on screen  *[[1:07:43](https://www.youtube.com
 - rather than silver and gold: And love and favor. You want the love of the people. You want to say, man, that's a good man. You don't want to lose that. Stands on integrity, who you are.
 
 
-**[Proverbs 10:2](/bible/proverbs/10#v2)**  *[[2:06:21](https://www.youtube.com/watch?v=34WpJR4ESjg&t=7581s)]*
+**[Proverbs 10:2](/bible/proverbs/10#v2)**  *[[2:06:35](https://www.youtube.com/watch?v=34WpJR4ESjg&t=7595s)]*
 
 > <sup>[2](/bible/proverbs/10#v2)</sup> Treasures of wickedness profit nothing: but righteousness delivereth from death.
 
 
-**[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[2:06:51](https://www.youtube.com/watch?v=34WpJR4ESjg&t=7611s)]*
+**[Matthew 6:19-20](/bible/matthew/6#v19)**  *[[2:07:36](https://www.youtube.com/watch?v=34WpJR4ESjg&t=7656s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 

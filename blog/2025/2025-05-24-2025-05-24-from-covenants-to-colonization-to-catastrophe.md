@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "unity"]
 
 ## Introduction
 
-*[[24:10](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1450s)]* All praises. All praises. How you sisters doing this Sabbath day? Brothers, how are y'all doing? Who is from Hassie out here? Raise your hand. Let me see the Hassie members. So, which brothers is from here? From here, right? All right. All right. Well, all praises. So, we are definitely, y'all got to fill this school up. You could do that, huh? You got work to do. All praises.
+*[[24:24](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1464s)]* All praises. All praises. How you sisters doing this Sabbath day? Brothers, how are y'all doing? Who is from Hassie out here? Raise your hand. Let me see the Hassie members. So, which brothers is from here? From here, right? All right. All right. Well, all praises. So, we are definitely, y'all got to fill this school up. You could do that, huh? You got work to do. All praises.
 
 ## Scriptures Opened
 
-*[[25:00](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1500s)]* How many, I don't know if y'all saw Deacon Malachi's class today. He touched on legalism. In the back. What's their ranks? What are their ranks in the bank? In the back. Those are brothers. So, there's no officers in here. The hell is this? All right. I got a question. What does legalism mean? Legalism? What is legalism? You may often hear apologists, apologetics, whatever the hell they call themselves, use that term. Anybody know?
+*[[24:57](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1497s)]* How many, I don't know if y'all saw Deacon Malachi's class today. He touched on legalism. In the back. What's their ranks? What are their ranks in the bank? In the back. Those are brothers. So, there's no officers in here. The hell is this? All right. I got a question. What does legalism mean? Legalism? What is legalism? You may often hear apologists, apologetics, whatever the hell they call themselves, use that term. Anybody know?
 
-*[[25:59](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1559s)]* Was Christ a legalist? Where would you go? They yelled the answer out to y'all. Go over and sit down. He was good. The brother was good. Get a brother a hand. He wasn't good.
+*[[26:15](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1575s)]* Was Christ a legalist? Where would you go? They yelled the answer out to y'all. Go over and sit down. He was good. The brother was good. Get a brother a hand. He wasn't good.
 
 <div class="reading">
 
-Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1624s)]*
+Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:34](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1654s)]*
 
 > Legalism. Excessive adherence to law or formula.
 >
@@ -38,7 +38,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 </div>
 
 
-**[Matthew 19:16-19](/bible/matthew/19#v16)**  *[[27:04](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1624s)]*
+**[Matthew 19:16-19](/bible/matthew/19#v16)**  *[[27:55](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1675s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -63,9 +63,9 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - and, Thou shalt love thy neighbour as thyself: More legalism. So Christ, yes, he taught God's moral law, civil law. He taught that. That was what Christ taught. And that's what we teach. Christianity is a damnable heresy. Modern day Christianity, they teach our people to be immoral, univil. And this is what you have on cruise liners. This is what you have in a ghetto. And white people are happy to have it. So that way the police stay in business, the courts stay busy and corrections is overjoyed with work because it's easy to arrest an immoral, univil people. And black church leaders do not stand on the side of Christ. So yes, Christ was a legalist. He taught legalism, meaning God's laws. All right.
 
 
-*[[29:55](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1795s)]* So, today we're going to discuss the covenants. We're going to start discuss colonization and we're going to discuss catastrophe. Oh, see, y'all didn't do a video. Oh, I blinked. Wait, wait, that's it. I just blinked. Let me see another one. Just blinked in that one. Oh, okay. All right. There we go. Right there. That's some good stuff right there. Oh, praises. Oh, sooky. Sooking now. That's some good stuff right there. You could at least comb Moses' hair, but it's all right. I'm not hating. I'm not hating. You could have put some clean clothes on us, too. But it's all right. OC. Love it. I love it. So, we got, oh, that's slavery. Okay. Okay. Okay. Oh, catastrophe right there. Oh yeah, this is some good stuff. Oh man, look. Look at the king. That's what I'm talking about. That's what I'm talking about. Oh, see y'all outdid yourself today. Y'all really outdid yourself on that one. Now, I love that right there. That's some good stuff. So, we're going to talk about covenants. Captain Uri, we're gonna open up with covenants.
+*[[30:04](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1804s)]* So, today we're going to discuss the covenants. We're going to start discuss colonization and we're going to discuss catastrophe. Oh, see, y'all didn't do a video. Oh, I blinked. Wait, wait, that's it. I just blinked. Let me see another one. Just blinked in that one. Oh, okay. All right. There we go. Right there. That's some good stuff right there. Oh, praises. Oh, sooky. Sooking now. That's some good stuff right there. You could at least comb Moses' hair, but it's all right. I'm not hating. I'm not hating. You could have put some clean clothes on us, too. But it's all right. OC. Love it. I love it. So, we got, oh, that's slavery. Okay. Okay. Okay. Oh, catastrophe right there. Oh yeah, this is some good stuff. Oh man, look. Look at the king. That's what I'm talking about. That's what I'm talking about. Oh, see y'all outdid yourself today. Y'all really outdid yourself on that one. Now, I love that right there. That's some good stuff. So, we're going to talk about covenants. Captain Uri, we're gonna open up with covenants.
 
-**[Genesis 17:1-8](/bible/genesis/17#v1)**  *[[31:37](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1897s)]*
+**[Genesis 17:1-8](/bible/genesis/17#v1)**  *[[31:51](https://www.youtube.com/watch?v=WaIcuHYexGs&t=1911s)]*
 
 > <sup>[1](/bible/genesis/17#v1)</sup> And when Abram was ninety years old and nine, the Lord appeared to Abram, and said unto him, I am the Almighty God; walk before me, and be thou perfect.
 
@@ -131,7 +131,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - and with his seed after him: And with, stress the right word, with his seed after him. So this lets you know Abraham being the father of many nations, Sarah being the mother of many nations is only referring to the Israelites. Everybody understand that right there. It should not be confusing.
 
 
-**[Romans 9:4-13](/bible/romans/9#v4)**  *[[36:45](https://www.youtube.com/watch?v=WaIcuHYexGs&t=2205s)]*
+**[Romans 9:4-13](/bible/romans/9#v4)**  *[[38:03](https://www.youtube.com/watch?v=WaIcuHYexGs&t=2283s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 >
@@ -212,7 +212,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - As it is written, Jacob have I loved, but Esau have I hated: And that statement had nothing to do with Jacob stealing a birthright, Esau giving up his birthright. It had nothing to do with that. God said, "I made my decision before they were even born." Everybody see that? I chose one to love and I chose one to hate. And Esau is the so-called white man. Okay. Jacob became the father of the 12 tribes of Israel. That's our daddy. Esau is the father of all Caucasians. Everybody understand that?
 
 
-**[Leviticus 26:44-46](/bible/leviticus/26#v44)**  *[[45:39](https://www.youtube.com/watch?v=WaIcuHYexGs&t=2739s)]*
+**[Leviticus 26:44-46](/bible/leviticus/26#v44)**  *[[46:16](https://www.youtube.com/watch?v=WaIcuHYexGs&t=2776s)]*
 
 > <sup>[44](/bible/leviticus/26#v44)</sup> And yet for all that, when they be in the land of their enemies, I will not cast them away, neither will I abhor them, to destroy them utterly, and to break my covenant with them: for I am the Lord their God.
 
@@ -235,7 +235,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - in mount Sinai by the hand of Moses: From there. Oh, it gets even deeper.
 
 
-**[Luke 1:68-75](/bible/luke/1#v68)**  *[[48:10](https://www.youtube.com/watch?v=WaIcuHYexGs&t=2890s)]*
+**[Luke 1:68-75](/bible/luke/1#v68)**  *[[48:33](https://www.youtube.com/watch?v=WaIcuHYexGs&t=2913s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -274,7 +274,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - all the days of our life: All the days of our life.
 
 
-**[Acts 3:25-26](/bible/acts/3#v25)**  *[[50:49](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3049s)]*
+**[Acts 3:25-26](/bible/acts/3#v25)**  *[[51:12](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3072s)]*
 
 > <sup>[25](/bible/acts/3#v25)</sup> Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.
 
@@ -301,14 +301,14 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
     Give me that in Zechariah 12 for a side note as a precept. 12 and 7, I think it is. Is that it, Captain Uri? Is it seven? Cuz I'm not looking at it. That's why in Acts 3:26, unto you first, God having raised up his son Jesus, because they were sent to the kingdom of Judah first. That's why he went to Judah first, so that the other tribes don't magnify themselves against the kingdom of Judah.
 
 
-**[Romans 9:4](/bible/romans/9#v4)**  *[[52:37](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3157s)]*
+**[Romans 9:4](/bible/romans/9#v4)**  *[[53:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3187s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
 - Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises: We read Romans 9 and 4, right? That's only for the Israelites. Romans 9 just kills all heresies out there. And there's a lot of heresies out there.
 
 
-**[Romans 11:26-27](/bible/romans/11#v26)**  *[[53:29](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3209s)]*
+**[Romans 11:26-27](/bible/romans/11#v26)**  *[[53:41](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3221s)]*
 
 > <sup>[26](/bible/romans/11#v26)</sup> And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:
 
@@ -323,7 +323,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - when I shall take away their sins: When I shall take away their sins. The read is very important on the street. The reader must stress the right words. You just can't read it like a novel. You got to stress the right words. Add some, what is it called? When you put an octave, emphasis on certain words. Raise your voice to a higher octave on certain words.
 
 
-**[Jeremiah 31:31-34](/bible/jeremiah/31#v31)**  *[[56:42](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3402s)]*
+**[Jeremiah 31:31-34](/bible/jeremiah/31#v31)**  *[[56:58](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3418s)]*
 
 > <sup>[31](/bible/jeremiah/31#v31)</sup> Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah:
 
@@ -346,9 +346,9 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - for I will forgive their iniquity, and I will remember their sin no more: Now notice it doesn't state why he would forgive our iniquity. That's not written in there. Not in this chapter. It just goes from the old covenant and jumps to the kingdom of heaven. And he said he's going to forgive us. Why? What happened between that? Anybody know, who got a clue? Oh, Carmelai. What happened and why the Lord would forgive us and we would inherit that kingdom of heaven on earth?
 
 
-*[[59:01](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3541s)]* Can you explain it to me a little better than that? Okay. You didn't mention anything that Christ did. You just said Christ came. We repented. That's wrong. Start again. And is it me? Am I going crazy? Wow. You're missing a huge part. Go have a seat. What? How you going to skip that? Yeah. Yeah. Okay. Thank you, Carlai. Christ died on a cross. Remember under the old covenant there was animal sacrifice. Christ came and fulfilled the law of sacrifice by his sacrifice. That's how we get forgiveness of sins. Everybody understand that? We cannot leave that out.
+*[[59:33](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3573s)]* Can you explain it to me a little better than that? Okay. You didn't mention anything that Christ did. You just said Christ came. We repented. That's wrong. Start again. And is it me? Am I going crazy? Wow. You're missing a huge part. Go have a seat. What? How you going to skip that? Yeah. Yeah. Okay. Thank you, Carlai. Christ died on a cross. Remember under the old covenant there was animal sacrifice. Christ came and fulfilled the law of sacrifice by his sacrifice. That's how we get forgiveness of sins. Everybody understand that? We cannot leave that out.
 
-**[Hebrews 8:6-7](/bible/hebrews/8#v6)**  *[[1:00:41](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3641s)]*
+**[Hebrews 8:6-7](/bible/hebrews/8#v6)**  *[[1:01:02](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3662s)]*
 
 > <sup>[6](/bible/hebrews/8#v6)</sup> But now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises.
 
@@ -359,16 +359,16 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - For if that first covenant had been faultless, then should no place have been sought for the second: The first covenant had faults in it. There were certain sins the animal sacrifice could not forgive you for. Let me give you an example.
 
 
-**[Leviticus 20:13](/bible/leviticus/20#v13)**  *[[1:01:40](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3700s)]*
+**[Leviticus 20:13](/bible/leviticus/20#v13)**  *[[1:01:55](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3715s)]*
 
 > <sup>[13](/bible/leviticus/20#v13)</sup> If a man also lie with mankind, as he lieth with a woman, both of them have committed an abomination: they shall surely be put to death; their blood shall be upon them.
 
 - they shall surely be put to death; their blood shall be upon them: I want somebody who can explain that verse. One hand is up. Only one hand, two hands. I want that brother right there with his head down, not looking at me. Yep. You just looked up. Tall brother. Yep. You're the tallest one in that row right there. Not you. Hey, light-skinned. Sit down. Not you. I want this guy right here. Give me your name. Where you from and your rank?
 
 
-*[[1:02:38](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3758s)]* Officer Manoa, Orlando. What's your rank? Officer 10. Okay. Officer 10. Explain Leviticus 20:13. Do you need us to read it again for you? Oh, God. First of all, speak with authority, brother. Explain a little better now so I know you understand it. They couldn't do what? What couldn't they do? What do you mean repent? What do you mean? How did they repent? Okay. So what had to happen? Right. Correct. Very good. Thank you. Give him a hand. You're all right. You know, OC was sweating over there. "Oh, Lord God, help me."
+*[[1:02:45](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3765s)]* Officer Manoa, Orlando. What's your rank? Officer 10. Okay. Officer 10. Explain Leviticus 20:13. Do you need us to read it again for you? Oh, God. First of all, speak with authority, brother. Explain a little better now so I know you understand it. They couldn't do what? What couldn't they do? What do you mean repent? What do you mean? How did they repent? Okay. So what had to happen? Right. Correct. Very good. Thank you. Give him a hand. You're all right. You know, OC was sweating over there. "Oh, Lord God, help me."
 
-**[Hebrews 8:6-13](/bible/hebrews/8#v6)**  *[[1:04:51](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3891s)]*
+**[Hebrews 8:6-13](/bible/hebrews/8#v6)**  *[[1:05:00](https://www.youtube.com/watch?v=WaIcuHYexGs&t=3900s)]*
 
 > <sup>[6](/bible/hebrews/8#v6)</sup> But now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises.
 >
@@ -399,11 +399,11 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - Now that which decayeth and waxeth old is ready to vanish away: All right. Who can explain that? Brother, right here next to Chunky. No, you're not next to Chunky. You're not sitting next to Chunky. Come on up here. Okay. You give me your name again. You know I'm bad with name. I know your face. I don't want to call you high voice, but
 
 
-*[[1:08:00](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4080s)]* No, I didn't say that. I said 8 and 13. When did it vanish away? Okay. So you're saying that when Christ died, they were not doing animal sacrifice in When did it decay? What did it say? Now that which decayeth and waxeth is ready to vanish away? When did it vanish away? Right. Correct. Because there was no more high priests. There was no more Levites. There was no more temple. Thank you. Have a seat. It was all destroyed because all through the book of Acts, you see them going back and forth about sacrificing. But when 70 AD came, it was finished. What you going to say, love? Oh, he was Levi. Okay. Good. Good going, Levi. All right. So, everybody understands that, right?
+*[[1:08:24](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4104s)]* No, I didn't say that. I said 8 and 13. When did it vanish away? Okay. So you're saying that when Christ died, they were not doing animal sacrifice in When did it decay? What did it say? Now that which decayeth and waxeth is ready to vanish away? When did it vanish away? Right. Correct. Because there was no more high priests. There was no more Levites. There was no more temple. Thank you. Have a seat. It was all destroyed because all through the book of Acts, you see them going back and forth about sacrificing. But when 70 AD came, it was finished. What you going to say, love? Oh, he was Levi. Okay. Good. Good going, Levi. All right. So, everybody understands that, right?
 
-*[[1:09:42](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4182s)]* Cuz remember the argument was, when you read like Acts 15, Acts 10, Acts 15, Acts 20, 21, animal sacrifice or Christ. Animal sacrifice or Christ. They were still going back and forth, forth and back about that. When 70 AD came, all they had left was Christ. That was it. Everybody understands that, right?
+*[[1:09:59](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4199s)]* Cuz remember the argument was, when you read like Acts 15, Acts 10, Acts 15, Acts 20, 21, animal sacrifice or Christ. Animal sacrifice or Christ. They were still going back and forth, forth and back about that. When 70 AD came, all they had left was Christ. That was it. Everybody understands that, right?
 
-**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[1:09:42](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4182s)]*
+**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[1:10:29](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4229s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -414,7 +414,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - and bring upon themselves swift destruction: I'm going to give you an example, like when Officer Carmealai was up, remember I said you missed a big chunk. Something happened between the old covenant and the kingdom being established. There's some history in there. You have to bring in the sacrifice Christ did for the nation of Israel. Everybody understands that? Okay. Because remember what John said about Christ. Behold the lamb of God which taketh away the sins of the world. Very, very important. Everybody understand that, right? So you have teachers today that will deny Christ sacrifice. Okay. They'll say, I heard a dumb Israelite teacher this morning say, we're not under the new covenant. We're under the old covenant of grace. So I was scratching my head. I said, "Oh, covenant of grace." I said, "What is he talking about? Where's that even written at? It ain't even written." And you want to call yourselves apostles. You're a dummy.
 
 
-**[John 1:17-18](/bible/john/1#v17)**  *[[1:11:22](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4282s)]*
+**[John 1:17-18](/bible/john/1#v17)**  *[[1:12:40](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4360s)]*
 
 > <sup>[17](/bible/john/1#v17)</sup> For the law was given by Moses, but grace and truth came by Jesus Christ.
 
@@ -425,7 +425,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 > <sup>[18](/bible/john/1#v18)</sup> No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.
 
 
-**[Romans 5:15](/bible/romans/5#v15)**  *[[1:12:17](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4337s)]*
+**[Romans 5:15](/bible/romans/5#v15)**  *[[1:13:13](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4393s)]*
 
 > <sup>[15](/bible/romans/5#v15)</sup> But not as the offence, so also is the free gift. For if through the offence of one many be dead, much more the grace of God, and the gift by grace, which is by one man, Jesus Christ, hath abounded unto many.
 
@@ -440,14 +440,14 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - Jesus Christ, hath abounded unto many: So grace comes by Christ, not Moses. So don't say grace comes by the old covenant. No, no, no, not at all.
 
 
-**[Ephesians 4:7](/bible/ephesians/4#v7)**  *[[1:13:13](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4393s)]*
+**[Ephesians 4:7](/bible/ephesians/4#v7)**  *[[1:14:08](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4448s)]*
 
 > <sup>[7](/bible/ephesians/4#v7)</sup> But unto every one of us is given grace according to the measure of the gift of Christ.
 
 - But unto every one of us is given grace according to the measure of the gift of Christ: Grace comes by Christ. That's the new covenant by Christ. You cannot ignore that. And there are a lot of false teachers out here denying the Lord that bought them. Okay. But these are the same ones that want to debate everybody. "I want to debate you. I want to." No, no, no, no. We have the truth and you don't. Stop it. Just follow along. Just follow along.
 
 
-**[Hebrews 12:24](/bible/hebrews/12#v24)**  *[[1:14:15](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4455s)]*
+**[Hebrews 12:24](/bible/hebrews/12#v24)**  *[[1:14:52](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4492s)]*
 
 > <sup>[24](/bible/hebrews/12#v24)</sup> And to Jesus the mediator of the new covenant, and to the blood of sprinkling, that speaketh better things than that of Abel.
 
@@ -456,7 +456,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - and to the blood of sprinkling, that speaketh better things than that of Abel: So Jesus, the mediator of the new covenant and to the blood of sprinkling pertains when he died on the cross. Y'all understand that? I hope you people at home understand that. Stop listening, cuz some, especially you single sisters all over the place looking for a man, looking for a husband, and you listening to these dumb Israelites on YouTube talking about you under the old covenant. Get your goat, sister. Get your goat back. Simple as hell.
 
 
-**[Matthew 26:26-29](/bible/matthew/26#v26)**  *[[1:15:54](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4554s)]*
+**[Matthew 26:26-29](/bible/matthew/26#v26)**  *[[1:16:13](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4573s)]*
 
 > <sup>[26](/bible/matthew/26#v26)</sup> And as they were eating, Jesus took bread, and blessed it, and brake it, and gave it to the disciples, and said, Take, eat; this is my body.
 
@@ -473,7 +473,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - until that day when I drink it new with you in my Father’s kingdom: Because that's where we're going to be under the bond of the new covenant when there will be no more, "Oh, I messed up. I'm sorry. Please forgive me." Those days it's going to be over. Right now we're under the new covenant of grace. This is grace which came by who? Christ. We're under that. Okay. Which is still the beginning initial stage of the new covenant. But when the kingdom comes, all that, "I'm sorry, please forgive me," it's over. Everybody understand that?
 
 
-**[1 Corinthians 11:23-26](/bible/1-corinthians/11#v23)**  *[[1:17:42](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4662s)]*
+**[1 Corinthians 11:23-26](/bible/1-corinthians/11#v23)**  *[[1:18:03](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4683s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 >
@@ -492,7 +492,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - ye do shew the Lord’s death till he come: That's what it symbolizes, the Lord's death. That's the new testament, the new covenant. Everybody understand that, right?
 
 
-**[2 Corinthians 3:4-6](/bible/2-corinthians/3#v4)**  *[[1:19:25](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4765s)]*
+**[2 Corinthians 3:4-6](/bible/2-corinthians/3#v4)**  *[[1:19:45](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4785s)]*
 
 > <sup>[4](/bible/2-corinthians/3#v4)</sup> And such trust have we through Christ to God-ward:
 >
@@ -517,7 +517,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - but the spirit giveth life: But the spirit of Christ gives life. Everybody understand that, right?
 
 
-**[2 Corinthians 4:1-2](/bible/2-corinthians/4#v1)**  *[[1:20:59](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4859s)]*
+**[2 Corinthians 4:1-2](/bible/2-corinthians/4#v1)**  *[[1:21:17](https://www.youtube.com/watch?v=WaIcuHYexGs&t=4877s)]*
 
 > <sup>[1](/bible/2-corinthians/4#v1)</sup> Therefore seeing we have this ministry, as we have received mercy, we faint not;
 
@@ -538,17 +538,17 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - but by manifestation of the truth commending ourselves to every man’s conscience in the sight of God: We got to commend ourselves to every man's conscience in the sight of God. What we're teaching, we must live. And you must see by our example. We live, we preach it, we live it, we apply it. Study, pray, apply. We're not saying nobody don't mess up. Brothers mess up. But don't faint. Don't give up. Everybody understand that, right?
 
 
-**[Romans 1:28](/bible/romans/1#v28)**  *[[1:25:49](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5149s)]*
+**[Romans 1:28](/bible/romans/1#v28)**  *[[1:26:39](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5199s)]*
 
 > <sup>[28](/bible/romans/1#v28)</sup> And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;
 
 
-**[Romans 1:26](/bible/romans/1#v26)**  *[[1:26:49](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5209s)]*
+**[Romans 1:26](/bible/romans/1#v26)**  *[[1:27:22](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5242s)]*
 
 > <sup>[26](/bible/romans/1#v26)</sup> For this cause God gave them up unto vile affections: for even their women did change the natural use into that which is against nature:
 
 
-**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:29:01](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5341s)]*
+**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:29:08](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5348s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 
@@ -563,23 +563,23 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them: Because once the gospel of the glorious light shines unto you, what will you do? Repent. Repent. But you run from the glorious light of the gospel. You run from it.
 
 
-*[[1:29:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5386s)]* **Colonialism** — We touched on covenants. Now we're going to talk about colonialism. Write that down. Colonialism. Remember the class is from covenants to colonialism, or colonization, to catastrophe. So now we're touching on colonialism.
+*[[1:30:17](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5417s)]* **Colonialism** — We touched on covenants. Now we're going to talk about colonialism. Write that down. Colonialism. Remember the class is from covenants to colonialism, or colonization, to catastrophe. So now we're touching on colonialism.
 
-**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[1:30:30](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5430s)]*
+**[Jeremiah 22:13](/bible/jeremiah/22#v13)**  *[[1:30:47](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5447s)]*
 
 > <sup>[13](/bible/jeremiah/22#v13)</sup> Woe unto him that buildeth his house by unrighteousness, and his chambers by wrong; that useth his neighbour’s service without wages, and giveth him not for his work;
 
 - that useth his neighbour’s service without wages, and giveth him not for his work: Jeremiah 22:13, I want to show you what King Shallum did. He ruled for 3 months. And it wasn't just him, but in Jeremiah 22, it tells you what this king did. Now, that was wicked. That's some wicked stuff right there. But it wasn't just Shallum or some of the wicked kings of Israel that did that. On a greater scale, you had the other nations do it to us when we went into captivity. Watch what happened.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:31:23](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5483s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:31:27](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5487s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - that all these curses shall come upon thee, and overtake thee: So if we break God's commandments, curses would fall upon us. Now let's get colonialism in verse 30.
 
 
-**[Deuteronomy 28:30-34](/bible/deuteronomy/28#v30)**  *[[1:31:23](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5483s)]*
+**[Deuteronomy 28:30-34](/bible/deuteronomy/28#v30)**  *[[1:31:49](https://www.youtube.com/watch?v=WaIcuHYexGs&t=5509s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
@@ -614,7 +614,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - So that thou shalt be mad for the sight of thine eyes: So we ain't just mad because of what we see the white men doing. We're mad at the condition of our people. Look at the women. They're wearing white women hair, hyena hair, putting plastic in their booties. Talking about, "I got a BBL." They're wearing spider eyelashes. They got fake titties. I said, "What the hell?" They are monsters. They are the bride of Frankenstein. Y'all never seen the movies? You had Frankenstein. He wanted a wife and they made the bride of Frankenstein. She is the bride of Frankenstein. These women are monsters cuz they're married to monsters. So the Bible says, so that you would be what, Uri? She got a divorce. She said with her BBL, her butt stinks. She said her booty stinks. And she said, "I ain't talking about my booty hole. I'm talking about the buttocks itself." The plastic they put in there had a fume and aroma that ran her husband out the house. He said, "I got to get out of here. This smell like, you know, stuff." Look at this. This supposed to make you mad. And by you getting mad, brothers, guess what? That's going to help your teaching. A lot of y'all teach. I remember we used to ask Ariel, our elder, we said, "How come when you teach, crowd come around, but when we teach, nobody listens?" He said, "Cuz y'all not mad. You got to get mad. You ain't mad for the side of your eyes." He said, "Y'all like what you see. You see the girl walk down with a BBL, 'Shalom, sister.'" He'd go up there and curse them out. And then the crowd come up. He said, "You're not mad yet." We said, when you get mad, you see the difference.
 
 
-**[Jeremiah 2:21-22](/bible/jeremiah/2#v21)**  *[[1:42:10](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6130s)]*
+**[Jeremiah 2:21-22](/bible/jeremiah/2#v21)**  *[[1:42:33](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6153s)]*
 
 > <sup>[21](/bible/jeremiah/2#v21)</sup> Yet I had planted thee a noble vine, wholly a right seed: how then art thou turned into the degenerate plant of a strange vine unto me?
 
@@ -627,7 +627,7 @@ Reading from Legalism, a definition on screen · read by Captain Uri  *[[27:04](
 - For though thou wash thee with nitre: Oh, that's all I wanted.
 
 
-**[Leviticus 26:36-39](/bible/leviticus/26#v36)**  *[[1:43:01](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6181s)]*
+**[Leviticus 26:36-39](/bible/leviticus/26#v36)**  *[[1:43:30](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6210s)]*
 
 > <sup>[36](/bible/leviticus/26#v36)</sup> And upon them that are left alive of you I will send a faintness into their hearts in the lands of their enemies; and the sound of a shaken leaf shall chase them; and they shall flee, as fleeing from a sword; and they shall fall when none pursueth.
 
@@ -685,7 +685,7 @@ Reading from Pine away, a definition on screen · read by Captain Uri  *[[1:47:0
 </div>
 
 
-**[Leviticus 26:39-42](/bible/leviticus/26#v39)**  *[[1:49:50](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6590s)]*
+**[Leviticus 26:39-42](/bible/leviticus/26#v39)**  *[[1:50:12](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6612s)]*
 
 > <sup>[39](/bible/leviticus/26#v39)</sup> And they that are left of you shall pine away in their iniquity in your enemies’ lands; and also in the iniquities of their fathers shall they pine away with them.
 
@@ -716,14 +716,14 @@ Reading from Pine away, a definition on screen · read by Captain Uri  *[[1:47:0
 - and I will remember the land: And I will remember the land.
 
 
-**[Proverbs 22:28](/bible/proverbs/22#v28)**  *[[1:52:09](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6729s)]*
+**[Proverbs 22:28](/bible/proverbs/22#v28)**  *[[1:52:52](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6772s)]*
 
 > <sup>[28](/bible/proverbs/22#v28)</sup> Remove not the ancient landmark, which thy fathers have set.
 
 - which thy fathers have set: Which thy fathers have set. Now that's a law. Write this, Deuteronomy 19:14. That's a law.
 
 
-**[Job 24:13](/bible/job/24#v13)**  *[[1:53:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6787s)]*
+**[Job 24:13](/bible/job/24#v13)**  *[[1:53:23](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6803s)]*
 
 > <sup>[13](/bible/job/24#v13)</sup> They are of those that rebel against the light; they know not the ways thereof, nor abide in the paths thereof.
 
@@ -736,7 +736,7 @@ Reading from Pine away, a definition on screen · read by Captain Uri  *[[1:47:0
     Give me Proverbs 6:23. Just give me the light. See that? And the law is light. Put that in, Cap. So it says they are those that rebel against the light. They rebel against God's laws.
 
 
-**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[1:53:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6787s)]*
+**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[1:54:12](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6852s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 
@@ -753,7 +753,7 @@ Reading from Pine away, a definition on screen · read by Captain Uri  *[[1:47:0
 - and castest my words behind thee: And they cast the words of God behind them. They don't obey nothing. They want to say they're God's people in name only, but not in deed.
 
 
-**[Job 24:13-15](/bible/job/24#v13)**  *[[1:54:52](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6892s)]*
+**[Job 24:13-15](/bible/job/24#v13)**  *[[1:55:28](https://www.youtube.com/watch?v=WaIcuHYexGs&t=6928s)]*
 
 > <sup>[13](/bible/job/24#v13)</sup> They are of those that rebel against the light; they know not the ways thereof, nor abide in the paths thereof.
 
@@ -792,7 +792,7 @@ Reading from Pine away, a definition on screen · read by Captain Uri  *[[1:47:0
 
 <div class="reading">
 
-Reading from In the Pillory, the Tale of the Borgia Pope in Nine Crowded Chapters, by John Bond (as read on screen) · read by Captain Uri  *[[1:57:39](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7059s)]*
+Reading from In the Pillory, the Tale of the Borgia Pope in Nine Crowded Chapters, by John Bond (as read on screen) · read by Captain Uri  *[[1:58:15](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7095s)]*
 
 > In the Pillory, the tale of the Borgia Pope in Nine Crowded Chapters by John Bond.
 
@@ -807,7 +807,7 @@ Reading from In the Pillory, the Tale of the Borgia Pope in Nine Crowded Chapter
 </div>
 
 
-**[Job 24:15-16](/bible/job/24#v15)**  *[[1:58:39](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7119s)]*
+**[Job 24:15-16](/bible/job/24#v15)**  *[[1:59:19](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7159s)]*
 
 > <sup>[15](/bible/job/24#v15)</sup> The eye also of the adulterer waiteth for the twilight, saying, No eye shall see me: and disguiseth his face.
 
@@ -818,7 +818,7 @@ Reading from In the Pillory, the Tale of the Borgia Pope in Nine Crowded Chapter
 - In the dark they dig through houses, which they had marked for themselves in the daytime: Watch this. In the dark. What does that part mean? This goes into deeper with colonialism. Give me the first thing about the Dutch. I'm going to give you an example. This is this, when it says in the dark they dig through houses which they have marked for themselves in the daytime. They know not the light. Give me Micah 2:1 and 2. How could I forget this one? This is a precept with it.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:59:32](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7172s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[2:00:14](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7214s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -837,7 +837,7 @@ Reading from In the Pillory, the Tale of the Borgia Pope in Nine Crowded Chapter
 
 <div class="reading">
 
-Reading from The Dutch in South Africa, on screen · read by Captain Uri  *[[2:02:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7368s)]*
+Reading from The Dutch in South Africa, on screen · read by Captain Uri  *[[2:02:51](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7371s)]*
 
 > The Dutch began colonizing South Africa in 1652 with the establishment of a settlement in Cape Town by the Dutch East India Company.
 >
@@ -852,16 +852,16 @@ Reading from The Dutch in South Africa, on screen · read by Captain Uri  *[[2:0
 </div>
 
 
-*[[2:04:27](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7467s)]* We're going to talk about America. Write this down. America 1776. So, we talked about South Africa. 1652, the Dutch came. 1776 came America.
+*[[2:05:01](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7501s)]* We're going to talk about America. Write this down. America 1776. So, we talked about South Africa. 1652, the Dutch came. 1776 came America.
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[2:06:36](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7596s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[2:07:04](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7624s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
 - because it is in the power of their hand: Hey, remember in Micah 2, Captain Uri, Micah 2, did it say it was in the power of their hand? I'm going to give you a precept. For it is in the power of their hand.
 
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[2:07:13](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7633s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[2:07:25](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7645s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -876,9 +876,9 @@ Reading from The Dutch in South Africa, on screen · read by Captain Uri  *[[2:0
 - but they had no comforter: But we have no comforter. So on the side of the oppressor is power, political power, economic power, military power. And we have none of that.
 
 
-*[[2:08:02](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7682s)]* Go back. You read Daniel 7 about America 1776. Can you find me the pyramid and the back of the dollar bill? The pyramid. Deacon as touched on this in his class. I just want to touch on it one more again for a second. Yeah. That's it. That's it. Annuit coeptis, our enterprise success. Novus means new, ordo means order, seclorum means world. New world order. Bottom of the pyramids, 1776. That's when America was founded. 1776. You got the all-seeing eye at the top. They are what they call a shadow government, or some people call it the Illuminati, that runs this country. Trump doesn't run the country. Trump's under orders.
+*[[2:08:09](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7689s)]* Go back. You read Daniel 7 about America 1776. Can you find me the pyramid and the back of the dollar bill? The pyramid. Deacon as touched on this in his class. I just want to touch on it one more again for a second. Yeah. That's it. That's it. Annuit coeptis, our enterprise success. Novus means new, ordo means order, seclorum means world. New world order. Bottom of the pyramids, 1776. That's when America was founded. 1776. You got the all-seeing eye at the top. They are what they call a shadow government, or some people call it the Illuminati, that runs this country. Trump doesn't run the country. Trump's under orders.
 
-**[Daniel 7:7](/bible/daniel/7#v7)**  *[[2:08:56](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7736s)]*
+**[Daniel 7:7](/bible/daniel/7#v7)**  *[[2:09:02](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7742s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -891,7 +891,7 @@ Reading from The Dutch in South Africa, on screen · read by Captain Uri  *[[2:0
 
 <div class="reading">
 
-Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7792s)]*
+Reading from SPQR, on screen · read by Captain Uri  *[[2:10:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7807s)]*
 
 > SPQR stands for Senatus Populusque Romanus, which translates to the Senate and People of Rome in Latin.
 
@@ -900,14 +900,14 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 </div>
 
 
-**[Daniel 7:8](/bible/daniel/7#v8)**  *[[2:09:52](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7792s)]*
+**[Daniel 7:8](/bible/daniel/7#v8)**  *[[2:10:27](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7827s)]*
 
 > <sup>[8](/bible/daniel/7#v8)</sup> I considered the horns, and, behold, there came up among them another little horn, before whom there were three of the first horns plucked up by the roots: and, behold, in this horn were eyes like the eyes of man, and a mouth speaking great things.
 
 - I considered the horns, and, behold, there came up among them another little horn: This is America. This other little horn is the United States of America. But what I want y'all to see is that it doesn't give the animal symbol in verse 7 and 8. But when you read, jump up, verse three.
 
 
-**[Daniel 7:3-6](/bible/daniel/7#v3)**  *[[2:10:47](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7847s)]*
+**[Daniel 7:3-6](/bible/daniel/7#v3)**  *[[2:10:52](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7852s)]*
 
 > <sup>[3](/bible/daniel/7#v3)</sup> And four great beasts came up from the sea, diverse one from another.
 
@@ -926,7 +926,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - and lo another, like a leopard: The leopard was the Greeks. That was Alexander and the Greeks. So when we get to verse seven and 8, it does not describe the animal symbol.
 
 
-**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[2:11:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7908s)]*
+**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[2:11:49](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7909s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 >
@@ -935,7 +935,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - before whom there were three of the first horns plucked up by the roots: Right there. So, it never gives you the animal symbol. So we have to go to Second Esdras as a precept, 12 and 10. 2 Esdras 12. Second Esdras to get the animal symbol.
 
 
-**[2 Esdras 12:10-12](/bible/2-esdras/12#v10)**  *[[2:12:35](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7955s)]*
+**[2 Esdras 12:10-12](/bible/2-esdras/12#v10)**  *[[2:12:33](https://www.youtube.com/watch?v=WaIcuHYexGs&t=7953s)]*
 
 > <sup>[10](/bible/2-esdras/12#v10)</sup> And he said unto me, This is the interpretation of the vision:
 >
@@ -948,7 +948,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - therefore now I declare it unto thee: Now go back to the Roman symbol. Rome symbol was the eagle too. So from Rome, we always say, let y'all know America is an extension of ancient Rome. Yep, there's the eagle at the top. There you go. United States of America. That damn eagle. That eagle.
 
 
-**[Daniel 7:8](/bible/daniel/7#v8)**  *[[2:14:15](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8055s)]*
+**[Daniel 7:8](/bible/daniel/7#v8)**  *[[2:14:37](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8077s)]*
 
 > <sup>[8](/bible/daniel/7#v8)</sup> I considered the horns, and, behold, there came up among them another little horn, before whom there were three of the first horns plucked up by the roots: and, behold, in this horn were eyes like the eyes of man, and a mouth speaking great things.
 
@@ -961,7 +961,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - and a mouth speaking great things: That mouth speaking great things is their communication. That's their internet. That's their radio. That's how they communicate. That's that mouth speaking great things. And with that mouth, they speak a lot of blasphemy. We're gonna read that, too. Jump down to verse 19. We're talking about America. 1776.
 
 
-**[Daniel 7:19-21](/bible/daniel/7#v19)**  *[[2:15:53](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8153s)]*
+**[Daniel 7:19-21](/bible/daniel/7#v19)**  *[[2:16:16](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8176s)]*
 
 > <sup>[19](/bible/daniel/7#v19)</sup> Then I would know the truth of the fourth beast, which was diverse from all the others, exceeding dreadful, whose teeth were of iron, and his nails of brass; which devoured, brake in pieces, and stamped the residue with his feet;
 
@@ -990,7 +990,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - and prevailed against them: They enslaved us. They conquered us and enslaved us. That's the United States of America.
 
 
-**[Daniel 7:23-25](/bible/daniel/7#v23)**  *[[2:19:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8386s)]*
+**[Daniel 7:23-25](/bible/daniel/7#v23)**  *[[2:20:04](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8404s)]*
 
 > <sup>[23](/bible/daniel/7#v23)</sup> Thus he said, The fourth beast shall be the fourth kingdom upon earth, which shall be diverse from all kingdoms, and shall devour the whole earth, and shall tread it down, and break it in pieces.
 >
@@ -1015,7 +1015,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - until a time and times and the dividing of time: 100 and 200. That's a total of 350 years.
 
 
-**[Revelation 17:10-11](/bible/revelation/17#v10)**  *[[2:22:00](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8520s)]*
+**[Revelation 17:10-11](/bible/revelation/17#v10)**  *[[2:22:21](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8541s)]*
 
 > <sup>[10](/bible/revelation/17#v10)</sup> And there are seven kings: five are fallen, and one is, and the other is not yet come; and when he cometh, he must continue a short space.
 
@@ -1036,7 +1036,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - and goeth into perdition: And goeth into destruction. That's America. So, it's telling you that this eighth head is destined to be annihilated, destroyed. Everybody got that? That's what it means. Goeth into perdition. That's the same thing as Second Thessalonians 2. Give me that. You just read it quick. It ain't my topic, but since I use the same word, perdition.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:23:54](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8634s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[2:24:31](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8671s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -1049,7 +1049,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 - the son of perdition: I see that son of perdition. The son of perdition is the same.
 
 
-**[Revelation 17:8](/bible/revelation/17#v8)**  *[[2:24:41](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8681s)]*
+**[Revelation 17:8](/bible/revelation/17#v8)**  *[[2:25:01](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8701s)]*
 
 > <sup>[8](/bible/revelation/17#v8)</sup> The beast that thou sawest was, and is not; and shall ascend out of the bottomless pit, and go into perdition: and they that dwell on the earth shall wonder, whose names were not written in the book of life from the foundation of the world, when they behold the beast that was, and is not, and yet is.
 
@@ -1062,7 +1062,7 @@ Reading from SPQR, on screen · read by Captain Uri  *[[2:09:52](https://www.you
 
 <div class="reading">
 
-Reading from Huffington Post, on Nat Turner's skull · read by Captain Uri  *[[2:25:29](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8729s)]*
+Reading from Huffington Post, on Nat Turner's skull · read by Captain Uri  *[[2:25:56](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8756s)]*
 
 > Nat Turner skull to be returned to descendants after nearly 200 years.
 
@@ -1091,7 +1091,7 @@ Reading from Huffington Post, on Nat Turner's skull · read by Captain Uri  *[[2
 
 <div class="reading">
 
-Reading from Wikipedia, Genocide of indigenous peoples · read by Captain Uri  *[[2:28:03](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8883s)]*
+Reading from Wikipedia, Genocide of indigenous peoples · read by Captain Uri  *[[2:28:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=8928s)]*
 
 > Genocide of indigenous peoples.
 >
@@ -1130,7 +1130,7 @@ Reading from Wikipedia, Genocide of indigenous peoples · read by Captain Uri  *
 
 <div class="reading">
 
-Reading from Skull and Bones and Geronimo's skull, on screen · read by Captain Uri  *[[2:33:13](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9193s)]*
+Reading from Skull and Bones and Geronimo's skull, on screen · read by Captain Uri  *[[2:33:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9226s)]*
 
 > The modern-day secret society. Skull and Bones.
 
@@ -1179,7 +1179,7 @@ Reading from Skull and Bones and Geronimo's skull, on screen · read by Captain 
 </div>
 
 
-**[Nahum 3:4](/bible/nahum/3#v4)**  *[[2:40:17](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9617s)]*
+**[Nahum 3:4](/bible/nahum/3#v4)**  *[[2:40:34](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9634s)]*
 
 > <sup>[4](/bible/nahum/3#v4)</sup> Because of the multitude of the whoredoms of the wellfavoured harlot, the mistress of witchcrafts, that selleth nations through her whoredoms, and families through her witchcrafts.
 
@@ -1192,9 +1192,9 @@ Reading from Skull and Bones and Geronimo's skull, on screen · read by Captain 
 - and families through her witchcrafts: Through her witchcrafts.
 
 
-*[[2:43:15](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9795s)]* This is the layout of Washington DC. That's the actual layout right there. Cuz one of the streets, it doesn't connect, but it is the pentagram. And when you go back out to the one you just had up there, you had the, what's that called on the right? The compass and square, the Masonic symbol right there. All of this is witchcraft. The layouts of Washington DC. These streets were laid out for a series of purpose of witchcraft. Washington Monument, the Capitol, all of that was laid out for reasons of witchcraft.
+*[[2:43:38](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9818s)]* This is the layout of Washington DC. That's the actual layout right there. Cuz one of the streets, it doesn't connect, but it is the pentagram. And when you go back out to the one you just had up there, you had the, what's that called on the right? The compass and square, the Masonic symbol right there. All of this is witchcraft. The layouts of Washington DC. These streets were laid out for a series of purpose of witchcraft. Washington Monument, the Capitol, all of that was laid out for reasons of witchcraft.
 
-**[Isaiah 47:9-13](/bible/isaiah/47#v9)**  *[[2:44:10](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9850s)]*
+**[Isaiah 47:9-13](/bible/isaiah/47#v9)**  *[[2:44:34](https://www.youtube.com/watch?v=WaIcuHYexGs&t=9874s)]*
 
 > <sup>[9](/bible/isaiah/47#v9)</sup> But these two things shall come to thee in a moment in one day, the loss of children, and widowhood: they shall come upon thee in their perfection for the multitude of thy sorceries, and for the great abundance of thine enchantments.
 
@@ -1233,7 +1233,7 @@ Reading from Skull and Bones and Geronimo's skull, on screen · read by Captain 
 > <sup>[13](/bible/isaiah/47#v13)</sup> Thou art wearied in the multitude of thy counsels. Let now the astrologers, the stargazers, the monthly prognosticators, stand up, and save thee from these things that shall come upon thee.
 
 
-**[Isaiah 47:12-13](/bible/isaiah/47#v12)**  *[[2:51:57](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10317s)]*
+**[Isaiah 47:12-13](/bible/isaiah/47#v12)**  *[[2:52:38](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10358s)]*
 
 > <sup>[12](/bible/isaiah/47#v12)</sup> Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast laboured from thy youth; if so be thou shalt be able to profit, if so be thou mayest prevail.
 
@@ -1244,11 +1244,11 @@ Reading from Skull and Bones and Geronimo's skull, on screen · read by Captain 
 - Let now the astrologers, the stargazers, the monthly prognosticators, stand up, and save thee from these things that shall come upon thee: God said all the witchcraft in the world, if they got, is not going to be able to save them.
 
 
-*[[2:53:32](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10412s)]* Australia 1778, 1788, I'm sorry. We're still dealing with colonialism.
+*[[2:54:19](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10459s)]* Australia 1778, 1788, I'm sorry. We're still dealing with colonialism.
 
 <div class="reading">
 
-Reading from Australia 1788, on screen  *[[2:54:22](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10462s)]*
+Reading from Australia 1788, on screen  *[[2:54:30](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10470s)]*
 
 > The British colonized Australia with the arrival of the first fleet in 1788. Specifically on January 26, 1788. Captain Arthur Phillip established a British colony at Sydney Cove, marking the beginning of British settlement. This day is now celebrated as Australia Day. While the initial settlement was at Botany Bay, the fleet soon moved to the more suitable Port Jackson where Sydney Cove is located. The colony of New South Wales was formally proclaimed by Governor Phillip on February 7th, 1788. The early years of the colony were challenging.
 
@@ -1269,7 +1269,7 @@ Reading from Australia 1788, on screen  *[[2:54:22](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from Canada 1867, on screen · read by Captain Uri  *[[2:56:11](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10571s)]*
+Reading from Canada 1867, on screen · read by Captain Uri  *[[2:56:24](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10584s)]*
 
 > July 1st, 1867. The Dominion of Canada came into existence on July 1st, 1867 when the British North America Act united three colonies, Nova Scotia, New Brunswick, and the province of Canada into a single country called Canada. The day was originally called Dominion Day, but it was later renamed Canada Day in 1982.
 
@@ -1310,7 +1310,7 @@ Reading from Canada 1867, on screen · read by Captain Uri  *[[2:56:11](https://
 
 <div class="reading">
 
-Reading from World Without Genocide, on the boarding schools · read by Captain Uri  *[[2:58:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10687s)]*
+Reading from World Without Genocide, on the boarding schools · read by Captain Uri  *[[2:58:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=10728s)]*
 
 > American and Canadian indigenous boarding schools and mass graves.
 
@@ -1371,7 +1371,7 @@ Reading from World Without Genocide, on the boarding schools · read by Captain 
 
 <div class="reading">
 
-Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11039s)]*
+Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:04:36](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11076s)]*
 
 > What 14 countries attended the Berlin conference?
 
@@ -1384,9 +1384,9 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 </div>
 
 
-*[[3:04:58](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11098s)]* Give me the map. Can you zoom in on the key, the key to the bottom left? That's the key, so we know what we're looking at. So, the pink is what the British took. What is that, pink or more? What color is that? You got the more pinker one, British Egyptian. The French took the, what color is that? Tan or beige? Portuguese took the light purple. Spanish took the yellow. Italians took the green. Belgian took the, what color is that? Orange. Germany took the one with the red highlight around it, and you had independent countries. Okay, pull out so we can see the whole thing. Look at that. They split the country up between Europeans. And no, black people were not invited to this meeting, cuz they were discussing stealing the land.
+*[[3:05:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11107s)]* Give me the map. Can you zoom in on the key, the key to the bottom left? That's the key, so we know what we're looking at. So, the pink is what the British took. What is that, pink or more? What color is that? You got the more pinker one, British Egyptian. The French took the, what color is that? Tan or beige? Portuguese took the light purple. Spanish took the yellow. Italians took the green. Belgian took the, what color is that? Orange. Germany took the one with the red highlight around it, and you had independent countries. Okay, pull out so we can see the whole thing. Look at that. They split the country up between Europeans. And no, black people were not invited to this meeting, cuz they were discussing stealing the land.
 
-**[Daniel 11:39](/bible/daniel/11#v39)**  *[[3:05:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11148s)]*
+**[Daniel 11:39](/bible/daniel/11#v39)**  *[[3:06:23](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11183s)]*
 
 > <sup>[39](/bible/daniel/11#v39)</sup> Thus shall he do in the most strong holds with a strange god, whom he shall acknowledge and increase with glory: and he shall cause them to rule over many, and shall divide the land for gain.
 
@@ -1399,9 +1399,9 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 
 *[[3:06:41](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11201s)]* **In The News: Video of Jerusalem in 1925, played with the volume cut** — This is Jerusalem. That's the British. 1925. I want you to see you had white people, Arabs, and black people over there in 1925. Look at those black people right there. Look, look. And they want you to believe nobody was there. It was empty.
 
-*[[3:07:45](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11265s)]* Right. Exactly. So they also divided the land of Israel up.
+*[[3:08:25](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11305s)]* Right. Exactly. So they also divided the land of Israel up.
 
-**[Amos 7:17](/bible/amos/7#v17)**  *[[3:07:45](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11265s)]*
+**[Amos 7:17](/bible/amos/7#v17)**  *[[3:08:42](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11322s)]*
 
 > <sup>[17](/bible/amos/7#v17)</sup> Therefore thus saith the Lord; Thy wife shall be an harlot in the city, and thy sons and thy daughters shall fall by the sword, and thy land shall be divided by line; and thou shalt die in a polluted land: and Israel shall surely go into captivity forth of his land.
 
@@ -1416,16 +1416,16 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 - and Israel shall surely go into captivity forth of his land: Here we are in the United States of America, and not just here but other lands. So the land was divided just like the continent of Africa was divided.
 
 
-*[[3:09:30](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11370s)]* **Catastrophe** — Now let's talk about catastrophe. I'm going to rush through this for time. Say catastrophe. First off, when you understand catastrophe, get Ezekiel 5 and 5. Jerusalem is the center of the earth, is the center of all nations.
+*[[3:09:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11386s)]* **Catastrophe** — Now let's talk about catastrophe. I'm going to rush through this for time. Say catastrophe. First off, when you understand catastrophe, get Ezekiel 5 and 5. Jerusalem is the center of the earth, is the center of all nations.
 
-**[Ezekiel 5:5](/bible/ezekiel/5#v5)**  *[[3:09:30](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11370s)]*
+**[Ezekiel 5:5](/bible/ezekiel/5#v5)**  *[[3:10:10](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11410s)]*
 
 > <sup>[5](/bible/ezekiel/5#v5)</sup> Thus saith the Lord God; This is Jerusalem: I have set it in the midst of the nations and countries that are round about her.
 
 - I have set it in the midst of the nations and countries that are round about her: So Jerusalem is the center of all nations.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[3:10:21](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11421s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[3:10:33](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11433s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -1438,7 +1438,7 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 - until the times of the Gentiles be fulfilled: Until Christ returns.
 
 
-**[Ezekiel 7:22-23](/bible/ezekiel/7#v22)**  *[[3:10:21](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11421s)]*
+**[Ezekiel 7:22-23](/bible/ezekiel/7#v22)**  *[[3:11:12](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11472s)]*
 
 > <sup>[22](/bible/ezekiel/7#v22)</sup> My face will I turn also from them, and they shall pollute my secret place: for the robbers shall enter into it, and defile it.
 
@@ -1449,7 +1449,7 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 - Make a chain: Make a chain. Meaning Israel would go into slavery. That's what it means. Make a chain. Wait, start at 21. Why I got 22?
 
 
-**[Ezekiel 7:21-24](/bible/ezekiel/7#v21)**  *[[3:11:21](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11481s)]*
+**[Ezekiel 7:21-24](/bible/ezekiel/7#v21)**  *[[3:11:35](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11495s)]*
 
 > <sup>[21](/bible/ezekiel/7#v21)</sup> And I will give it into the hands of the strangers for a prey, and to the wicked of the earth for a spoil; and they shall pollute it.
 
@@ -1484,7 +1484,7 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 - and their holy places shall be defiled: So we were ended. Our holy places were defiled.
 
 
-**[Joel 3:2](/bible/joel/3#v2)**  *[[3:12:40](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11560s)]*
+**[Joel 3:2](/bible/joel/3#v2)**  *[[3:13:03](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11583s)]*
 
 > <sup>[2](/bible/joel/3#v2)</sup> I will also gather all nations, and will bring them down into the valley of Jehoshaphat, and will plead with them there for my people and for my heritage Israel, whom they have scattered among the nations, and parted my land.
 
@@ -1495,41 +1495,41 @@ Reading from The Berlin Conference, on screen · read by Captain Uri  *[[3:03:59
 - and parted my land: And these other nations parted the land.
 
 
-*[[3:13:31](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11611s)]* Look, lower that banner so I can see with the dates. 1946, the green represents the Palestinians. The Palestinians had them vast. They had 94% of the land. 1946, look, the white is when the Israelis came in. The Israelis didn't just walk in and say, "Hey, we want to vote for the land." They came in with weapons. Where'd they get those weapons from? Britain and America. And they slaughtered the Palestinians. They got 43% of the land. Then look today. Israel today. The white is the Israelis occupied land. The red is the Israeli settlements. The green is the Palestinians. Look at that. They came with violence. That's what they did. It said loss of land. That one right there. That's it. Look what they did. It was the Palestinian right there. All that was called Palestine. All that yellow. Then the green came in. What year is that? Can you zoom in so I can see the dates at the bottom? I can't see. 1897. 1917. Then 1946. 1946. Now you see the yellow. Okay. Then what's that next year? 1947. Look, all the green expanded. Now that's the Israelis. Now look, what's the next year, Captain? 1948 to 1949. Now the green there is the Israelis and the yellow is the Palestinians. Then what's the next year? 1956. What's the next year? 1967. And what's the next one? The last one. Present day. Look at all the green. That's where the Israelis, the white man, took all that. Now, look at the Palestinians in the yellow.
+*[[3:13:30](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11610s)]* Look, lower that banner so I can see with the dates. 1946, the green represents the Palestinians. The Palestinians had them vast. They had 94% of the land. 1946, look, the white is when the Israelis came in. The Israelis didn't just walk in and say, "Hey, we want to vote for the land." They came in with weapons. Where'd they get those weapons from? Britain and America. And they slaughtered the Palestinians. They got 43% of the land. Then look today. Israel today. The white is the Israelis occupied land. The red is the Israeli settlements. The green is the Palestinians. Look at that. They came with violence. That's what they did. It said loss of land. That one right there. That's it. Look what they did. It was the Palestinian right there. All that was called Palestine. All that yellow. Then the green came in. What year is that? Can you zoom in so I can see the dates at the bottom? I can't see. 1897. 1917. Then 1946. 1946. Now you see the yellow. Okay. Then what's that next year? 1947. Look, all the green expanded. Now that's the Israelis. Now look, what's the next year, Captain? 1948 to 1949. Now the green there is the Israelis and the yellow is the Palestinians. Then what's the next year? 1956. What's the next year? 1967. And what's the next one? The last one. Present day. Look at all the green. That's where the Israelis, the white man, took all that. Now, look at the Palestinians in the yellow.
 
 *[[3:15:25](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11725s)]* **In The News: Video on the Rothschilds and the founding of Israel: "In 1917, the Rothschilds, the trillion dollar family that invented modern-day banking, used their money, power, and influence to strike a secret deal with the British government."** — So now, listen. The Rothschilds, Ro, right? Walter Rothschild. Roth means red, child means shield. Roth shield.
 
-*[[3:16:15](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11775s)]* **In The News: The same video: "However, for years the millions of Jews scattered around Europe had been trying to secure a large piece of land to start the country of Israel. But no matter how hard they tried, they got nothing."** — Look, wait, pause it. Back up a second. I just want you to look at the people. Okay, right there. How they go from this to taking over a whole country, cuz America gave these rats all kind of weapons and military tanks to go over there. They had nothing here and they went over and slaughtered. They became the Nazis. These are the Ashkin Nazis. You got to highlight Nazis.
+*[[3:16:26](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11786s)]* **In The News: The same video: "However, for years the millions of Jews scattered around Europe had been trying to secure a large piece of land to start the country of Israel. But no matter how hard they tried, they got nothing."** — Look, wait, pause it. Back up a second. I just want you to look at the people. Okay, right there. How they go from this to taking over a whole country, cuz America gave these rats all kind of weapons and military tanks to go over there. They had nothing here and they went over and slaughtered. They became the Nazis. These are the Ashkin Nazis. You got to highlight Nazis.
 
-*[[3:17:07](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11827s)]* **In The News: The same video: "They were so wealthy that they had even given loans to the entire country of France to stabilize the economy."** — Y'all remember in Game of Thrones they called it the Iron Bank. That's what it's talking about. These people here.
+*[[3:17:29](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11849s)]* **In The News: The same video: "They were so wealthy that they had even given loans to the entire country of France to stabilize the economy."** — Y'all remember in Game of Thrones they called it the Iron Bank. That's what it's talking about. These people here.
 
 *[[3:17:59](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11879s)]* **In The News: The same video: "If the Rothschilds wanted something, they better get it or there'd be hell to pay."** — Nothing. The same stuff that you hear about these kingpins, and what's this dude, Escobar and all that. These guys operate the same damn way.
 
-*[[3:17:59](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11879s)]* Y'all can look at the rest on your own. He's a Seventh Day Adventist and he's the most knowledgeable of them concerning this topic. But there's no Seventh Day Adventist. Now, he's a scholar among them. Watch what he says, and you won't hear no Seventh Day Adventist say what he says. We going up to three minutes. That's it.
+*[[3:18:35](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11915s)]* Y'all can look at the rest on your own. He's a Seventh Day Adventist and he's the most knowledgeable of them concerning this topic. But there's no Seventh Day Adventist. Now, he's a scholar among them. Watch what he says, and you won't hear no Seventh Day Adventist say what he says. We going up to three minutes. That's it.
 
 *[[3:18:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11928s)]* **In The News: The Seventh Day Adventist he called "Walter V", in the clip: "He states that the present Jews in Palestine are not the true descendants of the Judeans but rather descendants of the Khazars."** — Wow.
 
-*[[3:19:43](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11983s)]* **In The News: The same speaker: "In the letter addressed to D. David Goldstein of Boston, Massachusetts, a convert to Catholicism, the author, Benjamin Freedman of New York City, dated October 1954, provides some fascinating insights."** — Notice there was a so-called Jewish guy who converted to Catholicism. Then he revealed that they're not the real Jews.
+*[[3:19:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=11986s)]* **In The News: The same speaker: "In the letter addressed to D. David Goldstein of Boston, Massachusetts, a convert to Catholicism, the author, Benjamin Freedman of New York City, dated October 1954, provides some fascinating insights."** — Notice there was a so-called Jewish guy who converted to Catholicism. Then he revealed that they're not the real Jews.
 
-*[[3:21:50](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12110s)]* **In The News: The same speaker: "The Talmud today occupies the same relative position with respect to those who profess Juda."** — Well, all righty then.
+*[[3:21:54](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12114s)]* **In The News: The same speaker: "The Talmud today occupies the same relative position with respect to those who profess Juda."** — Well, all righty then.
 
-*[[3:21:50](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12110s)]* Sometimes we think teaching falls on deaf ears. It does not. I want president of Venezuela. The president of Venezuela.
+*[[3:22:09](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12129s)]* Sometimes we think teaching falls on deaf ears. It does not. I want president of Venezuela. The president of Venezuela.
 
-*[[3:22:44](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12164s)]* **In The News: The president of Venezuela, in a clip, read from the subtitles: "those Jews from the 12 tribes who are not the ones who rule today in the state of Israel. Those who govern today, Netanyahu."** — Wait a minute. Do y'all realize what's happening? This is recent. This guy is saying those people over there are not the 12 tribes of Israel. And this is the president of a country, a president of Venezuela.
+*[[3:22:28](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12148s)]* **In The News: The president of Venezuela, in a clip, read from the subtitles: "those Jews from the 12 tribes who are not the ones who rule today in the state of Israel. Those who govern today, Netanyahu."** — Wait a minute. Do y'all realize what's happening? This is recent. This guy is saying those people over there are not the 12 tribes of Israel. And this is the president of a country, a president of Venezuela.
 
-*[[3:22:44](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12164s)]* **In The News: The same clip: "He is a scoundrel who comes from Poland."** — So this is President Maduro.
+*[[3:23:26](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12206s)]* **In The News: The same clip: "He is a scoundrel who comes from Poland."** — So this is President Maduro.
 
-*[[3:24:00](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12240s)]* **In The News: The same clip: "Because that state was created to conquer the entire Middle East and Central Asia."** — Y'all see that? That's why America created that.
+*[[3:24:06](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12246s)]* **In The News: The same clip: "Because that state was created to conquer the entire Middle East and Central Asia."** — Y'all see that? That's why America created that.
 
-*[[3:24:00](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12240s)]* The president of Syria. This is all recent stuff. This is Syrian President Bashar al-Assad. Remember, they just kicked him out. And they put in an ISIS terrorist as the new president of Syria. They got rid of him. He had to flee to Russia.
+*[[3:25:05](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12305s)]* The president of Syria. This is all recent stuff. This is Syrian President Bashar al-Assad. Remember, they just kicked him out. And they put in an ISIS terrorist as the new president of Syria. They got rid of him. He had to flee to Russia.
 
-*[[3:25:19](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12319s)]* **In The News: Syrian President Bashar al-Assad, in a clip, read from the subtitles: "The Jews who came to Palestine are Khazar Jews from east of the Caspian Sea. They were pagans who converted to Judaism in the 8th century. They immigrated to Europe and from there came to this region. They have nothing to do whatsoever with the ancient people of Israel."** — That's right. That is right. So word's going out. The word is going out. I've heard them go out void.
+*[[3:25:17](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12317s)]* **In The News: Syrian President Bashar al-Assad, in a clip, read from the subtitles: "The Jews who came to Palestine are Khazar Jews from east of the Caspian Sea. They were pagans who converted to Judaism in the 8th century. They immigrated to Europe and from there came to this region. They have nothing to do whatsoever with the ancient people of Israel."** — That's right. That is right. So word's going out. The word is going out. I've heard them go out void.
 
-*[[3:28:24](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12504s)]* So we see the atrocities in Gaza, the daily bomb upon the Arab Palestinians.
+*[[3:28:48](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12528s)]* So we see the atrocities in Gaza, the daily bomb upon the Arab Palestinians.
 
 <div class="reading">
 
-Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3:28:24](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12504s)]*
+Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3:29:01](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12541s)]*
 
 > DJ Khaled is the only fat Palestinian on earth right now.
 >
@@ -1540,7 +1540,7 @@ Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3
 </div>
 
 
-**[Psalms 17:13-14](/bible/psalms/17#v13)**  *[[3:29:25](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12565s)]*
+**[Psalms 17:13-14](/bible/psalms/17#v13)**  *[[3:29:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12586s)]*
 
 > <sup>[13](/bible/psalms/17#v13)</sup> Arise, O Lord, disappoint him, cast him down: deliver my soul from the wicked, which is thy sword:
 
@@ -1555,7 +1555,7 @@ Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3
 - which have their portion in this life: This white man has his portion in this life. He is the wicked. He is the sword that God uses against nations.
 
 
-**[Amos 1:6-8](/bible/amos/1#v6)**  *[[3:30:18](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12618s)]*
+**[Amos 1:6-8](/bible/amos/1#v6)**  *[[3:30:44](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12644s)]*
 
 > <sup>[6](/bible/amos/1#v6)</sup> Thus saith the Lord; For three transgressions of Gaza, and for four, I will not turn away the punishment thereof; because they carried away captive the whole captivity, to deliver them up to Edom:
 
@@ -1576,14 +1576,14 @@ Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3
 - And I will cut off the inhabitant from Ashdod: That's all I want from there.
 
 
-**[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[3:31:06](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12666s)]*
+**[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[3:31:44](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12704s)]*
 
 > <sup>[8](/bible/isaiah/34#v8)</sup> For it is the day of the Lord’s vengeance, and the year of recompences for the controversy of Zion.
 
 - For it is the day of the Lord’s vengeance, and the year of recompences for the controversy of Zion: What's going to cause the catastrophe of World War II and the second coming? There's a controversy of Zion. Who owns the land? Who are the people of God? Everybody, inquiring minds want to know.
 
 
-**[Zechariah 12:3](/bible/zechariah/12#v3)**  *[[3:31:54](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12714s)]*
+**[Zechariah 12:3](/bible/zechariah/12#v3)**  *[[3:32:14](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12734s)]*
 
 > <sup>[3](/bible/zechariah/12#v3)</sup> And in that day will I make Jerusalem a burdensome stone for all people: all that burden themselves with it shall be cut in pieces, though all the people of the earth be gathered together against it.
 
@@ -1598,7 +1598,7 @@ Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3
 - though all the people of the earth be gathered together against it: So you got America and you got other nations that's going to gather against Jerusalem. God said, "I'm going to cut those nations, all of them, in pieces." So Jerusalem is the focal point. Jerusalem is the scent of the earth.
 
 
-**[Isaiah 14:24-32](/bible/isaiah/14#v24)**  *[[3:32:46](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12766s)]*
+**[Isaiah 14:24-32](/bible/isaiah/14#v24)**  *[[3:33:05](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12785s)]*
 
 > <sup>[24](/bible/isaiah/14#v24)</sup> The Lord of hosts hath sworn, saying, Surely as I have thought, so shall it come to pass; and as I have purposed, so shall it stand:
 
@@ -1655,7 +1655,7 @@ Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3
 - That the Lord hath founded Zion: The Lord had founded Zion.
 
 
-**[Zechariah 14:1-9](/bible/zechariah/14#v1)**  *[[3:35:44](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12944s)]*
+**[Zechariah 14:1-9](/bible/zechariah/14#v1)**  *[[3:36:05](https://www.youtube.com/watch?v=WaIcuHYexGs&t=12965s)]*
 
 > <sup>[1](/bible/zechariah/14#v1)</sup> Behold, the day of the Lord cometh, and thy spoil shall be divided in the midst of thee.
 
@@ -1728,7 +1728,7 @@ Reading from Dave Chappelle on DJ Khaled, on screen · read by Captain Uri  *[[3
 
 ## In Closing
 
-*[[3:39:54](https://www.youtube.com/watch?v=WaIcuHYexGs&t=13194s)]* Well, with that we say it's 12 tribes. 12 tribes. 12 tribes. And with that we say shalom.
+*[[3:39:55](https://www.youtube.com/watch?v=WaIcuHYexGs&t=13195s)]* Well, with that we say it's 12 tribes. 12 tribes. 12 tribes. And with that we say shalom.
 
 ---
 

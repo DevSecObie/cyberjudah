@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "unity"]
 
 ## Introduction
 
-*[[13:19](https://www.youtube.com/watch?v=g604eNCOyGI&t=799s)]* All praises. Sisters, how are y'all doing this Sabbath day? Brothers, how y'all doing? Good. All praises. All praises. Today we're going to talk about the trial of God's servants. The trial of God's servants. Let's give it up for the advertising team. I like their work. I love their work and some good stuff right there. All praises. All praise. Captain Uri. Oh, he likes saying that now. Captain Uri. Captain Uri got a ring to it. All right. Let's open up with 1 Chronicles chapter 1. I'm going to go through a little history like I like to do in the beginning and then we're going to go into some current events. Oh, make sure at home y'all donate, donate, donate. I'mma go through some heavy stuff today of what's going on. So, we're going to need your help, your assistance, and I'm not talking about the land blitz. I'm not talking about that.
+*[[13:21](https://www.youtube.com/watch?v=g604eNCOyGI&t=801s)]* All praises. Sisters, how are y'all doing this Sabbath day? Brothers, how y'all doing? Good. All praises. All praises. Today we're going to talk about the trial of God's servants. The trial of God's servants. Let's give it up for the advertising team. I like their work. I love their work and some good stuff right there. All praises. All praise. Captain Uri. Oh, he likes saying that now. Captain Uri. Captain Uri got a ring to it. All right. Let's open up with 1 Chronicles chapter 1. I'm going to go through a little history like I like to do in the beginning and then we're going to go into some current events. Oh, make sure at home y'all donate, donate, donate. I'mma go through some heavy stuff today of what's going on. So, we're going to need your help, your assistance, and I'm not talking about the land blitz. I'm not talking about that.
 
 ## Scriptures Opened
 
@@ -90,11 +90,11 @@ tags: ["IUIC in the ClassRoom", "unity"]
 - The sons of Isaac; Esau and Israel: So, Isaac gave birth to Esau, who's the father of all Caucasians. That's them. And Jacob became the father of the Israelites, which are your blacks, Latinos, and Native American Indians. That's right. That's them. And I'm not talking about $5 Indians. I'm talking about the real ones.
 
 
-*[[18:36](https://www.youtube.com/watch?v=g604eNCOyGI&t=1116s)]* So, I'm gonna start off and discuss the … and then I'mma go to the Israelites. I'm gonna start off with Esau first. So, this dictionary published in 1890. If y'all can get a copy, get it. Now, when you go to when you look up Obadiah, there's a whole big thing on the book of Obadiah.
+*[[18:40](https://www.youtube.com/watch?v=g604eNCOyGI&t=1120s)]* So, I'm gonna start off and discuss the … and then I'mma go to the Israelites. I'm gonna start off with Esau first. So, this dictionary published in 1890. If y'all can get a copy, get it. Now, when you go to when you look up Obadiah, there's a whole big thing on the book of Obadiah.
 
 <div class="reading">
 
-Reading from *Dictionary of the Bible* by Dr. William Smith (published 1890, as stated on air) · read by Captain Uri  *[[18:36](https://www.youtube.com/watch?v=g604eNCOyGI&t=1116s)]*
+Reading from *Dictionary of the Bible* by Dr. William Smith (published 1890, as stated on air) · read by Captain Uri  *[[19:06](https://www.youtube.com/watch?v=g604eNCOyGI&t=1146s)]*
 
 > The Idumeans might, he argues, have joined the enemies of Judah on any of these occasions as their inter hostility from an early date is proved by several passages of scripture.
 
@@ -157,7 +157,7 @@ Reading from *Dictionary of the Bible* by Dr. William Smith (published 1890, as 
 </div>
 
 
-*[[23:09](https://www.youtube.com/watch?v=g604eNCOyGI&t=1389s)]* So now there's a famous Edomite named Antipater. During the from the time of the later end of the Maccabean era, but he had a big family tree.
+*[[23:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=1428s)]* So now there's a famous Edomite named Antipater. During the from the time of the later end of the Maccabean era, but he had a big family tree.
 
 <div class="reading">
 
@@ -170,7 +170,7 @@ Reading from Antipater's family tree, on screen · read by Captain Uri  *[[23:58
 </div>
 
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[23:58](https://www.youtube.com/watch?v=g604eNCOyGI&t=1438s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[24:16](https://www.youtube.com/watch?v=g604eNCOyGI&t=1456s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
@@ -181,7 +181,7 @@ Reading from Antipater's family tree, on screen · read by Captain Uri  *[[23:58
 
 <div class="reading">
 
-Reading from Antipater's family tree, on screen · read by Captain Uri  *[[24:59](https://www.youtube.com/watch?v=g604eNCOyGI&t=1499s)]*
+Reading from Antipater's family tree, on screen · read by Captain Uri  *[[25:23](https://www.youtube.com/watch?v=g604eNCOyGI&t=1523s)]*
 
 > Herod the Great. Phasael, Herod's brother. Wife Doris, wife Mariamne I, wife Mariamne II, wife Malthace, wife Cleopatra.
 
@@ -204,11 +204,11 @@ Reading from Antipater's family tree, on screen · read by Captain Uri  *[[24:59
 </div>
 
 
-*[[27:03](https://www.youtube.com/watch?v=g604eNCOyGI&t=1623s)]* So, now we're going to jump to the dark ages, the time of the 8th century.
+*[[27:55](https://www.youtube.com/watch?v=g604eNCOyGI&t=1675s)]* So, now we're going to jump to the dark ages, the time of the 8th century.
 
 <div class="reading">
 
-Reading from *The Jewish Encyclopedia* (published 1903, as stated on air) · read by Captain Uri  *[[27:59](https://www.youtube.com/watch?v=g604eNCOyGI&t=1679s)]*
+Reading from *The Jewish Encyclopedia* (published 1903, as stated on air) · read by Captain Uri  *[[28:04](https://www.youtube.com/watch?v=g604eNCOyGI&t=1684s)]*
 
 > The Jewish Encyclopedia, the history, religion, literature, and customs of the Jewish people from the earliest times to the present day. Prepared by more than 400 scholars and specialists.
 
@@ -265,14 +265,14 @@ Reading from *The Jewish Encyclopedia* (published 1903, as stated on air) · rea
 </div>
 
 
-**[Genesis 36:8](/bible/genesis/36#v8)**  *[[34:17](https://www.youtube.com/watch?v=g604eNCOyGI&t=2057s)]*
+**[Genesis 36:8](/bible/genesis/36#v8)**  *[[34:29](https://www.youtube.com/watch?v=g604eNCOyGI&t=2069s)]*
 
 > <sup>[8](/bible/genesis/36#v8)</sup> Thus dwelt Esau in mount Seir: Esau is Edom.
 
 - Thus dwelt Esau in mount Seir: Esau is Edom. Y'all see that? So these are … Everybody see that right? These are … So when you read when you ask somebody may ask a question, how did that whole group of … get up into the Caucasus Mountains? We chased them there like they originally stole something. We didn't like them. We didn't want them around us. And it's written in the Bible in Job 30. Job prophesies about this thing.
 
 
-**[Job 30:1-10](/bible/job/30#v1)**  *[[34:17](https://www.youtube.com/watch?v=g604eNCOyGI&t=2057s)]*
+**[Job 30:1-10](/bible/job/30#v1)**  *[[35:05](https://www.youtube.com/watch?v=g604eNCOyGI&t=2105s)]*
 
 > <sup>[1](/bible/job/30#v1)</sup> But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock.
 
@@ -325,11 +325,11 @@ Reading from *The Jewish Encyclopedia* (published 1903, as stated on air) · rea
 - and spare not to spit in my face: Cuz now they got the upper hand. And when you read down, that's what it goes into them having the upper hand. So we'll read the rest on another time.
 
 
-*[[38:55](https://www.youtube.com/watch?v=g604eNCOyGI&t=2335s)]* I just want to jump to the history of Jacob now in brief. During the turbulent 60s.
+*[[39:19](https://www.youtube.com/watch?v=g604eNCOyGI&t=2359s)]* I just want to jump to the history of Jacob now in brief. During the turbulent 60s.
 
 <div class="reading">
 
-Reading from Wikipedia page on Fred Hampton · read by Captain Uri  *[[38:55](https://www.youtube.com/watch?v=g604eNCOyGI&t=2335s)]*
+Reading from Wikipedia page on Fred Hampton · read by Captain Uri  *[[39:37](https://www.youtube.com/watch?v=g604eNCOyGI&t=2377s)]*
 
 > Frederick Allen Hampton, Senior, August 30th, 1948 to December 4th, 1969, was an American activist and revolutionary socialist. He came to prominence in his late teens and early 20s in Chicago as deputy chairman of the National Black Panther Party and chair of the Illinois chapter. He founded the anti-racist, anti-classist coalition, a prominent multicultural political organization that initially included the Black Panthers, Young Patriots, which organized poor whites, and the Young Lords, which organized Puerto Ricans and an alliance among major Chicago street gangs to help them in infighting and work for social change. As a Marxist Leninist, Hampton consider
 
@@ -350,7 +350,7 @@ Reading from Wikipedia page on Fred Hampton · read by Captain Uri  *[[38:55](ht
 
 <div class="reading">
 
-Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https://www.youtube.com/watch?v=g604eNCOyGI&t=2484s)]*
+Reading from On the Chicago 7, on screen · read by Captain Uri  *[[42:10](https://www.youtube.com/watch?v=g604eNCOyGI&t=2530s)]*
 
 > The Chicago 7 were a group of political activists, mostly anti-war protesters who were tried in federal court for inciting a riot during the 1968 Democratic National Convention.
 
@@ -377,25 +377,25 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 
 *[[44:52](https://www.youtube.com/watch?v=g604eNCOyGI&t=2692s)]* **In The News: A film clip of Bobby Seale at the Chicago 7 trial: "We must understand that as we go forth to try to move to reprobate politicians, our cowardly Congress, the jive double lip talking Nixon."** — Pause it right there. He wanted to represent himself. He did not want a lawyer to represent him. Now, I'm covering this for a reason. I'm sure how it ties in with us.
 
-*[[44:52](https://www.youtube.com/watch?v=g604eNCOyGI&t=2692s)]* That's Bobby Seale right there. Right. In the court, they gagged him. They wouldn't let him speak. They had him chained up. Now, I haven't seen no actual photos of it, but I've seen these drawings of it. And they did a movie back in the day.
+*[[45:00](https://www.youtube.com/watch?v=g604eNCOyGI&t=2700s)]* That's Bobby Seale right there. Right. In the court, they gagged him. They wouldn't let him speak. They had him chained up. Now, I haven't seen no actual photos of it, but I've seen these drawings of it. And they did a movie back in the day.
 
 *[[47:38](https://www.youtube.com/watch?v=g604eNCOyGI&t=2858s)]* **In The News: The judge, in the same clip: "Marshals, take that defendant into a room and deal with him as he should be dealt with."** — Oh, this is true. This is true. Y'all think they was all nice to us and civil.
 
 *[[50:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=3048s)]* **In The News: The judge, in the same clip: "Do I have your assurance?" Bobby Seale: "Hell no."** — That's all I want. That's all I want.
 
-**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[50:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=3048s)]*
+**[Lamentations 3:22](/bible/lamentations/3#v22)**  *[[51:16](https://www.youtube.com/watch?v=g604eNCOyGI&t=3076s)]*
 
 > <sup>[22](/bible/lamentations/3#v22)</sup> It is of the Lord’s mercies that we are not consumed, because his compassions fail not.
 
 - because his compassions fail not: We always got to give honor to the Lord. Do not give honor to Martin Luther King, Malcolm X. The honor always goes first and foremost to the Lord. Everybody understand that?
 
 
-**[Lamentations 3:45](/bible/lamentations/3#v45)**  *[[50:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=3048s)]*
+**[Lamentations 3:45](/bible/lamentations/3#v45)**  *[[51:34](https://www.youtube.com/watch?v=g604eNCOyGI&t=3094s)]*
 
 > <sup>[45](/bible/lamentations/3#v45)</sup> Thou hast made us as the offscouring and refuse in the midst of the people.
 
 
-**[Lamentations 3:42-54](/bible/lamentations/3#v42)**  *[[50:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=3048s)]*
+**[Lamentations 3:42-54](/bible/lamentations/3#v42)**  *[[51:44](https://www.youtube.com/watch?v=g604eNCOyGI&t=3104s)]*
 
 > <sup>[42](/bible/lamentations/3#v42)</sup> We have transgressed and have rebelled: thou hast not pardoned.
 
@@ -446,9 +446,9 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 
 *[[54:06](https://www.youtube.com/watch?v=g604eNCOyGI&t=3246s)]* **In The News: Candace Owens, in a clip: "Trump's former ambassador to Israel, David Friedman, is now suggesting that me and Tucker Carlson should be arrested and sent to prison."** — Y'all might not like Candace Owens, but she does have some good talking points. Watch this.
 
-*[[54:50](https://www.youtube.com/watch?v=g604eNCOyGI&t=3290s)]* That's it. So what Candace Owens mentioned, it's going to escalate especially for black people. It's going to escalate for those of us reading the Bible, especially on us, mainly on us.
+*[[55:21](https://www.youtube.com/watch?v=g604eNCOyGI&t=3321s)]* That's it. So what Candace Owens mentioned, it's going to escalate especially for black people. It's going to escalate for those of us reading the Bible, especially on us, mainly on us.
 
-**[Isaiah 29:21](/bible/isaiah/29#v21)**  *[[54:50](https://www.youtube.com/watch?v=g604eNCOyGI&t=3290s)]*
+**[Isaiah 29:21](/bible/isaiah/29#v21)**  *[[55:38](https://www.youtube.com/watch?v=g604eNCOyGI&t=3338s)]*
 
 > <sup>[21](/bible/isaiah/29#v21)</sup> That make a man an offender for a word, and lay a snare for him that reproveth in the gate, and turn aside the just for a thing of nought.
 
@@ -459,7 +459,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 
 *[[56:27](https://www.youtube.com/watch?v=g604eNCOyGI&t=3387s)]* **In The News: Video of the brothers being attacked at a market in Kenya** — So, this is what occurred to us. The Christian church was mad. They didn't want to hear the gospel. Notice it's at a market. It's not at a church. The church came down the block. So, we were not in front of a church. The church came down the block.
 
-**[Amos 5:10-11](/bible/amos/5#v10)**  *[[56:27](https://www.youtube.com/watch?v=g604eNCOyGI&t=3387s)]*
+**[Amos 5:10-11](/bible/amos/5#v10)**  *[[56:40](https://www.youtube.com/watch?v=g604eNCOyGI&t=3400s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
@@ -470,31 +470,31 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 > <sup>[11](/bible/amos/5#v11)</sup> Forasmuch therefore as your treading is upon the poor, and ye take from him burdens of wheat: ye have built houses of hewn stone, but ye shall not dwell in them; ye have planted pleasant vineyards, but ye shall not drink wine of them.
 
 
-*[[56:27](https://www.youtube.com/watch?v=g604eNCOyGI&t=3387s)]* So, now a lot of things is occurring. I'm going to take you back to Kenya for a second on what occurred last two weeks ago.
+*[[57:05](https://www.youtube.com/watch?v=g604eNCOyGI&t=3425s)]* So, now a lot of things is occurring. I'm going to take you back to Kenya for a second on what occurred last two weeks ago.
 
-*[[57:20](https://www.youtube.com/watch?v=g604eNCOyGI&t=3440s)]* The lawyer for that church sent us paperwork. Isaac, you remember what it said, Deacon Isaac? Right. Exactly.
+*[[58:06](https://www.youtube.com/watch?v=g604eNCOyGI&t=3486s)]* The lawyer for that church sent us paperwork. Isaac, you remember what it said, Deacon Isaac? Right. Exactly.
 
 *[[58:11](https://www.youtube.com/watch?v=g604eNCOyGI&t=3491s)]* **In The News: The Kenya video, played on** — Lies and propaganda is what incited that attack against us. And that's exactly what the media is set up to do. So, you would expect that the fragmented Israelite community, you know, I know I used James White's word, fragmented. Is that the word he used? Fractured. Fractured Israelite community would organize themselves because what happens to us will eventually happen to them.
 
 *[[59:32](https://www.youtube.com/watch?v=g604eNCOyGI&t=3572s)]* So, while we're getting attacked, this is GMS. All they did was videos about mocking us. How God did that to us because we don't say Yahawabasha. You can't make the negro or the Edomite in that group are so damn stupid. You would think if they call themselves apostles, they would have our back, pray for us. Nope. Just the opposite. The whole thing, if they got 10 videos, seven videos is condemning IUIC. That's their videos.
 
-*[[1:00:20](https://www.youtube.com/watch?v=g604eNCOyGI&t=3620s)]* That's the wrong group. That's UPK. GMS is the other group. Yeah, that's them right there. That's them. Everything's a joke with them. They mock their own people. That's them. They are one of the lowest groups on earth.
+*[[59:32](https://www.youtube.com/watch?v=g604eNCOyGI&t=3572s)]* That's the wrong group. That's UPK. GMS is the other group. Yeah, that's them right there. That's them. Everything's a joke with them. They mock their own people. That's them. They are one of the lowest groups on earth.
 
-*[[1:00:20](https://www.youtube.com/watch?v=g604eNCOyGI&t=3620s)]* So, while we're getting firebombed with tear gas, you got Israelites. Now I've never heard about this. I don't know. I've never heard it, so I don't even know if it's true. But they are, it's like gossip in the fractured Israelite community. Gossip, gossip, and slander. Look at this one. You can't make this stuff up. So, we're getting bombed and other quote unquote prominent Israelite camps are slandering each other, slandering us primarily and each other. You can't make this stuff up.
+*[[59:32](https://www.youtube.com/watch?v=g604eNCOyGI&t=3572s)]* So, while we're getting firebombed with tear gas, you got Israelites. Now I've never heard about this. I don't know. I've never heard it, so I don't even know if it's true. But they are, it's like gossip in the fractured Israelite community. Gossip, gossip, and slander. Look at this one. You can't make this stuff up. So, we're getting bombed and other quote unquote prominent Israelite camps are slandering each other, slandering us primarily and each other. You can't make this stuff up.
 
 *[[1:01:20](https://www.youtube.com/watch?v=g604eNCOyGI&t=3680s)]* **In The News: A video of a brother from the fruit of Islam condemning IUIC** — Pause right there. Right. So now there's a black guy, brother, he's a brother, enemy of the cross, but anyway, from the fruit of Islam, not Nation of Islam. This guy was kicked out of the Nation of Islam. He's a heretic. So he did video after video after video condemning me, condemning IUIC. So Deacon Abbayael called him.
 
-*[[1:03:21](https://www.youtube.com/watch?v=g604eNCOyGI&t=3801s)]* So, the guy put so much hate on Facebook. UPK decided to befriend him. They decided to be anybody that hates us. UPK and GPS reaches out to befriend them. Now, so they do a talk show together with Sarnetta. Listen to this.
+*[[1:03:45](https://www.youtube.com/watch?v=g604eNCOyGI&t=3825s)]* So, the guy put so much hate on Facebook. UPK decided to befriend him. They decided to be anybody that hates us. UPK and GPS reaches out to befriend them. Now, so they do a talk show together with Sarnetta. Listen to this.
 
 *[[1:04:10](https://www.youtube.com/watch?v=g604eNCOyGI&t=3850s)]* **In The News: Khalil Shabazz, on the talk show: "My purpose for being here is I really want Israel United in Christ. I got to let that be known. But they keep ducking. So, since Tazarat seem like he willing, I'll debate him."** — Let me tell y'all something. Put the camera on me. If I go on any talk show, anything and they ask to speak to some other group, I'm hitting the delete button, escape. I'm out. You don't need to talk to, that's an insult.
 
 *[[1:04:10](https://www.youtube.com/watch?v=g604eNCOyGI&t=3850s)]* Stop. That's Tariac top right. One West UPK. He was not at One West by the way. He was never at One West. So that's a lie. But anyway, so the guy at the bottom, Khalil Shabazz, he hates the Bible. He hates Israel. He got videos calling me bust out bishop. Man, I be laughing like hell. He be thinking people's feelings get hurt. … you don't hurt nobody's feelings. Anyway, so Sata sets up this thing, this talk show. I want y'all to listen to what is said in this clip. Y'all ready for this?
 
-*[[1:05:11](https://www.youtube.com/watch?v=g604eNCOyGI&t=3911s)]* But this guy Zariac became friend with him out of the hatred for IUIC. He don't see the disrespect out of that stick. So, we ain't ducking him. It's just that he's a nobody. He's a nobody. Who is this guy? Who the hell is he? Listen, we're not entertaining you guys. You guys, you're not the guys. None of you, you're not the ones. We're on a different page. We're around the world teaching no people. We're not seeing these guys. They're beneath us.
+*[[1:05:30](https://www.youtube.com/watch?v=g604eNCOyGI&t=3930s)]* But this guy Zariac became friend with him out of the hatred for IUIC. He don't see the disrespect out of that stick. So, we ain't ducking him. It's just that he's a nobody. He's a nobody. Who is this guy? Who the hell is he? Listen, we're not entertaining you guys. You guys, you're not the guys. None of you, you're not the ones. We're on a different page. We're around the world teaching no people. We're not seeing these guys. They're beneath us.
 
-*[[1:06:39](https://www.youtube.com/watch?v=g604eNCOyGI&t=3999s)]* So, while the brothers is getting firebombed with tear gas and stones thrown at them and piss water sprayed on them by voodoo priests in the Christian church, these guys is just making mockery praying for our deaths. Exactly. So, we're in Ecclesiasticus 27 and we're going to read this because our brothers who are, I call them frenemies, are praying for our death hoping we die. You can't make this up.
+*[[1:06:55](https://www.youtube.com/watch?v=g604eNCOyGI&t=4015s)]* So, while the brothers is getting firebombed with tear gas and stones thrown at them and piss water sprayed on them by voodoo priests in the Christian church, these guys is just making mockery praying for our deaths. Exactly. So, we're in Ecclesiasticus 27 and we're going to read this because our brothers who are, I call them frenemies, are praying for our death hoping we die. You can't make this up.
 
-**[Sirach 27:29-30](/bible/sirach/27#v29)**  *[[1:08:11](https://www.youtube.com/watch?v=g604eNCOyGI&t=4091s)]*
+**[Sirach 27:29-30](/bible/sirach/27#v29)**  *[[1:08:32](https://www.youtube.com/watch?v=g604eNCOyGI&t=4112s)]*
 
 > <sup>[29](/bible/sirach/27#v29)</sup> They that rejoice at the fall of the righteous shall be taken in the snare; and anguish shall consume them before they die.
 >
@@ -505,7 +505,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - and the sinful man shall have them both: That's why you see people that go, "Oh, I like the way GMS teach. They teach rape, so I'm into that." So they go with that group. Or they like UPK, overweight, sloppy, slanderous. They say, "Oh, I like that." So, they go that way. If you come to IUIC, you must change. We're not going to allow you to stay fat. You're not going to be slandering people. You're not selling drugs. Your life must change unconditionally towards what this Bible says. Or else you got to go. You have to go. That's how we get down. That's the gospel.
 
 
-**[Proverbs 24:17](/bible/proverbs/24#v17)**  *[[1:08:59](https://www.youtube.com/watch?v=g604eNCOyGI&t=4139s)]*
+**[Proverbs 24:17](/bible/proverbs/24#v17)**  *[[1:09:44](https://www.youtube.com/watch?v=g604eNCOyGI&t=4184s)]*
 
 > <sup>[17](/bible/proverbs/24#v17)</sup> Rejoice not when thine enemy falleth, and let not thine heart be glad when he stumbleth:
 
@@ -514,7 +514,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - and let not thine heart be glad when he stumbleth: So these brother, I don't know what Bible they're reading. They are laughing. They are praising their God. I don't know who, it ain't the God of the Bible. I don't care what name you throw on them. You're not praising the God of the Bible when you see something happen to us. You're rejoicing and praying for us to die. I don't know what God you are serving, but ain't the God of Abraham, Isaac, and Jacob.
 
 
-**[Job 31:29-30](/bible/job/31#v29)**  *[[1:09:51](https://www.youtube.com/watch?v=g604eNCOyGI&t=4191s)]*
+**[Job 31:29-30](/bible/job/31#v29)**  *[[1:10:23](https://www.youtube.com/watch?v=g604eNCOyGI&t=4223s)]*
 
 > <sup>[29](/bible/job/31#v29)</sup> If I rejoiced at the destruction of him that hated me, or lifted up myself when evil found him:
 
@@ -525,9 +525,9 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - Neither have I suffered my mouth to sin by wishing a curse to his soul: See what Job said. He said, I won't even let my mouth sin by wishing a curse on the brother. But on the opposite end of the spectrum, these same brothers, quote unquote, buddy, sending up prayers and all that, all an act, these people are not reading the Bible at all. Not at all. These scriptures do not exist in their Bibles. And if they are in there, they have black highlighted them out. They're not reading this.
 
 
-*[[1:10:40](https://www.youtube.com/watch?v=g604eNCOyGI&t=4240s)]* From there, give me Ezra chapter 4. I want to read the history about what Ezra and the forefathers went through in brief.
+*[[1:11:15](https://www.youtube.com/watch?v=g604eNCOyGI&t=4275s)]* From there, give me Ezra chapter 4. I want to read the history about what Ezra and the forefathers went through in brief.
 
-**[Proverbs 29:12](/bible/proverbs/29#v12)**  *[[1:12:50](https://www.youtube.com/watch?v=g604eNCOyGI&t=4370s)]*
+**[Proverbs 29:12](/bible/proverbs/29#v12)**  *[[1:13:01](https://www.youtube.com/watch?v=g604eNCOyGI&t=4381s)]*
 
 > <sup>[12](/bible/proverbs/29#v12)</sup> If a ruler hearken to lies, all his servants are wicked.
 
@@ -536,7 +536,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - all his servants are wicked: All everybody in that school. They're wicked. That's why you entertain it. I would never respect my leader if I knew that somebody's lying to him and he's deviating from teaching the people to listen to a liar.
 
 
-**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[1:13:37](https://www.youtube.com/watch?v=g604eNCOyGI&t=4417s)]*
+**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[1:14:19](https://www.youtube.com/watch?v=g604eNCOyGI&t=4459s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 >
@@ -571,9 +571,9 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - to frustrate their purpose: To stop them from building. That's the frustrate their purpose means.
 
 
-*[[1:16:43](https://www.youtube.com/watch?v=g604eNCOyGI&t=4603s)]* Now, when you go to First Ezra chapter 5, let's go there. It gives a little more detail. First Ezra chapter 5 in the Apocrypha.
+*[[1:16:50](https://www.youtube.com/watch?v=g604eNCOyGI&t=4610s)]* Now, when you go to First Ezra chapter 5, let's go there. It gives a little more detail. First Ezra chapter 5 in the Apocrypha.
 
-**[1 Esdras 5:66-71](/bible/1-esdras/5#v66)**  *[[1:16:43](https://www.youtube.com/watch?v=g604eNCOyGI&t=4603s)]*
+**[1 Esdras 5:66-71](/bible/1-esdras/5#v66)**  *[[1:17:07](https://www.youtube.com/watch?v=g604eNCOyGI&t=4627s)]*
 
 > <sup>[66](/bible/1-esdras/5#v66)</sup> Wherefore when the enemies of the tribe of Judah and Benjamin heard it, they came to know what that noise of trumpets should mean.
 
@@ -598,7 +598,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - We ourselves alone: Alone. Alone. Alone.
 
 
-**[Ezra 4:4-5](/bible/ezra/4#v4)**  *[[1:18:18](https://www.youtube.com/watch?v=g604eNCOyGI&t=4698s)]*
+**[Ezra 4:4-5](/bible/ezra/4#v4)**  *[[1:19:02](https://www.youtube.com/watch?v=g604eNCOyGI&t=4742s)]*
 
 > <sup>[4](/bible/ezra/4#v4)</sup> Then the people of the land weakened the hands of the people of Judah, and troubled them in building,
 >
@@ -607,7 +607,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - all the days of Cyrus king of Persia: Now look how it is written here.
 
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[1:19:09](https://www.youtube.com/watch?v=g604eNCOyGI&t=4749s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[1:19:18](https://www.youtube.com/watch?v=g604eNCOyGI&t=4758s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 
@@ -622,18 +622,18 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - so they were hindered from building for the space of two years, until the reign of Darius: So the nations were plotting secretly and planning to destroy us to keep us from building.
 
 
-*[[1:19:56](https://www.youtube.com/watch?v=g604eNCOyGI&t=4796s)]* Now let's go to the New Testament, Luke 20 and 9.
+*[[1:20:01](https://www.youtube.com/watch?v=g604eNCOyGI&t=4801s)]* Now let's go to the New Testament, Luke 20 and 9.
 
-*[[1:20:42](https://www.youtube.com/watch?v=g604eNCOyGI&t=4842s)]* Hey, Captain Paulo, I forgot to ask you. I wanted you to go over what happened during Passover in India. So that's crazy. We got … in India. So y'all see the evil that people, the extremes that people will go to to stop the gospel. If we preaching rape in the name of Yahawabasha, that's fine. No problem. If we're teaching slander against other people, no problem. We trying to change people's lives in the name of Christ and we become enemy number one with from the other nations and with our own people. Right. Exactly.
+*[[1:21:07](https://www.youtube.com/watch?v=g604eNCOyGI&t=4867s)]* Hey, Captain Paulo, I forgot to ask you. I wanted you to go over what happened during Passover in India. So that's crazy. We got … in India. So y'all see the evil that people, the extremes that people will go to to stop the gospel. If we preaching rape in the name of Yahawabasha, that's fine. No problem. If we're teaching slander against other people, no problem. We trying to change people's lives in the name of Christ and we become enemy number one with from the other nations and with our own people. Right. Exactly.
 
-**[Luke 20:9](/bible/luke/20#v9)**  *[[1:22:27](https://www.youtube.com/watch?v=g604eNCOyGI&t=4947s)]*
+**[Luke 20:9](/bible/luke/20#v9)**  *[[1:22:52](https://www.youtube.com/watch?v=g604eNCOyGI&t=4972s)]*
 
 > <sup>[9](/bible/luke/20#v9)</sup> Then began he to speak to the people this parable; A certain man planted a vineyard, and let it forth to husbandmen, and went into a far country for a long time.
 
 - A certain man planted a vineyard, and let it forth to husbandmen: Wait, let's see what this vineyard is. Isaiah 5 and 7 will explain the vineyard.
 
 
-**[Isaiah 5:7](/bible/isaiah/5#v7)**  *[[1:22:27](https://www.youtube.com/watch?v=g604eNCOyGI&t=4947s)]*
+**[Isaiah 5:7](/bible/isaiah/5#v7)**  *[[1:23:20](https://www.youtube.com/watch?v=g604eNCOyGI&t=5000s)]*
 
 > <sup>[7](/bible/isaiah/5#v7)</sup> For the vineyard of the Lord of hosts is the house of Israel, and the men of Judah his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry.
 
@@ -642,7 +642,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - for righteousness, but behold a cry: Right? So the vineyard of two kingdoms, kingdom of Judah, the kingdom of Israel.
 
 
-**[Luke 20:9-10](/bible/luke/20#v9)**  *[[1:23:26](https://www.youtube.com/watch?v=g604eNCOyGI&t=5006s)]*
+**[Luke 20:9-10](/bible/luke/20#v9)**  *[[1:23:42](https://www.youtube.com/watch?v=g604eNCOyGI&t=5022s)]*
 
 > <sup>[9](/bible/luke/20#v9)</sup> Then began he to speak to the people this parable; A certain man planted a vineyard, and let it forth to husbandmen, and went into a far country for a long time.
 
@@ -666,7 +666,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - but ye have not hearkened, nor inclined your ear to hear: Our people have been very rebellious.
 
 
-**[Luke 20:10-12](/bible/luke/20#v10)**  *[[1:24:12](https://www.youtube.com/watch?v=g604eNCOyGI&t=5052s)]*
+**[Luke 20:10-12](/bible/luke/20#v10)**  *[[1:24:14](https://www.youtube.com/watch?v=g604eNCOyGI&t=5054s)]*
 
 > <sup>[10](/bible/luke/20#v10)</sup> And at the season he sent a servant to the husbandmen, that they should give him of the fruit of the vineyard: but the husbandmen beat him, and sent him away empty.
 
@@ -687,7 +687,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - and they wounded him also, and cast him out: And now I want to pause there. So they wounded him also. Give me Hebrews 11:32. It's going to explain what our people did to the prophets. What they did back then, they're doing again today.
 
 
-**[Hebrews 11:32-40](/bible/hebrews/11#v32)**  *[[1:25:56](https://www.youtube.com/watch?v=g604eNCOyGI&t=5156s)]*
+**[Hebrews 11:32-40](/bible/hebrews/11#v32)**  *[[1:26:11](https://www.youtube.com/watch?v=g604eNCOyGI&t=5171s)]*
 
 > <sup>[32](/bible/hebrews/11#v32)</sup> And what shall I more say? for the time would fail me to tell of Gedeon, and of Barak, and of Samson, and of Jephthae; of David also, and Samuel, and of the prophets:
 >
@@ -728,7 +728,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - that they without us should not be made perfect: Those prophets, that they without us, without us today should not be made perfect. They should not be made perfect without us because we all have to come through Christ.
 
 
-**[Luke 20:13-15](/bible/luke/20#v13)**  *[[1:27:41](https://www.youtube.com/watch?v=g604eNCOyGI&t=5261s)]*
+**[Luke 20:13-15](/bible/luke/20#v13)**  *[[1:28:19](https://www.youtube.com/watch?v=g604eNCOyGI&t=5299s)]*
 
 > <sup>[13](/bible/luke/20#v13)</sup> Then said the lord of the vineyard, What shall I do? I will send my beloved son: it may be they will reverence him when they see him.
 
@@ -747,7 +747,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - What therefore shall the lord of the vineyard do unto them: So now give me that in Luke 23. Now three chapters over, what Christ said in a parable came to pass.
 
 
-**[Luke 23:18-46](/bible/luke/23#v18)**  *[[1:29:19](https://www.youtube.com/watch?v=g604eNCOyGI&t=5359s)]*
+**[Luke 23:18-46](/bible/luke/23#v18)**  *[[1:29:22](https://www.youtube.com/watch?v=g604eNCOyGI&t=5362s)]*
 
 > <sup>[18](/bible/luke/23#v18)</sup> And they cried out all at once, saying, Away with this man, and release unto us Barabbas:
 
@@ -848,7 +848,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 > <sup>[46](/bible/luke/23#v46)</sup> And when Jesus had cried with a loud voice, he said, Father, into thy hands I commend my spirit: and having said thus, he gave up the ghost.
 
 
-**[Luke 20:15-17](/bible/luke/20#v15)**  *[[1:35:03](https://www.youtube.com/watch?v=g604eNCOyGI&t=5703s)]*
+**[Luke 20:15-17](/bible/luke/20#v15)**  *[[1:35:57](https://www.youtube.com/watch?v=g604eNCOyGI&t=5757s)]*
 
 > <sup>[15](/bible/luke/20#v15)</sup> So they cast him out of the vineyard, and killed him. What therefore shall the lord of the vineyard do unto them?
 
@@ -876,7 +876,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - Jesus Christ himself being the chief corner stone: He's the chief cornerstone.
 
 
-**[Luke 20:17-20](/bible/luke/20#v17)**  *[[1:37:23](https://www.youtube.com/watch?v=g604eNCOyGI&t=5843s)]*
+**[Luke 20:17-20](/bible/luke/20#v17)**  *[[1:36:39](https://www.youtube.com/watch?v=g604eNCOyGI&t=5799s)]*
 
 > <sup>[17](/bible/luke/20#v17)</sup> And he beheld them, and said, What is this then that is written, The stone which the builders rejected, the same is become the head of the corner?
 
@@ -907,7 +907,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - that so they might deliver him unto the power and authority of the governor: So they wanted to trap Christ in his words. And it starts out, when you keep reading it goes into taxes. They tried to catch him in that.
 
 
-**[Psalms 37:32-40](/bible/psalms/37#v32)**  *[[1:39:00](https://www.youtube.com/watch?v=g604eNCOyGI&t=5940s)]*
+**[Psalms 37:32-40](/bible/psalms/37#v32)**  *[[1:39:23](https://www.youtube.com/watch?v=g604eNCOyGI&t=5963s)]*
 
 > <sup>[32](/bible/psalms/37#v32)</sup> The wicked watcheth the righteous, and seeketh to slay him.
 
@@ -958,7 +958,7 @@ Reading from On the Chicago 7, on screen · read by Captain Uri  *[[41:24](https
 - because they trust in him: Because we trust in the Lord. You know what that means? The righteous never die. It might appear the righteous is dead, but they're not dead. They are watching the wicked get their just rewards from that.
 
 
-*[[1:41:21](https://www.youtube.com/watch?v=g604eNCOyGI&t=6081s)]* Give me that female dog. Give me that female dog. That's right. Put her ugly behind on the screen. Now, you might be asking, who's that dog? Well, that dog is Pascale Léglise. She's the director of public liberties and legal affairs in France. In France. So, she was the first devil, the first demon. I need y'all at home to pay attention. Pay attention. Pay attention. We've been through a great war with these devils in France.
+*[[1:41:34](https://www.youtube.com/watch?v=g604eNCOyGI&t=6094s)]* Give me that female dog. Give me that female dog. That's right. Put her ugly behind on the screen. Now, you might be asking, who's that dog? Well, that dog is Pascale Léglise. She's the director of public liberties and legal affairs in France. In France. So, she was the first devil, the first demon. I need y'all at home to pay attention. Pay attention. Pay attention. We've been through a great war with these devils in France.
 
 <div class="reading">
 
@@ -1006,9 +1006,9 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
 
-*[[1:47:13](https://www.youtube.com/watch?v=g604eNCOyGI&t=6433s)]* So again, so make sure brothers and sisters at home, donate, donate, donate. So to fight this legal system, we had to, Isaac, how many? We had to hire how many? Our third lawyer. Deacon Yash was going to say something.
+*[[1:47:53](https://www.youtube.com/watch?v=g604eNCOyGI&t=6473s)]* So again, so make sure brothers and sisters at home, donate, donate, donate. So to fight this legal system, we had to, Isaac, how many? We had to hire how many? Our third lawyer. Deacon Yash was going to say something.
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:48:54](https://www.youtube.com/watch?v=g604eNCOyGI&t=6534s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:49:11](https://www.youtube.com/watch?v=g604eNCOyGI&t=6551s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -1017,16 +1017,16 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - or to profess himself at all to be a Jew: So, just like when we started out with today's class, that's why I showed that to you. We are the people that the Bible is talking about.
 
 
-*[[1:50:15](https://www.youtube.com/watch?v=g604eNCOyGI&t=6615s)]* Hey, so I hope that the groups that like to gossip and run their mouth, when they decide to bring that France decree over here to the Americas, we hope you guys have a plan of action since you're the guys. You have a plan of action. You have things set in place so that when that does happen, you're prepared for it since you have so much time to talk about us.
+*[[1:50:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=6648s)]* Hey, so I hope that the groups that like to gossip and run their mouth, when they decide to bring that France decree over here to the Americas, we hope you guys have a plan of action since you're the guys. You have a plan of action. You have things set in place so that when that does happen, you're prepared for it since you have so much time to talk about us.
 
-**[Matthew 10:22-23](/bible/matthew/10#v22)**  *[[1:53:35](https://www.youtube.com/watch?v=g604eNCOyGI&t=6815s)]*
+**[Matthew 10:22-23](/bible/matthew/10#v22)**  *[[1:53:46](https://www.youtube.com/watch?v=g604eNCOyGI&t=6826s)]*
 
 > <sup>[22](/bible/matthew/10#v22)</sup> And ye shall be hated of all men for my name’s sake: but he that endureth to the end shall be saved.
 >
 > <sup>[23](/bible/matthew/10#v23)</sup> But when they persecute you in this city, flee ye into another: for verily I say unto you, Ye shall not have gone over the cities of Israel, till the Son of man be come.
 
 
-**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[1:57:36](https://www.youtube.com/watch?v=g604eNCOyGI&t=7056s)]*
+**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[1:57:52](https://www.youtube.com/watch?v=g604eNCOyGI&t=7072s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 
@@ -1041,7 +1041,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 
 <div class="reading">
 
-Reading from An article quoting Napoleon, on screen · read by Captain Uri  *[[1:58:30](https://www.youtube.com/watch?v=g604eNCOyGI&t=7110s)]*
+Reading from An article quoting Napoleon, on screen · read by Captain Uri  *[[1:58:47](https://www.youtube.com/watch?v=g604eNCOyGI&t=7127s)]*
 
 > My decision to destroy
 
@@ -1054,7 +1054,7 @@ Reading from An article quoting Napoleon, on screen · read by Captain Uri  *[[1
 
 <div class="reading">
 
-Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[1:59:27](https://www.youtube.com/watch?v=g604eNCOyGI&t=7167s)]*
+Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:00:19](https://www.youtube.com/watch?v=g604eNCOyGI&t=7219s)]*
 
 > According to the latter, this branch of the American IUIC, which claims to teach biblical scriptures, organize events and ceremonies, promotes a message according to which the black, Hispanic, and Native American populations are the true Israelites.
 
@@ -1067,12 +1067,12 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 </div>
 
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:03:21](https://www.youtube.com/watch?v=g604eNCOyGI&t=7401s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[2:03:26](https://www.youtube.com/watch?v=g604eNCOyGI&t=7406s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
 
-**[Romans 12:17-18](/bible/romans/12#v17)**  *[[2:04:18](https://www.youtube.com/watch?v=g604eNCOyGI&t=7458s)]*
+**[Romans 12:17-18](/bible/romans/12#v17)**  *[[2:05:04](https://www.youtube.com/watch?v=g604eNCOyGI&t=7504s)]*
 
 > <sup>[17](/bible/romans/12#v17)</sup> Recompense to no man evil for evil. Provide things honest in the sight of all men.
 
@@ -1085,7 +1085,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 
 <div class="reading">
 
-Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:05:55](https://www.youtube.com/watch?v=g604eNCOyGI&t=7555s)]*
+Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:06:00](https://www.youtube.com/watch?v=g604eNCOyGI&t=7560s)]*
 
 > Christ is a man of war. The highly detailed decree specifically highlights the association's social media posts which regularly use the term war in its speeches explaining that Christ is a man of war.
 
@@ -1094,7 +1094,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 </div>
 
 
-**[Revelation 19:11](/bible/revelation/19#v11)**  *[[2:06:46](https://www.youtube.com/watch?v=g604eNCOyGI&t=7606s)]*
+**[Revelation 19:11](/bible/revelation/19#v11)**  *[[2:06:00](https://www.youtube.com/watch?v=g604eNCOyGI&t=7560s)]*
 
 > <sup>[11](/bible/revelation/19#v11)</sup> And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war.
 
@@ -1103,7 +1103,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 
 <div class="reading">
 
-Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:06:46](https://www.youtube.com/watch?v=g604eNCOyGI&t=7606s)]*
+Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:06:04](https://www.youtube.com/watch?v=g604eNCOyGI&t=7564s)]*
 
 > The highly detailed decree specifically highlights the association's social media posts which regularly use the term war in its speeches explaining that Christ is a man of war.
 
@@ -1118,7 +1118,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 
 <div class="reading">
 
-Reading from On the 2012 Aurora theater shooting, on screen · read by Captain Uri  *[[2:09:26](https://www.youtube.com/watch?v=g604eNCOyGI&t=7766s)]*
+Reading from On the 2012 Aurora theater shooting, on screen · read by Captain Uri  *[[2:09:33](https://www.youtube.com/watch?v=g604eNCOyGI&t=7773s)]*
 
 > The 2012 Aurora theater shooting during a midnight screening of The Dark Knight
 
@@ -1127,7 +1127,7 @@ Reading from On the 2012 Aurora theater shooting, on screen · read by Captain U
 </div>
 
 
-**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[2:10:18](https://www.youtube.com/watch?v=g604eNCOyGI&t=7818s)]*
+**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[2:11:16](https://www.youtube.com/watch?v=g604eNCOyGI&t=7876s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -1150,7 +1150,7 @@ Reading from On the 2012 Aurora theater shooting, on screen · read by Captain U
 
 <div class="reading">
 
-Reading from A search result on The Dark Knight in France, on screen · read by Captain Uri  *[[2:12:36](https://www.youtube.com/watch?v=g604eNCOyGI&t=7956s)]*
+Reading from A search result on The Dark Knight in France, on screen · read by Captain Uri  *[[2:12:38](https://www.youtube.com/watch?v=g604eNCOyGI&t=7958s)]*
 
 > No, The Dark Knight was not banned in France. While the Paris premiere of its sequel, The Dark Knight Rises, was cancelled due to a shooting at a screening in Colorado, the film itself was released in France. The cancellation of the premiere was a precautionary measure in the wake of the shooting,
 
@@ -1165,7 +1165,7 @@ Reading from A search result on The Dark Knight in France, on screen · read by 
 
 <div class="reading">
 
-Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:13:26](https://www.youtube.com/watch?v=g604eNCOyGI&t=8006s)]*
+Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in France · read by Captain Uri  *[[2:13:30](https://www.youtube.com/watch?v=g604eNCOyGI&t=8010s)]*
 
 > Also targeted is a YouTube video of the association's former president who is still a member. In this clip from November 2023, the preacher announces, "I want to march in God's army. If I have to die, I might as well die serving the Lord."
 
@@ -1290,7 +1290,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 </div>
 
 
-*[[2:22:05](https://www.youtube.com/watch?v=g604eNCOyGI&t=8525s)]* But a drug dealer can go all the way and sell all the dope and the cocaine and the marijuana all day long and there's no problem. Nobody's looking for them. Nobody's looking for the dope pushers.
+*[[2:22:59](https://www.youtube.com/watch?v=g604eNCOyGI&t=8579s)]* But a drug dealer can go all the way and sell all the dope and the cocaine and the marijuana all day long and there's no problem. Nobody's looking for them. Nobody's looking for the dope pushers.
 
 **[Exodus 36:1-7](/bible/exodus/36#v1)**  *[[2:24:16](https://www.youtube.com/watch?v=g604eNCOyGI&t=8656s)]*
 
@@ -1309,9 +1309,9 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 > <sup>[7](/bible/exodus/36#v7)</sup> For the stuff they had was sufficient for all the work to make it, and too much.
 
 
-*[[2:27:14](https://www.youtube.com/watch?v=g604eNCOyGI&t=8834s)]* Now, Deacon Isaac went over this during the afternoon class. We're going to touch on it again.
+*[[2:27:43](https://www.youtube.com/watch?v=g604eNCOyGI&t=8863s)]* Now, Deacon Isaac went over this during the afternoon class. We're going to touch on it again.
 
-**[Matthew 10:5-18](/bible/matthew/10#v5)**  *[[2:27:14](https://www.youtube.com/watch?v=g604eNCOyGI&t=8834s)]*
+**[Matthew 10:5-18](/bible/matthew/10#v5)**  *[[2:27:51](https://www.youtube.com/watch?v=g604eNCOyGI&t=8871s)]*
 
 > <sup>[5](/bible/matthew/10#v5)</sup> These twelve Jesus sent forth, and commanded them, saying, Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:
 
@@ -1376,21 +1376,21 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - for a testimony against them and the Gentiles: So we going to testify when we're brought before they kings and governor. We're going to testify the evils that they have done to our race, our people, our 12 tribes, and the Lord will hear it.
 
 
-**[Matthew 10:19](/bible/matthew/10#v19)**  *[[2:33:08](https://www.youtube.com/watch?v=g604eNCOyGI&t=9188s)]*
+**[Matthew 10:19](/bible/matthew/10#v19)**  *[[2:33:44](https://www.youtube.com/watch?v=g604eNCOyGI&t=9224s)]*
 
 > <sup>[19](/bible/matthew/10#v19)</sup> But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak.
 
 - for it shall be given you in that same hour what ye shall speak: In order for that to happen, you men must be reading your four chapters a day minimum. Fill your soul and spirit with the word of God. That way that the Holy Spirit got something to work with. If you are an empty vessel, if nothing's in there, what the Holy Spirit got to work with? Real quick, Captain Uri, find me that scripture in Second Ezra when it said the spirit strengthen their memory.
 
 
-**[2 Esdras 14:40](/bible/2-esdras/14#v40)**  *[[2:33:50](https://www.youtube.com/watch?v=g604eNCOyGI&t=9230s)]*
+**[2 Esdras 14:40](/bible/2-esdras/14#v40)**  *[[2:34:42](https://www.youtube.com/watch?v=g604eNCOyGI&t=9282s)]*
 
 > <sup>[40](/bible/2-esdras/14#v40)</sup> And I took it, and drank: and when I had drunk of it, my heart uttered understanding, and wisdom grew in my breast, for my spirit strengthened my memory:
 
 - for my spirit strengthened my memory: Watch this. So, you got to be reading in order for your spirit to strengthen your memories. If you're not reading, you just read once a week, there's nothing there. You're going to be empty. Now when you get brought before kings and governors and courts, spirit doesn't, I got nothing to work with here. There's nothing there.
 
 
-**[Matthew 10:19-20](/bible/matthew/10#v19)**  *[[2:34:45](https://www.youtube.com/watch?v=g604eNCOyGI&t=9285s)]*
+**[Matthew 10:19-20](/bible/matthew/10#v19)**  *[[2:35:16](https://www.youtube.com/watch?v=g604eNCOyGI&t=9316s)]*
 
 > <sup>[19](/bible/matthew/10#v19)</sup> But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak.
 >
@@ -1399,7 +1399,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 
 *[[2:35:31](https://www.youtube.com/watch?v=g604eNCOyGI&t=9331s)]* Now, the brothers, this was Rwanda. Look, here's it right here. When they made the brothers walk home in their shoes barefoot, the police took their boots. The boots that we bring down there that we paid for, the men and women, the donations is paid for to get their boots. The police took it. That's to break their spirit. Exactly. Was that it, Deacon Isaac? So, like I said, ain't nobody stressing GMS. Ain't nobody stressing IUPK or Sakari. They are a nonfactor as long as they involve themselves in slander and hatred. You brothers, you sisters, we're the guys. We are the servants of the Lord. We're the ones they fighting against. This is war.
 
-**[Matthew 10:21-39](/bible/matthew/10#v21)**  *[[2:37:06](https://www.youtube.com/watch?v=g604eNCOyGI&t=9426s)]*
+**[Matthew 10:21-39](/bible/matthew/10#v21)**  *[[2:37:30](https://www.youtube.com/watch?v=g604eNCOyGI&t=9450s)]*
 
 > <sup>[21](/bible/matthew/10#v21)</sup> And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death.
 
@@ -1512,7 +1512,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - and he that loseth his life for my sake shall find it: I'm gonna give you a precept to help you understand verse 39. He that finds his life shall lose it. He that loseth his life for my sake shall find it. Give me 2 Maccabees 6:18. This is an explanation for that.
 
 
-**[2 Maccabees 6:18-25](/bible/2-maccabees/6#v18)**  *[[2:42:48](https://www.youtube.com/watch?v=g604eNCOyGI&t=9768s)]*
+**[2 Maccabees 6:18-25](/bible/2-maccabees/6#v18)**  *[[2:43:36](https://www.youtube.com/watch?v=g604eNCOyGI&t=9816s)]*
 
 > <sup>[18](/bible/2-maccabees/6#v18)</sup> Eleazar, one of the principal scribes, an aged man, and of a well favoured countenance, was constrained to open his mouth, and to eat swine’s flesh.
 
@@ -1551,23 +1551,23 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - and make it abominable: So that's the same thing Christ was saying.
 
 
-**[Matthew 10:39](/bible/matthew/10#v39)**  *[[2:45:30](https://www.youtube.com/watch?v=g604eNCOyGI&t=9930s)]*
+**[Matthew 10:39](/bible/matthew/10#v39)**  *[[2:46:20](https://www.youtube.com/watch?v=g604eNCOyGI&t=9980s)]*
 
 > <sup>[39](/bible/matthew/10#v39)</sup> He that findeth his life shall lose it: and he that loseth his life for my sake shall find it.
 
 - He that findeth his life shall lose it: So you try to find your life. You want to live a little longer. You don't want no torment. You don't want the persecution. It says you shall what? Shall lose it. You're going to lose your life, your spirit.
 
 
-**[2 Maccabees 6:24-25](/bible/2-maccabees/6#v24)**  *[[2:46:25](https://www.youtube.com/watch?v=g604eNCOyGI&t=9985s)]*
+**[2 Maccabees 6:24-25](/bible/2-maccabees/6#v24)**  *[[2:46:58](https://www.youtube.com/watch?v=g604eNCOyGI&t=10018s)]*
 
 > <sup>[24](/bible/2-maccabees/6#v24)</sup> For it becometh not our age, said he, in any wise to dissemble, whereby many young persons might think that Eleazar, being fourscore years old and ten, were now gone to a strange religion;
 >
 > <sup>[25](/bible/2-maccabees/6#v25)</sup> And so they through mine hypocrisy, and desire to live a little time and a moment longer, should be deceived by me, and I get a stain to mine old age, and make it abominable.
 
 
-*[[2:49:44](https://www.youtube.com/watch?v=g604eNCOyGI&t=10184s)]* Second Maccabees chapter 7 and verse 14. Second Maccabees, we're almost done.
+*[[2:50:25](https://www.youtube.com/watch?v=g604eNCOyGI&t=10225s)]* Second Maccabees chapter 7 and verse 14. Second Maccabees, we're almost done.
 
-**[2 Maccabees 7:14](/bible/2-maccabees/7#v14)**  *[[2:49:44](https://www.youtube.com/watch?v=g604eNCOyGI&t=10184s)]*
+**[2 Maccabees 7:14](/bible/2-maccabees/7#v14)**  *[[2:50:34](https://www.youtube.com/watch?v=g604eNCOyGI&t=10234s)]*
 
 > <sup>[14](/bible/2-maccabees/7#v14)</sup> So when he was ready to die he said thus, It is good, being put to death by men, to look for hope from God to be raised up again by him: as for thee, thou shalt have no resurrection to life.
 
@@ -1580,7 +1580,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - thou shalt have no resurrection to life: You shall have no resurrection to life. None. Hey, check out verse 24. Watch what mama say. Watch what Antiochus said to the mama.
 
 
-**[2 Maccabees 7:24-29](/bible/2-maccabees/7#v24)**  *[[2:50:40](https://www.youtube.com/watch?v=g604eNCOyGI&t=10240s)]*
+**[2 Maccabees 7:24-29](/bible/2-maccabees/7#v24)**  *[[2:51:13](https://www.youtube.com/watch?v=g604eNCOyGI&t=10273s)]*
 
 > <sup>[24](/bible/2-maccabees/7#v24)</sup> Now Antiochus, thinking himself despised, and suspecting it to be a reproachful speech, whilst the youngest was yet alive, did not only exhort him by words, but also assured him with oaths, that he would make him both a rich and a happy man, if he would turn from the laws of his fathers; and that also he would take him for his friend, and trust him with affairs.
 
@@ -1607,7 +1607,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - that I may receive thee again in mercy with thy brethren: That I may receive you again in mercy. So they believed that. They understood that thing right there. They knew that again. Like I said, you take me out, but I'm coming back to hang your ass. That's the point there. That's right. And you believe that thing. That's right. So it ain't over yet.
 
 
-**[2 Maccabees 7:37-40](/bible/2-maccabees/7#v37)**  *[[2:53:08](https://www.youtube.com/watch?v=g604eNCOyGI&t=10388s)]*
+**[2 Maccabees 7:37-40](/bible/2-maccabees/7#v37)**  *[[2:53:22](https://www.youtube.com/watch?v=g604eNCOyGI&t=10402s)]*
 
 > <sup>[37](/bible/2-maccabees/7#v37)</sup> But I, as my brethren, offer up my body and life for the laws of our fathers, beseeching God that he would speedily be merciful unto our nation; and that thou by torments and plagues mayest confess, that he alone is God;
 
@@ -1622,7 +1622,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 - So this man died undefiled, and put his whole trust in the Lord: Brothers, you see verse 40 right there. Why? Why'd he do that? Why'd he do that? Get the last scripture. John 11. We got to meditate on this.
 
 
-**[John 11:23-26](/bible/john/11#v23)**  *[[2:54:00](https://www.youtube.com/watch?v=g604eNCOyGI&t=10440s)]*
+**[John 11:23-26](/bible/john/11#v23)**  *[[2:54:30](https://www.youtube.com/watch?v=g604eNCOyGI&t=10470s)]*
 
 > <sup>[23](/bible/john/11#v23)</sup> Jesus saith unto her, Thy brother shall rise again.
 
@@ -1643,7 +1643,7 @@ Reading from *Le Parisien*, on the decree dissolving Israel United in Christ in 
 
 ## In Closing
 
-*[[2:54:51](https://www.youtube.com/watch?v=g604eNCOyGI&t=10491s)]* 12 tribes. 12 tribes. 12 tribes. And with that, we say shalom.
+*[[2:55:12](https://www.youtube.com/watch?v=g604eNCOyGI&t=10512s)]* 12 tribes. 12 tribes. 12 tribes. And with that, we say shalom.
 
 ---
 

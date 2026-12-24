@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "media", "nations", "prophecy", "repentance", "t
 
 ## Scriptures Opened
 
-**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[1:19](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=79s)]*
+**[Isaiah 29:6](/bible/isaiah/29#v6)**  *[[1:28](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=88s)]*
 
 > <sup>[6](/bible/isaiah/29#v6)</sup> Thou shalt be visited of the Lord of hosts with thunder, and with earthquake, and great noise, with storm and tempest, and the flame of devouring fire.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "media", "nations", "prophecy", "repentance", "t
 - What are we seeing on the earth? Bible prophecy come to pass right before our eyes in these last days.
 
 
-**[Luke 21:25-26](/bible/luke/21#v25)**  *[[2:07](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=127s)]*
+**[Luke 21:25-26](/bible/luke/21#v25)**  *[[2:29](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=149s)]*
 
 - The nations can't explain what's going on. Us Israelites, this should do nothing but increase our faith as we continue to see the atrocities and the famines breaking out in different lands.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "media", "nations", "prophecy", "repentance", "t
 > <sup>[26](/bible/luke/21#v26)</sup> Men’s hearts failing them for fear, and for looking after those things which are coming on the earth: for the powers of heaven shall be shaken.
 
 
-**[Sirach 2:12](/bible/sirach/2#v12)**  *[[3:44](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=224s)]*
+**[Sirach 2:12](/bible/sirach/2#v12)**  *[[4:04](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=244s)]*
 
 > <sup>[12](/bible/sirach/2#v12)</sup> Woe be to fearful hearts, and faint hands, and the sinner that goeth two ways!
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "media", "nations", "prophecy", "repentance", "t
 - The sinner that goeth two ways is being double-minded. The only people that are going to be fearful right now are those in the midst of sin, because we have no protection if we're in the midst of sin. If we're doing what God requires of us we have nothing to fear.
 
 
-**[2 Esdras 2:26-27](/bible/2-esdras/2#v26)**  *[[4:22](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=262s)]*
+**[2 Esdras 2:26-27](/bible/2-esdras/2#v26)**  *[[4:42](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=282s)]*
 
 > <sup>[26](/bible/2-esdras/2#v26)</sup> As for the servants whom I have given thee, there shall not one of them perish; for I will require them from among thy number.
 >
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "media", "nations", "prophecy", "repentance", "t
 - Others shall weep, but thou shalt be merry: that's why we're out here preaching on the streets. We're not worried, because we know what is supposed to happen, and we're trying to warn our people. If you want to get to the point where you don't worry, keep God's commandments.
 
 
-**[2 Esdras 10:30-33](/bible/2-esdras/10#v30)**  *[[6:43](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=403s)]*
+**[2 Esdras 10:30-33](/bible/2-esdras/10#v30)**  *[[6:50](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=410s)]*
 
 > <sup>[30](/bible/2-esdras/10#v30)</sup> And, lo, I lay as one that had been dead, and mine understanding was taken from me: and he took me by the right hand, and comforted me, and set me upon my feet, and said unto me,
 >
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "media", "nations", "prophecy", "repentance", "t
 
 <div class="reading">
 
-Reading from CNN, on the Champlain Towers South collapse  *[[7:33](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=453s)]*
+Reading from CNN, on the Champlain Towers South collapse  *[[8:27](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=507s)]*
 
 > Inspectors visited Champlain Towers South dozens of times. Now its collapse calls for reform. In the wake of last month's deadly building collapse, inspectors from around South Florida have fanned out to review other high-rises for damage.
 
@@ -94,7 +94,7 @@ Reading from CNN, on the Champlain Towers South collapse  *[[7:33](https://www.y
 </div>
 
 
-**[Jeremiah 30:6-7](/bible/jeremiah/30#v6)**  *[[10:22](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=622s)]*
+**[Jeremiah 30:6-7](/bible/jeremiah/30#v6)**  *[[10:52](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=652s)]*
 
 > <sup>[6](/bible/jeremiah/30#v6)</sup> Ask ye now, and see whether a man doth travail with child? wherefore do I see every man with his hands on his loins, as a woman in travail, and all faces are turned into paleness?
 >
@@ -107,7 +107,7 @@ Reading from CNN, on the Champlain Towers South collapse  *[[7:33](https://www.y
 - It is the time of Jacob's trouble, and that's what we're living in right now. When we see these plagues and atrocities, it's supposed to do nothing more than encourage us to repent.
 
 
-**[Luke 13:1-5](/bible/luke/13#v1)**  *[[11:07](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=667s)]*
+**[Luke 13:1-5](/bible/luke/13#v1)**  *[[11:49](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=709s)]*
 
 > <sup>[1](/bible/luke/13#v1)</sup> There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.
 >
@@ -139,14 +139,14 @@ Reading from RT News, on the protests in Iran  *[[14:47](https://www.youtube.com
 
 *[[14:47](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=887s)]* **In The News: Video of the water and electricity protests in Iran** — We're seeing famine in the earth; these things are breaking out all over the earth.
 
-**[2 Esdras 15:5](/bible/2-esdras/15#v5)**  *[[16:27](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=987s)]*
+**[2 Esdras 15:5](/bible/2-esdras/15#v5)**  *[[16:31](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=991s)]*
 
 > <sup>[5](/bible/2-esdras/15#v5)</sup> Behold, saith the Lord, I will bring plagues upon the world; the sword, famine, death, and destruction.
 
 - Those are the plagues the Most High sends: the sword, famine, death and destruction. They are breaking out all over the earth.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[17:12](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1032s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[17:29](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1049s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -155,7 +155,7 @@ Reading from RT News, on the protests in Iran  *[[14:47](https://www.youtube.com
 - These things are playing out in the earth today telling us it's high time to repent, black and Hispanic man.
 
 
-**[Ezekiel 5:12](/bible/ezekiel/5#v12)**  *[[18:02](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1082s)]*
+**[Ezekiel 5:12](/bible/ezekiel/5#v12)**  *[[18:37](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1117s)]*
 
 > <sup>[12](/bible/ezekiel/5#v12)</sup> A third part of thee shall die with the pestilence, and with famine shall they be consumed in the midst of thee: and a third part shall fall by the sword round about thee; and I will scatter a third part into all the winds, and I will draw out a sword after them.
 
@@ -164,7 +164,7 @@ Reading from RT News, on the protests in Iran  *[[14:47](https://www.youtube.com
 - Pestilence is plagues and disease; famine is people dying of starvation, can't get water. Everybody in church knows two-thirds aren't going to make it, but now you know how he's going to kill them, and we're witnessing it on the news every day.
 
 
-**[Jeremiah 15:1-2](/bible/jeremiah/15#v1)**  *[[19:27](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1167s)]*
+**[Jeremiah 15:1-2](/bible/jeremiah/15#v1)**  *[[19:44](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1184s)]*
 
 > <sup>[1](/bible/jeremiah/15#v1)</sup> Then said the Lord unto me, Though Moses and Samuel stood before me, yet my mind could not be toward this people: cast them out of my sight, and let them go forth.
 >
@@ -177,7 +177,7 @@ Reading from RT News, on the protests in Iran  *[[14:47](https://www.youtube.com
 - The Most High already set it up, but at the end of the day you still have a choice which side you're going to be on, death and destruction or eternal life.
 
 
-**[Isaiah 9:19](/bible/isaiah/9#v19)**  *[[20:56](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1256s)]*
+**[Isaiah 9:19](/bible/isaiah/9#v19)**  *[[21:25](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1285s)]*
 
 > <sup>[19](/bible/isaiah/9#v19)</sup> Through the wrath of the Lord of hosts is the land darkened, and the people shall be as the fuel of the fire: no man shall spare his brother.
 
@@ -188,7 +188,7 @@ Reading from RT News, on the protests in Iran  *[[14:47](https://www.youtube.com
 
 <div class="reading">
 
-Reading from NewsBreak, on Lala Anthony's post about her son  *[[21:45](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1305s)]*
+Reading from NewsBreak, on Lala Anthony's post about her son  *[[22:06](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1326s)]*
 
 > Carmelo Anthony's estranged wife Lala slammed for statement about son Kiyan hanging out with girls. Lala Anthony has found herself in some hot water after posting a tongue-in-cheek picture featuring her son. What was meant to be a cheeky joke became a cause for concern for some of her followers. Lala and Carmelo Anthony's son Kiyan is 14 years old and getting more handsome by the day. He and his mother Lala have forged an even stronger bond with each other over the past year in quarantine. According to Lala, the mother and son had connected on a deeper level during the pandemic. She reveals that regularly checking in on his experience has made them closer than ever. Anthony also revealed that she had daily check-ins with Kobe Bryant's widow Vanessa Bryant. The TV personality explains that Bryant is a very good friend whose children even refer to her as Auntie Lala. In a recent post on Instagram, Anthony shows off her close-knit relationship with her son and the Bryants. The selfie includes Kiyan, his mother, Bryant and her daughters snuggled together on a couch or a bed.
 
@@ -219,7 +219,7 @@ Reading from NewsBreak, on Lala Anthony's post about her son  *[[21:45](https://
 
 <div class="reading">
 
-Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[26:18](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1578s)]*
+Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[27:06](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1626s)]*
 
 > Some followers even left comments suggesting that Anthony let go of her grip before her son rebels against her.
 
@@ -236,7 +236,7 @@ Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[26:
 </div>
 
 
-**[Sirach 41:14-16](/bible/sirach/41#v14)**  *[[28:48](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1728s)]*
+**[Sirach 41:14-16](/bible/sirach/41#v14)**  *[[29:24](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1764s)]*
 
 > <sup>[14](/bible/sirach/41#v14)</sup> My children, keep discipline in peace: for wisdom that is hid, and a treasure that is not seen, what profit is in them both?
 
@@ -253,7 +253,7 @@ Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[26:
 > <sup>[16](/bible/sirach/41#v16)</sup> Therefore be shamefaced according to my word: for it is not good to retain all shamefacedness; neither is it altogether approved in every thing.
 
 
-**[Sirach 30:8-9](/bible/sirach/30#v8)**  *[[29:33](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1773s)]*
+**[Sirach 30:8-9](/bible/sirach/30#v8)**  *[[30:26](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1826s)]*
 
 > <sup>[8](/bible/sirach/30#v8)</sup> An horse not broken becometh headstrong: and a child left to himself will be wilful.
 
@@ -262,7 +262,7 @@ Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[26:
 > <sup>[9](/bible/sirach/30#v9)</sup> Cocker thy child, and he shall make thee afraid: play with him, and he will bring thee to heaviness.
 
 
-**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[31:46](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1906s)]*
+**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[32:42](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1962s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -271,14 +271,14 @@ Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[26:
 - That's what social media is doing for our people. You don't see them talk about a grown man kissing another man on stage at the BET Awards, but you want to tell a lady doing a good job raising her son that she's wrong. You villainize those doing right and praise those doing wrong.
 
 
-**[Sirach 30:11](/bible/sirach/30#v11)**  *[[33:04](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=1984s)]*
+**[Sirach 30:11](/bible/sirach/30#v11)**  *[[33:22](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2002s)]*
 
 > <sup>[11](/bible/sirach/30#v11)</sup> Give him no liberty in his youth, and wink not at his follies.
 
 - They say give him space, she's sheltering him, but the Bible says give him no liberty in his youth. Check him when he goes off and keep a check on everything he's doing. She's doing a good job according to the Bible.
 
 
-**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[33:47](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2027s)]*
+**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[34:30](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2070s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -298,7 +298,7 @@ Reading from NewsBreak, on Lala Anthony's post about her son (continued)  *[[26:
 
 <div class="reading">
 
-Reading from RT News, on the violence in South Africa  *[[36:12](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2172s)]*
+Reading from RT News, on the violence in South Africa  *[[36:28](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2188s)]*
 
 > South Africa mayhem: five unbelievable clips of violence and looting as death toll rises to at least 45. Here are just five clips of South Africa's worst violence since apartheid.
 >
@@ -309,7 +309,7 @@ Reading from RT News, on the violence in South Africa  *[[36:12](https://www.you
 </div>
 
 
-**[Revelation 6:4-8](/bible/revelation/6#v4)**  *[[37:07](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2227s)]*
+**[Revelation 6:4-8](/bible/revelation/6#v4)**  *[[38:08](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2288s)]*
 
 > <sup>[4](/bible/revelation/6#v4)</sup> And there went out another horse that was red: and power was given to him that sat thereon to take peace from the earth, and that they should kill one another: and there was given unto him a great sword.
 >
@@ -332,7 +332,7 @@ Reading from RT News, on the violence in South Africa  *[[36:12](https://www.you
 
 *[[40:23](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2423s)]* **In The News: Video from South Africa of shop owners firing on South Africans** — One group has sticks and rocks and the other has shotguns and bullets: they're hunting us. They were given power over the dark nations.
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[41:34](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2494s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[42:11](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2531s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
@@ -341,7 +341,7 @@ Reading from RT News, on the violence in South Africa  *[[36:12](https://www.you
 
 <div class="reading">
 
-Reading from NewsBreak, on Iran and US forces in Iraq  *[[42:33](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2553s)]*
+Reading from NewsBreak, on Iran and US forces in Iraq  *[[42:55](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2575s)]*
 
 > Iranian commander urged escalation against US forces at Iraq meeting, sources say. A senior Iranian Revolutionary Guard commander urged Iraqi Shia militias to step up attacks on US targets during a meeting in Baghdad last week, three militia sources and two Iraqi security sources familiar with the gathering said. American forces in Iraq and Syria were attacked several times following the visit by an Iranian delegation led by the Revolutionary Guards intelligence chief Hossein Taeb, which came after deadly US airstrikes against Iran-backed militias at the Syrian-Iraqi border on June 27th. While encouraging retaliation, the Iranians advised the Iraqis not to go too far to avoid a big escalation, three militia sources briefed on the meeting said.
 
@@ -350,7 +350,7 @@ Reading from NewsBreak, on Iran and US forces in Iraq  *[[42:33](https://www.you
 </div>
 
 
-**[2 Esdras 15:29-31](/bible/2-esdras/15#v29)**  *[[44:38](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2678s)]*
+**[2 Esdras 15:29-31](/bible/2-esdras/15#v29)**  *[[44:54](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2694s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 >
@@ -365,7 +365,7 @@ Reading from NewsBreak, on Iran and US forces in Iraq  *[[42:33](https://www.you
 - The nations of the dragons of Arabia, Iran and Iraq, conspiring together: the Iranians and the Iraqis coming together. They're going to turn on the harlot known as Babylon the Great, not as Iran, not as Iraq, but all of them together.
 
 
-**[2 Esdras 16:17-20](/bible/2-esdras/16#v17)**  *[[46:22](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2782s)]*
+**[2 Esdras 16:17-20](/bible/2-esdras/16#v17)**  *[[47:19](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2839s)]*
 
 > <sup>[17](/bible/2-esdras/16#v17)</sup> Woe is me! woe is me! who will deliver me in those days?
 >
@@ -384,7 +384,7 @@ Reading from NewsBreak, on Iran and US forces in Iraq  *[[42:33](https://www.you
 
 ## In Closing
 
-*[[47:57](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2877s)]* Famine and plague, tribulation and anguish are sent as scourges for amendment, but for all these things they shall not turn from their wickedness. That's why the Most High God has given us a grace period to get ourselves right, to come back to these laws, statutes and commandments, so we can live again.
+*[[48:20](https://www.youtube.com/watch?v=AjxtNCUQtCI&t=2900s)]* Famine and plague, tribulation and anguish are sent as scourges for amendment, but for all these things they shall not turn from their wickedness. That's why the Most High God has given us a grace period to get ourselves right, to come back to these laws, statutes and commandments, so we can live again.
 
 ---
 

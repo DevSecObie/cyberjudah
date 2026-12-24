@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 
 ## Introduction
 
-*[[8:57](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=537s)]* To the mothers, daughters, sisters of Israel, we say shalom. So hope you're all doing fine. I hope you all having a blessed Sabbath. There's a lot of things going on right now throughout the world. As I tell you brothers, it's always good to pay attention to the news and pay attention to what you see taking place on the earth, because the things that is taking place is prophecies.
+*[[9:45](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=585s)]* To the mothers, daughters, sisters of Israel, we say shalom. So hope you're all doing fine. I hope you all having a blessed Sabbath. There's a lot of things going on right now throughout the world. As I tell you brothers, it's always good to pay attention to the news and pay attention to what you see taking place on the earth, because the things that is taking place is prophecies.
 
 ## Scriptures Opened
 
-**[Revelation 14:13](/bible/revelation/14#v13)**  *[[11:42](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=702s)]*
+**[Revelation 14:13](/bible/revelation/14#v13)**  *[[12:34](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=754s)]*
 
 > <sup>[13](/bible/revelation/14#v13)</sup> And I heard a voice from heaven saying unto me, Write, Blessed are the dead which die in the Lord from henceforth: Yea, saith the Spirit, that they may rest from their labours; and their works do follow them.
 
@@ -30,9 +30,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And their works do follow them: Every good thing that they did while they was in this truth. They works go follow them, man.
 
 
-*[[13:41](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=821s)]* **The topic** — Now the topic I'm touching on today is Darkness in the Seat of the Beast. Last week I went over Jacob trouble, the rise of the Israelites, but I'm gonna go over this week, I'm touching on Darkness in the Seat of the Beast.
+*[[14:22](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=862s)]* **The topic** — Now the topic I'm touching on today is Darkness in the Seat of the Beast. Last week I went over Jacob trouble, the rise of the Israelites, but I'm gonna go over this week, I'm touching on Darkness in the Seat of the Beast.
 
-**[Matthew 24:3-4](/bible/matthew/24#v3)**  *[[14:29](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=869s)]*
+**[Matthew 24:3-4](/bible/matthew/24#v3)**  *[[14:56](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=896s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - Take heed that no man deceive you: He's speaking to the twelve, his disciples, first and foremost here. He said listen, don't let nobody deceive you, man. He wasn't talking about that lifetime that they are living right there. He was talking about in the future, when they come again.
 
 
-**[Matthew 19:28](/bible/matthew/19#v28)**  *[[18:01](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1081s)]*
+**[Matthew 19:28](/bible/matthew/19#v28)**  *[[18:48](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1128s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
@@ -54,14 +54,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - Ye also shall sit upon twelve thrones, judging the twelve tribes of Israel: Showing you that the twelve, they are back here on the earth again today. They are regenerated. None of us know who they are. But what I could tell you is that when the twelve come back on the earth they're gonna be doing the same thing they did back then. They're not gonna get caught up in no foolishness, or if they make mistakes they gonna fix it.
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[20:27](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1227s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[20:43](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1243s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
 - Thou must prophesy again before many peoples: Right now John, he's on an island, he old as hell, he about to die. Christ said listen, you gonna have to prophesy again. You gotta come back on this earth and you gotta fulfill that mission again. This also prove regeneration. He gonna be teaching the same book that he wrote.
 
 
-**[John 21:21-23](/bible/john/21#v21)**  *[[21:22](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1282s)]*
+**[John 21:21-23](/bible/john/21#v21)**  *[[22:10](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1330s)]*
 
 > <sup>[21](/bible/john/21#v21)</sup> Peter seeing him saith to Jesus, Lord, and what shall this man do?
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - So John the Revelator, when he come back, he's not going to see death. He's going to be alive through Jacob trouble. He's going to see all the suffering, the famine, brothers and sisters being put to death. All of that John gonna go through, and he gonna be a pillar teaching the people.
 
 
-**[2 Esdras 6:25-26](/bible/2-esdras/6#v25)**  *[[24:16](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1456s)]*
+**[2 Esdras 6:25-26](/bible/2-esdras/6#v25)**  *[[24:36](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1476s)]*
 
 > <sup>[25](/bible/2-esdras/6#v25)</sup> Whosoever remaineth from all these that I have told thee shall escape, and see my salvation, and the end of your world.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And the heart of the inhabitants shall be changed, and turned into another meaning: Meaning your mind gonna be changed. You're gonna put off that mortal body and you're gonna put on that spiritual body.
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[27:54](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1674s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[28:05](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1685s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - Ye might well bear with him: Is that we rebuke them, correct them. That's how we bear with them.
 
 
-**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[31:39](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1899s)]*
+**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[32:06](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=1926s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - That the image of the beast should both speak: When you watch these movies, you watch these cartoons, you read the newspaper, you read these books, they got a white dude speaking the words of Christ, a white dude that looked like Cesare Borgia.
 
 
-**[Matthew 24:5-6](/bible/matthew/24#v5)**  *[[36:15](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2175s)]*
+**[Matthew 24:5-6](/bible/matthew/24#v5)**  *[[36:38](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2198s)]*
 
 > <sup>[5](/bible/matthew/24#v5)</sup> For many shall come in my name, saying, I am Christ; and shall deceive many.
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And ye shall hear of wars and rumours of wars: Meaning you going to be alive in that time. It's hundreds and thousands of wars that took place after Christ died, right through history. But his specific wars he's talking about here, what wars is he talking about? The wars are going to take place just before Christ's return.
 
 
-**[Revelation 9:12](/bible/revelation/9#v12)**  *[[38:56](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2336s)]*
+**[Revelation 9:12](/bible/revelation/9#v12)**  *[[39:39](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2379s)]*
 
 > <sup>[12](/bible/revelation/9#v12)</sup> One woe is past; and, behold, there come two woes more hereafter.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - First woe is World War One. World War Two took place, and right now we are waiting on World War Three. World War II, 80 million people die. Not everybody, but almost the whole earth population gonna be wiped out.
 
 
-**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[41:11](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2471s)]*
+**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[41:49](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2509s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -180,14 +180,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And earthquakes, in divers places: It says earthquake in diverse places, meaning weird places.
 
 
-**[Revelation 6:4](/bible/revelation/6#v4)**  *[[47:40](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2860s)]*
+**[Revelation 6:4](/bible/revelation/6#v4)**  *[[48:38](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2918s)]*
 
 > <sup>[4](/bible/revelation/6#v4)</sup> And there went out another horse that was red: and power was given to him that sat thereon to take peace from the earth, and that they should kill one another: and there was given unto him a great sword.
 
 - And power was given to him that sat thereon to take peace from the earth: So peace was taken from the earth when this man came into power. That's why you hear about wars and rumors of wars, because peace is taken away from the earth, and nobody at peace on this earth.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[49:35](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=2975s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[50:27](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3027s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And with the beasts of the earth: The beast of the earth is going into the gain of function research that they are doing, where they are generically engineering viruses. Even though God behind all of that.
 
 
-**[Matthew 24:8-9](/bible/matthew/24#v8)**  *[[51:24](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3084s)]*
+**[Matthew 24:8-9](/bible/matthew/24#v8)**  *[[52:17](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3137s)]*
 
 > <sup>[8](/bible/matthew/24#v8)</sup> All these are the beginning of sorrows.
 
@@ -213,21 +213,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And ye shall be hated of all nations for my name's sake: What in that verse letting you know that this was not talking about Jerusalem, this is talking about in the future?
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[56:23](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3383s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[57:22](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3442s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 - And shall be led away captive into all nations: At the time when Christ was saying this, we were in our land. We had little amongst us and so forth that was ruling over us, the Herodians, but we were not amongst all nations.
 
 
-**[Zechariah 2:6](/bible/zechariah/2#v6)**  *[[59:31](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3571s)]*
+**[Zechariah 2:6](/bible/zechariah/2#v6)**  *[[59:15](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3555s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
 - Ho, ho, come forth, and flee from the land of the north: But why is he saying come forth and flee from the land of the north?
 
 
-**[Revelation 11:8-9](/bible/revelation/11#v8)**  *[[1:00:25](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3625s)]*
+**[Revelation 11:8-9](/bible/revelation/11#v8)**  *[[1:00:36](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3636s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -240,14 +240,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And shall not suffer their dead bodies to be put in graves: Because we are not literally dead.
 
 
-**[Matthew 24:9](/bible/matthew/24#v9)**  *[[1:02:21](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3741s)]*
+**[Matthew 24:9](/bible/matthew/24#v9)**  *[[1:03:07](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3787s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
 - And ye shall be hated of all nations for my name's sake: Wherever on this earth we are, we're going to be hated. We're going to be living amongst all nations and they're going to hate us, because we're gonna tell them this is what's gonna happen to you when Christ returned. You're gonna pay for all the evil your forefathers did. Christ didn't come and die for you.
 
 
-**[Revelation 16:10-11](/bible/revelation/16#v10)**  *[[1:05:51](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=3951s)]*
+**[Revelation 16:10-11](/bible/revelation/16#v10)**  *[[1:06:50](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4010s)]*
 
 > <sup>[10](/bible/revelation/16#v10)</sup> And the fifth angel poured out his vial upon the seat of the beast; and his kingdom was full of darkness; and they gnawed their tongues for pain,
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - The fifth seal, the fifth plague, the fifth trump, they all are going into the time we are living in right now. The sixth is when Christ is going to return, when the deliverance gonna come. But right now we are in the fifth going into the sixth.
 
 
-**[Revelation 17:11-13](/bible/revelation/17#v11)**  *[[1:10:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4203s)]*
+**[Revelation 17:11-13](/bible/revelation/17#v11)**  *[[1:10:06](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4206s)]*
 
 > <sup>[11](/bible/revelation/17#v11)</sup> And the beast that was, and is not, even he is the eighth, and is of the seven, and goeth into perdition.
 
@@ -281,9 +281,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And shall give their power and strength unto the beast: And they gave their power and strength to America. They did this in 1945, right after World War II. They set up the International Monetary Fund, and American dollar became the standard by where all countries trade worldwide.
 
 
-*[[1:14:54](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4494s)]* **Revelation 16:10** — So the seat of the beast is the head, the place that is ruling everything, ruling this whole world. That's talking about America.
+*[[1:15:13](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4513s)]* **Revelation 16:10** — So the seat of the beast is the head, the place that is ruling everything, ruling this whole world. That's talking about America.
 
-**[Daniel 7:23-25](/bible/daniel/7#v23)**  *[[1:15:57](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4557s)]*
+**[Daniel 7:23-25](/bible/daniel/7#v23)**  *[[1:15:49](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4549s)]*
 
 > <sup>[23](/bible/daniel/7#v23)</sup> Thus he said, The fourth beast shall be the fourth kingdom upon earth, which shall be diverse from all kingdoms, and shall devour the whole earth, and shall tread it down, and break it in pieces.
 
@@ -306,9 +306,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - Until a time and times and the dividing of time: A time, meaning 100 years. Times represent 200 years. And dividing of time is half of a hundred years. When you add that up, that's 350 years. So from 1619 to 1969, that been 350 years. That's why ever since 1969 you had all these things that Esau was setting up, to stop the rise of the Messiah, to stop the spirit of life from entering into the Israelites. That's when they start setting up a liquor store in every corner. That's when they start pushing drugs in the community.
 
 
-*[[1:21:18](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=4878s)]* **The darkness in the seat of the beast** — So the darkness that's in America is these plagues. That Rona virus, that's a plague that been put here, that was sent by God to this place. So some more of these plagues is terrorist attacks. You're gonna have insurrections gonna take place here in America. You got martial law that going to take place here in America. You got the persecution of the saints. That's the darkness in the seat of the beast.
+*[[1:23:34](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5014s)]* **The darkness in the seat of the beast** — So the darkness that's in America is these plagues. That Rona virus, that's a plague that been put here, that was sent by God to this place. So some more of these plagues is terrorist attacks. You're gonna have insurrections gonna take place here in America. You got martial law that going to take place here in America. You got the persecution of the saints. That's the darkness in the seat of the beast.
 
-**[Habakkuk 2:5-7](/bible/habakkuk/2#v5)**  *[[1:24:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5043s)]*
+**[Habakkuk 2:5-7](/bible/habakkuk/2#v5)**  *[[1:24:27](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5067s)]*
 
 > <sup>[5](/bible/habakkuk/2#v5)</sup> Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:
 
@@ -327,7 +327,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And awake that shall vex thee: Why it says awake? Because they gonna be sleeping. They are called sleeper cells. They're gonna wake and they're gonna bite America.
 
 
-**[Daniel 2:40-43](/bible/daniel/2#v40)**  *[[1:28:27](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5307s)]*
+**[Daniel 2:40-43](/bible/daniel/2#v40)**  *[[1:29:15](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5355s)]*
 
 > <sup>[40](/bible/daniel/2#v40)</sup> And the fourth kingdom shall be strong as iron: forasmuch as iron breaketh in pieces and subdueth all things: and as iron that breaketh all these, shall it break in pieces and bruise.
 
@@ -346,14 +346,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - They shall not cleave one to another: So this is the key thing right here. That's why you got the good old boys and then you got the Black Lives Matter. It's a separation. Listen, it's gonna get real bad. The Bible says darkness shall be in the seat of the beast.
 
 
-**[Luke 11:17](/bible/luke/11#v17)**  *[[1:38:10](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5890s)]*
+**[Luke 11:17](/bible/luke/11#v17)**  *[[1:38:46](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5926s)]*
 
 > <sup>[17](/bible/luke/11#v17)</sup> But he, knowing their thoughts, said unto them, Every kingdom divided against itself is brought to desolation; and a house divided against a house falleth.
 
 - Every kingdom divided against itself is brought to desolation: So that's what's going to happen here in America. This place going be brought to desolation because this place is divided. This place is divided against itself and it's not going to stand.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:39:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=5943s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:40:01](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6001s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -362,14 +362,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And great fear fell upon them which saw them: We waking up to the truth that we are Israel. We are teaching the judgments written for all nations that had a role in destroying God people, and in us doing these things the nations is getting angry.
 
 
-**[Obadiah 1:7](/bible/obadiah/1#v7)**  *[[1:41:51](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6111s)]*
+**[Obadiah 1:7](/bible/obadiah/1#v7)**  *[[1:42:25](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6145s)]*
 
 > <sup>[7](/bible/obadiah/1#v7)</sup> All the men of thy confederacy have brought thee even to the border: the men that were at peace with thee have deceived thee, and prevailed against thee; they that eat thy bread have laid a wound under thee: there is none understanding in him.
 
 - The men that were at peace with thee have deceived thee: A lot of these, the Saudi Arabia and all of these country, a lot of them, they're gonna rise up. They're gonna remember their true nature.
 
 
-**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[1:44:04](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6244s)]*
+**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[1:44:17](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6257s)]*
 
 > <sup>[7](/bible/2-thessalonians/2#v7)</sup> For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.
 
@@ -380,14 +380,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And shall destroy with the brightness of his coming: The brightness of his coming is when Christ return, he go and destroy them. The spirit of his mouth is us going out on the street and us teaching this gospel. That's how we go and reveal the wicked, and the wicked is Esau. That's why Esau is getting angry.
 
 
-**[Luke 21:15](/bible/luke/21#v15)**  *[[1:45:48](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6348s)]*
+**[Luke 21:15](/bible/luke/21#v15)**  *[[1:46:38](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6398s)]*
 
 > <sup>[15](/bible/luke/21#v15)</sup> For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist.
 
 - For I will give you a mouth and wisdom: He gonna give us a mouth full of wisdom, that all our adversaries shall not be able to gainsay. They can't gainsay us, nor can they resist us.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:47:08](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6428s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[1:48:06](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6486s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -406,9 +406,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 
 *[[1:52:06](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6726s)]* **In The News: A young pastor on the panel: "The Hebrew Israelites, although they are wrong, unfortunately many of us cannot counter what they're teaching."** — Let me tell this young man something, this young upcoming Christian brother.
 
-*[[1:54:31](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6871s)]* **In The News: The same pastor: "Teaching a proper doctrine will lead to duty. If I understand doctrine in its purest intent, I know my particular responsibility."** — Shut up. Take that off the screen. So this is what they gonna do. As I tell you brothers, they gonna go to the gates of the noble. They're gonna go to the white man and complain. After a while they're gonna start losing members in the church, and nobody going to their church no more.
+*[[1:55:11](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=6911s)]* **In The News: The same pastor: "Teaching a proper doctrine will lead to duty. If I understand doctrine in its purest intent, I know my particular responsibility."** — Shut up. Take that off the screen. So this is what they gonna do. As I tell you brothers, they gonna go to the gates of the noble. They're gonna go to the white man and complain. After a while they're gonna start losing members in the church, and nobody going to their church no more.
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[1:57:17](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7037s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[1:58:41](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7121s)]*
 
 - The gates of the nobles is the governors, the president, the senators. They're gonna go and they're gonna complain about the Israelites.
 
@@ -419,7 +419,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And went to make war with the remnant of her seed, which keep the commandments of God: The remnant of the seed is us, the Israelites that keeping the commandments. What kind of war? We are spiritual warfare. All you are gonna do is go to the so-called white man and complain about us. He gonna come and make war with us.
 
 
-**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[2:00:34](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7234s)]*
+**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[2:01:27](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7287s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
@@ -432,7 +432,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - And shall betray one another: Some of you are gonna become traitors. The reason why the Christian church got to complain about us is not just because we're destroying the doctrine. It's because a lot of people gonna leave the damn Christian church. And after that happen they gonna come down hard on us, and a lot of the people amongst us, they gonna turn.
 
 
-**[Mark 4:16-17](/bible/mark/4#v16)**  *[[2:07:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7623s)]*
+**[Mark 4:16-17](/bible/mark/4#v16)**  *[[2:07:31](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7651s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 
@@ -445,21 +445,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - Immediately they are offended: You become offended. You scared. That's what the Bible says some of you are going to do.
 
 
-**[Luke 7:19](/bible/luke/7#v19)**  *[[2:09:58](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7798s)]*
+**[Luke 7:19](/bible/luke/7#v19)**  *[[2:10:49](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7849s)]*
 
 > <sup>[19](/bible/luke/7#v19)</sup> And John calling unto him two of his disciples sent them to Jesus, saying, Art thou he that should come? or look we for another?
 
 - Art thou he that should come? or look we for another: So John in prison. It looked like he might end up losing his life. That's showing that sometime, when bad things happen, sometimes you could become afraid.
 
 
-**[Luke 7:23](/bible/luke/7#v23)**  *[[2:12:42](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=7962s)]*
+**[Luke 7:23](/bible/luke/7#v23)**  *[[2:13:28](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8008s)]*
 
 > <sup>[23](/bible/luke/7#v23)</sup> And blessed is he, whosoever shall not be offended in me.
 
 - And blessed is he, whosoever shall not be offended in me: Don't be offended, meaning what? Listen, if they kill you, take it, man. When you see bad things start happening you're going to become afraid and you go and turn on your brother.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[2:15:45](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8145s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[2:16:02](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8162s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -470,7 +470,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 - Be thou faithful unto death: So Christ said listen, be faithful even though you die, they kill you. And when things get bad you fall out the truth. That's you being offended in Christ.
 
 
-**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[2:19:50](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8390s)]*
+**[2 Esdras 16:70](/bible/2-esdras/16#v70)**  *[[2:20:40](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8440s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -487,7 +487,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "anger", "sabbath", "war"]
 
 <div class="reading">
 
-Reading from the definition of rage  *[[2:27:28](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8848s)]*
+Reading from the definition of rage  *[[2:27:38](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8858s)]*
 
 > Rage: a violent uncontrollable anger.
 
@@ -496,7 +496,7 @@ Reading from the definition of rage  *[[2:27:28](https://www.youtube.com/watch?v
 </div>
 
 
-**[2 Esdras 16:71-74](/bible/2-esdras/16#v71)**  *[[2:27:28](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8848s)]*
+**[2 Esdras 16:71-74](/bible/2-esdras/16#v71)**  *[[2:28:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=8883s)]*
 
 > <sup>[71](/bible/2-esdras/16#v71)</sup> They shall be like mad men, sparing none, but still spoiling and destroying those that fear the Lord.
 
@@ -517,7 +517,7 @@ Reading from the definition of rage  *[[2:27:28](https://www.youtube.com/watch?v
 - But I will deliver you from the same: He's going to deliver us from that trouble.
 
 
-**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[2:33:21](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=9201s)]*
+**[Psalms 2:1-3](/bible/psalms/2#v1)**  *[[2:34:20](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=9260s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 
@@ -542,7 +542,7 @@ Reading from the definition of rage  *[[2:27:28](https://www.youtube.com/watch?v
 
 *[[2:43:57](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=9837s)]* **In The News: The head of the Anti-Defamation League: "We're going to help them to better understand and learn again how extremist groups and hate movements are trying to leverage the financial system so we can disrupt those activities."** — They say they are doing this for white supremacists, but it's not really for the white supremacists or none of that. This is really geared towards the children of Israel. They're going to try to cut off our money supply. Then they're gonna try to bring lawsuits against us. That's why you brothers got to be mindful of the things you say. Whatever you say, make sure it's in the scriptures, man. Don't take no personal attack on people.
 
-**[2 Esdras 15:15-16](/bible/2-esdras/15#v15)**  *[[2:47:08](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10028s)]*
+**[2 Esdras 15:15-16](/bible/2-esdras/15#v15)**  *[[2:47:32](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10052s)]*
 
 > <sup>[15](/bible/2-esdras/15#v15)</sup> For the sword and their destruction draweth nigh, and one people shall stand up to fight against another, and swords in their hands.
 
@@ -555,7 +555,7 @@ Reading from the definition of rage  *[[2:27:28](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from the definition of sedition  *[[2:48:01](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10081s)]*
+Reading from the definition of sedition  *[[2:48:09](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10089s)]*
 
 > Sedition is the illegal act of inciting people to resist or rebel against government in power. It's what the southern states did at the start of the Civil War.
 
@@ -566,7 +566,7 @@ Reading from the definition of sedition  *[[2:48:01](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from the Second Amendment  *[[2:50:41](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10241s)]*
+Reading from the Second Amendment  *[[2:50:47](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10247s)]*
 
 > A well-regulated militia, necessary to the security of a free state
 
@@ -575,11 +575,11 @@ Reading from the Second Amendment  *[[2:50:41](https://www.youtube.com/watch?v=T
 </div>
 
 
-*[[2:51:42](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10302s)]* **In The News: The Capitol Hill riot, in a clip: "Hey brother, we're boots on the ground here. We're moving on the Capitol now."** — This is why the second amendment was put in place. When the Bible says darkness and the seat of the beast, this is what it's talking about, and it's gonna get worse.
+*[[2:52:10](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10330s)]* **In The News: The Capitol Hill riot, in a clip: "Hey brother, we're boots on the ground here. We're moving on the Capitol now."** — This is why the second amendment was put in place. When the Bible says darkness and the seat of the beast, this is what it's talking about, and it's gonna get worse.
 
 <div class="reading">
 
-Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10483s)]*
+Reading from the Insurrection Act  *[[2:55:00](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10500s)]*
 
 > The Insurrection Act of 1807 is United States federal law that empowers the President of the United States to deploy U.S. military and federalized National Guard troops within the United States in particular circumstances, such as to suppress civil disorder, insurrection, or rebellion.
 
@@ -588,7 +588,7 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 </div>
 
 
-**[2 Esdras 15:16-19](/bible/2-esdras/15#v16)**  *[[2:55:41](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10541s)]*
+**[2 Esdras 15:16-19](/bible/2-esdras/15#v16)**  *[[2:56:25](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10585s)]*
 
 > <sup>[16](/bible/2-esdras/15#v16)</sup> For there shall be sedition among men, and invading one another; they shall not regard their kings nor princes, and the course of their actions shall stand in their power.
 
@@ -607,28 +607,28 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 - A man shall have no pity upon his neighbour: When you see that time taking place, this is the same time as Jacob trouble.
 
 
-**[Joel 2:20](/bible/joel/2#v20)**  *[[3:00:05](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10805s)]*
+**[Joel 2:20](/bible/joel/2#v20)**  *[[3:00:18](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10818s)]*
 
 > <sup>[20](/bible/joel/2#v20)</sup> But I will remove far off from you the northern army, and will drive him into a land barren and desolate, with his face toward the east sea, and his hinder part toward the utmost sea, and his stink shall come up, and his ill savour shall come up, because he hath done great things.
 
 - But I will remove far off from you the northern army: The northern army is talking about the army here in America. Why God have to remove the northern army from us? Because America gonna become a state that's being run by the army, and the army is going to be used to kill a lot of us and put us in prison and so forth.
 
 
-**[Jeremiah 16:15](/bible/jeremiah/16#v15)**  *[[3:00:53](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10853s)]*
+**[Jeremiah 16:15](/bible/jeremiah/16#v15)**  *[[3:02:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10923s)]*
 
 > <sup>[15](/bible/jeremiah/16#v15)</sup> But, The Lord liveth, that brought up the children of Israel from the land of the north, and from all the lands whither he had driven them: and I will bring them again into their land that I gave unto their fathers.
 
 - But, The LORD liveth, that brought up the children of Israel from the land of the north: The northern army that the Lord gonna remove is the armies that here in North America.
 
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[3:02:47](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10967s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[3:03:12](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=10992s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Gather yourselves together: A lot of time we read this and we say listen, we gotta gather together as a nation, as a people. Yes, it's talking about that, but it's much more than that. This is a prophecy right here.
 
 
-**[Joel 2:16-19](/bible/joel/2#v16)**  *[[3:03:38](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11018s)]*
+**[Joel 2:16-19](/bible/joel/2#v16)**  *[[3:04:11](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11051s)]*
 
 > <sup>[16](/bible/joel/2#v16)</sup> Gather the people, sanctify the congregation, assemble the elders, gather the children, and those that suck the breasts: let the bridegroom go forth of his chamber, and the bride out of her closet.
 
@@ -647,14 +647,14 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 - Behold, I will send you corn, and wine, and oil: In that famine the Lord gonna make sure we eat.
 
 
-**[Matthew 24:22](/bible/matthew/24#v22)**  *[[3:07:58](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11278s)]*
+**[Matthew 24:22](/bible/matthew/24#v22)**  *[[3:08:59](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11339s)]*
 
 > <sup>[22](/bible/matthew/24#v22)</sup> And except those days should be shortened, there should no flesh be saved: but for the elect’s sake those days shall be shortened.
 
 - And except those days should be shortened: So we're going to be praying to God, and God is going to shorten them days. The northern army gonna leave from North America here and it's gonna go in the Middle East to start World War III.
 
 
-**[Revelation 6:9-11](/bible/revelation/6#v9)**  *[[3:09:06](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11346s)]*
+**[Revelation 6:9-11](/bible/revelation/6#v9)**  *[[3:10:03](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11403s)]*
 
 > <sup>[9](/bible/revelation/6#v9)</sup> And when he had opened the fifth seal, I saw under the altar the souls of them that were slain for the word of God, and for the testimony which they held:
 
@@ -671,7 +671,7 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 - Until their fellowservants also and their brethren, that should be killed as they were, should be fulfilled: A certain number of our brothers and sisters gotta die.
 
 
-**[2 Esdras 4:49-50](/bible/2-esdras/4#v49)**  *[[3:13:35](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11615s)]*
+**[2 Esdras 4:49-50](/bible/2-esdras/4#v49)**  *[[3:13:45](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11625s)]*
 
 > <sup>[49](/bible/2-esdras/4#v49)</sup> After this there passed by before me a watery cloud, and sent down much rain with a storm; and when the stormy rain was past, the drops remained still.
 
@@ -682,7 +682,7 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 - So the quantity which is past did more exceed: More people already been sealed in the past than people that got to be sealed in the future.
 
 
-**[James 5:7](/bible/james/5#v7)**  *[[3:14:35](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11675s)]*
+**[James 5:7](/bible/james/5#v7)**  *[[3:14:50](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11690s)]*
 
 > <sup>[7](/bible/james/5#v7)</sup> Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain.
 
@@ -691,7 +691,7 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 - So the early and the latter rain is talking about Israel that is seal in the past and Israel that is seal in the future. We are living in the fifth seal right now.
 
 
-**[Jeremiah 30:7-10](/bible/jeremiah/30#v7)**  *[[3:17:14](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11834s)]*
+**[Jeremiah 30:7-10](/bible/jeremiah/30#v7)**  *[[3:17:51](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=11871s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -712,7 +712,7 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 - And thy seed from the land of their captivity: So we're going to be saved from the land of our captivity, man.
 
 
-**[Job 5:19](/bible/job/5#v19)**  *[[3:20:44](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=12044s)]*
+**[Job 5:19](/bible/job/5#v19)**  *[[3:20:56](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=12056s)]*
 
 > <sup>[19](/bible/job/5#v19)</sup> He shall deliver thee in six troubles: yea, in seven there shall no evil touch thee.
 
@@ -726,7 +726,7 @@ Reading from the Insurrection Act  *[[2:54:43](https://www.youtube.com/watch?v=T
 
 ## In Closing
 
-*[[3:26:40](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=12400s)]* All right, so with that, hope you all took good notes, and don't let the understanding flee you.
+*[[3:27:05](https://www.youtube.com/watch?v=TUyjVHb-Mok&t=12425s)]* All right, so with that, hope you all took good notes, and don't let the understanding flee you.
 
 ---
 

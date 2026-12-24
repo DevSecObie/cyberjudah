@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 
 ## Introduction
 
-*[[16:03](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=963s)]* Shalom, Israel. Babylon is hard to teach repentance. I mean, repentance become like, I mean, so bad. Some of them ruthless, some of them humble, some of them just like bad people, man.
+*[[16:32](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=992s)]* Shalom, Israel. Babylon is hard to teach repentance. I mean, repentance become like, I mean, so bad. Some of them ruthless, some of them humble, some of them just like bad people, man.
 
 ## Scriptures Opened
 
-**[Ezekiel 3:17-18](/bible/ezekiel/3#v17)**  *[[16:03](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=963s)]*
+**[Ezekiel 3:17-18](/bible/ezekiel/3#v17)**  *[[17:26](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1046s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 - but his blood will I require at thine hand: You see that? So our job is serious, brother. You don't want a brother blood to be in your hands. You see a murder committed, that you saw it, you didn't say nothing to the cops. The Lord said what? But his blood will I require at thine hand. You see that? So in our community, why you see is destroyed is because of what? Because we talking about we don't want to snitch when we see death. Then the Lord says, since you don't want to snitch, then their blood is on you, you understand. So be very mindful. So we must preach this gospel to our people, man.
 
 
-**[Sirach 32:17](/bible/sirach/32#v17)**  *[[20:39](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1239s)]*
+**[Sirach 32:17](/bible/sirach/32#v17)**  *[[20:47](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1247s)]*
 
 > <sup>[17](/bible/sirach/32#v17)</sup> A sinful man will not be reproved, but findeth an excuse according to his will.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 
 *[[21:33](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1293s)]* **In The News: A video from the streets: a sister turns on the brothers teaching her** — You see that? She's a sinful person. Look what we facing. This is what we're facing in the streets, brothers. Guess what, you're gonna face violent man, you're gonna face violent people, wicked people, you understand. We become degenerate every year.
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[22:36](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1356s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[22:44](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1364s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -52,14 +52,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 - because thou hast rejected knowledge: Because we reject the knowledge of God, because we learn that there's knowledge in this world, but it's not the knowledge of God. That's the knowledge that come from the mind of men, you understand, their imagination, you understand, their perceptions.
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[24:42](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1482s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[25:00](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1500s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
 - for he is the messenger of the Lord of hosts: That's why we're going to listen to him, because he is the messenger of the Lord of hosts. So the Lord require us to go to that man to seek out knowledge, but you cannot go to Creflo Dollar who don't know nothing about knowledge, that we are the children of Israel. Christ only died for the nation of Israel. Christ is a black man.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[26:09](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1569s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[26:42](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1602s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -72,14 +72,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 - and not with grief: What do you think class is all about, man? Every day class happened, then we go in a group meet, we find out every brothers, every sisters, the thing we say don't do, that's what they do. Because you're not listening. Supposed to be listening.
 
 
-**[Sirach 32:17](/bible/sirach/32#v17)**  *[[28:45](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1725s)]*
+**[Sirach 32:17](/bible/sirach/32#v17)**  *[[29:06](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1746s)]*
 
 > <sup>[17](/bible/sirach/32#v17)</sup> A sinful man will not be reproved, but findeth an excuse according to his will.
 
 - but findeth an excuse according to his will: You see that? That's what your will is all about. You're gonna go against God's will. Your will is, you're going against God's will. Am I willing to the spirit of self-will, or am I willing with the spirit of Christ? We have to ask ourselves that, because Satan is a liar, you understand. We have to constantly check ourselves. Then your thought can become things that you don't want to be, because you're not paying attention to your thoughts. Because you didn't check the thoughts. You got to be able to learn how to check your thoughts.
 
 
-**[1 Peter 1:7](/bible/1-peter/1#v7)**  *[[31:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1870s)]*
+**[1 Peter 1:7](/bible/1-peter/1#v7)**  *[[31:40](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=1900s)]*
 
 > <sup>[7](/bible/1-peter/1#v7)</sup> That the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire, might be found unto praise and honour and glory at the appearing of Jesus Christ:
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 - glory at the appearing of Jesus Christ: You see that? That's when your glory gonna be up here, man. But you must go through the trial, you must go through that tribulation, you must go through the affliction, you understand. You're going through things, but the Lord is trying you to see if you're gonna stand.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[34:54](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2094s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[35:15](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2115s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -103,14 +103,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 - approved unto God: No, you have to study for yourself. So when you study, when these things come in your way, you're able to escape those. When these thoughts pop up, you're able to knock them out. But if you're not studying, guess what, you're going to be overcome by your own thoughts, man. That's why you must study.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[37:16](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2236s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[37:42](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2262s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
 - pastors according to mine heart: God gonna send us good men, you understand.
 
 
-**[Jeremiah 12:10](/bible/jeremiah/12#v10)**  *[[38:09](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2289s)]*
+**[Jeremiah 12:10](/bible/jeremiah/12#v10)**  *[[38:47](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2327s)]*
 
 > <sup>[10](/bible/jeremiah/12#v10)</sup> Many pastors have destroyed my vineyard, they have trodden my portion under foot, they have made my pleasant portion a desolate wilderness.
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 - they have trodden my portion under foot: You see that? That's what they're done. They have tore them underneath their foot.
 
 
-**[Jeremiah 10:21](/bible/jeremiah/10#v21)**  *[[40:05](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2405s)]*
+**[Jeremiah 10:21](/bible/jeremiah/10#v21)**  *[[40:32](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2432s)]*
 
 > <sup>[21](/bible/jeremiah/10#v21)</sup> For the pastors are become brutish, and have not sought the Lord: therefore they shall not prosper, and all their flocks shall be scattered.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "false-religion", "repentance", "sa
 
 <div class="reading">
 
-Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2611s)]*
+Reading from Brutish  *[[43:54](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2634s)]*
 
 > Brutish: resembling or a characteristic of a brute.
 
@@ -157,7 +157,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 </div>
 
 
-**[Jeremiah 10:21](/bible/jeremiah/10#v21)**  *[[44:53](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2693s)]*
+**[Jeremiah 10:21](/bible/jeremiah/10#v21)**  *[[45:45](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2745s)]*
 
 > <sup>[21](/bible/jeremiah/10#v21)</sup> For the pastors are become brutish, and have not sought the Lord: therefore they shall not prosper, and all their flocks shall be scattered.
 
@@ -168,21 +168,21 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - all their flocks shall be scattered: You see that? Their job is to scatter the flocks.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[46:51](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2811s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[46:59](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2819s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
 - that the soul be without knowledge, it is not good: Every one of you will have a soul, right? So that's why God said, I will send you pastors according to my heart that will teach you knowledge and understanding, that will wake you up from your dead state. That's what this person is supposed to do: wake us up from our dead state.
 
 
-**[Sirach 19:19](/bible/sirach/19#v19)**  *[[47:38](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2858s)]*
+**[Sirach 19:19](/bible/sirach/19#v19)**  *[[47:51](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2871s)]*
 
 > <sup>[19](/bible/sirach/19#v19)</sup> The knowledge of the commandments of the Lord is the doctrine of life: and they that do things that please him shall receive the fruit of the tree of immortality.
 
 - The knowledge of the commandments of the Lord is the doctrine of life: If you want to know any doctrines of life, is the knowledge of God that's going to teach you that. That's why we must learn, people, the knowledge of the commandment of God. That's that knowledge the pastors supposed to teach us, the knowledge of the commandment of God, because we sin against God. Why do you think all these dumb churches, there's no life in it, there's no spirit in them? Because they're not teaching them the knowledge of the commandment of God.
 
 
-**[Mark 7:21-22](/bible/mark/7#v21)**  *[[48:27](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2907s)]*
+**[Mark 7:21-22](/bible/mark/7#v21)**  *[[49:04](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=2944s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -203,14 +203,14 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - an evil eye, blasphemy: You know why they don't understand it? Because you're not teaching them the laws of God. You blaspheming against the word of God by saying that God love everybody. God doesn't love everybody. God loved the children of Israel, you understand. God don't give a damn about the other nation.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[53:28](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3208s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[54:03](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3243s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - the lost sheep of the house of Israel: That's what Christ said. He was sent to the house of Israel.
 
 
-**[Acts 5:31](/bible/acts/5#v31)**  *[[54:21](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3261s)]*
+**[Acts 5:31](/bible/acts/5#v31)**  *[[54:41](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3281s)]*
 
 > <sup>[31](/bible/acts/5#v31)</sup> Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins.
 
@@ -219,14 +219,14 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - for to give repentance to Israel: Christ was a saviour to give repentance to who? All nation? To give repentance to Israel. We just prove you a lie again. That's why he was sent to Israel, the 12th tribe, the 12th son of Jacob, which name was changed to Israel. That's why Christ sent forth to give repentance to the nation of Israel. That's why we're teaching in these streets. People are angry when we say Christ is black. But it's a new thing on earth right now, brother: the prophet is back.
 
 
-**[Jeremiah 23:1](/bible/jeremiah/23#v1)**  *[[57:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3430s)]*
+**[Jeremiah 23:1](/bible/jeremiah/23#v1)**  *[[57:05](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3425s)]*
 
 > <sup>[1](/bible/jeremiah/23#v1)</sup> Woe be unto the pastors that destroy and scatter the sheep of my pasture! saith the Lord.
 
 - that destroy and scatter the sheep of my pasture: That's their job. That's the job of your pastors you got in the black community, you understand. Their job is to destroy us so we can stay scattered, you understand, for the other nation to look down upon us. Their job is to make sure what they're teaching us, for us to never be unite. When you teach him a Christianity, they're not going to unite. When you teach them religion, they're not going to unite.
 
 
-**[John 3:16](/bible/john/3#v16)**  *[[58:00](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3480s)]*
+**[John 3:16](/bible/john/3#v16)**  *[[58:30](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3510s)]*
 
 > <sup>[16](/bible/john/3#v16)</sup> For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.
 
@@ -237,14 +237,14 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - that whosoever believeth in him: So we must repent. We just proved that.
 
 
-**[Proverbs 30:6](/bible/proverbs/30#v6)**  *[[59:00](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3540s)]*
+**[Proverbs 30:6](/bible/proverbs/30#v6)**  *[[59:17](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3557s)]*
 
 > <sup>[6](/bible/proverbs/30#v6)</sup> Add thou not unto his words, lest he reprove thee, and thou be found a liar.
 
 - Add thou not unto his words: By you saying that Christ come for all people, you add. There's a judgment from there. That's a woe to that brother. Woe to the pastor. By you telling our people Christ died for all people, all people can repent, you adding, then there's judgment from that.
 
 
-**[Genesis 25:25](/bible/genesis/25#v25)**  *[[1:02:43](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3763s)]*
+**[Genesis 25:25](/bible/genesis/25#v25)**  *[[1:03:37](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3817s)]*
 
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
@@ -253,7 +253,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - and they called his name Esau: He was red. So stop calling the white man white. He's red. He ain't white, he's far away from being white. He's far away from being pure. He's a devil the Bible speak of. All right, you better understand that and take that to the bank with you.
 
 
-**[John 3:1-2](/bible/john/3#v1)**  *[[1:04:28](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3868s)]*
+**[John 3:1-2](/bible/john/3#v1)**  *[[1:05:19](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3919s)]*
 
 > <sup>[1](/bible/john/3#v1)</sup> There was a man of the Pharisees, named Nicodemus, a ruler of the Jews:
 
@@ -266,14 +266,14 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - The same came to Jesus by night: So now we understand John 3:16 is Christ is talking to their brother, you understand, his own people.
 
 
-**[John 3:14](/bible/john/3#v14)**  *[[1:05:36](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3936s)]*
+**[John 3:14](/bible/john/3#v14)**  *[[1:06:06](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=3966s)]*
 
 > <sup>[14](/bible/john/3#v14)</sup> And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:
 
 - And as Moses lifted up the serpent in the wilderness: Who Moses lift up the serpent to in the wilderness? The 12 tribes of the House of Israel. You devil, you. That's how you scatter the people, by teaching them dumb doctrine. Y'all better wake the hell up, man. So now for you to understand verse 16, you have to understand verse 14 first. That's common sense. These days you cannot be dumb. You can Google that thing.
 
 
-**[Nehemiah 8:8](/bible/nehemiah/8#v8)**  *[[1:07:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4051s)]*
+**[Nehemiah 8:8](/bible/nehemiah/8#v8)**  *[[1:08:19](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4099s)]*
 
 > <sup>[8](/bible/nehemiah/8#v8)</sup> So they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading.
 
@@ -284,7 +284,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - and caused them to understand the reading: You see that? That's what we're doing right now. Don't let nobody deceive you. Common sense will tell you that: jump to verse one, he's talking to an Israelite. Jump to verse 14, he's making a statement. Now jump to verse 16. You should not be confused. We confuse, brothers, we confuse, sisters, but there is no more confusion right now. The prophet is back.
 
 
-**[Malachi 1:2-3](/bible/malachi/1#v2)**  *[[1:12:02](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4322s)]*
+**[Malachi 1:2-3](/bible/malachi/1#v2)**  *[[1:12:09](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4329s)]*
 
 > <sup>[2](/bible/malachi/1#v2)</sup> I have loved you, saith the Lord. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob’s brother? saith the Lord: yet I loved Jacob,
 
@@ -295,7 +295,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - And I hated Esau: We just read it in Genesis 25:25. How are you going to squeeze Esau upon John 3:16? John, that thing would not make sense. God said you love Jacob, Esau he hated, but now you jump to John 3:16, now you're confused.
 
 
-**[Acts 2:21-22](/bible/acts/2#v21)**  *[[1:14:04](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4444s)]*
+**[Acts 2:21-22](/bible/acts/2#v21)**  *[[1:14:13](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4453s)]*
 
 > <sup>[21](/bible/acts/2#v21)</sup> And it shall come to pass, that whosoever shall call on the name of the Lord shall be saved.
 
@@ -306,7 +306,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - Ye men of Israel, hear these words: That's why precept must be upon precept. If we are a little confused, God is going to clear everything. It said whosoever is men of Israel. Christ come to die for you. You must repent, keep God's commandments in Christ. There's no more animal sacrifice. Stop doing what you're doing right now. Adultery, stop it. If you are homosexual, stop it. If you're a lesbian, stop it.
 
 
-**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[1:16:51](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4611s)]*
+**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[1:17:26](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4646s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -317,7 +317,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - and not suffer sin upon him: You see that? When we love you, we're not gonna let you get away with that sin. We're gonna mention it to you out of love, then we're gonna rebuke you, you understand. So our job is the same way, brothers. Some of us going to be put to death for these truth. Brother, be willing to take the pain for pushing this gospel in this earth.
 
 
-**[Psalms 14:1](/bible/psalms/14#v1)**  *[[1:21:13](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4873s)]*
+**[Psalms 14:1](/bible/psalms/14#v1)**  *[[1:21:34](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=4894s)]*
 
 > <sup>[1](/bible/psalms/14#v1)</sup> The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works, there is none that doeth good.
 
@@ -349,7 +349,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - comfort such of them as be in trouble: We are in trouble, brothers.
 
 
-**[Sirach 40:1](/bible/sirach/40#v1)**  *[[1:26:44](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5204s)]*
+**[Sirach 40:1](/bible/sirach/40#v1)**  *[[1:26:58](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5218s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -358,7 +358,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - an heavy yoke is upon the sons of Adam: We are the sons of Adam. We are the sons of God. The children of Israel are the sons of the living God.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:27:43](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5263s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:28:34](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5314s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -371,7 +371,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - that ye may prove what is that good: But God is giving you his law so you may prove what is good. You must prove what is good in the sight of God, not evil. What is good in the sight of God is when we humble ourselves and keep God's commandment and live.
 
 
-**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[1:30:39](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5439s)]*
+**[2 Chronicles 7:14](/bible/2-chronicles/7#v14)**  *[[1:31:08](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5468s)]*
 
 > <sup>[14](/bible/2-chronicles/7#v14)</sup> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
 
@@ -386,7 +386,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - then will I hear from heaven, and will forgive their sin: But none of us wanna repent. Christianity is evil. Buddha is evil. Islam religion is evil.
 
 
-**[Mark 1:2-3](/bible/mark/1#v2)**  *[[1:34:29](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5669s)]*
+**[Mark 1:2-3](/bible/mark/1#v2)**  *[[1:35:08](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5708s)]*
 
 > <sup>[2](/bible/mark/1#v2)</sup> As it is written in the prophets, Behold, I send my messenger before thy face, which shall prepare thy way before thee.
 
@@ -397,7 +397,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - The voice of one crying in the wilderness: Who was John? John was an Israelite, right? He was a prophet coming out of Israel. John was to prepare you the way of the Lord, which is Christ, right? So how the hell John is to prepare the way to all Israelite, then now you get to John 3:16, you're confused?
 
 
-**[Acts 19:18-19](/bible/acts/19#v18)**  *[[1:36:26](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5786s)]*
+**[Acts 19:18-19](/bible/acts/19#v18)**  *[[1:37:08](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=5828s)]*
 
 > <sup>[18](/bible/acts/19#v18)</sup> And many that believed came, and confessed, and shewed their deeds.
 
@@ -408,15 +408,15 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - brought their books together, and burned them before all men: They'll say, hey, this is what we was doing secretly. This is what we was doing: we was worship other gods. Now we do know better. Now we can read. Jesus Christ is a black man from the tribe of Judah. He died for the nation of Israel to bring us back to God the father.
 
 
-*[[1:40:12](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6012s)]* When we teach repentance in this world they're thinking is a crime, because their mind is corrupted by what? By Christianity, Islam, Buddha, religion. Nah, it's not a crime, sister. When you study God's laws, change must come. But our people don't want to change. So that's why judgment gonna come, brother. The judgment that's gonna come is not going to be a flood of water no more. The Lord said he gonna plead with Israel with fire.
+*[[1:40:29](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6029s)]* When we teach repentance in this world they're thinking is a crime, because their mind is corrupted by what? By Christianity, Islam, Buddha, religion. Nah, it's not a crime, sister. When you study God's laws, change must come. But our people don't want to change. So that's why judgment gonna come, brother. The judgment that's gonna come is not going to be a flood of water no more. The Lord said he gonna plead with Israel with fire.
 
 *[[1:42:01](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6121s)]* **In The News: A video of the violence the brothers met at a church blitz** — Now our young brothers understand that Christ is a black man, you understand. But now we're in these streets, we changing the mind of our people. That's the power God gave us through this gospel. When we teach him Christ is black, guess what kind of mind they're gonna have? They're not gonna have a guns in their hand and murder the brother that look just like him. Why you think we have the mindset to murder one of our own? It's because we believe Christ was white, so that black men don't have no value in our sight. That's your brother, that's your flesh. Our job is to teach him this is your brother.
 
 *[[1:44:50](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6290s)]* **In The News: Another video from the streets** — You see that demon? Now he come up in there thinking we are threat to him. No, brother, we are your savior. This is what we're facing in these streets. Our life is in the line in these streets, brothers.
 
-*[[1:45:58](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6358s)]* **In The News: A video from a blitz in front of a church, where the brothers met violence** — We already know what that thing's gonna come to. We're gonna go through much tribulation, you understand. But all these things is to try our faith. Do we believe in this? Do we believe that we are the children of Israel?
+*[[1:46:08](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6368s)]* **In The News: A video from a blitz in front of a church, where the brothers met violence** — We already know what that thing's gonna come to. We're gonna go through much tribulation, you understand. But all these things is to try our faith. Do we believe in this? Do we believe that we are the children of Israel?
 
-**[Ezekiel 3:8-11](/bible/ezekiel/3#v8)**  *[[1:46:57](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6417s)]*
+**[Ezekiel 3:8-11](/bible/ezekiel/3#v8)**  *[[1:47:27](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6447s)]*
 
 > <sup>[8](/bible/ezekiel/3#v8)</sup> Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads.
 
@@ -437,7 +437,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - unto the children of thy people: You see that? The prophets was sent to who? Unto the children of thy people. The prophets was always sent to the children of their people.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[1:49:43](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6583s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[1:50:34](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6634s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
@@ -446,14 +446,14 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 
 *[[1:51:36](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6696s)]* **In The News: Video of people who just left a church** — Look at that, that just left the church. Look at sister with pants on. Look at that people, just destroyed, man. That's why God said, my people is destroyed for lack of knowledge. Look what we become in this society, man, because we don't have no laws.
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:52:56](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6776s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:53:11](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6791s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
 - The woman shall not wear that which pertaineth unto a man: That's the proper way of dressing in the sight of God. But guess what, they don't know better. We say, bro, sis, you no longer living their lifestyle, wearing their pants. It's against God's laws. It's against God's commandments.
 
 
-**[Leviticus 21:5](/bible/leviticus/21#v5)**  *[[1:53:47](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6827s)]*
+**[Leviticus 21:5](/bible/leviticus/21#v5)**  *[[1:53:59](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6839s)]*
 
 > <sup>[5](/bible/leviticus/21#v5)</sup> They shall not make baldness upon their head, neither shall they shave off the corner of their beard, nor make any cuttings in their flesh.
 
@@ -462,7 +462,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 
 *[[1:55:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=6931s)]* **In The News: Another video from the streets** — Look at him, he too prideful to humble himself. That's why God said, if my people will humble themselves. Too prideful.
 
-**[Acts 19:19-20](/bible/acts/19#v19)**  *[[1:56:48](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7008s)]*
+**[Acts 19:19-20](/bible/acts/19#v19)**  *[[1:57:54](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7074s)]*
 
 > <sup>[19](/bible/acts/19#v19)</sup> Many of them also which used curious arts brought their books together, and burned them before all men: and they counted the price of them, and found it fifty thousand pieces of silver.
 >
@@ -478,14 +478,14 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - among all nations, beginning at Jerusalem: You remember we read about the prophets. What was their job back then, right? What happened to the children of Israel?
 
 
-**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:59:20](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7160s)]*
+**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[2:00:08](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7208s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
 - And the Lord shall scatter you among the nations: You see that? That prophecy was the Lord gonna scatter us toward the nations, right? So Christ begin teaching in Jerusalem.
 
 
-**[Nehemiah 1:8](/bible/nehemiah/1#v8)**  *[[2:01:20](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7280s)]*
+**[Nehemiah 1:8](/bible/nehemiah/1#v8)**  *[[2:02:01](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7321s)]*
 
 > <sup>[8](/bible/nehemiah/1#v8)</sup> Remember, I beseech thee, the word that thou commandedst thy servant Moses, saying, If ye transgress, I will scatter you abroad among the nations:
 
@@ -496,7 +496,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - I will scatter you abroad among the nations: You see that? That's why Jesus Christ said Israel going to be among the nation: go and teach among the nation, you understand.
 
 
-**[Baruch 2:29](/bible/baruch/2#v29)**  *[[2:03:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7390s)]*
+**[Baruch 2:29](/bible/baruch/2#v29)**  *[[2:04:22](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7462s)]*
 
 > <sup>[29](/bible/baruch/2#v29)</sup> If ye will not hear my voice, surely this very great multitude shall be turned into a small number among the nations, where I will scatter them.
 
@@ -505,34 +505,34 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - where I will scatter them: You see that? That's what God said. That's not my word. That's why we're reading these things to you today, to bring you back to your senses, you understand.
 
 
-*[[2:05:47](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7547s)]* **In The News: A poster of the religions of the world** — These are the religions of the world, you understand. All these symbols. Think about it, man.
+*[[2:06:04](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7564s)]* **In The News: A poster of the religions of the world** — These are the religions of the world, you understand. All these symbols. Think about it, man.
 
 *[[2:06:46](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7606s)]* Why are you sitting down watching a movie does not benefit you? Guess what, you pushing this in your mind. These things must be cast down from where? Within your mind. When these dumb thoughts come and when Christianity come, you're going to rebuke that thing: that's not of God. Islam, no, it's not of God. Buddha is not of God. Religion, period, is not of God. A pure religion is when you keep God's commandment and live. That's the pure religion.
 
-*[[2:08:35](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7715s)]* Why are you going against your lord? Why are you going against the leader that God set over you? You have to become a fighter to fight these thoughts, man. Why are the captains saying that? Why are the officers saying that? Why are the soldier saying that? Not realize we fighting against God. We fighting against God, because God said that man, he's over you. If your guys ain't changing, how the hell are you going to teach them to change?
+*[[2:08:55](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7735s)]* Why are you going against your lord? Why are you going against the leader that God set over you? You have to become a fighter to fight these thoughts, man. Why are the captains saying that? Why are the officers saying that? Why are the soldier saying that? Not realize we fighting against God. We fighting against God, because God said that man, he's over you. If your guys ain't changing, how the hell are you going to teach them to change?
 
-**[Baruch 2:29](/bible/baruch/2#v29)**  *[[2:11:02](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7862s)]*
+**[Baruch 2:29](/bible/baruch/2#v29)**  *[[2:11:40](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7900s)]*
 
 > <sup>[29](/bible/baruch/2#v29)</sup> If ye will not hear my voice, surely this very great multitude shall be turned into a small number among the nations, where I will scatter them.
 
 - If ye will not hear my voice: Now who voice you listen to in the New Testament? That damn devil. When you see Greek, the Gentile, now that dumb thought will pop up in your mind, maybe it's referring to the other nation. No. Nonsense. It's referring to the captivity of the Greeks, you understand. So our names change when we follow the custom of the other people.
 
 
-**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[2:12:41](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7961s)]*
+**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[2:12:54](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=7974s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
 - Because thou servedst not the Lord thy God: Because we didn't decide to serve him, right? Ask yourself: have you been serving the Lord when you're inside these churches? Because for you to serve the Lord, you're gonna have to have this inside that mind.
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[2:13:50](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8030s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[2:14:27](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8067s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
 - So then with the mind I myself serve the law of God: Now, with our mind, what we have to serve. That's why when he's saying that in Romans 12 verse 2, he said our mind have to change. Our mind have to change to serve the Lord our God. Inside the mind you have to learn how to serve the Lord. The laws of God: that's what you're going to be serving. That's how we serve the Lord: when we obey the laws of God, that's how you serve him. But in this captivity, how do you serve the Lord? Sabbath was given to us, not Sundays. That's how we know you don't have the laws of God in you.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[2:16:21](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8181s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[2:16:25](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8185s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 >
@@ -543,7 +543,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - which the Lord shall send against thee: You expect this nation to tell you you are the children of Israel? You're crazy, you're crazy.
 
 
-**[Deuteronomy 10:12](/bible/deuteronomy/10#v12)**  *[[2:21:24](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8484s)]*
+**[Deuteronomy 10:12](/bible/deuteronomy/10#v12)**  *[[2:22:02](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8522s)]*
 
 > <sup>[12](/bible/deuteronomy/10#v12)</sup> And now, Israel, what doth the Lord thy God require of thee, but to fear the Lord thy God, to walk in all his ways, and to love him, and to serve the Lord thy God with all thy heart and with all thy soul,
 
@@ -554,7 +554,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - and to love him: We have to learn how to love the Lord our God. When we love the Lord, we will walk in all these ways.
 
 
-**[Sirach 6:37](/bible/sirach/6#v37)**  *[[2:25:53](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8753s)]*
+**[Sirach 6:37](/bible/sirach/6#v37)**  *[[2:26:44](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=8804s)]*
 
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.
 
@@ -563,9 +563,9 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - and meditate continually in his commandments: Why we must meditate continually in his commandments? Because if you not meditate continue in it, what you meditate on? Facebook? What you meditate on? Twitter? Instagram, that's where your mind is at. But not realize the things you watch in these media outlets, guess what, they create them to defile you.
 
 
-*[[2:30:22](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9022s)]* Nobody want to confess that, you know, I've been living a wicked life. Nobody want to confess that I'm just no good. But look at Paul. He's saying that he was the chief of all wickedness. He understood that. Then it's going to be a lot of fake prophets. That's why we're trying to have you stand firm. Stand firm.
+*[[2:30:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9031s)]* Nobody want to confess that, you know, I've been living a wicked life. Nobody want to confess that I'm just no good. But look at Paul. He's saying that he was the chief of all wickedness. He understood that. Then it's going to be a lot of fake prophets. That's why we're trying to have you stand firm. Stand firm.
 
-**[2 Esdras 15:19](/bible/2-esdras/15#v19)**  *[[2:31:51](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9111s)]*
+**[2 Esdras 15:19](/bible/2-esdras/15#v19)**  *[[2:32:49](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9169s)]*
 
 > <sup>[19](/bible/2-esdras/15#v19)</sup> A man shall have no pity upon his neighbour, but shall destroy their houses with the sword, and spoil their goods, because of the lack of bread, and for great tribulation.
 
@@ -578,7 +578,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - and for great tribulation: Great tribulation going to be there to try your faith, to see if you believe. So when this thing comes, you're gonna remember: oh, I remember what Deac was talking about, or I remember what Bishop was talking about, I remember what the captain was talking about, I remember what the officer was talking about.
 
 
-**[2 Esdras 2:44-47](/bible/2-esdras/2#v44)**  *[[2:36:40](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9400s)]*
+**[2 Esdras 2:44-47](/bible/2-esdras/2#v44)**  *[[2:37:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9430s)]*
 
 > <sup>[44](/bible/2-esdras/2#v44)</sup> So I asked the angel, and said, Sir, what are these?
 
@@ -601,7 +601,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - that stood so stiffly for the name of the Lord: You see that? Brothers, you have to stand stiffly, because some people are going to try to move you. That's why you must build, you must study, you must get your mind right. It's life, brothers. The word of God is life in it. We're trying to feed you with life, with the word of God.
 
 
-**[2 Maccabees 7:33-35](/bible/2-maccabees/7#v33)**  *[[2:42:43](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9763s)]*
+**[2 Maccabees 7:33-35](/bible/2-maccabees/7#v33)**  *[[2:43:13](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=9793s)]*
 
 > <sup>[33](/bible/2-maccabees/7#v33)</sup> And though the living Lord be angry with us a little while for our chastening and correction, yet shall he be at one again with his servants.
 
@@ -614,21 +614,21 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - For thou hast not yet escaped the judgment of Almighty God, who seeth all things: Because that's what the nation's thinking: they're thinking God don't see all things. They can just put us to death, there's no cause, there's no charge, there's nothing. These men, they're still stiff for the word of God. They didn't want to eat their pork. Their mother was a strong sister.
 
 
-**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[2:47:07](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10027s)]*
+**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[2:48:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10090s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
 - think it not strange concerning the fiery trial which is to try you: Family, I want your guys to understand something. You want to be rewarded in this? You have to overcome who? Me or you? You have to overcome you. The things that is inside each one of us we have to overcome. But guess what, we need to stand stiff for the word of God. You're gonna be tried in this truth. You're gonna be tried. Everybody gonna be tried. Always remember that.
 
 
-**[Job 5:17](/bible/job/5#v17)**  *[[2:48:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10090s)]*
+**[Job 5:17](/bible/job/5#v17)**  *[[2:49:07](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10147s)]*
 
 > <sup>[17](/bible/job/5#v17)</sup> Behold, happy is the man whom God correcteth: therefore despise not thou the chastening of the Almighty:
 
 - Behold, happy is the man whom God correcteth: Don't be too prideful to receive correction. Don't be a dummy. Correction is supposed to fix you up. Correction supposed to give you the kingdom. Correction is good. It's good, trust me. It's good for us. We need the correction.
 
 
-**[Proverbs 3:11-12](/bible/proverbs/3#v11)**  *[[2:50:10](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10210s)]*
+**[Proverbs 3:11-12](/bible/proverbs/3#v11)**  *[[2:50:22](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10222s)]*
 
 > <sup>[11](/bible/proverbs/3#v11)</sup> My son, despise not the chastening of the Lord; neither be weary of his correction:
 
@@ -643,7 +643,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - even as a father the son in whom he delighteth: You see that? When you corrected, God delight in you, you understand. So you should not feel like correction is grievous to you. Correction should be like a good medicine for you and I.
 
 
-**[Acts 3:19](/bible/acts/3#v19)**  *[[2:51:54](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10314s)]*
+**[Acts 3:19](/bible/acts/3#v19)**  *[[2:52:54](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10374s)]*
 
 > <sup>[19](/bible/acts/3#v19)</sup> Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
 
@@ -652,7 +652,7 @@ Reading from Brutish  *[[43:31](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=26
 - that your sins may be blotted out: That's the only way God gonna forgive your sin. You must repent.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[2:52:45](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10365s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[2:53:13](https://www.youtube.com/watch?v=MtkOoVrQGHc&t=10393s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 

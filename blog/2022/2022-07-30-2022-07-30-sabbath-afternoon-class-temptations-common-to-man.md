@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "prayer", "purpose", "th
 
 ## Introduction
 
-*[[8:49](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=529s)]* So we're going to start with Romans 2 verse 16. I'm going to show you many scriptures we read throughout the day, then throughout the class. But you're going to find out, you might know the precept, but you're going to find out, until you build a solid foundation for yourself, then you know how to use the scriptures and apply it within. You can sit there all day long, you ain't gonna get nothing.
+*[[8:58](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=538s)]* So we're going to start with Romans 2 verse 16. I'm going to show you many scriptures we read throughout the day, then throughout the class. But you're going to find out, you might know the precept, but you're going to find out, until you build a solid foundation for yourself, then you know how to use the scriptures and apply it within. You can sit there all day long, you ain't gonna get nothing.
 
 ## Scriptures Opened
 
-**[Romans 2:16](/bible/romans/2#v16)**  *[[9:36](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=576s)]*
+**[Romans 2:16](/bible/romans/2#v16)**  *[[10:12](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=612s)]*
 
 > <sup>[16](/bible/romans/2#v16)</sup> In the day when God shall judge the secrets of men by Jesus Christ according to my gospel.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "prayer", "purpose", "th
 - So my question to your brothers, your sisters: y'all don't think y'all got secret? Who don't think he got secret, put your hands up. Because a lot of you might think you all got this already, but this secret sin that is in us we have to acknowledge.
 
 
-**[1 Corinthians 6:9](/bible/1-corinthians/6#v9)**  *[[11:14](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=674s)]*
+**[1 Corinthians 6:9](/bible/1-corinthians/6#v9)**  *[[11:22](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=682s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "prayer", "purpose", "th
 - neither fornicators, nor idolaters, nor adulterers: These things are thoughts. Fornication is thought, idolatry is thought, adultery is thought. You have to conquer these things within the mind. We have to conquer these things, because they are thoughts that come in from within the mind.
 
 
-**[1 Corinthians 6:10](/bible/1-corinthians/6#v10)**  *[[13:41](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=821s)]*
+**[1 Corinthians 6:10](/bible/1-corinthians/6#v10)**  *[[12:20](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=740s)]*
 
 > <sup>[10](/bible/1-corinthians/6#v10)</sup> Nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "prayer", "purpose", "th
 
 <div class="reading">
 
-Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=912s)]*
+Reading from Definition of covetous  *[[15:22](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=922s)]*
 
 > Covetous: having or showing a great desire to possess something belonging to someone else.
 
@@ -88,7 +88,7 @@ Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=t
 - At the end of the day you got to learn you, you got to know you. When you learn you, you know you, you know exactly what you're fighting with, because no man can tell you what you're fighting with but you. When brothers do in class, it's for you to examine yourself. But none of y'all want to acknowledge that you come here with sin, that sin that is in each one of us.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[21:25](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=1285s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[22:50](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=1370s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -101,7 +101,7 @@ Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=t
 - Know ye not your own selves: Yourself is full of things that, guess what, God wants you to get rid of.
 
 
-**[Mark 7:21](/bible/mark/7#v21)**  *[[25:19](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=1519s)]*
+**[Mark 7:21](/bible/mark/7#v21)**  *[[25:31](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=1531s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -120,7 +120,7 @@ Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=t
 - Each one of us here, we have a heart, right? Then the Lord let us know that within the mind of us there'll be evil thoughts that gonna come out. So your job is to be aware of your evil thoughts when the thought pop up.
 
 
-**[Psalms 119:97](/bible/psalms/119#v97)**  *[[35:16](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2116s)]*
+**[Psalms 119:97](/bible/psalms/119#v97)**  *[[35:52](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2152s)]*
 
 > <sup>[97](/bible/psalms/119#v97)</sup> O how love I thy law! it is my meditation all the day.
 
@@ -131,7 +131,7 @@ Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=t
 - it is my meditation all the day: When you love the Lord, you meditate on these days.
 
 
-**[Genesis 24:63](/bible/genesis/24#v63)**  *[[37:46](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2266s)]*
+**[Genesis 24:63](/bible/genesis/24#v63)**  *[[38:16](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2296s)]*
 
 > <sup>[63](/bible/genesis/24#v63)</sup> And Isaac went out to meditate in the field at the eventide: and he lifted up his eyes, and saw, and, behold, the camels were coming.
 
@@ -142,7 +142,7 @@ Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=t
 - You get a five o'clock, then you jump in the shower; by the time six, seven o'clock hit, you're already behind a truck or you're already at your job. What time you do have? Now Satan, from the night before, Satan was there. He continued in the morning, because you didn't meditate to nothing, with that same folly thoughts. That's why some of y'all can never get it right. Why? Because you don't take time to reason, to talk to the Lord: Lord, help me, help me to control my thoughts. Lord, help me to know my ways. Help me to examine me. And you're gonna find out, at the end of everything, is you against you all the time. You worry about my leadership? No. That always been you against you.
 
 
-**[Psalms 119:99](/bible/psalms/119#v99)**  *[[40:19](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2419s)]*
+**[Psalms 119:99](/bible/psalms/119#v99)**  *[[40:47](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2447s)]*
 
 > <sup>[99](/bible/psalms/119#v99)</sup> I have more understanding than all my teachers: for thy testimonies are my meditation.
 
@@ -155,7 +155,7 @@ Reading from Definition of covetous  *[[15:12](https://www.youtube.com/watch?v=t
 
 <div class="reading">
 
-Reading from Definition of meditate  *[[43:36](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2616s)]*
+Reading from Definition of meditate  *[[44:38](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2678s)]*
 
 > Meditate: to engage in thought or contemplation.
 >
@@ -168,9 +168,9 @@ Reading from Definition of meditate  *[[43:36](https://www.youtube.com/watch?v=t
 </div>
 
 
-*[[46:15](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2775s)]* If you was thinking, why would you put yourself in the environment? You see the difference? Because we was not thinking in the world. We just do things out of ignorance and stupidity. These people in the world, they're not thinking, they're sleeping. They're not thinking, set themselves up to fail. But us, we have to constantly meditate, so we don't have these thoughts thinking the world have some to offer us. We leave the world. The world don't have nothing to offer us but pain.
+*[[47:12](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2832s)]* If you was thinking, why would you put yourself in the environment? You see the difference? Because we was not thinking in the world. We just do things out of ignorance and stupidity. These people in the world, they're not thinking, they're sleeping. They're not thinking, set themselves up to fail. But us, we have to constantly meditate, so we don't have these thoughts thinking the world have some to offer us. We leave the world. The world don't have nothing to offer us but pain.
 
-**[Psalms 63:6-7](/bible/psalms/63#v6)**  *[[47:41](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2861s)]*
+**[Psalms 63:6-7](/bible/psalms/63#v6)**  *[[48:53](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=2933s)]*
 
 > <sup>[6](/bible/psalms/63#v6)</sup> When I remember thee upon my bed, and meditate on thee in the night watches.
 
@@ -187,7 +187,7 @@ Reading from Definition of meditate  *[[43:36](https://www.youtube.com/watch?v=t
 
 <div class="reading">
 
-Reading from Definition of aware  *[[51:03](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3063s)]*
+Reading from Definition of aware  *[[51:00](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3060s)]*
 
 > Aware: having knowledge or perception of a situation or fact.
 
@@ -200,7 +200,7 @@ Reading from Definition of aware  *[[51:03](https://www.youtube.com/watch?v=tdL1
 </div>
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[53:16](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3196s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[53:32](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3212s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
@@ -209,7 +209,7 @@ Reading from Definition of aware  *[[51:03](https://www.youtube.com/watch?v=tdL1
 - A soul that don't have no knowledge, brothers and sisters, it's no good. I warned you guys: you better seek for the knowledge.
 
 
-**[Sirach 19:19](/bible/sirach/19#v19)**  *[[54:37](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3277s)]*
+**[Sirach 19:19](/bible/sirach/19#v19)**  *[[55:08](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3308s)]*
 
 > <sup>[19](/bible/sirach/19#v19)</sup> The knowledge of the commandments of the Lord is the doctrine of life: and they that do things that please him shall receive the fruit of the tree of immortality.
 
@@ -218,7 +218,7 @@ Reading from Definition of aware  *[[51:03](https://www.youtube.com/watch?v=tdL1
 
 <div class="reading">
 
-Reading from Definition of aware  *[[55:27](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3327s)]*
+Reading from Definition of aware  *[[55:50](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3350s)]*
 
 > Aware: having knowledge or perception of a situation or fact; conscious of, acquainted with, informed about, apprised of, cognizant of, mindful of, sensible of.
 
@@ -246,7 +246,7 @@ Reading from Definition of aware  *[[55:27](https://www.youtube.com/watch?v=tdL1
 - Think about it: in the world, how you move by emotional feeling. Oh, that's my niece birthday. Oh, that's my mother day, I got to be there. Oh, that's father day. You all move in emotion, man. Nobody tell you don't have no emotion in you, man, but the way you deal with things, it is emotionally. You got to deal with things with reason.
 
 
-**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[1:02:47](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3767s)]*
+**[Proverbs 4:2](/bible/proverbs/4#v2)**  *[[1:02:50](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3770s)]*
 
 > <sup>[2](/bible/proverbs/4#v2)</sup> For I give you good doctrine, forsake ye not my law.
 
@@ -257,21 +257,21 @@ Reading from Definition of aware  *[[55:27](https://www.youtube.com/watch?v=tdL1
 - We just read where the Lord said I give you good doctrine, then we read about the doctrine: it's the way of life, God's law. That's how you have to live by. But guess what, brothers and sisters, we still in the flesh.
 
 
-**[Romans 7:19](/bible/romans/7#v19)**  *[[1:05:21](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3921s)]*
+**[Romans 7:19](/bible/romans/7#v19)**  *[[1:05:32](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3932s)]*
 
 > <sup>[19](/bible/romans/7#v19)</sup> For the good that I would I do not: but the evil which I would not, that I do.
 
 - For the good that I would I do not: You see what's in the flesh? We all know what is the good we're supposed to be doing. Why you find yourself not doing it? Because you in the flesh. You have to constantly paying attention, because you're still in the flesh. You don't have that spiritual body yet.
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[1:06:11](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3971s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[1:05:32](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3932s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
 - Wherefore the law is holy, and the commandment holy, and just, and good: That's why you got to be in the spirit.
 
 
-**[Romans 7:19-20](/bible/romans/7#v19)**  *[[1:06:11](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3971s)]*
+**[Romans 7:19-20](/bible/romans/7#v19)**  *[[1:06:08](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=3968s)]*
 
 > <sup>[19](/bible/romans/7#v19)</sup> For the good that I would I do not: but the evil which I would not, that I do.
 
@@ -286,7 +286,7 @@ Reading from Definition of aware  *[[55:27](https://www.youtube.com/watch?v=tdL1
 
 <div class="reading">
 
-Reading from Definition of malice  *[[1:08:35](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4115s)]*
+Reading from Definition of malice  *[[1:08:39](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4119s)]*
 
 > Malice: the intention or desire to do evil; ill will.
 
@@ -307,7 +307,7 @@ Reading from Definition of malice  *[[1:08:35](https://www.youtube.com/watch?v=t
 
 <div class="reading">
 
-Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4310s)]*
+Reading from Definition of grudge  *[[1:12:07](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4327s)]*
 
 > Grudge: a persistent feeling of ill will or resentment resulting from a past insult or injury.
 
@@ -320,7 +320,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 </div>
 
 
-**[Romans 7:20](/bible/romans/7#v20)**  *[[1:14:50](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4490s)]*
+**[Romans 7:20](/bible/romans/7#v20)**  *[[1:15:16](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4516s)]*
 
 > <sup>[20](/bible/romans/7#v20)</sup> Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me.
 
@@ -333,7 +333,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - That's why, when you see things happen to you, you have to say, Lord, thank you, because you could have take me out in my sin and kill me right there, but you give me the chance. Now you have brother correcting me, you have brother looking out for me. All praise to the Most High, man. Then go back within yourself, man. Don't blame it in nobody else like Adam did. Blame it on yourself and fix that.
 
 
-**[Romans 7:21-23](/bible/romans/7#v21)**  *[[1:19:37](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4777s)]*
+**[Romans 7:21-23](/bible/romans/7#v21)**  *[[1:19:53](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4793s)]*
 
 > <sup>[21](/bible/romans/7#v21)</sup> I find then a law, that, when I would do good, evil is present with me.
 
@@ -346,7 +346,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 > <sup>[23](/bible/romans/7#v23)</sup> But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:21:19](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4879s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:21:30](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=4890s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -361,7 +361,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - Keep your mind busy, brother. Keep your mind busy, sister. That's the only way you're able to make it out of here. Your mind must be busy, because, guess what, the world is busy as well.
 
 
-**[Hebrews 12:6-10](/bible/hebrews/12#v6)**  *[[1:32:02](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=5522s)]*
+**[Hebrews 12:6-10](/bible/hebrews/12#v6)**  *[[1:32:34](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=5554s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
@@ -392,7 +392,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - but he for our profit, that we might be partakers of his holiness: We might be partaker of their kingdom. That's why you're gonna go to the chastisement, you're gonna go to the trial, because the Lord has something better for you. But the Lord said, when he chastise you, it's because he sees something in you; he want to bring you to his kingdom.
 
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[1:44:51](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=6291s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[1:44:56](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=6296s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -411,7 +411,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - but be ye transformed by the renewing of your mind: That's where that change come from. That's where that change must begin, by renewing your mind. That's how you'll be able to bring the body to sacrifice to the Lord. Because you remember back then, what you used to do with the animal you were about to give the sacrifice, right? You make sure that animal was not sick, you make sure the animal didn't have nothing. It's the same thing like you now: you have to look at yourself just like that animal you was given as a sacrifice to the Lord. Your mind must change.
 
 
-**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[1:56:30](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=6990s)]*
+**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[1:56:49](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7009s)]*
 
 > <sup>[27](/bible/1-corinthians/9#v27)</sup> But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.
 
@@ -422,7 +422,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - When you see a brother going off, one thing I always used to tell you guys: keep that brother in your prayer, man. Because at the end of the day, if the brother is evil, the Lord gonna reveal him down the line. He's not about this truth. He's a real. He's gonna go on YouTube, speak much evil.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[2:00:39](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7239s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[2:00:36](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7236s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -435,9 +435,9 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - Reach out to their brother, reach out to their sister, in the spirit of you praying for him and fast for him. That's you reaching out. Keep him in your prayer, fast for the brother. Never look down upon a brother that go on an error, thinking that that thing will never happen to you.
 
 
-*[[2:04:23](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7463s)]* This thought thing, what is coming to men. Every man, every woman have thought. The Most High through Christ want us to acknowledge our thoughts is evil, that we have to learn how to control these things by uploading God's law within our mind. But a lot of us don't know how to do that.
+*[[2:04:29](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7469s)]* This thought thing, what is coming to men. Every man, every woman have thought. The Most High through Christ want us to acknowledge our thoughts is evil, that we have to learn how to control these things by uploading God's law within our mind. But a lot of us don't know how to do that.
 
-**[Proverbs 12:5](/bible/proverbs/12#v5)**  *[[2:05:29](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7529s)]*
+**[Proverbs 12:5](/bible/proverbs/12#v5)**  *[[2:05:24](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7524s)]*
 
 > <sup>[5](/bible/proverbs/12#v5)</sup> The thoughts of the righteous are right: but the counsels of the wicked are deceit.
 
@@ -446,7 +446,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - but the counsels of the wicked are deceit: It's the mind of the world. It's the mind we had is of the world. That's what God wants you to understand: they are deceit. This world, it seemed like nothing wrong with this world: everybody having a job, everybody working, everybody is having a good time. But surely believe what the Lord said: it's going to be one day we're going to get up, the whole world going to change. Like Peter said, what kind of conversation you should have in this world, what kind of life you should live in this world: a godly life, because you don't know when your day is gonna come. So you cannot tell yourself that I have time, I have time. You don't have no time.
 
 
-**[Proverbs 16:3](/bible/proverbs/16#v3)**  *[[2:07:09](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7629s)]*
+**[Proverbs 16:3](/bible/proverbs/16#v3)**  *[[2:07:22](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7642s)]*
 
 > <sup>[3](/bible/proverbs/16#v3)</sup> Commit thy works unto the Lord, and thy thoughts shall be established.
 
@@ -455,7 +455,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - When your thought is established, it's all about the Lord. It's all about the Lord's commandments. It's all about the Lord laws. It's not about you no more. When your mind is established, it's all about the Lord. Soon you open your mouth, you're gonna open it with knowledge and wisdom. You're not gonna caught up in stupidity when your mind is right.
 
 
-**[Acts 6:2-4](/bible/acts/6#v2)**  *[[2:09:40](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7780s)]*
+**[Acts 6:2-4](/bible/acts/6#v2)**  *[[2:09:35](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7775s)]*
 
 > <sup>[2](/bible/acts/6#v2)</sup> Then the twelve called the multitude of the disciples unto them, and said, It is not reason that we should leave the word of God, and serve tables.
 
@@ -468,7 +468,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - But we will give ourselves continually to prayer, and to the ministry of the word: That's that level we're gonna have to come as leaders. We have to come to that level, praying and fast for the body, man. Fast for the brother, fast for the sister.
 
 
-**[Matthew 17:20-21](/bible/matthew/17#v20)**  *[[2:11:11](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7871s)]*
+**[Matthew 17:20-21](/bible/matthew/17#v20)**  *[[2:11:30](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=7890s)]*
 
 > <sup>[20](/bible/matthew/17#v20)</sup> And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.
 >
@@ -483,7 +483,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - When a brother come to me with bitterness, I'm like, yo bro, why you come to me with this thing, man? Apply Matthew 18, bro. I don't have that bitterness, I don't have that, then I don't want it. I acknowledge my error, so when you come to me with that bitterness: bro, don't bring that to my table, man. The brother you got problem with, apply Matthew 18 with him, man.
 
 
-**[Sirach 10:20-21](/bible/sirach/10#v20)**  *[[2:18:11](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=8291s)]*
+**[Sirach 10:20-21](/bible/sirach/10#v20)**  *[[2:18:32](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=8312s)]*
 
 > <sup>[20](/bible/sirach/10#v20)</sup> Among brethren he that is chief is honourable; so are they that fear the Lord in his eyes.
 >
@@ -492,9 +492,9 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 - but roughness and pride is the losing thereof: I'm glad you went there, Cap, because he too prideful to go back to the leadership. That's what I told them: I said, why don't you go back to the leadership? That's all you have to do as a man. Don't be prideful.
 
 
-*[[2:21:37](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=8497s)]* When you force yourself to be in a position you was not supposed to be at that time, guess what, when you fail, you're going to feel like your whole life taken away. When you want that position so bad, then you would deceive folks, you would do all type of wicked things for it. When that position being taken away, brother, guarantee you, you're gonna be outside these doors, because you never honor your work, you honor the position. You got to go within yourself, man. You cannot blame nobody, man. Fix your mind first. Get your mind right first. That's what this captain is telling you. They're not going to give you a position you cannot handle.
+*[[2:21:22](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=8482s)]* When you force yourself to be in a position you was not supposed to be at that time, guess what, when you fail, you're going to feel like your whole life taken away. When you want that position so bad, then you would deceive folks, you would do all type of wicked things for it. When that position being taken away, brother, guarantee you, you're gonna be outside these doors, because you never honor your work, you honor the position. You got to go within yourself, man. You cannot blame nobody, man. Fix your mind first. Get your mind right first. That's what this captain is telling you. They're not going to give you a position you cannot handle.
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[2:27:30](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=8850s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[2:27:42](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=8862s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -521,7 +521,7 @@ Reading from Definition of grudge  *[[1:11:50](https://www.youtube.com/watch?v=t
 
 ## In Closing
 
-*[[2:34:43](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=9283s)]* Every sin begin with what? A thought, brothers and sisters. Stay in the spirit. Most High bless you all, man. All right, all praise, all praise to the Most High.
+*[[2:34:49](https://www.youtube.com/watch?v=tdL1eAnwyc4&t=9289s)]* Every sin begin with what? A thought, brothers and sisters. Stay in the spirit. Most High bless you all, man. All right, all praise, all praise to the Most High.
 
 ---
 

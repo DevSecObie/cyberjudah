@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 ## Introduction
 
-*[[11:55](https://www.youtube.com/watch?v=d64lhQIvI7k&t=715s)]* How you sisters doing this Sabbath day? Brothers, how are y'all doing? Deacon Malachi made a point and said our people are killing themselves. This is just today in Oklahoma. That little boy had just gotten a flyer. You see the flyer on the side. And somebody shot him in the head. That was today. So, we're out there trying to prevent that. And we are being called a hate group for trying to fix and correct the violence and hatred in our community. That little boy is 15 years old.
+*[[12:09](https://www.youtube.com/watch?v=d64lhQIvI7k&t=729s)]* How you sisters doing this Sabbath day? Brothers, how are y'all doing? Deacon Malachi made a point and said our people are killing themselves. This is just today in Oklahoma. That little boy had just gotten a flyer. You see the flyer on the side. And somebody shot him in the head. That was today. So, we're out there trying to prevent that. And we are being called a hate group for trying to fix and correct the violence and hatred in our community. That little boy is 15 years old.
 
 ## Scriptures Opened
 
-**[Hosea 4:1-3](/bible/hosea/4#v1)**  *[[12:51](https://www.youtube.com/watch?v=d64lhQIvI7k&t=771s)]*
+**[Hosea 4:1-3](/bible/hosea/4#v1)**  *[[13:02](https://www.youtube.com/watch?v=d64lhQIvI7k&t=782s)]*
 
 > <sup>[1](/bible/hosea/4#v1)</sup> Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land.
 
@@ -34,9 +34,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - Therefore shall the land mourn: So, as the curse was true back then, that curse is still upon us today. So, regardless of people thinking that we are a hate group, we're not. We're trying to prevent these tragic situations from happening.
 
 
-*[[13:42](https://www.youtube.com/watch?v=d64lhQIvI7k&t=822s)]* So, today we're going to talk about the unconquerable Israelites through the ages. I'm going to take us from 70 AD until a little bit into the future. In this first part of the class, I need y'all to pay very close attention. I know we like those classes about walking with the giants. We like those classes about with history, we like that. And it's good, don't get me wrong, it is good. It serves a purpose in terms of exhortation. But them classes like that was taught in correction, we tend not to like those classes and those are the classes we so desperately need.
+*[[14:03](https://www.youtube.com/watch?v=d64lhQIvI7k&t=843s)]* So, today we're going to talk about the unconquerable Israelites through the ages. I'm going to take us from 70 AD until a little bit into the future. In this first part of the class, I need y'all to pay very close attention. I know we like those classes about walking with the giants. We like those classes about with history, we like that. And it's good, don't get me wrong, it is good. It serves a purpose in terms of exhortation. But them classes like that was taught in correction, we tend not to like those classes and those are the classes we so desperately need.
 
-**[2 Esdras 7:18-26](/bible/2-esdras/7#v18)**  *[[14:31](https://www.youtube.com/watch?v=d64lhQIvI7k&t=871s)]*
+**[2 Esdras 7:18-26](/bible/2-esdras/7#v18)**  *[[15:03](https://www.youtube.com/watch?v=d64lhQIvI7k&t=903s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -93,21 +93,21 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - and the bride shall appear: The bride shall appear. That's the 12 tribes of Israel that have repented, the elect.
 
 
-**[Romans 8:19](/bible/romans/8#v19)**  *[[18:53](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1133s)]*
+**[Romans 8:19](/bible/romans/8#v19)**  *[[18:37](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1117s)]*
 
 > <sup>[19](/bible/romans/8#v19)</sup> For the earnest expectation of the creature waiteth for the manifestation of the sons of God.
 
 - For the earnest expectation of the creature waiteth for the manifestation of the sons of God: So all creation waits for the manifestation of the sons of God, whether they know it or not. Because when the manifestation of the sons of God is made evident, is made known, then will be world peace that everybody so desperately claims that they want. Okay? Then there will be no crime, no disease. Why? Because the 12 tribes of Israel will set the earth back in order under one king, Christ the king. Everybody understand that?
 
 
-**[Revelation 19:7](/bible/revelation/19#v7)**  *[[19:41](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1181s)]*
+**[Revelation 19:7](/bible/revelation/19#v7)**  *[[19:20](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1160s)]*
 
 > <sup>[7](/bible/revelation/19#v7)</sup> Let us be glad and rejoice, and give honour to him: for the marriage of the Lamb is come, and his wife hath made herself ready.
 
 - his wife hath made herself ready: The wife is the 12 tribes of Israel.
 
 
-**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[19:41](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1181s)]*
+**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[20:00](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1200s)]*
 
 > <sup>[14](/bible/jeremiah/3#v14)</sup> Turn, O backsliding children, saith the Lord; for I am married unto you: and I will take you one of a city, and two of a family, and I will bring you to Zion:
 
@@ -118,35 +118,35 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - and I will take you one of a city, and two of a family: That's how few of us the Lord's going to call.
 
 
-**[Revelation 19:7](/bible/revelation/19#v7)**  *[[20:28](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1228s)]*
+**[Revelation 19:7](/bible/revelation/19#v7)**  *[[20:23](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1223s)]*
 
 > <sup>[7](/bible/revelation/19#v7)</sup> Let us be glad and rejoice, and give honour to him: for the marriage of the Lamb is come, and his wife hath made herself ready.
 
 - his wife hath made herself ready: His wife, we are his wife.
 
 
-**[2 Corinthians 11:2](/bible/2-corinthians/11#v2)**  *[[20:28](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1228s)]*
+**[2 Corinthians 11:2](/bible/2-corinthians/11#v2)**  *[[20:53](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1253s)]*
 
 > <sup>[2](/bible/2-corinthians/11#v2)</sup> For I am jealous over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ.
 
 - that I may present you as a chaste virgin to Christ: That he might present us, the 12 tribes, as a chaste virgin to Christ. Because Christ is the Lord that we're reading about in Jeremiah 3.
 
 
-**[2 Esdras 10:44](/bible/2-esdras/10#v44)**  *[[21:16](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1276s)]*
+**[2 Esdras 10:44](/bible/2-esdras/10#v44)**  *[[21:34](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1294s)]*
 
 > <sup>[44](/bible/2-esdras/10#v44)</sup> This woman, whom thou sawest, is Sion: and whereas she said unto thee, even she whom thou seest as a city builded,
 
 - This woman, whom thou sawest, is Sion: We're still talking about being married to the Lord. Because this was a heavy thing with Esdras. He saw a beautiful woman crying. And as he corrected this beautiful woman crying for her son, the woman transformed, when you read it on your own, this chapter. The woman transformed into a city and he didn't understand and the angel had to tell him that that woman represented the 12 tribes of Israel, New Jerusalem. And that's who we are.
 
 
-**[Revelation 21:2](/bible/revelation/21#v2)**  *[[22:11](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1331s)]*
+**[Revelation 21:2](/bible/revelation/21#v2)**  *[[22:33](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1353s)]*
 
 > <sup>[2](/bible/revelation/21#v2)</sup> And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband.
 
 - prepared as a bride adorned for her husband: See how they compare New Jerusalem as a bride adorned for her husband, because verse 2 is talking about the people. The people, the elect of Israel, that's what it's talking about, okay?
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[22:11](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1331s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[23:12](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1392s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - and they stood upon their feet: And we're standing upon our feet.
 
 
-**[Wisdom of Solomon 5:2](/bible/wisdom-of-solomon/5#v2)**  *[[23:20](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1400s)]*
+**[Wisdom of Solomon 5:2](/bible/wisdom-of-solomon/5#v2)**  *[[23:47](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1427s)]*
 
 > <sup>[2](/bible/wisdom-of-solomon/5#v2)</sup> When they see it, they shall be troubled with terrible fear, and shall be amazed at the strangeness of his salvation, so far beyond all that they looked for.
 
@@ -166,16 +166,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - so far beyond all that they looked for: Cuz they really thought we were nothing. We would never wake up. Okay?
 
 
-*[[24:11](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1451s)]* Now I'm still dealing with all creation waited for the manifestation of the sons of God. So I need y'all to pay close attention to where we're going to now. Still dealing with same subject. We're the bride. Christ is the husband. We're the wife. Christ is the husband. Everybody understand that right so far? Watch. It's all a metaphor.
+*[[24:08](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1448s)]* Now I'm still dealing with all creation waited for the manifestation of the sons of God. So I need y'all to pay close attention to where we're going to now. Still dealing with same subject. We're the bride. Christ is the husband. We're the wife. Christ is the husband. Everybody understand that right so far? Watch. It's all a metaphor.
 
-**[Matthew 25:1](/bible/matthew/25#v1)**  *[[24:11](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1451s)]*
+**[Matthew 25:1](/bible/matthew/25#v1)**  *[[24:43](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1483s)]*
 
 > <sup>[1](/bible/matthew/25#v1)</sup> Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom.
 
 - Then shall the kingdom of heaven be likened unto ten virgins: Now we just read the virgin scripture, but I know some of y'all forgot. Some of y'all are eating. So, you're not paying attention.
 
 
-**[2 Corinthians 11:2](/bible/2-corinthians/11#v2)**  *[[25:02](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1502s)]*
+**[2 Corinthians 11:2](/bible/2-corinthians/11#v2)**  *[[25:42](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1542s)]*
 
 > <sup>[2](/bible/2-corinthians/11#v2)</sup> For I am jealous over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ.
 
@@ -184,14 +184,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - that I may present you as a chaste virgin to Christ: Where the chaste virgin. Meaning we're virgins in the context of we're pure.
 
 
-**[Romans 8:1](/bible/romans/8#v1)**  *[[25:58](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1558s)]*
+**[Romans 8:1](/bible/romans/8#v1)**  *[[26:20](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1580s)]*
 
 > <sup>[1](/bible/romans/8#v1)</sup> There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.
 
 - There is therefore now no condemnation to them which are in Christ Jesus: This is to explain that we're pure. See that? There's no condemnation for us. Meaning what? We are pure in the Lord's eyesight. Okay, everybody understand that? Meaning all our sins is wiped away.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[26:51](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1611s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[26:48](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1608s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - These are they which follow the Lamb whithersoever he goeth: Meaning whatever Christ, the Lamb, says, we're going to obey. We're not going to if, and, but, Lord, make excuses. Oh, the Lord, the scripture say do that? I'mma do it, damn it. That's it. I'm doing it. That's what the Lord is looking for.
 
 
-**[Matthew 25:1-5](/bible/matthew/25#v1)**  *[[27:35](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1655s)]*
+**[Matthew 25:1-5](/bible/matthew/25#v1)**  *[[27:50](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1670s)]*
 
 > <sup>[1](/bible/matthew/25#v1)</sup> Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
     So, we've all been covered. That's that sleep. We didn't wake up. We didn't know who we are, what was going on.
 
 
-**[Matthew 25:5-6](/bible/matthew/25#v5)**  *[[31:26](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1886s)]*
+**[Matthew 25:5-6](/bible/matthew/25#v5)**  *[[30:54](https://www.youtube.com/watch?v=d64lhQIvI7k&t=1854s)]*
 
 > <sup>[5](/bible/matthew/25#v5)</sup> While the bridegroom tarried, they all slumbered and slept.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - And at midnight there was a cry made: Uh, what's that talking about? Cuz if we all slept, if we all didn't know who we were, who came along to wake us up?
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[33:29](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2009s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[34:12](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2052s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 >
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - lest I come and smite the earth with a curse: Cuz if you would not send Elijah, he would have to destroy the earth. That's the prophecy. That's the promise.
 
 
-**[Matthew 25:6-7](/bible/matthew/25#v6)**  *[[35:06](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2106s)]*
+**[Matthew 25:6-7](/bible/matthew/25#v6)**  *[[35:23](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2123s)]*
 
 > <sup>[6](/bible/matthew/25#v6)</sup> And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.
 
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - and trimmed their lamps: Trimming your lamp.
 
 
-**[Romans 13:11-14](/bible/romans/13#v11)**  *[[35:52](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2152s)]*
+**[Romans 13:11-14](/bible/romans/13#v11)**  *[[36:21](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2181s)]*
 
 > <sup>[11](/bible/romans/13#v11)</sup> And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - and make not provision for the flesh: Don't make provision for sin. Covetousness, lying, stealing, bearing false witness, hatred, envy, jealousy, fornication, adultery, don't make provisions for the flesh.
 
 
-**[1 Corinthians 15:34](/bible/1-corinthians/15#v34)**  *[[38:17](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2297s)]*
+**[1 Corinthians 15:34](/bible/1-corinthians/15#v34)**  *[[38:48](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2328s)]*
 
 > <sup>[34](/bible/1-corinthians/15#v34)</sup> Awake to righteousness, and sin not; for some have not the knowledge of God: I speak this to your shame.
 
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - I speak this to your shame: Some of y'all do not have the knowledge of God. And we speak this to your shame. Cuz you're here in body, but in your spirit, you're not here with us.
 
 
-**[Matthew 25:7-9](/bible/matthew/25#v7)**  *[[45:56](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2756s)]*
+**[Matthew 25:7-9](/bible/matthew/25#v7)**  *[[46:04](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2764s)]*
 
 > <sup>[7](/bible/matthew/25#v7)</sup> Then all those virgins arose, and trimmed their lamps.
 
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - but go ye rather to them that sell, and buy for yourselves: You got to go to the Lord. Here's the buy for yourself.
 
 
-**[Isaiah 55:1-4](/bible/isaiah/55#v1)**  *[[48:23](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2903s)]*
+**[Isaiah 55:1-4](/bible/isaiah/55#v1)**  *[[49:02](https://www.youtube.com/watch?v=d64lhQIvI7k&t=2942s)]*
 
 > <sup>[1](/bible/isaiah/55#v1)</sup> Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 - a leader and commander to the people: Christ is the leader and commander to the people.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[50:07](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3007s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[50:40](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3040s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -427,7 +427,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "women"]
 
 <div class="reading">
 
-Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3103s)]*
+Reading from On the screen: the fourth part of the earth  *[[50:40](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3040s)]*
 
 > An astonishing epic of global discovery, imperial ambition, and the birth of America, the fourth part of the world.
 
@@ -436,7 +436,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 </div>
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[51:43](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3103s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[51:25](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3085s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -449,7 +449,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 - and with the beasts of the earth: That's the pestilence and disease. So, guess what? The five foolish virgins would not prepare themselves for the pestilence. Neither would they prepare themselves for the famine. Neither would they prepare themselves for tribulation or war. They would live their life in sin.
 
 
-**[Matthew 25:9-10](/bible/matthew/25#v9)**  *[[52:34](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3154s)]*
+**[Matthew 25:9-10](/bible/matthew/25#v9)**  *[[52:46](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3166s)]*
 
 > <sup>[9](/bible/matthew/25#v9)</sup> But the wise answered, saying, Not so; lest there be not enough for us and you: but go ye rather to them that sell, and buy for yourselves.
 
@@ -474,7 +474,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
     Y'all see that? For as a young man marrieth a virgin, the young man is the Lord. We are the virgins. So shall thy sons marry thee. And as the bridegroom rejoiceth over the bride, we're the bride, so shall thy God rejoice over thee. Everybody see that?
 
 
-**[Mark 13:35-37](/bible/mark/13#v35)**  *[[55:07](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3307s)]*
+**[Mark 13:35-37](/bible/mark/13#v35)**  *[[52:46](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3166s)]*
 
 > <sup>[35](/bible/mark/13#v35)</sup> Watch ye therefore: for ye know not when the master of the house cometh, at even, or at midnight, or at the cockcrowing, or in the morning:
 >
@@ -487,7 +487,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 - And what I say unto you I say unto all, Watch: To all of us, y'all better stay awake and watch.
 
 
-**[Matthew 25:10-12](/bible/matthew/25#v10)**  *[[55:07](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3307s)]*
+**[Matthew 25:10-12](/bible/matthew/25#v10)**  *[[54:45](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3285s)]*
 
 > <sup>[10](/bible/matthew/25#v10)</sup> And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut.
 
@@ -506,7 +506,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 - Verily I say unto you, I know you not: See that? I know you not.
 
 
-**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[55:55](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3355s)]*
+**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[56:26](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3386s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -535,7 +535,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 - depart from me, ye that work iniquity: Ye that break the commandments. Ye that work iniquity means ye that break the commandments. Yeah, that also goes into some brothers having hatred for their own brothers. They've done did good works and all of that and all kind of other things, but they still have a secret harboring hate for their brothers. And they think that the most high going to let that slide.
 
 
-**[2 Esdras 7:26-27](/bible/2-esdras/7#v26)**  *[[59:47](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3587s)]*
+**[2 Esdras 7:26-27](/bible/2-esdras/7#v26)**  *[[1:00:13](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3613s)]*
 
 > <sup>[26](/bible/2-esdras/7#v26)</sup> Behold, the time shall come, that these tokens which I have told thee shall come to pass, and the bride shall appear, and she coming forth shall be seen, that now is withdrawn from the earth.
 
@@ -550,7 +550,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 - And whosoever is delivered from the foresaid evils shall see my wonders: You see that part right there? Whosoever is delivered from the aforesaid evils shall see my wonders. Those that are delivered going to see the wonders.
 
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:00:38](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3638s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:01:07](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3667s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -567,7 +567,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 - they shall call on my name: And we're going to call on the name in the pure tongue.
 
 
-**[Isaiah 1:25](/bible/isaiah/1#v25)**  *[[1:01:28](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3688s)]*
+**[Isaiah 1:25](/bible/isaiah/1#v25)**  *[[1:02:15](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3735s)]*
 
 > <sup>[25](/bible/isaiah/1#v25)</sup> And I will turn my hand upon thee, and purely purge away thy dross, and take away all thy tin:
 
@@ -578,7 +578,7 @@ Reading from On the screen: the fourth part of the earth  *[[51:43](https://www.
 
 <div class="reading">
 
-Reading from On the screen: dross  *[[1:02:18](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3738s)]*
+Reading from On the screen: dross  *[[1:02:40](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3760s)]*
 
 > Dross. Something regarded as worthless. Rubbish. Debris. Chaff. Draff. Detritus. Flotsam and jetsam. Rubbish, trash, garbage, dreck, grots. Foreign matter, dregs, or mineral waste. In particular, scum formed on the surface
 
@@ -589,7 +589,7 @@ Reading from On the screen: dross  *[[1:02:18](https://www.youtube.com/watch?v=d
 </div>
 
 
-**[Isaiah 1:25-27](/bible/isaiah/1#v25)**  *[[1:03:10](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3790s)]*
+**[Isaiah 1:25-27](/bible/isaiah/1#v25)**  *[[1:03:44](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3824s)]*
 
 > <sup>[25](/bible/isaiah/1#v25)</sup> And I will turn my hand upon thee, and purely purge away thy dross, and take away all thy tin:
 
@@ -604,7 +604,7 @@ Reading from On the screen: dross  *[[1:02:18](https://www.youtube.com/watch?v=d
 - and her converts with righteousness: Where her converts? The five wise. With righteousness. That's some heavy stuff.
 
 
-**[2 Esdras 6:25-26](/bible/2-esdras/6#v25)**  *[[1:04:08](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3848s)]*
+**[2 Esdras 6:25-26](/bible/2-esdras/6#v25)**  *[[1:05:03](https://www.youtube.com/watch?v=d64lhQIvI7k&t=3903s)]*
 
 > <sup>[25](/bible/2-esdras/6#v25)</sup> Whosoever remaineth from all these that I have told thee shall escape, and see my salvation, and the end of your world.
 
@@ -623,7 +623,7 @@ Reading from On the screen: dross  *[[1:02:18](https://www.youtube.com/watch?v=d
 - and turned into another meaning: Everybody understand that part? No, you don't. You just saying yeah. I know if I put you on the spot, you going to be confused.
 
 
-**[1 Corinthians 15:52-53](/bible/1-corinthians/15#v52)**  *[[1:06:40](https://www.youtube.com/watch?v=d64lhQIvI7k&t=4000s)]*
+**[1 Corinthians 15:52-53](/bible/1-corinthians/15#v52)**  *[[1:06:44](https://www.youtube.com/watch?v=d64lhQIvI7k&t=4004s)]*
 
 > <sup>[52](/bible/1-corinthians/15#v52)</sup> In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.
 >
@@ -632,7 +632,7 @@ Reading from On the screen: dross  *[[1:02:18](https://www.youtube.com/watch?v=d
 - For this corruptible must put on incorruption: That's what it meant in 2 Esdras when it said, "And turned into another meaning."
 
 
-**[Ezekiel 20:33-37](/bible/ezekiel/20#v33)**  *[[1:06:40](https://www.youtube.com/watch?v=d64lhQIvI7k&t=4000s)]*
+**[Ezekiel 20:33-37](/bible/ezekiel/20#v33)**  *[[1:07:29](https://www.youtube.com/watch?v=d64lhQIvI7k&t=4049s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 
@@ -659,7 +659,7 @@ Reading from On the screen: dross  *[[1:02:18](https://www.youtube.com/watch?v=d
 - and I will bring you into the bond of the covenant: With the bond of the covenant, it's talking about the new covenant. Right now, we're under the new covenant, but guess what? We're under grace right now. When we get into the bonds of the covenant, that grace is finished.
 
 
-**[Zechariah 13:1-2](/bible/zechariah/13#v1)**  *[[1:09:07](https://www.youtube.com/watch?v=d64lhQIvI7k&t=4147s)]*
+**[Zechariah 13:1-2](/bible/zechariah/13#v1)**  *[[1:09:41](https://www.youtube.com/watch?v=d64lhQIvI7k&t=4181s)]*
 
 > <sup>[1](/bible/zechariah/13#v1)</sup> In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness.
 

@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 
 *[[3:24](https://www.youtube.com/watch?v=OyNau34WdA4&t=204s)]* How large is Israel? How large are we? As the sand of the sea, right?
 
-**[Matthew 10:23](/bible/matthew/10#v23)**  *[[3:39](https://www.youtube.com/watch?v=OyNau34WdA4&t=219s)]*
+**[Matthew 10:23](/bible/matthew/10#v23)**  *[[3:47](https://www.youtube.com/watch?v=OyNau34WdA4&t=227s)]*
 
 > <sup>[23](/bible/matthew/10#v23)</sup> But when they persecute you in this city, flee ye into another: for verily I say unto you, Ye shall not have gone over the cities of Israel, till the Son of man be come.
 
@@ -49,32 +49,32 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - Ye shall not have gone over the cities of Israel, till the Son of man be come: When I show up, you're gonna miss some.
 
 
-*[[4:54](https://www.youtube.com/watch?v=OyNau34WdA4&t=294s)]* That's what it tells you in Isaiah 49. They're gonna bring our people from different lands and bring them to us. They're not gonna know who they are. We're not gonna reach all our people. We are everywhere.
+*[[4:55](https://www.youtube.com/watch?v=OyNau34WdA4&t=295s)]* That's what it tells you in Isaiah 49. They're gonna bring our people from different lands and bring them to us. They're not gonna know who they are. We're not gonna reach all our people. We are everywhere.
 
-**[Isaiah 49:22](/bible/isaiah/49#v22)**  *[[5:40](https://www.youtube.com/watch?v=OyNau34WdA4&t=340s)]*
+**[Isaiah 49:22](/bible/isaiah/49#v22)**  *[[5:55](https://www.youtube.com/watch?v=OyNau34WdA4&t=355s)]*
 
 > <sup>[22](/bible/isaiah/49#v22)</sup> Thus saith the Lord God, Behold, I will lift up mine hand to the Gentiles, and set up my standard to the people: and they shall bring thy sons in their arms, and thy daughters shall be carried upon their shoulders.
 
 - And they shall bring thy sons in their arms, and thy daughters shall be carried upon their shoulders: I was gonna paraphrase, but go ahead, read it.
 
 
-**[Isaiah 60:9](/bible/isaiah/60#v9)**  *[[6:27](https://www.youtube.com/watch?v=OyNau34WdA4&t=387s)]*
+**[Isaiah 60:9](/bible/isaiah/60#v9)**  *[[5:55](https://www.youtube.com/watch?v=OyNau34WdA4&t=355s)]*
 
 > <sup>[9](/bible/isaiah/60#v9)</sup> Surely the isles shall wait for me, and the ships of Tarshish first, to bring thy sons from far, their silver and their gold with them, unto the name of the Lord thy God, and to the Holy One of Israel, because he hath glorified thee.
 
 - And the ships of Tarshish first, to bring thy sons from far: Ships from Spain, from Tarshish.
 
 
-**[Isaiah 66:20](/bible/isaiah/66#v20)**  *[[6:57](https://www.youtube.com/watch?v=OyNau34WdA4&t=417s)]*
+**[Isaiah 66:20](/bible/isaiah/66#v20)**  *[[6:23](https://www.youtube.com/watch?v=OyNau34WdA4&t=383s)]*
 
 > <sup>[20](/bible/isaiah/66#v20)</sup> And they shall bring all your brethren for an offering unto the Lord out of all nations upon horses, and in chariots, and in litters, and upon mules, and upon swift beasts, to my holy mountain Jerusalem, saith the Lord, as the children of Israel bring an offering in a clean vessel into the house of the Lord.
 
 - And they shall bring all your brethren for an offering unto the Lord out of all nations: So the nations are gonna bring our people, our children.
 
 
-*[[8:00](https://www.youtube.com/watch?v=OyNau34WdA4&t=480s)]* Isaiah 19 verse 18 and 19 is a whole class in itself, so imma try be as brief and fast as I can with it. Bishop will go over it in his own time.
+*[[8:05](https://www.youtube.com/watch?v=OyNau34WdA4&t=485s)]* Isaiah 19 verse 18 and 19 is a whole class in itself, so imma try be as brief and fast as I can with it. Bishop will go over it in his own time.
 
-**[Isaiah 19:18-20](/bible/isaiah/19#v18)**  *[[8:14](https://www.youtube.com/watch?v=OyNau34WdA4&t=494s)]*
+**[Isaiah 19:18-20](/bible/isaiah/19#v18)**  *[[8:15](https://www.youtube.com/watch?v=OyNau34WdA4&t=495s)]*
 
 > <sup>[18](/bible/isaiah/19#v18)</sup> In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction.
 
@@ -120,9 +120,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - In that day shall five cities in the land of Egypt speak the language of Canaan: Name five. Not that stuff you learn in 80s. Fluent Hebrew that was spoken back then. Is it Philly? Is it North Carolina? Maybe it's Detroit. Maybe it's Miami.
 
 
-*[[12:30](https://www.youtube.com/watch?v=OyNau34WdA4&t=750s)]* The words of God that were originally, initially spoken to us in Hebrew, which is a language that is damn near extinct. Damn near, I say damn near extinct, not fully, but damn near to us at this point. The Hebrew we all use now is based upon conjecture. What we know, what we learn, we pronounce in our own way. These are names that we use now. This is rehearsal time. If you want to use those names, that's fine. Yahweh, that's fine. But don't condemn other groups based upon your faith-based names, cuz that's what they are, is faith-based name. Don't make sense.
+*[[12:36](https://www.youtube.com/watch?v=OyNau34WdA4&t=756s)]* The words of God that were originally, initially spoken to us in Hebrew, which is a language that is damn near extinct. Damn near, I say damn near extinct, not fully, but damn near to us at this point. The Hebrew we all use now is based upon conjecture. What we know, what we learn, we pronounce in our own way. These are names that we use now. This is rehearsal time. If you want to use those names, that's fine. Yahweh, that's fine. But don't condemn other groups based upon your faith-based names, cuz that's what they are, is faith-based name. Don't make sense.
 
-**[Revelation 2:17](/bible/revelation/2#v17)**  *[[13:50](https://www.youtube.com/watch?v=OyNau34WdA4&t=830s)]*
+**[Revelation 2:17](/bible/revelation/2#v17)**  *[[13:49](https://www.youtube.com/watch?v=OyNau34WdA4&t=829s)]*
 
 > <sup>[17](/bible/revelation/2#v17)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the hidden manna, and will give him a white stone, and in the stone a new name written, which no man knoweth saving he that receiveth it.
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - Which no man knoweth saving he that receiveth it: The new name. Don't slander. Don't bear false witness.
 
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[15:06](https://www.youtube.com/watch?v=OyNau34WdA4&t=906s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[13:56](https://www.youtube.com/watch?v=OyNau34WdA4&t=836s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
@@ -146,9 +146,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And I will write upon him my new name: Christ: I will give you my new name after I give you your new name, and after that then you get my father's name. But right now you ain't got it. And what's important is my father's word is important than that, but y'all can't understand that.
 
 
-*[[16:08](https://www.youtube.com/watch?v=OyNau34WdA4&t=968s)]* It says take his name in vain. It means take it in lies. You're taking his name in vain. You're taking his name in deceit. They weren't saying it right? They were pronouncing it correctly at that time, though. They were offering up lame animals, and they were despising his name by doing that. Just say I don't keep the commandments. Just say that I don't want keep the laws.
+*[[16:10](https://www.youtube.com/watch?v=OyNau34WdA4&t=970s)]* It says take his name in vain. It means take it in lies. You're taking his name in vain. You're taking his name in deceit. They weren't saying it right? They were pronouncing it correctly at that time, though. They were offering up lame animals, and they were despising his name by doing that. Just say I don't keep the commandments. Just say that I don't want keep the laws.
 
-**[Revelation 19:12-13](/bible/revelation/19#v12)**  *[[16:57](https://www.youtube.com/watch?v=OyNau34WdA4&t=1017s)]*
+**[Revelation 19:12-13](/bible/revelation/19#v12)**  *[[17:07](https://www.youtube.com/watch?v=OyNau34WdA4&t=1027s)]*
 
 > <sup>[12](/bible/revelation/19#v12)</sup> His eyes were as a flame of fire, and on his head were many crowns; and he had a name written, that no man knew, but he himself.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And his name is called The Word of God: By keeping his word, by magnifying his commandments. I'm done with that topic now.
 
 
-**[Deuteronomy 30:19-20](/bible/deuteronomy/30#v19)**  *[[18:18](https://www.youtube.com/watch?v=OyNau34WdA4&t=1098s)]*
+**[Deuteronomy 30:19-20](/bible/deuteronomy/30#v19)**  *[[18:34](https://www.youtube.com/watch?v=OyNau34WdA4&t=1114s)]*
 
 > <sup>[19](/bible/deuteronomy/30#v19)</sup> I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live:
 
@@ -176,7 +176,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - For he is thy life, and the length of thy days: He is your life. When a pandemic takes place, he is your life support. He is your life when you lack in bread, food, water, clothing. All those things are sufficient for man. God says, I provide that for you. I'm gonna explain to you how he does it. You live a long life because of me, live a short life because of me.
 
 
-**[Matthew 6:28-34](/bible/matthew/6#v28)**  *[[20:11](https://www.youtube.com/watch?v=OyNau34WdA4&t=1211s)]*
+**[Matthew 6:28-34](/bible/matthew/6#v28)**  *[[20:35](https://www.youtube.com/watch?v=OyNau34WdA4&t=1235s)]*
 
 > <sup>[28](/bible/matthew/6#v28)</sup> And why take ye thought for raiment? Consider the lilies of the field, how they grow; they toil not, neither do they spin:
 
@@ -217,9 +217,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - Sufficient unto the day is the evil thereof: The days ahead are evil as it is. So don't worry about that.
 
 
-*[[23:04](https://www.youtube.com/watch?v=OyNau34WdA4&t=1384s)]* How does it add on to you? You gotta go into heaven to get it, like they said in Deuteronomy 30? You gotta cross the seas to get it? How does it add on to you?
+*[[23:06](https://www.youtube.com/watch?v=OyNau34WdA4&t=1386s)]* How does it add on to you? You gotta go into heaven to get it, like they said in Deuteronomy 30? You gotta cross the seas to get it? How does it add on to you?
 
-**[Acts 2:41-42](/bible/acts/2#v41)**  *[[23:10](https://www.youtube.com/watch?v=OyNau34WdA4&t=1390s)]*
+**[Acts 2:41-42](/bible/acts/2#v41)**  *[[23:16](https://www.youtube.com/watch?v=OyNau34WdA4&t=1396s)]*
 
 > <sup>[41](/bible/acts/2#v41)</sup> Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.
 
@@ -232,9 +232,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And they continued stedfastly in the apostles' doctrine and fellowship: The Apostles' doctrine is fellowship, coming together. Gather yourselves together, O nation not desired. Holy convocations. See, a Negro will say Passover's done away with, meaning holy convocation is done away with. The Sabbath done away with. Stay separate, stay to yourselves.
 
 
-*[[24:59](https://www.youtube.com/watch?v=OyNau34WdA4&t=1499s)]* Who is responsible for saying to not fellowship? What is their role? What are they? What exactly is their role?
+*[[25:04](https://www.youtube.com/watch?v=OyNau34WdA4&t=1504s)]* Who is responsible for saying to not fellowship? What is their role? What are they? What exactly is their role?
 
-**[John 10:12](/bible/john/10#v12)**  *[[25:16](https://www.youtube.com/watch?v=OyNau34WdA4&t=1516s)]*
+**[John 10:12](/bible/john/10#v12)**  *[[25:28](https://www.youtube.com/watch?v=OyNau34WdA4&t=1528s)]*
 
 > <sup>[12](/bible/john/10#v12)</sup> But he that is an hireling, and not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and fleeth: and the wolf catcheth them, and scattereth the sheep.
 
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And scattereth the sheep: They never come together. They all scattered abroad. Now I believe in this, you believe and that, we're all scatter, but Christ is our teacher, let's learn from Christ, let's follow our heart, follow our dreams. That's y'all. That's the hireling. That's what y'all teach.
 
 
-**[Acts 2:43-47](/bible/acts/2#v43)**  *[[26:39](https://www.youtube.com/watch?v=OyNau34WdA4&t=1599s)]*
+**[Acts 2:43-47](/bible/acts/2#v43)**  *[[27:05](https://www.youtube.com/watch?v=OyNau34WdA4&t=1625s)]*
 
 > <sup>[43](/bible/acts/2#v43)</sup> And fear came upon every soul: and many wonders and signs were done by the apostles.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And the Lord added to the church daily such as should be saved: The church grew. It grew more and more.
 
 
-**[Acts 4:31-35](/bible/acts/4#v31)**  *[[30:19](https://www.youtube.com/watch?v=OyNau34WdA4&t=1819s)]*
+**[Acts 4:31-35](/bible/acts/4#v31)**  *[[30:30](https://www.youtube.com/watch?v=OyNau34WdA4&t=1830s)]*
 
 > <sup>[31](/bible/acts/4#v31)</sup> And when they had prayed, the place was shaken where they were assembled together; and they were all filled with the Holy Ghost, and they spake the word of God with boldness.
 >
@@ -297,7 +297,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And distribution was made unto every man according as he had need: The congregation is taken care of. Fellowship takes care of the body.
 
 
-**[Sirach 39:26-28](/bible/sirach/39#v26)**  *[[31:55](https://www.youtube.com/watch?v=OyNau34WdA4&t=1915s)]*
+**[Sirach 39:26-28](/bible/sirach/39#v26)**  *[[32:13](https://www.youtube.com/watch?v=OyNau34WdA4&t=1933s)]*
 
 > <sup>[26](/bible/sirach/39#v26)</sup> The principal things for the whole use of man’s life are water, fire, iron, and salt, flour of wheat, honey, milk, and the blood of the grape, and oil, and clothing.
 >
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And appease the wrath of him that made them: Mean God has satisfied what they did. Good job. Great. Excellent.
 
 
-**[Psalms 148:8](/bible/psalms/148#v8)**  *[[33:59](https://www.youtube.com/watch?v=OyNau34WdA4&t=2039s)]*
+**[Psalms 148:8](/bible/psalms/148#v8)**  *[[35:55](https://www.youtube.com/watch?v=OyNau34WdA4&t=2155s)]*
 
 > <sup>[8](/bible/psalms/148#v8)</sup> Fire, and hail; snow, and vapour; stormy wind fulfilling his word:
 
@@ -329,16 +329,16 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - Snow: You out there shoveling. It's alive. Fall over there. Fall on top of that. Fall over there. Yes Lord. Alive. Sun come, spirit come, melts it away. It's going, but it's alive. But you're afraid of a tower, when elements answer to God. But you're afraid of radiation.
 
 
-**[Sirach 39:29](/bible/sirach/39#v29)**  *[[36:01](https://www.youtube.com/watch?v=OyNau34WdA4&t=2161s)]*
+**[Sirach 39:29](/bible/sirach/39#v29)**  *[[36:07](https://www.youtube.com/watch?v=OyNau34WdA4&t=2167s)]*
 
 > <sup>[29](/bible/sirach/39#v29)</sup> Fire, and hail, and famine, and death, all these were created for vengeance;
 
 - Fire, and hail, and famine, and death: And death. David left that out. Death, that's the spirit too. Oftentimes you'll see people, before they died, they act weird. I'ma die soon. How do you know? The spirit is around, and I can feel it. I'ma leave soon, let me talk to you, give you a kiss bye. Cuz they can feel it around them. Biggie felt it around him. Martin felt it around him. Tupac felt it around him. It's the spirit that's around you.
 
 
-*[[37:16](https://www.youtube.com/watch?v=OyNau34WdA4&t=2236s)]* Let's say he's behind it. Let's say the Lord had him do that. Let's say he did. He's behind the pandemic. He's shooting it like a machine gun.
+*[[37:18](https://www.youtube.com/watch?v=OyNau34WdA4&t=2238s)]* Let's say he's behind it. Let's say the Lord had him do that. Let's say he did. He's behind the pandemic. He's shooting it like a machine gun.
 
-**[Psalms 68:17](/bible/psalms/68#v17)**  *[[38:02](https://www.youtube.com/watch?v=OyNau34WdA4&t=2282s)]*
+**[Psalms 68:17](/bible/psalms/68#v17)**  *[[38:40](https://www.youtube.com/watch?v=OyNau34WdA4&t=2320s)]*
 
 > <sup>[17](/bible/psalms/68#v17)</sup> The chariots of God are twenty thousand, even thousands of angels: the Lord is among them, as in Sinai, in the holy place.
 
@@ -347,7 +347,7 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - The Lord is among them, as in Sinai: As he was among them.
 
 
-**[Psalms 68:20](/bible/psalms/68#v20)**  *[[38:51](https://www.youtube.com/watch?v=OyNau34WdA4&t=2331s)]*
+**[Psalms 68:20](/bible/psalms/68#v20)**  *[[39:00](https://www.youtube.com/watch?v=OyNau34WdA4&t=2340s)]*
 
 > <sup>[20](/bible/psalms/68#v20)</sup> He that is our God is the God of salvation; and unto God the Lord belong the issues from death.
 
@@ -356,9 +356,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - And unto God the Lord belong the issues from death: Well, there's a bomb that fall from the plane. You gettin shot. The Lord said, I am behind all of that stuff. I'm behind the issues of death. Our people in the world don't understand that. What if they're doing this, what if they're doing that? The Lord said it's me. Regardless what they're doing, it's me. I don't give a damn what conspiracy. The Lord sent the meteor: move over there and land in that town over there. That's the Lord, regardless of what it is.
 
 
-*[[40:40](https://www.youtube.com/watch?v=OyNau34WdA4&t=2440s)]* The thousands of angels, look up there in verse 17, that's the spirits that he uses. You'll be snow, you'll be fire, you'll be death. Do what I tell you to do, and come back when you're successful.
+*[[40:46](https://www.youtube.com/watch?v=OyNau34WdA4&t=2446s)]* The thousands of angels, look up there in verse 17, that's the spirits that he uses. You'll be snow, you'll be fire, you'll be death. Do what I tell you to do, and come back when you're successful.
 
-**[Sirach 39:30-34](/bible/sirach/39#v30)**  *[[41:11](https://www.youtube.com/watch?v=OyNau34WdA4&t=2471s)]*
+**[Sirach 39:30-34](/bible/sirach/39#v30)**  *[[41:22](https://www.youtube.com/watch?v=OyNau34WdA4&t=2482s)]*
 
 > <sup>[30](/bible/sirach/39#v30)</sup> Teeth of wild beasts, and scorpions, serpents, and the sword, punishing the wicked to destruction.
 
@@ -385,9 +385,9 @@ tags: ["IUIC in the ClassRoom", "angels", "egypt", "health", "the-body", "the-wo
 - For in time they shall all be well approved: There isn't nothing worse than that. The Lord makes it whatever he wanted to make it.
 
 
-*[[46:22](https://www.youtube.com/watch?v=OyNau34WdA4&t=2782s)]* Keep on sitting around listening to the white man and all his theories and conjectures and his speculations. I'ma listen to what the Lord says, because that's what he told me to do.
+*[[46:33](https://www.youtube.com/watch?v=OyNau34WdA4&t=2793s)]* Keep on sitting around listening to the white man and all his theories and conjectures and his speculations. I'ma listen to what the Lord says, because that's what he told me to do.
 
-**[Psalms 78:42-53](/bible/psalms/78#v42)**  *[[46:38](https://www.youtube.com/watch?v=OyNau34WdA4&t=2798s)]*
+**[Psalms 78:42-53](/bible/psalms/78#v42)**  *[[46:48](https://www.youtube.com/watch?v=OyNau34WdA4&t=2808s)]*
 
 > <sup>[42](/bible/psalms/78#v42)</sup> They remembered not his hand, nor the day when he delivered them from the enemy.
 

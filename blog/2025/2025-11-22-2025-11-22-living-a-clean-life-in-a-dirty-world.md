@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "purpose", "sexual-purity", "the-word"]
 
 ## Introduction
 
-*[[1:18](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=78s)]* A class on living a clean life in a dirty world: the call of Revelation 18 to come out of her is a call out of America's sins, her politics, her religion and her holidays, and the class walks the scriptures that say how it is done — a mind renewed, the old man put off, the life cleansed and sanctified, and a walk kept in the spirit. Thanksgiving is a week away, and the pressure the holidays put on a young man in his parents' house is dealt with head on.
+*[[2:42](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=162s)]* A class on living a clean life in a dirty world: the call of Revelation 18 to come out of her is a call out of America's sins, her politics, her religion and her holidays, and the class walks the scriptures that say how it is done — a mind renewed, the old man put off, the life cleansed and sanctified, and a walk kept in the spirit. Thanksgiving is a week away, and the pressure the holidays put on a young man in his parents' house is dealt with head on.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[3:11](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=191s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[3:30](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=210s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "anger", "purpose", "sexual-purity", "the-word"]
 - Nothing taught here stands on anything but what is written, so this is where the class starts.
 
 
-**[Revelation 18:2,4,8,9](/bible/revelation/18#v2)**  *[[4:10](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=250s)]*
+**[Revelation 18:2,4,8,9](/bible/revelation/18#v2)**  *[[5:02](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=302s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 >
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "anger", "purpose", "sexual-purity", "the-word"]
 - They trade with her and they still hate her. For the first time the whole world is seeing this place for what it is, because the Most High is the one revealing how evil it is — and they will bewail her when they see the smoke of her burning.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[9:40](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=580s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[10:15](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=615s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "anger", "purpose", "sexual-purity", "the-word"]
 - The one thing that transforms the mind of this people is the scriptures, and that transformed mind is what proves the good and acceptable and perfect will of God.
 
 
-**[1 John 2:15](/bible/1-john/2#v15)**  *[[11:34](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=694s)]*
+**[1 John 2:15](/bible/1-john/2#v15)**  *[[11:47](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=707s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "anger", "purpose", "sexual-purity", "the-word"]
 
 <div class="reading">
 
-Reading from the article *Racism over reality: five times white America chose to lose everything rather than share progress with us*  *[[16:44](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=1004s)]*
+Reading from the article *Racism over reality: five times white America chose to lose everything rather than share progress with us*  *[[16:47](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=1007s)]*
 
 > Racism over reality. Five times white America chose to lose everything rather than share progress with us.
 
@@ -172,7 +172,7 @@ Reading from the article *Abortion is killing the black community: this is not h
 - Converted means turned from what we were: the subject of the whole class, and the reason the next scripture shows the captivity it has to happen inside of.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[39:30](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2370s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[39:40](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2380s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -181,7 +181,7 @@ Reading from the article *Abortion is killing the black community: this is not h
 - The yoke of iron is on this people's neck until he have destroyed thee; that is the place we are being told to be converted in and to come out of her in.
 
 
-**[Matthew 16:24-25](/bible/matthew/16#v24)**  *[[40:08](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2408s)]*
+**[Matthew 16:24-25](/bible/matthew/16#v24)**  *[[40:14](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2414s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
@@ -196,7 +196,7 @@ Reading from the article *Abortion is killing the black community: this is not h
 
 *[[42:12](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2532s)]* **In The News: A video on Frederick Hoffman's Race Traits of 1896 and the fight over health care** — Deny black people health care, Hoffman argued, and the race dies out in two or three generations and the race problem is solved. Congress and the governors took him seriously, and that is why every single-payer plan from Teddy Roosevelt in 1912 to Kennedy in 1961 was shot down, and why the southern senators built a twenty percent gap into Medicare to keep poor black people out of all-white hospitals. America is also the only powerful country on the earth with no universal health care and the most expensive medication on it.
 
-**[Matthew 10:36-39](/bible/matthew/10#v36)**  *[[46:37](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2797s)]*
+**[Matthew 10:36-39](/bible/matthew/10#v36)**  *[[47:33](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=2853s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
@@ -217,7 +217,7 @@ Reading from the article *Abortion is killing the black community: this is not h
 
 <div class="reading">
 
-Reading from the article *Florida man paid his cousin at least $6,000 to kill the 17-year-old high school junior he molested*  *[[51:16](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3076s)]*
+Reading from the article *Florida man paid his cousin at least $6,000 to kill the 17-year-old high school junior he molested*  *[[51:17](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3077s)]*
 
 > Florida man paid his cousin at least $6,000 to kill the 17-year-old high school junior he molested.
 
@@ -230,7 +230,7 @@ Reading from the article *Florida man paid his cousin at least $6,000 to kill th
 </div>
 
 
-**[1 Peter 1:15-16](/bible/1-peter/1#v15)**  *[[52:31](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3151s)]*
+**[1 Peter 1:15-16](/bible/1-peter/1#v15)**  *[[52:58](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3178s)]*
 
 > <sup>[15](/bible/1-peter/1#v15)</sup> But as he which hath called you is holy, so be ye holy in all manner of conversation;
 
@@ -263,7 +263,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 </div>
 
 
-**[Hebrews 12:14-15](/bible/hebrews/12#v14)**  *[[58:51](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3531s)]*
+**[Hebrews 12:14-15](/bible/hebrews/12#v14)**  *[[58:48](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3528s)]*
 
 > <sup>[14](/bible/hebrews/12#v14)</sup> Follow peace with all men, and holiness, without which no man shall see the Lord:
 >
@@ -278,7 +278,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - Some of you hold bitterness against the brother or the sister sitting next to you and still come here every Sabbath saying shalom. Fix it, or you are wasting your time here.
 
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[1:01:41](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3701s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[1:02:15](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3735s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -295,7 +295,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - That ye may prove what is that good and acceptable and perfect will of God: every one of us has to prove himself by study and by the work. He is not handing the kingdom over, and you cannot still carry the mindset you walked in here with five, six, seven years ago.
 
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:06:39](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=3999s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:07:44](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=4064s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -306,7 +306,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - You cannot live a dirty life in a dirty place and call it clean. You have to live a clean life in a dirty place.
 
 
-**[Colossians 3:5-7](/bible/colossians/3#v5)**  *[[1:09:07](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=4147s)]*
+**[Colossians 3:5-7](/bible/colossians/3#v5)**  *[[1:09:21](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=4161s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -323,7 +323,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 > <sup>[7](/bible/colossians/3#v7)</sup> In the which ye also walked some time, when ye lived in them.
 
 
-**[Colossians 3:8-10](/bible/colossians/3#v8)**  *[[1:13:11](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=4391s)]*
+**[Colossians 3:8-10](/bible/colossians/3#v8)**  *[[1:13:25](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=4405s)]*
 
 > <sup>[8](/bible/colossians/3#v8)</sup> But now ye also put off all these; anger, wrath, malice, blasphemy, filthy communication out of your mouth.
 >
@@ -344,7 +344,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - The new man is renewed in knowledge after the image of him that created him: the knowledge is the law, and the image is Christ. Whatever trash and garbage you learned in the world gets replaced, because the last time we looked, Christ's mind had no hate and no anger in it.
 
 
-**[Ephesians 4:22-23](/bible/ephesians/4#v22)**  *[[1:23:39](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5019s)]*
+**[Ephesians 4:22-23](/bible/ephesians/4#v22)**  *[[1:24:41](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5081s)]*
 
 > <sup>[22](/bible/ephesians/4#v22)</sup> That ye put off concerning the former conversation the old man, which is corrupt according to the deceitful lusts;
 >
@@ -355,7 +355,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - And be renewed in the spirit of your mind. That is the fourth scripture in a row saying the same thing, and it was read that way on purpose: the one thing they keep repeating is the mind.
 
 
-**[Romans 6:17-18](/bible/romans/6#v17)**  *[[1:25:46](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5146s)]*
+**[Romans 6:17-18](/bible/romans/6#v17)**  *[[1:26:38](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5198s)]*
 
 > <sup>[17](/bible/romans/6#v17)</sup> But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you.
 
@@ -366,7 +366,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 > <sup>[18](/bible/romans/6#v18)</sup> Being then made free from sin, ye became the servants of righteousness.
 
 
-**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[1:26:59](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5219s)]*
+**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[1:27:53](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5273s)]*
 
 > <sup>[25](/bible/deuteronomy/6#v25)</sup> And it shall be our righteousness, if we observe to do all these commandments before the Lord our God, as he hath commanded us.
 
@@ -375,7 +375,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - A servant of righteousness is a man who works for the Most High God, and the work is the commandments.
 
 
-**[Psalms 51:7-13](/bible/psalms/51#v7)**  *[[1:27:59](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5279s)]*
+**[Psalms 51:7-13](/bible/psalms/51#v7)**  *[[1:28:36](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5316s)]*
 
 - Purge me with hyssop and I shall be clean; wash me and I shall be whiter than snow. These are the things to be saying in your prayers.
 
@@ -400,7 +400,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 > <sup>[13](/bible/psalms/51#v13)</sup> Then will I teach transgressors thy ways; and sinners shall be converted unto thee.
 
 
-**[Psalms 119:9-11](/bible/psalms/119#v9)**  *[[1:30:52](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5452s)]*
+**[Psalms 119:9-11](/bible/psalms/119#v9)**  *[[1:31:19](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5479s)]*
 
 > <sup>[9](/bible/psalms/119#v9)</sup> Wherewithal shall a young man cleanse his way? by taking heed thereto according to thy word.
 >
@@ -415,7 +415,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - That I might not sin against thee: the word hidden in the mind is the thing that keeps you from sinning against Messiah.
 
 
-**[James 4:7-10](/bible/james/4#v7)**  *[[1:33:14](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5594s)]*
+**[James 4:7-10](/bible/james/4#v7)**  *[[1:33:22](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5602s)]*
 
 > <sup>[7](/bible/james/4#v7)</sup> Submit yourselves therefore to God. Resist the devil, and he will flee from you.
 
@@ -436,7 +436,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 > <sup>[10](/bible/james/4#v10)</sup> Humble yourselves in the sight of the Lord, and he shall lift you up.
 
 
-**[Galatians 5:16-25](/bible/galatians/5#v16)**  *[[1:38:18](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5898s)]*
+**[Galatians 5:16-25](/bible/galatians/5#v16)**  *[[1:39:18](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=5958s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 >
@@ -471,7 +471,7 @@ Reading from an on-screen definition of *sanctify*  *[[57:59](https://www.youtub
 - They that are Christ's have crucified the flesh with the affections and lusts. If we live in the spirit, stay in the spirit and walk in it as well, because you have to live what you teach.
 
 
-**[Romans 8:1-14](/bible/romans/8#v1)**  *[[1:49:10](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=6550s)]*
+**[Romans 8:1-14](/bible/romans/8#v1)**  *[[1:49:07](https://www.youtube.com/watch?v=9D1WJlaxrsY&t=6547s)]*
 
 - There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh but after the spirit.
 

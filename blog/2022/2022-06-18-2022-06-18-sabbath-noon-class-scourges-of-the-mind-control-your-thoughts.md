@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 
 ## Introduction
 
-*[[8:24](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=504s)]* All right brothers and sisters, how you doing? All right, Most High in Christ bless, a happy Sabbath to those of you who are tuning online. Let's keep our brothers in prayer, those of our brothers who went out to the blitzes, all right, in these other states. You see the title of today's class. Today's class is entitled Scourges of the Mind: Control Your Thoughts. Everything starts in the mind, and we know that the Bible says how the mind is desperately wicked. So in this walk we have to learn how to control our thoughts. There was a meme not too long ago that Bishop Nathanyel put out about how we have to control our thoughts: your thoughts become actions and your actions become your destiny. And that's something that we must learn to control and put into bondage in this walk.
+*[[8:22](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=502s)]* All right brothers and sisters, how you doing? All right, Most High in Christ bless, a happy Sabbath to those of you who are tuning online. Let's keep our brothers in prayer, those of our brothers who went out to the blitzes, all right, in these other states. You see the title of today's class. Today's class is entitled Scourges of the Mind: Control Your Thoughts. Everything starts in the mind, and we know that the Bible says how the mind is desperately wicked. So in this walk we have to learn how to control our thoughts. There was a meme not too long ago that Bishop Nathanyel put out about how we have to control our thoughts: your thoughts become actions and your actions become your destiny. And that's something that we must learn to control and put into bondage in this walk.
 
 ## Scriptures Opened
 
-*[[9:14](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=554s)]* I have here written, it says: we are our own worst enemy. Control your thoughts. You are your own worst enemy. You will cause yourself more pain and trouble than any foes. Your thoughts is the deadliest thing in your life. With such warnings men would never trust in their own thoughts. That's what we would think, right? Because we read about the mistakes that our forefathers made, we read about the mistakes that our foremothers made, and oftentimes what happens? We repeat the same thing.
+*[[9:23](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=563s)]* I have here written, it says: we are our own worst enemy. Control your thoughts. You are your own worst enemy. You will cause yourself more pain and trouble than any foes. Your thoughts is the deadliest thing in your life. With such warnings men would never trust in their own thoughts. That's what we would think, right? Because we read about the mistakes that our forefathers made, we read about the mistakes that our foremothers made, and oftentimes what happens? We repeat the same thing.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[10:11](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=611s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[10:06](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=606s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - that we through patience and comfort of the scriptures might have hope: That we might have hope. So with these things written was like for warning and admonition. These examples were an admonition for us. You think that we would not repeat the same mistake of our forefathers, but no, we do repeat the same mistake of our forefathers.
 
 
-*[[11:02](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=662s)]* It says, with such warnings men would never trust their own thoughts. Right? Wrong. While you are destroying your own life, you'll think what you are doing is perfectly right. You will never see the danger. Our thoughts become actions, and most of our thoughts are based on instant gratification and selfishness, which results in fulfillment of your lusts, thus resulting in death. That's why the scripture says be ye renewed in the spirit of your mind. Everything starts with the mind, and we got to make sure that the thoughts that we have do not become actions, because those actions are going to end up destroying us, keeping us from the kingdom.
+*[[11:19](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=679s)]* It says, with such warnings men would never trust their own thoughts. Right? Wrong. While you are destroying your own life, you'll think what you are doing is perfectly right. You will never see the danger. Our thoughts become actions, and most of our thoughts are based on instant gratification and selfishness, which results in fulfillment of your lusts, thus resulting in death. That's why the scripture says be ye renewed in the spirit of your mind. Everything starts with the mind, and we got to make sure that the thoughts that we have do not become actions, because those actions are going to end up destroying us, keeping us from the kingdom.
 
-**[Proverbs 14:12](/bible/proverbs/14#v12)**  *[[11:53](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=713s)]*
+**[Proverbs 14:12](/bible/proverbs/14#v12)**  *[[12:11](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=731s)]*
 
 > <sup>[12](/bible/proverbs/14#v12)</sup> There is a way which seemeth right unto a man, but the end thereof are the ways of death.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - but the end thereof are the ways of death: That's spiritual death. Some of us, we follow our own mind, which is going to result in what? That lake of fire, because some of you are not going to repent. A lot of us tend to follow our own counsel. The good righteous counsel is given to you and you forsake it. Why? Because you already had your mind made up.
 
 
-**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[13:22](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=802s)]*
+**[Proverbs 12:15](/bible/proverbs/12#v15)**  *[[14:19](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=859s)]*
 
 > <sup>[15](/bible/proverbs/12#v15)</sup> The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - but he that hearkeneth unto counsel is wise: Now there's a clear distinction here. You have the way of the fool, who's right in his own eyes, then after that it says, but he that hearkeneth unto counsel is wise. So what separates the wise from the fool? The fool, he's going to follow his own mind no matter what. So the wise man is going to be that person, that individual, that's going to listen to counsel, and not dumb counsel, all right, from the peers of your age, from listening to counsel from those who are much more experienced than you. That's what it's going into.
 
 
-**[Proverbs 28:26](/bible/proverbs/28#v26)**  *[[15:50](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=950s)]*
+**[Proverbs 28:26](/bible/proverbs/28#v26)**  *[[16:42](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1002s)]*
 
 > <sup>[26](/bible/proverbs/28#v26)</sup> He that trusteth in his own heart is a fool: but whoso walketh wisely, he shall be delivered.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - but whoso walketh wisely, he shall be delivered: And do you see this amongst sisters too? A lot of sisters like to counsel with those who they think they get along with. They never go to the person that's going to give them wise counsel, because they don't want to hear it. They already have their mind made up. Same thing with men. It's the same thing.
 
 
-**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[17:34](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1054s)]*
+**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[17:52](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1072s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - and according to the fruit of his doings: So there's a lot taking place between the thoughts of the mind and you actually putting it into action. Now in Israel United in Christ, in this congregation, we could only judge actions, but the Most High is going to judge our thoughts as well. We can't judge thoughts, we can't read the minds of men, but we got to make sure that within our mind, our thoughts, our reasoning, we got to make sure those evil thoughts do not become actions.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[20:51](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1251s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[23:13](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1393s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - and defile the man: By putting forth the evil thoughts. When those thoughts become actions, you are defiled. That's when we become defiled.
 
 
-**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[26:25](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1585s)]*
+**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[27:16](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1636s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -120,9 +120,9 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 - shall not inherit the kingdom of God: Lest you repent. That's talking about a brother, sisters, that's in it and won't repent. You die in these sins. These are the same sins that Mark spoke about. God is saying you die in your sins, you don't repent, you're not going to get the kingdom of God.
 
 
-*[[31:05](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1865s)]* Now we read these things, right, for the things written before time, Romans 15 verse 4. Now when we read these lists of different sins, why would we want to continue to partake in such things? Why do we relive and redo the things that our forefathers was doing, and we seen what they got out of it? Death, hell, right, destruction. There's another word that I'm looking for, starts with the letter P. Pride. Pride is what allows us to continue in sin. When you can't catch yourself, you don't repent, you want to continue doing the things that you were doing: pride. A lot of pride, to where you don't want to humble yourself down to the commandments of God, not the commandments of men. So when we don't humble ourselves to the word of the Lord, guess what, you're walking in pride, which leadeth to destruction.
+*[[31:46](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=1906s)]* Now we read these things, right, for the things written before time, Romans 15 verse 4. Now when we read these lists of different sins, why would we want to continue to partake in such things? Why do we relive and redo the things that our forefathers was doing, and we seen what they got out of it? Death, hell, right, destruction. There's another word that I'm looking for, starts with the letter P. Pride. Pride is what allows us to continue in sin. When you can't catch yourself, you don't repent, you want to continue doing the things that you were doing: pride. A lot of pride, to where you don't want to humble yourself down to the commandments of God, not the commandments of men. So when we don't humble ourselves to the word of the Lord, guess what, you're walking in pride, which leadeth to destruction.
 
-**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[33:42](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2022s)]*
+**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[34:04](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2044s)]*
 
 > <sup>[18](/bible/proverbs/16#v18)</sup> Pride goeth before destruction, and an haughty spirit before a fall.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "mental-health", "pride", "repentance", "sabbath
 
 <div class="reading">
 
-Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2073s)]*
+Reading from Definition of *haughty*  *[[34:58](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2098s)]*
 
 > Blatantly and disdainfully proud.
 
@@ -144,14 +144,14 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[36:16](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2176s)]*
+**[Proverbs 16:18](/bible/proverbs/16#v18)**  *[[36:58](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2218s)]*
 
 > <sup>[18](/bible/proverbs/16#v18)</sup> Pride goeth before destruction, and an haughty spirit before a fall.
 
 - and an haughty spirit before a fall: And a spirit that will not listen to counsel, a spirit that will despise government.
 
 
-**[Jeremiah 5:25](/bible/jeremiah/5#v25)**  *[[37:14](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2234s)]*
+**[Jeremiah 5:25](/bible/jeremiah/5#v25)**  *[[38:30](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2310s)]*
 
 > <sup>[25](/bible/jeremiah/5#v25)</sup> Your iniquities have turned away these things, and your sins have withholden good things from you.
 
@@ -160,7 +160,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - and your sins have withholden good things from you: So whether you want to prosper financially, spiritually or whatever endeavors that you put your hands to do to accomplish, the Most High is not going to bless you if you're full of iniquities and you don't want to repent, you want to continue in your sins. That's what the Bible's talking about.
 
 
-**[James 1:14](/bible/james/1#v14)**  *[[40:00](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2400s)]*
+**[James 1:14](/bible/james/1#v14)**  *[[40:36](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2436s)]*
 
 > <sup>[14](/bible/james/1#v14)</sup> But every man is tempted, when he is drawn away of his own lust, and enticed.
 
@@ -169,9 +169,9 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - when he is drawn away of his own lust: And that could be money. It don't always have to be sex. It doesn't always have to be pornography. It could be hatred, it could be preeminence, it could be pride. Your own lust could be anything.
 
 
-*[[42:33](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2553s)]* Normally how are we tempted? What organ on the body causes us to be tempted? What else besides the mind? Our eyes. Because what we look, we see, and then we want, we covet. The eyes bring forth lust, envy, covetousness.
+*[[42:47](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2567s)]* Normally how are we tempted? What organ on the body causes us to be tempted? What else besides the mind? Our eyes. Because what we look, we see, and then we want, we covet. The eyes bring forth lust, envy, covetousness.
 
-**[Sirach 31:13](/bible/sirach/31#v13)**  *[[42:33](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2553s)]*
+**[Sirach 31:13](/bible/sirach/31#v13)**  *[[43:46](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2626s)]*
 
 > <sup>[13](/bible/sirach/31#v13)</sup> Remember that a wicked eye is an evil thing: and what is created more wicked than an eye? therefore it weepeth upon every occasion.
 
@@ -191,7 +191,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - shall not inherit the kingdom of God: Those thoughts became actions, so you won't inherit the kingdom of God. We have to, I'm gonna include myself in that, we have to bring our body into full submission under Christ. Not half, not one-third, not two-third. Into full submission under Christ. We have to learn how to control our thoughts before they become actions.
 
 
-**[Job 31:1](/bible/job/31#v1)**  *[[47:23](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2843s)]*
+**[Job 31:1](/bible/job/31#v1)**  *[[48:38](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=2918s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 
@@ -212,7 +212,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - why then should I think upon a maid: That's why Christ says that whosoever looketh on a woman to lust after her. The think in Job is the lust after her right here in Matthew 5:28, because your thoughts is what transpires into lust.
 
 
-**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[54:44](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=3284s)]*
+**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[55:12](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=3312s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/9#v14)</sup> For the thoughts of mortal men are miserable, and our devices are but uncertain.
 
@@ -229,7 +229,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - For the corruptible body presseth down the soul: Because the soul wants to do right, right? That's what's a constant war, is a constant battle. because the soul wants to do right, but the flesh, the earthy tabernacle, he wants to do what he wants to do. He wants to fulfill the lust of the flesh.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[59:57](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=3597s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:00:07](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=3607s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -238,7 +238,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - which war against the soul: Peter saying to abstain from fleshly lust, which war, which fights. It's a battle, brothers. Now can you go into a battle without armory, without ammunition? What is the firearms that God has provided for us in these times? The Bible. The Bible is our weapon, right? Remember, it's a spiritual battle, brothers. It's not a fleshly battle. Although we are in the flesh, but it's the war in the mind. That's why Wisdom of Solomon 9:15, it says for the corruptible body presseth down the soul. The flesh pressed down the soul.
 
 
-**[James 1:14-16](/bible/james/1#v14)**  *[[1:01:43](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=3703s)]*
+**[James 1:14-16](/bible/james/1#v14)**  *[[1:01:38](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=3698s)]*
 
 > <sup>[14](/bible/james/1#v14)</sup> But every man is tempted, when he is drawn away of his own lust, and enticed.
 >
@@ -274,7 +274,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - but will with the temptation also make a way to escape: The Most High has made a way for us to escape every sin. You know how? Application of God's laws. Application of God's laws. Study, praying and applying daily, not once a week. Daily. Meditating, fasting, and what else did we read about earlier, starts with the letter C? Counsel. Righteous counsel.
 
 
-**[Ecclesiastes 1:16-17](/bible/ecclesiastes/1#v16)**  *[[1:09:31](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4171s)]*
+**[Ecclesiastes 1:16-17](/bible/ecclesiastes/1#v16)**  *[[1:10:20](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4220s)]*
 
 > <sup>[16](/bible/ecclesiastes/1#v16)</sup> I communed with mine own heart, saying, Lo, I am come to great estate, and have gotten more wisdom than all they that have been before me in Jerusalem: yea, my heart had great experience of wisdom and knowledge.
 
@@ -291,21 +291,21 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - I perceived that this also is vexation of spirit: That's why at the end of that book it says, here's the conclusion of the whole matter: fear God and keep his commandments. At the end everything else is vanity. It's a self-serving, selfish spirit. That's exactly what it is, which leadeth to destruction at the end of the day. And that's what King Solomon knew. That's what he grew to understand.
 
 
-**[Ecclesiastes 2:1](/bible/ecclesiastes/2#v1)**  *[[1:12:04](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4324s)]*
+**[Ecclesiastes 2:1](/bible/ecclesiastes/2#v1)**  *[[1:12:15](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4335s)]*
 
 > <sup>[1](/bible/ecclesiastes/2#v1)</sup> I said in mine heart, Go to now, I will prove thee with mirth, therefore enjoy pleasure: and, behold, this also is vanity.
 
 - and, behold, this also is vanity: Pleasure is what? This also is vanity.
 
 
-**[Wisdom of Solomon 7:17](/bible/wisdom-of-solomon/7#v17)**  *[[1:12:58](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4378s)]*
+**[Wisdom of Solomon 7:17](/bible/wisdom-of-solomon/7#v17)**  *[[1:13:09](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4389s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/7#v17)</sup> For he hath given me certain knowledge of the things that are, namely, to know how the world was made, and the operation of the elements:
 
 - For he hath given me certain knowledge of the things that are: He said he understood wisdom. He got in wisdom and knowledge, but he ended up forsaking that and still going into folly. Why? Because the mind museth upon many things. He wasn't keeping himself busy in the Lord like that. His mind started to ponder, his mind started to wander. He wanted to know folly. The he that gave Solomon a certain knowledge of the things that are is God, the Most High God.
 
 
-**[Wisdom of Solomon 7:20-21](/bible/wisdom-of-solomon/7#v20)**  *[[1:13:47](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4427s)]*
+**[Wisdom of Solomon 7:20-21](/bible/wisdom-of-solomon/7#v20)**  *[[1:14:14](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4454s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/7#v20)</sup> The natures of living creatures, and the furies of wild beasts: the violence of winds, and the reasonings of men: the diversities of plants, and the virtues of roots:
 
@@ -316,7 +316,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - And all such things as are either secret or manifest, them I know: Damn. He knows, and he still went off. He still went into sin.
 
 
-**[1 Kings 11:4-9](/bible/1-kings/11#v4)**  *[[1:14:34](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4474s)]*
+**[1 Kings 11:4-9](/bible/1-kings/11#v4)**  *[[1:15:21](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4521s)]*
 
 > <sup>[4](/bible/1-kings/11#v4)</sup> For it came to pass, when Solomon was old, that his wives turned away his heart after other gods: and his heart was not perfect with the Lord his God, as was the heart of David his father.
 
@@ -343,7 +343,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - which had appeared unto him twice: So the Most High appeared unto him twice, and he still went off in his old age. Why? Because those thoughts was made manifest. He gave in to the talk of his wife. He gave in to the lust of his wives.
 
 
-**[Sirach 33:27](/bible/sirach/33#v27)**  *[[1:17:11](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4631s)]*
+**[Sirach 33:27](/bible/sirach/33#v27)**  *[[1:17:46](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4666s)]*
 
 > <sup>[27](/bible/sirach/33#v27)</sup> Send him to labour, that he be not idle; for idleness teacheth much evil.
 
@@ -352,7 +352,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - for idleness teacheth much evil: Why? Because when you're idle, what does the mind do, brothers? The mind starts to museth upon many things. It starts to ponder upon things, and you start to entertain evil thoughts. Y'all understand that?
 
 
-**[1 Kings 1:50-53](/bible/1-kings/1#v50)**  *[[1:18:15](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4695s)]*
+**[1 Kings 1:50-53](/bible/1-kings/1#v50)**  *[[1:19:05](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4745s)]*
 
 > <sup>[50](/bible/1-kings/1#v50)</sup> And Adonijah feared because of Solomon, and arose, and went, and caught hold on the horns of the altar.
 
@@ -369,7 +369,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - and Solomon said unto him, Go to thine house: So Solomon forgave his brother. He said, look, you do this, you're gonna be all right. You do that, you're gonna get put to death. So time elapsed, time went on. What do you think was going through Adonijah's mind as time went on? There's only two options. You take heed to what King Solomon told you, right? You chastise your mind. You hold the lust and the envy that you had for the throne, you hold that inside of you. Or you act out on it, and then eventually you die. So let's see what Adonijah chose.
 
 
-**[1 Kings 2:13-17](/bible/1-kings/2#v13)**  *[[1:21:52](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4912s)]*
+**[1 Kings 2:13-17](/bible/1-kings/2#v13)**  *[[1:23:05](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=4985s)]*
 
 > <sup>[13](/bible/1-kings/2#v13)</sup> And Adonijah the son of Haggith came to Bath–sheba the mother of Solomon. And she said, Comest thou peaceably? And he said, Peaceably.
 
@@ -390,7 +390,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - that he give me Abishag the Shunammite to wife: Remember how he started off. He started off with, well, you know, I was supposed to be king.
 
 
-**[1 Kings 2:22-24](/bible/1-kings/2#v22)**  *[[1:25:04](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5104s)]*
+**[1 Kings 2:22-24](/bible/1-kings/2#v22)**  *[[1:25:44](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5144s)]*
 
 > <sup>[22](/bible/1-kings/2#v22)</sup> And king Solomon answered and said unto his mother, And why dost thou ask Abishag the Shunammite for Adonijah? ask for him the kingdom also; for he is mine elder brother; even for him, and for Abiathar the priest, and for Joab the son of Zeruiah.
 >
@@ -401,14 +401,14 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - Adonijah shall be put to death this day: So what did Solomon understand? This is when he was in his younger days. It wasn't just about Abishag the Shunammite. He wanted the kingdom. Remember, he was the eldest brother, but he was the eldest half-brother.
 
 
-**[Wisdom of Solomon 7:20](/bible/wisdom-of-solomon/7#v20)**  *[[1:26:59](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5219s)]*
+**[Wisdom of Solomon 7:20](/bible/wisdom-of-solomon/7#v20)**  *[[1:27:47](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5267s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/7#v20)</sup> The natures of living creatures, and the furies of wild beasts: the violence of winds, and the reasonings of men: the diversities of plants, and the virtues of roots:
 
 - and the reasonings of men: He understood the reasonings of men. He understood the reason why Adonijah went to Bathsheba and asked her to do what she did. He understood there was envy and there was guile behind that whole thing. Y'all understand that? So look at the mistakes that Adonijah caused himself. He caused his own self to be put to death. Why? Because he could not control his thoughts.
 
 
-**[2 Samuel 13:1-5](/bible/2-samuel/13#v1)**  *[[1:27:44](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5264s)]*
+**[2 Samuel 13:1-5](/bible/2-samuel/13#v1)**  *[[1:28:36](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5316s)]*
 
 > <sup>[1](/bible/2-samuel/13#v1)</sup> And it came to pass after this, that Absalom the son of David had a fair sister, whose name was Tamar; and Amnon the son of David loved her.
 >
@@ -425,7 +425,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - Lay thee down on thy bed, and make thyself sick: So now Jonadab is concocting a plot for Amnon to carry forth.
 
 
-**[2 Samuel 13:11-12](/bible/2-samuel/13#v11)**  *[[1:30:34](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5434s)]*
+**[2 Samuel 13:11-12](/bible/2-samuel/13#v11)**  *[[1:31:07](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5467s)]*
 
 > <sup>[11](/bible/2-samuel/13#v11)</sup> And when she had brought them unto him to eat, he took hold of her, and said unto her, Come lie with me, my sister.
 >
@@ -434,14 +434,14 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - do not thou this folly: You can stop right there. Y'all can read about it later on, on your own time, but Amnon was put to death. Why? Because he allowed his own lust to be made manifest, to where he slept with his own sister. Absalom killed him later on. He could not put scourges on his mind. And he took the counsel of the wicked. That's why we always tell you, brothers and sisters, be careful who you counsel with. Some of you already have your mind made up. That's why you choose counselors the way you choose counselors. You get the options to choose a counselor, you get somebody that's not going to correct you. You get somebody that's gonna put that little feather in your ear and tickle it. That's what you look for. So Amnon let his mind get the better of him, the same way Adonijah let his mind get the better of him.
 
 
-**[2 Timothy 4:3](/bible/2-timothy/4#v3)**  *[[1:32:14](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5534s)]*
+**[2 Timothy 4:3](/bible/2-timothy/4#v3)**  *[[1:32:44](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5564s)]*
 
 > <sup>[3](/bible/2-timothy/4#v3)</sup> For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;
 
 - but after their own lusts shall they heap to themselves teachers, having itching ears: And you see that going on now in Israel, with these many different doctrines out there.
 
 
-**[1 Kings 12:6-11](/bible/1-kings/12#v6)**  *[[1:33:00](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5580s)]*
+**[1 Kings 12:6-11](/bible/1-kings/12#v6)**  *[[1:33:22](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5602s)]*
 
 > <sup>[6](/bible/1-kings/12#v6)</sup> And king Rehoboam consulted with the old men, that stood before Solomon his father while he yet lived, and said, How do ye advise that I may answer this people?
 
@@ -464,14 +464,14 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - but I will chastise you with scorpions: And then later we read what happens. What was the end result of him listening to his own mind? He did counsel with them, but he already knew that they were going to tell him what he wanted to hear, what he wanted to do. The same way Amnon. Was Amnon really deceived by Jonadab? Amnon already had it in his heart that he wanted to bang his sister, and Jonadab knew that. So these are the things that was within in the mind that they didn't set scourges to, and it was made manifest. Now what was the result of that with Rehoboam? The kingdom was torn and split.
 
 
-**[Sirach 6:2](/bible/sirach/6#v2)**  *[[1:36:33](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5793s)]*
+**[Sirach 6:2](/bible/sirach/6#v2)**  *[[1:37:42](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5862s)]*
 
 > <sup>[2](/bible/sirach/6#v2)</sup> Extol not thyself in the counsel of thine own heart; that thy soul be not torn in pieces as a bull straying alone.
 
 - Extol not thyself in the counsel of thine own heart: Don't make yourself great in the counsel of your own heart. Notice it's always going back to that. Brothers, stop letting your thoughts, your own thoughts, move you. Counsel, counsel, counsel.
 
 
-**[Sirach 21:13](/bible/sirach/21#v13)**  *[[1:37:35](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5855s)]*
+**[Sirach 21:13](/bible/sirach/21#v13)**  *[[1:38:08](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5888s)]*
 
 > <sup>[13](/bible/sirach/21#v13)</sup> The knowledge of a wise man shall abound like a flood: and his counsel is like a pure fountain of life.
 
@@ -480,7 +480,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - and his counsel is like a pure fountain of life: Why? Because this counsel is going to lead you into righteousness.
 
 
-**[Sirach 25:5-6](/bible/sirach/25#v5)**  *[[1:38:31](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5911s)]*
+**[Sirach 25:5-6](/bible/sirach/25#v5)**  *[[1:38:42](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5922s)]*
 
 > <sup>[5](/bible/sirach/25#v5)</sup> O how comely is the wisdom of old men, and understanding and counsel to men of honour!
 >
@@ -489,14 +489,14 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - Much experience is the crown of old men: Notice how it compares the wisdom of old men with experience, because you do have some people who are older with no experience at all. But here is saying much experience is the crown of old men, because they done seen it all. They're going to be able to guide you in the right direction. Why? Because they have experience. And experience gives us what? Hope.
 
 
-**[Sirach 47:23](/bible/sirach/47#v23)**  *[[1:39:24](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5964s)]*
+**[Sirach 47:23](/bible/sirach/47#v23)**  *[[1:39:49](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=5989s)]*
 
 > <sup>[23](/bible/sirach/47#v23)</sup> Thus rested Solomon with his fathers, and of his seed he left behind him Roboam, even the foolishness of the people, and one that had no understanding, who turned away the people through his counsel. There was also Jeroboam the son of Nebat, who caused Israel to sin, and shewed Ephraim the way of sin:
 
 - even the foolishness of the people: Who was this? The foolishness of those same young men that gave him bad counsel, including Rehoboam, because he followed the bad counsel.
 
 
-**[2 Samuel 15:1-7](/bible/2-samuel/15#v1)**  *[[1:40:25](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6025s)]*
+**[2 Samuel 15:1-7](/bible/2-samuel/15#v1)**  *[[1:40:48](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6048s)]*
 
 > <sup>[1](/bible/2-samuel/15#v1)</sup> And it came to pass after this, that Absalom prepared him chariots and horses, and fifty men to run before him.
 >
@@ -521,7 +521,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - And it came to pass after forty years: So how long did he do this for? 40 years. And nothing within those 40 years told him, look, what you're doing is wrong, get right, repent of this. Why? He let the thoughts of his mind take control of his body. Y'all understand?
 
 
-**[Proverbs 4:20-24](/bible/proverbs/4#v20)**  *[[1:42:59](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6179s)]*
+**[Proverbs 4:20-24](/bible/proverbs/4#v20)**  *[[1:44:11](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6251s)]*
 
 > <sup>[20](/bible/proverbs/4#v20)</sup> My son, attend to my words; incline thine ear unto my sayings.
 
@@ -542,7 +542,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - and perverse lips put far from thee: Because out of the abundance of the heart the mouth speaketh.
 
 
-**[2 Corinthians 10:3-6](/bible/2-corinthians/10#v3)**  *[[1:45:36](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6336s)]*
+**[2 Corinthians 10:3-6](/bible/2-corinthians/10#v3)**  *[[1:46:13](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6373s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -563,7 +563,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 - when your obedience is fulfilled: So you don't walk in what? Starts with the letter H again. Hypocrisy. Absolutely.
 
 
-**[Sirach 23:1-6](/bible/sirach/23#v1)**  *[[1:48:52](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6532s)]*
+**[Sirach 23:1-6](/bible/sirach/23#v1)**  *[[1:49:40](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6580s)]*
 
 > <sup>[1](/bible/sirach/23#v1)</sup> O Lord, Father and Governor of all my whole life, leave me not to their counsels, and let me not fall by them.
 >
@@ -597,7 +597,7 @@ Reading from Definition of *haughty*  *[[34:33](https://www.youtube.com/watch?v=
 
 ## In Closing
 
-*[[1:52:20](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6740s)]* So we have to set scourges over our minds. Control your thoughts. Control your thoughts, so your thoughts are not made manifest into actions. We must repent and keep the commandments of God. All right, we're going to close it out on that.
+*[[1:52:22](https://www.youtube.com/watch?v=GgDbNW1ghaw&t=6742s)]* So we have to set scourges over our minds. Control your thoughts. Control your thoughts, so your thoughts are not made manifest into actions. We must repent and keep the commandments of God. All right, we're going to close it out on that.
 
 ---
 

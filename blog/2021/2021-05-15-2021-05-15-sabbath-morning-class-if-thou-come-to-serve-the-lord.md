@@ -27,7 +27,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[16:06](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=966s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[16:23](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=983s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -49,7 +49,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - And we see that a lot. Brothers can know a million precepts, and guess what — them the first ones to bug out. He is a precept-a-con, you ask him anything and he knows exactly where it is, and then brothers be bugged out in their mind. Why? Because they do not apply it. They do not use the information that they know, so it is unprofitable to them. When we come in this truth we have got to make sure that we are not only reading the scriptures but applying them, using them.
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[21:40](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=1300s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[22:29](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=1349s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -65,7 +65,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - But such as leave it shall die. So when you leave this Bible, when you think that you know more than this Bible, or you just do not want to hear it — you are going to die. You are going to die a long, painful death.
 
-**[2 Esdras 9:7-12](/bible/2-esdras/9#v7)**  *[[28:14](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=1694s)]*
+**[2 Esdras 9:7-12](/bible/2-esdras/9#v7)**  *[[29:17](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=1757s)]*
 
 > <sup>[7](/bible/2-esdras/9#v7)</sup> And every one that shall be saved, and shall be able to escape by his works, and by faith, whereby ye have believed,
 >
@@ -107,7 +107,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - And it is going to be some of our family members. A lot of times we get emotional, we get depressed, because my mother does not listen, I want her to be in the truth, I love my mother, why is she not getting it. You get stressed out, you start drinking, you start doing drugs, because you do not understand why your family is not coming into the truth. But you should be happy that you are. You should be happy that you are the one that God chose to come in. Everybody has their own time period, but you cannot stress out. And this is real: some of our parents are going to die in their sin. They are not going to wake up. But you were the one that did. You were the one chosen to wake up and say, all right, I am going to keep this, I am going to make my election sure, I am going to make sure my name is written in the book. That is where I want to be at. I want to secure my spot in the kingdom. I want to walk up and see the twelve gates. I want to see it and take full advantage of it — I do not want to see death by pain.
 
-**[2 Esdras 9:15](/bible/2-esdras/9#v15)**  *[[42:57](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=2577s)]*
+**[2 Esdras 9:15](/bible/2-esdras/9#v15)**  *[[43:04](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=2584s)]*
 
 > <sup>[15](/bible/2-esdras/9#v15)</sup> I have said before, and now do speak, and will speak it also hereafter, that there be many more of them which perish, than of them which shall be saved:
 
@@ -119,7 +119,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - So you have got to be an example. It is not about how many scriptures you know, it is about how many scriptures you apply to your life. That is what is going to change you, that is what is going to keep you converted, that is what is going to change the soul: keeping the commandments and faith in Christ. Period.
 
-**[2 Esdras 14:13-14](/bible/2-esdras/14#v13)**  *[[47:07](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=2827s)]*
+**[2 Esdras 14:13-14](/bible/2-esdras/14#v13)**  *[[47:56](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=2876s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 >
@@ -141,7 +141,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - All of us have been out of order, all of us have done wickedness, all of us have done something that is worthy of death. People have been dead for it. But Christ died for us so we can get it right. And guess what — it is that much harder now, because by Christ dying for you, you have got grace and mercy. There is no excuse. It is harder now. He said death by pain, because he gave you time to repent, he gave you time to get it right over and over and over again. When Christ comes back and you try to pray then, it is too late.
 
-**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[59:36](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=3576s)]*
+**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[1:00:21](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=3621s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -157,7 +157,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 >
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
-**[Tobit 10:12](/bible/tobit/10#v12)**  *[[1:06:20](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=3980s)]*
+**[Tobit 10:12](/bible/tobit/10#v12)**  *[[1:06:52](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=4012s)]*
 
 > <sup>[12](/bible/tobit/10#v12)</sup> And he said to his daughter, Honour thy father and thy mother in law, which are now thy parents, that I may hear good report of thee. And he kissed her. Edna also said to Tobias, The Lord of heaven restore thee, my dear brother, and grant that I may see thy children of my daughter Sara before I die, that I may rejoice before the Lord: behold, I commit my daughter unto thee of special trust; where are do not entreat her evil.
 
@@ -173,7 +173,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - And a man's foes shall be they of his own household. Your own enemies are going to be your own household. Those are the people you are going to be going back and forth with. You thought things were going to be smooth, and now you hate each other because you want to keep the commandments, you want change, you are telling them about themselves. Daddy, stop eating the pork, there are beef ribs out here now. No, I want that pork, I want that bacon, I want the shrimp. I want all of the unhealthy stuff that is killing us, I want it all.
 
-**[Matthew 10:37](/bible/matthew/10#v37)**  *[[1:11:59](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=4319s)]*
+**[Matthew 10:37](/bible/matthew/10#v37)**  *[[1:12:06](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=4326s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -181,7 +181,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - Is not worthy of me. You are not worthy to get into the kingdom of heaven. You are not worthy of repentance right now, you are not worthy of Christ. That is what he said — you are not worthy of me if you cannot get through this. A lot of people have got to understand that. We have really got to get our mind in order.
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:14:28](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=4468s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:13:42](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=4422s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -207,7 +207,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - That is why I tell people all the time, and I say it on Facebook: I am really passionate about self-development, building yourself up, examining yourself every day. You should take at least two, three, four, five minutes — I do not care how long — to sit back and say, I did this wrong, I need to fix this, I need to get this together. And also reward yourself for what you fixed. Because if you do not see what you are doing wrong, how can you fix it, and how can somebody else help you fix it? Anybody that thinks they are perfect and they do not have a problem — you crazy, something is wrong with you, straight up. Your wife is telling you, listen man, you are doing this and that, and you really think you do not have a problem? You bugging. And vice versa: you tell your wife, listen, you have got to stop doing this, and she has got to sit back and say, you know what, I am like this, let me examine myself, because this is not the first time I have heard this. In the mouth of two or three witnesses. If more than one person is telling you that you are this way, nine times out of ten it is true. Fix yourself.
 
-**[Matthew 5:14-15](/bible/matthew/5#v14)**  *[[1:29:22](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=5362s)]*
+**[Matthew 5:14-15](/bible/matthew/5#v14)**  *[[1:29:44](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=5384s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 >
@@ -223,7 +223,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - Neither do men light a candle, and put it under a bushel, but on a candlestick. We do not light a candle and then hide the light. We put it on a candlestick and make sure that you see it, that it brightens up the room. That is us. We have got to be that light. He is not playing any games at work; she brightens up everything. That is why I said, they will come at you with, you Muslim now? And you say, no, I just want to dress more modest. And they respect that you care about yourself. Then you have got Esau telling you, oh my gosh, I love your hair, I love your head wrap, I love your dress. They love that stuff.
 
-**[Sirach 2:3](/bible/sirach/2#v3)**  *[[1:33:09](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=5589s)]*
+**[Sirach 2:3](/bible/sirach/2#v3)**  *[[1:33:23](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=5603s)]*
 
 > <sup>[3](/bible/sirach/2#v3)</sup> Cleave unto him, and depart not away, that thou mayest be increased at thy last end.
 
@@ -235,7 +235,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - We all are being purified. We go through things to purify us. We are changing for the better, we are trying to be a more and more righteous example. Because what? The kingdom is at the end of the tunnel. We are the light of the world, we have got to show it.
 
-**[Sirach 2:4](/bible/sirach/2#v4)**  *[[1:33:56](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=5636s)]*
+**[Sirach 2:4](/bible/sirach/2#v4)**  *[[1:33:33](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=5613s)]*
 
 > <sup>[4](/bible/sirach/2#v4)</sup> Whatsoever is brought upon thee take cheerfully, and be patient when thou art changed to a low estate.
 
@@ -267,7 +267,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - But gold has got to go through something to be that pure. Gold has got to go through something to get there. It is not like you just knock some gold off and now it is at its purest form. No. You have got to go through some things.
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:41:56](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=6116s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:42:08](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=6128s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -279,7 +279,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - You have got the bishops and the deacons, twenty-plus years, grown men in the truth, and you are not going to listen to what they are telling you? Every Sabbath, sometimes we go over deep stuff, but the bishops and the deacons are always trying to fix us. That is why I made the video yesterday: how dare somebody come in and dog men or women that are trying to get the man and woman in order. When you come against that, you are coming against God, you are coming against the Israelites, against IUIC, because we are trying to change all of that. We are trying to get the black man and black woman, the Hispanic man and woman, the Native American man and woman back in order, in their rightful place. We are holding up time right now. You always say, oh listen, I wish Christ would come — well, put in the work. We have got work to do. We have got to go get our people back, people have got to repent, and you have got to be that example.
 
-**[Romans 5:1-2](/bible/romans/5#v1)**  *[[1:45:13](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=6313s)]*
+**[Romans 5:1-2](/bible/romans/5#v1)**  *[[1:46:06](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=6366s)]*
 
 > <sup>[1](/bible/romans/5#v1)</sup> Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:
 >
@@ -291,7 +291,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - And rejoice in hope of the glory of God.
 
-**[2 Esdras 1:34-37](/bible/2-esdras/1#v34)**  *[[1:48:00](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=6480s)]*
+**[2 Esdras 1:34-37](/bible/2-esdras/1#v34)**  *[[1:48:51](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=6531s)]*
 
 > <sup>[34](/bible/2-esdras/1#v34)</sup> And your children shall not be fruitful; for they have despised my commandment, and done the thing that is an evil before me.
 >
@@ -319,7 +319,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - I take to witness the grace of the people to come, whose little ones rejoice in gladness: and though they have not seen me with bodily eyes, yet in spirit they believe the thing that I say. We have not seen him with bodily eyes, but in spirit we believe. We believe it.
 
-**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:57:37](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=7057s)]*
+**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:58:20](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=7100s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 >
@@ -337,7 +337,7 @@ So everybody comes in at their own time, but when we come in we have got to make
 
 - And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.
 
-**[2 Peter 1:5-6](/bible/2-peter/1#v5)**  *[[2:00:25](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=7225s)]*
+**[2 Peter 1:5-6](/bible/2-peter/1#v5)**  *[[2:01:04](https://www.youtube.com/watch?v=mbqEWnbrQMs&t=7264s)]*
 
 > <sup>[5](/bible/2-peter/1#v5)</sup> And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge;
 >

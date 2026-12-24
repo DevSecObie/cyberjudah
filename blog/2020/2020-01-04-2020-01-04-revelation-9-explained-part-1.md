@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
 
 ## Scriptures Opened
 
-**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[27:36](https://www.youtube.com/watch?v=P564efwlyL8&t=1656s)]*
+**[Matthew 24:6-7](/bible/matthew/24#v6)**  *[[28:06](https://www.youtube.com/watch?v=P564efwlyL8&t=1686s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
 - and pestilences: Which are diseases.
 
 
-**[Revelation 8:1-2](/bible/revelation/8#v1)**  *[[29:22](https://www.youtube.com/watch?v=P564efwlyL8&t=1762s)]*
+**[Revelation 8:1-2](/bible/revelation/8#v1)**  *[[29:36](https://www.youtube.com/watch?v=P564efwlyL8&t=1776s)]*
 
 > <sup>[1](/bible/revelation/8#v1)</sup> And when he had opened the seventh seal, there was silence in heaven about the space of half an hour.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
 - and to him was given the key of the bottomless pit: You see where it says, and I saw a star fall from heaven, and to him. So that him was the star. And to him was given the key of the bottomless pit. The bottomless pit is Europe. The bottomless pit is Europe.
 
 
-**[Job 30:1-8](/bible/job/30#v1)**  *[[30:57](https://www.youtube.com/watch?v=P564efwlyL8&t=1857s)]*
+**[Job 30:1-8](/bible/job/30#v1)**  *[[31:19](https://www.youtube.com/watch?v=P564efwlyL8&t=1879s)]*
 
 > <sup>[1](/bible/job/30#v1)</sup> But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
 - They were children of fools, yea, children of base men: You see that, they were children of base men, meaning the lowest men on earth. That's what it's talking about.
 
 
-**[Revelation 9:1-2](/bible/revelation/9#v1)**  *[[35:15](https://www.youtube.com/watch?v=P564efwlyL8&t=2115s)]*
+**[Revelation 9:1-2](/bible/revelation/9#v1)**  *[[35:12](https://www.youtube.com/watch?v=P564efwlyL8&t=2112s)]*
 
 > <sup>[1](/bible/revelation/9#v1)</sup> And the fifth angel sounded, and I saw a star fall from heaven unto the earth: and to him was given the key of the bottomless pit.
 >
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
     He uses the same wording in Genesis 19:28. So it says, and beheld, and lo, the smoke of the country went up as the smoke of a furnace.
 
 
-**[Revelation 9:3](/bible/revelation/9#v3)**  *[[37:18](https://www.youtube.com/watch?v=P564efwlyL8&t=2238s)]*
+**[Revelation 9:3](/bible/revelation/9#v3)**  *[[37:20](https://www.youtube.com/watch?v=P564efwlyL8&t=2240s)]*
 
 > <sup>[3](/bible/revelation/9#v3)</sup> And there came out of the smoke locusts upon the earth: and unto them was given power, as the scorpions of the earth have power.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
     Now right there, remember, Esdras was during the Persian captivity. Okay, so Esdras ain't talking about ancient Egypt.
 
 
-**[Revelation 9:3-4](/bible/revelation/9#v3)**  *[[40:23](https://www.youtube.com/watch?v=P564efwlyL8&t=2423s)]*
+**[Revelation 9:3-4](/bible/revelation/9#v3)**  *[[40:43](https://www.youtube.com/watch?v=P564efwlyL8&t=2443s)]*
 
 > <sup>[3](/bible/revelation/9#v3)</sup> And there came out of the smoke locusts upon the earth: and unto them was given power, as the scorpions of the earth have power.
 >
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "angels", "europe-dark-ages", "war"]
 
 <div class="reading">
 
-Reading from The Balfour Declaration  *[[46:29](https://www.youtube.com/watch?v=P564efwlyL8&t=2789s)]*
+Reading from The Balfour Declaration  *[[46:40](https://www.youtube.com/watch?v=P564efwlyL8&t=2800s)]*
 
 > The Balfour Declaration was a public statement issued by the British government in 1917 during the first world war
 
@@ -191,7 +191,7 @@ Reading from The Balfour Declaration  *[[46:29](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Revelation 9:4-6](/bible/revelation/9#v4)**  *[[49:39](https://www.youtube.com/watch?v=P564efwlyL8&t=2979s)]*
+**[Revelation 9:4-6](/bible/revelation/9#v4)**  *[[50:05](https://www.youtube.com/watch?v=P564efwlyL8&t=3005s)]*
 
 > <sup>[4](/bible/revelation/9#v4)</sup> And it was commanded them that they should not hurt the grass of the earth, neither any green thing, neither any tree; but only those men which have not the seal of God in their foreheads.
 
@@ -253,14 +253,14 @@ Reading from Israeli Declaration of Independence  *[[55:53](https://www.youtube.
 </div>
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[57:53](https://www.youtube.com/watch?v=P564efwlyL8&t=3473s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[58:07](https://www.youtube.com/watch?v=P564efwlyL8&t=3487s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
 - also the robbers of thy people: Let me show you what Daniel said about this thing. You had during the time of Christ, you had the Herodians, you had Agrippa. You had Antipater. You had certain families who had converted.
 
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[58:45](https://www.youtube.com/watch?v=P564efwlyL8&t=3525s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[58:58](https://www.youtube.com/watch?v=P564efwlyL8&t=3538s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
@@ -298,7 +298,7 @@ Reading from *Zondervan Bible Dictionary*, p. 224  *[[59:57](https://www.youtube
 </div>
 
 
-**[Acts 26:1-3](/bible/acts/26#v1)**  *[[1:03:04](https://www.youtube.com/watch?v=P564efwlyL8&t=3784s)]*
+**[Acts 26:1-3](/bible/acts/26#v1)**  *[[1:03:23](https://www.youtube.com/watch?v=P564efwlyL8&t=3803s)]*
 
 > <sup>[1](/bible/acts/26#v1)</sup> Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself:
 
@@ -311,21 +311,21 @@ Reading from *Zondervan Bible Dictionary*, p. 224  *[[59:57](https://www.youtube
 - Especially because I know thee to be expert in all customs and questions which are among the Jews: Now how was Herod an expert in all customs and questions which are among the Jews? Because he study. He went to the schools that we had set up.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:04:05](https://www.youtube.com/watch?v=P564efwlyL8&t=3845s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:04:18](https://www.youtube.com/watch?v=P564efwlyL8&t=3858s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
 - and Manaen, which had been brought up with Herod the tetrarch, and Saul: Now listen, this is the point we want. So these two Israelites were brought up with Herod the Tetrarch and Saul. Saul is who we call Paul today. They all went to the same school. They all went to the same school. Why was Herod in our school? So that he can learn our customs, our language, and so the questions that amongst a Jew.
 
 
-**[Acts 26:3](/bible/acts/26#v3)**  *[[1:04:59](https://www.youtube.com/watch?v=P564efwlyL8&t=3899s)]*
+**[Acts 26:3](/bible/acts/26#v3)**  *[[1:05:09](https://www.youtube.com/watch?v=P564efwlyL8&t=3909s)]*
 
 > <sup>[3](/bible/acts/26#v3)</sup> Especially because I know thee to be expert in all customs and questions which are among the Jews: wherefore I beseech thee to hear me patiently.
 
 - Especially because I know thee to be expert in all customs and questions which are among the Jews: How was he expert regarding our customs and questions? Because he went to the schools of learning that Israel had set up, along with some other Herodians, those other. That's how that made them better vassals of Rome to sit on the throne to govern us.
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:05:46](https://www.youtube.com/watch?v=P564efwlyL8&t=3946s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:05:54](https://www.youtube.com/watch?v=P564efwlyL8&t=3954s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -336,7 +336,7 @@ Reading from *Zondervan Bible Dictionary*, p. 224  *[[59:57](https://www.youtube
 - but they shall fall: That's the prophecy. That's why I'm not stressed what they try to do to us today.
 
 
-**[Revelation 9:8-9](/bible/revelation/9#v8)**  *[[1:06:50](https://www.youtube.com/watch?v=P564efwlyL8&t=4010s)]*
+**[Revelation 9:8-9](/bible/revelation/9#v8)**  *[[1:06:58](https://www.youtube.com/watch?v=P564efwlyL8&t=4018s)]*
 
 > <sup>[8](/bible/revelation/9#v8)</sup> And they had hair as the hair of women, and their teeth were as the teeth of lions.
 
@@ -349,7 +349,7 @@ Reading from *Zondervan Bible Dictionary*, p. 224  *[[59:57](https://www.youtube
 
 *[[1:07:32](https://www.youtube.com/watch?v=P564efwlyL8&t=4052s)]* **In The News: The Red Baron (first two minutes)** — Imagine John is looking at stuff like this and trying his best to write it: I don't know what the hell I'm looking at. When I was reading up on it, they said during World War one they didn't have the guns in the front, because when they shot from the front it was jacking up the propellers and the planes were crashing, so they had to put it in the back. But this is Hollywood: they got him in the front shooting right through the propeller.
 
-**[Revelation 9:9-11](/bible/revelation/9#v9)**  *[[1:10:07](https://www.youtube.com/watch?v=P564efwlyL8&t=4207s)]*
+**[Revelation 9:9-11](/bible/revelation/9#v9)**  *[[1:10:11](https://www.youtube.com/watch?v=P564efwlyL8&t=4211s)]*
 
 > <sup>[9](/bible/revelation/9#v9)</sup> And they had breastplates, as it were breastplates of iron; and the sound of their wings was as the sound of chariots of many horses running to battle.
 >
@@ -368,7 +368,7 @@ Reading from *Zondervan Bible Dictionary*, p. 224  *[[59:57](https://www.youtube
 
 <div class="reading">
 
-Reading from Wilhelm II (Wikipedia)  *[[1:13:09](https://www.youtube.com/watch?v=P564efwlyL8&t=4389s)]*
+Reading from Wilhelm II (Wikipedia)  *[[1:10:32](https://www.youtube.com/watch?v=P564efwlyL8&t=4232s)]*
 
 > Wilhelm II or William II was the last German Emperor and King of Prussia
 
@@ -381,7 +381,7 @@ Reading from Wilhelm II (Wikipedia)  *[[1:13:09](https://www.youtube.com/watch?v
 </div>
 
 
-**[Revelation 9:11](/bible/revelation/9#v11)**  *[[1:13:52](https://www.youtube.com/watch?v=P564efwlyL8&t=4432s)]*
+**[Revelation 9:11](/bible/revelation/9#v11)**  *[[1:12:16](https://www.youtube.com/watch?v=P564efwlyL8&t=4336s)]*
 
 > <sup>[11](/bible/revelation/9#v11)</sup> And they had a king over them, which is the angel of the bottomless pit, whose name in the Hebrew tongue is Abaddon, but in the Greek tongue hath his name Apollyon.
 
@@ -407,11 +407,11 @@ Reading from Wilhelm II (Wikipedia)  *[[1:13:09](https://www.youtube.com/watch?v
     See that? Woe to the inhabiters of the earth. Why? Because the devil has come down.
 
 
-*[[1:16:12](https://www.youtube.com/watch?v=P564efwlyL8&t=4572s)]* Now let me tell you about Arthur Koestler. Around 1976 he started to do research about his lineage of being Jewish. So he wrote this book called The Thirteenth Tribe. Now I'm referencing it because he is of that people that's called themselves Jewish. He is so-called Jew. Amalek was mad as hell, and he murdered this guy. It murdered him and his wife and try and made it look like a suicide. I think it's Mossad, if I'm not mistaken. It's like America's CIA.
+*[[1:16:23](https://www.youtube.com/watch?v=P564efwlyL8&t=4583s)]* Now let me tell you about Arthur Koestler. Around 1976 he started to do research about his lineage of being Jewish. So he wrote this book called The Thirteenth Tribe. Now I'm referencing it because he is of that people that's called themselves Jewish. He is so-called Jew. Amalek was mad as hell, and he murdered this guy. It murdered him and his wife and try and made it look like a suicide. I think it's Mossad, if I'm not mistaken. It's like America's CIA.
 
 <div class="reading">
 
-Reading from *The Thirteenth Tribe* by Arthur Koestler (1976)  *[[1:17:40](https://www.youtube.com/watch?v=P564efwlyL8&t=4660s)]*
+Reading from *The Thirteenth Tribe* by Arthur Koestler (1976)  *[[1:17:38](https://www.youtube.com/watch?v=P564efwlyL8&t=4658s)]*
 
 > The Thirteenth Tribe is a 1976 book by Arthur Koestler in which the author advances the thesis that Ashkenazi Jews were not descended from the historical Israelites of antiquity
 
@@ -434,7 +434,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler (1976)  *[[1:17:40](https
 
 *[[1:31:05](https://www.youtube.com/watch?v=P564efwlyL8&t=5465s)]* **In The News: An interview on the film The Day Shall Come** — All for the purpose of keeping his truth to come out. The objective not only was to lock him up, because he's just one person. Once they lock him up, they want to be able to use that to paint the narrative and the imagery that the Israelites are terrorists, to break the people's spirit in repenting. That's what they really want to do. They want the people to believe that we are as what they want to say about us, but in reality they know we're not. There's no history of Israelites doing any of this kind of stuff at all, especially IUIC.
 
-**[Revelation 9:12-14](/bible/revelation/9#v12)**  *[[1:40:16](https://www.youtube.com/watch?v=P564efwlyL8&t=6016s)]*
+**[Revelation 9:12-14](/bible/revelation/9#v12)**  *[[1:40:48](https://www.youtube.com/watch?v=P564efwlyL8&t=6048s)]*
 
 > <sup>[12](/bible/revelation/9#v12)</sup> One woe is past; and, behold, there come two woes more hereafter.
 >
@@ -445,7 +445,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler (1976)  *[[1:17:40](https
 - Loose the four angels which are bound in the great river Euphrates: So now when the sixth angel sounds, he says loose the four angels which are bound in the great river Euphrates.
 
 
-**[Revelation 16:12-14](/bible/revelation/16#v12)**  *[[1:41:24](https://www.youtube.com/watch?v=P564efwlyL8&t=6084s)]*
+**[Revelation 16:12-14](/bible/revelation/16#v12)**  *[[1:41:36](https://www.youtube.com/watch?v=P564efwlyL8&t=6096s)]*
 
 > <sup>[12](/bible/revelation/16#v12)</sup> And the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.
 >
@@ -479,7 +479,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler (1976)  *[[1:17:40](https
 - For they are the spirits of devils: What's the spirits of devils? Politics, economics and Christianity. I always give examples about economics. We go to Sierra Leone: you have diamonds, diamond mines everywhere, but their money is garbage. Who dictates that? The IMF and the World Bank. All the wealth, the gold, everything they want is there, but they take it and bring it to Europe and America. That's what they do. So those are the three things that caused the nations to go to war. Because devils set all them three systems up.
 
 
-**[Revelation 9:14-16](/bible/revelation/9#v14)**  *[[1:47:32](https://www.youtube.com/watch?v=P564efwlyL8&t=6452s)]*
+**[Revelation 9:14-16](/bible/revelation/9#v14)**  *[[1:47:25](https://www.youtube.com/watch?v=P564efwlyL8&t=6445s)]*
 
 > <sup>[14](/bible/revelation/9#v14)</sup> Saying to the sixth angel which had the trumpet, Loose the four angels which are bound in the great river Euphrates.
 
@@ -498,7 +498,7 @@ Reading from *The Thirteenth Tribe* by Arthur Koestler (1976)  *[[1:17:40](https
 
 <div class="reading">
 
-Reading from World's biggest armies revealed (article)  *[[1:51:48](https://www.youtube.com/watch?v=P564efwlyL8&t=6708s)]*
+Reading from World's biggest armies revealed (article)  *[[1:51:59](https://www.youtube.com/watch?v=P564efwlyL8&t=6719s)]*
 
 > The world is a more militarized and dangerous place now than at any point in living memory, with a huge buildup of armed forces by countries across the globe
 
@@ -511,7 +511,7 @@ Reading from World's biggest armies revealed (article)  *[[1:51:48](https://www.
 </div>
 
 
-**[2 Esdras 15:20-21](/bible/2-esdras/15#v20)**  *[[1:54:57](https://www.youtube.com/watch?v=P564efwlyL8&t=6897s)]*
+**[2 Esdras 15:20-21](/bible/2-esdras/15#v20)**  *[[1:55:20](https://www.youtube.com/watch?v=P564efwlyL8&t=6920s)]*
 
 > <sup>[20](/bible/2-esdras/15#v20)</sup> Behold, saith God, I will call together all the kings of the earth to reverence me, which are from the rising of the sun, from the south, from the east, and Libanus; to turn themselves one against another, and repay the things that they have done to them.
 
@@ -534,7 +534,7 @@ Reading from World's biggest armies revealed (article)  *[[1:51:48](https://www.
 - so will I do also, and recompense in their bosom: God said, I'm doing this for what they did to my people, my chosen, the Israelites. We want the Lord to bring it on. What if a missile coming, you get killed? I'm gonna get raised again. Don't worry, I'll be back.
 
 
-**[Isaiah 13:5-9](/bible/isaiah/13#v5)**  *[[1:57:40](https://www.youtube.com/watch?v=P564efwlyL8&t=7060s)]*
+**[Isaiah 13:5-9](/bible/isaiah/13#v5)**  *[[1:59:12](https://www.youtube.com/watch?v=P564efwlyL8&t=7152s)]*
 
 > <sup>[5](/bible/isaiah/13#v5)</sup> They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 >
@@ -547,7 +547,7 @@ Reading from World's biggest armies revealed (article)  *[[1:51:48](https://www.
 > <sup>[9](/bible/isaiah/13#v9)</sup> Behold, the day of the Lord cometh, cruel both with wrath and fierce anger, to lay the land desolate: and he shall destroy the sinners thereof out of it.
 
 
-**[Revelation 9:17](/bible/revelation/9#v17)**  *[[1:59:50](https://www.youtube.com/watch?v=P564efwlyL8&t=7190s)]*
+**[Revelation 9:17](/bible/revelation/9#v17)**  *[[1:59:58](https://www.youtube.com/watch?v=P564efwlyL8&t=7198s)]*
 
 > <sup>[17](/bible/revelation/9#v17)</sup> And thus I saw the horses in the vision, and them that sat on them, having breastplates of fire, and of jacinth, and brimstone: and the heads of the horses were as the heads of lions; and out of their mouths issued fire and smoke and brimstone.
 

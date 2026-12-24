@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 
 ## Introduction
 
-*[[7:36](https://www.youtube.com/watch?v=Ay2ePcns830&t=456s)]* Oh praise the Most High. How you sisters doing the Sabbath day? Oh praises. How you brothers doing this Sabbath? Brothers and sisters online, we say shalom to you. We say shalom to our friends, frenemies and enemies, shalom to you all. I know the sisters are tired of me, but that's all right, they gonna get over it. They feel bruised and used; well, that's all right, y'all gonna get all right, cause I love y'all. Today we're gonna deal with a title that W.E.B. Du Bois had written some time ago called The Souls of Black Folks. It's not a study on what he wrote; however, I felt the title was fitting. There was one thing he wrote in the book: he said that black people have a dual consciousness, where you act one way at home and another way at work, and that's true. Sometimes we know we're the only race that has to go through that: say or think one way at home, speak and think another way at work, around the other nations.
+*[[8:30](https://www.youtube.com/watch?v=Ay2ePcns830&t=510s)]* Oh praise the Most High. How you sisters doing the Sabbath day? Oh praises. How you brothers doing this Sabbath? Brothers and sisters online, we say shalom to you. We say shalom to our friends, frenemies and enemies, shalom to you all. I know the sisters are tired of me, but that's all right, they gonna get over it. They feel bruised and used; well, that's all right, y'all gonna get all right, cause I love y'all. Today we're gonna deal with a title that W.E.B. Du Bois had written some time ago called The Souls of Black Folks. It's not a study on what he wrote; however, I felt the title was fitting. There was one thing he wrote in the book: he said that black people have a dual consciousness, where you act one way at home and another way at work, and that's true. Sometimes we know we're the only race that has to go through that: say or think one way at home, speak and think another way at work, around the other nations.
 
 ## Scriptures Opened
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[9:44](https://www.youtube.com/watch?v=Ay2ePcns830&t=584s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[10:26](https://www.youtube.com/watch?v=Ay2ePcns830&t=626s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
     See that? So Christ let us know, until heaven and earth pass, the law's in effect. Christianity teaches us that the law has been done away.
 
 
-**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[11:39](https://www.youtube.com/watch?v=Ay2ePcns830&t=699s)]*
+**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[13:39](https://www.youtube.com/watch?v=Ay2ePcns830&t=819s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -79,29 +79,29 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 - and great fear fell upon them which saw them: Their families are back in order again, their families, their minds are right, and that's the fear. The fear ain't you running around with a Glock or a AK, I'ma shoot somebody in the face. No, that's not the fear. In fact Esau loves that stuff; they live for war. But this thing, this spiritual awakening, that's the fear.
 
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[19:04](https://www.youtube.com/watch?v=Ay2ePcns830&t=1144s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[19:25](https://www.youtube.com/watch?v=Ay2ePcns830&t=1165s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
 - but such as leave it shall die: Men and women that leave this truth, they are back as the walking dead.
 
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[20:44](https://www.youtube.com/watch?v=Ay2ePcns830&t=1244s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[21:13](https://www.youtube.com/watch?v=Ay2ePcns830&t=1273s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
 
-**[Ezekiel 3:18](/bible/ezekiel/3#v18)**  *[[24:29](https://www.youtube.com/watch?v=Ay2ePcns830&t=1469s)]*
+**[Ezekiel 3:18](/bible/ezekiel/3#v18)**  *[[25:09](https://www.youtube.com/watch?v=Ay2ePcns830&t=1509s)]*
 
 > <sup>[18](/bible/ezekiel/3#v18)</sup> When I say unto the wicked, Thou shalt surely die; and thou givest him not warning, nor speakest to warn the wicked from his wicked way, to save his life; the same wicked man shall die in his iniquity; but his blood will I require at thine hand.
 
 
-**[Ezekiel 3:20](/bible/ezekiel/3#v20)**  *[[26:04](https://www.youtube.com/watch?v=Ay2ePcns830&t=1564s)]*
+**[Ezekiel 3:20](/bible/ezekiel/3#v20)**  *[[26:26](https://www.youtube.com/watch?v=Ay2ePcns830&t=1586s)]*
 
 > <sup>[20](/bible/ezekiel/3#v20)</sup> Again, When a righteous man doth turn from his righteousness, and commit iniquity, and I lay a stumblingblock before him, he shall die: because thou hast not given him warning, he shall die in his sin, and his righteousness which he hath done shall not be remembered; but his blood will I require at thine hand.
 
 
-**[Baruch 4:2](/bible/baruch/4#v2)**  *[[28:36](https://www.youtube.com/watch?v=Ay2ePcns830&t=1716s)]*
+**[Baruch 4:2](/bible/baruch/4#v2)**  *[[28:51](https://www.youtube.com/watch?v=Ay2ePcns830&t=1731s)]*
 
 > <sup>[2](/bible/baruch/4#v2)</sup> Turn thee, O Jacob, and take hold of it: walk in the presence of the light thereof, that thou mayest be illuminated.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 - walk in the presence of the light thereof, that thou mayest be illuminated: You're not illuminated until you come into this truth and learn your identity, your culture: that's when you become illuminated. Who the king is, your savior: that's when you become illuminated. People talk about the Illuminati; we are the illuminated ones. That's what the Bible says: we are the illuminated ones, not them. So you come in this truth, you learn the commandments, you apply them, you become illuminated.
 
 
-**[Isaiah 29:18](/bible/isaiah/29#v18)**  *[[29:25](https://www.youtube.com/watch?v=Ay2ePcns830&t=1765s)]*
+**[Isaiah 29:18](/bible/isaiah/29#v18)**  *[[29:44](https://www.youtube.com/watch?v=Ay2ePcns830&t=1784s)]*
 
 > <sup>[18](/bible/isaiah/29#v18)</sup> And in that day shall the deaf hear the words of the book, and the eyes of the blind shall see out of obscurity, and out of darkness.
 
@@ -119,14 +119,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 - and the eyes of the blind shall see out of obscurity, and out of darkness: We were the blind. We were the ones that were blind that now we see out of obscurity and out of darkness, because we couldn't see our way out of Christianity or Islam or whatever nonsense. But when we heard the words of the book, this book, the Bible, our spiritual ears went poop, they popped open, and our spiritual eyes opened, so that we could see and hear.
 
 
-**[Psalms 119:18](/bible/psalms/119#v18)**  *[[31:47](https://www.youtube.com/watch?v=Ay2ePcns830&t=1907s)]*
+**[Psalms 119:18](/bible/psalms/119#v18)**  *[[32:11](https://www.youtube.com/watch?v=Ay2ePcns830&t=1931s)]*
 
 > <sup>[18](/bible/psalms/119#v18)</sup> Open thou mine eyes, that I may behold wondrous things out of thy law.
 
 - Open thou mine eyes, that I may behold wondrous things out of thy law: But now we are illuminated, now our ears are open and our eyes are open. So like David said, so we say today. So that's what we're doing now: the Most High is taking the veil off our eyes so that we can see what the words are clearly saying.
 
 
-**[Ephesians 1:18](/bible/ephesians/1#v18)**  *[[32:41](https://www.youtube.com/watch?v=Ay2ePcns830&t=1961s)]*
+**[Ephesians 1:18](/bible/ephesians/1#v18)**  *[[32:42](https://www.youtube.com/watch?v=Ay2ePcns830&t=1962s)]*
 
 > <sup>[18](/bible/ephesians/1#v18)</sup> The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints,
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 - that ye may know what is the hope of his calling: Exactly. So we can see clearly now; we're able to see.
 
 
-**[Revelation 3:18](/bible/revelation/3#v18)**  *[[32:41](https://www.youtube.com/watch?v=Ay2ePcns830&t=1961s)]*
+**[Revelation 3:18](/bible/revelation/3#v18)**  *[[33:23](https://www.youtube.com/watch?v=Ay2ePcns830&t=2003s)]*
 
 > <sup>[18](/bible/revelation/3#v18)</sup> I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.
 
@@ -148,21 +148,21 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 
 *[[34:25](https://www.youtube.com/watch?v=Ay2ePcns830&t=2065s)]* **In The News: From the movie The Matrix: the scene where they wake Neo up and take his body out of the capsule, and Morpheus tells him why his eyes hurt** — This is when they wake Neo up, they take his body out of the capsule. He's the only one that woke up from that dead state. So I'll just tell you what he said: he said, why do my eyes hurt? Morpheus said, because you've never used them. And it's the same with us. When you come into this truth, it's like a shock to your system, that everything you thought you knew, you find that it's an 100 lie, and then your spirit starts to ache within you as you start to look around you through the lens of the Holy Bible. Your eyes hurt, your spiritual eyes, because you never used them until now. Now you can see Esau, you can see Moab and Ammon and Ishmael; you see them for who they are, who and what they are.
 
-**[Job 11:6](/bible/job/11#v6)**  *[[39:33](https://www.youtube.com/watch?v=Ay2ePcns830&t=2373s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[40:00](https://www.youtube.com/watch?v=Ay2ePcns830&t=2400s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
 - And that he would shew thee the secrets of wisdom, that they are double to that which is: That he would show you the secrets of wisdom. Meaning double meanings to what is written. Many of the words have double meanings behind them, and we're only now scratching the surface of what many of those things are.
 
 
-**[Job 10:4](/bible/job/10#v4)**  *[[40:37](https://www.youtube.com/watch?v=Ay2ePcns830&t=2437s)]*
+**[Job 10:4](/bible/job/10#v4)**  *[[40:39](https://www.youtube.com/watch?v=Ay2ePcns830&t=2439s)]*
 
 > <sup>[4](/bible/job/10#v4)</sup> Hast thou eyes of flesh? or seest thou as man seeth?
 
 - Hast thou eyes of flesh? or seest thou as man seeth?: Why can't Christians see the Bible? Why can't they see the reality of the truth of the scriptures? That's the problem with Christianity. Their focus is their eyes of flesh; their focus is not their spiritual eyes. That's why they can't see slavery. How you gonna read the Bible and not see slavery in it, with the greatest catastrophe on the planet earth, the greatest holocaust on the planet earth? You can't see it in the Bible? That lets you know there's a spell on you.
 
 
-**[Romans 11:8-10](/bible/romans/11#v8)**  *[[42:12](https://www.youtube.com/watch?v=Ay2ePcns830&t=2532s)]*
+**[Romans 11:8-10](/bible/romans/11#v8)**  *[[42:38](https://www.youtube.com/watch?v=Ay2ePcns830&t=2558s)]*
 
 > <sup>[8](/bible/romans/11#v8)</sup> (According as it is written, God hath given them the spirit of slumber, eyes that they should not see, and ears that they should not hear;) unto this day.
 
@@ -191,14 +191,14 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-law", "wisdom"]
 - and bow down their back alway: You're supposed to sit up right when you're studying and learning, but then the backs is bowed down. They can't see spiritually, they cannot see.
 
 
-**[Baruch 4:3](/bible/baruch/4#v3)**  *[[44:00](https://www.youtube.com/watch?v=Ay2ePcns830&t=2640s)]*
+**[Baruch 4:3](/bible/baruch/4#v3)**  *[[44:44](https://www.youtube.com/watch?v=Ay2ePcns830&t=2684s)]*
 
 > <sup>[3](/bible/baruch/4#v3)</sup> Give not thine honour to another, nor the things that are profitable unto thee to a strange nation.
 
 - Give not thine honour to another, nor the things that are profitable unto thee to a strange nation: You see that part right there? We're not supposed to give our honor to Esau when we say such foolish things, because our spiritual eyes are blinded and darkened. We say to Amalek, those are the Jews. Well, who are we? Black and Latinos, we just Gentiles.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[44:48](https://www.youtube.com/watch?v=Ay2ePcns830&t=2688s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[45:34](https://www.youtube.com/watch?v=Ay2ePcns830&t=2734s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 

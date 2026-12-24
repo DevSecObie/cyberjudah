@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "christ", "passo
 
 ## Introduction
 
-*[[0:21](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=21s)]* Today's topic is the truth of Christmas and New Years. Black man, Latin man, black woman, Latin woman, the truth is that you are the biblical Israelites, and you've been given high holy days that you were commanded to keep by the one true God, the God of Abraham, Isaac and Jacob. Christmas is of the devil, Santa Claus is of the devil: rearrange the letters of Santa and it spells Satan.
+*[[0:27](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=27s)]* Today's topic is the truth of Christmas and New Years. Black man, Latin man, black woman, Latin woman, the truth is that you are the biblical Israelites, and you've been given high holy days that you were commanded to keep by the one true God, the God of Abraham, Isaac and Jacob. Christmas is of the devil, Santa Claus is of the devil: rearrange the letters of Santa and it spells Satan.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:21](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=21s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:36](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=36s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "christ", "passo
 - I'm going to make a profound final statement: Christmas is of the devil. Santa Claus is of the devil. Rearrange the letters s-a-n-t-a and it spells Satan, because that's the root of Santa.
 
 
-**[Psalms 64:6](/bible/psalms/64#v6)**  *[[1:09](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=69s)]*
+**[Psalms 64:6](/bible/psalms/64#v6)**  *[[1:35](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=95s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "christ", "passo
 - Keep that scripture. Get your Bibles, get your pens and paper, and write these scriptures down: I'm going to show you how they search out iniquities.
 
 
-**[Genesis 10:6-10](/bible/genesis/10#v6)**  *[[2:00](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=120s)]*
+**[Genesis 10:6-10](/bible/genesis/10#v6)**  *[[2:26](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=146s)]*
 
 - Who are the sons of Ham? When you get a Bible dictionary it says Ham became the father of all the dark races, but not the Negroes.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "christ", "passo
 > <sup>[10](/bible/genesis/10#v10)</sup> And the beginning of his kingdom was Babel, and Erech, and Accad, and Calneh, in the land of Shinar.
 
 
-**[Ezekiel 8:13-14](/bible/ezekiel/8#v13)**  *[[3:41](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=221s)]*
+**[Ezekiel 8:13-14](/bible/ezekiel/8#v13)**  *[[4:03](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=243s)]*
 
 > <sup>[13](/bible/ezekiel/8#v13)</sup> He said also unto me, Turn thee yet again, and thou shalt see greater abominations that they do.
 >
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "christ", "passo
 - What's the topic? Christmas. What does Christmas and New Year's have to do with Nimrod, what does it have to do with Tammuz? You shall find out.
 
 
-**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[4:31](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=271s)]*
+**[Jeremiah 10:1-5](/bible/jeremiah/10#v1)**  *[[5:01](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=301s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "christ", "passo
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop, pp. 97-98 · read by Deacon Asaph  *[[7:30](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=450s)]*
+Reading from *The Two Babylons* by Alexander Hislop, pp. 97-98 · read by Deacon Asaph  *[[8:07](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=487s)]*
 
 > The candles lighted on Christmas Eve and used so long as the festive season lasts were equally lighted by the pagans on the eve of the festival of the Babylonian god to do honor to him
 
@@ -170,7 +170,7 @@ Reading from *The Two Babylons* by Alexander Hislop, pp. 97-98 · read by Deacon
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon Asaph  *[[13:16](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=796s)]*
+Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon Asaph  *[[13:19](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=799s)]*
 
 > that the Pagan festival at the winter solstice, in other words Christmas, was held in honor of the birth of the Babylonian Messiah.
 
@@ -179,7 +179,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon As
 </div>
 
 
-**[Jeremiah 10:2-5](/bible/jeremiah/10#v2)**  *[[13:16](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=796s)]*
+**[Jeremiah 10:2-5](/bible/jeremiah/10#v2)**  *[[13:42](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=822s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 >
@@ -225,7 +225,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon As
     Our people wandered out of the way of understanding of who they are and what is required of them, so we are in the congregation of the dead; that's where all your churches are, the congregation of the dead.
 
 
-**[Luke 2:7-17](/bible/luke/2#v7)**  *[[18:28](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1108s)]*
+**[Luke 2:7-17](/bible/luke/2#v7)**  *[[19:34](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1174s)]*
 
 > <sup>[7](/bible/luke/2#v7)</sup> And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.
 >
@@ -260,7 +260,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon As
 - When Christ was born they put him in a manger. The shepherds came because the angels told what was happening, and they saw Joseph and Mary and the baby Christ, a baby.
 
 
-**[Matthew 2:1-2,7,11-13,16](/bible/matthew/2#v1)**  *[[21:05](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1265s)]*
+**[Matthew 2:1-2,7,11-13,16](/bible/matthew/2#v1)**  *[[21:47](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1307s)]*
 
 > <sup>[1](/bible/matthew/2#v1)</sup> Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,
 >
@@ -289,7 +289,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon As
 - These Christmas pageants show the wise men going into the manger: number one, that's wrong. Then they show him as a baby when the wise men get there: that's wrong. They messed up the time.
 
 
-**[Luke 2:40-42](/bible/luke/2#v40)**  *[[24:50](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1490s)]*
+**[Luke 2:40-42](/bible/luke/2#v40)**  *[[25:35](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1535s)]*
 
 - Now the question is, well, when was Christ born?
 
@@ -306,7 +306,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 102 · read by Deacon As
 
 <div class="reading">
 
-Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asaph  *[[26:14](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1574s)]*
+Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asaph  *[[26:18](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1578s)]*
 
 > December 25th as Christmas Day: a festival was celebrated among the heathen at the precise time of the year in honor of the birth of the son of the Babylonian Queen of Heaven, and it may fairly be presumed that in order to conciliate the heathen and to swell the number of nominal adherents of Christianity the same festival was adopted by the Roman Church, giving it only the name of Christ.
 
@@ -325,7 +325,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 </div>
 
 
-**[Deuteronomy 16:1](/bible/deuteronomy/16#v1)**  *[[28:01](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1681s)]*
+**[Deuteronomy 16:1](/bible/deuteronomy/16#v1)**  *[[28:27](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1707s)]*
 
 > <sup>[1](/bible/deuteronomy/16#v1)</sup> Observe the month of Abib, and keep the passover unto the Lord thy God: for in the month of Abib the Lord thy God brought thee forth out of Egypt by night.
 
@@ -338,7 +338,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - When you get a Bible dictionary, Zondervan's or any kind, look up the word Abib: it literally means ear of corn, which comes in spring. That's what it means: the spring season.
 
 
-**[Exodus 12:2,26-27](/bible/exodus/12#v2)**  *[[28:52](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1732s)]*
+**[Exodus 12:2,26-27](/bible/exodus/12#v2)**  *[[29:21](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1761s)]*
 
 > <sup>[2](/bible/exodus/12#v2)</sup> This month shall be unto you the beginning of months: it shall be the first month of the year to you.
 >
@@ -355,7 +355,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - The month of Abib, which is the spring, the first spring month, is the beginning of the year, the same month where the Passover is commanded to be celebrated. Not the dead of winter, but spring.
 
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[30:26](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1826s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[31:07](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1867s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -372,7 +372,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - They discovered all these paganist holidays and instituted those things into the United States of America, and by that they wore us out with their lies.
 
 
-**[Isaiah 14:13-14](/bible/isaiah/14#v13)**  *[[31:19](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1879s)]*
+**[Isaiah 14:13-14](/bible/isaiah/14#v13)**  *[[31:40](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=1900s)]*
 
 - How does he speak great words against the Most High? I will exalt my throne above the stars of God: space travel.
 
@@ -387,7 +387,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - Lucifer, the devil white man: that's what it's talking about.
 
 
-**[Jeremiah 10:2](/bible/jeremiah/10#v2)**  *[[34:58](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2098s)]*
+**[Jeremiah 10:2](/bible/jeremiah/10#v2)**  *[[35:38](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2138s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 
@@ -400,7 +400,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - Because the heathen are so dismayed at the signs of heaven they put a star on the top of the tree: this will be the North Star. Then they put bulbs around: these are smaller stars. And one time it was heads of people on these trees.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[36:37](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2197s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[37:47](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2267s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -413,7 +413,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - In want of all things: even if we want to learn the Bible, who do we have to go to? The so-called white man. And what did he do? He taught us Christmas, he taught us New Year's Eve.
 
 
-**[Psalms 64:5-7](/bible/psalms/64#v5)**  *[[38:59](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2339s)]*
+**[Psalms 64:5-7](/bible/psalms/64#v5)**  *[[40:43](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2443s)]*
 
 > <sup>[5](/bible/psalms/64#v5)</sup> They encourage themselves in an evil matter: they commune of laying snares privily; they say, Who shall see them?
 >
@@ -436,7 +436,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - **Deacon Asaph:** And they know Negroes don't read anyway, so a Negro ain't going to go search it out.
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[42:09](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2529s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[43:34](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2614s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -451,7 +451,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - Their fear toward me is taught by the precept of men: what man taught you the Bible? The so-called white man. So you have not learned the Bible yet, but before destruction comes you're going to learn this Bible.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[44:22](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2662s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[44:51](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2691s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -468,7 +468,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - So you have no choice, black and Latin man, but to repent. You only got two options: you will either repent or drop dead.
 
 
-**[Titus 1:14](/bible/titus/1#v14)**  *[[47:33](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2853s)]*
+**[Titus 1:14](/bible/titus/1#v14)**  *[[47:39](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=2859s)]*
 
 > <sup>[14](/bible/titus/1#v14)</sup> Not giving heed to Jewish fables, and commandments of men, that turn from the truth.
 
@@ -487,7 +487,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 - Commandments of men that turn from the truth: what man gave you that commandment to celebrate Christmas and New Year's Eve? The so-called white man, your slave master. Their purpose is to turn the Israelites from the truth. That's why they forbade our people to read; they indoctrinated us with their lies.
 
 
-**[Matthew 23:8,10](/bible/matthew/23#v8)**  *[[52:45](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3165s)]*
+**[Matthew 23:8,10](/bible/matthew/23#v8)**  *[[53:03](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3183s)]*
 
 > <sup>[8](/bible/matthew/23#v8)</sup> But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren.
 >
@@ -500,7 +500,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 
 *[[53:38](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3218s)]* **In The News: A clip of a slave being made to repeat 'thank you master, yes master, master please' and told never to look a white man in the eye** — During the time of slavery the so-called white man forced us to call him master, and slapped the hell out of you if you didn't, though he read the scripture that says call no man master.
 
-**[Revelation 12:1-4](/bible/revelation/12#v1)**  *[[53:56](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3236s)]*
+**[Revelation 12:1-4](/bible/revelation/12#v1)**  *[[54:30](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3270s)]*
 
 - Remember earlier in the lesson we read about Herod seeking to destroy the young child Christ.
 
@@ -531,7 +531,7 @@ Reading from *The Two Babylons* by Alexander Hislop, p. 93 · read by Deacon Asa
 
 ## In Closing
 
-*[[57:39](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3459s)]* Brothers and sisters, we give all praises to the Most High. We don't know how long we have on the air; you may see us today, and tomorrow we might not be on the air anymore. So it's up to you, brothers and sisters, to learn this truth. Write us, call us, learn it for yourself. We got to spread this gospel throughout the world.
+*[[58:30](https://www.youtube.com/watch?v=-U_-sfA5QuA&t=3510s)]* Brothers and sisters, we give all praises to the Most High. We don't know how long we have on the air; you may see us today, and tomorrow we might not be on the air anymore. So it's up to you, brothers and sisters, to learn this truth. Write us, call us, learn it for yourself. We got to spread this gospel throughout the world.
 
 ## Announcements & References
 

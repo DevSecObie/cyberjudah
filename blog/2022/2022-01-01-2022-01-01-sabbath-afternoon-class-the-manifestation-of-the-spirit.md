@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "purpose", "sabbath"]
 
 ## Introduction
 
-*[[6:11](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=371s)]* Shalom shalom shalom, congregation. Happy Sabbath to you. Happy Sabbath to the nation of Israel watching online. We wish you a blessed Sabbath as well. So I'm gonna jump right in. The title of this class is The Manifestation of the Spirit, and it's been in my mind a while to bring this out. I was having a conversation with someone, it's not the first time I've had this type of conversation, and they were asking about certain individuals who have since left or been put out. At the time they were still with us, and they were talking about, like, you know, it's so frustrating sometimes to see people who have been around for so long, and you kind of still see some stagnation, you still see some things where they're not moving in the right way. And I thought of this scripture in First Corinthians 12 and 7, and I wanted to flesh that out a little more in this particular topic.
+*[[7:06](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=426s)]* Shalom shalom shalom, congregation. Happy Sabbath to you. Happy Sabbath to the nation of Israel watching online. We wish you a blessed Sabbath as well. So I'm gonna jump right in. The title of this class is The Manifestation of the Spirit, and it's been in my mind a while to bring this out. I was having a conversation with someone, it's not the first time I've had this type of conversation, and they were asking about certain individuals who have since left or been put out. At the time they were still with us, and they were talking about, like, you know, it's so frustrating sometimes to see people who have been around for so long, and you kind of still see some stagnation, you still see some things where they're not moving in the right way. And I thought of this scripture in First Corinthians 12 and 7, and I wanted to flesh that out a little more in this particular topic.
 
 ## Scriptures Opened
 
-**[1 Corinthians 12:7](/bible/1-corinthians/12#v7)**  *[[8:20](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=500s)]*
+**[1 Corinthians 12:7](/bible/1-corinthians/12#v7)**  *[[8:35](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=515s)]*
 
 > <sup>[7](/bible/1-corinthians/12#v7)</sup> But the manifestation of the Spirit is given to every man to profit withal.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "purpose", "sabbath"]
 
 <div class="reading">
 
-Reading from Dictionary, "manifestation"  *[[11:41](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=701s)]*
+Reading from Dictionary, "manifestation"  *[[11:47](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=707s)]*
 
 > outward or perceptible indication, a materialization
 
@@ -49,7 +49,7 @@ Reading from Dictionary, "manifestation"  *[[11:41](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from Dictionary, "manifest"  *[[13:20](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=800s)]*
+Reading from Dictionary, "manifest"  *[[13:46](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=826s)]*
 
 > evident, obvious, apparent, or plain
 
@@ -62,7 +62,7 @@ Reading from Dictionary, "manifest"  *[[13:20](https://www.youtube.com/watch?v=_
 
 <div class="reading">
 
-Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1008s)]*
+Reading from Dictionary, "profit", definition 7  *[[16:55](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1015s)]*
 
 > to be of service or benefit
 
@@ -71,7 +71,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 </div>
 
 
-**[Jeremiah 1:4-8](/bible/jeremiah/1#v4)**  *[[18:22](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1102s)]*
+**[Jeremiah 1:4-8](/bible/jeremiah/1#v4)**  *[[18:53](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1133s)]*
 
 > <sup>[4](/bible/jeremiah/1#v4)</sup> Then the word of the Lord came unto me, saying,
 >
@@ -92,7 +92,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - Be not afraid of their faces: So many of us don't know what that programming is until God activates it. The spirit reveals it, right? Makes it readily perceivable, that manifestation that it's speaking about.
 
 
-**[1 Samuel 3:1-11](/bible/1-samuel/3#v1)**  *[[20:46](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1246s)]*
+**[1 Samuel 3:1-11](/bible/1-samuel/3#v1)**  *[[21:12](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1272s)]*
 
 > <sup>[1](/bible/1-samuel/3#v1)</sup> And the child Samuel ministered unto the Lord before Eli. And the word of the Lord was precious in those days; there was no open vision.
 
@@ -129,7 +129,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - Behold, I will do a thing in Israel: Now he was giving a vision, and he chose Samuel to be that prophet to start to receive those visions and that prophecy.
 
 
-**[1 Samuel 3:19-21](/bible/1-samuel/3#v19)**  *[[27:27](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1647s)]*
+**[1 Samuel 3:19-21](/bible/1-samuel/3#v19)**  *[[27:48](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1668s)]*
 
 > <sup>[19](/bible/1-samuel/3#v19)</sup> And Samuel grew, and the Lord was with him, and did let none of his words fall to the ground.
 
@@ -144,7 +144,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - for the Lord revealed himself to Samuel in Shiloh: So the emphasis here, what I wanted in that last verse, is it says the Lord revealed himself.
 
 
-**[Numbers 11:26-29](/bible/numbers/11#v26)**  *[[31:19](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1879s)]*
+**[Numbers 11:26-29](/bible/numbers/11#v26)**  *[[31:24](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=1884s)]*
 
 > <sup>[26](/bible/numbers/11#v26)</sup> But there remained two of the men in the camp, the name of the one was Eldad, and the name of the other Medad: and the spirit rested upon them; and they were of them that were written, but went not out unto the tabernacle: and they prophesied in the camp.
 >
@@ -159,7 +159,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - would God that all the Lord's people were prophets: Because that's what a manifestation of the spirit is, is that the Lord pours out more of his spirit unto you. But everybody's given a level of that manifestation, everybody. So there's levels to the manifestation, and it may not come all at once.
 
 
-**[Numbers 27:12-23](/bible/numbers/27#v12)**  *[[34:36](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2076s)]*
+**[Numbers 27:12-23](/bible/numbers/27#v12)**  *[[34:46](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2086s)]*
 
 > <sup>[12](/bible/numbers/27#v12)</sup> And the Lord said unto Moses, Get thee up into this mount Abarim, and see the land which I have given unto the children of Israel.
 >
@@ -198,7 +198,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - and gave him a charge, as the Lord commanded by the hand of Moses: So now he had again another form of that manifestation. Just like Eli told Samuel, hey, you know what, I think the Most High is trying to deal with you, Moses here is telling you, hey, I'm preparing you. And I can't emphasize enough, that publicly in front of the people, because notice it also said so that they may be obedient. If they hadn't seen Moses do it and set it up that way, they would have been rebellious against them, rebellious as hell.
 
 
-**[Deuteronomy 34:7-9](/bible/deuteronomy/34#v7)**  *[[41:49](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2509s)]*
+**[Deuteronomy 34:7-9](/bible/deuteronomy/34#v7)**  *[[42:15](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2535s)]*
 
 > <sup>[7](/bible/deuteronomy/34#v7)</sup> And Moses was an hundred and twenty years old when he died: his eye was not dim, nor his natural force abated.
 
@@ -211,21 +211,21 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - And Joshua the son of Nun was full of the spirit of wisdom: The other thing you have to realize is that within that spirit, that's why I say there's levels to it. Because some brothers, they ain't worth nothing when it comes to judgment. They don't understand judgment, they can't see it, don't make sense to them, right? Some may not have certain skill sets or whatever it is, and that's okay, right, as long as they get themselves to a point where they continue to work on themselves.
 
 
-**[Isaiah 11:2](/bible/isaiah/11#v2)**  *[[43:22](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2602s)]*
+**[Isaiah 11:2](/bible/isaiah/11#v2)**  *[[43:50](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2630s)]*
 
 > <sup>[2](/bible/isaiah/11#v2)</sup> And the spirit of the Lord shall rest upon him, the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the Lord;
 
 - the spirit of wisdom and understanding, the spirit of counsel and might: So there's levels even in how the spirit is dished out. It's like a 10-course meal or whatever it might be, depending on what the Most High has ordained for you.
 
 
-**[Deuteronomy 34:9](/bible/deuteronomy/34#v9)**  *[[44:03](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2643s)]*
+**[Deuteronomy 34:9](/bible/deuteronomy/34#v9)**  *[[44:31](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2671s)]*
 
 > <sup>[9](/bible/deuteronomy/34#v9)</sup> And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the Lord commanded Moses.
 
 - for Moses had laid his hands upon him: Remember he was a young man, he was ministering unto Moses all those times and all those years. He was dealing with Moses, and then he laid his hands publicly, and the Most High opened up Joshua's wisdom more. I didn't mean he was a bad brother, just wasn't raised up in the spirit yet. So you see the progress here with him, right?
 
 
-**[Joshua 1:1-5](/bible/joshua/1#v1)**  *[[44:51](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2691s)]*
+**[Joshua 1:1-5](/bible/joshua/1#v1)**  *[[45:30](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2730s)]*
 
 > <sup>[1](/bible/joshua/1#v1)</sup> Now after the death of Moses the servant of the Lord it came to pass, that the Lord spake unto Joshua the son of Nun, Moses’ minister, saying,
 
@@ -242,9 +242,9 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - as I was with Moses, so I will be with thee: And that's a heavy manifestation that he got there. You're going to lead these people, because now the battle's coming. In the wilderness it was the purging, now it's time to fight, and Moses wasn't going to be the guy for that. At that point, Most High gave him a strong manifestation of the spirit. So he groomed Joshua to be a general, to go out and command the people, to conquer the land that was promised to them.
 
 
-*[[48:43](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2923s)]* That's the type of spirit we need to have when you have your leaders who've been manifested in different spirits. I spoke about Bishop Nathanyel starting this, but then he also had all these other men that God made manifest to him, the same way God made Joshua manifest to Moses. All of that was the spirit moving and manifesting all this stuff through the leadership, all the way down. That's why it's funny to me when people try to kick against that: oh, there's no rank in the Bible, oh, you guys are all big on your rank. I've told y'all many times here, listen, the rank means nothing really outside of what we're doing here. I've gave the example, I get pulled over by a cop, I ain't gonna be like, well, I'm Captain Yoshua, you know, you might not want to give me that ticket, officer. It don't make no sense. But it's all for the purpose here, to lead the people here, right?
+*[[48:56](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=2936s)]* That's the type of spirit we need to have when you have your leaders who've been manifested in different spirits. I spoke about Bishop Nathanyel starting this, but then he also had all these other men that God made manifest to him, the same way God made Joshua manifest to Moses. All of that was the spirit moving and manifesting all this stuff through the leadership, all the way down. That's why it's funny to me when people try to kick against that: oh, there's no rank in the Bible, oh, you guys are all big on your rank. I've told y'all many times here, listen, the rank means nothing really outside of what we're doing here. I've gave the example, I get pulled over by a cop, I ain't gonna be like, well, I'm Captain Yoshua, you know, you might not want to give me that ticket, officer. It don't make no sense. But it's all for the purpose here, to lead the people here, right?
 
-**[Luke 3:21-22](/bible/luke/3#v21)**  *[[50:57](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3057s)]*
+**[Luke 3:21-22](/bible/luke/3#v21)**  *[[51:29](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3089s)]*
 
 > <sup>[21](/bible/luke/3#v21)</sup> Now when all the people were baptized, it came to pass, that Jesus also being baptized, and praying, the heaven was opened,
 
@@ -255,7 +255,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - and a voice came from heaven: What he got here was the spiritual power was granted to him to perform those, because he hadn't done miracles yet. So the Most High gave him that next level of his mission in the flesh, right? And then I think the one in Mark tells you after this he immediately went to the wilderness. So he had to go through some of those trials, right? He went for 40 days and 40 nights to be tempted, to build up his flesh, because he was in his fleshly form here.
 
 
-**[Luke 2:46-52](/bible/luke/2#v46)**  *[[53:28](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3208s)]*
+**[Luke 2:46-52](/bible/luke/2#v46)**  *[[53:37](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3217s)]*
 
 > <sup>[46](/bible/luke/2#v46)</sup> And it came to pass, that after three days they found him in the temple, sitting in the midst of the doctors, both hearing them, and asking them questions.
 
@@ -280,7 +280,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - And Jesus increased in wisdom and stature: This is why I say even he had to mature into this point that we read when you get to Luke 3 and 22. Because there's levels to that manifestation.
 
 
-**[Luke 24:44-45](/bible/luke/24#v44)**  *[[56:26](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3386s)]*
+**[Luke 24:44-45](/bible/luke/24#v44)**  *[[56:49](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3409s)]*
 
 > <sup>[44](/bible/luke/24#v44)</sup> And he said unto them, These are the words which I spake unto you, while I was yet with you, that all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me.
 
@@ -291,16 +291,16 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 - Then opened he their understanding: Let me tell you, that blows my mind when I read that there, because there's so many of us that can think of ourselves more highly than we ought to, and you get puffed up because what you know. You get puffed up because maybe you get to sit around some senior leaders, you get some inside tracks, some inside learning and understanding. Meaning not that they didn't know, but he gave them deeper insight into specific things in the Bible that they had not known yet.
 
 
-*[[58:41](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3521s)]* It's amazing to me how people could come in here, because you'll see people, like I said, put out or leave, people who've been here for years, and you realize that at that point, when they're gone, these people never let that manifestation reveal itself to them. They never found themselves to the point where they were able to really embrace God's mission. A lot of you're not letting that thing manifest in you. You sit here kind of twiddling your thumbs, playing church. So you can have the spirit there but not yet revealed until God's time, right? And make sure that you're not resisting it.
+*[[58:39](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3519s)]* It's amazing to me how people could come in here, because you'll see people, like I said, put out or leave, people who've been here for years, and you realize that at that point, when they're gone, these people never let that manifestation reveal itself to them. They never found themselves to the point where they were able to really embrace God's mission. A lot of you're not letting that thing manifest in you. You sit here kind of twiddling your thumbs, playing church. So you can have the spirit there but not yet revealed until God's time, right? And make sure that you're not resisting it.
 
-**[2 Esdras 16:61](/bible/2-esdras/16#v61)**  *[[1:00:18](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3618s)]*
+**[2 Esdras 16:61](/bible/2-esdras/16#v61)**  *[[1:01:11](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3671s)]*
 
 > <sup>[61](/bible/2-esdras/16#v61)</sup> He made man, and put his heart in the midst of the body, and gave him breath, life, and understanding.
 
 - He made man, and put his heart in the midst of the body: Remember I said it's programmed into you, right? That's basically a summation of what you read in Jeremiah. Just like we saw with Samuel, just like we saw with Joshua. And then sometimes we sit here and we think that we're a special butterfly. Every year after Tabernacles there's a bunch of people that either get put out or leave, and that's the Most High's way of trimming the excess fat. Those are people who just, the spirit never manifested to them, right?
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[1:03:22](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3802s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[1:03:28](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3808s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -309,7 +309,7 @@ Reading from Dictionary, "profit", definition 7  *[[16:48](https://www.youtube.c
 
 <div class="reading">
 
-Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3802s)]*
+Reading from Webster, "quicken"  *[[1:04:21](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3861s)]*
 
 > to make alive, revive
 >
@@ -322,7 +322,7 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 </div>
 
 
-**[Matthew 25:14-15](/bible/matthew/25#v14)**  *[[1:04:26](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3866s)]*
+**[Matthew 25:14-15](/bible/matthew/25#v14)**  *[[1:05:06](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=3906s)]*
 
 > <sup>[14](/bible/matthew/25#v14)</sup> For the kingdom of heaven is as a man travelling into a far country, who called his own servants, and delivered unto them his goods.
 >
@@ -331,14 +331,14 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 - to every man according to his several ability; and straightway took his journey: Meaning we were left marching orders and we were left the skills to accomplish it. It's not like we were left wanting of anything. It's here already. It just needs to be made manifest to some of us, and remember that manifestation has different levels. So we can't ever just stop and rest on our laurels and think that's it. It's about rulership of the whole planet, not a few schools, not a few numbers here and there.
 
 
-**[1 Corinthians 12:1](/bible/1-corinthians/12#v1)**  *[[1:07:40](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4060s)]*
+**[1 Corinthians 12:1](/bible/1-corinthians/12#v1)**  *[[1:07:57](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4077s)]*
 
 > <sup>[1](/bible/1-corinthians/12#v1)</sup> Now concerning spiritual gifts, brethren, I would not have you ignorant.
 
 - Now concerning spiritual gifts, brethren, I would not have you ignorant: It's amazing to be living in such prophetic times, and if you don't see it as that, you need to work on your spirit, because that's what we're seeing. We're living Bible prophecy now. The information is everywhere, but you gotta ground that in the scriptures.
 
 
-**[1 Corinthians 12:4-11](/bible/1-corinthians/12#v4)**  *[[1:08:24](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4104s)]*
+**[1 Corinthians 12:4-11](/bible/1-corinthians/12#v4)**  *[[1:08:15](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4095s)]*
 
 > <sup>[4](/bible/1-corinthians/12#v4)</sup> Now there are diversities of gifts, but the same Spirit.
 
@@ -367,7 +367,7 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 - dividing to every man severally as he will: Meaning that some men get multiple gifts. He says he divides that severally as he will, as he sees fit for his purpose in continuing the building of the nation.
 
 
-**[Matthew 25:15-30](/bible/matthew/25#v15)**  *[[1:13:42](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4422s)]*
+**[Matthew 25:15-30](/bible/matthew/25#v15)**  *[[1:14:00](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4440s)]*
 
 > <sup>[15](/bible/matthew/25#v15)</sup> And unto one he gave five talents, to another two, and to another one; to every man according to his several ability; and straightway took his journey.
 
@@ -420,16 +420,16 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 - And cast ye the unprofitable servant into outer darkness: It was not supposed to be buried. You were supposed to use that gift. And you know, sometimes that gift is buried because maybe you're dealing with your own lust. Maybe you can't get out of your own way.
 
 
-*[[1:21:31](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4891s)]* So many waste their talents and God moves you out the way. Everyone has a different strength, but many times for envy's sake people search for others' gifts and never work to understand theirs. They don't wait on their ministry. You've been here like five minutes. We know nothing about you. We haven't seen any type of growth or maturation spiritually in you yet, and you want to be put over something, you want to run something. And the scripture says it's for everybody to profit with all. It says it's the same spirit moving.
+*[[1:22:01](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=4921s)]* So many waste their talents and God moves you out the way. Everyone has a different strength, but many times for envy's sake people search for others' gifts and never work to understand theirs. They don't wait on their ministry. You've been here like five minutes. We know nothing about you. We haven't seen any type of growth or maturation spiritually in you yet, and you want to be put over something, you want to run something. And the scripture says it's for everybody to profit with all. It says it's the same spirit moving.
 
-**[Matthew 6:6](/bible/matthew/6#v6)**  *[[1:23:52](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5032s)]*
+**[Matthew 6:6](/bible/matthew/6#v6)**  *[[1:24:08](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5048s)]*
 
 > <sup>[6](/bible/matthew/6#v6)</sup> But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.
 
 - and thy Father which seeth in secret shall reward thee openly: Guess what, your mind is to be like, how am I gonna use this talent to bring this truth to more souls? How am I gonna move this and multiply the disciples under me and disciples to come? That's the mindset that you should have.
 
 
-**[Romans 12:1](/bible/romans/12#v1)**  *[[1:24:45](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5085s)]*
+**[Romans 12:1](/bible/romans/12#v1)**  *[[1:25:22](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5122s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -438,7 +438,7 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 - which is your reasonable service: Think about when you were a kid, and like the grown-ups came over, he started, yo, let me look at my dance. Look what I can do, let me do it, look what I can do. That's not a taught thing, that's a carnal thing that's in us. So as you get older, that thing is still present. It's just the spirit, it helps you subdue that, right? Recognition is number one, and people want to be recognized. But you need to realize that everything we do in that foundation, that's our reasonable service to God.
 
 
-**[Luke 17:7-10](/bible/luke/17#v7)**  *[[1:28:31](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5311s)]*
+**[Luke 17:7-10](/bible/luke/17#v7)**  *[[1:29:03](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5343s)]*
 
 > <sup>[7](/bible/luke/17#v7)</sup> But which of you, having a servant plowing or feeding cattle, will say unto him by and by, when he is come from the field, Go and sit down to meat?
 
@@ -457,7 +457,7 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 - We are unprofitable servants: It says that's the mindset we should have. I'm just a servant, and an unprofitable one at that, and we need to always think of it in that regard.
 
 
-**[Romans 12:1-8](/bible/romans/12#v1)**  *[[1:30:00](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5400s)]*
+**[Romans 12:1-8](/bible/romans/12#v1)**  *[[1:30:50](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5450s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 >
@@ -486,23 +486,23 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 > <sup>[8](/bible/romans/12#v8)</sup> Or he that exhorteth, on exhortation: he that giveth, let him do it with simplicity; he that ruleth, with diligence; he that sheweth mercy, with cheerfulness.
 
 
-**[Romans 12:13](/bible/romans/12#v13)**  *[[1:38:29](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5909s)]*
+**[Romans 12:13](/bible/romans/12#v13)**  *[[1:38:55](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=5935s)]*
 
 > <sup>[13](/bible/romans/12#v13)</sup> Distributing to the necessity of saints; given to hospitality.
 
 - Distributing to the necessity of saints: Distributing those spiritual gifts to the service and benefit of the people as they have need, right? You take these spiritual gifts, and then you're given your marching orders, and you distribute. Hey, I need you here. This place, they're having some issues with security, I need you to go there and order that place and build those men up, make some changes. Hey, this place here, there's some financial things, go check that out. Hey, this place needs help in the kitchen.
 
 
-*[[1:41:26](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6086s)]* In order for a city to be a functioning, thriving city, there's many necessities in that city, and it's not just government. When you look at that spiritually, we need those type of things also as we continue to build. You have to think of these offices and these different gifts, and you have to see the importance of each and every one. One of them goes down, the whole city can collapse. The water department just decides they're not coming to work anymore, the whole city going to collapse. So any of those systems fail, then the whole thing can potentially collapse.
+*[[1:41:37](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6097s)]* In order for a city to be a functioning, thriving city, there's many necessities in that city, and it's not just government. When you look at that spiritually, we need those type of things also as we continue to build. You have to think of these offices and these different gifts, and you have to see the importance of each and every one. One of them goes down, the whole city can collapse. The water department just decides they're not coming to work anymore, the whole city going to collapse. So any of those systems fail, then the whole thing can potentially collapse.
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:43:34](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6214s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:43:45](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6225s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
 - A city that is set on an hill cannot be hid: Do you know why the city that's set on a hill cannot be hid? Because it functions properly. In this context, people are seeing that in us here in IUIC: damn, these people, they're organized. See, this is what brings you in initially, right, the excitement of learning something new and different. So you read this and you hear this breakdown, but what keeps you on, what makes you stay, is that they start to see you as a functioning, thriving city, so to speak. And they see all those functions when it's moving the right way, when everybody is letting that spirit manifest itself and then using it to profit, so that the others can see.
 
 
-**[1 Maccabees 2:49-61](/bible/1-maccabees/2#v49)**  *[[1:45:42](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6342s)]*
+**[1 Maccabees 2:49-61](/bible/1-maccabees/2#v49)**  *[[1:46:34](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6394s)]*
 
 > <sup>[49](/bible/1-maccabees/2#v49)</sup> Now when the time drew near that Mattathias should die, he said unto his sons, Now hath pride and rebuke gotten strength, and the time of destruction, and the wrath of indignation:
 
@@ -547,7 +547,7 @@ Reading from Webster, "quicken"  *[[1:03:22](https://www.youtube.com/watch?v=_8p
 
 ## In Closing
 
-*[[1:50:56](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6656s)]* All praises, all praises. Well, I pray you'll get some understanding. Stay safe out there, family. A lot of sickness and everything going on. Stay in the spirit. Most of all, remember that healing comes from the Most High, and keep them prayers going. Pray without ceasing is definitely needed in the nation now. All right, so with that we say shalom.
+*[[1:51:28](https://www.youtube.com/watch?v=_8p7oQU0Nnc&t=6688s)]* All praises, all praises. Well, I pray you'll get some understanding. Stay safe out there, family. A lot of sickness and everything going on. Stay in the spirit. Most of all, remember that healing comes from the Most High, and keep them prayers going. Pray without ceasing is definitely needed in the nation now. All right, so with that we say shalom.
 
 ---
 

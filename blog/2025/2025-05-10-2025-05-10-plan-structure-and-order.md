@@ -17,23 +17,23 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "satan"]
 
 ## Introduction
 
-*[[4:51](https://www.youtube.com/watch?v=1P9bJFphf3g&t=291s)]* Shalom. Happy Sabbath to our brothers online. Our sisters online. Brothers here. Sisters, happy Sabbath to all of you. I was watching Captain Matthew class this morning. Great class by the way. Captain Matthew, Deacon Labachaa, great class. Deacon Labachaa and Captain Matthew did not talk, but they teach about the same spirit. Our people is destroyed. And guess what? I'm going to follow that same path. I didn't talk to Deacon Labachaa. I didn't talk to Captain Matthew. That's how the spirit work. My class going to be close to the same path. But before we jump to it, you know me, I got to talk about the news a little bit cuz I know you guys don't watch the news.
+*[[5:46](https://www.youtube.com/watch?v=1P9bJFphf3g&t=346s)]* Shalom. Happy Sabbath to our brothers online. Our sisters online. Brothers here. Sisters, happy Sabbath to all of you. I was watching Captain Matthew class this morning. Great class by the way. Captain Matthew, Deacon Labachaa, great class. Deacon Labachaa and Captain Matthew did not talk, but they teach about the same spirit. Our people is destroyed. And guess what? I'm going to follow that same path. I didn't talk to Deacon Labachaa. I didn't talk to Captain Matthew. That's how the spirit work. My class going to be close to the same path. But before we jump to it, you know me, I got to talk about the news a little bit cuz I know you guys don't watch the news.
 
 ## Scriptures Opened
 
-*[[7:48](https://www.youtube.com/watch?v=1P9bJFphf3g&t=468s)]* **In The News: A Fox report: "Clashes between the Indian and Pakistani military are escalating as India targets Pakistan's air defenses. As Fox's Stephanie Bennett reports, it's a sign that more air strikes could be coming."** — India and Pakistan this week they exchange missile. Hey, I don't know about you, I'm happy as hell. I'm excited. And I don't want no ceasefires. I want them to continue bum each other. Cuz I understand we understand through war our salvation is going to come. Yeah, that's a good thing. For those of you who don't know India accused Pakistan hiding terrorists. They got terrorist group inside Pakistan. India decide to bomb them. Pakistan decide to retaliate. And by the way, those two, they have a history of war. He just happened to start again this week, which is a beautiful thing. And I'm going to show to you is in the scriptures.
+*[[7:54](https://www.youtube.com/watch?v=1P9bJFphf3g&t=474s)]* **In The News: A Fox report: "Clashes between the Indian and Pakistani military are escalating as India targets Pakistan's air defenses. As Fox's Stephanie Bennett reports, it's a sign that more air strikes could be coming."** — India and Pakistan this week they exchange missile. Hey, I don't know about you, I'm happy as hell. I'm excited. And I don't want no ceasefires. I want them to continue bum each other. Cuz I understand we understand through war our salvation is going to come. Yeah, that's a good thing. For those of you who don't know India accused Pakistan hiding terrorists. They got terrorist group inside Pakistan. India decide to bomb them. Pakistan decide to retaliate. And by the way, those two, they have a history of war. He just happened to start again this week, which is a beautiful thing. And I'm going to show to you is in the scriptures.
 
-*[[10:15](https://www.youtube.com/watch?v=1P9bJFphf3g&t=615s)]* **In The News: A report on Sudan: "Third consecutive day, people in the eastern city of Port Sudan woke up to plumes of smoke over its skies. Drone attacks by the paramilitary rapid support forces targeted a hotel near the residence of the army chief, the airport."** — Those are wars the media do not cover. And you want to know why? Because it's our people's dying. And you know who funded these wars? America, Russia, France, the European Union, the European countries, they're the one who funed these wars. Remember what Donald Trump said before he become president? I'm going to stop all the wars. Because Donald Trump been bought. It doesn't matter what you say you're going to do before you get in the seat. Once you get in that seat, that same spirit jump on you. For those of you who don't know, there is big money in war. Billions. People get filthy rich in war. So you think war is going to stop? No, it's going to increase.
+*[[10:18](https://www.youtube.com/watch?v=1P9bJFphf3g&t=618s)]* **In The News: A report on Sudan: "Third consecutive day, people in the eastern city of Port Sudan woke up to plumes of smoke over its skies. Drone attacks by the paramilitary rapid support forces targeted a hotel near the residence of the army chief, the airport."** — Those are wars the media do not cover. And you want to know why? Because it's our people's dying. And you know who funded these wars? America, Russia, France, the European Union, the European countries, they're the one who funed these wars. Remember what Donald Trump said before he become president? I'm going to stop all the wars. Because Donald Trump been bought. It doesn't matter what you say you're going to do before you get in the seat. Once you get in that seat, that same spirit jump on you. For those of you who don't know, there is big money in war. Billions. People get filthy rich in war. So you think war is going to stop? No, it's going to increase.
 
 *[[12:58](https://www.youtube.com/watch?v=1P9bJFphf3g&t=778s)]* **In The News: A report on Ethiopia: "We begin with the latest developments from the Horn of Africa, where one of the world's deadliest conflicts may be reigniting."** — Those are things that they don't cover. What I'm showing you, there is war going all over this earth.
 
-*[[13:55](https://www.youtube.com/watch?v=1P9bJFphf3g&t=835s)]* **In The News: A report on Gaza: "From north to south, there's no safe place. As Israel pounds Gaza with attacks, no pause since it ended the ceasefire last month."** — Some of you forgot Amalek still killing the Palestinian over there. When you guys watching this, keep in mind they're going to do the same thing to us. Oh yes, it will come in America. As a matter of fact, it's already here. I'm telling you that thing you guys call civil right, freedom of speech. There is no such a thing. Donald Trump proved to you there is no such a thing.
+*[[14:44](https://www.youtube.com/watch?v=1P9bJFphf3g&t=884s)]* **In The News: A report on Gaza: "From north to south, there's no safe place. As Israel pounds Gaza with attacks, no pause since it ended the ceasefire last month."** — Some of you forgot Amalek still killing the Palestinian over there. When you guys watching this, keep in mind they're going to do the same thing to us. Oh yes, it will come in America. As a matter of fact, it's already here. I'm telling you that thing you guys call civil right, freedom of speech. There is no such a thing. Donald Trump proved to you there is no such a thing.
 
-*[[15:53](https://www.youtube.com/watch?v=1P9bJFphf3g&t=953s)]* Congress tried to pass a law. They tried to write a law that say if you boycott Israel, you face jail. But some hardcore Republican who actually believe in that garbage that Donald Trump is pushing, America first, they're the one who go against it. But guess what? It's going to pass. I'm telling y'all, the whole United States government been bought by Amalek. Amalek do whatever the hell they want. So don't think they're not going to come after us. They coming after us.
+*[[16:14](https://www.youtube.com/watch?v=1P9bJFphf3g&t=974s)]* Congress tried to pass a law. They tried to write a law that say if you boycott Israel, you face jail. But some hardcore Republican who actually believe in that garbage that Donald Trump is pushing, America first, they're the one who go against it. But guess what? It's going to pass. I'm telling y'all, the whole United States government been bought by Amalek. Amalek do whatever the hell they want. So don't think they're not going to come after us. They coming after us.
 
 <div class="reading">
 
-Reading from US bill to ban Israel boycott faces right-wing backlash over free speech  *[[17:43](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1063s)]*
+Reading from US bill to ban Israel boycott faces right-wing backlash over free speech  *[[18:24](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1104s)]*
 
 > US bill to ban Israel boycott faces right-wing backlash over free speech. Allies of US President Donald Trump voice opposition to a bipartisan proposal that would expand a law that punishes boycotting Israel.
 
@@ -46,19 +46,19 @@ Reading from US bill to ban Israel boycott faces right-wing backlash over free s
 </div>
 
 
-*[[20:50](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1250s)]* **In The News: The Gaza report: "The suffering goes far beyond the injuries and deaths from the strikes. It's been a month since any humanitarian aid got in."** — So now you see this black people forgot stuff like this. The Arab world is not forgotten stuff like this. You got Saudi Arabia don't say nothing. You got Qatar don't say nothing. None of them say nothing. But you think they forgotten this? You know what they're doing right now? They're plotting. The only people that forget is Negroes. Black people is the only one who forgot. We forgot. We totally forgot what this beast done to our people and continue done to our people today.
+*[[20:59](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1259s)]* **In The News: The Gaza report: "The suffering goes far beyond the injuries and deaths from the strikes. It's been a month since any humanitarian aid got in."** — So now you see this black people forgot stuff like this. The Arab world is not forgotten stuff like this. You got Saudi Arabia don't say nothing. You got Qatar don't say nothing. None of them say nothing. But you think they forgotten this? You know what they're doing right now? They're plotting. The only people that forget is Negroes. Black people is the only one who forgot. We forgot. We totally forgot what this beast done to our people and continue done to our people today.
 
 *[[22:45](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1365s)]* **In The News: A report on the Congo: "This is M23, an armed rebel group gaining ground in the Democratic Republic of Congo. The Congolese government says they're the puppet army of its neighbor and enemy, Rwanda, sent to plunder the country's wealth."** — The war in the Congo has been going on for 25 years. For those of you who don't know, the M23 is backed up by Rwanda, the Rwanda government. They claim they're fighting for the people, but the government of the Congo said no, they helping rob the country.
 
 *[[26:06](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1566s)]* **In The News: The Congo report: "The DRC is home to huge mineral deposits. In fact, it has more than half of the known reserves of cobalt in the world."** — One country. No, Africa is 54 country.
 
-*[[27:05](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1625s)]* **In The News: The Congo report: "In 2022, the DRC exported $28.5 billion worth of goods."** — Now stop. I want you to think. So now Congo export 28.5 billions, one country, one mineral. They're dirt poor. Now when you look at Tesla, what is that guy name? Elon Musk. Where did Elon Musk get his stuff for Tesla? In the Congo. The people that those thing belong to get zero. Who do you think finance these wars? Because this corporation understand something you don't. If we do not finance these wars the government is going to make us pay the fair price. The country where he get his stuff from, a woman cannot feed her children. Now you know why they want to kill Ibrahim. They want to kill him because he come and he said, "No, we're going to stop doing this."
+*[[26:54](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1614s)]* **In The News: The Congo report: "In 2022, the DRC exported $28.5 billion worth of goods."** — Now stop. I want you to think. So now Congo export 28.5 billions, one country, one mineral. They're dirt poor. Now when you look at Tesla, what is that guy name? Elon Musk. Where did Elon Musk get his stuff for Tesla? In the Congo. The people that those thing belong to get zero. Who do you think finance these wars? Because this corporation understand something you don't. If we do not finance these wars the government is going to make us pay the fair price. The country where he get his stuff from, a woman cannot feed her children. Now you know why they want to kill Ibrahim. They want to kill him because he come and he said, "No, we're going to stop doing this."
 
-*[[29:46](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1786s)]* **In The News: The Congo report: "There's also huge deposits of lithium, gold, diamond, zinc, tin, and coltan."** — Guess what? They just found out those stuff in Haiti. That's why France, America, that's why they finance those so-called gang to terrorize the people. The white men got to go.
+*[[30:36](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1836s)]* **In The News: The Congo report: "There's also huge deposits of lithium, gold, diamond, zinc, tin, and coltan."** — Guess what? They just found out those stuff in Haiti. That's why France, America, that's why they finance those so-called gang to terrorize the people. The white men got to go.
 
-*[[30:44](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1844s)]* **In The News: The Congo report: "DRC is only mining a tiny fraction of the reported $25 trillion worth of untapped natural resources."** — 25 trillion untapped. They didn't even touch that yet. Keep in mind brothers, that's one country in the continent. There's 53 more country in the continent. Now you see why the war is not going to stop. Why? The white man is the devil.
+*[[31:06](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1866s)]* **In The News: The Congo report: "DRC is only mining a tiny fraction of the reported $25 trillion worth of untapped natural resources."** — 25 trillion untapped. They didn't even touch that yet. Keep in mind brothers, that's one country in the continent. There's 53 more country in the continent. Now you see why the war is not going to stop. Why? The white man is the devil.
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[32:48](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1968s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[33:17](https://www.youtube.com/watch?v=1P9bJFphf3g&t=1997s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 
@@ -73,17 +73,17 @@ Reading from US bill to ban Israel boycott faces right-wing backlash over free s
 > <sup>[6](/bible/obadiah/1#v6)</sup> How are the things of Esau searched out! how are his hidden things sought up!
 
 
-*[[35:46](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2146s)]* **In The News: The Congo report: "The United Nations has said that Rwanda uses M23 as a way to extract minerals and export them for profit."** — And they also say they're the one who financing these groups to terrorize the country, terrorize the people while in the back they're stealing the resources. Let me tell you something, man. I pray one day, I don't even want the whole 54, just half of those puppet government in the country of Africa can be like Ibrahim Traoré. But I have a problem with Ibrahim Traoré. I'm going to show what my problem is.
+*[[36:55](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2215s)]* **In The News: The Congo report: "The United Nations has said that Rwanda uses M23 as a way to extract minerals and export them for profit."** — And they also say they're the one who financing these groups to terrorize the country, terrorize the people while in the back they're stealing the resources. Let me tell you something, man. I pray one day, I don't even want the whole 54, just half of those puppet government in the country of Africa can be like Ibrahim Traoré. But I have a problem with Ibrahim Traoré. I'm going to show what my problem is.
 
 *[[37:37](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2257s)]* **In The News: A report on Ibrahim Traoré's trip to Russia: "His aircraft was guided so that nothing happened to him. If something happened to this man, you touch the entire Africa."** — I'm telling you, they tried to kill this dude right there. So now he said if something happened to him, you touch your whole Africa.
 
 *[[38:41](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2321s)]* **In The News: A sister on the African Union: "Many people believe that the African Union was built to unite the African continent, to protect our sovereignty and to defend our future. But today, in the heart of West Africa, one of the few leaders calling for true independence is being isolated. Not by France and not by the US, but by the African Union itself."** — The African Union was created to unite Africa. Right now you got a leader who rise up who said no to America, no to the west. The same African Union turn against them. He's the proof that the whole continent full of puppet government. The African Union do not control by Africa. It's controlled by America, by France. Is controlled by the West. All of them is a bunch of puppet. Not this guy. This guy say nope. Now they tried to kill him at least 20 time already.
 
-*[[41:30](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2490s)]* Now, I say earlier this is my problem. I love Ibrahim Traoré in Burkina Faso. Love what he's doing. This is my problem. The American Pope. This devil right here. That's the devil right there. That's the Antichrist right there. So, some of you want to know what the devil look like. There you go. That's the devil. Now, this what I'm about to say is for all the African leaders, especially Ibrahim Traoré. Since you're not a you're not one of those puppet leaders. I want you to pay attention to this. This is my message to continent of Africa.
+*[[41:54](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2514s)]* Now, I say earlier this is my problem. I love Ibrahim Traoré in Burkina Faso. Love what he's doing. This is my problem. The American Pope. This devil right here. That's the devil right there. That's the Antichrist right there. So, some of you want to know what the devil look like. There you go. That's the devil. Now, this what I'm about to say is for all the African leaders, especially Ibrahim Traoré. Since you're not a you're not one of those puppet leaders. I want you to pay attention to this. This is my message to continent of Africa.
 
 <div class="reading">
 
-Reading from Christianity is booming in Africa. What it means for the Catholic Church's next pope  *[[43:37](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2617s)]*
+Reading from Christianity is booming in Africa. What it means for the Catholic Church's next pope  *[[43:58](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2638s)]*
 
 > Christianity is booming in Africa. What it means for the Catholic Church's next pope.
 
@@ -96,7 +96,7 @@ Reading from Christianity is booming in Africa. What it means for the Catholic C
 
 <div class="reading">
 
-Reading from NPR: About 333,000 children were abused within France's Catholic Church, a report finds  *[[46:32](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2792s)]*
+Reading from NPR: About 333,000 children were abused within France's Catholic Church, a report finds  *[[47:01](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2821s)]*
 
 > About 333,000 children were abused within France's Catholic Church, a report finds.
 
@@ -105,11 +105,11 @@ Reading from NPR: About 333,000 children were abused within France's Catholic Ch
 </div>
 
 
-*[[49:57](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2997s)]* So, we're going to talk about plan, structure, and order. So, Bishop start in 2003 because Bishop had a plan. What is the definition of a plan? Because I think all three of them work together.
+*[[49:59](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2999s)]* So, we're going to talk about plan, structure, and order. So, Bishop start in 2003 because Bishop had a plan. What is the definition of a plan? Because I think all three of them work together.
 
 <div class="reading">
 
-Reading from Definitions of plan, structure and order  *[[49:57](https://www.youtube.com/watch?v=1P9bJFphf3g&t=2997s)]*
+Reading from Definitions of plan, structure and order  *[[50:37](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3037s)]*
 
 > The definition of plan: one, a detailed proposal for doing or achieving something.
 
@@ -126,7 +126,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 </div>
 
 
-**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[53:11](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3191s)]*
+**[Ezra 4:1-5](/bible/ezra/4#v1)**  *[[54:05](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3245s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -155,7 +155,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - to frustrate their purpose: I know some of you are frustrated. If you frustrated doing the work, the enemy is winning. We cannot allow the enemy, the adversary to win. Brothers, we in a path. We going to stand that path by any means. So, they're trying to discourage us to do the work.
 
 
-**[Nehemiah 1:3-4](/bible/nehemiah/1#v3)**  *[[1:01:32](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3692s)]*
+**[Nehemiah 1:3-4](/bible/nehemiah/1#v3)**  *[[1:01:36](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3696s)]*
 
 > <sup>[3](/bible/nehemiah/1#v3)</sup> And they said unto me, The remnant that are left of the captivity there in the province are in great affliction and reproach: the wall of Jerusalem also is broken down, and the gates thereof are burned with fire.
 
@@ -170,26 +170,26 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 
 *[[1:04:03](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3843s)]* **In The News: A video of young women: "I had two abortions this year." "I had like eight abortions in total."** — Eight abortion. And she look like what? She's in what? 25, 24? Eight abortion. We are a wall that's burned. We are the wall that's broken down.
 
-**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[1:05:37](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3937s)]*
+**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[1:06:14](https://www.youtube.com/watch?v=1P9bJFphf3g&t=3974s)]*
 
 > <sup>[10](/bible/nehemiah/2#v10)</sup> When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
 - that there was come a man to seek the welfare of the children of Israel: So you see, brothers, our forefather Nehemiah come to rebuild the wall to seek the welfare of the children of Israel. That's a prophet. That's a brother that's love his people. That's our job. Our job is to seek the welfare of our people. Our people first, brothers. That's your first mindset. Always seek the welfare of your people first. Hell about everybody else. Everybody else don't give a damn about you. Why should you give a damn about them?
 
 
-**[1 Maccabees 5:1](/bible/1-maccabees/5#v1)**  *[[1:07:29](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4049s)]*
+**[1 Maccabees 5:1](/bible/1-maccabees/5#v1)**  *[[1:08:05](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4085s)]*
 
 > <sup>[1](/bible/1-maccabees/5#v1)</sup> Now when the nations round about heard that the altar was built, and the sanctuary renewed as before, it displeased them very much.
 
 
-**[Nehemiah 4:10-11](/bible/nehemiah/4#v10)**  *[[1:08:17](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4097s)]*
+**[Nehemiah 4:10-11](/bible/nehemiah/4#v10)**  *[[1:09:14](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4154s)]*
 
 > <sup>[10](/bible/nehemiah/4#v10)</sup> And Judah said, The strength of the bearers of burdens is decayed, and there is much rubbish; so that we are not able to build the wall.
 >
 > <sup>[11](/bible/nehemiah/4#v11)</sup> And our adversaries said, They shall not know, neither see, till we come in the midst among them, and slay them, and cause the work to cease.
 
 
-**[Nehemiah 4:7-8](/bible/nehemiah/4#v7)**  *[[1:09:11](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4151s)]*
+**[Nehemiah 4:7-8](/bible/nehemiah/4#v7)**  *[[1:09:45](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4185s)]*
 
 > <sup>[7](/bible/nehemiah/4#v7)</sup> But it came to pass, that when Sanballat, and Tobiah, and the Arabians, and the Ammonites, and the Ashdodites, heard that the walls of Jerusalem were made up, and that the breaches began to be stopped, then they were very wroth,
 
@@ -200,7 +200,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - And conspired all of them together: Guess what? It's not only the enemy of Israelite who conspire. Some Israelite also conspire with them. You guys forget how Christ died. It wasn't only Rome who killed Christ. The Pharisees, the Sadducees was behind it too. Do you remember what the Pharisees and Sadducees said? Let his blood be on who? On our children. It's got to be a time in this truth where nothing surprise you anymore. Some of you been in the truth four, five, six, seven, 10 years. Why are you surprised? We in attack from all side, brothers. But it's okay. We know they cannot stop this. We got nothing to lose.
 
 
-**[Nehemiah 6:1-4](/bible/nehemiah/6#v1)**  *[[1:13:00](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4380s)]*
+**[Nehemiah 6:1-4](/bible/nehemiah/6#v1)**  *[[1:13:43](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4423s)]*
 
 > <sup>[1](/bible/nehemiah/6#v1)</sup> Now it came to pass, when Sanballat, and Tobiah, and Geshem the Arabian, and the rest of our enemies, heard that I had builded the wall, and that there was no breach left therein; (though at that time I had not set up the doors upon the gates;)
 
@@ -227,12 +227,12 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - and I answered them after the same manner: Listen, Bishop going to give you the same answer. No. Bishop Yawasap going to give you the same answer. No. Hell no. Bishop Kani going to tell you hell no. The deacon going to tell you hell no. The captains going to tell you hell with you.
 
 
-**[Matthew 24:14](/bible/matthew/24#v14)**  *[[1:22:18](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4938s)]*
+**[Matthew 24:14](/bible/matthew/24#v14)**  *[[1:22:27](https://www.youtube.com/watch?v=1P9bJFphf3g&t=4947s)]*
 
 > <sup>[14](/bible/matthew/24#v14)</sup> And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.
 
 
-**[1 Esdras 5:69-70](/bible/1-esdras/5#v69)**  *[[1:24:07](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5047s)]*
+**[1 Esdras 5:69-70](/bible/1-esdras/5#v69)**  *[[1:24:43](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5083s)]*
 
 > <sup>[69](/bible/1-esdras/5#v69)</sup> For we likewise, as ye, do obey your Lord, and do sacrifice unto him from the days of Azbazareth the king of the Assyrians, who brought us hither.
 >
@@ -241,16 +241,16 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - It is not for us and you to build together: To build what? To build together. In other words, we don't need your damn help. We don't want your damn help. With unity, brothers, we can get anything done. Unity.
 
 
-*[[1:25:17](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5117s)]* This morning as I was watching Deacon Labachaa class, Deacon Labachaa was talking about how they destroy our communities. There was a time we built, we have those stuff, but what they decide to do? They decide to drop bomb on us. And after that they say, "Yeah, black people is a bunch of lazy people." Isn't that the same thing they do in Africa? "Oh, look at these African countries. They're dead poor because they got bad government." That devil, because you behind it. But now, for the first time in the history of the world, God is raising up a people that you cannot shake. God raising up leaders that you won't be able to shake. These leaders you see in the screen today, you're not going to be able to turn these leaders cuz these leaders love their people. These leaders understand that people come first.
+*[[1:25:45](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5145s)]* This morning as I was watching Deacon Labachaa class, Deacon Labachaa was talking about how they destroy our communities. There was a time we built, we have those stuff, but what they decide to do? They decide to drop bomb on us. And after that they say, "Yeah, black people is a bunch of lazy people." Isn't that the same thing they do in Africa? "Oh, look at these African countries. They're dead poor because they got bad government." That devil, because you behind it. But now, for the first time in the history of the world, God is raising up a people that you cannot shake. God raising up leaders that you won't be able to shake. These leaders you see in the screen today, you're not going to be able to turn these leaders cuz these leaders love their people. These leaders understand that people come first.
 
-**[2 Corinthians 4:11-12](/bible/2-corinthians/4#v11)**  *[[1:27:06](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5226s)]*
+**[2 Corinthians 4:11-12](/bible/2-corinthians/4#v11)**  *[[1:27:52](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5272s)]*
 
 > <sup>[11](/bible/2-corinthians/4#v11)</sup> For we which live are alway delivered unto death for Jesus’ sake, that the life also of Jesus might be made manifest in our mortal flesh.
 >
 > <sup>[12](/bible/2-corinthians/4#v12)</sup> So then death worketh in us, but life in you.
 
 
-**[1 Esdras 5:70-73](/bible/1-esdras/5#v70)**  *[[1:29:43](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5383s)]*
+**[1 Esdras 5:70-73](/bible/1-esdras/5#v70)**  *[[1:30:32](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5432s)]*
 
 > <sup>[70](/bible/1-esdras/5#v70)</sup> Then Zorobabel and Jesus and the chief of the families of Israel said unto them, It is not for us and you to build together an house unto the Lord our God.
 >
@@ -267,9 +267,9 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - And by their secret plots: All the nation got secret plot against us.
 
 
-*[[1:31:38](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5498s)]* Let me tell you something, right? When you look at black movements, You got the Black Panthers. All of them got stopped. They kill. You got Martin King, you got Malcolm X, you got Marcus Garvey. You got Patrice Lumumba. You got Thomas Sankara. You got Steve Biko. By the way, a lot of people don't talk about Steve Biko. Steve Biko is actually the one who start that movement in South Africa. He got killed first. People know about Nelson Mandela but you got Steve Biko. All those who were great leaders, but they all get take down. There's a new movement in the earth. There's a new movement called the Israelites. This movement, that's the movement that they're not going to be able to stop. These men you're looking at, they're different. Is impossible to stop these leaders. Yes, some of them will get take out. No question about that. That movement cannot stop. The move is only going to increase, brothers. Instead of fighting, instead of hating on us, slander us, imagine they get their mind right. That's our prayers here in IUIC. Pray one day all these camps get their mind right. Because listen, we don't hate our brothers. They might hate us, but we understand the mission. We understand they are our brothers. Right now their mind just not right. They just got the devil on them. They just got to repent and get their mind right. We follow everything this book say. Whatever the Bible say, that's what we do. That's why Most High God bless us. That's why you mad.
+*[[1:32:16](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5536s)]* Let me tell you something, right? When you look at black movements, You got the Black Panthers. All of them got stopped. They kill. You got Martin King, you got Malcolm X, you got Marcus Garvey. You got Patrice Lumumba. You got Thomas Sankara. You got Steve Biko. By the way, a lot of people don't talk about Steve Biko. Steve Biko is actually the one who start that movement in South Africa. He got killed first. People know about Nelson Mandela but you got Steve Biko. All those who were great leaders, but they all get take down. There's a new movement in the earth. There's a new movement called the Israelites. This movement, that's the movement that they're not going to be able to stop. These men you're looking at, they're different. Is impossible to stop these leaders. Yes, some of them will get take out. No question about that. That movement cannot stop. The move is only going to increase, brothers. Instead of fighting, instead of hating on us, slander us, imagine they get their mind right. That's our prayers here in IUIC. Pray one day all these camps get their mind right. Because listen, we don't hate our brothers. They might hate us, but we understand the mission. We understand they are our brothers. Right now their mind just not right. They just got the devil on them. They just got to repent and get their mind right. We follow everything this book say. Whatever the Bible say, that's what we do. That's why Most High God bless us. That's why you mad.
 
-**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:36:49](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5809s)]*
+**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:37:21](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5841s)]*
 
 > <sup>[7](/bible/genesis/4#v7)</sup> If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him.
 
@@ -278,7 +278,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - and if thou doest not well, sin lieth at the door: But if you don't do well, Satan is at your door. You're not accepted because you didn't do well. When you going to wake up, remove Satan from your door. You want to know the secret sauce? I just give it to y'all.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:38:58](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5938s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:39:18](https://www.youtube.com/watch?v=1P9bJFphf3g&t=5958s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -287,19 +287,19 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - and great fear fell upon them which saw them: Guess what? Isn't that what just happened in France? Great fear fell our enemies because they say, "Listen, we cannot let them continue wake up the people. We got to stop them. We got to shut the school down." You see, the enemy know who we are. The enemy understand, "Hey, listen, they're going to turn back everything we've been doing to them." The enemy know the magnitude of what we're doing. And that's why I said some of you brothers stop playing game. You are part of the biggest movement that's ever happened in the planet earth.
 
 
-**[Matthew 24:13](/bible/matthew/24#v13)**  *[[1:40:34](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6034s)]*
+**[Matthew 24:13](/bible/matthew/24#v13)**  *[[1:41:20](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6080s)]*
 
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
 - But he that shall endure unto the end: What is the key in there? Endure to the end. Correction is coming. Endure to the end. Tribulation is coming. Endure to the end. Death is coming. Endure to the end. Do not let nothing take your blessing away. Nothing. Some of you let a big butt woman take your blessing away. Some of you let money take your blessing away. Some of you let your job take your blessing away. Everything will pass. The kingdom of God will never pass. That's what you should be part of.
 
 
-**[Sirach 48:1](/bible/sirach/48#v1)**  *[[1:42:43](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6163s)]*
+**[Sirach 48:1](/bible/sirach/48#v1)**  *[[1:42:54](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6174s)]*
 
 > <sup>[1](/bible/sirach/48#v1)</sup> Then stood up Elias the prophet as fire, and his word burned like a lamp.
 
 
-**[Psalms 19:3-4](/bible/psalms/19#v3)**  *[[1:47:15](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6435s)]*
+**[Psalms 19:3-4](/bible/psalms/19#v3)**  *[[1:48:09](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6489s)]*
 
 > <sup>[3](/bible/psalms/19#v3)</sup> There is no speech nor language, where their voice is not heard.
 >
@@ -308,7 +308,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - Their line is gone out through all the earth: The gospel is going out through all the earth. That's what we is doing.
 
 
-**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[1:49:14](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6554s)]*
+**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[1:49:21](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6561s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 
@@ -321,7 +321,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - walk ye in it: Keep the law. Repent. Keep the law. Walk in it.
 
 
-**[Revelation 12:15](/bible/revelation/12#v15)**  *[[1:50:05](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6605s)]*
+**[Revelation 12:15](/bible/revelation/12#v15)**  *[[1:51:05](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6665s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -330,28 +330,28 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - that he might cause her to be carried away of the flood: And guess what? Some of you, I hate to say, but some of you will get carried away by the flood because some of you just love the flood. You love the lies.
 
 
-**[Hebrews 13:9](/bible/hebrews/13#v9)**  *[[1:55:55](https://www.youtube.com/watch?v=1P9bJFphf3g&t=6955s)]*
+**[Hebrews 13:9](/bible/hebrews/13#v9)**  *[[1:56:54](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7014s)]*
 
 > <sup>[9](/bible/hebrews/13#v9)</sup> Be not carried about with divers and strange doctrines. For it is a good thing that the heart be established with grace; not with meats, which have not profited them that have been occupied therein.
 
 - Be not carried about with divers and strange doctrines: Strange doctrine. Don't be carried away by strange doctrine.
 
 
-**[Ephesians 4:14](/bible/ephesians/4#v14)**  *[[1:57:03](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7023s)]*
+**[Ephesians 4:14](/bible/ephesians/4#v14)**  *[[1:57:46](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7066s)]*
 
 > <sup>[14](/bible/ephesians/4#v14)</sup> That we henceforth be no more children, tossed to and fro, and carried about with every wind of doctrine, by the sleight of men, and cunning craftiness, whereby they lie in wait to deceive;
 
 - tossed to and fro: You should not be tossed to and fro by no religion out here. You should not be shaken by none of this religion. Talking about this is a new pope. Let's celebrate this American. I don't give a damn who he is. When is the last time America have ever done anything good for black people? What the hell are we celebrating?
 
 
-**[Psalms 85:11](/bible/psalms/85#v11)**  *[[1:58:46](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7126s)]*
+**[Psalms 85:11](/bible/psalms/85#v11)**  *[[1:58:53](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7133s)]*
 
 > <sup>[11](/bible/psalms/85#v11)</sup> Truth shall spring out of the earth; and righteousness shall look down from heaven.
 
 - Truth shall spring out of the earth: The truth is going to swallow every lies. That's our job, brothers, is to push the truth, to swallow every lies out here. Telling our people it's okay to have abortion. Eight abortion. A young sister that's not even 30 years old yet. We are the only one who can change those stuff, these things that happen in the black community.
 
 
-**[Isaiah 59:19](/bible/isaiah/59#v19)**  *[[1:59:44](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7184s)]*
+**[Isaiah 59:19](/bible/isaiah/59#v19)**  *[[1:59:40](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7180s)]*
 
 > <sup>[19](/bible/isaiah/59#v19)</sup> So shall they fear the name of the Lord from the west, and his glory from the rising of the sun. When the enemy shall come in like a flood, the Spirit of the Lord shall lift up a standard against him.
 
@@ -360,33 +360,33 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - the Spirit of the Lord shall lift up a standard against him: That's what we seeing right now, brothers. We are the last hope. We are the nation last hope. Our people is destroyed out there. You are the last hope. So guess what? Do not disappoint them.
 
 
-**[Deuteronomy 7:1](/bible/deuteronomy/7#v1)**  *[[2:00:32](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7232s)]*
+**[Deuteronomy 7:1](/bible/deuteronomy/7#v1)**  *[[2:01:13](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7273s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 
 - and hath cast out many nations before thee: Most going to cast out all these nation from among us.
 
 
-**[Deuteronomy 7:3](/bible/deuteronomy/7#v3)**  *[[2:01:37](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7297s)]*
+**[Deuteronomy 7:3](/bible/deuteronomy/7#v3)**  *[[2:01:40](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7300s)]*
 
 > <sup>[3](/bible/deuteronomy/7#v3)</sup> Neither shalt thou make marriages with them; thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.
 
 - Neither shalt thou make marriages with them: You should not make marriage with this nation. We got to apply all these laws. All these laws must apply.
 
 
-**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[2:02:29](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7349s)]*
+**[2 Esdras 6:55](/bible/2-esdras/6#v55)**  *[[2:02:41](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7361s)]*
 
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes.
 
 - because thou madest the world for our sakes: The world was made for our sake.
 
 
-**[Leviticus 20:24](/bible/leviticus/20#v24)**  *[[2:02:29](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7349s)]*
+**[Leviticus 20:24](/bible/leviticus/20#v24)**  *[[2:02:56](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7376s)]*
 
 > <sup>[24](/bible/leviticus/20#v24)</sup> But I have said unto you, Ye shall inherit their land, and I will give it unto you to possess it, a land that floweth with milk and honey: I am the Lord your God, which have separated you from other people.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[2:02:29](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7349s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[2:03:19](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7399s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 >
@@ -395,7 +395,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - He hath not dealt so with any nation: God had not dealt so with no nation except the Israelite.
 
 
-**[Romans 3:1-4](/bible/romans/3#v1)**  *[[2:03:36](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7416s)]*
+**[Romans 3:1-4](/bible/romans/3#v1)**  *[[2:04:03](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7443s)]*
 
 > <sup>[1](/bible/romans/3#v1)</sup> What advantage then hath the Jew? or what profit is there of circumcision?
 
@@ -416,9 +416,9 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - God forbid: Hey, you know another word for God forbid? We don't give a damn. But we know Jesus only died for the children of Israel. And we know the kingdom of heaven is only for the children of Israel. All the nations outside of the 12 tribes, all of you going to slavery. Oh, you don't believe? I don't give a damn.
 
 
-*[[2:07:06](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7626s)]* Let's talk about order, right? So, Bishop have the plan. So Bishop start, then brothers start coming and brothers built. We build the walls. The walls has been burned down. We rebuild the nation of Israel. But guess what, brothers? For you to rebuild something there's got to be order. Where there's no order, there is chaos.
+*[[2:07:20](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7640s)]* Let's talk about order, right? So, Bishop have the plan. So Bishop start, then brothers start coming and brothers built. We build the walls. The walls has been burned down. We rebuild the nation of Israel. But guess what, brothers? For you to rebuild something there's got to be order. Where there's no order, there is chaos.
 
-**[Psalms 50:21](/bible/psalms/50#v21)**  *[[2:07:06](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7626s)]*
+**[Psalms 50:21](/bible/psalms/50#v21)**  *[[2:08:02](https://www.youtube.com/watch?v=1P9bJFphf3g&t=7682s)]*
 
 > <sup>[21](/bible/psalms/50#v21)</sup> These things hast thou done, and I kept silence; thou thoughtest that I was altogether such an one as thyself: but I will reprove thee, and set them in order before thine eyes.
 
@@ -442,7 +442,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - O nation not desired: Everybody hate our guts. Black men, we are the most hated men in the planet Earth. You don't see how we killing each other like it's nothing? Killing each other and go have breakfast like it's normal. That's how much we hated in the earth. We hate each other. We hate ourselves.
 
 
-**[Titus 1:5-11](/bible/titus/1#v5)**  *[[2:16:11](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8171s)]*
+**[Titus 1:5-11](/bible/titus/1#v5)**  *[[2:16:53](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8213s)]*
 
 > <sup>[5](/bible/titus/1#v5)</sup> For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:
 
@@ -487,7 +487,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - for filthy lucre's sake: It's all about making money. "I'm going to use Bishop Nathanyel to make money so my name can come out. It's not about my people. I want to get paid." Listen, man. You got us twisted. You totally mistaken. You got the wrong group, my friend.
 
 
-**[Titus 1:15-16](/bible/titus/1#v15)**  *[[2:22:36](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8556s)]*
+**[Titus 1:15-16](/bible/titus/1#v15)**  *[[2:23:25](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8605s)]*
 
 > <sup>[15](/bible/titus/1#v15)</sup> Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
 >
@@ -496,7 +496,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - but in works they deny him: It's by their work you're going to know who they are, brothers. They say they know God. But when you see their works, they deny God.
 
 
-**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[2:25:08](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8708s)]*
+**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[2:25:30](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8730s)]*
 
 > <sup>[4](/bible/zechariah/11#v4)</sup> Thus saith the Lord my God; Feed the flock of the slaughter;
 
@@ -505,14 +505,14 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 > <sup>[5](/bible/zechariah/11#v5)</sup> Whose possessors slay them, and hold themselves not guilty: and they that sell them say, Blessed be the Lord; for I am rich: and their own shepherds pity them not.
 
 
-**[Wisdom of Solomon 8:14](/bible/wisdom-of-solomon/8#v14)**  *[[2:26:11](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8771s)]*
+**[Wisdom of Solomon 8:14](/bible/wisdom-of-solomon/8#v14)**  *[[2:27:03](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8823s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/8#v14)</sup> I shall set the people in order, and the nations shall be subject unto me.
 
 - I shall set the people in order: And brothers, the I here is Most High, right? Is Most High going to come down from heaven and set us in order? Most High is going to use men to set the nation in order. Men like Bishop Nathanyel, Bishop Yawasap, Bishop Kani, the deacons, men like the captains, the officers, soldiers. Those are the men Most High God is going to use to set the people in order. I'm going to prove that.
 
 
-**[1 Peter 1:11](/bible/1-peter/1#v11)**  *[[2:27:19](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8839s)]*
+**[1 Peter 1:11](/bible/1-peter/1#v11)**  *[[2:28:17](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8897s)]*
 
 > <sup>[11](/bible/1-peter/1#v11)</sup> Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow.
 
@@ -521,7 +521,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 - the sufferings of Christ, and the glory that should follow: So the suffering, which is death. What is the glory that should follow? The kingdom. They going to get the kingdom. Those are the same prophets who's back today. Brothers, the spirit of Christ still in these prophets today. That's the proof the spirit of Christ is in these men.
 
 
-**[Wisdom of Solomon 8:14](/bible/wisdom-of-solomon/8#v14)**  *[[2:29:23](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8963s)]*
+**[Wisdom of Solomon 8:14](/bible/wisdom-of-solomon/8#v14)**  *[[2:29:55](https://www.youtube.com/watch?v=1P9bJFphf3g&t=8995s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/8#v14)</sup> I shall set the people in order, and the nations shall be subject unto me.
 
@@ -532,7 +532,7 @@ Reading from Definitions of plan, structure and order  *[[49:57](https://www.you
 
 ## In Closing
 
-*[[2:30:05](https://www.youtube.com/watch?v=1P9bJFphf3g&t=9005s)]* So brothers, always remember our people. Our people, our people, our people. With that, shalom. Happy Sabbath.
+*[[2:30:30](https://www.youtube.com/watch?v=1P9bJFphf3g&t=9030s)]* So brothers, always remember our people. Our people, our people, our people. With that, shalom. Happy Sabbath.
 
 ---
 

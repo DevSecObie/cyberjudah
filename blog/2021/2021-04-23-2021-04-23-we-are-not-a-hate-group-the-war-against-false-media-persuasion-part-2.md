@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 
 ## Scriptures Opened
 
-**[Matthew 11:11-12](/bible/matthew/11#v11)**  *[[6:27](https://www.youtube.com/watch?v=K15HaJ3f880&t=387s)]*
+**[Matthew 11:11-12](/bible/matthew/11#v11)**  *[[6:21](https://www.youtube.com/watch?v=K15HaJ3f880&t=381s)]*
 
 > <sup>[11](/bible/matthew/11#v11)</sup> Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - From the days of John the Baptist until now the kingdom of heaven suffereth violence: The Israelites, all 12 tribes, were suffering violence. The kingdom of heaven is the Israelites, the 12 tribes of Israel.
 
 
-**[Revelation 12:1](/bible/revelation/12#v1)**  *[[10:31](https://www.youtube.com/watch?v=K15HaJ3f880&t=631s)]*
+**[Revelation 12:1](/bible/revelation/12#v1)**  *[[10:53](https://www.youtube.com/watch?v=K15HaJ3f880&t=653s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
     For the commandment is a lamp: For the commandments of God is a lamp. And the law is light: And the laws of God is the light. So that's what this woman had: this woman had the light of God's laws. That's what we are now. We are the light of the world; we will read that next.
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[12:18](https://www.youtube.com/watch?v=K15HaJ3f880&t=738s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[12:38](https://www.youtube.com/watch?v=K15HaJ3f880&t=758s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -74,14 +74,14 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - Praise ye the LORD: And we said, praise the Father for not giving that to any other nation. That's what makes us special, ain't it? God said, well, although you're speaking against my people, I'm only giving them the information and the heritage to fix the planet earth. So that's how he's going to beautify the meek with salvation, because we're going to have the knowledge to fix his earth up.
 
 
-**[Revelation 12:1](/bible/revelation/12#v1)**  *[[17:12](https://www.youtube.com/watch?v=K15HaJ3f880&t=1032s)]*
+**[Revelation 12:1](/bible/revelation/12#v1)**  *[[17:09](https://www.youtube.com/watch?v=K15HaJ3f880&t=1029s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
 - And upon her head a crown of twelve stars: Meaning the head of the 12 tribes of Israel. So this woman represents Israel, and the leaders in this is the stars. The crown represents rulership. So we're going to rule with this wisdom. Why is it using the word stars there? Because a star is an illuminating force. A star is the source of light. We are the stars; you are the stars that's being illuminated.
 
 
-**[Baruch 4:1](/bible/baruch/4#v1)**  *[[18:53](https://www.youtube.com/watch?v=K15HaJ3f880&t=1133s)]*
+**[Baruch 4:1](/bible/baruch/4#v1)**  *[[19:08](https://www.youtube.com/watch?v=K15HaJ3f880&t=1148s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - All they that keep it shall come to life: All they that keep the commandments of God, which is what that woman that we was reading in Revelation was talking about, shall come to life, everlasting life. As y'all can see from that last Passover, the Most High said, nope, I'm bringing my sheep home.
 
 
-**[Baruch 4:1-2](/bible/baruch/4#v1)**  *[[26:35](https://www.youtube.com/watch?v=K15HaJ3f880&t=1595s)]*
+**[Baruch 4:1-2](/bible/baruch/4#v1)**  *[[26:46](https://www.youtube.com/watch?v=K15HaJ3f880&t=1606s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - Turn thee, O Jacob, and take hold of it: When he says turn thee, O Jacob, meaning go come off of the path that you were currently on in wickedness. You're the Israelites. The Lord wants you to turn away from your foolishness, turn away from your temptations, turn away from the evil, turn away from the evil speakers, the liars, the slander, turn away from all that. And take hold of it: And take hold on these commandments, take hold on this Bible.
 
 
-**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[29:37](https://www.youtube.com/watch?v=K15HaJ3f880&t=1777s)]*
+**[Zechariah 9:12-13](/bible/zechariah/9#v12)**  *[[29:15](https://www.youtube.com/watch?v=K15HaJ3f880&t=1755s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - Turn you to the strong hold, ye prisoners of hope: This is why they call us a hate group. What kind of enemy would love to hear us saying this? The enemy gonna sit by, he gonna call you a love group? No, he hate that thing.
 
 
-**[2 Corinthians 10:4](/bible/2-corinthians/10#v4)**  *[[32:51](https://www.youtube.com/watch?v=K15HaJ3f880&t=1971s)]*
+**[2 Corinthians 10:4](/bible/2-corinthians/10#v4)**  *[[33:22](https://www.youtube.com/watch?v=K15HaJ3f880&t=2002s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - But mighty through God: But these weapons that we have are the commandments, and these are the weapons that's mighty. The commandments of God: that's what's going to clean us up, that's what is going to raise us up and build us up and unite us, that's what's going to strengthen us, that's what's going to cause, like Zephaniah 2:1, gather yourselves together. These commandments are mighty through God, which are the weapons that God is using.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[39:24](https://www.youtube.com/watch?v=K15HaJ3f880&t=2364s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[39:27](https://www.youtube.com/watch?v=K15HaJ3f880&t=2367s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - And bringing into captivity every thought to the obedience of Christ: And our job with these weapons here is to bring into captivity every thought to the obedience of Christ. That's what Revelation is talking about. We are going to bring every thought under the obedience of Christ with that rod of iron. That rod of iron is going to bring it all into subjection. Everybody's going to be made to dance to the tune of this Bible or they're going to be dead. That's how it's gonna go down.
 
 
-**[2 Peter 1:19](/bible/2-peter/1#v19)**  *[[41:46](https://www.youtube.com/watch?v=K15HaJ3f880&t=2506s)]*
+**[2 Peter 1:19](/bible/2-peter/1#v19)**  *[[42:14](https://www.youtube.com/watch?v=K15HaJ3f880&t=2534s)]*
 
 > <sup>[19](/bible/2-peter/1#v19)</sup> We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts:
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - As unto a light that shineth in a dark place: What are we? A light that shineth in a dark place. What is the dark place? Our people, the Israelites, that's the dark place. Like the Bible says, for darkness have covered the whole earth, and then it says, and the people gross darkness, meaning the Israelites. We're in complete darkness, our people. That's why they're getting shot down, that's why they're getting murdered, raped, robbed. So we are to take heed, just like we are to be that light in the dark place where our people are.
 
 
-**[Revelation 12:1-3](/bible/revelation/12#v1)**  *[[44:16](https://www.youtube.com/watch?v=K15HaJ3f880&t=2656s)]*
+**[Revelation 12:1-3](/bible/revelation/12#v1)**  *[[45:05](https://www.youtube.com/watch?v=K15HaJ3f880&t=2705s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - For the accuser of our brethren is cast down, which accused them before our God day and night: By calling us a hate group. He accuse us as a hate group day and night. Ain't nothing going to stop it. Got great days ahead of us. So I'm just letting you know we got a lot of battles ahead of us, but the scriptures say we're gonna make it.
 
 
-**[Jeremiah 1:5-6](/bible/jeremiah/1#v5)**  *[[54:07](https://www.youtube.com/watch?v=K15HaJ3f880&t=3247s)]*
+**[Jeremiah 1:5-6](/bible/jeremiah/1#v5)**  *[[55:01](https://www.youtube.com/watch?v=K15HaJ3f880&t=3301s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - Then said I, Ah, Lord GOD! behold, I cannot speak: for I am a child: That's how we feel in here. We feel like there's no significance. No, you're very significant.
 
 
-**[Revelation 10:8-11](/bible/revelation/10#v8)**  *[[1:00:05](https://www.youtube.com/watch?v=K15HaJ3f880&t=3605s)]*
+**[Revelation 10:8-11](/bible/revelation/10#v8)**  *[[1:00:20](https://www.youtube.com/watch?v=K15HaJ3f880&t=3620s)]*
 
 > <sup>[8](/bible/revelation/10#v8)</sup> And the voice which I heard from heaven spake unto me again, and said, Go and take the little book which is open in the hand of the angel which standeth upon the sea and upon the earth.
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - Thou must prophesy again before many peoples, and nations, and tongues, and kings: Thou, John, you died on the island. That's letting you know that these spirits are back here today. So just like John was, just like you, you ain't no different from John, all of us. Now how are we going to prophesy? By being that illuminating light to our people.
 
 
-**[Ezekiel 3:1-3](/bible/ezekiel/3#v1)**  *[[1:02:42](https://www.youtube.com/watch?v=K15HaJ3f880&t=3762s)]*
+**[Ezekiel 3:1-3](/bible/ezekiel/3#v1)**  *[[1:03:24](https://www.youtube.com/watch?v=K15HaJ3f880&t=3804s)]*
 
 > <sup>[1](/bible/ezekiel/3#v1)</sup> Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel.
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 > <sup>[3](/bible/ezekiel/3#v3)</sup> And he said unto me, Son of man, cause thy belly to eat, and fill thy bowels with this roll that I give thee. Then did I eat it; and it was in my mouth as honey for sweetness.
 
 
-**[Ezekiel 3:1-3](/bible/ezekiel/3#v1)**  *[[1:08:07](https://www.youtube.com/watch?v=K15HaJ3f880&t=4087s)]*
+**[Ezekiel 3:1-3](/bible/ezekiel/3#v1)**  *[[1:08:09](https://www.youtube.com/watch?v=K15HaJ3f880&t=4089s)]*
 
 > <sup>[1](/bible/ezekiel/3#v1)</sup> Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel.
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - Then did I eat it; and it was in my mouth as honey for sweetness: So when I ate it, it was in my mouth for sweetness, because I learned that I'm going to get the kingdom.
 
 
-**[Ezekiel 3:4-5](/bible/ezekiel/3#v4)**  *[[1:18:22](https://www.youtube.com/watch?v=K15HaJ3f880&t=4702s)]*
+**[Ezekiel 3:4-5](/bible/ezekiel/3#v4)**  *[[1:18:40](https://www.youtube.com/watch?v=K15HaJ3f880&t=4720s)]*
 
 > <sup>[4](/bible/ezekiel/3#v4)</sup> And he said unto me, Son of man, go, get thee unto the house of Israel, and speak with my words unto them.
 
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - And of an hard language, but to the house of Israel: But our people are not strange to us. They're not of a different language. These are our people, because we came from them. But they have not been illuminated with God's laws; so that's the difference between us. So we're all leaders. You women are leaders when you go among your sisters. You're examples, the saviors that the Bibles talk about, so that they may see your good works and repent and glorify the Father in heaven. That's what saviors do.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:22:26](https://www.youtube.com/watch?v=K15HaJ3f880&t=4946s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:22:32](https://www.youtube.com/watch?v=K15HaJ3f880&t=4952s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - A city that is set on an hill: A city: the nation, the assembly, the congregation. A city involves different factions of business, different orders of operation. They interconnect, they work together for the common collective good of the whole nation, the city. They don't teach us even simple stuff like this. They talk about it for them, but they just want us to be consumers.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:31:33](https://www.youtube.com/watch?v=K15HaJ3f880&t=5493s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[1:31:59](https://www.youtube.com/watch?v=K15HaJ3f880&t=5519s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -320,7 +320,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - A city that is set on an hill cannot be hid: We are that city. God has your constitution, the Bible. This Bible is our constitution; it is our way of life. This is a city that God says is gonna sit on the hill, that's gonna shine light into the valley of our destroyed brothers and sisters. When that bitterness comes, that's the bitterness there: the trials, the slander, the evil, the false labeling, the tale bearing, the lies, the setups, media, news programs, SPLC, all that. That's what was bitter in my belly. Because if we just dropped the Bible and became negroes again, we got no problem.
 
 
-**[Revelation 10:10](/bible/revelation/10#v10)**  *[[1:36:03](https://www.youtube.com/watch?v=K15HaJ3f880&t=5763s)]*
+**[Revelation 10:10](/bible/revelation/10#v10)**  *[[1:36:35](https://www.youtube.com/watch?v=K15HaJ3f880&t=5795s)]*
 
 > <sup>[10](/bible/revelation/10#v10)</sup> And I took the little book out of the angel’s hand, and ate it up; and it was in my mouth sweet as honey: and as soon as I had eaten it, my belly was bitter.
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 
 *[[1:39:16](https://www.youtube.com/watch?v=K15HaJ3f880&t=5956s)]* **In The News: A video he played from 40 seconds in, on the events in Los Angeles: "Dealing with the condition itself is not enough. We have to get to the cause of it all or the root of it all."** — Now I'm going into we are not a hate group again. Being that we're not a hate group, how do we defeat that popular persuasion of saying that we are a hate group? We are labeled a hate group. Why? Because we're trying to remedy the actions of hate, which is what destroyed us. So never be fooled by them: oh, you hate group, you this or you're that. No, all that's designed to get you off the proper mark of where you're going. We deal by addressing the actual problems.
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:41:20](https://www.youtube.com/watch?v=K15HaJ3f880&t=6080s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:41:42](https://www.youtube.com/watch?v=K15HaJ3f880&t=6102s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - They that hate you shall reign over you: So now let's go back to George Floyd. Twenty dollars, he's dead, murdered, and they're in court trying to say the reason why he's dead is because of fentanyl and drugs and the exhaust from the car and all types of madness. Let's say he was on dope, let's say that he was high on fentanyl, let's say that he was high on PCP, crack and all the rest of it, because the whole point is to demonize him. America is hell, ain't it? The scriptures say we're in hell.
 
 
-**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:45:56](https://www.youtube.com/watch?v=K15HaJ3f880&t=6356s)]*
+**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:46:27](https://www.youtube.com/watch?v=K15HaJ3f880&t=6387s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 
@@ -365,11 +365,11 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "leadership", "media", "the-law",
 - And opened her mouth without measure: Meaning that the hell is so bad you can't even measure how bad it is. So it's no surprise to me why our brother would go get fentanyl, why he would go get crack, why he would go get drunk on this and high on that, because they're trying to escape the reality of hell, because they haven't been taught how to get out of it. But what does the enemy do? He gives you crack on tap, give you crack wholesale, crack on a conveyor belt, truck loads of it. Then when we mess with it and then you kill us, you say, oh, it was fentanyl, it was his own doing. All for twenty dollars.
 
 
-*[[1:50:32](https://www.youtube.com/watch?v=K15HaJ3f880&t=6632s)]* Now let's talk about Dylann Roof. Dylann Roof is the white man, the Jesus that showed up at church. They let Jesus in, they got into a prayer together. All black folk, historical black church. So he went there to get rid of black history: I'm going to go down in white history as the one that killed. That's in his mind. Dylann Roof gets through killing all those people and he's hungry.
+*[[1:50:52](https://www.youtube.com/watch?v=K15HaJ3f880&t=6652s)]* Now let's talk about Dylann Roof. Dylann Roof is the white man, the Jesus that showed up at church. They let Jesus in, they got into a prayer together. All black folk, historical black church. So he went there to get rid of black history: I'm going to go down in white history as the one that killed. That's in his mind. Dylann Roof gets through killing all those people and he's hungry.
 
 <div class="reading">
 
-Reading from A report on Dylann Roof's arrest, read in class  *[[1:54:06](https://www.youtube.com/watch?v=K15HaJ3f880&t=6846s)]*
+Reading from A report on Dylann Roof's arrest, read in class  *[[1:55:00](https://www.youtube.com/watch?v=K15HaJ3f880&t=6900s)]*
 
 > Charleston shooting suspect Dylann Storm Roof got a free meal from police on his way to jail. They went to Burger King. After about 16 hours on the run, the admitted mass murderer complained to cops arresting him in Shelby, North Carolina that he was hungry, so police got him food from the nearby fast food joint.
 >
@@ -384,7 +384,7 @@ Reading from A report on Dylann Roof's arrest, read in class  *[[1:54:06](https:
 </div>
 
 
-**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[2:02:02](https://www.youtube.com/watch?v=K15HaJ3f880&t=7322s)]*
+**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[2:03:03](https://www.youtube.com/watch?v=K15HaJ3f880&t=7383s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -407,9 +407,9 @@ Reading from A report on Dylann Roof's arrest, read in class  *[[1:54:06](https:
 - But thou hast delivered thy soul: Because we did give the warning, and you decided to leave, you decided to throw a smoke bomb, you decided to walk away from this truth and make up reasons, that's your death. Because we told you, we tried to warn you, we tried to guide you; you didn't want to hear that. That's the difference.
 
 
-*[[2:07:36](https://www.youtube.com/watch?v=K15HaJ3f880&t=7656s)]* So one of the ways that we stand in the gap: our job, like I said before, the leadership standing in the gap, is to give the people instruction to clean them up. The Lord records large amounts of death in terms of killing our people for disobedience. It's written like the book of Numbers: thousands and thousands, like 25,000 dying all in one day and stuff like that. Why did God have those numbers recorded in the Bible? Think about that.
+*[[2:07:39](https://www.youtube.com/watch?v=K15HaJ3f880&t=7659s)]* So one of the ways that we stand in the gap: our job, like I said before, the leadership standing in the gap, is to give the people instruction to clean them up. The Lord records large amounts of death in terms of killing our people for disobedience. It's written like the book of Numbers: thousands and thousands, like 25,000 dying all in one day and stuff like that. Why did God have those numbers recorded in the Bible? Think about that.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[2:08:27](https://www.youtube.com/watch?v=K15HaJ3f880&t=7707s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[2:09:00](https://www.youtube.com/watch?v=K15HaJ3f880&t=7740s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -418,7 +418,7 @@ Reading from A report on Dylann Roof's arrest, read in class  *[[1:54:06](https:
 - Were written for our learning: Those numbers were written in there for our learning, to let us know that God is not playing. He wants us to understand: I am serious about you keeping my commandments. Look how many people I killed back then, and I put it in your book for your learning, for your acknowledgement, because I'm not playing. So the numbers of people killed by God was put in there for our learning.
 
 
-**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[2:10:06](https://www.youtube.com/watch?v=K15HaJ3f880&t=7806s)]*
+**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[2:10:52](https://www.youtube.com/watch?v=K15HaJ3f880&t=7852s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -431,11 +431,11 @@ Reading from A report on Dylann Roof's arrest, read in class  *[[1:54:06](https:
 - For instruction in righteousness: To tell us how to walk, so that we don't be included in those numbers. So how do we stand in the gap? We set up the programs to help our brothers, to help our sisters, and that's what I want to show right now: a program that we've been working on for about a year.
 
 
-*[[2:11:47](https://www.youtube.com/watch?v=K15HaJ3f880&t=7907s)]* **In The News: The 300 program video: "Manhood begins when you first and foremost realize who God is."** — This is us standing in the gap. He's making the point that manhood is not measured the way society tells us manhood is measured. They make us think that how well you could beat up somebody, curse people out, all that represents manhood. That's what media gave you. That's what false media and popular persuasion has given you, manipulated media to manipulate our minds. But this is to counteract that.
+*[[2:12:28](https://www.youtube.com/watch?v=K15HaJ3f880&t=7948s)]* **In The News: The 300 program video: "Manhood begins when you first and foremost realize who God is."** — This is us standing in the gap. He's making the point that manhood is not measured the way society tells us manhood is measured. They make us think that how well you could beat up somebody, curse people out, all that represents manhood. That's what media gave you. That's what false media and popular persuasion has given you, manipulated media to manipulate our minds. But this is to counteract that.
 
 ## In Closing
 
-*[[2:19:54](https://www.youtube.com/watch?v=K15HaJ3f880&t=8394s)]* So that's just an example of what it means to stand in the gaps of the people: give the people the tools. And all of these things that you've seen is biblically inspired. So that's just one of the ways on how we can ward off these negative images and negative statements towards us. It's going to be hard for you to call us a hate group when we are doing the right things that bring our people up on the level of gods and bringing our sisters up on the level of princesses. So that's what I'm interested in. I don't care about what the world have to say. I care about how we deal with each other.
+*[[2:20:42](https://www.youtube.com/watch?v=K15HaJ3f880&t=8442s)]* So that's just an example of what it means to stand in the gaps of the people: give the people the tools. And all of these things that you've seen is biblically inspired. So that's just one of the ways on how we can ward off these negative images and negative statements towards us. It's going to be hard for you to call us a hate group when we are doing the right things that bring our people up on the level of gods and bringing our sisters up on the level of princesses. So that's what I'm interested in. I don't care about what the world have to say. I care about how we deal with each other.
 
 ---
 

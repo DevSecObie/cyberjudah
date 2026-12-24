@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "sabbath", "war"]
 
 ## Introduction
 
-*[[10:17](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=617s)]* Sisters, mothers, daughters of Israel, we say shalom. Just gonna jump into it, because I got a lot to cover. Today's topic is entitled the war to end all wars. The war to end all the wars. I'm gonna try and fly through this part, because I got a lot to cover.
+*[[10:34](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=634s)]* Sisters, mothers, daughters of Israel, we say shalom. Just gonna jump into it, because I got a lot to cover. Today's topic is entitled the war to end all wars. The war to end all the wars. I'm gonna try and fly through this part, because I got a lot to cover.
 
 ## Scriptures Opened
 
-**[Matthew 24:1-7](/bible/matthew/24#v1)**  *[[10:17](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=617s)]*
+**[Matthew 24:1-7](/bible/matthew/24#v1)**  *[[12:02](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=722s)]*
 
 > <sup>[1](/bible/matthew/24#v1)</sup> And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "sabbath", "war"]
 
 <div class="reading">
 
-Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[18:28](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=1108s)]*
+Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[19:37](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=1177s)]*
 
 > Great civilizations are not murdered. Instead they take their own lives.
 
@@ -67,7 +67,7 @@ Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[18:28](
 </div>
 
 
-**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[21:32](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=1292s)]*
+**[2 Esdras 11:39](/bible/2-esdras/11#v39)**  *[[21:55](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=1315s)]*
 
 > <sup>[39](/bible/2-esdras/11#v39)</sup> Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them?
 
@@ -80,7 +80,7 @@ Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[18:28](
 
 <div class="reading">
 
-Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[23:09](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=1389s)]*
+Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[23:12](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=1392s)]*
 
 > It was an exploration of the rise and fall of 28 different civilizations.
 
@@ -125,9 +125,9 @@ Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[23:09](
 </div>
 
 
-*[[45:47](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2747s)]* In regards to bad luck and randomness: it's not random, it's not bad luck. The answer is Daniel 4:17. The Lord is the owner of the building, and he sets up the landlords. That's all it is. This landlord is fired: okay, you're fired, you're next. And we're the freaking tenants.
+*[[46:10](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2770s)]* In regards to bad luck and randomness: it's not random, it's not bad luck. The answer is Daniel 4:17. The Lord is the owner of the building, and he sets up the landlords. That's all it is. This landlord is fired: okay, you're fired, you're next. And we're the freaking tenants.
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[46:42](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2802s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[46:39](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2799s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -136,7 +136,7 @@ Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[23:09](
 - the basest of men: The Lord puts up to rule, and he takes down who he no longer wants to rule. It's not bad luck, it's not random, it's God.
 
 
-**[Daniel 4:25](/bible/daniel/4#v25)**  *[[47:31](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2851s)]*
+**[Daniel 4:25](/bible/daniel/4#v25)**  *[[47:42](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2862s)]*
 
 > <sup>[25](/bible/daniel/4#v25)</sup> That they shall drive thee from men, and thy dwelling shall be with the beasts of the field, and they shall make thee to eat grass as oxen, and they shall wet thee with the dew of heaven, and seven times shall pass over thee, till thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.
 
@@ -147,7 +147,7 @@ Reading from *Are we on the road to civilization collapse?*, bbc.com  *[[23:09](
 
 <div class="reading">
 
-Reading from *China secretly tested two hypersonic nuke missiles that defied the laws of physics*  *[[49:02](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2942s)]*
+Reading from *China secretly tested two hypersonic nuke missiles that defied the laws of physics*  *[[49:22](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=2962s)]*
 
 > China secretly tested two hypersonic nuke missiles that defied the laws of physics, sparking panic in the West.
 
@@ -160,7 +160,7 @@ Reading from *China secretly tested two hypersonic nuke missiles that defied the
 </div>
 
 
-**[Matthew 24:8-12](/bible/matthew/24#v8)**  *[[52:27](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=3147s)]*
+**[Matthew 24:8-12](/bible/matthew/24#v8)**  *[[53:26](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=3206s)]*
 
 > <sup>[8](/bible/matthew/24#v8)</sup> All these are the beginning of sorrows.
 
@@ -183,7 +183,7 @@ Reading from *China secretly tested two hypersonic nuke missiles that defied the
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
 
-**[Matthew 24:13-15](/bible/matthew/24#v13)**  *[[1:03:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=3834s)]*
+**[Matthew 24:13-15](/bible/matthew/24#v13)**  *[[1:04:01](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=3841s)]*
 
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
@@ -196,7 +196,7 @@ Reading from *China secretly tested two hypersonic nuke missiles that defied the
 - the abomination of desolation: So what's Christ talking about? This happened twice. Daniel mentions abomination of desolation twice. He mentions in Daniel 11; that's during the time of the Greeks. He mentioned in Daniel 9; that's the time of Rome, when Rome stepped into Jerusalem. They besieged Jerusalem, knocked the walls down, destroyed the temple that Christ talked about in Matthew 24, and that marked the beginning of Israel being scattered abroad, and the land being inhabited by imposters.
 
 
-**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[1:05:28](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=3928s)]*
+**[Daniel 9:26-27](/bible/daniel/9#v26)**  *[[1:05:24](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=3924s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -215,7 +215,7 @@ Reading from *China secretly tested two hypersonic nuke missiles that defied the
 - poured upon the desolate: The curses of Deuteronomy 28 Moses talked about will be poured upon the desolate.
 
 
-**[Luke 21:21](/bible/luke/21#v21)**  *[[1:08:21](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4101s)]*
+**[Luke 21:21](/bible/luke/21#v21)**  *[[1:08:44](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4124s)]*
 
 > <sup>[21](/bible/luke/21#v21)</sup> Then let them which are in Judea flee to the mountains; and let them which are in the midst of it depart out; and let not them that are in the countries enter thereinto.
 
@@ -235,7 +235,7 @@ Reading from *China secretly tested two hypersonic nuke missiles that defied the
 - until the times of the Gentiles: What we're waiting on now is the Gentiles' time being fulfilled.
 
 
-**[Matthew 24:17-18](/bible/matthew/24#v17)**  *[[1:13:24](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4404s)]*
+**[Matthew 24:17-18](/bible/matthew/24#v17)**  *[[1:14:05](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4445s)]*
 
 > <sup>[17](/bible/matthew/24#v17)</sup> Let him which is on the housetop not come down to take any thing out of his house:
 
@@ -255,7 +255,7 @@ Reading from *China secretly tested two hypersonic nuke missiles that defied the
 
 <div class="reading">
 
-Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4595s)]*
+Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:17:41](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4661s)]*
 
 > According to Josephus, 1.1 million non-combatants died in Jerusalem, mainly as a result of the violence and famine.
 
@@ -278,7 +278,7 @@ Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.yo
 </div>
 
 
-**[Matthew 24:21-22](/bible/matthew/24#v21)**  *[[1:20:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4854s)]*
+**[Matthew 24:21-22](/bible/matthew/24#v21)**  *[[1:20:57](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=4857s)]*
 
 > <sup>[21](/bible/matthew/24#v21)</sup> For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.
 
@@ -289,7 +289,7 @@ Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.yo
 - should be shortened: If not, we'll all be gone; everybody will be dead. That's why time has gone by so fast right now. Time is flying. It's not normal. Time is flying because the Lord's like, listen, if I don't shorten that time, everyone will die.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:23:59](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5039s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:24:00](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5040s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -300,14 +300,14 @@ Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.yo
 - that man of sin be revealed: The wicked must be revealed by the same people that once fell away. We had to fall first, go through the curses, wake up out the curses slowly while under the curses, and reveal who the wicked is. Then he'll show up. You ain't never seen in your whole lifetime negroes walking around keeping the Sabbath, doing the high holy days, Feast of Tabernacles; not doing Thanksgiving, Christmas, New Year's, Halloween. So as we walk in righteousness, the man of sin, that man of perdition, is being revealed. We become hated of all nations for his name's sake, because now you're speaking against the very man that has power over you, and his negroes who support him, they will betray you.
 
 
-**[2 Esdras 9:3](/bible/2-esdras/9#v3)**  *[[1:29:34](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5374s)]*
+**[2 Esdras 9:3](/bible/2-esdras/9#v3)**  *[[1:30:01](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5401s)]*
 
 > <sup>[3](/bible/2-esdras/9#v3)</sup> Therefore when there shall be seen earthquakes and uproars of the people in the world:
 
 - uproars of the people: That's civil unrest. That's the signs of a declining civilization. You're seeing that in the news, not everywhere, but in certain parts.
 
 
-**[2 Esdras 15:10-11](/bible/2-esdras/15#v10)**  *[[1:31:17](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5477s)]*
+**[2 Esdras 15:10-11](/bible/2-esdras/15#v10)**  *[[1:31:59](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5519s)]*
 
 > <sup>[10](/bible/2-esdras/15#v10)</sup> Behold, my people is led as a flock to the slaughter: I will not suffer them now to dwell in the land of Egypt:
 
@@ -324,14 +324,14 @@ Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.yo
     Great city is Babylon. Spiritual Sodom, and passing laws make that evidently clear why it's called Sodom. The great city is spiritually Sodom and spiritually Egypt. That's the Egypt it's alluding to.
 
 
-**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[1:34:34](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5674s)]*
+**[2 Esdras 15:16](/bible/2-esdras/15#v16)**  *[[1:34:22](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5662s)]*
 
 > <sup>[16](/bible/2-esdras/15#v16)</sup> For there shall be sedition among men, and invading one another; they shall not regard their kings nor princes, and the course of their actions shall stand in their power.
 
 - sedition among men: Leading up to World War III. The world wars, one and two, they weren't just one day; they lasted years. So likewise World War III: there's gonna be things that lead up to World War III. Wars, insurrections, you're going to have factions; famines, disease, militarized police. All that's going to take place, and we're going to be in the middle of it, and some of us will be casualties. Why do you think Christ say he's coming like a thief in the night? A lot of chaos is happening right now, and you're still going up, you're still eating and drinking and marrying and giving into marriage. You still believe it's not going to happen.
 
 
-**[2 Esdras 16:1-5](/bible/2-esdras/16#v1)**  *[[1:38:44](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5924s)]*
+**[2 Esdras 16:1-5](/bible/2-esdras/16#v1)**  *[[1:38:49](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=5929s)]*
 
 > <sup>[1](/bible/2-esdras/16#v1)</sup> Woe be unto thee, Babylon, and Asia! woe be unto thee, Egypt, and Syria!
 
@@ -356,23 +356,23 @@ Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.yo
 - Plagues are sent: That's disease.
 
 
-**[2 Esdras 16:13](/bible/2-esdras/16#v13)**  *[[1:41:59](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6119s)]*
+**[2 Esdras 16:13](/bible/2-esdras/16#v13)**  *[[1:42:18](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6138s)]*
 
 > <sup>[13](/bible/2-esdras/16#v13)</sup> For strong is his right hand that bendeth the bow, his arrows that he shooteth are sharp, and shall not miss, when they begin to be shot into the ends of the world.
 
 - shall not miss: God don't miss. The Lord orchestrates nuclear war. He's going to orchestrate nuclear war, to every missile that flies up and hits where it's supposed to hit, undeniably. There's no blocking, there's no force field; this ain't Star Wars. It will defy physics to hit the target.
 
 
-**[2 Esdras 16:17](/bible/2-esdras/16#v17)**  *[[1:43:37](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6217s)]*
+**[2 Esdras 16:17](/bible/2-esdras/16#v17)**  *[[1:44:51](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6291s)]*
 
 > <sup>[17](/bible/2-esdras/16#v17)</sup> Woe is me! woe is me! who will deliver me in those days?
 
 - Woe is me: For the nation of Israel to be built the way God wants it, people gotta die. That's why the scriptures say, woe unto you that desire the day of the Lord. You don't understand people have to die. When the Lord shows the prophets these visions, they're feeling the heat, they're seeing the fire, they're in the midst of it. They're seeing the missiles. Well, I can't call it a missile, because that word don't exist. They look like swords: flying swords, arrows.
 
 
-*[[1:45:04](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6304s)]* Babylon is America, also Egypt as well. It's all alluding to the same place, giving you different names. That's why he said the great city is called spiritual Sodom and Egypt, and this chapter is Babylon and Egypt. It's the same thing, because it's the land of confusion.
+*[[1:45:26](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6326s)]* Babylon is America, also Egypt as well. It's all alluding to the same place, giving you different names. That's why he said the great city is called spiritual Sodom and Egypt, and this chapter is Babylon and Egypt. It's the same thing, because it's the land of confusion.
 
-**[2 Esdras 16:18](/bible/2-esdras/16#v18)**  *[[1:45:50](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6350s)]*
+**[2 Esdras 16:18](/bible/2-esdras/16#v18)**  *[[1:46:13](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6373s)]*
 
 > <sup>[18](/bible/2-esdras/16#v18)</sup> The beginning of sorrows and great mournings; the beginning of famine and great death; the beginning of wars, and the powers shall stand in fear; the beginning of evils! what shall I do when these evils shall come?
 
@@ -398,7 +398,7 @@ Reading from *Siege of Jerusalem (70 CE)*, Wikipedia  *[[1:16:35](https://www.yo
 
 <div class="reading">
 
-Reading from *Nuclear Weapons: Who Has What at a Glance*, Arms Control Association, October 2021  *[[1:50:33](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6633s)]*
+Reading from *Nuclear Weapons: Who Has What at a Glance*, Arms Control Association, October 2021  *[[1:52:03](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=6723s)]*
 
 > More than 90 percent belong to Russia and the United States.
 
@@ -417,7 +417,7 @@ Reading from *Nuclear Weapons: Who Has What at a Glance*, Arms Control Associati
 
 <div class="reading">
 
-Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56:48](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=7008s)]*
+Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:58:00](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=7080s)]*
 
 > Disaster struck the southern kingdom of Judah in the form of a cloud of locusts.
 
@@ -434,7 +434,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 </div>
 
 
-**[Joel 1:6](/bible/joel/1#v6)**  *[[2:09:53](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=7793s)]*
+**[Joel 1:6](/bible/joel/1#v6)**  *[[2:09:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=7794s)]*
 
 > <sup>[6](/bible/joel/1#v6)</sup> For a nation is come up upon my land, strong, and without number, whose teeth are the teeth of a lion, and he hath the cheek teeth of a great lion.
 
@@ -443,7 +443,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the teeth of a lion: The Bible refers to Babylon as a lion. Assyria attacked the northern kingdom; Babylon attacks Judah.
 
 
-**[2 Esdras 6:22](/bible/2-esdras/6#v22)**  *[[2:12:58](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=7978s)]*
+**[2 Esdras 6:22](/bible/2-esdras/6#v22)**  *[[2:13:31](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=8011s)]*
 
 > <sup>[22](/bible/2-esdras/6#v22)</sup> And suddenly shall the sown places appear unsown, the full storehouses shall suddenly be found empty:
 
@@ -452,7 +452,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the full storehouses: Means food shortages.
 
 
-**[Joel 2:2-3](/bible/joel/2#v2)**  *[[2:13:44](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=8024s)]*
+**[Joel 2:2-3](/bible/joel/2#v2)**  *[[2:14:08](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=8048s)]*
 
 > <sup>[2](/bible/joel/2#v2)</sup> A day of darkness and of gloominess, a day of clouds and of thick darkness, as the morning spread upon the mountains: a great people and a strong; there hath not been ever the like, neither shall be any more after it, even to the years of many generations.
 
@@ -492,14 +492,14 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - they shall not be wounded: It can't be hurt, because their suits don't allow it to be. That's why they're in battle array. They get shot, the suit hardens and stops the blood from coming out. That's what you're reading about here.
 
 
-**[Zechariah 9:13](/bible/zechariah/9#v13)**  *[[2:30:57](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9057s)]*
+**[Zechariah 9:13](/bible/zechariah/9#v13)**  *[[2:31:40](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9100s)]*
 
 > <sup>[13](/bible/zechariah/9#v13)</sup> When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man.
 
 - When I have bent Judah for me: We can use this for us as well in the future. This will be us when it's time for us to rule. We'll be walking through that stuff too, but we ain't gonna need no damn suit.
 
 
-**[Zechariah 10:5](/bible/zechariah/10#v5)**  *[[2:31:45](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9105s)]*
+**[Zechariah 10:5](/bible/zechariah/10#v5)**  *[[2:32:25](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9145s)]*
 
 > <sup>[5](/bible/zechariah/10#v5)</sup> And they shall be as mighty men, which tread down their enemies in the mire of the streets in the battle: and they shall fight, because the Lord is with them, and the riders on horses shall be confounded.
 
@@ -510,14 +510,14 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the riders on horses shall be confounded: It can't kill us. They'll be confounded.
 
 
-**[Numbers 2:9](/bible/numbers/2#v9)**  *[[2:33:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9234s)]*
+**[Numbers 2:9](/bible/numbers/2#v9)**  *[[2:34:23](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9263s)]*
 
 > <sup>[9](/bible/numbers/2#v9)</sup> All that were numbered in the camp of Judah were an hundred thousand and fourscore thousand and six thousand and four hundred, throughout their armies. These shall first set forth.
 
 - These shall first set forth: We're in the front. Judah gonna be in the front. It says Reuben is the second rank. So we had rank: first, second, third rank. Israel had ranks. So to say that there's no rank in the Bible, there's something wrong with you. We had ranks too, and we're gonna have ranks again. That's what Zechariah said.
 
 
-**[Joel 2:12-13](/bible/joel/2#v12)**  *[[2:36:45](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9405s)]*
+**[Joel 2:12-13](/bible/joel/2#v12)**  *[[2:36:48](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9408s)]*
 
 > <sup>[12](/bible/joel/2#v12)</sup> Therefore also now, saith the Lord, turn ye even to me with all your heart, and with fasting, and with weeping, and with mourning:
 
@@ -528,7 +528,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - rend your heart, and not your garments: Because Israel normally, they sit there, they cry and rip their clothes, but they were still wicked as hell. He says the hell with your damn clothes.
 
 
-**[Joel 2:16-17](/bible/joel/2#v16)**  *[[2:38:10](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9490s)]*
+**[Joel 2:16-17](/bible/joel/2#v16)**  *[[2:38:16](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9496s)]*
 
 > <sup>[16](/bible/joel/2#v16)</sup> Gather the people, sanctify the congregation, assemble the elders, gather the children, and those that suck the breasts: let the bridegroom go forth of his chamber, and the bride out of her closet.
 
@@ -541,21 +541,21 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - Spare thy people: People are dying.
 
 
-**[Zephaniah 2:3](/bible/zephaniah/2#v3)**  *[[2:40:28](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9628s)]*
+**[Zephaniah 2:3](/bible/zephaniah/2#v3)**  *[[2:40:53](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9653s)]*
 
 > <sup>[3](/bible/zephaniah/2#v3)</sup> Seek ye the Lord, all ye meek of the earth, which have wrought his judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the Lord’s anger.
 
 - ye shall be hid: You may be hid from that, protected, when you're together, working together collectively, and you humble. You're going to need each other during that time, with the famines, the food shortages, the wars, the plagues. You cannot survive alone.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:45:31](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9931s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:46:00](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=9960s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
 - to make war with the remnant: That's what our people, the elders, are going to say: spare us, because they're going to make war against us. They shall make war with those that keep his commandments.
 
 
-**[Joel 2:20](/bible/joel/2#v20)**  *[[2:47:05](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10025s)]*
+**[Joel 2:20](/bible/joel/2#v20)**  *[[2:47:10](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10030s)]*
 
 > <sup>[20](/bible/joel/2#v20)</sup> But I will remove far off from you the northern army, and will drive him into a land barren and desolate, with his face toward the east sea, and his hinder part toward the utmost sea, and his stink shall come up, and his ill savour shall come up, because he hath done great things.
 
@@ -576,7 +576,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - his stink shall come up: That military gets destroyed.
 
 
-**[Joel 2:25](/bible/joel/2#v25)**  *[[2:54:02](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10442s)]*
+**[Joel 2:25](/bible/joel/2#v25)**  *[[2:54:09](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10449s)]*
 
 > <sup>[25](/bible/joel/2#v25)</sup> And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.
 
@@ -590,21 +590,21 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - my servants shall eat: Those who keep the commandments and gather themselves together, they're going to eat plenty, they're going to be good. But those that don't get destroyed; they're not going to make it.
 
 
-**[Hosea 2:14](/bible/hosea/2#v14)**  *[[2:57:02](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10622s)]*
+**[Hosea 2:14](/bible/hosea/2#v14)**  *[[2:57:34](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10654s)]*
 
 > <sup>[14](/bible/hosea/2#v14)</sup> Therefore, behold, I will allure her, and bring her into the wilderness, and speak comfortably unto her.
 
 - bring her into the wilderness: That's when we get delivered.
 
 
-**[Hosea 2:18](/bible/hosea/2#v18)**  *[[2:57:53](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10673s)]*
+**[Hosea 2:18](/bible/hosea/2#v18)**  *[[2:57:44](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10664s)]*
 
 > <sup>[18](/bible/hosea/2#v18)</sup> And in that day will I make a covenant for them with the beasts of the field, and with the fowls of heaven, and with the creeping things of the ground: and I will break the bow and the sword and the battle out of the earth, and will make them to lie down safely.
 
 - break the bow and the sword: He'll stop. World war is over.
 
 
-**[2 Esdras 16:39-40](/bible/2-esdras/16#v39)**  *[[2:59:36](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10776s)]*
+**[2 Esdras 16:39-40](/bible/2-esdras/16#v39)**  *[[2:59:47](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10787s)]*
 
 > <sup>[39](/bible/2-esdras/16#v39)</sup> Even so shall not the plagues be slack to come upon the earth, and the world shall mourn, and sorrows shall come upon it on every side.
 
@@ -615,7 +615,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - as pilgrims upon the earth: You can't stay where you're at. There's gonna be some areas you've got to leave. Move, move, move.
 
 
-**[1 Corinthians 7:30-31](/bible/1-corinthians/7#v30)**  *[[3:02:28](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10948s)]*
+**[1 Corinthians 7:30-31](/bible/1-corinthians/7#v30)**  *[[3:02:24](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=10944s)]*
 
 > <sup>[30](/bible/1-corinthians/7#v30)</sup> And they that weep, as though they wept not; and they that rejoice, as though they rejoiced not; and they that buy, as though they possessed not;
 
@@ -626,7 +626,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the fashion of this world passeth away: It's not gonna be it forever. All the stuff you have ain't gonna be it; it's all temporary.
 
 
-**[Nahum 3:1](/bible/nahum/3#v1)**  *[[3:05:01](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11101s)]*
+**[Nahum 3:1](/bible/nahum/3#v1)**  *[[3:05:29](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11129s)]*
 
 > <sup>[1](/bible/nahum/3#v1)</sup> Woe to the bloody city! it is all full of lies and robbery; the prey departeth not;
 
@@ -635,7 +635,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the prey departeth not: We are the prey.
 
 
-**[2 Esdras 15:20](/bible/2-esdras/15#v20)**  *[[3:06:41](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11201s)]*
+**[2 Esdras 15:20](/bible/2-esdras/15#v20)**  *[[3:06:46](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11206s)]*
 
 > <sup>[20](/bible/2-esdras/15#v20)</sup> Behold, saith God, I will call together all the kings of the earth to reverence me, which are from the rising of the sun, from the south, from the east, and Libanus; to turn themselves one against another, and repay the things that they have done to them.
 
@@ -646,7 +646,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - to turn themselves one against another: That's war in the so-called Middle East, and that's where the northern army's gonna be distracted by, focusing on Israel at that time.
 
 
-**[Revelation 16:12](/bible/revelation/16#v12)**  *[[3:07:26](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11246s)]*
+**[Revelation 16:12](/bible/revelation/16#v12)**  *[[3:08:00](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11280s)]*
 
 > <sup>[12](/bible/revelation/16#v12)</sup> And the sixth angel poured out his vial upon the great river Euphrates; and the water thereof was dried up, that the way of the kings of the east might be prepared.
 
@@ -655,7 +655,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the kings of the east: Prepared for battle.
 
 
-**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[3:09:56](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11396s)]*
+**[2 Esdras 15:29-30](/bible/2-esdras/15#v29)**  *[[3:09:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11394s)]*
 
 > <sup>[29](/bible/2-esdras/15#v29)</sup> Where the nations of the dragons of Arabia shall come out with many chariots, and the multitude of them shall be carried as the wind upon earth, that all they which hear them may fear and tremble.
 
@@ -666,14 +666,14 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the Carmanians: The Carmanians are the Iranians. They also have nuclear capabilities, and they're allied with Russia. It's all falling together.
 
 
-**[2 Esdras 15:43](/bible/2-esdras/15#v43)**  *[[3:13:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11634s)]*
+**[2 Esdras 15:43](/bible/2-esdras/15#v43)**  *[[3:14:23](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11663s)]*
 
 > <sup>[43](/bible/2-esdras/15#v43)</sup> And they shall go stedfastly unto Babylon, and make her afraid.
 
 - stedfastly unto Babylon: You're gonna head to Babylon, make her afraid.
 
 
-**[Acts 1:11](/bible/acts/1#v11)**  *[[3:16:23](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11783s)]*
+**[Acts 1:11](/bible/acts/1#v11)**  *[[3:16:54](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11814s)]*
 
 > <sup>[11](/bible/acts/1#v11)</sup> Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.
 
@@ -687,7 +687,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - in those days will I pour out my spirit: Those days is referring to now: before the Lord shows up.
 
 
-**[Joel 3:2](/bible/joel/3#v2)**  *[[3:19:26](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11966s)]*
+**[Joel 3:2](/bible/joel/3#v2)**  *[[3:19:53](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=11993s)]*
 
 > <sup>[2](/bible/joel/3#v2)</sup> I will also gather all nations, and will bring them down into the valley of Jehoshaphat, and will plead with them there for my people and for my heritage Israel, whom they have scattered among the nations, and parted my land.
 
@@ -696,7 +696,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - plead with them: Plead means destroy them.
 
 
-**[Joel 3:9-10](/bible/joel/3#v9)**  *[[3:21:32](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12092s)]*
+**[Joel 3:9-10](/bible/joel/3#v9)**  *[[3:21:41](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12101s)]*
 
 > <sup>[9](/bible/joel/3#v9)</sup> Proclaim ye this among the Gentiles; Prepare war, wake up the mighty men, let all the men of war draw near; let them come up:
 
@@ -705,7 +705,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 > <sup>[10](/bible/joel/3#v10)</sup> Beat your plowshares into swords, and your pruninghooks into spears: let the weak say, I am strong.
 
 
-**[Matthew 24:29](/bible/matthew/24#v29)**  *[[3:26:20](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12380s)]*
+**[Matthew 24:29](/bible/matthew/24#v29)**  *[[3:26:44](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12404s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -714,7 +714,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - the powers of the heavens: War.
 
 
-**[2 Esdras 13:5-6](/bible/2-esdras/13#v5)**  *[[3:28:34](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12514s)]*
+**[2 Esdras 13:5-6](/bible/2-esdras/13#v5)**  *[[3:29:09](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12549s)]*
 
 > <sup>[5](/bible/2-esdras/13#v5)</sup> And after this I beheld, and, lo, there was gathered together a multitude of men, out of number, from the four winds of the heaven, to subdue the man that came out of the sea.
 
@@ -725,14 +725,14 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 - flew up upon it: What armor can make you do that? This dude flew up. A black man: that's the scary thing you could see in your life.
 
 
-**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[3:31:05](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12665s)]*
+**[2 Esdras 13:10](/bible/2-esdras/13#v10)**  *[[3:31:14](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12674s)]*
 
 > <sup>[10](/bible/2-esdras/13#v10)</sup> But only I saw that he sent out of his mouth as it had been a blast of fire, and out of his lips a flaming breath, and out of his tongue he cast out sparks and tempests.
 
 - a blast of fire: Elements came out of his mouth.
 
 
-**[2 Esdras 13:37-38](/bible/2-esdras/13#v37)**  *[[3:34:22](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12862s)]*
+**[2 Esdras 13:37-38](/bible/2-esdras/13#v37)**  *[[3:34:36](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=12876s)]*
 
 > <sup>[37](/bible/2-esdras/13#v37)</sup> And this my Son shall rebuke the wicked inventions of those nations, which for their wicked life are fallen into the tempest;
 
@@ -758,7 +758,7 @@ Reading from *Nelson's Complete Book of Bible Maps and Charts*, on Joel  *[[1:56
 
 ## In Closing
 
-*[[3:37:20](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=13040s)]* One realm against another: meaning there gonna be war going on even in the spiritual realm.
+*[[3:38:11](https://www.youtube.com/watch?v=ibwO_pv2tUE&t=13091s)]* One realm against another: meaning there gonna be war going on even in the spiritual realm.
 
 ---
 

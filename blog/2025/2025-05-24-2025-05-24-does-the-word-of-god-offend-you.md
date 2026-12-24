@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 
 ## Introduction
 
-*[[6:28](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=388s)]* We in this building. For some reason, everybody wants to talk to IUIC. We got a email from the New York Times and they want to do an interview. So, guess what we said? No. It's always a scam, always a scheme, always the FBI, always the CIA. So, today's topic is: does the word of God offend you? This class going to be heavy. A lot of you all are going to see where your mind is really at. There will always be opposition. It's always good against evil. So when the righteous rise up, guess who is also going to rise up to come against them? The wicked. And y'all don't give up in this truth. No matter what you go through, don't give up.
+*[[6:37](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=397s)]* We in this building. For some reason, everybody wants to talk to IUIC. We got a email from the New York Times and they want to do an interview. So, guess what we said? No. It's always a scam, always a scheme, always the FBI, always the CIA. So, today's topic is: does the word of God offend you? This class going to be heavy. A lot of you all are going to see where your mind is really at. There will always be opposition. It's always good against evil. So when the righteous rise up, guess who is also going to rise up to come against them? The wicked. And y'all don't give up in this truth. No matter what you go through, don't give up.
 
 ## Scriptures Opened
 
-*[[9:19](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=559s)]* There are two types of offenses in the scriptures. One, when someone is around you, tempting you based on the lust within you. This type of offense is not the topic of today. But I just want to touch on it briefly and just explain it.
+*[[9:39](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=579s)]* There are two types of offenses in the scriptures. One, when someone is around you, tempting you based on the lust within you. This type of offense is not the topic of today. But I just want to touch on it briefly and just explain it.
 
-**[Matthew 18:3-6](/bible/matthew/18#v3)**  *[[10:12](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=612s)]*
+**[Matthew 18:3-6](/bible/matthew/18#v3)**  *[[10:42](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=642s)]*
 
 > <sup>[3](/bible/matthew/18#v3)</sup> And said, Verily I say unto you, Except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - But whoso shall offend one of these little ones: So Christ said it's best that that person kills themselves. We are the little ones they were trying to offend. No church preaches that.
 
 
-**[Deuteronomy 13:6](/bible/deuteronomy/13#v6)**  *[[16:38](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=998s)]*
+**[Deuteronomy 13:6](/bible/deuteronomy/13#v6)**  *[[16:58](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1018s)]*
 
 > <sup>[6](/bible/deuteronomy/13#v6)</sup> If thy brother, the son of thy mother, or thy son, or thy daughter, or the wife of thy bosom, or thy friend, which is as thine own soul, entice thee secretly, saying, Let us go and serve other gods, which thou hast not known, thou, nor thy fathers;
 
@@ -59,14 +59,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Entice thee secretly: Does somebody really just come up and say, "Hey, let's go worship the devil"? No. They'll say, "Let's smoke some weed." They'll say, "Let's do A, B, or C," which is contrary to the God of Abraham, Isaac, and Jacob. Come to my Thanksgiving dinner. Come celebrate Christmas.
 
 
-**[Deuteronomy 13:9](/bible/deuteronomy/13#v9)**  *[[19:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1145s)]*
+**[Deuteronomy 13:9](/bible/deuteronomy/13#v9)**  *[[19:27](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1167s)]*
 
 > <sup>[9](/bible/deuteronomy/13#v9)</sup> But thou shalt surely kill him; thine hand shall be first upon him to put him to death, and afterwards the hand of all the people.
 
 - But thou shalt surely kill him: So now we know that was under Moses. Under Christ we can't put nobody to death. The law forbids us to do that.
 
 
-**[Matthew 18:8-9](/bible/matthew/18#v8)**  *[[19:57](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1197s)]*
+**[Matthew 18:8-9](/bible/matthew/18#v8)**  *[[20:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1205s)]*
 
 > <sup>[8](/bible/matthew/18#v8)</sup> Wherefore if thy hand or thy foot offend thee, cut them off, and cast them from thee: it is better for thee to enter into life halt or maimed, rather than having two hands or two feet to be cast into everlasting fire.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - And if thine eye offend thee: Your eye, like your mother or your father, your son or your daughter.
 
 
-**[Jeremiah 2:3](/bible/jeremiah/2#v3)**  *[[21:43](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1303s)]*
+**[Jeremiah 2:3](/bible/jeremiah/2#v3)**  *[[21:45](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1305s)]*
 
 > <sup>[3](/bible/jeremiah/2#v3)</sup> Israel was holiness unto the Lord, and the firstfruits of his increase: all that devour him shall offend; evil shall come upon them, saith the Lord.
 
@@ -92,9 +92,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
     So in Jeremiah 2 and 3 all the nations are offending us, all of them. And they shall be destroyed.
 
 
-*[[22:29](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1349s)]* So now I want to talk about the other kind of offense though. The other is when the word of God offends you.
+*[[22:40](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1360s)]* So now I want to talk about the other kind of offense though. The other is when the word of God offends you.
 
-**[Matthew 13:57](/bible/matthew/13#v57)**  *[[24:15](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1455s)]*
+**[Matthew 13:57](/bible/matthew/13#v57)**  *[[24:59](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1499s)]*
 
 > <sup>[57](/bible/matthew/13#v57)</sup> And they were offended in him. But Jesus said unto them, A prophet is not without honour, save in his own country, and in his own house.
 
@@ -103,14 +103,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - A prophet is not without honour: The people in your family, your house know you. They know all the stuff you did, whether it was good or bad. Because they hold whatever you did in the past over your head.
 
 
-**[Matthew 3:17](/bible/matthew/3#v17)**  *[[26:40](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1600s)]*
+**[Matthew 3:17](/bible/matthew/3#v17)**  *[[27:28](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1648s)]*
 
 > <sup>[17](/bible/matthew/3#v17)</sup> And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased.
 
 - This is my beloved Son: So John saw this, right?
 
 
-**[Matthew 11:3-6](/bible/matthew/11#v3)**  *[[28:28](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1708s)]*
+**[Matthew 11:3-6](/bible/matthew/11#v3)**  *[[28:37](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1717s)]*
 
 > <sup>[3](/bible/matthew/11#v3)</sup> And said unto him, Art thou he that should come, or do we look for another?
 
@@ -125,14 +125,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - And blessed is he, whosoever shall not be offended in me: Here's the key. So Christ is implying that John was offended. So John thought obviously Christ was going to deliver him. "I'm not here to get you out of prison, John." Christ is like, "No, I'm not busting you out. You're going to stand there and you're going to die."
 
 
-**[Psalms 119:165](/bible/psalms/119#v165)**  *[[30:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1846s)]*
+**[Psalms 119:165](/bible/psalms/119#v165)**  *[[31:21](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1881s)]*
 
 > <sup>[165](/bible/psalms/119#v165)</sup> Great peace have they which love thy law: and nothing shall offend them.
 
 - And nothing shall offend them: Meaning, and nothing in God's law shall offend them. That's the subject of today's lesson.
 
 
-**[Acts 1:6-7](/bible/acts/1#v6)**  *[[31:57](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1917s)]*
+**[Acts 1:6-7](/bible/acts/1#v6)**  *[[32:10](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=1930s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
     Don't be offended because the Lord don't operate on your negro time. I want the kingdom now. Well, people in hell want ice water.
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[34:30](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2070s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[35:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2105s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Shewing himself that he is God: Who's doing that? The white man. The Africans ain't doing it. The Arabs ain't doing it. The Chinese ain't doing it.
 
 
-**[Isaiah 14:13-16](/bible/isaiah/14#v13)**  *[[38:45](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2325s)]*
+**[Isaiah 14:13-16](/bible/isaiah/14#v13)**  *[[39:11](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2351s)]*
 
 > <sup>[13](/bible/isaiah/14#v13)</sup> For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Is this the man: Verse 16 is the key. You brothers that teach, you want to highlight that. The man. What man? The white man. You looking for one dude. You simple as hell.
 
 
-**[Revelation 13:18](/bible/revelation/13#v18)**  *[[41:30](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2490s)]*
+**[Revelation 13:18](/bible/revelation/13#v18)**  *[[41:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2495s)]*
 
 > <sup>[18](/bible/revelation/13#v18)</sup> Here is wisdom. Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is Six hundred threescore and six.
 
@@ -190,7 +190,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Six hundred threescore and six: That's the number of destruction. That number represents the white man. He's the son of perdition. Count up the white man's history from the beginning until now. Evil, evil, evil.
 
 
-**[Zechariah 11:8-9](/bible/zechariah/11#v8)**  *[[43:29](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2609s)]*
+**[Zechariah 11:8-9](/bible/zechariah/11#v8)**  *[[43:36](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2616s)]*
 
 > <sup>[8](/bible/zechariah/11#v8)</sup> Three shepherds also I cut off in one month; and my soul lothed them, and their soul also abhorred me.
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - And let the rest eat every one the flesh of another: When were we eating our flesh? 70 AD. Rome did not stop every Israelite and go, "Are you a follower of Christ or are you a Pharisee?" You got black Christians who make a covenant with America. They made a covenant with Rome and Rome said, "Kill them all." When the white man comes down on us, they're not going to stop and go, "Oh, what do you believe in?"
 
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[45:40](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2740s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[46:00](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2760s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -212,21 +212,21 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Yet shall not see the wide: All of us going to get it, no matter what your religion is, what your belief system is, all of us is going to get it from this white man. The difference is the righteous will see the kingdom. The Pharisees said, "We had a covenant with you, Caesar." "Caesar, I don't give a damn about you, nigga." Remember, Josephus was a slave.
 
 
-**[Psalms 123:2](/bible/psalms/123#v2)**  *[[47:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2837s)]*
+**[Psalms 123:2](/bible/psalms/123#v2)**  *[[47:27](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2847s)]*
 
 > <sup>[2](/bible/psalms/123#v2)</sup> Behold, as the eyes of servants look unto the hand of their masters, and as the eyes of a maiden unto the hand of her mistress; so our eyes wait upon the Lord our God, until that he have mercy upon us.
 
 - So our eyes wait upon the Lord our God: We got to wait. This is a waiting game. We cannot rush the Lord. All men and women that race and rush fall out. They get battle fatigue and fall out. Then you end up back in the Christian church worshiping white Jesus.
 
 
-**[Isaiah 8:17](/bible/isaiah/8#v17)**  *[[48:08](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2888s)]*
+**[Isaiah 8:17](/bible/isaiah/8#v17)**  *[[48:50](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2930s)]*
 
 > <sup>[17](/bible/isaiah/8#v17)</sup> And I will wait upon the Lord, that hideth his face from the house of Jacob, and I will look for him.
 
 - That hideth his face from the house of Jacob: What we think has been a long time, like from 1969 till now, that's only a few seconds with the Lord. Stop thinking black. Think divine.
 
 
-**[Isaiah 30:18](/bible/isaiah/30#v18)**  *[[49:55](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=2995s)]*
+**[Isaiah 30:18](/bible/isaiah/30#v18)**  *[[50:22](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3022s)]*
 
 > <sup>[18](/bible/isaiah/30#v18)</sup> And therefore will the Lord wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the Lord is a God of judgment: blessed are all they that wait for him.
 
@@ -235,14 +235,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Blessed are all they that wait for him: So our job right now is to wait for the Lord.
 
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[50:59](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3059s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[51:49](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3109s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
 - Until the day that I rise up to the prey: So, we want the Lord to destroy our enemies now. The Lord says, you got to wait for me. The prey is these other nations. Why not? Because there's a certain number of Israelites that must repent.
 
 
-**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[52:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3155s)]*
+**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[53:14](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3194s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Till we have sealed the servants of our God: He said, "I can't even bring the destruction till the elect are sealed." That's why he said pray for laborers. Like Captain Yahn was going over today in his class. Our jobs to go out and fish the people.
 
 
-**[Matthew 13:21](/bible/matthew/13#v21)**  *[[58:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3485s)]*
+**[Matthew 13:21](/bible/matthew/13#v21)**  *[[57:06](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3426s)]*
 
 > <sup>[21](/bible/matthew/13#v21)</sup> Yet hath he not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - By and by he is offended: He or she gets offended through persecution for the word's sake. Does the word of God offend you?
 
 
-**[Matthew 15:2-6](/bible/matthew/15#v2)**  *[[59:00](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3540s)]*
+**[Matthew 15:2-6](/bible/matthew/15#v2)**  *[[59:43](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3583s)]*
 
 > <sup>[2](/bible/matthew/15#v2)</sup> Why do thy disciples transgress the tradition of the elders? for they wash not their hands when they eat bread.
 
@@ -297,7 +297,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 > <sup>[6](/bible/matthew/15#v6)</sup> And honour not his father or his mother, he shall be free. Thus have ye made the commandment of God of none effect by your tradition.
 
 
-**[John 12:33-34](/bible/john/12#v33)**  *[[1:02:43](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3763s)]*
+**[John 12:33-34](/bible/john/12#v33)**  *[[1:03:15](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3795s)]*
 
 > <sup>[33](/bible/john/12#v33)</sup> This he said, signifying what death he should die.
 
@@ -308,21 +308,21 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Christ abideth for ever: They didn't read scriptures like Isaiah 53 and 10 or Psalms 22.
 
 
-**[Psalms 22:16](/bible/psalms/22#v16)**  *[[1:03:38](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3818s)]*
+**[Psalms 22:16](/bible/psalms/22#v16)**  *[[1:04:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3857s)]*
 
 > <sup>[16](/bible/psalms/22#v16)</sup> For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet.
 
 - The assembly of the wicked have inclosed me: That's Rome and the Pharisees and them.
 
 
-**[Isaiah 53:10](/bible/isaiah/53#v10)**  *[[1:04:32](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3872s)]*
+**[Isaiah 53:10](/bible/isaiah/53#v10)**  *[[1:05:06](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3906s)]*
 
 > <sup>[10](/bible/isaiah/53#v10)</sup> Yet it pleased the Lord to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the Lord shall prosper in his hand.
 
 - Yet it pleased the Lord to bruise him: That him here is Christ the anointed.
 
 
-**[Daniel 9:26](/bible/daniel/9#v26)**  *[[1:05:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3924s)]*
+**[Daniel 9:26](/bible/daniel/9#v26)**  *[[1:05:55](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=3955s)]*
 
 > <sup>[26](/bible/daniel/9#v26)</sup> And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined.
 
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - The people of the prince that shall come: Rome.
 
 
-**[John 6:53-54](/bible/john/6#v53)**  *[[1:07:51](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4071s)]*
+**[John 6:53-54](/bible/john/6#v53)**  *[[1:08:09](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4089s)]*
 
 > <sup>[53](/bible/john/6#v53)</sup> Then Jesus said unto them, Verily, verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.
 
@@ -348,7 +348,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Hath eternal life: So he's talking about the communion, breaking of the unleavened bread, and the drinking of the wine, which was symbolic of his death and a new covenant.
 
 
-**[John 6:60-61](/bible/john/6#v60)**  *[[1:10:13](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4213s)]*
+**[John 6:60-61](/bible/john/6#v60)**  *[[1:10:11](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4211s)]*
 
 > <sup>[60](/bible/john/6#v60)</sup> Many therefore of his disciples, when they had heard this, said, This is an hard saying; who can hear it?
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Walked no more with him: The students of Christ were offended and didn't follow him no more. Does the Bible offend me? Are there things in this book that offend me that if I don't even understand it, I'm going to reject it?
 
 
-**[Matthew 26:28-29](/bible/matthew/26#v28)**  *[[1:12:40](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4360s)]*
+**[Matthew 26:28-29](/bible/matthew/26#v28)**  *[[1:12:43](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4363s)]*
 
 > <sup>[28](/bible/matthew/26#v28)</sup> For this is my blood of the new testament, which is shed for many for the remission of sins.
 
@@ -375,19 +375,19 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 > <sup>[29](/bible/matthew/26#v29)</sup> But I say unto you, I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in my Father’s kingdom.
 
 
-*[[1:13:23](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4403s)]* How come people get offended with the Israelites teaching the Bible, but nobody gets offended with the Christian church? They will do the most outrageous things. And nobody ever says, "I'm not going to be a Christian no more." But when we teach the Bible, people go, "I'm mad. I'm not an Israelite no more." Israelite is an identity. That's your nationality.
+*[[1:13:26](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4406s)]* How come people get offended with the Israelites teaching the Bible, but nobody gets offended with the Christian church? They will do the most outrageous things. And nobody ever says, "I'm not going to be a Christian no more." But when we teach the Bible, people go, "I'm mad. I'm not an Israelite no more." Israelite is an identity. That's your nationality.
 
 *[[1:14:13](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4453s)]* **In The News: A Christian church service: a man slapped in the congregation** — Nobody calls that a cult. No one is offended. They all came back next week.
 
-*[[1:20:10](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4810s)]* **In The News: A news report on Bishop Wayne T. Jackson, Detroit: "So, what Bishop Jackson was doing was in scripture."** — Pause it. You see how they lie? Christians always lie.
+*[[1:18:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4704s)]* **In The News: A news report on Bishop Wayne T. Jackson, Detroit: "So, what Bishop Jackson was doing was in scripture."** — Pause it. You see how they lie? Christians always lie.
 
-*[[1:22:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=4937s)]* **In The News: Another consecration: "penile healing"** — That's a cult and people believe that stuff.
+*[[1:23:36](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5016s)]* **In The News: Another consecration: "penile healing"** — That's a cult and people believe that stuff.
 
-*[[1:23:41](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5021s)]* **In The News: The Harlem Gospel Travelers: "the first openly queer group in our category to be nominated."** — Nobody calls this a cult. That's what the Christian church produced. Weak, effeminate men.
+*[[1:23:57](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5037s)]* **In The News: The Harlem Gospel Travelers: "the first openly queer group in our category to be nominated."** — Nobody calls this a cult. That's what the Christian church produced. Weak, effeminate men.
 
-*[[1:29:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5364s)]* So all that we've seen, nobody says Christianity is a cult. That's because they all got an evil they don't want to repent of. We all got evil in us. The difference is we acknowledge the evil in us and we want to repent of it.
+*[[1:29:29](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5369s)]* So all that we've seen, nobody says Christianity is a cult. That's because they all got an evil they don't want to repent of. We all got evil in us. The difference is we acknowledge the evil in us and we want to repent of it.
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:29:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5364s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:30:08](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5408s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -400,14 +400,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - And defile the man: The difference between us and Christianity, we're trying to repent of these spirits. Christianity accepts them, embraces them, and sucks on them.
 
 
-**[Mark 4:17](/bible/mark/4#v17)**  *[[1:31:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5465s)]*
+**[Mark 4:17](/bible/mark/4#v17)**  *[[1:31:14](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5474s)]*
 
 > <sup>[17](/bible/mark/4#v17)</sup> And have no root in themselves, and so endure but for a time: afterward, when affliction or persecution ariseth for the word’s sake, immediately they are offended.
 
 - Immediately they are offended: Many of our people are going to get offended, especially you Israelites.
 
 
-**[Matthew 24:10](/bible/matthew/24#v10)**  *[[1:31:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5465s)]*
+**[Matthew 24:10](/bible/matthew/24#v10)**  *[[1:31:45](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5505s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
@@ -418,30 +418,30 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 
 *[[1:31:54](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5514s)]* **In The News: A former IUIC officer, on Vocab's show: "Unless you turn to Jesus,"** — Let's look at a traitor. Stop. Unless you turn to a white man, you cannot be saved. That's his whole point. You dumb out there.
 
-*[[1:36:01](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5761s)]* **In The News: The former officer: "it's just a lot of pressure"** — This is a weak dude. Pressure makes diamonds. So pressure is good. That's what tribulation and persecution is about.
+*[[1:36:38](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=5798s)]* **In The News: The former officer: "it's just a lot of pressure"** — This is a weak dude. Pressure makes diamonds. So pressure is good. That's what tribulation and persecution is about.
 
-**[Genesis 18:19](/bible/genesis/18#v19)**  *[[1:40:49](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6049s)]*
+**[Genesis 18:19](/bible/genesis/18#v19)**  *[[1:41:49](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6109s)]*
 
 > <sup>[19](/bible/genesis/18#v19)</sup> For I know him, that he will command his children and his household after him, and they shall keep the way of the Lord, to do justice and judgment; that the Lord may bring upon Abraham that which he hath spoken of him.
 
 - He will command his children and his household after him: So this little boy is upset that he has to follow in the footsteps of Abraham. He is so offended that he got to be a man and tell his wife, "Shut the hell up and sit down."
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:42:31](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6151s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:42:51](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6171s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
 - And he shall rule over thee: God wants you to rule over your wife. Does the word of God offend you that the man must rule over the wife? And if it does, go join that brother. This is not the place for you.
 
 
-**[Luke 9:62](/bible/luke/9#v62)**  *[[1:47:08](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6428s)]*
+**[Luke 9:62](/bible/luke/9#v62)**  *[[1:47:28](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6448s)]*
 
 > <sup>[62](/bible/luke/9#v62)</sup> And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.
 
 - Is fit for the kingdom of God: So all you yellow makes me sad brothers, you're not fit for the kingdom of God. You let your wife convince you to look back and to stop the work.
 
 
-**[Matthew 12:43-44](/bible/matthew/12#v43)**  *[[1:47:52](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6472s)]*
+**[Matthew 12:43-44](/bible/matthew/12#v43)**  *[[1:48:10](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6490s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Empty, swept, and garnished: Christ ain't in here. The Holy Spirit is not here.
 
 
-**[Romans 1:29-30](/bible/romans/1#v29)**  *[[1:50:16](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6616s)]*
+**[Romans 1:29-30](/bible/romans/1#v29)**  *[[1:48:10](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6490s)]*
 
 > <sup>[29](/bible/romans/1#v29)</sup> Being filled with all unrighteousness, fornication, wickedness, covetousness, maliciousness; full of envy, murder, debate, deceit, malignity; whisperers,
 
@@ -469,14 +469,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 > <sup>[30](/bible/romans/1#v30)</sup> Backbiters, haters of God, despiteful, proud, boasters, inventors of evil things, disobedient to parents,
 
 
-**[Matthew 12:45](/bible/matthew/12#v45)**  *[[1:51:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6677s)]*
+**[Matthew 12:45](/bible/matthew/12#v45)**  *[[1:49:53](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6593s)]*
 
 > <sup>[45](/bible/matthew/12#v45)</sup> Then goeth he, and taketh with himself seven other spirits more wicked than himself, and they enter in and dwell there: and the last state of that man is worse than the first. Even so shall it be also unto this wicked generation.
 
 - Seven other spirits more wicked than himself: It doesn't name the seven other spirits. More wicked than what you was dealing with.
 
 
-**[2 Peter 2:20-22](/bible/2-peter/2#v20)**  *[[1:53:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6815s)]*
+**[2 Peter 2:20-22](/bible/2-peter/2#v20)**  *[[1:53:30](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6810s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -491,14 +491,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - The dog is turned to his own vomit again: So that's that young man and his wife today.
 
 
-**[Hebrews 6:6](/bible/hebrews/6#v6)**  *[[1:54:18](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6858s)]*
+**[Hebrews 6:6](/bible/hebrews/6#v6)**  *[[1:55:04](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6904s)]*
 
 > <sup>[6](/bible/hebrews/6#v6)</sup> If they shall fall away, to renew them again unto repentance; seeing they crucify to themselves the Son of God afresh, and put him to an open shame.
 
 - If they shall fall away: Verse 1 to 5 is talking about people leaving Christ, going back to the old covenant of animal sacrifice. We can't renew you again unto repentance. You went back to your vomit.
 
 
-**[2 Timothy 3:4-5](/bible/2-timothy/3#v4)**  *[[1:55:59](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6959s)]*
+**[2 Timothy 3:4-5](/bible/2-timothy/3#v4)**  *[[1:56:34](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=6994s)]*
 
 > <sup>[4](/bible/2-timothy/3#v4)</sup> Traitors, heady, highminded, lovers of pleasures more than lovers of God;
 
@@ -509,7 +509,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - But denying the power thereof: They deny obedience to God's commandments.
 
 
-**[2 Maccabees 10:21-22](/bible/2-maccabees/10#v21)**  *[[1:57:40](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7060s)]*
+**[2 Maccabees 10:21-22](/bible/2-maccabees/10#v21)**  *[[1:58:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7082s)]*
 
 > <sup>[21](/bible/2-maccabees/10#v21)</sup> But when it was told Maccabeus what was done, he called the governors of the people together, and accused those men, that they had sold their brethren for money, and set their enemies free to fight against them.
 
@@ -520,7 +520,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - So he slew those that were found traitors: Now that's some heavy stuff right there.
 
 
-**[Matthew 25:41](/bible/matthew/25#v41)**  *[[1:58:23](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7103s)]*
+**[Matthew 25:41](/bible/matthew/25#v41)**  *[[1:58:58](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7138s)]*
 
 > <sup>[41](/bible/matthew/25#v41)</sup> Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:
 
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Prepared for the devil and his angels: Prepared for the white man and his allies.
 
 
-**[Matthew 25:45-46](/bible/matthew/25#v45)**  *[[2:00:05](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7205s)]*
+**[Matthew 25:45-46](/bible/matthew/25#v45)**  *[[2:00:08](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7208s)]*
 
 > <sup>[45](/bible/matthew/25#v45)</sup> Then shall he answer them, saying, Verily I say unto you, Inasmuch as ye did it not to one of the least of these, ye did it not to me.
 
@@ -540,14 +540,14 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - Everlasting punishment: So there's an everlasting punishment for brothers that turn against Christ and the men that Christ set up.
 
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[2:00:53](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7253s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[2:00:50](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7250s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
 - There is no light in them: So if you're not speaking according to the law of God and the testimony of God, there's no light in you.
 
 
-**[1 Timothy 2:11-14](/bible/1-timothy/2#v11)**  *[[2:00:53](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7253s)]*
+**[1 Timothy 2:11-14](/bible/1-timothy/2#v11)**  *[[2:01:20](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7280s)]*
 
 > <sup>[11](/bible/1-timothy/2#v11)</sup> Let the woman learn in silence with all subjection.
 >
@@ -562,7 +562,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 - The woman being deceived: Satan was able to deceive the woman. Does that mean a woman cannot teach? No. Women could teach but in their proper order.
 
 
-**[Titus 2:3-4](/bible/titus/2#v3)**  *[[2:01:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7306s)]*
+**[Titus 2:3-4](/bible/titus/2#v3)**  *[[2:02:09](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7329s)]*
 
 > <sup>[3](/bible/titus/2#v3)</sup> The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;
 
@@ -575,18 +575,18 @@ tags: ["IUIC in the ClassRoom", "false-religion", "repentance", "the-word"]
 
 *[[2:06:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7577s)]* **In The News: A Christian YouTuber on why the gospel came through colonialism: "Israel is a pretty small nation."** — So he's saying God chose the slave master, the colonizer, to teach the gospel, and God chose these fake Jewish people in Israel set up in 1948.
 
-*[[2:10:45](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7845s)]* **In The News: The YouTuber: "his ways are not our ways."** — Bull crap. That's the go-to response.
+*[[2:11:07](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7867s)]* **In The News: The YouTuber: "his ways are not our ways."** — Bull crap. That's the go-to response.
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:12:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7922s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:12:18](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7938s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
 
-*[[2:12:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7922s)]* **Man-made religions** — So the Roman Catholic Church started around 325 AD under Constantine. Around the 1400s, you had Pope Nicholas V instituted the transatlantic slave trade. After him, you had the Baptist church was created under the Protestants, 1608, by John Smyth. The Mormon religion was created 1830 by Joseph Smith. Seventh Day Adventist was created in 1863, Ellen G. White. Jehovah Witness in 1872, Charles T. Russell. Pentecostal 1901 by Charles Parham. So the dumb smart Christian talking about God chose these people to teach us the gospel? We're in shackles and chains getting whipped. If God so loved the world, why wasn't the Christian church saying, "Take the chains off of them and treat them like human beings"?
+*[[2:12:28](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=7948s)]* **Man-made religions** — So the Roman Catholic Church started around 325 AD under Constantine. Around the 1400s, you had Pope Nicholas V instituted the transatlantic slave trade. After him, you had the Baptist church was created under the Protestants, 1608, by John Smyth. The Mormon religion was created 1830 by Joseph Smith. Seventh Day Adventist was created in 1863, Ellen G. White. Jehovah Witness in 1872, Charles T. Russell. Pentecostal 1901 by Charles Parham. So the dumb smart Christian talking about God chose these people to teach us the gospel? We're in shackles and chains getting whipped. If God so loved the world, why wasn't the Christian church saying, "Take the chains off of them and treat them like human beings"?
 
 <div class="reading">
 
-Reading from *The Critical Review, or Annals of Literature* (1783)  *[[2:15:14](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8114s)]*
+Reading from *The Critical Review, or Annals of Literature* (1783)  *[[2:15:52](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8152s)]*
 
 > Pope Nicholas V in that famous bull by which he granted the unknown world to the Portuguese and Spaniards expressly permitted and ordered the Christians to reduce all infidels into slavery
 
@@ -601,7 +601,7 @@ Reading from *The Critical Review, or Annals of Literature* (1783)  *[[2:15:14](
 </div>
 
 
-**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[2:18:12](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8292s)]*
+**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[2:18:48](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8328s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -616,16 +616,16 @@ Reading from *The Critical Review, or Annals of Literature* (1783)  *[[2:15:14](
 - And all that dwell upon the earth shall worship him: Who's that? The white man.
 
 
-*[[2:19:47](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8387s)]* Notice the black saints on this monastery. All black. Christ on the cross with the two other Israelites. All black. St. Maurice, the Moor, 1240 to 1250. Look at the black men in the castle. White men chopping us up with the sword. We got shields with the Lion of Judah on it. There was war and we lost the war cuz that was prophecy. This was in Russia. This was in France. This was in Germany. All over, because we was ruling the earth. They whitewashed over all the black images. And when we try to tell you, y'all say we a cult.
+*[[2:20:07](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8407s)]* Notice the black saints on this monastery. All black. Christ on the cross with the two other Israelites. All black. St. Maurice, the Moor, 1240 to 1250. Look at the black men in the castle. White men chopping us up with the sword. We got shields with the Lion of Judah on it. There was war and we lost the war cuz that was prophecy. This was in Russia. This was in France. This was in Germany. All over, because we was ruling the earth. They whitewashed over all the black images. And when we try to tell you, y'all say we a cult.
 
-**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:27:19](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8839s)]*
+**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:27:26](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8846s)]*
 
 > <sup>[5](/bible/matthew/24#v5)</sup> For many shall come in my name, saying, I am Christ; and shall deceive many.
 
 - For many shall come in my name: In order for Christ to make such a bold statement, he must have left his description in the Bible.
 
 
-**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[2:27:19](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8839s)]*
+**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[2:27:50](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8870s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -638,7 +638,7 @@ Reading from *The Critical Review, or Annals of Literature* (1783)  *[[2:15:14](
 
 <div class="reading">
 
-Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters*  *[[2:28:11](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8891s)]*
+Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters*  *[[2:29:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=8957s)]*
 
 > It is an open secret that Cesare Borgia, the son of Pope Alexander, had posed for it.
 
@@ -651,9 +651,9 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters*  *[[2:28:11]
 </div>
 
 
-*[[2:30:56](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9056s)]* **In The News: The show 1923: "Black men ruled Europe for 800 years."** — They put the truth in plain sight.
+*[[2:32:07](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9127s)]* **In The News: The show 1923: "Black men ruled Europe for 800 years."** — They put the truth in plain sight.
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[2:32:26](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9146s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[2:32:54](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9174s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -664,16 +664,16 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters*  *[[2:28:11]
 - Ye might well bear with him: If he didn't treat us right, what makes you think he's going to teach us right? He gave us a false Jesus. He gave us a false spirit. And he gave us a false gospel.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[2:34:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9242s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[2:35:06](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9306s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
 - There is neither bond nor free: This looks like bondage to me. You got to carry the white man's stinking nasty red behind around. They had to cut their hands off. This is under King Leopold II in the Congo. Where's John 3:16 when this came out? They gave us something called the Negro Bible. And John 3:16 was removed and Galatians 3:28 was removed.
 
 
-*[[2:40:00](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9600s)]* **In The News: A Christian on TikTok: "remember that Esau was Jacob's twin."** — Was Esau and Jacob identical twins? No. They were fraternal twins.
+*[[2:40:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9602s)]* **In The News: A Christian on TikTok: "remember that Esau was Jacob's twin."** — Was Esau and Jacob identical twins? No. They were fraternal twins.
 
-**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[2:41:47](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9707s)]*
+**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[2:42:13](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9733s)]*
 
 > <sup>[6](/bible/zechariah/9#v6)</sup> And a bastard shall dwell in Ashdod, and I will cut off the pride of the Philistines.
 
@@ -682,11 +682,11 @@ Reading from *The Tale of the Borgia Pope in Nine Crowded Chapters*  *[[2:28:11]
 - The Philistines: Philistines there means Palestinians.
 
 
-*[[2:44:15](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9855s)]* From slavery to the civil rights era, those verses, John 3:16, Galatians 3:28, was not taught. There was no John 3:16 until after the civil rights era of 1965. We were not allowed in their churches.
+*[[2:44:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9857s)]* From slavery to the civil rights era, those verses, John 3:16, Galatians 3:28, was not taught. There was no John 3:16 until after the civil rights era of 1965. We were not allowed in their churches.
 
 <div class="reading">
 
-Reading from *The Guardian*, Art and Design (1976 photograph)  *[[2:45:12](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9912s)]*
+Reading from *The Guardian*, Art and Design (1976 photograph)  *[[2:45:47](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=9947s)]*
 
 > Ted Landsmark is assaulted in Boston at an anti-busing protest, April 5th, 1976.
 >
@@ -699,7 +699,7 @@ Reading from *The Guardian*, Art and Design (1976 photograph)  *[[2:45:12](https
 
 <div class="reading">
 
-Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10129s)]*
+Reading from "Black women are prone to idolatry" (on screen)  *[[2:49:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10157s)]*
 
 > Keshia Thomas stepped in to shield a white supremacist from being attacked by an angry crowd.
 
@@ -708,9 +708,9 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 </div>
 
 
-*[[2:53:56](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10436s)]* Some Israelites are offended that other nations won't rule in the kingdom.
+*[[2:54:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10475s)]* Some Israelites are offended that other nations won't rule in the kingdom.
 
-**[Proverbs 13:13](/bible/proverbs/13#v13)**  *[[2:53:56](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10436s)]*
+**[Proverbs 13:13](/bible/proverbs/13#v13)**  *[[2:54:48](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10488s)]*
 
 > <sup>[13](/bible/proverbs/13#v13)</sup> Whoso despiseth the word shall be destroyed: but he that feareth the commandment shall be rewarded.
 
@@ -728,21 +728,21 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 - With a rod of iron: We're going to break the nations into submission.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[2:55:45](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10545s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[2:55:59](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10559s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
 - The patience and the faith of the saints: All we got to do is patiently wait for the Lord to execute that day.
 
 
-**[Jeremiah 31:11](/bible/jeremiah/31#v11)**  *[[2:55:45](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10545s)]*
+**[Jeremiah 31:11](/bible/jeremiah/31#v11)**  *[[2:56:31](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10591s)]*
 
 > <sup>[11](/bible/jeremiah/31#v11)</sup> For the Lord hath redeemed Jacob, and ransomed him from the hand of him that was stronger than he.
 
 - For the Lord hath redeemed Jacob: He ain't redeeming everybody.
 
 
-**[Jeremiah 30:11](/bible/jeremiah/30#v11)**  *[[2:57:27](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10647s)]*
+**[Jeremiah 30:11](/bible/jeremiah/30#v11)**  *[[2:57:42](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10662s)]*
 
 > <sup>[11](/bible/jeremiah/30#v11)</sup> For I am with thee, saith the Lord, to save thee: though I make a full end of all nations whither I have scattered thee, yet will I not make a full end of thee: but I will correct thee in measure, and will not leave thee altogether unpunished.
 
@@ -751,14 +751,14 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 - Yet will I not make a full end of thee: That's about the Israelites. Why don't you Christian pastors teach that?
 
 
-**[Wisdom of Solomon 14:9](/bible/wisdom-of-solomon/14#v9)**  *[[2:59:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10786s)]*
+**[Wisdom of Solomon 14:9](/bible/wisdom-of-solomon/14#v9)**  *[[2:59:47](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10787s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/14#v9)</sup> For the ungodly and his ungodliness are both alike hateful unto God.
 
 - Both alike hateful unto God: So God sees them both the same.
 
 
-**[Luke 20:14-16](/bible/luke/20#v14)**  *[[2:59:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10786s)]*
+**[Luke 20:14-16](/bible/luke/20#v14)**  *[[3:00:07](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10807s)]*
 
 > <sup>[14](/bible/luke/20#v14)</sup> But when the husbandmen saw him, they reasoned among themselves, saying, This is the heir: come, let us kill him, that the inheritance may be ours.
 
@@ -771,51 +771,51 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 - Shall give the vineyard to others: Which was the apostles.
 
 
-**[Luke 22:2](/bible/luke/22#v2)**  *[[3:01:20](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10880s)]*
+**[Luke 22:2](/bible/luke/22#v2)**  *[[3:01:14](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10874s)]*
 
 > <sup>[2](/bible/luke/22#v2)</sup> And the chief priests and scribes sought how they might kill him; for they feared the people.
 
 - Sought how they might kill him: They were always plotting and planning how they might kill Christ.
 
 
-**[John 7:1](/bible/john/7#v1)**  *[[3:02:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10922s)]*
+**[John 7:1](/bible/john/7#v1)**  *[[3:02:12](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10932s)]*
 
 > <sup>[1](/bible/john/7#v1)</sup> After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him.
 
 - Because the Jews sought to kill him: Many of our enemies, the enemies of God, they run to people who hate the Lord to try to condemn the truth.
 
 
-*[[3:02:57](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10977s)]* **In The News: On screen: "Nervous Nate ran from Ron Dalton in live debate"** — We don't run from nobody. We choose who we talk to.
+*[[3:03:04](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=10984s)]* **In The News: On screen: "Nervous Nate ran from Ron Dalton in live debate"** — We don't run from nobody. We choose who we talk to.
 
-**[Exodus 14:19](/bible/exodus/14#v19)**  *[[3:04:31](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11071s)]*
+**[Exodus 14:19](/bible/exodus/14#v19)**  *[[3:04:57](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11097s)]*
 
 > <sup>[19](/bible/exodus/14#v19)</sup> And the angel of God, which went before the camp of Israel, removed and went behind them; and the pillar of the cloud went from before their face, and stood behind them:
 
 - Before the camp of Israel: Oh, the camp of Israel.
 
 
-**[Numbers 1:52](/bible/numbers/1#v52)**  *[[3:04:31](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11071s)]*
+**[Numbers 1:52](/bible/numbers/1#v52)**  *[[3:05:19](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11119s)]*
 
 > <sup>[52](/bible/numbers/1#v52)</sup> And the children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, throughout their hosts.
 
 - Every man by his own camp: Oh, there's camps all throughout Israel.
 
 
-**[Exodus 19:2](/bible/exodus/19#v2)**  *[[3:05:32](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11132s)]*
+**[Exodus 19:2](/bible/exodus/19#v2)**  *[[3:05:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11135s)]*
 
 > <sup>[2](/bible/exodus/19#v2)</sup> For they were departed from Rephidim, and were come to the desert of Sinai, and had pitched in the wilderness; and there Israel camped before the mount.
 
 
-**[Acts 7:38](/bible/acts/7#v38)**  *[[3:06:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11184s)]*
+**[Acts 7:38](/bible/acts/7#v38)**  *[[3:06:26](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11186s)]*
 
 > <sup>[38](/bible/acts/7#v38)</sup> This is he, that was in the church in the wilderness with the angel which spake to him in the mount Sina, and with our fathers: who received the lively oracles to give unto us:
 
 - The church in the wilderness: Notice how the word camp is the word church.
 
 
-*[[3:06:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11184s)]* All Israelite camps are not the same. We teach something similar, but a lot of things is not the same. There's a subject: hatred.
+*[[3:06:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11206s)]* All Israelite camps are not the same. We teach something similar, but a lot of things is not the same. There's a subject: hatred.
 
-**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[3:06:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11184s)]*
+**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[3:07:11](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11231s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -824,7 +824,7 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 
 *[[3:07:23](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11243s)]* **In The News: Another Israelite camp: "you should put curses, continual curses on these guys"** — Is that love or is that hate? He ain't calling for the destruction of our oppressor.
 
-**[1 John 3:15](/bible/1-john/3#v15)**  *[[3:07:23](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11243s)]*
+**[1 John 3:15](/bible/1-john/3#v15)**  *[[3:07:34](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11254s)]*
 
 > <sup>[15](/bible/1-john/3#v15)</sup> Whosoever hateth his brother is a murderer: and ye know that no murderer hath eternal life abiding in him.
 
@@ -840,7 +840,7 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 - He that uttereth a slander, is a fool: So let them speak for themselves.
 
 
-**[1 Corinthians 6:15](/bible/1-corinthians/6#v15)**  *[[3:17:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11855s)]*
+**[1 Corinthians 6:15](/bible/1-corinthians/6#v15)**  *[[3:17:55](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11875s)]*
 
 > <sup>[15](/bible/1-corinthians/6#v15)</sup> Know ye not that your bodies are the members of Christ? shall I then take the members of Christ, and make them the members of an harlot? God forbid.
 
@@ -849,16 +849,16 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 
 *[[3:19:12](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=11952s)]* We got a lot of virgins graduating June 1st. So, just be patient, brothers. Don't rush it. We don't want two demons getting together.
 
-**[Sirach 23:17](/bible/sirach/23#v17)**  *[[3:20:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12002s)]*
+**[Sirach 23:17](/bible/sirach/23#v17)**  *[[3:20:15](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12015s)]*
 
 > <sup>[17](/bible/sirach/23#v17)</sup> All bread is sweet to a whoremonger, he will not leave off till he die.
 
 - He will not leave off till he die: What can stop a whoremonger, brothers? Death. Only death, sisters.
 
 
-*[[3:24:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12286s)]* I'm talking about single sisters who don't want to wait for a husband. All you captains in IUIC, listen, don't let these hoes back in until they get married.
+*[[3:25:25](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12325s)]* I'm talking about single sisters who don't want to wait for a husband. All you captains in IUIC, listen, don't let these hoes back in until they get married.
 
-**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[3:25:34](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12334s)]*
+**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[3:26:19](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12379s)]*
 
 > <sup>[27](/bible/leviticus/19#v27)</sup> Ye shall not round the corners of your heads, neither shalt thou mar the corners of thy beard.
 
@@ -867,21 +867,21 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 
 *[[3:26:22](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12382s)]* **In The News: A shaving commercial** — So, God says, "Don't do this."
 
-**[Leviticus 21:5](/bible/leviticus/21#v5)**  *[[3:26:22](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12382s)]*
+**[Leviticus 21:5](/bible/leviticus/21#v5)**  *[[3:26:35](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12395s)]*
 
 > <sup>[5](/bible/leviticus/21#v5)</sup> They shall not make baldness upon their head, neither shall they shave off the corner of their beard, nor make any cuttings in their flesh.
 
 - Neither shall they shave off the corner of their beard: So, somebody said that's for the priest. The one in Leviticus 19 is for all the Israelite men.
 
 
-**[Matthew 5:19](/bible/matthew/5#v19)**  *[[3:27:08](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12428s)]*
+**[Matthew 5:19](/bible/matthew/5#v19)**  *[[3:27:48](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12468s)]*
 
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
 - Shall break one of these least commandments: The beard is an easy law. If you breaking a least commandment like a beard law, you breaking the rest.
 
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[3:28:29](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12509s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[3:28:32](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12512s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -895,28 +895,28 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 - He is a chosen vessel unto me: Some Israelites are offended at the Apostle Paul. He said Paul is a chosen vessel unto me.
 
 
-**[1 Corinthians 14:37](/bible/1-corinthians/14#v37)**  *[[3:31:03](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12663s)]*
+**[1 Corinthians 14:37](/bible/1-corinthians/14#v37)**  *[[3:31:46](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12706s)]*
 
 > <sup>[37](/bible/1-corinthians/14#v37)</sup> If any man think himself to be a prophet, or spiritual, let him acknowledge that the things that I write unto you are the commandments of the Lord.
 
 - Are the commandments of the Lord: So Christ chose Paul. And you have some Israelite camps that say, "Don't read the letters of Paul."
 
 
-**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[3:31:52](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12712s)]*
+**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[3:32:25](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12745s)]*
 
 > <sup>[16](/bible/2-peter/3#v16)</sup> As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.
 
 - Which they that are unlearned and unstable wrest: You got a lot of Israelite camps that are unlearned.
 
 
-**[Tobit 7:14](/bible/tobit/7#v14)**  *[[3:33:25](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12805s)]*
+**[Tobit 7:14](/bible/tobit/7#v14)**  *[[3:33:37](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12817s)]*
 
 > <sup>[14](/bible/tobit/7#v14)</sup> And called Edna his wife, and took paper, and did write an instrument of covenants, and sealed it.
 
 - Did write an instrument of covenants: That's according to the law of Moses. You have what they call today a certificate of marriage. Some Israelite camps despise that thing.
 
 
-**[1 Timothy 3:1-2](/bible/1-timothy/3#v1)**  *[[3:33:25](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12805s)]*
+**[1 Timothy 3:1-2](/bible/1-timothy/3#v1)**  *[[3:34:08](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12848s)]*
 
 > <sup>[1](/bible/1-timothy/3#v1)</sup> This is a true saying, If a man desire the office of a bishop, he desireth a good work.
 
@@ -925,17 +925,17 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 > <sup>[2](/bible/1-timothy/3#v2)</sup> A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;
 
 
-**[1 Timothy 3:12](/bible/1-timothy/3#v12)**  *[[3:34:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12857s)]*
+**[1 Timothy 3:12](/bible/1-timothy/3#v12)**  *[[3:34:51](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12891s)]*
 
 > <sup>[12](/bible/1-timothy/3#v12)</sup> Let the deacons be the husbands of one wife, ruling their children and their own houses well.
 
 
-**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[3:34:17](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12857s)]*
+**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[3:35:02](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12902s)]*
 
 > <sup>[2](/bible/1-corinthians/7#v2)</sup> Nevertheless, to avoid fornication, let every man have his own wife, and let every woman have her own husband.
 
 
-**[Titus 1:6](/bible/titus/1#v6)**  *[[3:35:10](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12910s)]*
+**[Titus 1:6](/bible/titus/1#v6)**  *[[3:35:24](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12924s)]*
 
 > <sup>[6](/bible/titus/1#v6)</sup> If any be blameless, the husband of one wife, having faithful children not accused of riot or unruly.
 
@@ -944,7 +944,7 @@ Reading from "Black women are prone to idolatry" (on screen)  *[[2:48:49](https:
 
 ## In Closing
 
-*[[3:35:10](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12910s)]* All right, I'm tired, brothers. And with that, 12 tribes. And with that, Shalom. Hey, I had a lot more, but I'm just exhausted.
+*[[3:35:29](https://www.youtube.com/watch?v=AfaFMc3tjGA&t=12929s)]* All right, I'm tired, brothers. And with that, 12 tribes. And with that, Shalom. Hey, I had a lot more, but I'm just exhausted.
 
 ---
 

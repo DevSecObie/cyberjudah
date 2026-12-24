@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "gossip", "health", "money", "repentance", "sabb
 
 ## Introduction
 
-*[[1:43](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=103s)]* Matthew chapter 6 and verse 33. Let's start at verse 29.
+*[[2:14](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=134s)]* Matthew chapter 6 and verse 33. Let's start at verse 29.
 
 ## Scriptures Opened
 
-**[Matthew 6:29-34](/bible/matthew/6#v29)**  *[[1:43](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=103s)]*
+**[Matthew 6:29-34](/bible/matthew/6#v29)**  *[[2:34](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=154s)]*
 
 > <sup>[29](/bible/matthew/6#v29)</sup> And yet I say unto you, That even Solomon in all his glory was not arrayed like one of these.
 >
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "health", "money", "repentance", "sabb
 
 <div class="reading">
 
-Reading from The article on the sense of entitlement  *[[12:24](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=744s)]*
+Reading from The article on the sense of entitlement  *[[13:18](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=798s)]*
 
 > They think they deserve special treatment. People with a sense of entitlement expect to get preferential treatment and special favors in life without regard for why they should be treated specially.
 
@@ -93,7 +93,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 </div>
 
 
-**[Jeremiah 5:25-27](/bible/jeremiah/5#v25)**  *[[21:44](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=1304s)]*
+**[Jeremiah 5:25-27](/bible/jeremiah/5#v25)**  *[[22:58](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=1378s)]*
 
 > <sup>[25](/bible/jeremiah/5#v25)</sup> Your iniquities have turned away these things, and your sins have withholden good things from you.
 
@@ -116,7 +116,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - therefore they are become great, and waxen rich: Covetousness can tempt you even when you don't need it. So initially your mindset might be, I'm going to start trucking because I want to travel, I want to be able to do God's work. You make enough, then you say, you know what, I'ma put God's work on a back burner because I can see I can make more. So even when you're supposed to be content, covetousness creeps and it says nah, you could make more, go ahead and make more.
 
 
-**[Sirach 29:21](/bible/sirach/29#v21)**  *[[35:06](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2106s)]*
+**[Sirach 29:21](/bible/sirach/29#v21)**  *[[35:54](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2154s)]*
 
 > <sup>[21](/bible/sirach/29#v21)</sup> The chief thing for life is water, and bread, and clothing, and an house to cover shame.
 
@@ -131,7 +131,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - and an house to cover shame: And guess what, brothers, nobody owe you those things. You got to work for those things. You remember the name of the class: entitlement. Nobody owe you those things, because some of you think people owe you those things. No, no, you gotta work for them. You gotta work for those things.
 
 
-**[Sirach 10:9](/bible/sirach/10#v9)**  *[[40:26](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2426s)]*
+**[Sirach 10:9](/bible/sirach/10#v9)**  *[[41:29](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2489s)]*
 
 > <sup>[9](/bible/sirach/10#v9)</sup> Why is earth and ashes proud? There is not a more wicked thing than a covetous man: for such an one setteth his own soul to sale; because while he liveth he casteth away his bowels.
 
@@ -140,7 +140,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - There is not a more wicked thing than a covetous man: Listen, nothing is more wicked than a covetous man.
 
 
-**[Sirach 40:17-18](/bible/sirach/40#v17)**  *[[43:48](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2628s)]*
+**[Sirach 40:17-18](/bible/sirach/40#v17)**  *[[44:20](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2660s)]*
 
 > <sup>[17](/bible/sirach/40#v17)</sup> Bountifulness is as a most fruitful garden, and mercifulness endureth for ever.
 >
@@ -153,9 +153,9 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - To labour: Some of you don't care. You don't put no oil on the truck, you don't put no gas in the truck. You don't care because it's not yours. You got the devil on you. You should go work for the white man.
 
 
-*[[49:40](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=2980s)]* I remember when I was a kid, I had an older sister. I think I was about 14, 15. She said, listen, let me give a little advice. She said never married to a woman that's older than you. At that time I didn't understand what that mean. Later on in life I figured what does that mean. Let me tell you something: some of these sisters, basically it's like you're married to your mother. Some of you actually married to your mother, and she married to her son, because she's gonna treat you like a little boy. And the reason, when I asked my sister why, she said never let a woman teach you nothing. That's what she told me. And my sister didn't even know the truth. She said never let a woman teach you; you got to teach her. Some of you, you're looking for a mother. That's what you're looking for. You're looking for a mom. Men marry woman that's younger than them; woman married men that's older than them.
+*[[50:23](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=3023s)]* I remember when I was a kid, I had an older sister. I think I was about 14, 15. She said, listen, let me give a little advice. She said never married to a woman that's older than you. At that time I didn't understand what that mean. Later on in life I figured what does that mean. Let me tell you something: some of these sisters, basically it's like you're married to your mother. Some of you actually married to your mother, and she married to her son, because she's gonna treat you like a little boy. And the reason, when I asked my sister why, she said never let a woman teach you nothing. That's what she told me. And my sister didn't even know the truth. She said never let a woman teach you; you got to teach her. Some of you, you're looking for a mother. That's what you're looking for. You're looking for a mom. Men marry woman that's younger than them; woman married men that's older than them.
 
-**[Baruch 4:1-4](/bible/baruch/4#v1)**  *[[53:03](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=3183s)]*
+**[Baruch 4:1-4](/bible/baruch/4#v1)**  *[[54:31](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=3271s)]*
 
 > <sup>[1](/bible/baruch/4#v1)</sup> This is the book of the commandments of God, and the law that endureth for ever: all they that keep it shall come to life; but such as leave it shall die.
 
@@ -190,7 +190,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - for things that are pleasing to God are made known unto us: That's some powerful stuff right there. So the thing that's pleasing to God, God's shown it to us: the prophecies. We're the only one who came with the prophecies. God shows the end. So why are you bugging out? Why are you chasing dollar bills? But the problem is some of you read it, you don't believe it. All this class Bishop doing, Bishop break Revelation completely, break it down; Daniel, completely break it down. It's telling you what's going to happen. Some of you don't see it. I pray one day you see it. We know you don't see it because you still get that covetous spirit. That's not worth a damn thing.
 
 
-**[Matthew 12:39-42](/bible/matthew/12#v39)**  *[[1:01:42](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=3702s)]*
+**[Matthew 12:39-42](/bible/matthew/12#v39)**  *[[1:03:05](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=3785s)]*
 
 > <sup>[39](/bible/matthew/12#v39)</sup> But he answered and said unto them, An evil and adulterous generation seeketh after a sign; and there shall no sign be given to it, but the sign of the prophet Jonas:
 
@@ -211,7 +211,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - and, behold, a greater than Solomon is here: So Christ said I am greater than Solomon is here. I am greater than Solomon, with all Solomon wisdom. Christ say this generation is condemned. Guess what, we are living in that generation right now. Generation Z. Z is the last alphabet. This is the worst generation. They don't give a damn about nothing, this generation.
 
 
-**[Sirach 40:1-2](/bible/sirach/40#v1)**  *[[1:06:41](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=4001s)]*
+**[Sirach 40:1-2](/bible/sirach/40#v1)**  *[[1:08:10](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=4090s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -230,7 +230,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - Their imagination of things to come, and the day of death: Listen, we should not have that spirit, because we already know the end. We already know what's going to happen to this place. But some of you don't believe that. Some of you don't believe the prophecies. You're comfortable here.
 
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[1:15:41](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=4541s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[1:17:02](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=4622s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -245,7 +245,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 - and yet shall not see the wide: You went through everything you went through under Esau. Esau did so much wicked to you, to your family, and you don't have a chance to pay yourself back. That's what I say: your only chance is repentance. That's your only chance. If you want to pay Esau back, keep these laws.
 
 
-**[Proverbs 30:15-16](/bible/proverbs/30#v15)**  *[[1:20:45](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=4845s)]*
+**[Proverbs 30:15-16](/bible/proverbs/30#v15)**  *[[1:21:17](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=4877s)]*
 
 > <sup>[15](/bible/proverbs/30#v15)</sup> The horseleach hath two daughters, crying, Give, give. There are three things that are never satisfied, yea, four things say not, It is enough:
 
@@ -266,7 +266,7 @@ Reading from The article on the sense of entitlement  *[[12:24](https://www.yout
 
 ## In Closing
 
-*[[1:24:20](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=5060s)]* That's a sickness, that's a disease. With that we say shalom. Never give up, never give up, never give up. Happy Sabbath, Israel.
+*[[1:24:58](https://www.youtube.com/watch?v=qyQ9jqY4Nyk&t=5098s)]* That's a sickness, that's a disease. With that we say shalom. Never give up, never give up, never give up. Happy Sabbath, Israel.
 
 ---
 

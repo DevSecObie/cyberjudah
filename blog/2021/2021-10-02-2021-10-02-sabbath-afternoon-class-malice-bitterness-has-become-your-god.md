@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "anger", "bitterness", "gossip", "sabbath", "sat
 
 ## Introduction
 
-*[[6:58](https://www.youtube.com/watch?v=WJwndHbwcLI&t=418s)]* Shalom family, Most High in Christ bless you all, happy Sabbath. And for those watching online, Most High in Christ bless you. Happy Sabbath. All right, today's class is entitled malice and bitterness has become your God. All right, so let's begin. I want to begin with some definition of words.
+*[[7:48](https://www.youtube.com/watch?v=WJwndHbwcLI&t=468s)]* Shalom family, Most High in Christ bless you all, happy Sabbath. And for those watching online, Most High in Christ bless you. Happy Sabbath. All right, today's class is entitled malice and bitterness has become your God. All right, so let's begin. I want to begin with some definition of words.
 
 ## Scriptures Opened
 
@@ -48,21 +48,21 @@ Reading from Definitions, Google  *[[8:14](https://www.youtube.com/watch?v=WJwnd
 </div>
 
 
-**[Ephesians 4:31](/bible/ephesians/4#v31)**  *[[14:03](https://www.youtube.com/watch?v=WJwndHbwcLI&t=843s)]*
+**[Ephesians 4:31](/bible/ephesians/4#v31)**  *[[14:08](https://www.youtube.com/watch?v=WJwndHbwcLI&t=848s)]*
 
 > <sup>[31](/bible/ephesians/4#v31)</sup> Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:
 
 - Let all bitterness, and wrath, and anger: Now, remember, the title of the class is malice and bitterness has become your god. Now, we read this very often. This is a very common scripture that we go over. So, it says, let all bitterness, wrath, anger and clamor and evil speaking be put away from you with all malice.
 
 
-**[Ephesians 4:29](/bible/ephesians/4#v29)**  *[[14:03](https://www.youtube.com/watch?v=WJwndHbwcLI&t=843s)]*
+**[Ephesians 4:29](/bible/ephesians/4#v29)**  *[[14:44](https://www.youtube.com/watch?v=WJwndHbwcLI&t=884s)]*
 
 > <sup>[29](/bible/ephesians/4#v29)</sup> Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers.
 
 - Let no corrupt communication proceed out of your mouth: So, with that spirit of bitterness, that grudging, that spirit of anger, wrath, and clamor, it tells you, let no corrupt communication proceed out of your mouth. So, he's telling you that your corrupt communication will be based on the bitterness, the anger, the evil speaking, the wrath that's in your spirit.
 
 
-**[Ephesians 4:26](/bible/ephesians/4#v26)**  *[[15:06](https://www.youtube.com/watch?v=WJwndHbwcLI&t=906s)]*
+**[Ephesians 4:26](/bible/ephesians/4#v26)**  *[[15:28](https://www.youtube.com/watch?v=WJwndHbwcLI&t=928s)]*
 
 > <sup>[26](/bible/ephesians/4#v26)</sup> Be ye angry, and sin not: let not the sun go down upon your wrath:
 
@@ -77,7 +77,7 @@ Reading from Definitions, Google  *[[8:14](https://www.youtube.com/watch?v=WJwnd
 - upon your wrath: Meaning you're so angry that if you fall asleep, you're in sin. No. But notice in that verse two words sticks out. Anger and wrath. Be angry and sin not and let not your wisdom or the sun go down upon your what? Your great anger. Because the anger that you feel in you, because you nurture it and feed it, it grows to now you have a wrathful spirit. And because wisdom has failed you, now you set to kill somebody. You set to hurt somebody. You want to destroy somebody because you're so angry.
 
 
-**[Ephesians 4:27-29](/bible/ephesians/4#v27)**  *[[20:53](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1253s)]*
+**[Ephesians 4:27-29](/bible/ephesians/4#v27)**  *[[20:54](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1254s)]*
 
 > <sup>[27](/bible/ephesians/4#v27)</sup> Neither give place to the devil.
 
@@ -96,7 +96,7 @@ Reading from Definitions, Google  *[[8:14](https://www.youtube.com/watch?v=WJwnd
 
 <div class="reading">
 
-Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1415s)]*
+Reading from Definition of clamor  *[[23:53](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1433s)]*
 
 > A loud and confused noise, especially that of people shouting vehemently.
 
@@ -105,28 +105,28 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 </div>
 
 
-**[Job 6:25](/bible/job/6#v25)**  *[[24:31](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1471s)]*
+**[Job 6:25](/bible/job/6#v25)**  *[[25:00](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1500s)]*
 
 > <sup>[25](/bible/job/6#v25)</sup> How forcible are right words! but what doth your arguing reprove?
 
 - How forcible are right words: What does it reprove, your arguing? Clamor, all that. It doesn't do anything. But where did it come from? That malice and bitterness comes from. It come from the God that you serve. Which is Satan. People don't seem to understand it. When you got that in your spirit, you got a contentious, you're always unhappy, always looking for a problem, always can't come to solution, it's because you're serving your God Satan.
 
 
-**[Ephesians 4:27](/bible/ephesians/4#v27)**  *[[25:26](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1526s)]*
+**[Ephesians 4:27](/bible/ephesians/4#v27)**  *[[25:47](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1547s)]*
 
 > <sup>[27](/bible/ephesians/4#v27)</sup> Neither give place to the devil.
 
 - Neither give place to the devil: That's you giving place to the devil.
 
 
-**[Ephesians 4:31](/bible/ephesians/4#v31)**  *[[25:26](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1526s)]*
+**[Ephesians 4:31](/bible/ephesians/4#v31)**  *[[25:47](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1547s)]*
 
 > <sup>[31](/bible/ephesians/4#v31)</sup> Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:
 
 - and evil speaking: Evil speaking, lying, bear false witness, backbiting. So all these characteristics are coupled with malice. What is malice? A revengeful spirit. Wrath, a wrathful spirit that's vindictive.
 
 
-**[James 3:14-15](/bible/james/3#v14)**  *[[26:25](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1585s)]*
+**[James 3:14-15](/bible/james/3#v14)**  *[[26:46](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1606s)]*
 
 > <sup>[14](/bible/james/3#v14)</sup> But if ye have bitter envying and strife in your hearts, glory not, and lie not against the truth.
 
@@ -147,14 +147,14 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 - This wisdom descendeth not from above: So now, there's a wisdom that comes from God. And there's a wisdom that come from the devil. This wisdom, which is bitter envy and strife in your heart, descendeth not from above but is earthly, sensual, it's devilish. So, who you serving? Your god, Satan. It's sensual. It's devilish because it feels good. You feel justified. It's sensual and it fools you to make you believe you're okay. But you're not. That's why I titled class malice and bitterness has become your God.
 
 
-**[2 Samuel 17:23](/bible/2-samuel/17#v23)**  *[[31:30](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1890s)]*
+**[2 Samuel 17:23](/bible/2-samuel/17#v23)**  *[[31:55](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1915s)]*
 
 > <sup>[23](/bible/2-samuel/17#v23)</sup> And when Ahithophel saw that his counsel was not followed, he saddled his ass, and arose, and gat him home to his house, to his city, and put his household in order, and hanged himself, and died, and was buried in the sepulchre of his father.
 
 - And when Ahithophel saw that his counsel was not followed: So I want you to just take that, put that there and just think about it. And then ask yourself, what does that have to do with what he's talking about? This man, Ahithophel, and for those that study would know who he was, and we're going to come back and deal with it later. But yeah, he went and committed suicide, all right?
 
 
-**[Sirach 40:1-8](/bible/sirach/40#v1)**  *[[32:28](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1948s)]*
+**[Sirach 40:1-8](/bible/sirach/40#v1)**  *[[32:40](https://www.youtube.com/watch?v=WJwndHbwcLI&t=1960s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -189,7 +189,7 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 - sevenfold more upon sinners: It says but it's seven more fold upon a sinner. I'm telling you, living in a torment of your mind. Your mind is tormented by this. Seven more fold upon the mind of a sinner.
 
 
-**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[38:07](https://www.youtube.com/watch?v=WJwndHbwcLI&t=2287s)]*
+**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[38:51](https://www.youtube.com/watch?v=WJwndHbwcLI&t=2331s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -210,7 +210,7 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 - shall not inherit the kingdom of God: But they are going to inherit to themselves Satan's kingdom. There's going to be a payment for what they're doing. They're going to get it.
 
 
-**[John 11:45-53](/bible/john/11#v45)**  *[[43:30](https://www.youtube.com/watch?v=WJwndHbwcLI&t=2610s)]*
+**[John 11:45-53](/bible/john/11#v45)**  *[[43:45](https://www.youtube.com/watch?v=WJwndHbwcLI&t=2625s)]*
 
 > <sup>[45](/bible/john/11#v45)</sup> Then many of the Jews which came to Mary, and had seen the things which Jesus did, believed on him.
 
@@ -245,14 +245,14 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 - Then from that day forth they took counsel together for to put him to death: That's how bad the hatred was. Even after he prophesied, said, "God has showed me this to let you know that this man is the Messiah." But because of their malice and their bitterness of possibly losing their place, they said, "Irregardless, we going to put him to death." So, don't make you believe today that people, they can hear this Bible, they can hear the word of God. When people got that spirit on them, don't think the Bible's going to work.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[49:34](https://www.youtube.com/watch?v=WJwndHbwcLI&t=2974s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[50:07](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3007s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
 - they are not afraid to speak evil of dignities: These people are not afraid to speak evil of dignities. They're presumptuous and self-willed. They despise the leadership. They despise the government of Christ coming back, even after one of theirs told him, "This man is sent of God." They despise order.
 
 
-**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[50:35](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3035s)]*
+**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[50:46](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3046s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -261,7 +261,7 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 - bring upon themselves swift destruction: They're going to bring upon themselves swift destruction.
 
 
-**[Acts 17:1-5](/bible/acts/17#v1)**  *[[51:37](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3097s)]*
+**[Acts 17:1-5](/bible/acts/17#v1)**  *[[52:25](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3145s)]*
 
 > <sup>[1](/bible/acts/17#v1)</sup> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:
 >
@@ -282,11 +282,11 @@ Reading from Definition of clamor  *[[23:35](https://www.youtube.com/watch?v=WJw
 - set all the city on an uproar: Didn't we just read that about clamor? Evil speaking?
 
 
-*[[53:34](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3214s)]* This is them trying to usurp or disrupt or overthrow Christ's government being built. And it's because of envy.
+*[[54:54](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3294s)]* This is them trying to usurp or disrupt or overthrow Christ's government being built. And it's because of envy.
 
 <div class="reading">
 
-Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3340s)]*
+Reading from Definition of assault  *[[55:36](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3336s)]*
 
 > To hit, strike, smack, clap, beat, thrash.
 
@@ -295,7 +295,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 </div>
 
 
-**[Acts 17:5-7](/bible/acts/17#v5)**  *[[56:43](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3403s)]*
+**[Acts 17:5-7](/bible/acts/17#v5)**  *[[56:48](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3408s)]*
 
 > <sup>[5](/bible/acts/17#v5)</sup> But the Jews which believed not, moved with envy, took unto them certain lewd fellows of the baser sort, and gathered a company, and set all the city on an uproar, and assaulted the house of Jason, and sought to bring them out to the people.
 
@@ -312,7 +312,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 - these all do contrary to the decrees of Cesar: So, look at what envy does. They had so much envy in their hearts, these Jews, they were trying to get him in trouble with the white man. That's all because of envy. But here's the thing behind it. These were the Jews which believed not. So, these Jews believe that they were right. That's why it says, "If you got bitter envy and strife in your heart, lie not against the truth." They thought they were right. You weren't doing the right thing if you're serving Satan, your god. You're doing exactly what he wants you to do.
 
 
-**[Acts 23:9-15](/bible/acts/23#v9)**  *[[59:31](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3571s)]*
+**[Acts 23:9-15](/bible/acts/23#v9)**  *[[1:00:15](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3615s)]*
 
 > <sup>[9](/bible/acts/23#v9)</sup> And there arose a great cry: and the scribes that were of the Pharisees’ part arose, and strove, saying, We find no evil in this man: but if a spirit or an angel hath spoken to him, let us not fight against God.
 
@@ -345,7 +345,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 - and we, or ever he come near, are ready to kill him: Y'all, this is premeditated murder.
 
 
-**[John 16:1-2](/bible/john/16#v1)**  *[[1:06:21](https://www.youtube.com/watch?v=WJwndHbwcLI&t=3981s)]*
+**[John 16:1-2](/bible/john/16#v1)**  *[[1:07:19](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4039s)]*
 
 > <sup>[1](/bible/john/16#v1)</sup> These things have I spoken unto you, that ye should not be offended.
 >
@@ -354,7 +354,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 - whosoever killeth you will think that he doeth God service: He said there's going to be a time they're going to put you out the synagogue. But here's the point. There will come a time that people will try to destroy you. And they're going to be trying to use precepts and thinking they're doing God's service and think they're serving God. But you are. Just not the God you think you're serving. You're serving your God, Satan.
 
 
-**[Sirach 27:27-30](/bible/sirach/27#v27)**  *[[1:07:29](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4049s)]*
+**[Sirach 27:27-30](/bible/sirach/27#v27)**  *[[1:08:31](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4111s)]*
 
 > <sup>[27](/bible/sirach/27#v27)</sup> He that worketh mischief, it shall fall upon him, and he shall not know whence it cometh.
 >
@@ -367,7 +367,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 - Malice and wrath, even these are abominations: And that's what it said, malice and wrath are an abomination, and God said the sinful man shall have them both. Why? Because that person, he worketh mischief. He's trying to get at somebody or something. So, God said, "Malice and wrath, you are going to have." But, who is it going to come from? It's going to come from the most high God.
 
 
-**[Romans 12:19](/bible/romans/12#v19)**  *[[1:09:26](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4166s)]*
+**[Romans 12:19](/bible/romans/12#v19)**  *[[1:10:14](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4214s)]*
 
 > <sup>[19](/bible/romans/12#v19)</sup> Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.
 
@@ -376,7 +376,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 - Vengeance is mine; I will repay, saith the Lord: When somebody offends you, do ill towards you, for some reason some people have this mind like it's their responsibility or their right to pay that person back. As if I stole from you. What commandment did I break? I broke God's commandment, right? I didn't break your commandment. I broke the Father in Heaven's commandment. The Lord said he broke my commandments, it's for me to punish and not for you to do it.
 
 
-**[Romans 12:17-21](/bible/romans/12#v17)**  *[[1:11:24](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4284s)]*
+**[Romans 12:17-21](/bible/romans/12#v17)**  *[[1:11:38](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4298s)]*
 
 > <sup>[17](/bible/romans/12#v17)</sup> Recompense to no man evil for evil. Provide things honest in the sight of all men.
 
@@ -407,7 +407,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 - Be not overcome of evil: Don't allow evil to overcome you, where now you're moving and you're bitter and you're hateful and you have malice in your heart.
 
 
-**[Sirach 28:1-15](/bible/sirach/28#v1)**  *[[1:16:31](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4591s)]*
+**[Sirach 28:1-15](/bible/sirach/28#v1)**  *[[1:17:05](https://www.youtube.com/watch?v=WJwndHbwcLI&t=4625s)]*
 
 > <sup>[1](/bible/sirach/28#v1)</sup> He that revengeth shall find vengeance from the Lord, and he will surely keep his sins in remembrance.
 
@@ -480,9 +480,9 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 > <sup>[15](/bible/sirach/28#v15)</sup> A backbiting tongue hath cast out virtuous women, and deprived them of their labours.
 
 
-*[[1:31:49](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5509s)]* So, now we're going to go back to this bitterness, Ahithophel. Let's read that one more time and then let's explain. So, now he saw that his counsel wasn't followed. I don't know if you all know this history in here, but we're going to do a little power reading right now.
+*[[1:32:12](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5532s)]* So, now we're going to go back to this bitterness, Ahithophel. Let's read that one more time and then let's explain. So, now he saw that his counsel wasn't followed. I don't know if you all know this history in here, but we're going to do a little power reading right now.
 
-**[2 Samuel 15:12](/bible/2-samuel/15#v12)**  *[[1:33:49](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5629s)]*
+**[2 Samuel 15:12](/bible/2-samuel/15#v12)**  *[[1:34:00](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5640s)]*
 
 > <sup>[12](/bible/2-samuel/15#v12)</sup> And Absalom sent for Ahithophel the Gilonite, David’s counsellor, from his city, even from Giloh, while he offered sacrifices. And the conspiracy was strong; for the people increased continually with Absalom.
 
@@ -493,7 +493,7 @@ Reading from Definition of assault  *[[55:40](https://www.youtube.com/watch?v=WJ
 
 <div class="reading">
 
-Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5703s)]*
+Reading from Counselor, biblestudytools.com  *[[1:35:22](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5722s)]*
 
 > Old Testament significance. The Old Testament counsel served to advise the king on such matters as national defense and plans for war.
 
@@ -502,7 +502,7 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 </div>
 
 
-**[2 Samuel 11:1-3](/bible/2-samuel/11#v1)**  *[[1:36:02](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5762s)]*
+**[2 Samuel 11:1-3](/bible/2-samuel/11#v1)**  *[[1:35:55](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5755s)]*
 
 > <sup>[1](/bible/2-samuel/11#v1)</sup> And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbah. But David tarried still at Jerusalem.
 
@@ -515,7 +515,7 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 - the daughter of Eliam, the wife of Uriah the Hittite: So, Bathsheba was the daughter of Eliam, the wife of Uriah the Hittite.
 
 
-**[2 Samuel 11:9-11](/bible/2-samuel/11#v9)**  *[[1:36:51](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5811s)]*
+**[2 Samuel 11:9-11](/bible/2-samuel/11#v9)**  *[[1:37:22](https://www.youtube.com/watch?v=WJwndHbwcLI&t=5842s)]*
 
 > <sup>[9](/bible/2-samuel/11#v9)</sup> But Uriah slept at the door of the king’s house with all the servants of his lord, and went not down to his house.
 
@@ -528,14 +528,14 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 - I will not do this thing: David wanted to go home and sleep with his wife. Damn, he's loyal.
 
 
-**[2 Samuel 11:17](/bible/2-samuel/11#v17)**  *[[1:40:37](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6037s)]*
+**[2 Samuel 11:17](/bible/2-samuel/11#v17)**  *[[1:40:34](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6034s)]*
 
 > <sup>[17](/bible/2-samuel/11#v17)</sup> And the men of the city went out, and fought with Joab: and there fell some of the people of the servants of David; and Uriah the Hittite died also.
 
 - and Uriah the Hittite died also: So, David sent Uriah with a note, told him, "Take this to Joab, my captain of the host." He opens it, it was his death warrant. Joab sent him out in the middle of battle, everybody fell back, Uriah died. So, you know the word came back. Who you think was there? Ahithophel. He heard all these things, right?
 
 
-**[2 Samuel 16:21-23](/bible/2-samuel/16#v21)**  *[[1:40:37](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6037s)]*
+**[2 Samuel 16:21-23](/bible/2-samuel/16#v21)**  *[[1:41:52](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6112s)]*
 
 > <sup>[21](/bible/2-samuel/16#v21)</sup> And Ahithophel said unto Absalom, Go in unto thy father’s concubines, which he hath left to keep the house; and all Israel shall hear that thou art abhorred of thy father: then shall the hands of all that are with thee be strong.
 
@@ -552,7 +552,7 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 - both with David and with Absalom: So, both with David and Absalom, he counseled. So, now, why would you be sound like the oracles of God and you've been with David all this time? He saw what David did.
 
 
-**[2 Samuel 17:1-2](/bible/2-samuel/17#v1)**  *[[1:44:31](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6271s)]*
+**[2 Samuel 17:1-2](/bible/2-samuel/17#v1)**  *[[1:45:07](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6307s)]*
 
 > <sup>[1](/bible/2-samuel/17#v1)</sup> Moreover Ahithophel said unto Absalom, Let me now choose out twelve thousand men, and I will arise and pursue after David this night:
 >
@@ -561,7 +561,7 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 - I will smite the king only: So, now, Ahithophel saying, "Give me 12,000 men, and I'm going to pursue after David." He said, "I'mma kill him, and I'mma bring all the people to you, Absalom." Now, remember, David fornicated, committed adultery. But he repented. He went to God. Psalms 51. At the end, God called him his friend. Just remember that, right?
 
 
-**[2 Samuel 17:8](/bible/2-samuel/17#v8)**  *[[1:46:02](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6362s)]*
+**[2 Samuel 17:8](/bible/2-samuel/17#v8)**  *[[1:46:36](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6396s)]*
 
 > <sup>[8](/bible/2-samuel/17#v8)</sup> For, said Hushai, thou knowest thy father and his men, that they be mighty men, and they be chafed in their minds, as a bear robbed of her whelps in the field: and thy father is a man of war, and will not lodge with the people.
 
@@ -579,14 +579,14 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 - Thus and thus did Ahithophel counsel: So now Hushai was still one of David's faithful. But damn, Ahithophel, you was with David and he was his counselor. This is the counsel you give? You let his son sleep with all his wives and then you tell him send 12,000 men so they can kill him? What would make you like that? What would make you so bitter?
 
 
-**[2 Samuel 17:23](/bible/2-samuel/17#v23)**  *[[1:50:45](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6645s)]*
+**[2 Samuel 17:23](/bible/2-samuel/17#v23)**  *[[1:51:12](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6672s)]*
 
 > <sup>[23](/bible/2-samuel/17#v23)</sup> And when Ahithophel saw that his counsel was not followed, he saddled his ass, and arose, and gat him home to his house, to his city, and put his household in order, and hanged himself, and died, and was buried in the sepulchre of his father.
 
 - hanged himself, and died: Look at his end. When he realized his counsel was not followed, he said, "Okay, I lost. Let me go home, set my affairs in order, and I'mma go kill myself." This was David's counselor that was supposed to be speaking of oracles of God. What would drive you to that point?
 
 
-**[2 Samuel 23:34](/bible/2-samuel/23#v34)**  *[[1:51:26](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6686s)]*
+**[2 Samuel 23:34](/bible/2-samuel/23#v34)**  *[[1:52:05](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6725s)]*
 
 > <sup>[34](/bible/2-samuel/23#v34)</sup> Eliphelet the son of Ahasbai, the son of the Maachathite, Eliam the son of Ahithophel the Gilonite,
 
@@ -602,7 +602,7 @@ Reading from Counselor, biblestudytools.com  *[[1:35:03](https://www.youtube.com
 
 ## In Closing
 
-*[[1:53:34](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6814s)]* So, everybody in the class, I hope you got something from today's class, that you received something. Get rid of that spirit off of you. Y'all stay strong, stay faithful. As Bishop Nathanyel always say, SPA. Study, pray, and apply. We out.
+*[[1:53:36](https://www.youtube.com/watch?v=WJwndHbwcLI&t=6816s)]* So, everybody in the class, I hope you got something from today's class, that you received something. Get rid of that spirit off of you. Y'all stay strong, stay faithful. As Bishop Nathanyel always say, SPA. Study, pray, and apply. We out.
 
 ---
 

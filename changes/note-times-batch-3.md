@@ -1,0 +1,1 @@
+- Class notes: the times in 555 notes from 2012 to 2025 now land on the caption line where the words are said. Only times changed.

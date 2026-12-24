@@ -18,16 +18,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 
 ## Introduction
 
-*[[0:22](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=22s)]* Today's topic is message to the black man. For years many of you black women have complained about the black man; you've sat on many talk shows and complained and complained about your black man. So now you may ask why we're dealing with the black man as opposed to the Latino man. I'm talking about both, but the Most High said in Zechariah I will raise the tents of Judah first, so this message first and foremost goes to you so-called black men. And you black women, hold your tongue, sit back and listen and learn.
+*[[0:28](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=28s)]* Today's topic is message to the black man. For years many of you black women have complained about the black man; you've sat on many talk shows and complained and complained about your black man. So now you may ask why we're dealing with the black man as opposed to the Latino man. I'm talking about both, but the Most High said in Zechariah I will raise the tents of Judah first, so this message first and foremost goes to you so-called black men. And you black women, hold your tongue, sit back and listen and learn.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:22](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=22s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:37](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=37s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 
-**[Genesis 1:26-27](/bible/genesis/1#v26)**  *[[1:09](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=69s)]*
+**[Genesis 1:26-27](/bible/genesis/1#v26)**  *[[1:15](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=75s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 >
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 
 *[[1:58](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=118s)]* **In The News: A scene of a wife cursing her husband for taking the money out of the bank to go into business for themselves, and telling him to get his stuff out of her house** — I'm going to show you the importance of the black man, because for too long you've all been snubbing your nose at the so-called black man. You speak ill against the black man, against your fathers, your brothers, your husbands.
 
-**[Exodus 19:6](/bible/exodus/19#v6)**  *[[3:44](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=224s)]*
+**[Exodus 19:6](/bible/exodus/19#v6)**  *[[4:11](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=251s)]*
 
 > <sup>[6](/bible/exodus/19#v6)</sup> And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - You women are not equal to men. I want you to understand that, and as we go through this lesson, this is for you repentant sisters.
 
 
-**[Revelation 1:5-6](/bible/revelation/1#v5)**  *[[3:44](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=224s)]*
+**[Revelation 1:5-6](/bible/revelation/1#v5)**  *[[4:36](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=276s)]*
 
 > <sup>[5](/bible/revelation/1#v5)</sup> And from Jesus Christ, who is the faithful witness, and the first begotten of the dead, and the prince of the kings of the earth. Unto him that loved us, and washed us from our sins in his own blood,
 >
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - I got to jump to this prophecy. Hath made us kings and priests: this is not for the woman, this is strictly prophetic for the man.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[4:48](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=288s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[5:07](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=307s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -83,7 +83,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
     To understand the word knowledge: the priest's lips should keep knowledge, and they should seek the law at his mouth. What's coming out of his mouth is supposed to be the law; the law is the knowledge the Bible speaks of.
 
 
-**[2 Esdras 6:54-59](/bible/2-esdras/6#v54)**  *[[7:56](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=476s)]*
+**[2 Esdras 6:54-59](/bible/2-esdras/6#v54)**  *[[8:31](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=511s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 >
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - If the world was made for our sake, how come we don't have an inheritance with the world? How long shall this endure? You hear what Ezra is saying in the spirit.
 
 
-**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[11:47](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=707s)]*
+**[Deuteronomy 16:16](/bible/deuteronomy/16#v16)**  *[[12:16](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=736s)]*
 
 > <sup>[16](/bible/deuteronomy/16#v16)</sup> Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the Lord empty:
 
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - So you women just be silent, sit down and listen, because a lot of you with your American brainwashing are quick to say equality, quick to say 50/50. There is no equality, there is no 50/50. The Most High said three times in a year all your men must come before me; you women, you just be silent.
 
 
-**[John 10:34-35](/bible/john/10#v34)**  *[[12:29](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=749s)]*
+**[John 10:34-35](/bible/john/10#v34)**  *[[13:19](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=799s)]*
 
 > <sup>[34](/bible/john/10#v34)</sup> Jesus answered them, Is it not written in your law, I said, Ye are gods?
 >
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - What law is Christ talking about? I know what you're thinking: Genesis, Exodus, Leviticus, Numbers, Deuteronomy. No, that's not the only law. The law that he's talking about is in the book of Psalms, and it's geared toward the man.
 
 
-**[Psalms 82:6-7](/bible/psalms/82#v6)**  *[[14:03](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=843s)]*
+**[Psalms 82:6-7](/bible/psalms/82#v6)**  *[[14:13](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=853s)]*
 
 - You hear what the Lord said about you, black man? God said you are gods; that's what the Most High said: ye are gods upon this earth.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - And fall like one of the princes: like one of these heathen nations out here, fall like them.
 
 
-**[Leviticus 26:14-17](/bible/leviticus/26#v14)**  *[[14:52](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=892s)]*
+**[Leviticus 26:14-17](/bible/leviticus/26#v14)**  *[[15:10](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=910s)]*
 
 > <sup>[14](/bible/leviticus/26#v14)</sup> But if ye will not hearken unto me, and will not do all these commandments;
 >
@@ -174,7 +174,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 - They that hate you shall reign over you. So who's reigning over us? The so-called white man. So what does that prove? He's the man that hates us.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[17:10](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1030s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[17:34](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1054s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
     Out of the house of bondage: the word Egypt is synonymous with captivity, with bondage.
 
 
-**[Leviticus 26:36-39](/bible/leviticus/26#v36)**  *[[18:43](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1123s)]*
+**[Leviticus 26:36-39](/bible/leviticus/26#v36)**  *[[19:32](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1172s)]*
 
 - This is once we got off the slave ships.
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "women"]
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · read by Deacon Asaph  *[[21:40](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1300s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · read by Deacon Asaph  *[[22:36](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1356s)]*
 
 > Completely break the female horse until she becomes very gentle, whereas you or anybody can ride her in comfort. Breed the mare and the stud until you have desired offspring. Then you can turn the stud to freedom until you need him again.
 
@@ -311,7 +311,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 </div>
 
 
-**[Hosea 3:4](/bible/hosea/3#v4)**  *[[30:31](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1831s)]*
+**[Hosea 3:4](/bible/hosea/3#v4)**  *[[31:15](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1875s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
@@ -320,7 +320,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - The children of Israel would abide many days: that's talking about slavery. Without a king, without a sacrifice, without an image. Why? Because our image was destroyed.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[31:19](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1879s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[31:51](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1911s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -329,7 +329,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - That's another part of why our image was destroyed. The heathen took our records and they put themselves up as Isaiah, as Jeremiah, as Solomon, as David, as Adam, as Christ. That's what our enemies did: they destroyed our image.
 
 
-**[1 Timothy 2:11-12](/bible/1-timothy/2#v11)**  *[[32:02](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1922s)]*
+**[1 Timothy 2:11-12](/bible/1-timothy/2#v11)**  *[[32:38](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=1958s)]*
 
 - Now I'm going to jump to the black woman. You want to fix this nation? You black women, you're always writing us, what can we do? I'm going to show you what you can do: the first thing you can do is be quiet.
 
@@ -346,7 +346,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 > <sup>[12](/bible/1-timothy/2#v12)</sup> But I suffer not a woman to teach, nor to usurp authority over the man, but to be in silence.
 
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[33:43](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2023s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[34:48](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2088s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
@@ -357,7 +357,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - Menstruous women, meaning wicked women, unclean women. What kind of kids? Monsters. That's what happens when a big-mouth black woman has children: the Bible calls those children monsters.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[35:16](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2116s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[35:28](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2128s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -370,7 +370,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - That's why you black men got to stand up; you got to come out from under your woman's skirt.
 
 
-**[Isaiah 51:20-23](/bible/isaiah/51#v20)**  *[[36:06](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2166s)]*
+**[Isaiah 51:20-23](/bible/isaiah/51#v20)**  *[[36:59](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2219s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 >
@@ -399,7 +399,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - Thou hast laid thy body as the ground: Mr. white man, color don't matter, just walk all over me; set up the image of the white man as Jesus; my woman can rule over me; you want my sons on the corner with no job, robbing me, okay, I'm just going to lie down, you just do whatever the hell you want, because we're just going to march peacefully.
 
 
-**[Isaiah 52:1-2](/bible/isaiah/52#v1)**  *[[40:31](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2431s)]*
+**[Isaiah 52:1-2](/bible/isaiah/52#v1)**  *[[41:13](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2473s)]*
 
 > <sup>[1](/bible/isaiah/52#v1)</sup> Awake, awake; put on thy strength, O Zion; put on thy beautiful garments, O Jerusalem, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean.
 >
@@ -422,7 +422,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
     The dress code God gave, with fringes and a border of blue, to always remember the commandments.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[42:01](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2521s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[43:03](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2583s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -435,7 +435,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - You young black men are out of order; that's why a lot of you need to get put to death. And all the elders do is go to the community leaders and ask them for a solution, to get the guns out of the hands of their own kids. You're going to the white man for solutions; he's the one that put you in the condition you're in. God has given you the solution, and we are the messengers to give it to you.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[44:23](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2663s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[44:39](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2679s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -450,7 +450,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - Great fear shall fall upon the nations as they see us wake up across the country, from city to city, state to state, as the Israelites. That's what you're seeing now.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[45:53](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2753s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[46:23](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2783s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -463,7 +463,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - And you black women, you better not stand in our way; you better stand aside and move.
 
 
-**[John 3:3-5](/bible/john/3#v3)**  *[[46:41](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2801s)]*
+**[John 3:3-5](/bible/john/3#v3)**  *[[47:26](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2846s)]*
 
 > <sup>[3](/bible/john/3#v3)</sup> Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.
 >
@@ -486,7 +486,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
     The washing of water by the word: so in order to be born again, it starts in your mind, black man. Your mind must be washed with the word of God.
 
 
-**[2 Esdras 14:34](/bible/2-esdras/14#v34)**  *[[49:08](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2948s)]*
+**[2 Esdras 14:34](/bible/2-esdras/14#v34)**  *[[49:28](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2968s)]*
 
 > <sup>[34](/bible/2-esdras/14#v34)</sup> Therefore if so be that ye will subdue your own understanding, and reform your hearts, ye shall be kept alive and after death ye shall obtain mercy.
 
@@ -499,7 +499,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - We shall obtain mercy after death, meaning after this kingdom is gone.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[49:59](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=2999s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[50:25](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3025s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -510,7 +510,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - The first man was not a Caucasian with the blood showing through his skin. The first man was your man, black woman: the so-called black man.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[50:46](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3046s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[51:10](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3070s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -519,14 +519,14 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - What are we doing right now? Bringing back the image of the black man that was destroyed from the time of slavery. And you black women that despise your black man, you're going to get put to death.
 
 
-**[Job 30:30](/bible/job/30#v30)**  *[[51:32](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3092s)]*
+**[Job 30:30](/bible/job/30#v30)**  *[[51:38](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3098s)]*
 
 > <sup>[30](/bible/job/30#v30)</sup> My skin is black upon me, and my bones are burned with heat.
 
 - You hear this, black woman, because a lot of you despise the way you look, with your Ambi cream. You hate the way you look. Job said my skin is black.
 
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[51:32](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3092s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[51:53](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3113s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -539,7 +539,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 
 *[[52:56](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3176s)]* **In The News: The book *Russian Icons*, its pages held up on screen** — This is the history of the black man that ruled in Russia. They didn't just get the slaves from Africa; the last group of slaves came from Russia, because we ruled all of Europe; that's why they called it the Dark Ages. The Transfiguration of the Lord: Christ in the middle, Moses and Elijah on the other side, Peter, James and John at the bottom; what color are they? So-called black men. Peter and Paul, two of the greatest apostles that ever lived: so-called black men. Christ on the cross, painted during the Dark Ages in Russia: look at the loin cloth around him, it's white; his skin in comparison to the cloth is dark brown. Vladimir and all the saints; the angels, black Gabriel; Christ and the twelve apostles around him, black men, and like the scripture says, his feet as if they burned in a furnace; St. George the dragon slayer, a black man. You ain't learned this in history.
 
-**[1 Timothy 3:5](/bible/1-timothy/3#v5)**  *[[54:24](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3264s)]*
+**[1 Timothy 3:5](/bible/1-timothy/3#v5)**  *[[55:24](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3324s)]*
 
 > <sup>[5](/bible/1-timothy/3#v5)</sup> (For if a man know not how to rule his own house, how shall he take care of the church of God?)
 
@@ -548,14 +548,14 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - If you don't know how to rule your own house, you can never be a priest or a king under the Lord. You got to learn to rule your house.
 
 
-**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[55:23](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3323s)]*
+**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[55:50](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3350s)]*
 
 > <sup>[31](/bible/ezekiel/34#v31)</sup> And ye my flock, the flock of my pasture, are men, and I am your God, saith the Lord God.
 
 - You see what the Lord says: the flock of my pasture are men.
 
 
-**[1 Corinthians 11:2-3](/bible/1-corinthians/11#v2)**  *[[55:23](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3323s)]*
+**[1 Corinthians 11:2-3](/bible/1-corinthians/11#v2)**  *[[56:11](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3371s)]*
 
 > <sup>[2](/bible/1-corinthians/11#v2)</sup> Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered them to you.
 >
@@ -564,7 +564,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 - The head of every man is Christ, and the head of the woman is the man.
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[56:15](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3375s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[56:41](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3401s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 >
@@ -577,7 +577,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*, page 15 · rea
 
 ## In Closing
 
-*[[56:57](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3417s)]* So you sisters, you want to know what is your part to play in this: you're going to fall in order with everything this Bible says. You that got sons, you're going to start to raise those sons right. I don't care if you and your husband had a bad divorce and your son looks just like him; don't call him a no good and put him down in front of your son. You're part of this nation, and if you want salvation, you're going to raise them boys right, in their proper structure, and your girls are going to be dependent upon a man. That's your job: to fall in order. The man is under Christ and the woman is under the man; that's the order, that's the structure. You women ain't going to manipulate your way and be over us; that ain't happening no more with no Israelites. You can look around for your namby-pamby type of Israel; there's a few little groups out there that let the woman wear pants, let the woman dress any way the hell she wants to dress, let them teach the men, all out of order. You're going to find it, but you're going to meet your maker in death and destruction. All you women that want salvation, you're going to fall in order with what this Bible says; you men too, you're going to fall in order with what this Bible says, and we're going to come out of captivity.
+*[[57:26](https://www.youtube.com/watch?v=NhNxOlGOXYA&t=3446s)]* So you sisters, you want to know what is your part to play in this: you're going to fall in order with everything this Bible says. You that got sons, you're going to start to raise those sons right. I don't care if you and your husband had a bad divorce and your son looks just like him; don't call him a no good and put him down in front of your son. You're part of this nation, and if you want salvation, you're going to raise them boys right, in their proper structure, and your girls are going to be dependent upon a man. That's your job: to fall in order. The man is under Christ and the woman is under the man; that's the order, that's the structure. You women ain't going to manipulate your way and be over us; that ain't happening no more with no Israelites. You can look around for your namby-pamby type of Israel; there's a few little groups out there that let the woman wear pants, let the woman dress any way the hell she wants to dress, let them teach the men, all out of order. You're going to find it, but you're going to meet your maker in death and destruction. All you women that want salvation, you're going to fall in order with what this Bible says; you men too, you're going to fall in order with what this Bible says, and we're going to come out of captivity.
 
 ## Announcements & References
 

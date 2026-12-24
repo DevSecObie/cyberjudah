@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## Scriptures Opened
 
-**[Jeremiah 26:5](/bible/jeremiah/26#v5)**  *[[8:06](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=486s)]*
+**[Jeremiah 26:5](/bible/jeremiah/26#v5)**  *[[8:57](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=537s)]*
 
 > <sup>[5](/bible/jeremiah/26#v5)</sup> To hearken to the words of my servants the prophets, whom I sent unto you, both rising up early, and sending them, but ye have not hearkened;
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - They're showing you what a dumb think in his mind. But guess what, our job is to remove that from their mind, because we are sick people.
 
 
-**[Psalms 14:1](/bible/psalms/14#v1)**  *[[10:46](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=646s)]*
+**[Psalms 14:1](/bible/psalms/14#v1)**  *[[10:49](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=649s)]*
 
 > <sup>[1](/bible/psalms/14#v1)</sup> The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works, there is none that doeth good.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 <div class="reading">
 
-Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=700s)]*
+Reading from Definition of corrupt  *[[11:46](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=706s)]*
 
 > Corrupt: having or showing a willingness to act dishonestly in return for money or personal gain.
 
@@ -54,7 +54,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 </div>
 
 
-**[Psalms 14:1](/bible/psalms/14#v1)**  *[[14:07](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=847s)]*
+**[Psalms 14:1](/bible/psalms/14#v1)**  *[[14:35](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=875s)]*
 
 > <sup>[1](/bible/psalms/14#v1)</sup> The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works, there is none that doeth good.
 
@@ -65,7 +65,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - There is none that doeth good: You see that? There is none that keep God's laws. You got to read the Bible with the spirit of understanding. You can read it 50 times if you want; what you gonna see out of that? Nothing. It just become a regular book to you. That's why you confuse.
 
 
-**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[15:51](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=951s)]*
+**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[15:59](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=959s)]*
 
 > <sup>[15](/bible/2-peter/3#v15)</sup> And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
 >
@@ -82,7 +82,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 
 *[[18:27](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1107s)]* How many peaceful march we had done for our people to see us, to come to us, so we'll be able to teach them this Bible, this commandment, these laws? But now the Lord have to use two of their best stars. What's the brother name? Kyrie Irving. But look at the prophets: we've been around 20 years, some of us been around 30 years, some of us been around almost 40 years. So that's why the title of the class: you have to be focused. You cannot be wasting time.
 
-**[Jeremiah 26:5](/bible/jeremiah/26#v5)**  *[[19:21](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1161s)]*
+**[Jeremiah 26:5](/bible/jeremiah/26#v5)**  *[[19:59](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1199s)]*
 
 > <sup>[5](/bible/jeremiah/26#v5)</sup> To hearken to the words of my servants the prophets, whom I sent unto you, both rising up early, and sending them, but ye have not hearkened;
 
@@ -91,16 +91,16 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Rising up early: Why would he raise up Prophet early to come to teach you? You got to know who you are, for the God Almighty to raise up his Prophet early to come to you, the 12th tribe of the House of Israel. You have to be special. You have to be special.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[21:02](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1262s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[21:08](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1268s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
 - The Lord thy God hath chosen thee to be a special people unto himself: Think about it, because you were special to God.
 
 
-*[[21:59](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1319s)]* **The gods of the sport world** — These are the gods our people worship. They seem like happy, seem like joy in it, but these are gods we worship. You look at Christian church, who claimed they're serving the lord. Which lord? Can you name me one? But you was there on Sunday church though. You want to serve me, I'm gonna change the day of the Lord. You want to serve me, I'm gonna give you my own holy days to follow. Then our people is confused. I'm gonna give you the New Years, I'm gonna give you that Christmas, I'm gonna give you that Thanksgiving, I'm gonna give you that Halloween, I'm gonna give you the Mother's Day, the Father's Day, I'm gonna give you Valentine. But where in the scripture we can find these things when we worship the Lord? Can your guys show me the precept?
+*[[21:48](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1308s)]* **The gods of the sport world** — These are the gods our people worship. They seem like happy, seem like joy in it, but these are gods we worship. You look at Christian church, who claimed they're serving the lord. Which lord? Can you name me one? But you was there on Sunday church though. You want to serve me, I'm gonna change the day of the Lord. You want to serve me, I'm gonna give you my own holy days to follow. Then our people is confused. I'm gonna give you the New Years, I'm gonna give you that Christmas, I'm gonna give you that Thanksgiving, I'm gonna give you that Halloween, I'm gonna give you the Mother's Day, the Father's Day, I'm gonna give you Valentine. But where in the scripture we can find these things when we worship the Lord? Can your guys show me the precept?
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[24:47](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1487s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[25:16](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1516s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -111,20 +111,20 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - And there thou shalt serve other gods: That's the point I want you to focus on there.
 
 
-*[[26:01](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1561s)]* **The Olympics** — The Olympics, right? Our people worship this thing here. Everybody want to be in this thing. So they will break every laws to be a part of these things here. People who fight, kill each other over these things, in jail and outside jail, because they're worship other gods. Now you're in America, we get more dumber. We start to worship people. We start to worship team. That's my team; my team is better; your team is better. We become clown in this earth. When we worship other gods, we don't have common sense. In Egypt then, we will serve a cow, will serve animal. Think about it. These nations treat us the way they treat us because they know nobody gonna fight for us. We're in the mix of our sin. So they said, you know what, I can treat him whatever I want to treat them as. But when they see us standing up now for our right and heritage, all hell break loose. All hell break loose.
+*[[26:28](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1588s)]* **The Olympics** — The Olympics, right? Our people worship this thing here. Everybody want to be in this thing. So they will break every laws to be a part of these things here. People who fight, kill each other over these things, in jail and outside jail, because they're worship other gods. Now you're in America, we get more dumber. We start to worship people. We start to worship team. That's my team; my team is better; your team is better. We become clown in this earth. When we worship other gods, we don't have common sense. In Egypt then, we will serve a cow, will serve animal. Think about it. These nations treat us the way they treat us because they know nobody gonna fight for us. We're in the mix of our sin. So they said, you know what, I can treat him whatever I want to treat them as. But when they see us standing up now for our right and heritage, all hell break loose. All hell break loose.
 
-*[[28:59](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1739s)]* **The logos** — Those are the logos. Then our people buy these jackets for 200, 400 dollars. Why would you spend money in something if it's not doing anything for you? Think about it. So all our money we spend it in this thing. We spend our money in things that don't worth anything. Think about Christmas. You know how much money we spending Christmas? Billions of dollars. As long you're in your sin, guess what, the enemy gonna get his wealth off of you.
+*[[29:14](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1754s)]* **The logos** — Those are the logos. Then our people buy these jackets for 200, 400 dollars. Why would you spend money in something if it's not doing anything for you? Think about it. So all our money we spend it in this thing. We spend our money in things that don't worth anything. Think about Christmas. You know how much money we spending Christmas? Billions of dollars. As long you're in your sin, guess what, the enemy gonna get his wealth off of you.
 
-*[[31:44](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1904s)]* **The music world and the religions** — These are gods we start worship. These are religions we start worship. Why are we establishing these things? It's because we are rebellion people. Then God says, since you didn't want to serve me, you're gonna serve your enemy gods. What you think your enemy has been teaching you? How to turn back to God? That would not make sense. It's not supposed to teach you about God. He's going to teach you about his God. We have to be waking up people in this last day. Where in the Bible you find Christianity? Where in the Bible you will find the prophet said we have to practice Islam? There's no way to be found. Satan is in power. That's how he deceived the whole world, to make you believe that through religion you can get in the Kingdom. All you have to do: play your sport, break every laws, and show up on Sunday church, praise the Lord. Then a lot of our people going to be destroyed, brothers. A lot of our people going to be destroyed.
+*[[31:58](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=1918s)]* **The music world and the religions** — These are gods we start worship. These are religions we start worship. Why are we establishing these things? It's because we are rebellion people. Then God says, since you didn't want to serve me, you're gonna serve your enemy gods. What you think your enemy has been teaching you? How to turn back to God? That would not make sense. It's not supposed to teach you about God. He's going to teach you about his God. We have to be waking up people in this last day. Where in the Bible you find Christianity? Where in the Bible you will find the prophet said we have to practice Islam? There's no way to be found. Satan is in power. That's how he deceived the whole world, to make you believe that through religion you can get in the Kingdom. All you have to do: play your sport, break every laws, and show up on Sunday church, praise the Lord. Then a lot of our people going to be destroyed, brothers. A lot of our people going to be destroyed.
 
-**[Deuteronomy 6:13](/bible/deuteronomy/6#v13)**  *[[34:35](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2075s)]*
+**[Deuteronomy 6:13](/bible/deuteronomy/6#v13)**  *[[35:18](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2118s)]*
 
 > <sup>[13](/bible/deuteronomy/6#v13)</sup> Thou shalt fear the Lord thy God, and serve him, and shalt swear by his name.
 
 - Thou shalt fear the Lord thy God, and serve him: When we fear God, we're going to do what, people? We're going to serve him. But you know this: in Deuteronomy 28 and verse 68, he said we're gonna serve other gods. But in Deuteronomy 6 and 13, it said we got to serve him. How is it to serve him? We got to find out how to serve the Lord.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[35:31](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2131s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[36:10](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2170s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -133,7 +133,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - But try the spirits whether they are of God: You see that? What the Bible really let us know: that we got to try the Spirit by the spirit, to see if that person that's claimed that he's a servant of God. You got to try the Spirit by the spirit.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[36:37](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2197s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[37:01](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2221s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -144,7 +144,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - It is the spirit that quickeneth: That's why the spirit of God is a life in it. Your eyes is open, your ears is open, then you're able to see the world for really what it is. According to the laws of God, we're not supposed to marry these people. God mean it, family. Then you got all these nations in the black community; they get wealth out of the black community. Fake hair, fake makeup, fake everything. Then we're giving in to these things, man, because we confuse. We confuse. We confused.
 
 
-**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[40:59](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2459s)]*
+**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[41:27](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2487s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -153,7 +153,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Who privily shall bring in damnable heresies: You see that? That's their job. The false prophets, those are their job. He gonna look like he's about the Lord business. He's going to have fringes on. Look at them on YouTube. But how are we going to know the fake prophets? I'm gonna help you guys.
 
 
-**[Matthew 5:19](/bible/matthew/5#v19)**  *[[42:54](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2574s)]*
+**[Matthew 5:19](/bible/matthew/5#v19)**  *[[43:26](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2606s)]*
 
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
@@ -166,7 +166,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - But whosoever shall do and teach them: That's why we in IUIC, we stand up for the Lord, because we want to do it, we also want to teach it.
 
 
-**[Matthew 5:16-17](/bible/matthew/5#v16)**  *[[47:19](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2839s)]*
+**[Matthew 5:16-17](/bible/matthew/5#v16)**  *[[47:51](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=2871s)]*
 
 > <sup>[16](/bible/matthew/5#v16)</sup> Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.
 
@@ -185,7 +185,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - That's why we're trying to build our sister up. Find yourself a job, black man. You no longer have to be a single parents out here. You can do marriage. Let's raising up families now, because that's not what the white man did when he conquered us. He divide us: put the black men in jail, give the black woman education, so the black woman can depend on him for everything.
 
 
-**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[54:58](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=3298s)]*
+**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[55:23](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=3323s)]*
 
 > <sup>[10](/bible/nehemiah/2#v10)</sup> When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
@@ -196,7 +196,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - That there was come a man to seek the welfare of the children of Israel: You see that? When they see their channel, they say, wow, look how many men, look how many righteous men. Where they've been? I never heard this before. Why? Because they've been blocking us through every media. Now see, they'll never think there were the men who would stand up for the nation of Israel. Who stand up for the children of Israel? Now they see a man just stand up for our people. It's a peaceful march, but their peaceful march come with sign and wonder. That's what they don't understand. That's why when we read Matthew 5, we are the light of the world. There's nobody gonna hide us no more, brothers, sisters. We are up here now. So who's going to stop this movement? Nobody. This is God Army upon this Earth. Your hands too short, Esau, to stop that thing.
 
 
-**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[58:15](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=3495s)]*
+**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[58:47](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=3527s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -209,7 +209,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Anytime you stand for the light, guess who's gonna come in against you? Dark. What I need to pay attention to, to save my soul, to be protected, is keeping the commandments. So you have to have a spiritual ears. When a brother talk to you, you pay attention what he's saying. You have to have a spiritual eyes. That's what the law allowed you to see. The law allows you to see all these things.
 
 
-**[Baruch 1:21](/bible/baruch/1#v21)**  *[[1:06:32](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=3992s)]*
+**[Baruch 1:21](/bible/baruch/1#v21)**  *[[1:06:58](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4018s)]*
 
 > <sup>[21](/bible/baruch/1#v21)</sup> Nevertheless we have not hearkened unto the voice of the Lord our God, according unto all the words of the prophets, whom he sent unto us:
 
@@ -220,9 +220,9 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Whom he sent unto us: You see that? God sent the prophets unto you to wake you up out of darkness. But guess what, it's up to you what you want to do. You might decide to say, you know what, I love sport, I don't know what Deac talking about, I'm good with that life. Those are your idols you worship. You think, oh, I just love their music, but the Lord is showing you the people you love.
 
 
-*[[1:10:13](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4213s)]* **The music world** — Look at that little sister. She don't know better. She's thinking life is all about money. She's thinking it's all about fame. But there you go, I mean, she give her soul to the devil. All our people have to repent from their lifestyle they've been living in this earth. Our job is to reveal into your guys whom God you've been worshiped. All these things, they're set up to destroy souls. This is the music world. They pay them millions of dollars to keep the black community in darkness, and they're thinking, oh, I'm just getting paid. They're getting paid to destroy the black community. Because if you were very talented, which is a gift from God, that is a gift from God, you're not going to entertain Satan. These are the things that turn our people to craziness. That is a spirit of death that's coming for you.
+*[[1:10:43](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4243s)]* **The music world** — Look at that little sister. She don't know better. She's thinking life is all about money. She's thinking it's all about fame. But there you go, I mean, she give her soul to the devil. All our people have to repent from their lifestyle they've been living in this earth. Our job is to reveal into your guys whom God you've been worshiped. All these things, they're set up to destroy souls. This is the music world. They pay them millions of dollars to keep the black community in darkness, and they're thinking, oh, I'm just getting paid. They're getting paid to destroy the black community. Because if you were very talented, which is a gift from God, that is a gift from God, you're not going to entertain Satan. These are the things that turn our people to craziness. That is a spirit of death that's coming for you.
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:14:01](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4441s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:14:40](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4480s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -239,7 +239,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - You remember in Christ's time, all that demon he was cast out? What does that demon say when he was casting him out? That's not our time yet, right? Now they just see the great Army the Revelation prophesied about, John prophesied about. They say, wow, how the hell is this happening? There was an order. That was a peaceful thing. How the hell a bunch of black people get together, there's no gun, they ain't shooting each other? That was an amazing look to the Nations. Israel going to follow their light. Brothers is going to follow the light.
 
 
-**[Psalms 23:1-3](/bible/psalms/23#v1)**  *[[1:19:34](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4774s)]*
+**[Psalms 23:1-3](/bible/psalms/23#v1)**  *[[1:19:54](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=4794s)]*
 
 > <sup>[1](/bible/psalms/23#v1)</sup> The Lord is my shepherd; I shall not want.
 
@@ -276,14 +276,14 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
     You want to live a righteous life? It's gonna be our righteousness upon this Earth, family, when we do what? If we observe to do all these commandments. Like Oprah said, God have many doors. That's what she said. But Christ said, I am the door. God said he commanded us to live a righteousness upon the Earth, if that's the life you want to live, brother. You might want to live the devil life, you might want to live a wicked life, but everything's in a dark gonna come to light, my brother. Some of our people, they live in a vain life that's ready for the Lake of Fire. There's only like 100 something years you can live here, then you lose your soul for 100 years? You stupid. That's how you know you're stupid.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[1:27:25](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5245s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[1:28:02](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5282s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - Because he knoweth that he hath but a short time: He got a short time coming, so he gonna create all type of drama, brothers. We're in the worst kingdom in the planet Earth.
 
 
-**[1 Corinthians 7:29-31](/bible/1-corinthians/7#v29)**  *[[1:29:30](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5370s)]*
+**[1 Corinthians 7:29-31](/bible/1-corinthians/7#v29)**  *[[1:30:20](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5420s)]*
 
 > <sup>[29](/bible/1-corinthians/7#v29)</sup> But this I say, brethren, the time is short: it remaineth, that both they that have wives be as though they had none;
 
@@ -302,7 +302,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - And they that use this world, as not abusing it: When you abuse something, what happened to you? Remember what we're talking about: you get caught up in it. You get caught up in the world. Use it to push the truth. Don't get caught up in that thing. We just watch the sport world, we just watch the music world. What you think the movie world is all about? Same thing, brothers. Don't caught up in this world. Use it; don't caught up in it.
 
 
-**[Mark 4:16-19](/bible/mark/4#v16)**  *[[1:34:31](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5671s)]*
+**[Mark 4:16-19](/bible/mark/4#v16)**  *[[1:34:52](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5692s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 
@@ -327,7 +327,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Choke the word, and it becometh unfruitful: You see that? The word become unfruitful. If you believe that this is the way of life, what kind of life you supposed to be living? This is not a genius, is easy: you supposed to live a righteous life upon this world. God never leave us alone.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:39:50](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=5990s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:40:25](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6025s)]*
 
 > <sup>[18](/bible/2-esdras/2#v18)</sup> For thy help will I send my servants Esay and Jeremy, after whose counsel I have sanctified and prepared for thee twelve trees laden with divers fruits,
 
@@ -338,7 +338,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Our people killed the prophet. The blood of the Prophet going to be found in this place here. If you didn't know who you are, why would the blood of the Prophet found in this place? Israel is here. That's why they're angry. That's why the nation is angry.
 
 
-**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[1:43:35](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6215s)]*
+**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[1:44:18](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6258s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -349,7 +349,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - They have taken crafty counsel against thy people: I want y'all to focus. They're gonna set us up, brothers. So that's why we want your guys be mindful. Be mindful, brothers. Be mindful and pay attention. Focus, because we have a short time, brothers. Focus. This is a conspiracy against our people, brothers.
 
 
-**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[1:44:30](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6270s)]*
+**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[1:45:23](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6323s)]*
 
 > <sup>[39](/bible/2-esdras/1#v39)</sup> Unto whom I will give for leaders, Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas,
 >
@@ -358,7 +358,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Zachary, and Malachy, which is called also an angel of the Lord: These men are here, brothers. God sent us help. The white men understood that, because he never see something moved that quick. He never see something organized that fast. We just give you a taste of it. They're angry. They're angry, brothers. So be mindful, knowing what you're into, brothers. You got to build a solid foundation for yourself. You got to study this book. You have to study this book.
 
 
-**[Jeremiah 25:4](/bible/jeremiah/25#v4)**  *[[1:46:37](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6397s)]*
+**[Jeremiah 25:4](/bible/jeremiah/25#v4)**  *[[1:47:13](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6433s)]*
 
 > <sup>[4](/bible/jeremiah/25#v4)</sup> And the Lord hath sent unto you all his servants the prophets, rising early and sending them; but ye have not hearkened, nor inclined your ear to hear.
 
@@ -369,7 +369,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Then so-called Jews act like he gathered a lot of slaves and was selling slave in slavery, and they act like, I'm the Holy One. Nah, nah, the Lord gonna reveal your sinful behind. You play a big part of selling us. They will take somebody identity, then you teach your children that. That's how sick the white man is. They go all out to destroy our people. But there's a God in heaven.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:50:18](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6618s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:51:01](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6661s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -386,7 +386,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - And every high thing that exalteth itself against the knowledge of God: Y'all see that, brother? That job don't stop here, brothers. They are destroying every race and every nation and every country. We got to come out and preach this thing, and that's what you see the prophets.
 
 
-**[Isaiah 28:9-11](/bible/isaiah/28#v9)**  *[[1:55:52](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6952s)]*
+**[Isaiah 28:9-11](/bible/isaiah/28#v9)**  *[[1:56:23](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=6983s)]*
 
 > <sup>[9](/bible/isaiah/28#v9)</sup> Whom shall he teach knowledge? and whom shall he make to understand doctrine? them that are weaned from the milk, and drawn from the breasts.
 
@@ -403,7 +403,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - For with stammering lips and another tongue will he speak to this people: Are we not doing that? Our brothers in German speaking, that was a tongue. We're doing the work, brother. Some of us speak two language, some of us speak three language. So the Lord gonna use this to wake up his people. The language we learn in here is the language of the oppressor, but the Lord gonna wake up his people with another tongue. And when we go through Africa, different languages, then our brothers speaking it.
 
 
-**[Psalms 19:1-4](/bible/psalms/19#v1)**  *[[1:58:37](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7117s)]*
+**[Psalms 19:1-4](/bible/psalms/19#v1)**  *[[1:59:09](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7149s)]*
 
 > <sup>[1](/bible/psalms/19#v1)</sup> The heavens declare the glory of God; and the firmament sheweth his handywork.
 >
@@ -418,7 +418,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - Their line is gone out through all the earth, and their words to the end of the world: We're gonna get the kingdom, but these words must go out throughout the Earth. God gonna raise up prophets. That's why we just read about the prophet he was sent in the last day, is many of us. We just want you all to understand that thing.
 
 
-**[1 Esdras 9:9](/bible/1-esdras/9#v9)**  *[[2:01:23](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7283s)]*
+**[1 Esdras 9:9](/bible/1-esdras/9#v9)**  *[[2:01:51](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7311s)]*
 
 > <sup>[9](/bible/1-esdras/9#v9)</sup> And do his will, and separate yourselves from the heathen of the land, and from the strange women.
 
@@ -435,7 +435,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 - And separate yourselves from the heathen of the land: But now he said, no, no, we are no longer following these gods; we're going to follow your will. Then God said, you want to follow my will, you must separate yourself among these people. That's what God said. That's not our word, brothers. Are we not in America? So God said we must separate ourselves. Then how are we going to separate ourselves? But turn back to God. Why are we in this land of captivity? You remember 1 Kings 8, about King Solomon, what he said: if you bethink yourself in the land of your enemy, what you must do? Turn back to God.
 
 
-**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[2:04:08](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7448s)]*
+**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[2:04:58](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7498s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 
@@ -452,7 +452,7 @@ Reading from Definition of corrupt  *[[11:40](https://www.youtube.com/watch?v=Yr
 
 ## In Closing
 
-*[[2:06:40](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7600s)]* All right, we just want to say shalom, family. My time is done.
+*[[2:06:58](https://www.youtube.com/watch?v=YrQYeUjXkWQ&t=7618s)]* All right, we just want to say shalom, family. My time is done.
 
 ---
 

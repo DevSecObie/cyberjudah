@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "the-americas"]
 
 *[[18:25](https://www.youtube.com/watch?v=yaepTSdYhtg&t=1105s)]* **In The News: The Baruch College news center write-up: Dr. Fernandez won three Organization of American Historians book prizes for The Young Lords: A Radical History, including the Frederick Jackson Turner Award for a first scholarly book on U.S. history, plus the Merle Curti social history award and the Liberty Legacy Foundation Award** — Groups like the Young Lords and the Brown Berets are history that isn't taught in your typical school programs, but it's important to understand the journey of our people in this country.
 
-**[Genesis 49:8](/bible/genesis/49#v8)**  *[[2:09:34](https://www.youtube.com/watch?v=yaepTSdYhtg&t=7774s)]*
+**[Genesis 49:8](/bible/genesis/49#v8)**  *[[18:25](https://www.youtube.com/watch?v=yaepTSdYhtg&t=1105s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 

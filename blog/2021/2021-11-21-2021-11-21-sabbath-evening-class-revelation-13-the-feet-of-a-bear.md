@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "persia-medes"]
 
 ## Introduction
 
-*[[26:51](https://www.youtube.com/watch?v=KvvceUDQHs8&t=1611s)]* Men of Israel, sons of God, sisters, mothers, daughters of Israel, we say shalom. Are you good? All right, we're going to drop right into it. Today's topic is called Revelation 13, Feet of a Bear. Gonna try to quickly jump off of the bishop's class he did on Shout Out Tuesday, the Pope and the President. Excellent class. So this class is inspired by that one. Let's open up with Luke 21.
+*[[27:13](https://www.youtube.com/watch?v=KvvceUDQHs8&t=1633s)]* Men of Israel, sons of God, sisters, mothers, daughters of Israel, we say shalom. Are you good? All right, we're going to drop right into it. Today's topic is called Revelation 13, Feet of a Bear. Gonna try to quickly jump off of the bishop's class he did on Shout Out Tuesday, the Pope and the President. Excellent class. So this class is inspired by that one. Let's open up with Luke 21.
 
 ## Scriptures Opened
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[30:04](https://www.youtube.com/watch?v=KvvceUDQHs8&t=1804s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[30:20](https://www.youtube.com/watch?v=KvvceUDQHs8&t=1820s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "persia-medes"]
 - the beast had also four heads: He had four significant rulers over this one beast. The head represents the leader. The four heads represent the four generals that took over when Alexander the Great died: Lysimachus, Cassander, Ptolemy and Seleucus. He conquered at 20, he died 32. So keep those three in mind: lion, bear, leopard.
 
 
-**[Daniel 9:25](/bible/daniel/9#v25)**  *[[34:49](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2089s)]*
+**[Daniel 9:25](/bible/daniel/9#v25)**  *[[35:27](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2127s)]*
 
 > <sup>[25](/bible/daniel/9#v25)</sup> Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.
 
@@ -66,14 +66,14 @@ tags: ["IUIC in the ClassRoom", "persia-medes"]
 - and the wall, even in troublous times: So keep that in mind: the wall, the temple, all that will be rebuilt. That's what Daniel was prophesying about long before they came to be, regarding Zerubbabel, Joshua, Nehemiah and Ezra.
 
 
-**[Ezra 1:1](/bible/ezra/1#v1)**  *[[36:39](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2199s)]*
+**[Ezra 1:1](/bible/ezra/1#v1)**  *[[37:15](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2235s)]*
 
 > <sup>[1](/bible/ezra/1#v1)</sup> Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,
 
 - the LORD stirred up the spirit of Cyrus king of Persia: The Lord moved the spirit of Cyrus, who was prophesied by Jeremiah, because after 70 years the land will be built, the temple will be rebuilt. This is a fulfillment of the prophecy of Daniel 9:25 he just said earlier, of the house being rebuilt.
 
 
-**[Ezra 1:5](/bible/ezra/1#v5)**  *[[40:29](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2429s)]*
+**[Ezra 1:5](/bible/ezra/1#v5)**  *[[40:37](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2437s)]*
 
 > <sup>[5](/bible/ezra/1#v5)</sup> Then rose up the chief of the fathers of Judah and Benjamin, and the priests, and the Levites, with all them whose spirit God had raised, to go up to build the house of the Lord which is in Jerusalem.
 
@@ -84,30 +84,30 @@ tags: ["IUIC in the ClassRoom", "persia-medes"]
 - whose spirit God had raised: To do what? To rebuild their home, to rebuild the temple.
 
 
-*[[41:15](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2475s)]* I'm gonna show you the parallel between us rebuilding our kingdom back and rebuilding the people. It's all parallels. Because we built a physical house of God, the temple, during Zerubbabel's time and Joshua's time. We're doing the same thing, only spiritual.
+*[[41:40](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2500s)]* I'm gonna show you the parallel between us rebuilding our kingdom back and rebuilding the people. It's all parallels. Because we built a physical house of God, the temple, during Zerubbabel's time and Joshua's time. We're doing the same thing, only spiritual.
 
-**[Ezekiel 37:1](/bible/ezekiel/37#v1)**  *[[42:14](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2534s)]*
+**[Ezekiel 37:1](/bible/ezekiel/37#v1)**  *[[42:22](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2542s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 
 - set me down in the midst of the valley which was full of bones: So the Lord showed Ezekiel a vision. He picked him up and then sat him down in the midst of a valley full of bones. This is a grave, which would be America here. This is the valley of the shadow of death; that's the valley he's talking about. You read Psalms 23: though I walk through the valley of the shadow of death. That's the valley Ezekiel's in now, and who's in that valley? We're in that valley.
 
 
-**[Psalms 23:4](/bible/psalms/23#v4)**  *[[42:57](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2577s)]*
+**[Psalms 23:4](/bible/psalms/23#v4)**  *[[43:19](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2599s)]*
 
 > <sup>[4](/bible/psalms/23#v4)</sup> Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.
 
 - thy rod and thy staff they comfort me: Rod and staff is his commandments. This is the Bible.
 
 
-**[Psalms 107:10](/bible/psalms/107#v10)**  *[[43:51](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2631s)]*
+**[Psalms 107:10](/bible/psalms/107#v10)**  *[[43:48](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2628s)]*
 
 > <sup>[10](/bible/psalms/107#v10)</sup> Such as sit in darkness and in the shadow of death, being bound in affliction and iron;
 
 - Such as sit in darkness and in the shadow of death: Valley of the shadow of death, same thing.
 
 
-**[Ezekiel 37:3-8](/bible/ezekiel/37#v3)**  *[[45:35](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2735s)]*
+**[Ezekiel 37:3-8](/bible/ezekiel/37#v3)**  *[[45:39](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2739s)]*
 
 > <sup>[3](/bible/ezekiel/37#v3)</sup> And he said unto me, Son of man, can these bones live? And I answered, O Lord God, thou knowest.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "persia-medes"]
 
 <div class="reading">
 
-Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUDQHs8&t=2984s)]*
+Reading from The SPLC website  *[[51:09](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3069s)]*
 
 > Just as today's racist Hebrew Israelite sects are hateful but smaller detachments of a larger non-racist faith, Cherry, who relocated his congregation to Philadelphia in 1915, was far less popular in his time than non-racist black Judaism founders like Reverend William Christian and William Saunders Crowdy.
 
@@ -159,7 +159,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 </div>
 
 
-**[Sirach 48:10](/bible/sirach/48#v10)**  *[[1:03:23](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3803s)]*
+**[Sirach 48:10](/bible/sirach/48#v10)**  *[[1:03:53](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3833s)]*
 
 > <sup>[10](/bible/sirach/48#v10)</sup> Who wast ordained for reproofs in their times, to pacify the wrath of the Lord’s judgment, before it brake forth into fury, and to turn the heart of the father unto the son, and to restore the tribes of Jacob.
 
@@ -168,14 +168,14 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - to restore the tribes of Jacob: Now when did Elijah do that? He didn't. So when was he going to do that? Because all the tribes was already together during Elijah's time. So Elijah's job was to restore the twelve tribes of Israel.
 
 
-**[Malachi 4:1](/bible/malachi/4#v1)**  *[[1:04:16](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3856s)]*
+**[Malachi 4:1](/bible/malachi/4#v1)**  *[[1:04:54](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3894s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
 - the day cometh, that shall burn as an oven: Nuclear war. It'll be a strong heat on the earth.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[1:05:58](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3958s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[1:06:02](https://www.youtube.com/watch?v=KvvceUDQHs8&t=3962s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -188,7 +188,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - lest I come and smite the earth with a curse: Because if I don't raise them up, I'll burn the earth, I'll destroy everything, because the earth has no reason to exist if Israel's not in it. The earth exists because we exist. People don't understand that. I can prove it.
 
 
-**[2 Esdras 6:55-56](/bible/2-esdras/6#v55)**  *[[1:08:29](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4109s)]*
+**[2 Esdras 6:55-56](/bible/2-esdras/6#v55)**  *[[1:08:57](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4137s)]*
 
 > <sup>[55](/bible/2-esdras/6#v55)</sup> All this have I spoken before thee, O Lord, because thou madest the world for our sakes.
 
@@ -203,14 +203,14 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - a drop that falleth from a vessel: Insignificant. A bucket full of water: you walk with it, you spill some. The water that's still in the bucket, that's us. You're the stuff that falls out. That's not my fault; that's what God says.
 
 
-**[2 Esdras 7:11](/bible/2-esdras/7#v11)**  *[[1:10:07](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4207s)]*
+**[2 Esdras 7:11](/bible/2-esdras/7#v11)**  *[[1:10:46](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4246s)]*
 
 > <sup>[11](/bible/2-esdras/7#v11)</sup> Because for their sakes I made the world: and when Adam transgressed my statutes, then was decreed that now is done.
 
 - Because for their sakes I made the world: There you go. For their sakes I made the world. What God said in Jeremiah: if the sun and moon cease in their function, because I cast Israel off. So the sun and moon are signs that we're still God's people; that's why they exist. Racist? Oh well.
 
 
-**[Matthew 17:10-13](/bible/matthew/17#v10)**  *[[1:11:54](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4314s)]*
+**[Matthew 17:10-13](/bible/matthew/17#v10)**  *[[1:12:05](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4325s)]*
 
 > <sup>[10](/bible/matthew/17#v10)</sup> And his disciples asked him, saying, Why then say the scribes that Elias must first come?
 
@@ -235,9 +235,9 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - he spake unto them of John the Baptist: John the Baptist was Elijah, and then he comes back again.
 
 
-*[[1:12:52](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4372s)]* Why is that so important? Because your enemies know that too. The enemies know that a black leader would rise up and put breath back in them. So he had to start killing them. And around what time he started doing this? 60s. There's a reason behind the 60s.
+*[[1:13:29](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4409s)]* Why is that so important? Because your enemies know that too. The enemies know that a black leader would rise up and put breath back in them. So he had to start killing them. And around what time he started doing this? 60s. There's a reason behind the 60s.
 
-**[Revelation 11:1-4](/bible/revelation/11#v1)**  *[[1:13:43](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4423s)]*
+**[Revelation 11:1-4](/bible/revelation/11#v1)**  *[[1:14:10](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4450s)]*
 
 > <sup>[1](/bible/revelation/11#v1)</sup> And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein.
 
@@ -260,28 +260,28 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - These are the two olive trees: So now he went from being two witnesses to now there are two olive trees.
 
 
-**[Isaiah 43:10](/bible/isaiah/43#v10)**  *[[1:15:51](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4551s)]*
+**[Isaiah 43:10](/bible/isaiah/43#v10)**  *[[1:16:10](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4570s)]*
 
 > <sup>[10](/bible/isaiah/43#v10)</sup> Ye are my witnesses, saith the Lord, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
 
 - Ye are my witnesses, saith the LORD, and my servant whom I have chosen: So ye are my witnesses, and you are my servant whom I have chosen. Who you talking to? Verse one.
 
 
-**[Isaiah 43:1](/bible/isaiah/43#v1)**  *[[1:15:51](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4551s)]*
+**[Isaiah 43:1](/bible/isaiah/43#v1)**  *[[1:16:31](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4591s)]*
 
 > <sup>[1](/bible/isaiah/43#v1)</sup> But now thus saith the Lord that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.
 
 - O Jacob, and he that formed thee, O Israel: That's the witnesses. That's God's two: Southern Kingdom and Northern Kingdom. That's God's witnesses, not everybody.
 
 
-**[Jeremiah 11:17](/bible/jeremiah/11#v17)**  *[[1:16:45](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4605s)]*
+**[Jeremiah 11:17](/bible/jeremiah/11#v17)**  *[[1:17:22](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4642s)]*
 
 > <sup>[17](/bible/jeremiah/11#v17)</sup> For the Lord of hosts, that planted thee, hath pronounced evil against thee, for the evil of the house of Israel and of the house of Judah, which they have done against themselves to provoke me to anger in offering incense unto Baal.
 
 - for the evil of the house of Israel and of the house of Judah: The house of Israel, one olive tree; and of the house of Judah, two olive trees, two witnesses. Now you got it.
 
 
-**[Revelation 11:5-6](/bible/revelation/11#v5)**  *[[1:17:37](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4657s)]*
+**[Revelation 11:5-6](/bible/revelation/11#v5)**  *[[1:18:00](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4680s)]*
 
 > <sup>[5](/bible/revelation/11#v5)</sup> And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed.
 
@@ -294,7 +294,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - to smite the earth with all plagues: So Moses and Elijah being used as figureheads, representing the two witnesses, the two candlesticks, the two olive trees. These are using Moses and Elijah as a representation of the house of Israel as a whole. And their power that the Most High gave them was in our supremacy, ruling.
 
 
-**[Revelation 11:7-11](/bible/revelation/11#v7)**  *[[1:20:02](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4802s)]*
+**[Revelation 11:7-11](/bible/revelation/11#v7)**  *[[1:20:22](https://www.youtube.com/watch?v=KvvceUDQHs8&t=4822s)]*
 
 > <sup>[7](/bible/revelation/11#v7)</sup> And when they shall have finished their testimony, the beast that ascendeth out of the bottomless pit shall make war against them, and shall overcome them, and kill them.
 
@@ -325,7 +325,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - great fear fell upon them which saw them: Saw them where? Teaching in the streets, spreading all over North America. Because the higher-ups, they understand what time it is. When they read Ezekiel about the valley of dry bones, they said these are the guys, this is the prophecy being fulfilled. That's why 1969 is very important.
 
 
-**[Obadiah 1:3-4](/bible/obadiah/1#v3)**  *[[1:29:21](https://www.youtube.com/watch?v=KvvceUDQHs8&t=5361s)]*
+**[Obadiah 1:3-4](/bible/obadiah/1#v3)**  *[[1:29:38](https://www.youtube.com/watch?v=KvvceUDQHs8&t=5378s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -342,7 +342,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - thence will I bring thee down, saith the LORD: Thence: from a place or source previously mentioned, from that point on. As a consequence. Why? Because they should not be up there. Once you've done that, I'mma start to bring you down. Now, 1969. So it's about 350. When did we arrive here according to their school books? 1619. But we got here way earlier than that, Ignore that; count 1619. Count that time when Judah would get here, and then count backwards, and start killing these from that time on.
 
 
-**[Baruch 3:10](/bible/baruch/3#v10)**  *[[1:44:34](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6274s)]*
+**[Baruch 3:10](/bible/baruch/3#v10)**  *[[1:44:51](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6291s)]*
 
 > <sup>[10](/bible/baruch/3#v10)</sup> How happeneth it, Israel, that thou art in thine enemies’ land, that thou art waxen old in a strange country, that thou art defiled with the dead,
 
@@ -351,14 +351,14 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - that thou art defiled with the dead: Going back to Psalms 23:4, Ezekiel 37, the valley of dry bones, Revelation 11, dead bodies. Same thing: waxing old in a strange land, because they killed us.
 
 
-**[Ezekiel 37:9](/bible/ezekiel/37#v9)**  *[[1:45:28](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6328s)]*
+**[Ezekiel 37:9](/bible/ezekiel/37#v9)**  *[[1:45:36](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6336s)]*
 
 > <sup>[9](/bible/ezekiel/37#v9)</sup> Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord God; Come from the four winds, O breath, and breathe upon these slain, that they may live.
 
 - breathe upon these slain: These slain. What a slain means? That means they were killed. Their dead bodies, Revelation 11.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:46:20](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6380s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:46:52](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6412s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -367,7 +367,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 - stood up upon their feet, an exceeding great army: Remember Ezra chapter one verse five: it says whose spirit God had raised, to rebuild. Same thing.
 
 
-**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[1:47:08](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6428s)]*
+**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[1:47:37](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6457s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 >
@@ -382,7 +382,7 @@ Reading from The SPLC website  *[[49:44](https://www.youtube.com/watch?v=KvvceUD
 
 <div class="reading">
 
-Reading from Nelson's book of Bible maps and charts, p. 156  *[[1:51:27](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6687s)]*
+Reading from Nelson's book of Bible maps and charts, p. 156  *[[1:52:18](https://www.youtube.com/watch?v=KvvceUDQHs8&t=6738s)]*
 
 > The basic theme of Ezra is restoration: the restoration of the temple and the spiritual, moral, and social restoration of the returned remnant in Jerusalem under the leadership of Zerubbabel and Ezra.
 
@@ -413,7 +413,7 @@ Reading from Nelson's book of Bible maps and charts, p. 156  *[[1:51:27](https:/
 
 *[[1:59:00](https://www.youtube.com/watch?v=KvvceUDQHs8&t=7140s)]* **In The News: The bishop's Shout Out Tuesday class, "The Pope and the President", played from 27:20 to 34:00: the G20 in Rome, Joe Biden's visit to Pope Francis and the COP26 summit** — Bishop explains it better. So those who didn't watch Shout Out Tuesday, you get a clip right here.
 
-**[Esther (Greek) 13:4-5](/bible/esther-greek/13#v4)**  *[[2:12:23](https://www.youtube.com/watch?v=KvvceUDQHs8&t=7943s)]*
+**[Esther (Greek) 13:4-5](/bible/esther-greek/13#v4)**  *[[2:13:06](https://www.youtube.com/watch?v=KvvceUDQHs8&t=7986s)]*
 
 > <sup>[4](/bible/esther-greek/13#v4)</sup> Declared unto us, that in all nations throughout the world there was scattered a certain malicious people, that had laws contrary to all nations, and continually despised the commandments of kings, so as the uniting of our kingdoms, honourably intended by us, cannot go forward.
 
@@ -430,7 +430,7 @@ Reading from Nelson's book of Bible maps and charts, p. 156  *[[1:51:27](https:/
 - that our kingdom may not be firmly established: So this is a slander campaign, it's a smear campaign, propaganda. That's what Haman used to have a law passed to kill us off. It backfired, but that was his plot.
 
 
-**[Revelation 13:1-2](/bible/revelation/13#v1)**  *[[2:14:15](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8055s)]*
+**[Revelation 13:1-2](/bible/revelation/13#v1)**  *[[2:14:52](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8092s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -451,7 +451,7 @@ Reading from Nelson's book of Bible maps and charts, p. 156  *[[1:51:27](https:/
 
 <div class="reading">
 
-Reading from A definition of climate  *[[2:16:49](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8209s)]*
+Reading from A definition of climate  *[[2:17:25](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8245s)]*
 
 > The prevailing trend of public opinion or of another aspect of public life.
 
@@ -460,7 +460,7 @@ Reading from A definition of climate  *[[2:16:49](https://www.youtube.com/watch?
 </div>
 
 
-**[Revelation 13:3-8](/bible/revelation/13#v3)**  *[[2:19:16](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8356s)]*
+**[Revelation 13:3-8](/bible/revelation/13#v3)**  *[[2:19:39](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8379s)]*
 
 > <sup>[3](/bible/revelation/13#v3)</sup> And I saw one of his heads as it were wounded to death; and his deadly wound was healed: and all the world wondered after the beast.
 
@@ -487,7 +487,7 @@ Reading from A definition of climate  *[[2:16:49](https://www.youtube.com/watch?
 > <sup>[8](/bible/revelation/13#v8)</sup> And all that dwell upon the earth shall worship him, whose names are not written in the book of life of the Lamb slain from the foundation of the world.
 
 
-**[Revelation 13:11-12](/bible/revelation/13#v11)**  *[[2:21:32](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8492s)]*
+**[Revelation 13:11-12](/bible/revelation/13#v11)**  *[[2:22:03](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8523s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -500,7 +500,7 @@ Reading from A definition of climate  *[[2:16:49](https://www.youtube.com/watch?
 - he exerciseth all the power of the first beast before him: Which is who? Rome. That's why they pushed the Catholic Church in the forefront. The pope represents Rome. It was a meeting held in Rome, because they exalt the first beast.
 
 
-**[1 Maccabees 1:41-46](/bible/1-maccabees/1#v41)**  *[[2:23:04](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8584s)]*
+**[1 Maccabees 1:41-46](/bible/1-maccabees/1#v41)**  *[[2:24:17](https://www.youtube.com/watch?v=KvvceUDQHs8&t=8657s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -525,7 +525,7 @@ Reading from A definition of climate  *[[2:16:49](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron, volume 15, p. 174  *[[2:48:49](https://www.youtube.com/watch?v=KvvceUDQHs8&t=10129s)]*
+Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron, volume 15, p. 174  *[[2:49:23](https://www.youtube.com/watch?v=KvvceUDQHs8&t=10163s)]*
 
 > Nonetheless, the institution maintained its hold on the Iberian population through its terrorist methods
 
@@ -540,21 +540,21 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 </div>
 
 
-**[1 Peter 2:9](/bible/1-peter/2#v9)**  *[[3:08:17](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11297s)]*
+**[1 Peter 2:9](/bible/1-peter/2#v9)**  *[[3:08:48](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11328s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 
 - a peculiar people: Peculiar means that we are an exclusive people, meaning that we cannot allow ourselves to fall into temptation of following pagan cultures, because we are exclusive. God excluded us from everybody else and gave us his laws, his commandments, and made himself our God and our God alone. We cannot serve other gods and have other nations as our spouses. This Abrahamic church is garbage. It's confusion, and our Bible's against it. Our God is against it.
 
 
-**[Ezra 9:12](/bible/ezra/9#v12)**  *[[3:10:49](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11449s)]*
+**[Ezra 9:12](/bible/ezra/9#v12)**  *[[3:11:21](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11481s)]*
 
 > <sup>[12](/bible/ezra/9#v12)</sup> Now therefore give not your daughters unto their sons, neither take their daughters unto your sons, nor seek their peace or their wealth for ever: that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever.
 
 - give not your daughters unto their sons: We're being reminded of how they were told, when we were in our own land, not to marry other nations. We were a separate people; we were exclusive. Stay away from the nations and their gods and their women.
 
 
-**[Nehemiah 13:24-26](/bible/nehemiah/13#v24)**  *[[3:13:16](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11596s)]*
+**[Nehemiah 13:24-26](/bible/nehemiah/13#v24)**  *[[3:13:23](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11603s)]*
 
 > <sup>[24](/bible/nehemiah/13#v24)</sup> And their children spake half in the speech of Ashdod, and could not speak in the Jews’ language, but according to the language of each people.
 
@@ -569,7 +569,7 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 - Did not Solomon king of Israel sin by these things?: So he's making it clear: when Solomon did it, even though the Lord let him do it, he was not supposed to do that. Solomon sinned by doing that.
 
 
-**[1 Corinthians 7:14](/bible/1-corinthians/7#v14)**  *[[3:19:10](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11950s)]*
+**[1 Corinthians 7:14](/bible/1-corinthians/7#v14)**  *[[3:19:40](https://www.youtube.com/watch?v=KvvceUDQHs8&t=11980s)]*
 
 > <sup>[14](/bible/1-corinthians/7#v14)</sup> For the unbelieving husband is sanctified by the wife, and the unbelieving wife is sanctified by the husband: else were your children unclean; but now are they holy.
 
@@ -578,7 +578,7 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 - else were your children unclean: Because if the child is raised in a household where the father believes in one thing and the mom believes in the other, that child is unclean, as those kids that got written up in Nehemiah 13. Even if both their parents is Jake: if your mom is celebrating Halloween and you celebrating the new moon, that child is unclean. They're unclean as well, unless the Lord has mercy and they get older and seek after you and they come into the faith. That's happened. But that's up to the Lord. That's your walk; that's your cross.
 
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[3:26:14](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12374s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[3:27:02](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12422s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -587,35 +587,35 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 - touch not the unclean thing: Unclean thing could be your heathen wife or your heathen husband. Touch not the unclean thing; get rid of it.
 
 
-**[Ezra 3:4](/bible/ezra/3#v4)**  *[[3:27:57](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12477s)]*
+**[Ezra 3:4](/bible/ezra/3#v4)**  *[[3:28:21](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12501s)]*
 
 > <sup>[4](/bible/ezra/3#v4)</sup> They kept also the feast of tabernacles, as it is written, and offered the daily burnt offerings by number, according to the custom, as the duty of every day required;
 
 - They kept also the feast of tabernacles: So when they laid the foundation of the temple they kept also the Feast of Tabernacles. So during the time they were constructing the temple, they observed Tabernacles. That was Zerubbabel and Joshua.
 
 
-**[Nehemiah 8:17](/bible/nehemiah/8#v17)**  *[[3:29:33](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12573s)]*
+**[Nehemiah 8:17](/bible/nehemiah/8#v17)**  *[[3:30:03](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12603s)]*
 
 > <sup>[17](/bible/nehemiah/8#v17)</sup> And all the congregation of them that were come again out of the captivity made booths, and sat under the booths: for since the days of Jeshua the son of Nun unto that day had not the children of Israel done so. And there was very great gladness.
 
 - since the days of Jeshua the son of Nun unto that day had not the children of Israel done so: That told you that from the time of Joshua, after Joshua, we stopped celebrating Tabernacles in the booths. The law says we got to dwell in booths, and it says we didn't dwell in booths from the time of Joshua: that means King David wasn't doing it, up until this time. But the Lord still dealt with us with the little knowledge we had. Likewise with us in this time: we kept Tabernacles in our house, and the understanding in the captivity increased. To show that the understanding increased, even in captivity.
 
 
-**[Ezra 3:10](/bible/ezra/3#v10)**  *[[3:31:40](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12700s)]*
+**[Ezra 3:10](/bible/ezra/3#v10)**  *[[3:31:58](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12718s)]*
 
 > <sup>[10](/bible/ezra/3#v10)</sup> And when the builders laid the foundation of the temple of the Lord, they set the priests in their apparel with trumpets, and the Levites the sons of Asaph with cymbals, to praise the Lord, after the ordinance of David king of Israel.
 
 - when the builders laid the foundation of the temple of the LORD: Remember 1 Peter 2:5: we are a spiritual house; we must be lively stones to build that house. The builders did what? Laid the foundation of the temple of the Lord.
 
 
-**[Nehemiah 4:5](/bible/nehemiah/4#v5)**  *[[3:33:20](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12800s)]*
+**[Nehemiah 4:5](/bible/nehemiah/4#v5)**  *[[3:33:31](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12811s)]*
 
 > <sup>[5](/bible/nehemiah/4#v5)</sup> And cover not their iniquity, and let not their sin be blotted out from before thee: for they have provoked thee to anger before the builders.
 
 - for they have provoked thee to anger before the builders: Before who? The builders, including Nehemiah and Ezra. These men were builders. Leaders are called builders. All you in this room are being made and molded to become builders of that spiritual house in 1 Peter 2:5. Because back then our forefathers built the physical house; now we're building the house of the nation itself, which is far more important.
 
 
-**[Nehemiah 4:6-8](/bible/nehemiah/4#v6)**  *[[3:34:03](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12843s)]*
+**[Nehemiah 4:6-8](/bible/nehemiah/4#v6)**  *[[3:34:06](https://www.youtube.com/watch?v=KvvceUDQHs8&t=12846s)]*
 
 > <sup>[6](/bible/nehemiah/4#v6)</sup> So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.
 
@@ -632,35 +632,35 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 - conspired all of them together to come and to fight against Jerusalem, and to hinder it: This happened to us during the time of the Greeks, during the time of the Romans, the time of Spain, the Inquisition. They saw us trying to rebuild and teach and judaize our people, and they saw us as a threat and conspired against us, and they passed laws.
 
 
-**[Nehemiah 4:23](/bible/nehemiah/4#v23)**  *[[3:40:48](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13248s)]*
+**[Nehemiah 4:23](/bible/nehemiah/4#v23)**  *[[3:41:15](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13275s)]*
 
 > <sup>[23](/bible/nehemiah/4#v23)</sup> So neither I, nor my brethren, nor my servants, nor the men of the guard which followed me, none of us put off our clothes, saving that every one put them off for washing.
 
 - none of us put off our clothes: Wore the same clothes the whole time until they finished the work. That's what you call focused. Just like right now: we're under attack, and we're not letting none of y'all distract us. A lot of people's trying to stop what we're doing, and they make it their everyday lives, their business, to try and stop us.
 
 
-**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[3:41:27](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13287s)]*
+**[Nehemiah 2:10](/bible/nehemiah/2#v10)**  *[[3:42:03](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13323s)]*
 
 > <sup>[10](/bible/nehemiah/2#v10)</sup> When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.
 
 - it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel: You will place Sanballat and Tobiah with J. Edgar Hoover. The heathens always hate it when a leader rose up. They hated it, and they hate it now. That's why they started the attack in them 60s. I showed you that earlier.
 
 
-**[Matthew 21:42](/bible/matthew/21#v42)**  *[[3:42:11](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13331s)]*
+**[Matthew 21:42](/bible/matthew/21#v42)**  *[[3:42:44](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13364s)]*
 
 > <sup>[42](/bible/matthew/21#v42)</sup> Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord’s doing, and it is marvellous in our eyes?
 
 - The stone which the builders rejected: The elders, the leaders of our people at this time, were wicked as hell. They were called builders. That same reject has become the leader of their nation. What he's saying: you can kill me if you want, I'll be back. I'm ruler of all Israel. That's Christ saying, I'm the headstone, I'm the leader.
 
 
-**[Acts 4:11](/bible/acts/4#v11)**  *[[3:42:58](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13378s)]*
+**[Acts 4:11](/bible/acts/4#v11)**  *[[3:43:40](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13420s)]*
 
 > <sup>[11](/bible/acts/4#v11)</sup> This is the stone which was set at nought of you builders, which is become the head of the corner.
 
 - This is the stone which was set at nought of you builders: There you go. He's talking to the builders again. So the leaders are called builders: Nehemiah was a builder, Ezra was a builder, Zerubbabel was a builder, Joshua was a builder, Moses was a builder, Elijah was a builder.
 
 
-**[1 Corinthians 3:10](/bible/1-corinthians/3#v10)**  *[[3:43:43](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13423s)]*
+**[1 Corinthians 3:10](/bible/1-corinthians/3#v10)**  *[[3:43:55](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13435s)]*
 
 > <sup>[10](/bible/1-corinthians/3#v10)</sup> According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.
 
@@ -671,14 +671,14 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 - another buildeth thereon: Another builds on top of that.
 
 
-**[2 Maccabees 2:23](/bible/2-maccabees/2#v23)**  *[[3:44:24](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13464s)]*
+**[2 Maccabees 2:23](/bible/2-maccabees/2#v23)**  *[[3:45:18](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13518s)]*
 
 > <sup>[23](/bible/2-maccabees/2#v23)</sup> All these things, I say, being declared by Jason of Cyrene in five books, we will assay to abridge in one volume.
 
 - being declared by Jason of Cyrene: The one who compiled the Maccabee history together. Jason of Cyrene: Cyrene, Africa. This is the scribe, a black man, Jason of Cyrene, Libya.
 
 
-**[2 Maccabees 2:29](/bible/2-maccabees/2#v29)**  *[[3:46:54](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13614s)]*
+**[2 Maccabees 2:29](/bible/2-maccabees/2#v29)**  *[[3:47:14](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13634s)]*
 
 > <sup>[29](/bible/2-maccabees/2#v29)</sup> For as the master builder of a new house must care for the whole building; but he that undertaketh to set it out, and paint it, must seek out fit things for the adorning thereof: even so I think it is with us.
 
@@ -687,7 +687,7 @@ Reading from A Social and Religious History of the Jews by Salo Wittmayer Baron,
 
 ## In Closing
 
-*[[3:48:23](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13703s)]* So that wrap it up. Shalom.
+*[[3:48:39](https://www.youtube.com/watch?v=KvvceUDQHs8&t=13719s)]* So that wrap it up. Shalom.
 
 ---
 

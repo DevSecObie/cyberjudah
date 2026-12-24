@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 
 ## Introduction
 
-*[[11:03](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=663s)]* Sisters, how are you doing this Sabbath day? Brothers, how y'all doing this Sabbath day? So we're gonna open up with our topic. 2 and 3 goes into the messages to the churches, so I need to preface it with chapter 1. Put the map up of Rome, please. I want to see the map of Rome.
+*[[11:53](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=713s)]* Sisters, how are you doing this Sabbath day? Brothers, how y'all doing this Sabbath day? So we're gonna open up with our topic. 2 and 3 goes into the messages to the churches, so I need to preface it with chapter 1. Put the map up of Rome, please. I want to see the map of Rome.
 
 ## Scriptures Opened
 
-*[[12:23](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=743s)]* **The map of the Roman Empire** — Yes, this is the Roman Empire. Y'all see the big patch of blue right there, that is the Mediterranean Sea. In the scriptures there you'll read about it called the Great Sea. From the Great Sea to the Red Sea, that's where Esau built the Suez Canal. It connects the Great Sea, the Mediterranean Sea, to the Red Sea. This is the area we're gonna discuss today.
+*[[14:39](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=879s)]* **The map of the Roman Empire** — Yes, this is the Roman Empire. Y'all see the big patch of blue right there, that is the Mediterranean Sea. In the scriptures there you'll read about it called the Great Sea. From the Great Sea to the Red Sea, that's where Esau built the Suez Canal. It connects the Great Sea, the Mediterranean Sea, to the Red Sea. This is the area we're gonna discuss today.
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[15:04](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=904s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[15:42](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=942s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
     So that verse right there is very paramount to what we just read in Revelation. Christ says things which must shortly come to pass: that's in God's time, that is not in our time. So Peter reveals a mystery here. He says one day with the Lord is there as a thousand years.
 
 
-**[Hosea 6:1-2](/bible/hosea/6#v1)**  *[[16:50](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1010s)]*
+**[Hosea 6:1-2](/bible/hosea/6#v1)**  *[[17:30](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1050s)]*
 
 > <sup>[1](/bible/hosea/6#v1)</sup> Come, and let us return unto the Lord: for he hath torn, and he will heal us; he hath smitten, and he will bind us up.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 - he will raise us up: We're in that third day. We haven't been raised up yet, but we're being revived. So the reviving is us waking up to the truth. 2,000 years ago, what happened? Christ died on a cross. He died and was resurrected and ascended up on high.
 
 
-**[Revelation 1:1](/bible/revelation/1#v1)**  *[[19:22](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1162s)]*
+**[Revelation 1:1](/bible/revelation/1#v1)**  *[[19:42](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1182s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
@@ -68,30 +68,30 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
     There is no Arab servants, there is no Hamitic servants, there is no Edomite Caucasian servants. It don't exist. There is no Chinese servants, no Japanese servants of the Lord. They are not the servants of the one true God.
 
 
-**[Revelation 1:2](/bible/revelation/1#v2)**  *[[21:09](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1269s)]*
+**[Revelation 1:2](/bible/revelation/1#v2)**  *[[21:13](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1273s)]*
 
 > <sup>[2](/bible/revelation/1#v2)</sup> Who bare record of the word of God, and of the testimony of Jesus Christ, and of all things that he saw.
 
 - Who bare record of the word of God: That's Christ in fulfillment.
 
 
-*[[21:09](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1269s)]* I want to talk about the Apostle John, often called John the Revelator or John the Divine.
+*[[21:31](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1291s)]* I want to talk about the Apostle John, often called John the Revelator or John the Divine.
 
-**[Matthew 4:22](/bible/matthew/4#v22)**  *[[21:09](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1269s)]*
+**[Matthew 4:22](/bible/matthew/4#v22)**  *[[22:13](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1333s)]*
 
 > <sup>[22](/bible/matthew/4#v22)</sup> And they immediately left the ship and their father, and followed him.
 
 - their father, and followed him: Once Christ said hey, follow me, they up and dropped everything. So when they got the call, they didn't give no kind of excuses. John dropped everything and came and followed Christ.
 
 
-**[John 20:2](/bible/john/20#v2)**  *[[22:05](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1325s)]*
+**[John 20:2](/bible/john/20#v2)**  *[[23:15](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1395s)]*
 
 > <sup>[2](/bible/john/20#v2)</sup> Then she runneth, and cometh to Simon Peter, and to the other disciple, whom Jesus loved, and saith unto them, They have taken away the Lord out of the sepulchre, and we know not where they have laid him.
 
 - and to the other disciple, whom Jesus loved: What you're gonna notice in the book of John: John doesn't often refer to himself as John. He refers to himself as the disciple whom Jesus loved. The other apostles, when they spoke about John, would always reference him by saying he that lieth on Christ bosom.
 
 
-**[John 19:26-27](/bible/john/19#v26)**  *[[24:39](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1479s)]*
+**[John 19:26-27](/bible/john/19#v26)**  *[[25:48](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1548s)]*
 
 > <sup>[26](/bible/john/19#v26)</sup> When Jesus therefore saw his mother, and the disciple standing by, whom he loved, he saith unto his mother, Woman, behold thy son!
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 - her unto his own home: That's why the scriptures always made reference to John, who Christ loved. John was unselfish. I mean, they all love Christ, don't get me wrong, but John was on another level of love and admiration and dedication and loyalty. John was on another level.
 
 
-**[John 21:21-23](/bible/john/21#v21)**  *[[26:28](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1588s)]*
+**[John 21:21-23](/bible/john/21#v21)**  *[[27:26](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1646s)]*
 
 > <sup>[21](/bible/john/21#v21)</sup> Peter seeing him saith to Jesus, Lord, and what shall this man do?
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 - him, He shall not die: So Peter had interpreted that as John is never going to die. Christ simply said if I will him to tarry till I come, what is that to thee. He didn't say I'm never going to die.
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[29:08](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1748s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[30:09](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1809s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
@@ -128,14 +128,14 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 - nations, and tongues, and kings: Meaning John would be rejuvenated, regenerated and come back in the last days. Put that in your pipe and smoke it. Because John, when you read about his life, he died on the island of Patmos. He didn't come again to do all of this back then. He will come again in the last days, in these last days.
 
 
-**[Revelation 1:3](/bible/revelation/1#v3)**  *[[30:51](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1851s)]*
+**[Revelation 1:3](/bible/revelation/1#v3)**  *[[31:13](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1873s)]*
 
 > <sup>[3](/bible/revelation/1#v3)</sup> Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand.
 
 - Blessed is he that readeth: Now we are blessed and we read the book of Revelation, but watch this.
 
 
-**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[30:51](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1851s)]*
+**[Isaiah 34:16](/bible/isaiah/34#v16)**  *[[31:49](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=1909s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 - You may ask, what about the Apocrypha? That was in the original King James Version Bible, and not just that version: the versions that preceded it. You had the Greek Septuagint, the Apocrypha was in it. You also had the Latin Vulgate, the Apocrypha was in that too, and it's the same books. Cuz they go, I did my research: The Book of Enoch, and the book of Jasher. One of them says Esau was forgiven and God accepted him. I know you can't see that that contradicts the Bible.
 
 
-**[Revelation 1:3](/bible/revelation/1#v3)**  *[[41:05](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2465s)]*
+**[Revelation 1:3](/bible/revelation/1#v3)**  *[[41:44](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2504s)]*
 
 > <sup>[3](/bible/revelation/1#v3)</sup> Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand.
 
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
     Many times new men and women often ask, how do I build my faith? Paul gave you the secret in Romans 10 verse 17. Faith comes by what? By hearing. I learned by hearing,. You got to understand your own particular learning curve. Some of you can read and retain; some of us cannot. Some of us must hear to retain. You got to know what works for you. Everybody ain't the same, so don't be comparing yourselves to each other.
 
 
-**[Revelation 1:4](/bible/revelation/1#v4)**  *[[46:50](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2810s)]*
+**[Revelation 1:4](/bible/revelation/1#v4)**  *[[47:21](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2841s)]*
 
 > <sup>[4](/bible/revelation/1#v4)</sup> John to the seven churches which are in Asia: Grace be unto you, and peace, from him which is, and which was, and which is to come; and from the seven Spirits which are before his throne;
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "mercy", "prophecy", "purpos
 
 <div class="reading">
 
-Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2914s)]*
+Reading from Libertines, in a Bible dictionary  *[[49:00](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2940s)]*
 
 > Libertines: captive Jews brought to Rome by Pompey in 63 BC, liberated subsequently and repatriated to Palestine, where presumably they built a synagogue still occupied by their descendants a century after Pompey's Palestinian campaign.
 
@@ -202,7 +202,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 </div>
 
 
-**[Acts 16:6-7](/bible/acts/16#v6)**  *[[49:29](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2969s)]*
+**[Acts 16:6-7](/bible/acts/16#v6)**  *[[49:55](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=2995s)]*
 
 > <sup>[6](/bible/acts/16#v6)</sup> Now when they had gone throughout Phrygia and the region of Galatia, and were forbidden of the Holy Ghost to preach the word in Asia,
 
@@ -213,7 +213,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - but the Spirit suffered them not: The spirit blocked them: no, don't go there either. So the Lord will sometimes block you away from certain areas, certain regions, certain countries, certain states: don't go there, there's nobody there yet, I want you to go here. We got to do things in God's time.
 
 
-**[Revelation 1:4-5](/bible/revelation/1#v4)**  *[[54:08](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3248s)]*
+**[Revelation 1:4-5](/bible/revelation/1#v4)**  *[[54:14](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3254s)]*
 
 > <sup>[4](/bible/revelation/1#v4)</sup> John to the seven churches which are in Asia: Grace be unto you, and peace, from him which is, and which was, and which is to come; and from the seven Spirits which are before his throne;
 
@@ -254,23 +254,23 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
     The dead works is the breaking of the commandments; that's the dead work. Right now, because he purged us from our dead works, our breaking of God's law, now we can serve the Living God. How so? By keeping the commandments. That's through Christ's blood.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[59:36](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3576s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[1:00:27](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3627s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
 - which deceiveth the whole world: Now this great dragon, this old serpent called the devil and Satan which deceives the whole world, is the spiritual demon as well as the United States of America, Esau. Because Esau is the children of the devil. Yes, they are the children of the devil. I'm not saying it based on any kind of racist rhetoric. I'm saying it based on Scripture. Get mad, now call your momma.
 
 
-*[[1:01:24](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3684s)]* Remember, the law of sacrifice was instituted during the time of Adam and Eve. Let me say it again: the law of sacrifice was instituted with Adam and Eve.
+*[[1:01:53](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3713s)]* Remember, the law of sacrifice was instituted during the time of Adam and Eve. Let me say it again: the law of sacrifice was instituted with Adam and Eve.
 
-**[Genesis 3:21](/bible/genesis/3#v21)**  *[[1:01:24](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3684s)]*
+**[Genesis 3:21](/bible/genesis/3#v21)**  *[[1:02:19](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3739s)]*
 
 > <sup>[21](/bible/genesis/3#v21)</sup> Unto Adam also and to his wife did the Lord God make coats of skins, and clothed them.
 
 - of skins, and clothed them: That's a parable. That's a metaphor right there. This talking about animal sacrifice.
 
 
-**[Genesis 4:4-7](/bible/genesis/4#v4)**  *[[1:02:25](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3745s)]*
+**[Genesis 4:4-7](/bible/genesis/4#v4)**  *[[1:02:45](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3765s)]*
 
 > <sup>[4](/bible/genesis/4#v4)</sup> And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the Lord had respect unto Abel and to his offering:
 
@@ -293,7 +293,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - and thou shalt rule over him: And Satan shall rule over you, meaning what? Satan gonna be your daddy. Satan will be your father. Satan will be your God. That's what he's talking about right there.
 
 
-**[Revelation 12:9-11](/bible/revelation/12#v9)**  *[[1:04:06](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3846s)]*
+**[Revelation 12:9-11](/bible/revelation/12#v9)**  *[[1:04:28](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=3868s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -310,7 +310,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - and by the word of their testimony: And a word of our testimony is the testimony God gave us concerning Christ. It's not your individual testimony, cause your individual testimony is garbage. I'm gonna say it again: your individual testimony is garbage. Your testimony is garbage because the second you get mad at me or any of the leadership, you give us the finger and you walk out the doors. That's what Christ said: he that endures to the end, the same shall be saved.
 
 
-**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[1:07:22](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4042s)]*
+**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[1:07:16](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4036s)]*
 
 > <sup>[11](/bible/psalms/132#v11)</sup> The Lord hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne.
 
@@ -325,7 +325,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - upon thy throne for evermore: If you got any other thing in your head, this ain't for you. This ain't for you, cuz you don't believe the testimony God gave of his son, that he would come through the fruit of his loins.
 
 
-**[Acts 2:29-30](/bible/acts/2#v29)**  *[[1:09:55](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4195s)]*
+**[Acts 2:29-30](/bible/acts/2#v29)**  *[[1:10:26](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4226s)]*
 
 > <sup>[29](/bible/acts/2#v29)</sup> Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day.
 
@@ -347,7 +347,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - unto God and his Father: Y'all see that?
 
 
-**[Revelation 20:4-5](/bible/revelation/20#v4)**  *[[1:12:35](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4355s)]*
+**[Revelation 20:4-5](/bible/revelation/20#v4)**  *[[1:13:17](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4397s)]*
 
 > <sup>[4](/bible/revelation/20#v4)</sup> And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years.
 
@@ -366,7 +366,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - the thousand years were finished: That's your mothers and your fathers, sisters and brothers, friends, uncles and aunts that have rejected this truth. They died in sin.
 
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:14:14](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4454s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[1:14:49](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4489s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 
@@ -384,7 +384,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - and she shall be utterly burned with fire: Now see that fire? That fire is the same fire in Zechariah 13.
 
 
-**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[1:16:48](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4608s)]*
+**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[1:17:04](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4624s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -403,9 +403,9 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - When I talk about those that are damned, I always try to preface it by them that died in their sin. I'm not talking about them. Why? Because the day you reach out to them might not be the day God called them to wake up. They might wake up next week, next month or next year. You never know. Only the Lord knows.
 
 
-*[[1:19:58](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4798s)]* **The rest of the dead** — Your mothers, fathers, aunts, uncles, cousins who died in their sins having rejected the truth. 2nd Thessalonians 2 was talking about: the Word of God comes out in the earth and they rejected. That's not talking about during the time of Marcus Garvey. The truth wasn't out like it is now. But now, with all these men and women, the truth is out. Now we can clearly say: you've heard the truth, you died in your sins.
+*[[1:20:34](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4834s)]* **The rest of the dead** — Your mothers, fathers, aunts, uncles, cousins who died in their sins having rejected the truth. 2nd Thessalonians 2 was talking about: the Word of God comes out in the earth and they rejected. That's not talking about during the time of Marcus Garvey. The truth wasn't out like it is now. But now, with all these men and women, the truth is out. Now we can clearly say: you've heard the truth, you died in your sins.
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:21:29](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4889s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:21:54](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4914s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
@@ -419,7 +419,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - who maketh the clouds his chariot: That right there is a metaphor in itself, an allegory. Meaning he travels. It's what the white man calls UFOs.
 
 
-**[Ezekiel 1:16-20](/bible/ezekiel/1#v16)**  *[[1:22:38](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=4958s)]*
+**[Ezekiel 1:16-20](/bible/ezekiel/1#v16)**  *[[1:23:30](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5010s)]*
 
 > <sup>[16](/bible/ezekiel/1#v16)</sup> The appearance of the wheels and their work was like unto the colour of a beryl: and they four had one likeness: and their appearance and their work was as it were a wheel in the middle of a wheel.
 
@@ -440,7 +440,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - creature was in the wheels: So the spirit and the chariot was connected. It was one. When an angel got in, the spirit connected with that vehicle; they became one. So the spirit of the angels was in the chariot.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:26:40](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5200s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:26:51](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5211s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
@@ -449,14 +449,14 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - in the day of trouble: Habakkuk said I want to be resting in the day of trouble. When the day the Lord comes, he says, please let me be at rest. I don't want to be alive walking around earth.
 
 
-**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[1:29:08](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5348s)]*
+**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[1:29:27](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5367s)]*
 
 > <sup>[4](/bible/isaiah/45#v4)</sup> For Jacob my servant’s sake, and Israel mine elect, I have even called thee by thy name: I have surnamed thee, though thou hast not known me.
 
 - sake, and Israel mine elect: So the elect that the angels are gathered: only the Israelites. If you ain't coming that way, you ain't coming. Sorry. Don't say you never was warned.
 
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:30:55](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5455s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[1:31:18](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5478s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
@@ -465,14 +465,14 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - Even so, Amen: Even so, it is true.
 
 
-**[Revelation 1:8](/bible/revelation/1#v8)**  *[[1:33:21](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5601s)]*
+**[Revelation 1:8](/bible/revelation/1#v8)**  *[[1:33:33](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5613s)]*
 
 > <sup>[8](/bible/revelation/1#v8)</sup> I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty.
 
 - the Almighty: So Christ is telling, he says, another name I got is the Almighty.
 
 
-**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:33:21](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5601s)]*
+**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:34:20](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5660s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -483,7 +483,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - Of the increase of his government: That word government. A lot of y'all think the Lord is setting up a Sunday School church. No, he's setting up a government. In every government there's a top guy. That's the Lord, he's gonna be the top. What we doing, this is proving ground right here. We're proving ourselves to the Lord, and he's gonna choose who is worthy to sit in what seat.
 
 
-**[Exodus 6:3](/bible/exodus/6#v3)**  *[[1:36:03](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5763s)]*
+**[Exodus 6:3](/bible/exodus/6#v3)**  *[[1:36:12](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5772s)]*
 
 > <sup>[3](/bible/exodus/6#v3)</sup> And I appeared unto Abraham, unto Isaac, and unto Jacob, by the name of God Almighty, but by my name Jehovah was I not known to them.
 
@@ -492,9 +492,9 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - That's why Christ said, when they said teach us to pray, Lord: our Father which art in heaven. The father he was talking about was not himself, but his father. There is a Godhead in heaven. There is a government in the heavens. There's a government up there. You don't do whatever the hell you want up there.
 
 
-*[[1:37:00](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5820s)]* Alpha and Omega, which is Greek for the beginning and the ending. What does he mean by that?
+*[[1:37:51](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5871s)]* Alpha and Omega, which is Greek for the beginning and the ending. What does he mean by that?
 
-**[Proverbs 8:27-30](/bible/proverbs/8#v27)**  *[[1:37:47](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5867s)]*
+**[Proverbs 8:27-30](/bible/proverbs/8#v27)**  *[[1:38:45](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=5925s)]*
 
 > <sup>[27](/bible/proverbs/8#v27)</sup> When he prepared the heavens, I was there: when he set a compass upon the face of the depth:
 
@@ -509,7 +509,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - one brought up with him: Meaning what? The father taught Christ everything. Before Uriel and Gabriel and all the rest, Raphael, Christ was made before every last one of them. That's why John said about Christ, he was preferred before me.
 
 
-**[Colossians 1:26-27](/bible/colossians/1#v26)**  *[[1:40:22](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6022s)]*
+**[Colossians 1:26-27](/bible/colossians/1#v26)**  *[[1:40:34](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6034s)]*
 
 > <sup>[26](/bible/colossians/1#v26)</sup> Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints:
 
@@ -520,7 +520,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 - which is Christ in you: So the mystery of the glory, which is Christ in you, had to be taught to the Northern Kingdom. Why? Because they were lost. They had to be taught the glory of Christ, that Christ came for them to bring them back to their heavenly Father.
 
 
-**[Revelation 1:9](/bible/revelation/1#v9)**  *[[1:40:22](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6022s)]*
+**[Revelation 1:9](/bible/revelation/1#v9)**  *[[1:41:14](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6074s)]*
 
 > <sup>[9](/bible/revelation/1#v9)</sup> I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ.
 
@@ -529,7 +529,7 @@ Reading from Libertines, in a Bible dictionary  *[[48:34](https://www.youtube.co
 
 <div class="reading">
 
-Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6077s)]*
+Reading from John of Patmos  *[[1:42:20](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6140s)]*
 
 > John of Patmos, also called John the Revelator, John the Divine, is the author named as John in the book of Revelation, the apocalyptic text forming the final book of the New Testament. The text of Revelation states that John was on Patmos, a Greek island where, by most biblical historians, he is considered to be exiled as a result of anti-christian persecution under the Roman emperor Domitian.
 
@@ -546,7 +546,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 </div>
 
 
-**[Revelation 1:9-11](/bible/revelation/1#v9)**  *[[1:45:50](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6350s)]*
+**[Revelation 1:9-11](/bible/revelation/1#v9)**  *[[1:46:18](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6378s)]*
 
 > <sup>[9](/bible/revelation/1#v9)</sup> I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ.
 
@@ -569,7 +569,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - unto Ephesus, and unto Smyrna: This is seven churches of Asia, meaning Asia Minor. You got Pergamum, you got Thyatira, Smyrna, Sardis, Philadelphia, Ephesus, Laodicea. Write this down: Ephesus was the capital of Asia Minor. And you can see right off there, see Patmos. And there's a letter had to go to these seven churches.
 
 
-**[Revelation 1:12-13](/bible/revelation/1#v12)**  *[[1:48:31](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6511s)]*
+**[Revelation 1:12-13](/bible/revelation/1#v12)**  *[[1:48:55](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6535s)]*
 
 > <sup>[12](/bible/revelation/1#v12)</sup> And I turned to see the voice that spake with me. And being turned, I saw seven golden candlesticks;
 
@@ -600,7 +600,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
     Son of man.
 
 
-**[Hebrews 2:16-17](/bible/hebrews/2#v16)**  *[[1:52:57](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6777s)]*
+**[Hebrews 2:16-17](/bible/hebrews/2#v16)**  *[[1:54:04](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6844s)]*
 
 > <sup>[16](/bible/hebrews/2#v16)</sup> For verily he took not on him the nature of angels; but he took on him the seed of Abraham.
 
@@ -615,7 +615,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - merciful and faithful high priest: In order for him to be faithful and understand what we go through mentally, spiritually and physically, he had to be like us. He was made just like we were.
 
 
-**[Revelation 1:13-14](/bible/revelation/1#v13)**  *[[1:55:11](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6911s)]*
+**[Revelation 1:13-14](/bible/revelation/1#v13)**  *[[1:55:50](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6950s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 >
@@ -624,7 +624,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - hairs were white like wool: Now get ready for when I'm about to say right there. Now Jesus Christ was not walking the earth with the other twelve apostles with white hair. I'ma say it again: when he walked the earth, he did not have white hair. How do we know he didn't have white hair? Here's the proof.
 
 
-**[Mark 14:42-44](/bible/mark/14#v42)**  *[[1:55:11](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=6911s)]*
+**[Mark 14:42-44](/bible/mark/14#v42)**  *[[1:57:08](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7028s)]*
 
 > <sup>[42](/bible/mark/14#v42)</sup> Rise up, let us go; lo, he that betrayeth me is at hand.
 
@@ -637,7 +637,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - Whomsoever I shall kiss, that same is he: Token means signs. Why do you have to do that? Because he looked like the rest of them. But he couldn't be spotted. You could not identify him from the rest of them. So Judas said the one I kiss is him.
 
 
-**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[1:58:39](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7119s)]*
+**[Revelation 1:14-15](/bible/revelation/1#v14)**  *[[1:59:05](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7145s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -652,7 +652,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - the sound of many waters: And he spoke very loud. He didn't speak with a Joel Osteen voice. He didn't talk soft.
 
 
-**[Daniel 10:5-6](/bible/daniel/10#v5)**  *[[2:02:59](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7379s)]*
+**[Daniel 10:5-6](/bible/daniel/10#v5)**  *[[2:03:27](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7407s)]*
 
 > <sup>[5](/bible/daniel/10#v5)</sup> Then I lifted up mine eyes, and looked, and behold a certain man clothed in linen, whose loins were girded with fine gold of Uphaz:
 
@@ -669,7 +669,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - in colour to polished brass: Polished brass means brass burned in a furnace. That's what that means: he was black.
 
 
-**[Revelation 1:16](/bible/revelation/1#v16)**  *[[2:03:51](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7431s)]*
+**[Revelation 1:16](/bible/revelation/1#v16)**  *[[2:04:32](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7472s)]*
 
 > <sup>[16](/bible/revelation/1#v16)</sup> And he had in his right hand seven stars: and out of his mouth went a sharp twoedged sword: and his countenance was as the sun shineth in his strength.
 
@@ -678,7 +678,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - his right hand seven stars: I didn't explain the seven stars, cause he explains it further down.
 
 
-**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[2:04:43](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7483s)]*
+**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[2:05:07](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7507s)]*
 
 > <sup>[12](/bible/hebrews/4#v12)</sup> For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.
 
@@ -689,7 +689,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - and intents of the heart: Bring out the laws of God. Bring the laws of God; that's going cut people.
 
 
-**[Revelation 1:17-18](/bible/revelation/1#v17)**  *[[2:07:12](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7632s)]*
+**[Revelation 1:17-18](/bible/revelation/1#v17)**  *[[2:07:15](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7635s)]*
 
 > <sup>[17](/bible/revelation/1#v17)</sup> And when I saw him, I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last:
 
@@ -713,7 +713,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - ye retain, they are retained: Whosoever sins you don't forgive, they will be held accountable. That's what Revelation said: he has the keys of hell and death, meaning what? Their sins are retained. When you do sins against brothers or sisters in the body, let me tell you something: all your sins are retained, all of them. Because in order to get forgiveness, who must they first go to? You got to go your brothers. They have not done that.
 
 
-**[Matthew 16:19](/bible/matthew/16#v19)**  *[[2:10:44](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7844s)]*
+**[Matthew 16:19](/bible/matthew/16#v19)**  *[[2:11:14](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7874s)]*
 
 > <sup>[19](/bible/matthew/16#v19)</sup> And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven.
 
@@ -722,21 +722,21 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - shall be loosed in heaven: Meaning forgiven or not forgiven. That's the power Christ gave to the leadership. And whether you accept it or not, or believe it or not, it is what it is. Is it TD Jakes? Is it Creflo? Is it Juanita Bynum? Gotta be somebody in the Israelite community.
 
 
-**[Revelation 3:7](/bible/revelation/3#v7)**  *[[2:12:22](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7942s)]*
+**[Revelation 3:7](/bible/revelation/3#v7)**  *[[2:12:18](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7938s)]*
 
 > <sup>[7](/bible/revelation/3#v7)</sup> And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth;
 
 - openeth, and no man shutteth: Saying the same thing that he gave to the apostles, the leadership, in Matthew 16:19, and what we read in Revelation chapter 1 verse 18.
 
 
-**[Revelation 1:18](/bible/revelation/1#v18)**  *[[2:13:12](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=7992s)]*
+**[Revelation 1:18](/bible/revelation/1#v18)**  *[[2:13:39](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8019s)]*
 
 > <sup>[18](/bible/revelation/1#v18)</sup> I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death.
 
 - of hell and of death: For those whose sins are retained. I'ma say it again: the keys of hell and death are for those whose sins are retained. You did much evil. Your sins were not forgiven because you did not take the proper biblical steps to seek mercy or forgiveness. You're supposed to go to your brother and ask for forgiveness, confess your sins to your brother and the evil that you did. If you did it publicly, then you go repent publicly.
 
 
-**[Revelation 1:19-20](/bible/revelation/1#v19)**  *[[2:14:52](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8092s)]*
+**[Revelation 1:19-20](/bible/revelation/1#v19)**  *[[2:15:13](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8113s)]*
 
 > <sup>[19](/bible/revelation/1#v19)</sup> Write the things which thou hast seen, and the things which are, and the things which shall be hereafter;
 >
@@ -745,35 +745,35 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 - angels of the seven churches: So now these letters that we're about to read in the coming weeks, they're not written to Michael, Gabriel and Uriel. It's not talking about that. It's talking about the leadership over those churches. Now the word angel might confuse some of you. The word angel simply means messengers. Here's the proof.
 
 
-**[Galatians 4:14](/bible/galatians/4#v14)**  *[[2:16:29](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8189s)]*
+**[Galatians 4:14](/bible/galatians/4#v14)**  *[[2:16:41](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8201s)]*
 
 > <sup>[14](/bible/galatians/4#v14)</sup> And my temptation which was in my flesh ye despised not, nor rejected; but received me as an angel of God, even as Christ Jesus.
 
 - but received me as an angel of God: You see what Paul said about the Galatians? They received him as an angel of God.
 
 
-**[1 Corinthians 6:3](/bible/1-corinthians/6#v3)**  *[[2:16:29](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8189s)]*
+**[1 Corinthians 6:3](/bible/1-corinthians/6#v3)**  *[[2:17:07](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8227s)]*
 
 > <sup>[3](/bible/1-corinthians/6#v3)</sup> Know ye not that we shall judge angels? how much more things that pertain to this life?
 
 - Know ye not that we shall judge angels: Now you read that and go, oh, we're gonna be telling Michael and Gabriel what to do. Listen, you ain't telling Michael and Gabriel, Uriel, Raphael, none of them Archangels nothing to do.
 
 
-**[Matthew 19:28](/bible/matthew/19#v28)**  *[[2:17:22](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8242s)]*
+**[Matthew 19:28](/bible/matthew/19#v28)**  *[[2:17:39](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8259s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
 - judging the twelve tribes of Israel: See that? Judging the twelve tribes of Israel. Know ye not that we shall judge angels is talking about the 12 tribes of Israel. And judgment was given unto them: what type of judgment? Power to make judgments over who? The twelve tribes of Israel.
 
 
-**[2 Samuel 14:17](/bible/2-samuel/14#v17)**  *[[2:18:12](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8292s)]*
+**[2 Samuel 14:17](/bible/2-samuel/14#v17)**  *[[2:19:08](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8348s)]*
 
 > <sup>[17](/bible/2-samuel/14#v17)</sup> Then thine handmaid said, The word of my lord the king shall now be comfortable: for as an angel of God, so is my lord the king to discern good and bad: therefore the Lord thy God will be with thee.
 
 - is my lord the king: See that? What she said about him: that you're like an angel of the Lord, an angel of God.
 
 
-**[1 Corinthians 11:10](/bible/1-corinthians/11#v10)**  *[[2:19:03](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8343s)]*
+**[1 Corinthians 11:10](/bible/1-corinthians/11#v10)**  *[[2:20:34](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8434s)]*
 
 > <sup>[10](/bible/1-corinthians/11#v10)</sup> For this cause ought the woman to have power on her head because of the angels.
 
@@ -782,7 +782,7 @@ Reading from John of Patmos  *[[1:41:17](https://www.youtube.com/watch?v=5XAKdU4
 
 ## In Closing
 
-*[[2:20:51](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8451s)]* So with that we're going to close out. All right, with that, everybody have a good day. Love you all. Bless you, bless your hearts.
+*[[2:21:31](https://www.youtube.com/watch?v=5XAKdU4GmQw&t=8491s)]* So with that we're going to close out. All right, with that, everybody have a good day. Love you all. Bless you, bless your hearts.
 
 ---
 

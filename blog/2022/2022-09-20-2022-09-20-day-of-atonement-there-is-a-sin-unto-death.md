@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 
 ## Introduction
 
-*[[13:25](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=805s)]* Let's give the Lord a hand.
+*[[14:35](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=875s)]* Let's give the Lord a hand.
 
 ## Scriptures Opened
 
-*[[15:33](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=933s)]* Hope everybody doing fine, hope everybody, you all got your spirits right, you got your mind right. I hope none of you all is carrying any secret hatred, secret grudges, even towards each other, even towards your spouse. A lot of time we don't touch on that.
+*[[15:47](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=947s)]* Hope everybody doing fine, hope everybody, you all got your spirits right, you got your mind right. I hope none of you all is carrying any secret hatred, secret grudges, even towards each other, even towards your spouse. A lot of time we don't touch on that.
 
-*[[17:06](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1026s)]* Now concerning the fast, the day of atonement, we've been preparing you all for this these last couple days, ever since Friday. We all touch on it, trying to prepare you all for tonight, which is the day of atonement.
+*[[17:11](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1031s)]* Now concerning the fast, the day of atonement, we've been preparing you all for this these last couple days, ever since Friday. We all touch on it, trying to prepare you all for tonight, which is the day of atonement.
 
-**[Matthew 18:35](/bible/matthew/18#v35)**  *[[17:52](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1072s)]*
+**[Matthew 18:35](/bible/matthew/18#v35)**  *[[18:15](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1095s)]*
 
 > <sup>[35](/bible/matthew/18#v35)</sup> So likewise shall my heavenly Father do also unto you, if ye from your hearts forgive not every one his brother their trespasses.
 
@@ -36,11 +36,11 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Forgive not every one his brother: Sometimes some people say, you know what, just for peace, I don't agree with that, but I'm gonna just leave it alone. But that dude, he did me wrong. Are you still carrying that grudge and that animosity towards that person? You never really forgive that person in your heart.
 
 
-*[[20:22](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1222s)]* When it comes to atonement, who is our atonement? Christ is our atonement. That bullock, that lamb that we used to sacrifice for our atonement for our sin. He is that atonement. And that don't mean, some people say, you see, Christ is our atonement, we ain't got to keep the day of atonement no more, we don't got to fast. We still got to keep the fast, we still got to keep the day, but we keep it with understanding that Christ is that sacrifice for our sins. Make sure you don't come with the Christian mindset: God forgive me for all my sin. You got to confess what you did, man. That's the same thing when you do something to others: hey, forgive me for what I did. What did you do?
+*[[21:04](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1264s)]* When it comes to atonement, who is our atonement? Christ is our atonement. That bullock, that lamb that we used to sacrifice for our atonement for our sin. He is that atonement. And that don't mean, some people say, you see, Christ is our atonement, we ain't got to keep the day of atonement no more, we don't got to fast. We still got to keep the fast, we still got to keep the day, but we keep it with understanding that Christ is that sacrifice for our sins. Make sure you don't come with the Christian mindset: God forgive me for all my sin. You got to confess what you did, man. That's the same thing when you do something to others: hey, forgive me for what I did. What did you do?
 
-*[[22:02](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1322s)]* What I'm going to touch on tonight is, there's a sin unto death, because today's the day of atonement. There's a sin unto death, meaning there's some sins that you could commit in this walk that is no forgiveness for.
+*[[22:28](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1348s)]* What I'm going to touch on tonight is, there's a sin unto death, because today's the day of atonement. There's a sin unto death, meaning there's some sins that you could commit in this walk that is no forgiveness for.
 
-**[1 John 5:16-18](/bible/1-john/5#v16)**  *[[22:50](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1370s)]*
+**[1 John 5:16-18](/bible/1-john/5#v16)**  *[[23:07](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1387s)]*
 
 > <sup>[16](/bible/1-john/5#v16)</sup> If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life for them that sin not unto death. There is a sin unto death: I do not say that he shall pray for it.
 
@@ -61,21 +61,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Whosoever is born of God sinneth not: So if he was born of God, you're not going to commit sin.
 
 
-**[Romans 6:23](/bible/romans/6#v23)**  *[[27:02](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1622s)]*
+**[Romans 6:23](/bible/romans/6#v23)**  *[[27:31](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1651s)]*
 
 > <sup>[23](/bible/romans/6#v23)</sup> For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.
 
 - For the wages of sin is death: Everybody inside here gotta die, right? When John wrote this, everybody at that time die, right? We all gotta die sometime or later. We all gotta leave this earth. When the Bible says the wages of sin is death, it's really going into condemnation.
 
 
-**[Revelation 2:11](/bible/revelation/2#v11)**  *[[29:56](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1796s)]*
+**[Revelation 2:11](/bible/revelation/2#v11)**  *[[30:20](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1820s)]*
 
 > <sup>[11](/bible/revelation/2#v11)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches; He that overcometh shall not be hurt of the second death.
 
 - He that overcometh shall not be hurt of the second death: So he says he that overcome, you brothers, you overcome your sins in this walk. It's talking about eternal damnation. That's what it's going into.
 
 
-**[Revelation 20:11-14](/bible/revelation/20#v11)**  *[[31:37](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1897s)]*
+**[Revelation 20:11-14](/bible/revelation/20#v11)**  *[[31:49](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=1909s)]*
 
 > <sup>[11](/bible/revelation/20#v11)</sup> And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - This is the second death: The Most High bringing forth judgment on every living, every spirit that he ever created. Every last wicked spirit he about to destroy.
 
 
-**[Matthew 10:28](/bible/matthew/10#v28)**  *[[34:13](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2053s)]*
+**[Matthew 10:28](/bible/matthew/10#v28)**  *[[35:01](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2101s)]*
 
 > <sup>[28](/bible/matthew/10#v28)</sup> And fear not them which kill the body, but are not able to kill the soul: but rather fear him which is able to destroy both soul and body in hell.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Which is able to destroy both soul and body in hell: In hell is talking about the second death, when the Lord is going to destroy every spirit that he created.
 
 
-**[Sirach 41:3](/bible/sirach/41#v3)**  *[[36:51](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2211s)]*
+**[Sirach 41:3](/bible/sirach/41#v3)**  *[[37:30](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2250s)]*
 
 > <sup>[3](/bible/sirach/41#v3)</sup> Fear not the sentence of death, remember them that have been before thee, and that come after; for this is the sentence of the Lord over all flesh.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - For this is the sentence of the Lord over all flesh: So all of us got to die sometime. It's talking about the second death.
 
 
-**[Revelation 20:6](/bible/revelation/20#v6)**  *[[40:30](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2430s)]*
+**[Revelation 20:6](/bible/revelation/20#v6)**  *[[40:46](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2446s)]*
 
 > <sup>[6](/bible/revelation/20#v6)</sup> Blessed and holy is he that hath part in the first resurrection: on such the second death hath no power, but they shall be priests of God and of Christ, and shall reign with him a thousand years.
 
@@ -125,16 +125,16 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - On such the second death hath no power: The second death have no power over you if you reign with Christ, if you took part in that first resurrection when Christ returned.
 
 
-**[1 John 5:16](/bible/1-john/5#v16)**  *[[42:17](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2537s)]*
+**[1 John 5:16](/bible/1-john/5#v16)**  *[[43:35](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2615s)]*
 
 > <sup>[16](/bible/1-john/5#v16)</sup> If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life for them that sin not unto death. There is a sin unto death: I do not say that he shall pray for it.
 
 - There is a sin unto death: When he says that there is a sin unto death, what he's talking about? There's a sin unto condemnation. That's what he's saying.
 
 
-*[[44:55](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2695s)]* We just read that there is a sin unto death, right? Since I've been in this truth, I see a lot of brothers commit that sin unto death, meaning they committed that sin and they fell into condemnation. I see a lot of brothers and sisters commit that sin unto death.
+*[[44:05](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2645s)]* We just read that there is a sin unto death, right? Since I've been in this truth, I see a lot of brothers commit that sin unto death, meaning they committed that sin and they fell into condemnation. I see a lot of brothers and sisters commit that sin unto death.
 
-**[2 Timothy 2:20-21](/bible/2-timothy/2#v20)**  *[[46:56](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2816s)]*
+**[2 Timothy 2:20-21](/bible/2-timothy/2#v20)**  *[[47:02](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=2822s)]*
 
 > <sup>[20](/bible/2-timothy/2#v20)</sup> But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.
 
@@ -157,21 +157,21 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Sanctified, and meet for the master's use: Listen, you are not going to be able to be used by God. God is not going to be able to use you as his vessel.
 
 
-*[[1:02:16](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=3736s)]* Y'all remember we had to deal with some Jezebel a little while back. There was a group of women starting some woman movement amongst us, some woman empowerment stuff was going on.
+*[[1:02:29](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=3749s)]* Y'all remember we had to deal with some Jezebel a little while back. There was a group of women starting some woman movement amongst us, some woman empowerment stuff was going on.
 
-**[Hebrews 13:18](/bible/hebrews/13#v18)**  *[[1:05:20](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=3920s)]*
+**[Hebrews 13:18](/bible/hebrews/13#v18)**  *[[1:05:41](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=3941s)]*
 
 > <sup>[18](/bible/hebrews/13#v18)</sup> Pray for us: for we trust we have a good conscience, in all things willing to live honestly.
 
 
-**[Sirach 14:2](/bible/sirach/14#v2)**  *[[1:06:07](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=3967s)]*
+**[Sirach 14:2](/bible/sirach/14#v2)**  *[[1:06:20](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=3980s)]*
 
 > <sup>[2](/bible/sirach/14#v2)</sup> Blessed is he whose conscience hath not condemned him, and who is not fallen from his hope in the Lord.
 
 
-*[[1:06:51](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4011s)]* Remember the topic that I'm going over: there is a sin that's unto death in Christ.
+*[[1:07:00](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4020s)]* Remember the topic that I'm going over: there is a sin that's unto death in Christ.
 
-**[2 Timothy 2:21](/bible/2-timothy/2#v21)**  *[[1:07:47](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4067s)]*
+**[2 Timothy 2:21](/bible/2-timothy/2#v21)**  *[[1:07:44](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4064s)]*
 
 > <sup>[21](/bible/2-timothy/2#v21)</sup> If a man therefore purge himself from these, he shall be a vessel unto honour, sanctified, and meet for the master’s use, and prepared unto every good work.
 
@@ -180,9 +180,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Meet for the master's use: We not gonna be lords over you. We ain't gonna tell you, don't go to that person's house, or none of that. But what I could tell you all is that you're gonna be marked.
 
 
-*[[1:12:35](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4355s)]* So what I'm building up, listen, there's a sin unto death. There is a sin in Christ that's unto death, that's unto condemnation. And everybody in IUIC is not vessels of honor.
+*[[1:12:58](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4378s)]* So what I'm building up, listen, there's a sin unto death. There is a sin in Christ that's unto death, that's unto condemnation. And everybody in IUIC is not vessels of honor.
 
-**[Matthew 13:20-23](/bible/matthew/13#v20)**  *[[1:13:16](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4396s)]*
+**[Matthew 13:20-23](/bible/matthew/13#v20)**  *[[1:14:12](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4452s)]*
 
 > <sup>[20](/bible/matthew/13#v20)</sup> But he that received the seed into stony places, the same is he that heareth the word, and anon with joy receiveth it;
 
@@ -213,7 +213,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - The deceitfulness of riches: Those of you all that love money, you're supposed to know like, okay, that's me, I better pray to the Lord and try to fix that before the deceitfulness of riches take me out.
 
 
-**[1 Corinthians 3:12-15](/bible/1-corinthians/3#v12)**  *[[1:22:34](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=4954s)]*
+**[1 Corinthians 3:12-15](/bible/1-corinthians/3#v12)**  *[[1:23:26](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5006s)]*
 
 > <sup>[12](/bible/1-corinthians/3#v12)</sup> Now if any man build upon this foundation gold, silver, precious stones, wood, hay, stubble;
 
@@ -242,9 +242,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - But he himself shall be saved; yet so as by fire: And the leader is gonna go through the fire too. That's what the scripture is saying.
 
 
-*[[1:34:52](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5692s)]* Those brothers and sisters that gon be burnt up, that is that hay and that stubble, they gonna commit that sin unto death, that John said, I pray that you don't fall into that sin. They gonna commit that sin when that fire take place.
+*[[1:35:19](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5719s)]* Those brothers and sisters that gon be burnt up, that is that hay and that stubble, they gonna commit that sin unto death, that John said, I pray that you don't fall into that sin. They gonna commit that sin when that fire take place.
 
-**[1 John 5:16-18](/bible/1-john/5#v16)**  *[[1:35:51](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5751s)]*
+**[1 John 5:16-18](/bible/1-john/5#v16)**  *[[1:36:04](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5764s)]*
 
 > <sup>[16](/bible/1-john/5#v16)</sup> If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life for them that sin not unto death. There is a sin unto death: I do not say that he shall pray for it.
 
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - But he that is begotten of God keepeth himself, and that wicked one toucheth him not: So if you are born of God, the key thing that you got to see here, for you not to commit that sin unto death, is that you got to keep yourself from that wicked one. The wicked one here is talking about that spiritual demon, Satan.
 
 
-**[Hebrews 10:28-29](/bible/hebrews/10#v28)**  *[[1:37:41](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5861s)]*
+**[Hebrews 10:28-29](/bible/hebrews/10#v28)**  *[[1:38:32](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5912s)]*
 
 > <sup>[28](/bible/hebrews/10#v28)</sup> He that despised Moses’ law died without mercy under two or three witnesses:
 
@@ -268,7 +268,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Who hath trodden under foot the Son of God: Under Moses it says two or three witnesses and you was put to death without mercy. And as I said, I see a lot of brothers commit that sin unto death.
 
 
-**[Matthew 12:31-32](/bible/matthew/12#v31)**  *[[1:39:37](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=5977s)]*
+**[Matthew 12:31-32](/bible/matthew/12#v31)**  *[[1:40:35](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=6035s)]*
 
 > <sup>[31](/bible/matthew/12#v31)</sup> Wherefore I say unto you, All manner of sin and blasphemy shall be forgiven unto men: but the blasphemy against the Holy Ghost shall not be forgiven unto men.
 
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Neither in this world, neither in the world to come: You will never be forgiven. You are condemned. So that is that sin unto death that John said, listen, I pray that none of you all fall into, because there's no repentance for that.
 
 
-**[1 Timothy 1:12-13](/bible/1-timothy/1#v12)**  *[[1:43:15](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=6195s)]*
+**[1 Timothy 1:12-13](/bible/1-timothy/1#v12)**  *[[1:44:10](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=6250s)]*
 
 > <sup>[12](/bible/1-timothy/1#v12)</sup> And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Because I did it ignorantly in unbelief: Sometimes the fear is good, to scare you up. I mean to scare you all, because things gonna get real, and sometimes it's that fear that keep you alive.
 
 
-**[Hebrews 6:4-6](/bible/hebrews/6#v4)**  *[[1:48:00](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=6480s)]*
+**[Hebrews 6:4-6](/bible/hebrews/6#v4)**  *[[1:48:18](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=6498s)]*
 
 > <sup>[4](/bible/hebrews/6#v4)</sup> For it is impossible for those who were once enlightened, and have tasted of the heavenly gift, and were made partakers of the Holy Ghost,
 
@@ -327,7 +327,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Seeing they crucify to themselves the Son of God afresh, and put him to an open shame: Because you killed Christ again, and you put Christ to shame. That's the sin that is unto death.
 
 
-**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:57:14](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=7034s)]*
+**[2 Peter 2:20-21](/bible/2-peter/2#v20)**  *[[1:57:54](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=7074s)]*
 
 > <sup>[20](/bible/2-peter/2#v20)</sup> For if after they have escaped the pollutions of the world through the knowledge of the Lord and Saviour Jesus Christ, they are again entangled therein, and overcome, the latter end is worse with them than the beginning.
 
@@ -346,9 +346,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - To turn from the holy commandment delivered unto them: You turn from the holy commandment that was delivered unto you. This was better you didn't learn. As I said, some of you all we can't help.
 
 
-*[[2:04:10](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=7450s)]* Some people is ordained to condemnation. I'm going to touch on that. Some of us in here, I got to say us, and all of us got to think that way, but some of us is ordained to condemnation.
+*[[2:04:38](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=7478s)]* Some people is ordained to condemnation. I'm going to touch on that. Some of us in here, I got to say us, and all of us got to think that way, but some of us is ordained to condemnation.
 
-**[2 Peter 2:1-3](/bible/2-peter/2#v1)**  *[[2:08:14](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=7694s)]*
+**[2 Peter 2:1-3](/bible/2-peter/2#v1)**  *[[2:08:52](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=7732s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And through covetousness shall they with feigned words make merchandise of you: It was covetousness. It was about money, business.
 
 
-**[2 Peter 2:10-14](/bible/2-peter/2#v10)**  *[[2:16:03](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=8163s)]*
+**[2 Peter 2:10-14](/bible/2-peter/2#v10)**  *[[2:16:40](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=8200s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
@@ -408,7 +408,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Cursed children: Some people is cursed, man. That's why I tell you, I feel sorry for people. I don't carry no hatred for none of them.
 
 
-**[2 Peter 2:17-19](/bible/2-peter/2#v17)**  *[[2:26:20](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=8780s)]*
+**[2 Peter 2:17-19](/bible/2-peter/2#v17)**  *[[2:26:30](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=8790s)]*
 
 > <sup>[17](/bible/2-peter/2#v17)</sup> These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.
 
@@ -435,7 +435,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - They themselves are the servants of corruption: They self, the so-called leaders, is servants of corruption of this world.
 
 
-**[Luke 17:1-2](/bible/luke/17#v1)**  *[[2:31:58](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9118s)]*
+**[Luke 17:1-2](/bible/luke/17#v1)**  *[[2:32:36](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9156s)]*
 
 > <sup>[1](/bible/luke/17#v1)</sup> Then said he unto the disciples, It is impossible but that offences will come: but woe unto him, through whom they come!
 
@@ -448,7 +448,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - It were better for him that a millstone were hanged about his neck, and he cast into the sea: Christ says best you commit suicide and go kill yourself.
 
 
-**[2 Timothy 2:17-19](/bible/2-timothy/2#v17)**  *[[2:34:35](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9275s)]*
+**[2 Timothy 2:17-19](/bible/2-timothy/2#v17)**  *[[2:34:36](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9276s)]*
 
 > <sup>[17](/bible/2-timothy/2#v17)</sup> And their word will eat as doth a canker: of whom is Hymeneus and Philetus;
 >
@@ -463,7 +463,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - The Lord knoweth them that are his: So God know who is his. So some of you all belong to God and some of you belong to Satan. These two dudes belong to Satan. So they came with that offense.
 
 
-**[Romans 16:17-18](/bible/romans/16#v17)**  *[[2:36:12](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9372s)]*
+**[Romans 16:17-18](/bible/romans/16#v17)**  *[[2:36:48](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9408s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 
@@ -476,28 +476,28 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - For they that are such serve not our Lord Jesus Christ, but their own belly: They are not serving Jesus Christ, they serve in their self. So that's how we deal with offenses. You bringing heresies out, you are blaspheming the Holy Spirit. There's no repentance for that, brother.
 
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[2:38:47](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9527s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[2:39:37](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9577s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
 - For there must be also heresies among you, that they which are approved may be made manifest among you: So you all see why there must be heretics amongst us. Offense gotta arise. The reason why is to show who is real and who is not, who really believes, who been learning.
 
 
-**[Titus 3:10](/bible/titus/3#v10)**  *[[2:40:34](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9634s)]*
+**[Titus 3:10](/bible/titus/3#v10)**  *[[2:41:03](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9663s)]*
 
 > <sup>[10](/bible/titus/3#v10)</sup> A man that is an heretick after the first and second admonition reject;
 
 - A man that is an heretick after the first and second admonition reject: So if somebody is a heretic, what we do, brothers? We reject that person. Meaning, I ain't messing with you. We not brothers. You serve the devil. We are not playing with heretics. After the first, we warned you once: bro, that's not what that talking about.
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[2:42:14](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9734s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[2:42:24](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9744s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
 - Who were before of old ordained to this condemnation: Some of you all are ordained for condemnation. Some brothers and sisters is ordained for condemnation.
 
 
-**[Luke 22:3](/bible/luke/22#v3)**  *[[2:44:01](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9841s)]*
+**[Luke 22:3](/bible/luke/22#v3)**  *[[2:44:41](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=9881s)]*
 
 > <sup>[3](/bible/luke/22#v3)</sup> Then entered Satan into Judas surnamed Iscariot, being of the number of the twelve.
 
@@ -510,7 +510,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Then entered Satan into Judas surnamed Iscariot: Understand this, brothers and sisters: Satan could enter any one of you all, any one of us, and use us to try to destroy this truth.
 
 
-**[Matthew 27:4-5](/bible/matthew/27#v4)**  *[[2:50:20](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10220s)]*
+**[Matthew 27:4-5](/bible/matthew/27#v4)**  *[[2:51:25](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10285s)]*
 
 > <sup>[4](/bible/matthew/27#v4)</sup> Saying, I have sinned in that I have betrayed the innocent blood. And they said, What is that to us? see thou to that.
 
@@ -523,7 +523,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And went and hanged himself: You all see what he did? He went and killed himself. Isn't that what Christ said before? Christ said, if you bring that offense, it's best you go kill yourself.
 
 
-**[John 18:2-6](/bible/john/18#v2)**  *[[2:52:59](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10379s)]*
+**[John 18:2-6](/bible/john/18#v2)**  *[[2:52:56](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10376s)]*
 
 > <sup>[2](/bible/john/18#v2)</sup> And Judas also, which betrayed him, knew the place: for Jesus ofttimes resorted thither with his disciples.
 
@@ -546,23 +546,23 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And Judas also, which betrayed him, stood with them: So that's why I'm saying, in this truth, if you do some traitor stuff, you turn against your brothers, you go to BBC News and you said these guys is a hate group, these guys is evil, when you are amongst us for years and you never saw, and you know that's not who we are, you allow Satan to enter into you to destroy this truth.
 
 
-*[[2:57:06](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10626s)]* So I'm just making this plain. Do not ask me if I forgive these guys. You all should be asking, did they commit a sin unto death in what they did? Did they offend little ones?
+*[[2:57:17](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10637s)]* So I'm just making this plain. Do not ask me if I forgive these guys. You all should be asking, did they commit a sin unto death in what they did? Did they offend little ones?
 
-**[1 Timothy 1:20](/bible/1-timothy/1#v20)**  *[[2:58:42](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10722s)]*
+**[1 Timothy 1:20](/bible/1-timothy/1#v20)**  *[[2:58:53](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10733s)]*
 
 > <sup>[20](/bible/1-timothy/1#v20)</sup> Of whom is Hymeneus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.
 
 - Whom I have delivered unto Satan, that they may learn not to blaspheme: Satan could have you. Why? Because you have blasphemed the Holy Spirit. What's blasphemy against the Holy Spirit? Once you learn this gospel and you speak evil against this gospel after you learn it.
 
 
-**[Matthew 12:32](/bible/matthew/12#v32)**  *[[2:59:41](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10781s)]*
+**[Matthew 12:32](/bible/matthew/12#v32)**  *[[3:00:05](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10805s)]*
 
 > <sup>[32](/bible/matthew/12#v32)</sup> And whosoever speaketh a word against the Son of man, it shall be forgiven him: but whosoever speaketh against the Holy Ghost, it shall not be forgiven him, neither in this world, neither in the world to come.
 
 - But whosoever speaketh against the Holy Ghost: Didn't this dude say that we are hate group? Their job was to destroy the church. This is not about us. So this dude blasphemed the Holy Spirit. He speak against the Holy Spirit. And then you ask me if I forgive that dude?
 
 
-**[Psalms 51:11](/bible/psalms/51#v11)**  *[[3:02:51](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=10971s)]*
+**[Psalms 51:11](/bible/psalms/51#v11)**  *[[3:03:32](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11012s)]*
 
 > <sup>[11](/bible/psalms/51#v11)</sup> Cast me not away from thy presence; and take not thy holy spirit from me.
 
@@ -571,14 +571,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And take not thy holy spirit from me: And he just take his Holy Spirit from you. You become a child of Satan. But it takes stages.
 
 
-**[Psalms 109:13](/bible/psalms/109#v13)**  *[[3:04:22](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11062s)]*
+**[Psalms 109:13](/bible/psalms/109#v13)**  *[[3:05:00](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11100s)]*
 
 > <sup>[13](/bible/psalms/109#v13)</sup> Let his posterity be cut off; and in the generation following let their name be blotted out.
 
 - In the generation following let their name be blotted out: When you commit that sin unto death, what is that sin unto death? You are traitor, you turn on your nation, you turn on your people, you speak against the knowledge of God, what you once was taken part of, that you learn from us.
 
 
-**[Revelation 3:5](/bible/revelation/3#v5)**  *[[3:05:15](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11115s)]*
+**[Revelation 3:5](/bible/revelation/3#v5)**  *[[3:05:49](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11149s)]*
 
 > <sup>[5](/bible/revelation/3#v5)</sup> He that overcometh, the same shall be clothed in white raiment; and I will not blot out his name out of the book of life, but I will confess his name before my Father, and before his angels.
 
@@ -587,7 +587,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And I will not blot out his name out of the book of life: When you blaspheme the Holy Spirit, Christ is going to blot your name out, and he's going to take his Holy Spirit from you.
 
 
-**[Luke 17:3](/bible/luke/17#v3)**  *[[3:07:03](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11223s)]*
+**[Luke 17:3](/bible/luke/17#v3)**  *[[3:07:26](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11246s)]*
 
 > <sup>[3](/bible/luke/17#v3)</sup> Take heed to yourselves: If thy brother trespass against thee, rebuke him; and if he repent, forgive him.
 
@@ -602,7 +602,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And if he repent, forgive him: So what if he don't repent? Do I hear some Christians up in here? Is some Christians in this house? If you don't repent, listen, man, there is a way to deal with it.
 
 
-**[Matthew 18:15-18](/bible/matthew/18#v15)**  *[[3:11:11](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11471s)]*
+**[Matthew 18:15-18](/bible/matthew/18#v15)**  *[[3:11:37](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11497s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -627,7 +627,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - And whatsoever ye shall loose on earth shall be loosed in heaven: Whoever you forgive.
 
 
-**[Matthew 5:22](/bible/matthew/5#v22)**  *[[3:16:16](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11776s)]*
+**[Matthew 5:22](/bible/matthew/5#v22)**  *[[3:16:34](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11794s)]*
 
 > <sup>[22](/bible/matthew/5#v22)</sup> But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.
 
@@ -642,11 +642,11 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 - Thou fool, shall be in danger of hell fire: So if your brother come to you and he confess that he's wrong, you forgive him out of your heart.
 
 
-*[[3:19:16](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11956s)]* We gotta pray that none of us commit that sin unto death. Because I tell you, brothers that I care about, that I was close to, I had a deacon up in here, I was close to that dude, and that dude, he went off. Some brothers can't take correction. They leave up out of here and they bug out that they mind because of correction. They blaspheme the Holy Spirit. God took his spirit away from you.
+*[[3:19:53](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=11993s)]* We gotta pray that none of us commit that sin unto death. Because I tell you, brothers that I care about, that I was close to, I had a deacon up in here, I was close to that dude, and that dude, he went off. Some brothers can't take correction. They leave up out of here and they bug out that they mind because of correction. They blaspheme the Holy Spirit. God took his spirit away from you.
 
-*[[3:22:10](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=12130s)]* So you all enjoy the feast. All you leaders at the camp, make sure you anoint everybody. Make sure you anoint the congregations, and make sure you pray for the congregation. You leaders over these congregations, make sure you pray for the brothers and sisters. And brothers, remember, let's pray for each other.
+*[[3:22:17](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=12137s)]* So you all enjoy the feast. All you leaders at the camp, make sure you anoint everybody. Make sure you anoint the congregations, and make sure you pray for the congregation. You leaders over these congregations, make sure you pray for the brothers and sisters. And brothers, remember, let's pray for each other.
 
-**[James 5:16](/bible/james/5#v16)**  *[[3:23:59](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=12239s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[3:24:20](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=12260s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -655,7 +655,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "mercy", "passover-feasts", "repenta
 
 ## In Closing
 
-*[[3:23:59](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=12239s)]* Stay in the spirit. Christ bless you all.
+*[[3:24:43](https://www.youtube.com/watch?v=5mJrL-8HOIQ&t=12283s)]* Stay in the spirit. Christ bless you all.
 
 ---
 

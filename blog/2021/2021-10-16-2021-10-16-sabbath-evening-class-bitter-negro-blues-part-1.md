@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "anger", "bitterness", "leadership", "money"]
 
 ## Introduction
 
-*[[10:12](https://www.youtube.com/watch?v=cWeTIESNl8w&t=612s)]* All right. Today's class is going to be entitled, well, YouTube purposes, I'll just put Negro: Bitter Negro Blues. That bitterness that was addressed by Deacon Asaph last night, I'd like to continue in that, because we don't have time for somewhats. We'll find out what I'm calling that. Well, you're somewhats: those of you who in the world, who are celebrities, who have wealth or riches or whatever, you're somewhat. You probably wonder what does that mean; I'm gonna get to that in a minute. But you're not going to equate worldly fame with biblical fame or Israelite work. There's no rollover: you can't roll your carnal world into the truth. Your worldly years don't roll over into your Israelite years; it's just separate. But some of you are trying to incorporate the two, so we're gonna fix that tonight.
+*[[10:49](https://www.youtube.com/watch?v=cWeTIESNl8w&t=649s)]* All right. Today's class is going to be entitled, well, YouTube purposes, I'll just put Negro: Bitter Negro Blues. That bitterness that was addressed by Deacon Asaph last night, I'd like to continue in that, because we don't have time for somewhats. We'll find out what I'm calling that. Well, you're somewhats: those of you who in the world, who are celebrities, who have wealth or riches or whatever, you're somewhat. You probably wonder what does that mean; I'm gonna get to that in a minute. But you're not going to equate worldly fame with biblical fame or Israelite work. There's no rollover: you can't roll your carnal world into the truth. Your worldly years don't roll over into your Israelite years; it's just separate. But some of you are trying to incorporate the two, so we're gonna fix that tonight.
 
 ## Scriptures Opened
 
-*[[11:37](https://www.youtube.com/watch?v=cWeTIESNl8w&t=697s)]* For some reason the wicked Negroes, bitter ones, always find each other. Notice that: they always find each other. This is not the time. The world's coming to an end and you want people to talk to you? Work has to be done. We don't have time to stop and talk to you. Who are you? Who cares?
+*[[12:16](https://www.youtube.com/watch?v=cWeTIESNl8w&t=736s)]* For some reason the wicked Negroes, bitter ones, always find each other. Notice that: they always find each other. This is not the time. The world's coming to an end and you want people to talk to you? Work has to be done. We don't have time to stop and talk to you. Who are you? Who cares?
 
-**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[12:22](https://www.youtube.com/watch?v=cWeTIESNl8w&t=742s)]*
+**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[13:15](https://www.youtube.com/watch?v=cWeTIESNl8w&t=795s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -48,9 +48,9 @@ tags: ["IUIC in the ClassRoom", "anger", "bitterness", "leadership", "money"]
 - But the question is, in verse 15, why would he not hear his brother? I'll tell you why: because he's bitter. I'm right, I don't care what anyone says, no matter how wrong I am, witness is included, I'm not listening to nobody.
 
 
-*[[15:32](https://www.youtube.com/watch?v=cWeTIESNl8w&t=932s)]* And you know what heathens tend to do? They tend to become Christians; they're going to Christianity. That's what heathens do. So it's set in stone: when you leave a body here, that's what happens. You start to fade off and push wacky doctrines. So this is what happens when you get that root of bitterness: you start to become the very people that you're trying to be delivered from.
+*[[15:56](https://www.youtube.com/watch?v=cWeTIESNl8w&t=956s)]* And you know what heathens tend to do? They tend to become Christians; they're going to Christianity. That's what heathens do. So it's set in stone: when you leave a body here, that's what happens. You start to fade off and push wacky doctrines. So this is what happens when you get that root of bitterness: you start to become the very people that you're trying to be delivered from.
 
-**[Hebrews 12:14-15](/bible/hebrews/12#v14)**  *[[16:21](https://www.youtube.com/watch?v=cWeTIESNl8w&t=981s)]*
+**[Hebrews 12:14-15](/bible/hebrews/12#v14)**  *[[16:52](https://www.youtube.com/watch?v=cWeTIESNl8w&t=1012s)]*
 
 > <sup>[14](/bible/hebrews/12#v14)</sup> Follow peace with all men, and holiness, without which no man shall see the Lord:
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "anger", "bitterness", "leadership", "money"]
 
 <div class="reading">
 
-Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.youtube.com/watch?v=cWeTIESNl8w&t=1178s)]*
+Reading from Definitions of bitterness, shown on screen  *[[19:41](https://www.youtube.com/watch?v=cWeTIESNl8w&t=1181s)]*
 
 > Bitterness is an internal self-inflicting wound that comes from responding improperly to an event or an offense.
 
@@ -136,7 +136,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 </div>
 
 
-**[Jude 1:19](/bible/jude/1#v19)**  *[[32:00](https://www.youtube.com/watch?v=cWeTIESNl8w&t=1920s)]*
+**[Jude 1:19](/bible/jude/1#v19)**  *[[32:49](https://www.youtube.com/watch?v=cWeTIESNl8w&t=1969s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -145,7 +145,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - sensual, having not the Spirit: Sensual, going back to them being emotional, carnal, fleshly. Having not the spirit: the spirit is gone, it's leaving. The spirit goes, the further they go.
 
 
-**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[33:06](https://www.youtube.com/watch?v=cWeTIESNl8w&t=1986s)]*
+**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[33:41](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2021s)]*
 
 > <sup>[16](/bible/hebrews/12#v16)</sup> Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.
 
@@ -162,15 +162,15 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 
 *[[36:17](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2177s)]* **In The News: The movie Trick Baby, two white men talking: "It's you liberals who have lifted them up, Howard." "Paul, you conservatives make a mistake. You can't afford to strangle hope in people. Without hope, people become dangerous." "No, Howard, you liberals have let them invade our society. You give them jobs, political jobs."** — This is you; that's what you become. Don't forget the disclaimer: this is a movie called Trick Baby. This is a discussion that Esau is having among themselves about Negroes, special Negroes that seek power and authority and fame in this world, what they must do and what becomes of them after a while. You have liberals: that's the ones who push the gay stuff, LGBT, and black LGBTQ, Black Lives Matter, black power. You see white folks saying black power and all, and Black Lives Matter: those are liberals. Believe it or not, those two work hand in hand. They played that little trick, but they think that these guys, they're the good whites, the bad ones. They're all the same, and this clip shows that. So they're discussing about black folks getting certain privileges. If you don't give them certain privileges or certain hopes, quote unquote, they feel powerless, they become dangerous. We start to revolt, rebel and fight and so forth; it becomes problematic.
 
-*[[39:22](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2362s)]* **In The News: In the clip: "Paul, you missed the point. It's only the smart ones we move up." "That makes it even worse." "Oh, you know, we have to move them up. If we leave a smart one in the ghetto, he might develop into a leader against us. But if we raise him up into white society, we neutralize it."** — If you leave them alone, a leader will rise. That goes back to the messiahs that this man fear. Hoover said the fear of a black messiah. So we find anyone among them who was really, really, really smart, we must integrate them or assimilate them into our society, make them as us, make them as Esau. And once you make them as Esau, what they become? Bitter towards their own people, and they're no longer a brother or sister. They become an Oprah, they become a Charlemagne; that's what they become. Jesse Jackson and Al Sharpton, W. E. B. Du Bois, they become that: the talented tenth, upper echelon Negroes, uppity. Make him an actor, make him a celeb, make him a celebrity, a musician, a comedian, things of that nature.
+*[[39:19](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2359s)]* **In The News: In the clip: "Paul, you missed the point. It's only the smart ones we move up." "That makes it even worse." "Oh, you know, we have to move them up. If we leave a smart one in the ghetto, he might develop into a leader against us. But if we raise him up into white society, we neutralize it."** — If you leave them alone, a leader will rise. That goes back to the messiahs that this man fear. Hoover said the fear of a black messiah. So we find anyone among them who was really, really, really smart, we must integrate them or assimilate them into our society, make them as us, make them as Esau. And once you make them as Esau, what they become? Bitter towards their own people, and they're no longer a brother or sister. They become an Oprah, they become a Charlemagne; that's what they become. Jesse Jackson and Al Sharpton, W. E. B. Du Bois, they become that: the talented tenth, upper echelon Negroes, uppity. Make him an actor, make him a celeb, make him a celebrity, a musician, a comedian, things of that nature.
 
-*[[41:18](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2478s)]* **In The News: In the clip: "He feels compelled to try to act like us."** — Once you raise him up, he feels compelled to try to act like us. He becomes as Esau, because he's raised up. So now that he's on such a high status, he has bitterness towards those who he was once like, in the blind ghetto, on the bottom. Now he becomes a house, house Negro. A lot of meat in just one minute.
+*[[41:53](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2513s)]* **In The News: In the clip: "He feels compelled to try to act like us."** — Once you raise him up, he feels compelled to try to act like us. He becomes as Esau, because he's raised up. So now that he's on such a high status, he has bitterness towards those who he was once like, in the blind ghetto, on the bottom. Now he becomes a house, house Negro. A lot of meat in just one minute.
 
-*[[42:14](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2534s)]* **In The News: In the clip: "He loses his identity and his racial anger."** — He loses his identity and his racial anger towards who? The oppressor. Now he begins to side with SPLC, now he begins to side with BBC, begins to teach nations can be saved: the enemy can be saved, that oppressor can be saved with the captive. He starts to lose his identity. See, real Israelites understand that they have an oppressor they must be saved from; fake ones feel they must be saved along with them. You're not Israel, you're an American. That's democracy: equality for all, for the murderer and the victim, the pedophile and the molested. That's what y'all push. Hey, look at the logic: he punished us for going against him, but he's gonna let them wicked devils who did abominations to us come up in the chariots and inherit the kingdom with us? It's only black people think that that's okay. Only black people think that they don't have to pay for their crimes.
+*[[42:37](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2557s)]* **In The News: In the clip: "He loses his identity and his racial anger."** — He loses his identity and his racial anger towards who? The oppressor. Now he begins to side with SPLC, now he begins to side with BBC, begins to teach nations can be saved: the enemy can be saved, that oppressor can be saved with the captive. He starts to lose his identity. See, real Israelites understand that they have an oppressor they must be saved from; fake ones feel they must be saved along with them. You're not Israel, you're an American. That's democracy: equality for all, for the murderer and the victim, the pedophile and the molested. That's what y'all push. Hey, look at the logic: he punished us for going against him, but he's gonna let them wicked devils who did abominations to us come up in the chariots and inherit the kingdom with us? It's only black people think that that's okay. Only black people think that they don't have to pay for their crimes.
 
-*[[45:54](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2754s)]* **In The News: In the clip: "He becomes alien to his brothers. Doesn't realize he sold them out, and they grow to hate him. Becomes worthless to them, and safe for us." "Except for his color, he's become one of us."** — Boom. Except for his color, he's become one of us. And when you're bitter, except for your color, you become one of them too.
+*[[45:56](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2756s)]* **In The News: In the clip: "He becomes alien to his brothers. Doesn't realize he sold them out, and they grow to hate him. Becomes worthless to them, and safe for us." "Except for his color, he's become one of us."** — Boom. Except for his color, he's become one of us. And when you're bitter, except for your color, you become one of them too.
 
-**[Ephesians 4:31-32](/bible/ephesians/4#v31)**  *[[46:45](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2805s)]*
+**[Ephesians 4:31-32](/bible/ephesians/4#v31)**  *[[47:13](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2833s)]*
 
 > <sup>[31](/bible/ephesians/4#v31)</sup> Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:
 
@@ -183,9 +183,9 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - even as God for Christ’s sake hath forgiven you: Because you gotta understand, the Messiah has every right to be mad at us. We killed that man brutally in front of his family and friends for no reason, and he knew it. He hung there for hours, knowing he was innocent. We're behind that, and guess who we used to do it: the white man.
 
 
-*[[48:55](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2935s)]* He's just sit back and watch this. He's like: Yeah, look at these. We gotta attack them for what? They'll attack themselves; they'll eat themselves. They'll throw them a few dollars, throw them some millions, they'll be all right, they'll become one of us. They'll kill their own before we kill them. They trained y'all to do that in slavery. They're doing the same thing right now.
+*[[48:54](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2934s)]* He's just sit back and watch this. He's like: Yeah, look at these. We gotta attack them for what? They'll attack themselves; they'll eat themselves. They'll throw them a few dollars, throw them some millions, they'll be all right, they'll become one of us. They'll kill their own before we kill them. They trained y'all to do that in slavery. They're doing the same thing right now.
 
-**[Matthew 27:17-18](/bible/matthew/27#v17)**  *[[49:35](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2975s)]*
+**[Matthew 27:17-18](/bible/matthew/27#v17)**  *[[49:30](https://www.youtube.com/watch?v=cWeTIESNl8w&t=2970s)]*
 
 > <sup>[17](/bible/matthew/27#v17)</sup> Therefore when they were gathered together, Pilate said unto them, Whom will ye that I release unto you? Barabbas, or Jesus which is called Christ?
 
@@ -198,7 +198,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - For he knew that for envy they had delivered him: The white man knew that for bitterness, envy, they delivered Christ into his hands. He said: Nah, these guys, this guy is innocent. Yes, they just hate him, because they'd rather me free a known criminal rather than this guy. Nah, there's something behind this. That's why I keep telling y'all: stop putting so much emphasis on the white man. The problem is you Negroes, man. You wicked Negroes is why we're in the condition we're in now. The Most High had to raise up Esau to come and punish us, but before there was an Esau, the Edomite nation, to attack you, Negroes was already losing your wicked mind against each other.
 
 
-**[1 Peter 3:8-11](/bible/1-peter/3#v8)**  *[[50:25](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3025s)]*
+**[1 Peter 3:8-11](/bible/1-peter/3#v8)**  *[[51:07](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3067s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
@@ -219,7 +219,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 
 *[[52:55](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3175s)]* This is not me taking shots to anyone particular or any people in particular, but we've seen this over the course of years: two years ago, three years ago. We've seen people's lives fall apart when they left for false pretenses, for them being wrong. They become homeless. Why? Because they refuse to acknowledge that bitterness in their heart and fix it. And you know how it's true? Because while we're watching their lives fall apart, you know what their main focus is, while everything is going wrong? Attack Israel United in Christ. Rather than: let me go and repair what's causing the damage in my life. But they're consistent with their attack on Israel United in Christ.
 
-**[James 3:13-18](/bible/james/3#v13)**  *[[53:38](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3218s)]*
+**[James 3:13-18](/bible/james/3#v13)**  *[[53:56](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3236s)]*
 
 > <sup>[13](/bible/james/3#v13)</sup> Who is a wise man and endued with knowledge among you? let him shew out of a good conversation his works with meekness of wisdom.
 
@@ -254,14 +254,14 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - And the fruit of righteousness is sown in peace of them that make peace: We're at peace with everybody, as far as we know. We say shalom to everybody.
 
 
-**[Proverbs 14:10](/bible/proverbs/14#v10)**  *[[1:02:27](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3747s)]*
+**[Proverbs 14:10](/bible/proverbs/14#v10)**  *[[1:03:17](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3797s)]*
 
 > <sup>[10](/bible/proverbs/14#v10)</sup> The heart knoweth his own bitterness; and a stranger doth not intermeddle with his joy.
 
 - The heart knoweth his own bitterness: The heart knows his own bitterness. You know what's in you when you're bitter and angry and you have envy, and we tell you: You all right? You say: I'm good. You know if you're bitter or not; we can't discern that. That's the internal, that's what we did earlier: bitterness is internal. Now some people can show it in their face, but some people are good at hiding it. Some of y'all sitting here right now, you're bitter as hell and you're hiding it. But over time you keep watering that bitterness, that root. It starts off real small; it's a root, like a plant root, underground. Then as it gets watered, the root begins to spring out the ground, turns into a tree, everyone sees it. It takes time, but eventually will reveal itself.
 
 
-**[Acts 8:5-24](/bible/acts/8#v5)**  *[[1:04:52](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3892s)]*
+**[Acts 8:5-24](/bible/acts/8#v5)**  *[[1:04:51](https://www.youtube.com/watch?v=cWeTIESNl8w&t=3891s)]*
 
 > <sup>[5](/bible/acts/8#v5)</sup> Then Philip went down to the city of Samaria, and preached Christ unto them.
 >
@@ -346,7 +346,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - Pray ye to the Lord for me, that none of these things which ye have spoken come upon me: So Simon fell back: Well, if that's the case, man, pray for me, man, I don't mean it. So Simon humbled down. But some of you are not. Some of y'all gonna apologize but not apologize: I apologize for my tact. No, no, you're to apologize, period: what you said, how you said it, why you said it to begin with. Apology unaccepted, because it's phony, and it leaves room for more mouth, for more clout chasing. You're a babe; you know nothing, you've done nothing.
 
 
-**[Sirach 22:23](/bible/sirach/22#v23)**  *[[1:10:59](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4259s)]*
+**[Sirach 22:23](/bible/sirach/22#v23)**  *[[1:11:52](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4312s)]*
 
 > <sup>[23](/bible/sirach/22#v23)</sup> Be faithful to thy neighbour in his poverty, that thou mayest rejoice in his prosperity: abide stedfast unto him in the time of his trouble, that thou mayest be heir with him in his heritage: for a mean estate is not always to be contemned: nor the rich that is foolish to be had in admiration.
 
@@ -357,7 +357,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - nor the rich that is foolish to be had in admiration: The rich that are foolish are not to be had in admiration. Do not admire rich fools. That's why we're not gonna sit back, let you run your mouth like that because of your status, talking foolish.
 
 
-**[Luke 16:14-15](/bible/luke/16#v14)**  *[[1:12:40](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4360s)]*
+**[Luke 16:14-15](/bible/luke/16#v14)**  *[[1:13:26](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4406s)]*
 
 > <sup>[14](/bible/luke/16#v14)</sup> And the Pharisees also, who were covetous, heard all these things: and they derided him.
 
@@ -370,9 +370,9 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - for that which is highly esteemed among men is abomination in the sight of God: That which is highly esteemed among men is an abomination in the eyes of God. Your worldly status is an abomination; that's what the Bible says. It's not disrespect or a hatred for you based upon your status. It is a status that we deem wasteful, a waste of time, irrelevant. It's a status that is deemed biblically irrelevant. God does not care about your worldly status. Now hear me, bring it down some: you have that status, you use it to help push this truth. But don't step on other men who've been before you. That's unacceptable. So y'all gotta cut this out, man. Recognize who's before you.
 
 
-*[[1:15:25](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4525s)]* That's some worldly, let's make that clear. And that's what this world caters to. You ever see Disney Channel? Look at all the little kids they put on: they raise them in these adult roles, and get the world to idolize them. That's what Esau do. Esau respects young little kids: dress them up in lipstick and let them kiss, let them have boyfriends, and feed that stuff to you. They honor the youth, they honor young kids. That's why the scriptures say, as for my people, that's Isaiah chapter three, children are their oppressors and women rule over them. That's a sin, to let a child come up and disrespect the elders and everybody roll with it, right? But y'all don't know the Bible, so y'all okay with it.
+*[[1:15:41](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4541s)]* That's some worldly, let's make that clear. And that's what this world caters to. You ever see Disney Channel? Look at all the little kids they put on: they raise them in these adult roles, and get the world to idolize them. That's what Esau do. Esau respects young little kids: dress them up in lipstick and let them kiss, let them have boyfriends, and feed that stuff to you. They honor the youth, they honor young kids. That's why the scriptures say, as for my people, that's Isaiah chapter three, children are their oppressors and women rule over them. That's a sin, to let a child come up and disrespect the elders and everybody roll with it, right? But y'all don't know the Bible, so y'all okay with it.
 
-**[Isaiah 3:4-5](/bible/isaiah/3#v4)**  *[[1:16:15](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4575s)]*
+**[Isaiah 3:4-5](/bible/isaiah/3#v4)**  *[[1:16:59](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4619s)]*
 
 > <sup>[4](/bible/isaiah/3#v4)</sup> And I will give children to be their princes, and babes shall rule over them.
 
@@ -387,7 +387,7 @@ Reading from Definitions of bitterness, shown on screen  *[[19:38](https://www.y
 - and the base against the honourable: And you, who was a Negro in the world, on TV, against them who've been in these streets teaching the word of God, jeopardized his life for years, decades. So you will not disrespect people before you. You're not doing that.
 
 
-**[Galatians 2:5-6](/bible/galatians/2#v5)**  *[[1:18:48](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4728s)]*
+**[Galatians 2:5-6](/bible/galatians/2#v5)**  *[[1:19:37](https://www.youtube.com/watch?v=cWeTIESNl8w&t=4777s)]*
 
 > <sup>[5](/bible/galatians/2#v5)</sup> To whom we gave place by subjection, no, not for an hour; that the truth of the gospel might continue with you.
 

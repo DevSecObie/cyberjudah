@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "anger", "gossip", "satan", "the-word"]
 
 ## Introduction
 
-*[[5:30](https://www.youtube.com/watch?v=rfRWh13o864&t=330s)]* All praise to the Most High. We in the building. Because a lot of us don't know the privilege we have when the Lord pick us out in the world, and we looking at it very lightly. We trying to change our lives. We trying to change our children lives. We trying to change the life we once think that were good life: the American dream, the nightmare. Now we realize that this place is a place of hell, the shadow of death this prophet prophesied about. Now we start to seeing it for really what it is. But our people still in the dark.
+*[[6:16](https://www.youtube.com/watch?v=rfRWh13o864&t=376s)]* All praise to the Most High. We in the building. Because a lot of us don't know the privilege we have when the Lord pick us out in the world, and we looking at it very lightly. We trying to change our lives. We trying to change our children lives. We trying to change the life we once think that were good life: the American dream, the nightmare. Now we realize that this place is a place of hell, the shadow of death this prophet prophesied about. Now we start to seeing it for really what it is. But our people still in the dark.
 
 ## Scriptures Opened
 
-*[[6:53](https://www.youtube.com/watch?v=rfRWh13o864&t=413s)]* So when you looking at this truth, you have to see yourself every year level up. Then when you see yourself standing in the same level, that mean something wrong with your spirit. That mean you have to find out what is wrong with my spirit. Why I'm not growing in this truth. But if you just sit down two years, four years, five years, thinking it's a regular Christian church, it's not a hangout spot. You got to examine yourself. You have to re-examine yourself because a lot of us in Christianity, we thought there was the way. A lot of us in Islam, we thought there was the way. But now we learning the way. Jesus Christ is a black man. Jesus Christ died for the nation of Israel only. That's real talk.
+*[[7:03](https://www.youtube.com/watch?v=rfRWh13o864&t=423s)]* So when you looking at this truth, you have to see yourself every year level up. Then when you see yourself standing in the same level, that mean something wrong with your spirit. That mean you have to find out what is wrong with my spirit. Why I'm not growing in this truth. But if you just sit down two years, four years, five years, thinking it's a regular Christian church, it's not a hangout spot. You got to examine yourself. You have to re-examine yourself because a lot of us in Christianity, we thought there was the way. A lot of us in Islam, we thought there was the way. But now we learning the way. Jesus Christ is a black man. Jesus Christ died for the nation of Israel only. That's real talk.
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[10:01](https://www.youtube.com/watch?v=rfRWh13o864&t=601s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[10:09](https://www.youtube.com/watch?v=rfRWh13o864&t=609s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "anger", "gossip", "satan", "the-word"]
 - That's why when you dealing with other Israelite group, they're trying to stop us from teaching this gospel to our people, you have to question the camp. We have so much corner here we can put camps on, right? Then you find yourself in the same corner with a brother. You need to examine your spirit, man. You need to ask yourself, maybe the devil is using me.
 
 
-**[Exodus 20:1-6](/bible/exodus/20#v1)**  *[[14:52](https://www.youtube.com/watch?v=rfRWh13o864&t=892s)]*
+**[Exodus 20:1-6](/bible/exodus/20#v1)**  *[[15:23](https://www.youtube.com/watch?v=rfRWh13o864&t=923s)]*
 
 > <sup>[1](/bible/exodus/20#v1)</sup> And God spake all these words, saying,
 >
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "anger", "gossip", "satan", "the-word"]
 - So throughout captivity, we knew that God sent Moses, right? We knew that God sent Joshua. We knew that God sent Jeremiah, Daniel. And this captivity, we confuse. You don't see that God sent IUIC. Look at the fruit. Just look at the fruit alone. The Bible say out of Israel there going to be some that hate the Lord. There going to be some that love the Lord.
 
 
-**[1 John 3:15](/bible/1-john/3#v15)**  *[[21:11](https://www.youtube.com/watch?v=rfRWh13o864&t=1271s)]*
+**[1 John 3:15](/bible/1-john/3#v15)**  *[[21:38](https://www.youtube.com/watch?v=rfRWh13o864&t=1298s)]*
 
 > <sup>[15](/bible/1-john/3#v15)</sup> Whosoever hateth his brother is a murderer: and ye know that no murderer hath eternal life abiding in him.
 
@@ -74,14 +74,14 @@ tags: ["IUIC in the ClassRoom", "anger", "gossip", "satan", "the-word"]
 - and ye know that no murderer hath eternal life: When you looking at a brother like that, they don't have nothing to lose. Life is not in them. But we got a lot to lose. We got people to wake up.
 
 
-**[Exodus 20:6](/bible/exodus/20#v6)**  *[[23:55](https://www.youtube.com/watch?v=rfRWh13o864&t=1435s)]*
+**[Exodus 20:6](/bible/exodus/20#v6)**  *[[24:19](https://www.youtube.com/watch?v=rfRWh13o864&t=1459s)]*
 
 > <sup>[6](/bible/exodus/20#v6)</sup> And shewing mercy unto thousands of them that love me, and keep my commandments.
 
 - And shewing mercy unto thousands of them that love me, and keep my commandments: These thousand of them, they're going to keep God's commandments. If you're a commandment keeper, would you set your camp next to another brother? But if you're not a commandment keeper, you going to do that. When you looking at these brothers, man, they are the ashy black devils. Cuz anytime you trying to stop the prophet from teaching the word of God, you are ashy black devils. That's what you are.
 
 
-**[John 15:16](/bible/john/15#v16)**  *[[25:32](https://www.youtube.com/watch?v=rfRWh13o864&t=1532s)]*
+**[John 15:16](/bible/john/15#v16)**  *[[25:56](https://www.youtube.com/watch?v=rfRWh13o864&t=1556s)]*
 
 > <sup>[16](/bible/john/15#v16)</sup> Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name, he may give it you.
 
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "anger", "gossip", "satan", "the-word"]
 - and ordained you, that ye should go and bring forth fruit: You thinking when God through his son chose you, you have time for foolishness? Come on, man. When Christ chose you, you're going to be just like when we read about Peter, when we read about Paul, when we read about Matthew, when we read about these apostles. They love their people. These are the chosen one God chose. These are the prophet he chose. You think these prophet going to come out here playing game? Christ said he chose you to go and bring forth fruit, right? To wake up soul. The men that Christ going to choose, I want you all to see their character.
 
 
-**[Deuteronomy 4:4-6](/bible/deuteronomy/4#v4)**  *[[28:12](https://www.youtube.com/watch?v=rfRWh13o864&t=1692s)]*
+**[Deuteronomy 4:4-6](/bible/deuteronomy/4#v4)**  *[[28:20](https://www.youtube.com/watch?v=rfRWh13o864&t=1700s)]*
 
 > <sup>[4](/bible/deuteronomy/4#v4)</sup> But ye that did cleave unto the Lord your God are alive every one of you this day.
 >
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "anger", "gossip", "satan", "the-word"]
 
 <div class="reading">
 
-Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=rfRWh13o864&t=1861s)]*
+Reading from On the screen: moments  *[[31:20](https://www.youtube.com/watch?v=rfRWh13o864&t=1880s)]*
 
 > Perpetual conflict between over trivial or ignorant things.
 
@@ -116,14 +116,14 @@ Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=r
 </div>
 
 
-**[Deuteronomy 4:6](/bible/deuteronomy/4#v6)**  *[[32:01](https://www.youtube.com/watch?v=rfRWh13o864&t=1921s)]*
+**[Deuteronomy 4:6](/bible/deuteronomy/4#v6)**  *[[32:03](https://www.youtube.com/watch?v=rfRWh13o864&t=1923s)]*
 
 > <sup>[6](/bible/deuteronomy/4#v6)</sup> Keep therefore and do them; for this is your wisdom and your understanding in the sight of the nations, which shall hear all these statutes, and say, Surely this great nation is a wise and understanding people.
 
 - Keep therefore and do them: When you see two camps stand side to side of each other, where is wisdom in there? Where is understanding in that? There's no wisdom there, man. There's no understanding there. But the brothers that about the Lord business, like Moses just said, they're going to uplift their people. When you looking at the way we move in IUIC, what we doing? We uplift our people. Bishop Nathanyel is in our world today. He's teaching us how to build. In IUIC we refuse to see our people in a dead state. We have to bring the 12 tribe to a glorious state. That's why you're not going to catch us fight other camps in the street. That's not our thing. We ain't come here for that.
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[33:50](https://www.youtube.com/watch?v=rfRWh13o864&t=2030s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[34:21](https://www.youtube.com/watch?v=rfRWh13o864&t=2061s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
@@ -136,7 +136,7 @@ Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=r
 - ordained to this condemnation: Ordained to be condemned, because what the work they're going to do in this world? Wickedness, man. Then they're going to call themselves brothers. But look at their works. Look at their works.
 
 
-**[Matthew 7:20](/bible/matthew/7#v20)**  *[[36:51](https://www.youtube.com/watch?v=rfRWh13o864&t=2211s)]*
+**[Matthew 7:20](/bible/matthew/7#v20)**  *[[38:02](https://www.youtube.com/watch?v=rfRWh13o864&t=2282s)]*
 
 > <sup>[20](/bible/matthew/7#v20)</sup> Wherefore by their fruits ye shall know them.
 
@@ -147,7 +147,7 @@ Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=r
 
 *[[40:05](https://www.youtube.com/watch?v=rfRWh13o864&t=2405s)]* **In The News: A second video of IUIC's work, with Bishop Nathanyel** — We in radio shows. We on TV. We in the street because we care for our people. We in every corner because we see our people being destroyed. So we are here to gather the 12 tribe, to change the mind of our people. You going to see this throughout the world, because that's what we about.
 
-**[John 15:16](/bible/john/15#v16)**  *[[41:08](https://www.youtube.com/watch?v=rfRWh13o864&t=2468s)]*
+**[John 15:16](/bible/john/15#v16)**  *[[41:53](https://www.youtube.com/watch?v=rfRWh13o864&t=2513s)]*
 
 > <sup>[16](/bible/john/15#v16)</sup> Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name, he may give it you.
 
@@ -156,14 +156,14 @@ Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=r
 - and that your fruit should remain: Your fruit should remain. You remember this picture I show you guys, Passover picture? We start in a brother living room. Then you tell me who God anointed is. We didn't choose. He chose us. That's what the hatred is all about. We gather soul for the Lord. Then every year they see us growing, growing, building families, put Israel in the map. They're despised. But guess what? The enemy trying to destroy us. Our own brothers, so-called brothers.
 
 
-**[Jeremiah 26:5](/bible/jeremiah/26#v5)**  *[[47:00](https://www.youtube.com/watch?v=rfRWh13o864&t=2820s)]*
+**[Jeremiah 26:5](/bible/jeremiah/26#v5)**  *[[47:18](https://www.youtube.com/watch?v=rfRWh13o864&t=2838s)]*
 
 > <sup>[5](/bible/jeremiah/26#v5)</sup> To hearken to the words of my servants the prophets, whom I sent unto you, both rising up early, and sending them, but ye have not hearkened;
 
 - whom I sent unto you, both rising up early, and sending them: We were chose to send to go out here early to preach to our people. Our life don't mean nothing, brothers. The life of Christ mean everything to us. So we were sent to preach this gospel to our people. We be damned if we not doing the work. But I want you guys to understand, more work we do, more the devil is coming at us.
 
 
-**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[48:12](https://www.youtube.com/watch?v=rfRWh13o864&t=2892s)]*
+**[Ezekiel 3:17-19](/bible/ezekiel/3#v17)**  *[[48:34](https://www.youtube.com/watch?v=rfRWh13o864&t=2914s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -182,7 +182,7 @@ Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=r
 - Yet if thou warn the wicked: That's our job. We want to deliver our soul. But we have a job to do before we deliver our soul. We have to wake up our people.
 
 
-**[1 Maccabees 3:42](/bible/1-maccabees/3#v42)**  *[[53:55](https://www.youtube.com/watch?v=rfRWh13o864&t=3235s)]*
+**[1 Maccabees 3:42](/bible/1-maccabees/3#v42)**  *[[54:23](https://www.youtube.com/watch?v=rfRWh13o864&t=3263s)]*
 
 > <sup>[42](/bible/1-maccabees/3#v42)</sup> Now when Judas and his brethren saw that miseries were multiplied, and that the forces did encamp themselves in their borders; (for they knew how the king had given commandment to destroy the people, and utterly abolish them;)
 
@@ -193,7 +193,7 @@ Reading from On the screen: moments  *[[31:01](https://www.youtube.com/watch?v=r
 
 <div class="reading">
 
-Reading from The beast on the screen  *[[56:46](https://www.youtube.com/watch?v=rfRWh13o864&t=3406s)]*
+Reading from The beast on the screen  *[[56:41](https://www.youtube.com/watch?v=rfRWh13o864&t=3401s)]*
 
 > Seven heads: Greece, Rome, Spain, France, Germany, Russia, Great Britain. Eighth head: America. Ten horns: Belgium, Luxembourg, Netherlands, Germany, United Kingdom, Italy, Greece, France, Denmark, and Ireland.
 
@@ -204,7 +204,7 @@ Reading from The beast on the screen  *[[56:46](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=rfRWh13o864&t=3524s)]*
+Reading from The enemy on the board  *[[58:55](https://www.youtube.com/watch?v=rfRWh13o864&t=3535s)]*
 
 > ADL, SPLC, Southern Poverty Law Center.
 
@@ -213,7 +213,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 </div>
 
 
-**[Sirach 36:11-16](/bible/sirach/36#v11)**  *[[1:02:40](https://www.youtube.com/watch?v=rfRWh13o864&t=3760s)]*
+**[Sirach 36:11-16](/bible/sirach/36#v11)**  *[[1:03:05](https://www.youtube.com/watch?v=rfRWh13o864&t=3785s)]*
 
 > <sup>[11](/bible/sirach/36#v11)</sup> Gather all the tribes of Jacob together, and inherit thou them, as from the beginning.
 
@@ -236,7 +236,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - Reward them that wait for thee: Their prophets going to be rewarded, because our thing is to wait upon the Lord, not to gather no guns, brothers. We're not out here for that. The prophet gonna tell you, wait upon the Lord, not by your strength or by your power, but by the spirit of the Lord. That's how we going to deliver out of here.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:06:28](https://www.youtube.com/watch?v=rfRWh13o864&t=3988s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:06:43](https://www.youtube.com/watch?v=rfRWh13o864&t=4003s)]*
 
 > <sup>[18](/bible/2-esdras/2#v18)</sup> For thy help will I send my servants Esay and Jeremy, after whose counsel I have sanctified and prepared for thee twelve trees laden with divers fruits,
 
@@ -245,7 +245,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - twelve trees laden with divers fruits: They're going to gather the 12 tribes. But the other brothers, guess what? They despise their people. They're going to cause confusion, division, strife, envy, hatred. When you looking at these brothers on YouTube, man, is a disgrace, bro. Is a disgrace to see our brethren going that way just for the covetous of money.
 
 
-**[2 Esdras 2:33-35](/bible/2-esdras/2#v33)**  *[[1:07:35](https://www.youtube.com/watch?v=rfRWh13o864&t=4055s)]*
+**[2 Esdras 2:33-35](/bible/2-esdras/2#v33)**  *[[1:08:34](https://www.youtube.com/watch?v=rfRWh13o864&t=4114s)]*
 
 > <sup>[33](/bible/2-esdras/2#v33)</sup> I Esdras received a charge of the Lord upon the mount Oreb, that I should go unto Israel; but when I came unto them, they set me at nought, and despised the commandment of the Lord.
 
@@ -262,7 +262,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - Be ready to the reward of the kingdom: Y'all heard that message is to be ready. Ask yourself today, brother. That's why the title of the class is to re-examine. To re-examine yourself. Are you ready? Are you ready, brother? Are you ready, sister? Your married sisters, are you ready? Your husbands, are you ready? Are your houses in order? Just like Paul said, examine yourself every day. You have to look at the time we in.
 
 
-**[2 Timothy 2:15-16](/bible/2-timothy/2#v15)**  *[[1:16:31](https://www.youtube.com/watch?v=rfRWh13o864&t=4591s)]*
+**[2 Timothy 2:15-16](/bible/2-timothy/2#v15)**  *[[1:16:46](https://www.youtube.com/watch?v=rfRWh13o864&t=4606s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -275,7 +275,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - But shun profane and vain babblings: By you study, you going to see these things. But you not study, you're not going to know what is these things is about. You going to be clueless, man.
 
 
-**[Hebrews 4:1-3](/bible/hebrews/4#v1)**  *[[1:17:40](https://www.youtube.com/watch?v=rfRWh13o864&t=4660s)]*
+**[Hebrews 4:1-3](/bible/hebrews/4#v1)**  *[[1:18:11](https://www.youtube.com/watch?v=rfRWh13o864&t=4691s)]*
 
 > <sup>[1](/bible/hebrews/4#v1)</sup> Let us therefore fear, lest, a promise being left us of entering into his rest, any of you should seem to come short of it.
 
@@ -292,14 +292,14 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - do enter into rest: We that have believed, we are going to enter to that rest, because we fear him. We fear God. We're going to deal with our brother right. We're going to deal with our sisters right. But these men back then, they didn't fear God. They did not fear God. Then God had to destroy them. Likewise, they're here today. We just read it in Jude. That Pharisee here today. The same one who put Christ to death. So you going to know them by what? By their works.
 
 
-**[Sirach 11:20](/bible/sirach/11#v20)**  *[[1:27:37](https://www.youtube.com/watch?v=rfRWh13o864&t=5257s)]*
+**[Sirach 11:20](/bible/sirach/11#v20)**  *[[1:28:52](https://www.youtube.com/watch?v=rfRWh13o864&t=5332s)]*
 
 > <sup>[20](/bible/sirach/11#v20)</sup> Be stedfast in thy covenant, and be conversant therein, and wax old in thy work.
 
 - and wax old in thy work: Wax old in the work of God. He's telling you, don't give up, brother. Don't give in. Don't give up.
 
 
-**[1 Corinthians 15:58](/bible/1-corinthians/15#v58)**  *[[1:28:56](https://www.youtube.com/watch?v=rfRWh13o864&t=5336s)]*
+**[1 Corinthians 15:58](/bible/1-corinthians/15#v58)**  *[[1:29:24](https://www.youtube.com/watch?v=rfRWh13o864&t=5364s)]*
 
 > <sup>[58](/bible/1-corinthians/15#v58)</sup> Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.
 
@@ -308,14 +308,14 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - your labour is not in vain in the Lord: No matter what, brothers, your labor is not in vain. No matter how old we get, we have to be in the word. Keep your mind on that.
 
 
-**[Acts 2:42](/bible/acts/2#v42)**  *[[1:30:54](https://www.youtube.com/watch?v=rfRWh13o864&t=5454s)]*
+**[Acts 2:42](/bible/acts/2#v42)**  *[[1:31:16](https://www.youtube.com/watch?v=rfRWh13o864&t=5476s)]*
 
 > <sup>[42](/bible/acts/2#v42)</sup> And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers.
 
 - And they continued stedfastly in the: We have to stay in this because Satan is after each one of us. We have to stand firm in this.
 
 
-**[Sirach 6:37](/bible/sirach/6#v37)**  *[[1:30:54](https://www.youtube.com/watch?v=rfRWh13o864&t=5454s)]*
+**[Sirach 6:37](/bible/sirach/6#v37)**  *[[1:31:58](https://www.youtube.com/watch?v=rfRWh13o864&t=5518s)]*
 
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.
 
@@ -328,7 +328,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - he shall establish thine heart: That's what make a great leader, man. When God establish your heart because you meditate on these things, you live this life. But when you look at other camp, they ain't meditate on nothing. They're all about a dollar.
 
 
-**[Sirach 11:21-24](/bible/sirach/11#v21)**  *[[1:38:09](https://www.youtube.com/watch?v=rfRWh13o864&t=5889s)]*
+**[Sirach 11:21-24](/bible/sirach/11#v21)**  *[[1:38:18](https://www.youtube.com/watch?v=rfRWh13o864&t=5898s)]*
 
 > <sup>[21](/bible/sirach/11#v21)</sup> Marvel not at the works of sinners; but trust in the Lord, and abide in thy labour: for it is an easy thing in the sight of the Lord on the sudden to make a poor man rich.
 
@@ -351,7 +351,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - Again, say not, I have enough: He got everything. He said it's not going to happen to me. Nothing going to happen to me. That take a moment for the Lord take it away from you. Same way, that take a moment for him to bless you. All these things can be disappear overnight. Always put your trust in the Lord. Some of you who have much, remember why the Lord given it to you: for you to help the mission to continue, but you are too selfish to see it. But a godly man would not have the thoughts. He know that God possess everything. God behind everything.
 
 
-**[2 Esdras 10:24](/bible/2-esdras/10#v24)**  *[[1:49:59](https://www.youtube.com/watch?v=rfRWh13o864&t=6599s)]*
+**[2 Esdras 10:24](/bible/2-esdras/10#v24)**  *[[1:50:11](https://www.youtube.com/watch?v=rfRWh13o864&t=6611s)]*
 
 > <sup>[24](/bible/2-esdras/10#v24)</sup> And therefore shake off thy great heaviness, and put away the multitude of sorrows, that the Mighty may be merciful unto thee again, and the Highest shall give thee rest and ease from thy labour.
 
@@ -360,7 +360,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - and the Highest shall give thee rest and ease from thy labour: While we out here laboring, guess what? We going to face tribulation. We're going to face affliction. But what we hope for is from the mercy of the Lord. He will give us rest one day. He will give us back the kingdom one day.
 
 
-**[2 Esdras 10:8](/bible/2-esdras/10#v8)**  *[[1:51:44](https://www.youtube.com/watch?v=rfRWh13o864&t=6704s)]*
+**[2 Esdras 10:8](/bible/2-esdras/10#v8)**  *[[1:51:50](https://www.youtube.com/watch?v=rfRWh13o864&t=6710s)]*
 
 > <sup>[8](/bible/2-esdras/10#v8)</sup> And now, seeing we all mourn and are sad, for we are all in heaviness, art thou grieved for one son?
 
@@ -369,7 +369,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - art thou grieved for one son: That's why Ezra, when he see that woman that was grieved for one son: we all destroying out here, you worry about one corner. We all here in mourn, we all here sad, we all here in affliction, we all here in tribulation, the brother focus in one corner. That don't even belong to us, bro. Our people being destroyed: drugs, alcohol, guns, welfare, housing, Section 8, all these element the white man used to put us in jail.
 
 
-**[2 Esdras 2:27-28](/bible/2-esdras/2#v27)**  *[[1:54:39](https://www.youtube.com/watch?v=rfRWh13o864&t=6879s)]*
+**[2 Esdras 2:27-28](/bible/2-esdras/2#v27)**  *[[1:54:46](https://www.youtube.com/watch?v=rfRWh13o864&t=6886s)]*
 
 > <sup>[27](/bible/2-esdras/2#v27)</sup> Be not weary: for when the day of trouble and heaviness cometh, others shall weep and be sorrowful, but thou shalt be merry and have abundance.
 
@@ -382,7 +382,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - The heathen shall envy thee: We already know that, brother. We got the upper hand. We looking at the ADL, all these organization that set up against us. But guess what, brothers? We got the upper hand. Don't worry about the plot they plotting against us. Our job is to teach our people repentance. Then we can get the hell out of the Babylon. We have to re-examine ourselves sometime, because Satan is easy to jump to any one of us and make us believe that we doing the work of the Lord. These men are evil men. They will lie for a piece of bread.
 
 
-**[2 Esdras 16:17-20](/bible/2-esdras/16#v17)**  *[[1:57:15](https://www.youtube.com/watch?v=rfRWh13o864&t=7035s)]*
+**[2 Esdras 16:17-20](/bible/2-esdras/16#v17)**  *[[1:57:28](https://www.youtube.com/watch?v=rfRWh13o864&t=7048s)]*
 
 > <sup>[17](/bible/2-esdras/16#v17)</sup> Woe is me! woe is me! who will deliver me in those days?
 >
@@ -399,9 +399,9 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - But for all these things they shall not turn from their wickedness: That's what you see. But you think all these things happen, our people will wake up and say, You know what? There's a God. I got to get my mind right. That's why we are here, brothers. That's why we are here, sisters.
 
 
-*[[2:01:38](https://www.youtube.com/watch?v=rfRWh13o864&t=7298s)]* I want you guys to see yourself getting yourself ready in a time like this. You have to keep your mind occupied in these commandments. How do we keep our mind occupied? Then using who? The brothers, the sisters. Yo, brother, what you doing? I'm coming over, bro. Then we can go over the four chapter together. That's how you keep your mind in this. As life goes on, you got to bring yourself back to the fight. You got to constantly keep your mind in this studying, because that's easy for Satan to jump and do something stupid. You have to keep brothers that is godly men. Not brothers, you call, they're talking about football, talking about the season of basketball. That's not going to benefit you, bro.
+*[[2:01:56](https://www.youtube.com/watch?v=rfRWh13o864&t=7316s)]* I want you guys to see yourself getting yourself ready in a time like this. You have to keep your mind occupied in these commandments. How do we keep our mind occupied? Then using who? The brothers, the sisters. Yo, brother, what you doing? I'm coming over, bro. Then we can go over the four chapter together. That's how you keep your mind in this. As life goes on, you got to bring yourself back to the fight. You got to constantly keep your mind in this studying, because that's easy for Satan to jump and do something stupid. You have to keep brothers that is godly men. Not brothers, you call, they're talking about football, talking about the season of basketball. That's not going to benefit you, bro.
 
-**[Revelation 3:19](/bible/revelation/3#v19)**  *[[2:04:09](https://www.youtube.com/watch?v=rfRWh13o864&t=7449s)]*
+**[Revelation 3:19](/bible/revelation/3#v19)**  *[[2:04:30](https://www.youtube.com/watch?v=rfRWh13o864&t=7470s)]*
 
 > <sup>[19](/bible/revelation/3#v19)</sup> As many as I love, I rebuke and chasten: be zealous therefore, and repent.
 
@@ -410,7 +410,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - be zealous therefore, and repent: A lot of our people have problem with that thing. If you love by Christ, you going to be chastised. What is that chastise is referring to? Correction. You going to be corrected. But when people check you out of your mistake, but you go, you build envy, you build hatred, you build malice, you build strife: you ain't going to make it. So you got to be constantly in these commandments. You have to be zealous for this thing. Envy ain't going to bring you anywhere but to destruction.
 
 
-**[Philippians 1:15-17](/bible/philippians/1#v15)**  *[[2:05:59](https://www.youtube.com/watch?v=rfRWh13o864&t=7559s)]*
+**[Philippians 1:15-17](/bible/philippians/1#v15)**  *[[2:06:30](https://www.youtube.com/watch?v=rfRWh13o864&t=7590s)]*
 
 > <sup>[15](/bible/philippians/1#v15)</sup> Some indeed preach Christ even of envy and strife; and some also of good will:
 
@@ -429,7 +429,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 
 *[[2:08:53](https://www.youtube.com/watch?v=rfRWh13o864&t=7733s)]* **In The News: A video of camps on the corners of 31st Street** — Look how many corner in 31st Street. Now you tell me you a godly man? A godly man doesn't move like that. Godly men doesn't operate like this.
 
-**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[2:11:20](https://www.youtube.com/watch?v=rfRWh13o864&t=7880s)]*
+**[2 Esdras 1:39-40](/bible/2-esdras/1#v39)**  *[[2:11:28](https://www.youtube.com/watch?v=rfRWh13o864&t=7888s)]*
 
 > <sup>[39](/bible/2-esdras/1#v39)</sup> Unto whom I will give for leaders, Abraham, Isaac, and Jacob, Oseas, Amos, and Micheas, Joel, Abdias, and Jonas,
 
@@ -440,7 +440,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - which is called also an angel of the Lord: You think these men will act like that? These men known for faithful prophets. The Lord going to rise them back up, send them here. The messenger of God. But these great men, they're back. Calling the prophet of the Most High homosexual man. Where's that fear of God in you? Now we in America. You don't think prophet sent now?
 
 
-**[Matthew 7:19-20](/bible/matthew/7#v19)**  *[[2:14:17](https://www.youtube.com/watch?v=rfRWh13o864&t=8057s)]*
+**[Matthew 7:19-20](/bible/matthew/7#v19)**  *[[2:14:36](https://www.youtube.com/watch?v=rfRWh13o864&t=8076s)]*
 
 > <sup>[19](/bible/matthew/7#v19)</sup> Every tree that bringeth not forth good fruit is hewn down, and cast into the fire.
 
@@ -451,14 +451,14 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 - Wherefore by their fruits ye shall know them: Christ, the prophet, the King of kings, Lord of lords, he said you're going to know them by their fruits. A lot of you are confused what the teaching is. The teaching is love your brother as you love yourself and gather the 12 tribes of Israel. We don't have time for brothers who's not about their work.
 
 
-**[Wisdom of Solomon 2:14](/bible/wisdom-of-solomon/2#v14)**  *[[2:15:30](https://www.youtube.com/watch?v=rfRWh13o864&t=8130s)]*
+**[Wisdom of Solomon 2:14](/bible/wisdom-of-solomon/2#v14)**  *[[2:15:22](https://www.youtube.com/watch?v=rfRWh13o864&t=8122s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/2#v14)</sup> He was made to reprove our thoughts.
 
 - He was made to reprove our thoughts: He was made to reprove how we think. Christ say you're going to know them by their fruits. They ain't about nothing. They about confusion. That's why they're so mad when we not join with them. Brother, we know you do your thing over there. We see you. Shalom. Keep it moving.
 
 
-**[Acts 13:4-10](/bible/acts/13#v4)**  *[[2:20:42](https://www.youtube.com/watch?v=rfRWh13o864&t=8442s)]*
+**[Acts 13:4-10](/bible/acts/13#v4)**  *[[2:20:51](https://www.youtube.com/watch?v=rfRWh13o864&t=8451s)]*
 
 > <sup>[4](/bible/acts/13#v4)</sup> So they, being sent forth by the Holy Ghost, departed unto Seleucia; and from thence they sailed to Cyprus.
 
@@ -493,7 +493,7 @@ Reading from The enemy on the board  *[[58:44](https://www.youtube.com/watch?v=r
 
 <div class="reading">
 
-Reading from Subtility, a definition on the screen  *[[2:29:13](https://www.youtube.com/watch?v=rfRWh13o864&t=8953s)]*
+Reading from Subtility, a definition on the screen  *[[2:30:03](https://www.youtube.com/watch?v=rfRWh13o864&t=9003s)]*
 
 > Subtility. Definition: skill, ingenuity, skillfulness, cunning.
 >
@@ -504,7 +504,7 @@ Reading from Subtility, a definition on the screen  *[[2:29:13](https://www.yout
 </div>
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[2:33:02](https://www.youtube.com/watch?v=rfRWh13o864&t=9182s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[2:33:16](https://www.youtube.com/watch?v=rfRWh13o864&t=9196s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -513,9 +513,9 @@ Reading from Subtility, a definition on the screen  *[[2:29:13](https://www.yout
 - that we through patience and comfort of the scriptures might have hope: The whole scripture is about us learning what was given to our forefathers, what we must do for salvation. Now we learning that Christ died for the nation of Israel only. We're learning that Christ is a black man. We're learning that the disciple were black. The prophets are black. You got Paul black. The apostle, they were call negro. Now you know you're an Israelite. Now you know what God require of you, right? Keep that commandment and live. Black man, keep that commandment and live.
 
 
-*[[2:35:51](https://www.youtube.com/watch?v=rfRWh13o864&t=9351s)]* I'm leaving you with this. That's what this class is all about. Ask yourself, are you that brother that was sent here to cause confusion? Are you that sister that was sent here to cause confusion?
+*[[2:36:19](https://www.youtube.com/watch?v=rfRWh13o864&t=9379s)]* I'm leaving you with this. That's what this class is all about. Ask yourself, are you that brother that was sent here to cause confusion? Are you that sister that was sent here to cause confusion?
 
-**[2 Corinthians 11:6](/bible/2-corinthians/11#v6)**  *[[2:35:51](https://www.youtube.com/watch?v=rfRWh13o864&t=9351s)]*
+**[2 Corinthians 11:6](/bible/2-corinthians/11#v6)**  *[[2:36:45](https://www.youtube.com/watch?v=rfRWh13o864&t=9405s)]*
 
 > <sup>[6](/bible/2-corinthians/11#v6)</sup> But though I be rude in speech, yet not in knowledge; but we have been throughly made manifest among you in all things.
 
@@ -531,7 +531,7 @@ Reading from Subtility, a definition on the screen  *[[2:29:13](https://www.yout
 
 ## In Closing
 
-*[[2:37:36](https://www.youtube.com/watch?v=rfRWh13o864&t=9456s)]* Why we cannot get along? We cannot get along because brothers rolling in an envy, strife and division spirit. That's why we cannot get along with other camps. So us in IUIC, we going to stay by ourselves. We going to teach our people the laws and the commandments. Brothers, we hope these class change you and move you in the spirit of Christ. One thing we going to have to learn in this truth, brothers, is study to be quiet. Because a lot of us don't have that spirit. When you study, you be quiet. You observing more. You see who's who. But when you doing a lot of talking, you ain't going to see who's who. Cuz there's a lot of weak men that come in this world, who coming to destroy our salvation. But brothers and sisters, stay firm. That's why when I say we in the building, is to say, Thank you, Lord, I'm here. Thank you, Lord, for open my eyes. Thank you, Lord, for sending these righteous men, Bishop Nathanyel, the deacons, the captain, the officers, to lead us, to guide us, because we do have wicked men in this earth. With that we say shalom, fam.
+*[[2:37:45](https://www.youtube.com/watch?v=rfRWh13o864&t=9465s)]* Why we cannot get along? We cannot get along because brothers rolling in an envy, strife and division spirit. That's why we cannot get along with other camps. So us in IUIC, we going to stay by ourselves. We going to teach our people the laws and the commandments. Brothers, we hope these class change you and move you in the spirit of Christ. One thing we going to have to learn in this truth, brothers, is study to be quiet. Because a lot of us don't have that spirit. When you study, you be quiet. You observing more. You see who's who. But when you doing a lot of talking, you ain't going to see who's who. Cuz there's a lot of weak men that come in this world, who coming to destroy our salvation. But brothers and sisters, stay firm. That's why when I say we in the building, is to say, Thank you, Lord, I'm here. Thank you, Lord, for open my eyes. Thank you, Lord, for sending these righteous men, Bishop Nathanyel, the deacons, the captain, the officers, to lead us, to guide us, because we do have wicked men in this earth. With that we say shalom, fam.
 
 ---
 

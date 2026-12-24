@@ -18,13 +18,13 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
 
 ## Introduction
 
-*[[5:40](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=340s)]* The Natives Hour, Home of the 10 Tribes, from IUIC Denver, hosted by the captain with Officer Simon Judah, Officer Don and Officer Jonah, on the state of emergency at the Pine Ridge Reservation: rampant crime, 33 officers for a reservation the size of Connecticut, and the US government breaking its treaty in 2023 while it sends billions to Ukraine and Israel. The Lord has set his face against us so we will repent; never trust thine enemy, and stop running to the nation that cannot save us.
+*[[0:00](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=0s)]* The Natives Hour, Home of the 10 Tribes, from IUIC Denver, hosted by the captain with Officer Simon Judah, Officer Don and Officer Jonah, on the state of emergency at the Pine Ridge Reservation: rampant crime, 33 officers for a reservation the size of Connecticut, and the US government breaking its treaty in 2023 while it sends billions to Ukraine and Israel. The Lord has set his face against us so we will repent; never trust thine enemy, and stop running to the nation that cannot save us.
 
 ## Scriptures Opened
 
 *[[2:50](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=170s)]* **In The News: Bishop Nathanyel inviting the Jewish community's leading figures, the ADL, the SPLC and Canary Mission, to a public sit-down discussion, since they say the prophets of God are a hate group** — Look how hard they work to stop us, YouTube, PayPal, Facebook, when we cause no harm, while children are killing children.
 
-**[2 Esdras 5:23](/bible/2-esdras/5#v23)**  *[[12:28](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=748s)]*
+**[2 Esdras 5:23](/bible/2-esdras/5#v23)**  *[[12:52](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=772s)]*
 
 > <sup>[23](/bible/2-esdras/5#v23)</sup> And said, O Lord that bearest rule, of every wood of the earth, and of all the trees thereof, thou hast chosen thee one only vine:
 
@@ -37,14 +37,14 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     And among all the multitudes of people thou hast gotten thee one people: and unto this people, whom thou lovedst, thou gavest a law that is approved of all.
 
 
-**[Psalms 147:19](/bible/psalms/147#v19)**  *[[14:12](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=852s)]*
+**[Psalms 147:19](/bible/psalms/147#v19)**  *[[14:59](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=899s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
 - He sheweth his word unto Jacob, his statutes and his judgments unto Israel; he hath not dealt so with any nation: the Lord's favorite people are the Israelites.
 
 
-**[Sirach 44:19](/bible/sirach/44#v19)**  *[[15:19](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=919s)]*
+**[Sirach 44:19](/bible/sirach/44#v19)**  *[[16:39](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=999s)]*
 
 > <sup>[19](/bible/sirach/44#v19)</sup> Abraham was a great father of many people: in glory was there none like unto him;
 
@@ -59,16 +59,16 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
 
 *[[19:13](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1153s)]* **In The News: A TV interview with the head of the ADL on antisemitism among college protesters and Elon Musk** — They're playing victim, while we went through the real genocide, murdered by the hundreds of millions, and that ain't getting talked about. I went to look up what's going on at Pine Ridge and couldn't find anything; it's like North Korea: things go in, nothing comes out.
 
-**[Amos 3:2](/bible/amos/3#v2)**  *[[23:48](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1428s)]*
+**[Amos 3:2](/bible/amos/3#v2)**  *[[24:24](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1464s)]*
 
 > <sup>[2](/bible/amos/3#v2)</sup> You only have I known of all the families of the earth: therefore I will punish you for all your iniquities.
 
 - The government paid European settlers to steal the land from Gad, and now they claim to be Gad. You only have I known of all the families of the earth: therefore I will punish you. We're the ones being punished, on the reservation and at the border, so that we can repent and be redeemed.
 
 
-*[[25:33](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1533s)]* **In The News: AP: South Dakota tribe to declare a state of emergency due to rampant crime on the Pine Ridge Reservation, nearly six months after a federal judge ruled the US government has a treaty obligation to support law enforcement there but declined to set the funding** — Who here knew about this? A state of emergency means the people are dying and there's no law and order. Another broken treaty, in 2023. When they ran the Dakota Access Pipeline through, there were plenty of police, with dogs and hoses.
+*[[25:45](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1545s)]* **In The News: AP: South Dakota tribe to declare a state of emergency due to rampant crime on the Pine Ridge Reservation, nearly six months after a federal judge ruled the US government has a treaty obligation to support law enforcement there but declined to set the funding** — Who here knew about this? A state of emergency means the people are dying and there's no law and order. Another broken treaty, in 2023. When they ran the Dakota Access Pipeline through, there were plenty of police, with dogs and hoses.
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[30:41](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1841s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[31:01](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=1861s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -81,14 +81,14 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     Though he humble himself, and go crouching, yet take good heed and beware of him, and thou shalt be unto him as if thou hadst wiped a lookingglass, and thou shalt know that his rust hath not been altogether wiped away.
 
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[34:26](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2066s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[35:12](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2112s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
 - You're going to the devil for aid: Satan can't bring order to an orderless people; only keeping the commandments of God can. We have watched for a nation that could not save us: we always run to the government and Congress.
 
 
-**[Hosea 13:9](/bible/hosea/13#v9)**  *[[35:19](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2119s)]*
+**[Hosea 13:9](/bible/hosea/13#v9)**  *[[36:16](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2176s)]*
 
 > <sup>[9](/bible/hosea/13#v9)</sup> O Israel, thou hast destroyed thyself; but in me is thine help.
 
@@ -101,14 +101,14 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     I will be thy king: where is any other that may save thee in all thy cities? and thy judges of whom thou saidst, Give me a king and princes?
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[37:55](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2275s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[37:52](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2272s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - It's no coincidence: when we went out there they accused us of coming with guns and threatened to kill us, and months later it's a state of emergency. You may not need us, but you need God, and he will keep slapping you in the face until you acknowledge your offence: in their affliction they will seek me early.
 
 
-**[Jeremiah 35:15](/bible/jeremiah/35#v15)**  *[[38:01](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2281s)]*
+**[Jeremiah 35:15](/bible/jeremiah/35#v15)**  *[[38:41](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2321s)]*
 
 > <sup>[15](/bible/jeremiah/35#v15)</sup> I have sent also unto you all my servants the prophets, rising up early and sending them, saying, Return ye now every man from his evil way, and amend your doings, and go not after other gods to serve them, and ye shall dwell in the land which I have given to you and to your fathers: but ye have not inclined your ear, nor hearkened unto me.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     Therefore thus saith the Lord God of hosts, the God of Israel; Behold, I will bring upon Judah and upon all the inhabitants of Jerusalem all the evil that I have pronounced against them: because I have spoken unto them, but they have not heard.
 
 
-**[Baruch 2:30](/bible/baruch/2#v30)**  *[[40:48](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2448s)]*
+**[Baruch 2:30](/bible/baruch/2#v30)**  *[[40:57](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2457s)]*
 
 > <sup>[30](/bible/baruch/2#v30)</sup> For I knew that they would not hear me, because it is a stiffnecked people: but in the land of their captivities they shall remember themselves.
 
@@ -134,16 +134,16 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     And return from their stiff neck, and from their wicked deeds: for they shall remember the way of their fathers, which sinned before the Lord.
 
 
-*[[47:09](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2829s)]* **In The News: Only 33 officers and eight criminal investigators for more than 100,000 emergency calls a year across the 5,400-square-mile reservation, roughly the size of Connecticut, which has 6,534 officers; the tribe says it is owed funding for 120 officers, four or five on a shift** — You think the white man didn't know there would be no law and order with 33 cops? That's why people are kidnapped and never seen again. When we did a cleanup on a reservation, the police car was full of trash. And don't say defund the police: you're asking for mayhem.
+*[[47:40](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=2860s)]* **In The News: Only 33 officers and eight criminal investigators for more than 100,000 emergency calls a year across the 5,400-square-mile reservation, roughly the size of Connecticut, which has 6,534 officers; the tribe says it is owed funding for 120 officers, four or five on a shift** — You think the white man didn't know there would be no law and order with 33 cops? That's why people are kidnapped and never seen again. When we did a cleanup on a reservation, the police car was full of trash. And don't say defund the police: you're asking for mayhem.
 
-**[Amos 3:6](/bible/amos/3#v6)**  *[[1:00:59](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=3659s)]*
+**[Amos 3:6](/bible/amos/3#v6)**  *[[1:01:18](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=3678s)]*
 
 > <sup>[6](/bible/amos/3#v6)</sup> Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the Lord hath not done it?
 
 - Shall there be evil in a city, and the Lord hath not done it? Murders, rapes, drugs, a state of emergency: the Lord is doing it, so that we can repent.
 
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:01:47](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=3707s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:01:58](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=3718s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -158,23 +158,23 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     And I will break the pride of your power; and I will make your heaven as iron, and your earth as brass:
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:08:46](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=4126s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:09:28](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=4168s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
 - Somebody asked where John 3:16 is: for God so loved the world, except if you're black, Hispanic or Native American. On the strip at Pine Ridge there are new dispensaries, but no supermarket and no clinics. The ox knoweth his owner, but Israel doth not know: in 2023 we're still believing in treaties.
 
 
-*[[1:09:43](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=4183s)]* **In The News: The White House asks for almost $106 billion for Israel, Ukraine and the border: $61.4 billion for Ukraine, after $112 billion approved in 2022; $14.3 billion for Israel; and humanitarian aid, whose primary objective is to save lives** — As long as it takes for Ukraine, no cap, but the reservation asks for its police and they're not obligated. The reservation is begging for its lives to be saved, and a fraction of a billion would help. The Lord said no man shall save you, and they're getting saved.
+*[[1:11:24](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=4284s)]* **In The News: The White House asks for almost $106 billion for Israel, Ukraine and the border: $61.4 billion for Ukraine, after $112 billion approved in 2022; $14.3 billion for Israel; and humanitarian aid, whose primary objective is to save lives** — As long as it takes for Ukraine, no cap, but the reservation asks for its police and they're not obligated. The reservation is begging for its lives to be saved, and a fraction of a billion would help. The Lord said no man shall save you, and they're getting saved.
 
-**[Psalms 58:3](/bible/psalms/58#v3)**  *[[1:25:33](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5133s)]*
+**[Psalms 58:3](/bible/psalms/58#v3)**  *[[1:25:43](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5143s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 
 - The wicked are estranged from the womb, speaking lies: in 2023 they're still breaking treaties.
 
 
-**[Psalms 55:20](/bible/psalms/55#v20)**  *[[1:25:33](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5133s)]*
+**[Psalms 55:20](/bible/psalms/55#v20)**  *[[1:26:13](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5173s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 
@@ -187,16 +187,16 @@ tags: ["IUIC in the ClassRoom", "repentance", "the-americas"]
     The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords.
 
 
-*[[1:33:22](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5602s)]* **In The News: The Bureau of Indian Affairs' history: since 1824, federal policies designed to subjugate and assimilate American Indians; it negotiated the treaties, and the General Allotment Act of 1887 opened tribal lands west of the Mississippi to non-Indian settlers** — Its address is Washington, DC, not near a reservation. It's like stealing your wallet, buying your house with it, then hiring you and taxing you on everything. A lot of the five-dollar Indians married into the tribes, murdered the women for the benefits, and are on the books as Native American; the casino money goes back to Esau.
+*[[1:33:36](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5616s)]* **In The News: The Bureau of Indian Affairs' history: since 1824, federal policies designed to subjugate and assimilate American Indians; it negotiated the treaties, and the General Allotment Act of 1887 opened tribal lands west of the Mississippi to non-Indian settlers** — Its address is Washington, DC, not near a reservation. It's like stealing your wallet, buying your house with it, then hiring you and taxing you on everything. A lot of the five-dollar Indians married into the tribes, murdered the women for the benefits, and are on the books as Native American; the casino money goes back to Esau.
 
-**[Isaiah 8:9](/bible/isaiah/8#v9)**  *[[1:34:15](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5655s)]*
+**[Isaiah 8:9](/bible/isaiah/8#v9)**  *[[1:34:57](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5697s)]*
 
 > <sup>[9](/bible/isaiah/8#v9)</sup> Associate yourselves, O ye people, and ye shall be broken in pieces; and give ear, all ye of far countries: gird yourselves, and ye shall be broken in pieces; gird yourselves, and ye shall be broken in pieces.
 
 - Policies designed to subjugate and assimilate: kill the Indian, save the man. Associate yourselves, O ye people, and ye shall be broken in pieces: when you assimilate with these nations you are broken in pieces.
 
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[1:39:21](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5961s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[1:39:36](https://www.youtube.com/watch?v=6ogOk1Vze3I&t=5976s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 

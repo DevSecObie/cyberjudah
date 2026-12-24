@@ -23,19 +23,19 @@ tags: ["IUIC in the ClassRoom", "deceit", "discipline", "purpose"]
 
 *[[1:14](https://www.youtube.com/watch?v=VInxUsHiO2g&t=74s)]* Now the reason why I thought about that title is because us coming into this truth is a challenge. We've been incubated in evil since birth. We've grown, we went through kindergarten, schools, dealt with your neighborhood, dealt with family, dealt with cousins, pagan holidays, miseducation; all of these things have set a particular mind state on us, and we've began to wear it like it was our own skin. Then as we got older and become enlightened, we realize that the way we've been is not proper. So now the need for change comes into view. The need of repentance, to change from what you've been comfortable in, becomes a necessity, and it's not always easy.
 
-*[[2:20](https://www.youtube.com/watch?v=VInxUsHiO2g&t=140s)]* And the other thing I want to say to you women: all of the great people that you could think of that ever walk this planet came through you. Think about that. So you're nothing to play with, not somebody's side piece and all that foolishness. Depending on the type of children that you produce is going to determine the kind of world we're going to live in.
+*[[3:07](https://www.youtube.com/watch?v=VInxUsHiO2g&t=187s)]* And the other thing I want to say to you women: all of the great people that you could think of that ever walk this planet came through you. Think about that. So you're nothing to play with, not somebody's side piece and all that foolishness. Depending on the type of children that you produce is going to determine the kind of world we're going to live in.
 
-*[[4:04](https://www.youtube.com/watch?v=VInxUsHiO2g&t=244s)]* So with all that being said, let me just hop back on to what I was talking about with the title, when I said deflection is deception. They will say things like, I didn't like the way so-and-so spoke to me, I didn't like this, or they come up with some dumb doctrine, baptism, which is ridiculous, or just throw some stuff out: some of the excuses that we would hear to deflect from the real reason that they left.
+*[[4:20](https://www.youtube.com/watch?v=VInxUsHiO2g&t=260s)]* So with all that being said, let me just hop back on to what I was talking about with the title, when I said deflection is deception. They will say things like, I didn't like the way so-and-so spoke to me, I didn't like this, or they come up with some dumb doctrine, baptism, which is ridiculous, or just throw some stuff out: some of the excuses that we would hear to deflect from the real reason that they left.
 
 So when I say that deflection is really deception, the purpose of putting the smoke bomb of deception, to say, no, I left for this, is to blind you from the real reason why they could no longer walk this walk. Because when you first come into this walk, it's easy; what the scriptures say about the roll, it's sweet in your mouth. But as you begin to move through this truth, the discipline comes in and tries you. Now the bitterness comes in; not everybody can digest. So they get to a point where they say, well, I don't want to just say I'm weak; I got to blame the leadership, I gotta blame this one, I gotta blame this one. So the deflection is to deflect from the real reason why they no longer walking in this truth, and some people are deceived by that.
 
-*[[6:53](https://www.youtube.com/watch?v=VInxUsHiO2g&t=413s)]* But what I want to do with this particular class here is for you to understand your purpose: the reason why God called you. There's a reason for it; there's a distinct purpose for why God called you into this truth. Many of our people grow up in society, grow up in our communities, from birth to the grave they never learn what their purpose is. All of these different things that people get involved with are like crutches to support the fact that they never found out who they really are. And any man or woman that don't understand their purpose, there's a hole in their spirit, and we're made to know what our purpose is.
+*[[6:51](https://www.youtube.com/watch?v=VInxUsHiO2g&t=411s)]* But what I want to do with this particular class here is for you to understand your purpose: the reason why God called you. There's a reason for it; there's a distinct purpose for why God called you into this truth. Many of our people grow up in society, grow up in our communities, from birth to the grave they never learn what their purpose is. All of these different things that people get involved with are like crutches to support the fact that they never found out who they really are. And any man or woman that don't understand their purpose, there's a hole in their spirit, and we're made to know what our purpose is.
 
-*[[8:32](https://www.youtube.com/watch?v=VInxUsHiO2g&t=512s)]* This is important, because I know some of us are camp leaders here, and you represent, representatives in your respective cities. When people see you, they see a representation of this Bible; they see hope, they see an answer, they see vision when they see you.
+*[[8:44](https://www.youtube.com/watch?v=VInxUsHiO2g&t=524s)]* This is important, because I know some of us are camp leaders here, and you represent, representatives in your respective cities. When people see you, they see a representation of this Bible; they see hope, they see an answer, they see vision when they see you.
 
 So do not take this walk lightly. Spirits in the heavens made the decision for you to be here rather than someone else, and I'm not just merely talking about us sitting here in this classroom; I'm talking about being born. Y'all know how the birth situation works: one egg, all these sperm trying to get to it. Each of those sperm cells represent different people, represent different spirits, but the Most High said, I don't want any of them, but I want you. Bam, you born. Now what's your purpose?
 
-**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[10:37](https://www.youtube.com/watch?v=VInxUsHiO2g&t=637s)]*
+**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[11:17](https://www.youtube.com/watch?v=VInxUsHiO2g&t=677s)]*
 
 > <sup>[7](/bible/proverbs/23#v7)</sup> For as he thinketh in his heart, so is he: Eat and drink, saith he to thee; but his heart is not with thee.
 
@@ -44,9 +44,9 @@ So do not take this walk lightly. Spirits in the heavens made the decision for y
 - so is he: So whatever we allow ourselves to be mentally, we will manifest what's in our mind in our actions. So if we live by a curriculum of nonchalantness, if we live by a syllabus of just, I'm just here just because, you will be mediocre. You won't understand that the angels made a decision to bring you as opposed to the next person, and that will dictate how you carry your life out.
 
 
-*[[11:46](https://www.youtube.com/watch?v=VInxUsHiO2g&t=706s)]* Years ago I heard the connection between the two kingdoms on the radio but didn't even realize it. In 1988 I was listening to a radio station in New York, WLIB, The Global Black Experience, and his professor was speaking, Professor Edward Scobie, that's his name, and he was talking about how Haiti, the General Rochambeau said that he was going to turn the island of Haiti back into slavery. His objective was to send his troops out and kill every Haitian alive, and there was horrible atrocities that he did. While he was speaking about it, he immediately began to segue as if it was one thought, but he said the same thing that the Spanish did in Hispaniola, the Caribbean, Puerto Rico. He said it all in one breath. But the main reason why many people didn't catch it is because our enemies already knew the connection. on the same radio program, when the professor began to go into the northern kingdom, the transmitter from the radio station just disappeared. Pop, right out. So our enemies knew what not to allow. This was in '88.
+*[[12:58](https://www.youtube.com/watch?v=VInxUsHiO2g&t=778s)]* Years ago I heard the connection between the two kingdoms on the radio but didn't even realize it. In 1988 I was listening to a radio station in New York, WLIB, The Global Black Experience, and his professor was speaking, Professor Edward Scobie, that's his name, and he was talking about how Haiti, the General Rochambeau said that he was going to turn the island of Haiti back into slavery. His objective was to send his troops out and kill every Haitian alive, and there was horrible atrocities that he did. While he was speaking about it, he immediately began to segue as if it was one thought, but he said the same thing that the Spanish did in Hispaniola, the Caribbean, Puerto Rico. He said it all in one breath. But the main reason why many people didn't catch it is because our enemies already knew the connection. on the same radio program, when the professor began to go into the northern kingdom, the transmitter from the radio station just disappeared. Pop, right out. So our enemies knew what not to allow. This was in '88.
 
-**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[15:30](https://www.youtube.com/watch?v=VInxUsHiO2g&t=930s)]*
+**[Proverbs 23:7](/bible/proverbs/23#v7)**  *[[15:48](https://www.youtube.com/watch?v=VInxUsHiO2g&t=948s)]*
 
 > <sup>[7](/bible/proverbs/23#v7)</sup> For as he thinketh in his heart, so is he: Eat and drink, saith he to thee; but his heart is not with thee.
 
@@ -55,11 +55,11 @@ So do not take this walk lightly. Spirits in the heavens made the decision for y
 - so is he: So are they to become what they are. What they say, you are what you eat. What you allow yourself to be, what you allow yourself to entertain, will actually become you. What the scriptures say: have no fellowship with the fruitful works of darkness; there's a reason for that. There's a reason for when the scriptures say about evil communication corrupt good manners, because the more of these things that you ingest, it begins to inhabit your thinking process and it changes your whole outlook. Hence as a man begins to think, he will become that; she will become.
 
 
-*[[16:28](https://www.youtube.com/watch?v=VInxUsHiO2g&t=988s)]* Now let's get back into us being the representatives. You men, you've been in this truth, you've been in the communities; same thing with the women. The Bible makes reference to us being a light to our people that are still in darkness. That's what we are.
+*[[16:59](https://www.youtube.com/watch?v=VInxUsHiO2g&t=1019s)]* Now let's get back into us being the representatives. You men, you've been in this truth, you've been in the communities; same thing with the women. The Bible makes reference to us being a light to our people that are still in darkness. That's what we are.
 
 Now when I say I'm talking to the men, this doesn't necessarily exclude the sisters, because where would the men be if they did not have the backing of the women? That's why I say your role is important. All these great warriors that we read about, where would they be if they did not have that woman at home to help him win the war, to provide the world not only for him but for you as well? Other nations understand this.
 
-**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[18:18](https://www.youtube.com/watch?v=VInxUsHiO2g&t=1098s)]*
+**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[18:32](https://www.youtube.com/watch?v=VInxUsHiO2g&t=1112s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -68,7 +68,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - Son of man, I have made thee a watchman unto the house of Israel: Son of man, I have made you a watchman, a responsible leader over the house of Israel. Keep that in mind; that's not a cheap title. The decision was made from birth to allow you to be conceived.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[19:27](https://www.youtube.com/watch?v=VInxUsHiO2g&t=1167s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[19:34](https://www.youtube.com/watch?v=VInxUsHiO2g&t=1174s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -104,7 +104,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - Then he openeth the ears of men, and sealeth their instruction: Meaning the adjustment bureau. The Most High gonna adjust you to be here, gonna adjust you in this walk. So now that we're here, other brothers are here, other sisters are here, now we're all in the trials to perfect us. Because when we came in, we came in with the garbage that we learned out there, the different turns that we went through; might have picked up some Islam here, might have picked up some Buddha there on the way, some Christianity. These things have to be burned off of us. So now that they're here, now comes the discipline to try them, to purify them, to make them that perfect ball of gold and that palace that the Bible speaks of. But that takes work, that takes discipline, and that's where some people cannot endure the discipline, and rather than say I can't endure it, let me throw a smoke bomb, deflection, and say it's them, it's not me.
 
 
-**[Psalms 149:4](/bible/psalms/149#v4)**  *[[33:54](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2034s)]*
+**[Psalms 149:4](/bible/psalms/149#v4)**  *[[34:24](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2064s)]*
 
 > <sup>[4](/bible/psalms/149#v4)</sup> For the Lord taketh pleasure in his people: he will beautify the meek with salvation.
 
@@ -115,7 +115,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - he will beautify the meek with salvation: God wants to beautify the obedient with rulership. That's the purpose of him creating you. How in the world am I going to walk around like I'm a deadhead with this kind of backing behind me? I got the greatest book on the planet talking about us, talking about the Lord wants to beautify us, the whole nation of Israel, with salvation. That just changes as a man thinketh; that changes how a woman thinketh.
 
 
-**[Matthew 5:13](/bible/matthew/5#v13)**  *[[36:02](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2162s)]*
+**[Matthew 5:13](/bible/matthew/5#v13)**  *[[36:22](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2182s)]*
 
 > <sup>[13](/bible/matthew/5#v13)</sup> Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men.
 
@@ -128,7 +128,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - Ye are the salt of the earth: You are the salt, you are the flavor, you are what makes the earth dance, let me say it that way.
 
 
-**[Proverbs 29:2](/bible/proverbs/29#v2)**  *[[39:43](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2383s)]*
+**[Proverbs 29:2](/bible/proverbs/29#v2)**  *[[40:17](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2417s)]*
 
 > <sup>[2](/bible/proverbs/29#v2)</sup> When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn.
 
@@ -139,7 +139,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - but when the wicked beareth rule, the people mourn: But when the wicked are ruling, the people mourn.
 
 
-**[Psalms 82:5](/bible/psalms/82#v5)**  *[[40:46](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2446s)]*
+**[Psalms 82:5](/bible/psalms/82#v5)**  *[[41:11](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2471s)]*
 
 > <sup>[5](/bible/psalms/82#v5)</sup> They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
 
@@ -152,9 +152,9 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - all the foundations of the earth are out of course: Because you're not ruling, the earth is out of course. So that's the importance of why God said, I want you in that body, because I need you, and I'm going to exercise my glory through you by putting this earth back into the proper subjection, and I'm going to use you to do it. So you're not just mere men, you're not just mere women. When the manifestation of the sons of God come to fruition, all that goes away. That's a result of the foundations of the earth being out of course, that's a result of the wicked being in power. The earth is an uproar against them.
 
 
-*[[43:35](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2615s)]* Now I'm going to segue for a second, just to make a point, and I'm coming back to it later on in the lesson. We are living in the greatest time right now on the planet earth. Wednesday we did the show on the Power Hour, and I was making a point that that particular show, this is my internalization so to speak, I said this particular program is a milestone in the furtherance of God's program to wake up the twelve tribes of Israel. And great things are going to come as a result of that.
+*[[44:01](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2641s)]* Now I'm going to segue for a second, just to make a point, and I'm coming back to it later on in the lesson. We are living in the greatest time right now on the planet earth. Wednesday we did the show on the Power Hour, and I was making a point that that particular show, this is my internalization so to speak, I said this particular program is a milestone in the furtherance of God's program to wake up the twelve tribes of Israel. And great things are going to come as a result of that.
 
-**[Psalms 82:5-6](/bible/psalms/82#v5)**  *[[44:19](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2659s)]*
+**[Psalms 82:5-6](/bible/psalms/82#v5)**  *[[45:16](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2716s)]*
 
 > <sup>[5](/bible/psalms/82#v5)</sup> They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
 
@@ -171,7 +171,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - and all of you are children of the most High: You are the powers of God. He didn't say everybody was the powers of God; he said you were, because I put the earth under your subjection, and because you did not want to do what I needed you to do, therefore the earth went to hell, and the earth was crying because you haven't stood up yet.
 
 
-**[Matthew 5:13](/bible/matthew/5#v13)**  *[[46:59](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2819s)]*
+**[Matthew 5:13](/bible/matthew/5#v13)**  *[[47:57](https://www.youtube.com/watch?v=VInxUsHiO2g&t=2877s)]*
 
 > <sup>[13](/bible/matthew/5#v13)</sup> Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men.
 
@@ -190,7 +190,7 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - but to be cast out, and to be trodden under foot of men: And that's what's happening with the earth now. People just walking on it, abusing it, destroying the resources, destroying the earth, the water, the animals. Everything is jacked up because the wrong people are ruling it, and the earth is mad as hell. That's how important you are.
 
 
-**[Romans 8:19](/bible/romans/8#v19)**  *[[52:08](https://www.youtube.com/watch?v=VInxUsHiO2g&t=3128s)]*
+**[Romans 8:19](/bible/romans/8#v19)**  *[[53:20](https://www.youtube.com/watch?v=VInxUsHiO2g&t=3200s)]*
 
 > <sup>[19](/bible/romans/8#v19)</sup> For the earnest expectation of the creature waiteth for the manifestation of the sons of God.
 
@@ -201,13 +201,13 @@ Now when I say I'm talking to the men, this doesn't necessarily exclude the sist
 - waiteth for the manifestation of the sons of God: So the earth is saying, we need you, and it's earnestly waiting for us to get our ish together. So whenever we make an excuse: like Christ said, you cannot be my disciple if you don't get rid of all the impediments that keeping you from being that disciplined man and disciplined woman. I have no use for you, and I'm gonna kill you; that's what the Lord is saying, because I didn't bring you here for that. But if you don't want to walk in my way, then I have no use for you.
 
 
-*[[55:30](https://www.youtube.com/watch?v=VInxUsHiO2g&t=3330s)]* **Be practical** — We have reality in front of us; I just gave you some with the condition of the earth. What do you think it's going to take to fix that? First thing it's going to take is looking the reality in the eye. What do you see when you go in your communities? Dope, prostitution, abuse, child abuse, husbands not dealing right with the wives and the children. What would be the crystal clear perfect way, or a more perfect way, of showing them the right way? By your example. And that comes with trials and discipline and being tried by God's laws. We must be practical, but being practical involves looking into the reality and then applying solutions that impact change within that same reality.
+*[[56:30](https://www.youtube.com/watch?v=VInxUsHiO2g&t=3390s)]* **Be practical** — We have reality in front of us; I just gave you some with the condition of the earth. What do you think it's going to take to fix that? First thing it's going to take is looking the reality in the eye. What do you see when you go in your communities? Dope, prostitution, abuse, child abuse, husbands not dealing right with the wives and the children. What would be the crystal clear perfect way, or a more perfect way, of showing them the right way? By your example. And that comes with trials and discipline and being tried by God's laws. We must be practical, but being practical involves looking into the reality and then applying solutions that impact change within that same reality.
 
 Sisters, we must be practical. When I say practical: apply solutions to what you actually see, things that actually work. You're looking the problem in the eye and dealing with it, being that example to say, I used to be you, but I'm no longer that, and if I can do it, you can do it. Practical. That's the reason why the Lord brings us from all walks of life. Some come out of the jail, some come out of the Christian church, some come out of Islam, some come out of this dope dealing, some come out of the business world, the Fortune 500 companies. Bring them in, and let them with their background be an education to know how to deal with those who are still yet in those areas that need to come out and repent. That's practicality. These are the things that destroy the moral fiber of us. So change is needed, and people looking to you for change.
 
 *[[1:00:52](https://www.youtube.com/watch?v=VInxUsHiO2g&t=3652s)]* **The Power Hour** — Now I thought about this particular subject, in terms of applying solutions that impact change, based on the class of the Power Hour. I'm talking a lot about the Power Hour, and the reason why I'm doing that is because I'm pushing it, because it's a milestone to the next level. You have mountains of northern kingdom that need this. Didn't the earth said, we need you to get your stuff together? The Most High said 144,000; we got some work to do. So like I said, I thought about this particular class because of this doctor that came, he was a guest on the show a few weeks ago, Dr. Sanchez. He's the leader of the Brown Berets.
 
-**[Ezekiel 37:18](/bible/ezekiel/37#v18)**  *[[1:12:01](https://www.youtube.com/watch?v=VInxUsHiO2g&t=4321s)]*
+**[Ezekiel 37:18](/bible/ezekiel/37#v18)**  *[[1:13:22](https://www.youtube.com/watch?v=VInxUsHiO2g&t=4402s)]*
 
 > <sup>[18](/bible/ezekiel/37#v18)</sup> And when the children of thy people shall speak unto thee, saying, Wilt thou not shew us what thou meanest by these?
 
@@ -224,18 +224,18 @@ So think of some of the suicidal behavioral practices that we ourselves indulge 
 
 Yet the poverty rate of Hispanics and blacks: for blacks was eighteen point eight percent, for Hispanics fifteen point seven percent. What the hell is that about? That make no doggone sense. So what that's saying is that we're in poverty, but we're supporting the other nations to remain over us and rule over us, because the golden rule is right here: who owns the gold makes the rules, and we don't own the doggone thing, so we ain't making no rules in this captivity. So now you're beginning to see the reason for why that sperm met the egg and brought you. You got to fix this; we got to fix this.
 
-*[[1:23:54](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5034s)]* **The old school** — When we were talking about northern kingdom, and Bishop bringing it to you: let's get northern kingdom pumped up, give me the revolutionaries, bring that information out. That was not new with Bishop. Me and Bishop worked together on a lot of projects in the old school, and we used to operate what was known as the public access television shows back then. We were doing 27 public access shows a month on VHS tape. Can you imagine the work that's involved in that? Take almost seven to eight hours to edit a two-hour tape, and we did that 27 times within 30 days, every month, to put that information out there on these channels. And then I hear brothers: I can't drive to go so-and-so, I can't do this, it's too far. As to carry VCR equipment from my house through Harlem to the school, up the stairs, to set up stuff and edit these things, and it was my own personal equipment. That ain't committed butt.
+*[[1:23:49](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5029s)]* **The old school** — When we were talking about northern kingdom, and Bishop bringing it to you: let's get northern kingdom pumped up, give me the revolutionaries, bring that information out. That was not new with Bishop. Me and Bishop worked together on a lot of projects in the old school, and we used to operate what was known as the public access television shows back then. We were doing 27 public access shows a month on VHS tape. Can you imagine the work that's involved in that? Take almost seven to eight hours to edit a two-hour tape, and we did that 27 times within 30 days, every month, to put that information out there on these channels. And then I hear brothers: I can't drive to go so-and-so, I can't do this, it's too far. As to carry VCR equipment from my house through Harlem to the school, up the stairs, to set up stuff and edit these things, and it was my own personal equipment. That ain't committed butt.
 
-**[Sirach 31:19](/bible/sirach/31#v19)**  *[[1:31:19](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5479s)]*
+**[Sirach 31:19](/bible/sirach/31#v19)**  *[[1:31:35](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5495s)]*
 
 > <sup>[19](/bible/sirach/31#v19)</sup> A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.
 
 - A very little is sufficient for a man well nurtured: God said this. A very little is sufficient. God knows the body. Some of us can't even fast one day. We doing monthly fast; we do it because we want to increase the blessings for our congregation, for our people. We want the Lord to hear us. But some of us don't even have the discipline to do that.
 
 
-*[[1:36:38](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5798s)]* So why do we do this? We talked about the consumerism to fill that void; same thing with overeating. We're not hungry. I'm hungry. When did you eat? Three hours ago. Did you eat hamburger, fries, and such and such, lamb steak? I'm hungry. I'm bored, I'm hungry; I feel depressed, I'm hungry, and you eat. These are problems. It's not because we're hungry; we're overeating to compensate for something else. Why? Because we don't know our value. Same thing with the consumerism: we're trying to replace the emptiness with spending and spending and spending, when we really don't know ourselves.
+*[[1:36:50](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5810s)]* So why do we do this? We talked about the consumerism to fill that void; same thing with overeating. We're not hungry. I'm hungry. When did you eat? Three hours ago. Did you eat hamburger, fries, and such and such, lamb steak? I'm hungry. I'm bored, I'm hungry; I feel depressed, I'm hungry, and you eat. These are problems. It's not because we're hungry; we're overeating to compensate for something else. Why? Because we don't know our value. Same thing with the consumerism: we're trying to replace the emptiness with spending and spending and spending, when we really don't know ourselves.
 
-**[Sirach 31:19-20](/bible/sirach/31#v19)**  *[[1:38:00](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5880s)]*
+**[Sirach 31:19-20](/bible/sirach/31#v19)**  *[[1:38:06](https://www.youtube.com/watch?v=VInxUsHiO2g&t=5886s)]*
 
 > <sup>[19](/bible/sirach/31#v19)</sup> A very little is sufficient for a man well nurtured, and he fetcheth not his wind short upon his bed.
 
@@ -248,11 +248,11 @@ Yet the poverty rate of Hispanics and blacks: for blacks was eighteen point eigh
 - Sound sleep cometh of moderate eating: Because when you overeat and try to sleep, you got bad dreams, can't get up, cramps. Good sleep comes to who? Comes with moderate eating. Even the devil tells you don't eat so late; your last meal should be X amount of hours before you go to bed. You see a little Edomite woman jogging and running; they're practicing this. They eat little. The hell with them; this is our Bible.
 
 
-*[[1:40:48](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6048s)]* **The negative repercussions** — Drug use, that's obvious. Illegal drugs: what are the negative repercussions of that? Immediately is jail, prison. When the men goes to prison, think of the ramifications that come from that. First of all, why is there even a market for the drugs? Who's buying it? The brothers and sisters with the empty mind, with an empty soul, with no purpose. They need a different kind of dope, if you will: they need to see you, to come off of that. Some of us was on it; you got off of it because you was able to fill that void with righteousness, when you filled it with purpose. Because if we don't do that, the void not only grows from person to person, it grows as a community, and it exacerbates itself. Because why? Because now the man that was supposed to be a provider and a protector is in jail, making the state money, in slavery, literally by the 13th Amendment. By law he's a slave, property of the state. So when we indulge in these negative things, they have compounding issues, compounding problems.
+*[[1:41:14](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6074s)]* **The negative repercussions** — Drug use, that's obvious. Illegal drugs: what are the negative repercussions of that? Immediately is jail, prison. When the men goes to prison, think of the ramifications that come from that. First of all, why is there even a market for the drugs? Who's buying it? The brothers and sisters with the empty mind, with an empty soul, with no purpose. They need a different kind of dope, if you will: they need to see you, to come off of that. Some of us was on it; you got off of it because you was able to fill that void with righteousness, when you filled it with purpose. Because if we don't do that, the void not only grows from person to person, it grows as a community, and it exacerbates itself. Because why? Because now the man that was supposed to be a provider and a protector is in jail, making the state money, in slavery, literally by the 13th Amendment. By law he's a slave, property of the state. So when we indulge in these negative things, they have compounding issues, compounding problems.
 
 Sexual promiscuity: what is the negative repercussions of that? Man sleeping from woman to woman to woman, he becomes desensitized. The minute one gets pregnant, you're on your own, to hell with you. Who's the baby daddy, all that kind of business coming up. Now her mind is all twisted: this just laid down with me. He got children out there he'll know nothing about. God didn't build us for that kind of thing, man. And the more we walk away from God's instructions, the more destructive we become. You cannot live a life of all of these evils and be unaffected by it. These are problems that compound; this is what we have to remedy. These are practices that we indulge in to fill an empty space in our spirit, because we have not zeroed in on our true purpose, our reason why God made us, or made the decision to place us inside our mother's womb rather than somebody else. And once we do, our process of fixing our problems begin to change.
 
-*[[1:46:10](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6370s)]* Once you understand that you have a purpose... You can't even do anything without purpose or vision. Brother asked me yesterday what was my two favorite scriptures: the man thinketh, it was one; the other one is, where there was no vision the people perish. If you don't have any vision, you have no direction, you're just spinning your wheels. Your life is futile; that's suicidal, that's just another word for suicidal. There's a lot of suicidal people out there. That's where we come in at. Got a big job. Practical. That's what's really going on. Y'all being built up for that.
+*[[1:46:07](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6367s)]* Once you understand that you have a purpose... You can't even do anything without purpose or vision. Brother asked me yesterday what was my two favorite scriptures: the man thinketh, it was one; the other one is, where there was no vision the people perish. If you don't have any vision, you have no direction, you're just spinning your wheels. Your life is futile; that's suicidal, that's just another word for suicidal. There's a lot of suicidal people out there. That's where we come in at. Got a big job. Practical. That's what's really going on. Y'all being built up for that.
 
 *[[1:48:09](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6489s)]* We must really examine our own selves in God's vineyard; that's what I wanted to really get to talk about.
 
@@ -263,7 +263,7 @@ Sexual promiscuity: what is the negative repercussions of that? Man sleeping fro
 - breathed into his nostrils the breath of life; and man became a living soul: Adam being made in Genesis 2 and 7, paralleled in Ezekiel 37: and the breath came into them, and they lived. The breath that came in them is the commandments of God that showed our brothers and our sisters that they do have purpose, and your purpose is to be the lights on this planet. So when they stood up, they begin to exude that light, they begin to illuminate, where the people ask you the reason of your hope, like the scriptures say.
 
 
-**[1 Peter 3:15](/bible/1-peter/3#v15)**  *[[1:49:09](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6549s)]*
+**[1 Peter 3:15](/bible/1-peter/3#v15)**  *[[1:50:05](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6605s)]*
 
 > <sup>[15](/bible/1-peter/3#v15)</sup> But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:
 
@@ -278,7 +278,7 @@ Sexual promiscuity: what is the negative repercussions of that? Man sleeping fro
 - with meekness and fear: With meekness and fear because you being truthful with him. You understand that you're dealing with God's vineyard when you're talking to him or her, because somebody had seriousness when they dealt with you. Somebody had to come to me and show me the hope that I was looking for, so I gotta give it with the same sincerity, seriousness, meekness, all that, when it comes to dealing with my brothers.
 
 
-**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[1:53:19](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6799s)]*
+**[2 Corinthians 10:3-5](/bible/2-corinthians/10#v3)**  *[[1:54:22](https://www.youtube.com/watch?v=VInxUsHiO2g&t=6862s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -303,11 +303,11 @@ Sexual promiscuity: what is the negative repercussions of that? Man sleeping fro
 
 *[[1:57:54](https://www.youtube.com/watch?v=VInxUsHiO2g&t=7074s)]* **In The News: The drill instructor in the video: "Several of you like to look around because you have the discipline of a goose egg."** — He said some of you like to look around and look into sin, look into distraction, look into temptations. This is to build you from being tempted so easily, and it's done on a physical level so that that physical understanding can transcend into spiritual understanding. Why they got to do these military maneuvers, that ain't the Bible? You stupid as hell; it is. That's why I'm leaving: that's deflection.
 
-*[[2:01:38](https://www.youtube.com/watch?v=VInxUsHiO2g&t=7298s)]* It was important to get that word out there. And then when we off the battlefield, in our own lives, we still have to carry that discipline. That's what our brothers and sisters need to see. So as you come from your various cities and states and provinces where you come from, have this in your mind.
+*[[2:02:26](https://www.youtube.com/watch?v=VInxUsHiO2g&t=7346s)]* It was important to get that word out there. And then when we off the battlefield, in our own lives, we still have to carry that discipline. That's what our brothers and sisters need to see. So as you come from your various cities and states and provinces where you come from, have this in your mind.
 
 ## In Closing
 
-*[[2:03:25](https://www.youtube.com/watch?v=VInxUsHiO2g&t=7405s)]* What I'm going to say is that we cannot allow ourselves to be deceived. The entire creation is earnestly waiting for the sons of God to till the earth in righteousness. The earth need to be tilled by us in righteousness, and the earth is waiting for that. So don't falter, brothers and sisters. This is not an accident that you here; you didn't just pop up. Your being on this earth is a direct decision from God, period. Let's make use of it.
+*[[2:04:27](https://www.youtube.com/watch?v=VInxUsHiO2g&t=7467s)]* What I'm going to say is that we cannot allow ourselves to be deceived. The entire creation is earnestly waiting for the sons of God to till the earth in righteousness. The earth need to be tilled by us in righteousness, and the earth is waiting for that. So don't falter, brothers and sisters. This is not an accident that you here; you didn't just pop up. Your being on this earth is a direct decision from God, period. Let's make use of it.
 
 ---
 

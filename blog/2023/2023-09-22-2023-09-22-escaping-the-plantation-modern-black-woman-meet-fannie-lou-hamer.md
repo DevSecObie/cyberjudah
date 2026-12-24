@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "women"]
 
 *[[0:05](https://www.youtube.com/watch?v=4nZTbI949ok&t=5s)]* **In The News: Fannie Lou Hamer in 1968: Mississippi is America's problem; 40 to 50 churches bombed and burned; the flag is drenched with our blood; give the young people a chance to be respected as men** — There are two types of Christians: the white Christian with a hood who bombed the churches, and your people praying to a white Jesus while they bust you on the head. Our sisters knew who the enemy was back then, not through feminism.
 
-**[Revelation 17:6](/bible/revelation/17#v6)**  *[[4:31](https://www.youtube.com/watch?v=4nZTbI949ok&t=271s)]*
+**[Revelation 17:6](/bible/revelation/17#v6)**  *[[4:50](https://www.youtube.com/watch?v=4nZTbI949ok&t=290s)]*
 
 > <sup>[6](/bible/revelation/17#v6)</sup> And I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: and when I saw her, I wondered with great admiration.
 
@@ -37,14 +37,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "women"]
     Gather my saints together unto me; those that have made a covenant with me by sacrifice.
 
 
-**[Psalms 50:5](/bible/psalms/50#v5)**  *[[5:22](https://www.youtube.com/watch?v=4nZTbI949ok&t=322s)]*
+**[Psalms 50:5](/bible/psalms/50#v5)**  *[[5:24](https://www.youtube.com/watch?v=4nZTbI949ok&t=324s)]*
 
 > <sup>[5](/bible/psalms/50#v5)</sup> Gather my saints together unto me; those that have made a covenant with me by sacrifice.
 
 - To make it plain and simple for a Christian: the saints are those that made a covenant with God by sacrifice. Only the Israelites made a covenant with God by sacrifice. The blood of the saints is the blood of the Israelites.
 
 
-*[[6:59](https://www.youtube.com/watch?v=4nZTbI949ok&t=419s)]* **In The News: The Fannie Lou Hamer Park in Ruleville, Mississippi, run down, and a brother who came from the East Coast to see it** — The white man gives us a museum, a statue or a holiday. Fannie Lou Hamer fought for black people to vote, went toe to toe with the white man, was beaten, and was sterilized without her knowledge. She didn't know the scriptures but put her life on the line, and they don't even teach about her. She wore her natural hair.
+*[[7:17](https://www.youtube.com/watch?v=4nZTbI949ok&t=437s)]* **In The News: The Fannie Lou Hamer Park in Ruleville, Mississippi, run down, and a brother who came from the East Coast to see it** — The white man gives us a museum, a statue or a holiday. Fannie Lou Hamer fought for black people to vote, went toe to toe with the white man, was beaten, and was sterilized without her knowledge. She didn't know the scriptures but put her life on the line, and they don't even teach about her. She wore her natural hair.
 
 *[[9:43](https://www.youtube.com/watch?v=4nZTbI949ok&t=583s)]* **In The News: News: the death of Rasheem Carter of Fayette, Mississippi, called a modern-day lynching; his remains were found a month after he went missing, and the Department of Justice is looking into it** — Nothing has changed since the 60s. We still go to the white man to right our wrongs, in a court system built on the bones and blood of the Native American Indians, who are our people. Our justice comes from heaven.
 
@@ -63,21 +63,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "women"]
     My confusion is continually before me, and the shame of my face hath covered me,
 
 
-**[Psalms 44:22](/bible/psalms/44#v22)**  *[[15:07](https://www.youtube.com/watch?v=4nZTbI949ok&t=907s)]*
+**[Psalms 44:22](/bible/psalms/44#v22)**  *[[16:14](https://www.youtube.com/watch?v=4nZTbI949ok&t=974s)]*
 
 > <sup>[22](/bible/psalms/44#v22)</sup> Yea, for thy sake are we killed all the day long; we are counted as sheep for the slaughter.
 
 - That's what we rise up for: every time a brother or sister gets shot down unjustly, whether by white folk or by their own people. We went to the old block in Chicago, to St. Louis, to Kansas City, even when it was black on black. We're killed all the day long because we're God's chosen people and the nations hate us; they kill us with no remorse.
 
 
-**[Isaiah 5:8](/bible/isaiah/5#v8)**  *[[17:06](https://www.youtube.com/watch?v=4nZTbI949ok&t=1026s)]*
+**[Isaiah 5:8](/bible/isaiah/5#v8)**  *[[17:39](https://www.youtube.com/watch?v=4nZTbI949ok&t=1059s)]*
 
 > <sup>[8](/bible/isaiah/5#v8)</sup> Woe unto them that join house to house, that lay field to field, till there be no place, that they may be placed alone in the midst of the earth!
 
 - We are indeed in living hell. Woe to them that join house to house: the projects, set up for us. At the old block in Chicago you have roughly 2,000 people registered on the lease in about 694 units, packed on top of each other, and that breeds contempt and brother killing brother. Ten blocks away they live in houses worth half a million or 700 thousand dollars. An Edomite did an experiment with lab rats in close proximity: the longer they were together the more violent they became, and the male rats started to sleep with each other. They test on animals and then test it on us.
 
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[19:31](https://www.youtube.com/watch?v=4nZTbI949ok&t=1171s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[20:04](https://www.youtube.com/watch?v=4nZTbI949ok&t=1204s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 

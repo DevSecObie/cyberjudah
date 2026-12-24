@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 
 ## Introduction
 
-*[[0:00](https://www.youtube.com/watch?v=91vsDDofzHE&t=0s)]* So the next sister, what was I saying, it's about divorce. Sisters unskilled. Some sisters are unskilled, and I'm not talking about housewives. Some sisters are housewives, and that's a good thing, but I'm talking about sisters who are looking for new d and they want to leave their husband. Okay, just one thing you got to think about: if you're going to leave your husband, does he pay all the bills? Once you leave him, are you able to take care of yourself?
+*[[0:29](https://www.youtube.com/watch?v=91vsDDofzHE&t=29s)]* So the next sister, what was I saying, it's about divorce. Sisters unskilled. Some sisters are unskilled, and I'm not talking about housewives. Some sisters are housewives, and that's a good thing, but I'm talking about sisters who are looking for new d and they want to leave their husband. Okay, just one thing you got to think about: if you're going to leave your husband, does he pay all the bills? Once you leave him, are you able to take care of yourself?
 
 ## Scriptures Opened
 
-*[[0:53](https://www.youtube.com/watch?v=91vsDDofzHE&t=53s)]* Well, one sister was so desperate to get new rod she left her husband and moved back in with her dad. Dad says, okay, you can come back in, but please get a job and contribute. Two months go by, four months go by, six months go by, a year goes by. Daddy says, when you was at home, did you work? When you was married? She said, I did Uber and I worked at McDonald's. Well, why don't you do it again? She says, oh, I can't, it's just so many things happening.
+*[[1:05](https://www.youtube.com/watch?v=91vsDDofzHE&t=65s)]* Well, one sister was so desperate to get new rod she left her husband and moved back in with her dad. Dad says, okay, you can come back in, but please get a job and contribute. Two months go by, four months go by, six months go by, a year goes by. Daddy says, when you was at home, did you work? When you was married? She said, I did Uber and I worked at McDonald's. Well, why don't you do it again? She says, oh, I can't, it's just so many things happening.
 
-**[Proverbs 26:13](/bible/proverbs/26#v13)**  *[[1:42](https://www.youtube.com/watch?v=91vsDDofzHE&t=102s)]*
+**[Proverbs 26:13](/bible/proverbs/26#v13)**  *[[1:52](https://www.youtube.com/watch?v=91vsDDofzHE&t=112s)]*
 
 > <sup>[13](/bible/proverbs/26#v13)</sup> The slothful man saith, There is a lion in the way; a lion is in the streets.
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 - a lion is in the streets: These are things bums say. They make crazy excuses of why. And women have fallen into the category of being bums. Why? Because back in the day women didn't really have to work the way that men worked, and the feminist movement came in, and sisters jumped on the white woman's bandwagon and wanted to be equal with men in terms of the workforce. Okay, so now you have to go out and work. Now you don't like it.
 
 
-*[[2:34](https://www.youtube.com/watch?v=91vsDDofzHE&t=154s)]* So now daddy puts the sister out, says, you got to get out my house. I love you, daughter, but you are a ball and chain. Got rid of your mama, now you come doing the same damn thing. Get a job. So he puts her out, and she made a phone call and said, can you put me up in a sister's house? Once again. Can you contribute to the sisters where she lives? Well, not for the first six months. Hell no. There's a shelter over there. You can live in your car if you want, but no, you sisters are not gonna abuse another sis. I don't really hear that too much from brothers, maybe one or two, but there has been at least ten cases from this side of the room with women taking advantage of other sisters, taking advantage of the deacon. Sister, you are a bum.
+*[[2:43](https://www.youtube.com/watch?v=91vsDDofzHE&t=163s)]* So now daddy puts the sister out, says, you got to get out my house. I love you, daughter, but you are a ball and chain. Got rid of your mama, now you come doing the same damn thing. Get a job. So he puts her out, and she made a phone call and said, can you put me up in a sister's house? Once again. Can you contribute to the sisters where she lives? Well, not for the first six months. Hell no. There's a shelter over there. You can live in your car if you want, but no, you sisters are not gonna abuse another sis. I don't really hear that too much from brothers, maybe one or two, but there has been at least ten cases from this side of the room with women taking advantage of other sisters, taking advantage of the deacon. Sister, you are a bum.
 
-**[Sirach 40:28-30](/bible/sirach/40#v28)**  *[[3:25](https://www.youtube.com/watch?v=91vsDDofzHE&t=205s)]*
+**[Sirach 40:28-30](/bible/sirach/40#v28)**  *[[4:09](https://www.youtube.com/watch?v=91vsDDofzHE&t=249s)]*
 
 > <sup>[28](/bible/sirach/40#v28)</sup> My son, lead not a beggar’s life; for better it is to die than to beg.
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 - but in his belly there shall burn a fire: Right. You should be ashamed. You should greatly be ashamed.
 
 
-**[Sirach 18:33](/bible/sirach/18#v33)**  *[[5:53](https://www.youtube.com/watch?v=91vsDDofzHE&t=353s)]*
+**[Sirach 18:33](/bible/sirach/18#v33)**  *[[6:21](https://www.youtube.com/watch?v=91vsDDofzHE&t=381s)]*
 
 > <sup>[33](/bible/sirach/18#v33)</sup> Be not made a beggar by banqueting upon borrowing, when thou hast nothing in thy purse: for thou shalt lie in wait for thine own life, and be talked on.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 - Be not made a beggar by banqueting upon borrowing: I'd gladly remember that Wimpy thing. I'd gladly pay you Tuesday for a hamburger today. You know you can't pay it back. You want to use the word borrow, but you broke. That's that person that you make sure you do separate checks with them, because they'll say, oh, we're all going to pay the check together, and now order the most food and not put a dime in.
 
 
-**[Sirach 11:29](/bible/sirach/11#v29)**  *[[9:59](https://www.youtube.com/watch?v=91vsDDofzHE&t=599s)]*
+**[Sirach 11:29](/bible/sirach/11#v29)**  *[[10:34](https://www.youtube.com/watch?v=91vsDDofzHE&t=634s)]*
 
 > <sup>[29](/bible/sirach/11#v29)</sup> Bring not every man into thine house: for the deceitful man hath many trains.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 
 *[[11:09](https://www.youtube.com/watch?v=91vsDDofzHE&t=669s)]* **In The News: A TV judge, to a woman who moved a man into her home after 30 days: "You don't know nothing, but you brought him into your house."** — This goes with the scripture. Listen good, sisters. She moves a man in her home after 30 days and she has a daughter. That's some of y'all in here.
 
-*[[12:50](https://www.youtube.com/watch?v=91vsDDofzHE&t=770s)]* So that's some of y'all sitting here, some of y'all online. You meet a dude, after 30 days you move him into your apartment. That's what you do. Then you find out he ain't no damn good. He's touching your daughter, he's taking all your money, eating all your food. He got a second woman on the side, third one too. He ain't right. You should have found all that out before you move them in. Shame on you.
+*[[12:36](https://www.youtube.com/watch?v=91vsDDofzHE&t=756s)]* So that's some of y'all sitting here, some of y'all online. You meet a dude, after 30 days you move him into your apartment. That's what you do. Then you find out he ain't no damn good. He's touching your daughter, he's taking all your money, eating all your food. He got a second woman on the side, third one too. He ain't right. You should have found all that out before you move them in. Shame on you.
 
 **[Sirach 11:29-34](/bible/sirach/11#v29)**  *[[14:25](https://www.youtube.com/watch?v=91vsDDofzHE&t=865s)]*
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 - Receive a stranger into thine house, and he will disturb thee: After 30 days. There you go. Talk about that's his or that's hers, and they got receipts that they've been there for years. You better listen to what the word of God is saying.
 
 
-**[Sirach 36:26](/bible/sirach/36#v26)**  *[[19:39](https://www.youtube.com/watch?v=91vsDDofzHE&t=1179s)]*
+**[Sirach 36:26](/bible/sirach/36#v26)**  *[[19:55](https://www.youtube.com/watch?v=91vsDDofzHE&t=1195s)]*
 
 > <sup>[26](/bible/sirach/36#v26)</sup> Who will trust a thief well appointed, that skippeth from city to city? so who will believe a man that hath no house, and lodgeth wheresoever the night taketh him?
 
@@ -109,9 +109,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 - so who will believe a man that hath no house: The black woman will. She'll believe a man ain't got no place to live. She lay down with him, spread eagle. The hell is this? The Bible asks a question: who will believe a man that has no house? He has no place to live, buddy, but you believe this dude 'cause he's good looking and got big feet.
 
 
-*[[21:56](https://www.youtube.com/watch?v=91vsDDofzHE&t=1316s)]* Some of y'all right now thinking, I know, Christ didn't have no house. Oh yes he did. This is for you Christians and you bums that say Christ didn't have a place to live.
+*[[21:54](https://www.youtube.com/watch?v=91vsDDofzHE&t=1314s)]* Some of y'all right now thinking, I know, Christ didn't have no house. Oh yes he did. This is for you Christians and you bums that say Christ didn't have a place to live.
 
-**[John 1:37-39](/bible/john/1#v37)**  *[[21:56](https://www.youtube.com/watch?v=91vsDDofzHE&t=1316s)]*
+**[John 1:37-39](/bible/john/1#v37)**  *[[22:25](https://www.youtube.com/watch?v=91vsDDofzHE&t=1345s)]*
 
 > <sup>[37](/bible/john/1#v37)</sup> And the two disciples heard him speak, and they followed Jesus.
 >
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "sexual-purity", "
 - They came and saw where he dwelt, and abode with him that day: They stayed with him that day. Stop saying Christ didn't have a house. You got Israelite camps that justify their bumdum saying Christ didn't have a house. The Bible says he had a place to live. You know, it's when he traveled, that's when he said foxes have holes, birds have nests. Why? Because he was traveling and teaching, spreading the good news. Everybody understand that?
 
 
-*[[22:46](https://www.youtube.com/watch?v=91vsDDofzHE&t=1366s)]* All right, so what have we learned so far? What we've learned so far is that women can be bums too. And again, I'm not referring to a housewife. I'm not referring to anybody with medical or mental issues, or, I know some people go through tragic events, like there's a fire, they lose everything. I'm not talking about anyone like that.
+*[[23:18](https://www.youtube.com/watch?v=91vsDDofzHE&t=1398s)]* All right, so what have we learned so far? What we've learned so far is that women can be bums too. And again, I'm not referring to a housewife. I'm not referring to anybody with medical or mental issues, or, I know some people go through tragic events, like there's a fire, they lose everything. I'm not talking about anyone like that.
 
 *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&t=1409s)]* Go back to the article real quick. Now the sister that wrote this, it was very humorous, talking about men, but we can now look at it and understand it. This also applies today for women. We just want the topics.
 
@@ -169,24 +169,24 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 </div>
 
 
-*[[25:11](https://www.youtube.com/watch?v=91vsDDofzHE&t=1511s)]* So you might say, no, no, that's talking about a criminal record. But I got a story for you right now. You know, this one brother in here, he might be here right now as a matter of fact. As soon as I saw her, I said, bruh, she don't believe this truth. Bishop, yes she do, she believes. She believing she's good looking. I said, all right, she's good looking, but she don't believe. I wouldn't marry her. I said, do this, try me out. Tell a sister that you love the way she looks in a pair of jeans. Tell her that it's the sexiest thing you ever seen. So he tells her that. So the next Sabbath he comes in, I said, so what happened? He says, I came in, she had bought a whole ton of pants and she was wearing spandex outside. I said, I told you. She'd been with us for a while, she don't believe this Bible. She wants you, that's it. So then time goes by. What does he do? He gets with her, they have a child. I said, okay, you simple as hell, bro. So then things got rocky roady, real bad. He says to me, Bishop, I need you to do me a favor. Can you look up her history for me? I said, look up her history? There's something wrong now? What happened to the good times? So I look it up. Bing. She's been arrested three times. Death threats. She threatened to cut the girl. I said, I told you that sister was crazy. I told you she wasn't right. But now you stuck. You stuck with her. Some of y'all know what I'm talking about. Some of you in that situation right now.
+*[[25:08](https://www.youtube.com/watch?v=91vsDDofzHE&t=1508s)]* So you might say, no, no, that's talking about a criminal record. But I got a story for you right now. You know, this one brother in here, he might be here right now as a matter of fact. As soon as I saw her, I said, bruh, she don't believe this truth. Bishop, yes she do, she believes. She believing she's good looking. I said, all right, she's good looking, but she don't believe. I wouldn't marry her. I said, do this, try me out. Tell a sister that you love the way she looks in a pair of jeans. Tell her that it's the sexiest thing you ever seen. So he tells her that. So the next Sabbath he comes in, I said, so what happened? He says, I came in, she had bought a whole ton of pants and she was wearing spandex outside. I said, I told you. She'd been with us for a while, she don't believe this Bible. She wants you, that's it. So then time goes by. What does he do? He gets with her, they have a child. I said, okay, you simple as hell, bro. So then things got rocky roady, real bad. He says to me, Bishop, I need you to do me a favor. Can you look up her history for me? I said, look up her history? There's something wrong now? What happened to the good times? So I look it up. Bing. She's been arrested three times. Death threats. She threatened to cut the girl. I said, I told you that sister was crazy. I told you she wasn't right. But now you stuck. You stuck with her. Some of y'all know what I'm talking about. Some of you in that situation right now.
 
-*[[27:29](https://www.youtube.com/watch?v=91vsDDofzHE&t=1649s)]* **In The News: How to Be a Bum: "So man, that's the move, man. Just go over there, kill it one time and post up."** — Put up my favorite video, How to Be a Bum. Some brothers have studied this. It's like The Art of War by Sun Tzu. Damn. How to be a bum. Bumology 101. You can't make this stuff up.
+*[[27:42](https://www.youtube.com/watch?v=91vsDDofzHE&t=1662s)]* **In The News: How to Be a Bum: "So man, that's the move, man. Just go over there, kill it one time and post up."** — Put up my favorite video, How to Be a Bum. Some brothers have studied this. It's like The Art of War by Sun Tzu. Damn. How to be a bum. Bumology 101. You can't make this stuff up.
 
 *[[32:43](https://www.youtube.com/watch?v=91vsDDofzHE&t=1963s)]* One thing about sisters: women are under the delusion they can always get a man. Well, let me explain that. Let me go a little detail with that. To find a man that's going to provide, protect and marry you is another story. You might even get a temporary husband, but that ain't gonna last more than a year. Okay. But kindness, write this down, kindness, integrity and good character will keep you married. Operative word is keep. Keep you married.
 
-*[[34:29](https://www.youtube.com/watch?v=91vsDDofzHE&t=2069s)]* A lot of sisters in here in IUIC, that's not all you need for marriage material. You need that kindness, that integrity, that good character to keep you married. Why get married for just a year? That's not good. Brothers, beware that some sisters will marry you for a year, and they ain't gonna marry the bum brother. She's a little smarter. She'll look to see what you got. Oh, he got his own house, he got a car, he got two cars. You better check her background. Now she'll marry you, then after a year, I want a divorce, and I'm taking half of all you got.
+*[[34:33](https://www.youtube.com/watch?v=91vsDDofzHE&t=2073s)]* A lot of sisters in here in IUIC, that's not all you need for marriage material. You need that kindness, that integrity, that good character to keep you married. Why get married for just a year? That's not good. Brothers, beware that some sisters will marry you for a year, and they ain't gonna marry the bum brother. She's a little smarter. She'll look to see what you got. Oh, he got his own house, he got a car, he got two cars. You better check her background. Now she'll marry you, then after a year, I want a divorce, and I'm taking half of all you got.
 
 *[[35:19](https://www.youtube.com/watch?v=91vsDDofzHE&t=2119s)]* Oh, you don't believe me? Let me tell you a story. Sister comes in, in the truth, nice sister. I watched them scripture-quoting sisters. When scripture sisters know scriptures real well, it could be a plus or it could be a detriment. Why is she studying? Is she starting to build her character to help a man, or is she starting to battle you? Every two scriptures you got, she got six to go at you, and she don't listen. So back to the story. Sister comes in, nice sister, big butt and a smile, like I said. Nice brother, handsome brother, he's retired, got his own house, got his car, two cars as a matter of fact. She wins him over. I said, bro, I know she's a nice sister, but you don't want to wait on this one? Nah, she good. Okay. So they get married. When they get married, she got three adult kids, three adult daughters. She moved all three adult daughters into the house. One of them got two kids. Nobody work. He got to pay for everything. She moved a whole platoon into this brother's house. You can't make this stuff up. The brother was losing his mind. Not only that, you know, I always tell you, man, beware of pillow talk. She convinced him to put her name on the deed of the house. She waited a year and a half and said, I'm leaving you, I'm not happy, and I'm taking half of all you got. Be careful, brothers. Some of these women ain't loyal.
 
-**[Sirach 23:17](/bible/sirach/23#v17)**  *[[37:04](https://www.youtube.com/watch?v=91vsDDofzHE&t=2224s)]*
+**[Sirach 23:17](/bible/sirach/23#v17)**  *[[37:40](https://www.youtube.com/watch?v=91vsDDofzHE&t=2260s)]*
 
 > <sup>[17](/bible/sirach/23#v17)</sup> All bread is sweet to a whoremonger, he will not leave off till he die.
 
 - All bread is sweet to a whoremonger: He don't care what you look like. And that's what a lot of you get. You get a whoremonger brother, like the sister that moved the brother in for 30 days and he was a nutcase. He's a whoremonger brother. He don't care what you look like. You could be 600 pounds, he in there. You got a place, you got a car, you cook food. You see sisters on Facebook showing their plates of food. Yeah, you gonna get a man. He gonna be out and about.
 
 
-**[Sirach 25:2](/bible/sirach/25#v2)**  *[[38:01](https://www.youtube.com/watch?v=91vsDDofzHE&t=2281s)]*
+**[Sirach 25:2](/bible/sirach/25#v2)**  *[[38:28](https://www.youtube.com/watch?v=91vsDDofzHE&t=2308s)]*
 
 > <sup>[2](/bible/sirach/25#v2)</sup> Three sorts of men my soul hateth, and I am greatly offended at their life: a poor man that is proud, a rich man that is a liar, and an old adulterer that doateth.
 
@@ -199,7 +199,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - and an old adulterer that doateth: Meaning he can't stop. He's fond of doing that. You can't hold him down.
 
 
-**[Sirach 26:9](/bible/sirach/26#v9)**  *[[39:36](https://www.youtube.com/watch?v=91vsDDofzHE&t=2376s)]*
+**[Sirach 26:9](/bible/sirach/26#v9)**  *[[39:34](https://www.youtube.com/watch?v=91vsDDofzHE&t=2374s)]*
 
 > <sup>[9](/bible/sirach/26#v9)</sup> The whoredom of a woman may be known in her haughty looks and eyelids.
 
@@ -208,9 +208,9 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - and eyelids: That's what we're talking about right there. See, the word of God covers everything.
 
 
-*[[41:52](https://www.youtube.com/watch?v=91vsDDofzHE&t=2512s)]* Because some of you might be saying, brother, well, she too old, ain't nobody going to get her. She old. Oh yes, old people get some too. Bible talk about that.
+*[[42:33](https://www.youtube.com/watch?v=91vsDDofzHE&t=2553s)]* Because some of you might be saying, brother, well, she too old, ain't nobody going to get her. She old. Oh yes, old people get some too. Bible talk about that.
 
-**[Ezekiel 23:43-49](/bible/ezekiel/23#v43)**  *[[42:48](https://www.youtube.com/watch?v=91vsDDofzHE&t=2568s)]*
+**[Ezekiel 23:43-49](/bible/ezekiel/23#v43)**  *[[43:14](https://www.youtube.com/watch?v=91vsDDofzHE&t=2594s)]*
 
 > <sup>[43](/bible/ezekiel/23#v43)</sup> Then said I unto her that was old in adulteries, Will they now commit whoredoms with her, and she with them?
 
@@ -249,14 +249,14 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - ye shall bear the sins of your idols: The dildos and idol, by the way.
 
 
-**[Exodus 20:14](/bible/exodus/20#v14)**  *[[45:40](https://www.youtube.com/watch?v=91vsDDofzHE&t=2740s)]*
+**[Exodus 20:14](/bible/exodus/20#v14)**  *[[45:58](https://www.youtube.com/watch?v=91vsDDofzHE&t=2758s)]*
 
 > <sup>[14](/bible/exodus/20#v14)</sup> Thou shalt not commit adultery.
 
 - Thou shalt not commit adultery: Now we're going to get to the root of the matter. Do you hear the law? The Bible says thou shalt not commit adultery. That is the seventh commandment. That commandment deals with all the sexual sins under that. Deals with all the laws of fornication in Leviticus 18. Understand that.
 
 
-**[Deuteronomy 22:22](/bible/deuteronomy/22#v22)**  *[[45:40](https://www.youtube.com/watch?v=91vsDDofzHE&t=2740s)]*
+**[Deuteronomy 22:22](/bible/deuteronomy/22#v22)**  *[[46:25](https://www.youtube.com/watch?v=91vsDDofzHE&t=2785s)]*
 
 > <sup>[22](/bible/deuteronomy/22#v22)</sup> If a man be found lying with a woman married to an husband, then they shall both of them die, both the man that lay with the woman, and the woman: so shalt thou put away evil from Israel.
 
@@ -267,9 +267,9 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - so shalt thou put away evil from Israel: So that's God's judgment.
 
 
-*[[46:36](https://www.youtube.com/watch?v=91vsDDofzHE&t=2796s)]* But I know what you're thinking. I know the Christian in you: well, Christ gave the woman mercy. The woman that was caught in the very act. Women quick to run to this one, but you always forget the one key thing that Christ said.
+*[[46:49](https://www.youtube.com/watch?v=91vsDDofzHE&t=2809s)]* But I know what you're thinking. I know the Christian in you: well, Christ gave the woman mercy. The woman that was caught in the very act. Women quick to run to this one, but you always forget the one key thing that Christ said.
 
-**[John 8:4-11](/bible/john/8#v4)**  *[[46:36](https://www.youtube.com/watch?v=91vsDDofzHE&t=2796s)]*
+**[John 8:4-11](/bible/john/8#v4)**  *[[47:27](https://www.youtube.com/watch?v=91vsDDofzHE&t=2847s)]*
 
 > <sup>[4](/bible/john/8#v4)</sup> They say unto him, Master, this woman was taken in adultery, in the very act.
 
@@ -296,7 +296,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - go, and sin no more: That's the part churches always leave out. Go and sin no more. Sisters always forget that part right there. Sin no more, meaning stop breaking the commandments. The seventh commandment is what? Thou shalt not commit adultery. Stop it. Just stop it. That's what he's saying.
 
 
-**[Job 31:1](/bible/job/31#v1)**  *[[51:32](https://www.youtube.com/watch?v=91vsDDofzHE&t=3092s)]*
+**[Job 31:1](/bible/job/31#v1)**  *[[52:24](https://www.youtube.com/watch?v=91vsDDofzHE&t=3144s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 
@@ -305,7 +305,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - why then should I think upon a maid: Why should I think upon another woman? That's what he's talking about.
 
 
-**[Job 31:9-10](/bible/job/31#v9)**  *[[52:29](https://www.youtube.com/watch?v=91vsDDofzHE&t=3149s)]*
+**[Job 31:9-10](/bible/job/31#v9)**  *[[52:39](https://www.youtube.com/watch?v=91vsDDofzHE&t=3159s)]*
 
 > <sup>[9](/bible/job/31#v9)</sup> If mine heart have been deceived by a woman, or if I have laid wait at my neighbour’s door;
 
@@ -318,7 +318,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - and let others bow down upon her: That's what it means to let my wife grind unto another and let others bow down upon her. I want to explain that, but y'all gonna say I'm nasty, so I'm gonna leave it.
 
 
-**[Matthew 5:27-28](/bible/matthew/5#v27)**  *[[53:12](https://www.youtube.com/watch?v=91vsDDofzHE&t=3192s)]*
+**[Matthew 5:27-28](/bible/matthew/5#v27)**  *[[53:38](https://www.youtube.com/watch?v=91vsDDofzHE&t=3218s)]*
 
 > <sup>[27](/bible/matthew/5#v27)</sup> Ye have heard that it was said by them of old time, Thou shalt not commit adultery:
 
@@ -329,7 +329,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - whosoever looketh on a woman to lust after her: That includes porn, brothers. That includes porn.
 
 
-**[2 Peter 2:13-14](/bible/2-peter/2#v13)**  *[[53:58](https://www.youtube.com/watch?v=91vsDDofzHE&t=3238s)]*
+**[2 Peter 2:13-14](/bible/2-peter/2#v13)**  *[[54:37](https://www.youtube.com/watch?v=91vsDDofzHE&t=3277s)]*
 
 > <sup>[13](/bible/2-peter/2#v13)</sup> And shall receive the reward of unrighteousness, as they that count it pleasure to riot in the day time. Spots they are and blemishes, sporting themselves with their own deceivings while they feast with you;
 
@@ -346,7 +346,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - cursed children: These are cursed children.
 
 
-**[Sirach 18:30](/bible/sirach/18#v30)**  *[[1:11:26](https://www.youtube.com/watch?v=91vsDDofzHE&t=4286s)]*
+**[Sirach 18:30](/bible/sirach/18#v30)**  *[[1:12:12](https://www.youtube.com/watch?v=91vsDDofzHE&t=4332s)]*
 
 > <sup>[30](/bible/sirach/18#v30)</sup> Go not after thy lusts, but refrain thyself from thine appetites.
 
@@ -355,7 +355,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - but refrain thyself from thine appetites: That's what God's commandments are all about. You may have an appetite to commit adultery, refrain yourself from that. You may have an appetite to smoke weed, refrain yourself from that. You may have an appetite for a same-sex relation, refrain yourself from that. You may have an appetite to steal, refrain yourself from that. That's what God's laws do. Refrain yourself.
 
 
-**[Sirach 25:13-16](/bible/sirach/25#v13)**  *[[1:12:29](https://www.youtube.com/watch?v=91vsDDofzHE&t=4349s)]*
+**[Sirach 25:13-16](/bible/sirach/25#v13)**  *[[1:13:13](https://www.youtube.com/watch?v=91vsDDofzHE&t=4393s)]*
 
 > <sup>[13](/bible/sirach/25#v13)</sup> Give me any plague, but the plague of the heart: and any wickedness, but the wickedness of a woman:
 >
@@ -368,7 +368,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - I had rather dwell with a lion and a dragon, than to keep house with a wicked woman: See that.
 
 
-**[Proverbs 31:11-12](/bible/proverbs/31#v11)**  *[[1:13:26](https://www.youtube.com/watch?v=91vsDDofzHE&t=4406s)]*
+**[Proverbs 31:11-12](/bible/proverbs/31#v11)**  *[[1:14:21](https://www.youtube.com/watch?v=91vsDDofzHE&t=4461s)]*
 
 > <sup>[11](/bible/proverbs/31#v11)</sup> The heart of her husband doth safely trust in her, so that he shall have no need of spoil.
 
@@ -381,7 +381,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - She will do him good and not evil all the days of her life: So that's what you got to look for. That's what you got to pray for.
 
 
-**[Sirach 26:1-4](/bible/sirach/26#v1)**  *[[1:14:17](https://www.youtube.com/watch?v=91vsDDofzHE&t=4457s)]*
+**[Sirach 26:1-4](/bible/sirach/26#v1)**  *[[1:15:28](https://www.youtube.com/watch?v=91vsDDofzHE&t=4528s)]*
 
 > <sup>[1](/bible/sirach/26#v1)</sup> Blessed is the man that hath a virtuous wife, for the number of his days shall be double.
 
@@ -408,7 +408,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 - Them that sin rebuke before all: Why you do it public like that? This is what the Bible does say. It's one thing you commit adultery in the world, but you come in Israel, you sitting next to your brother and you secretly banging his wife. That's some evil stuff right there.
 
 
-**[Proverbs 6:32-35](/bible/proverbs/6#v32)**  *[[1:21:55](https://www.youtube.com/watch?v=91vsDDofzHE&t=4915s)]*
+**[Proverbs 6:32-35](/bible/proverbs/6#v32)**  *[[1:22:16](https://www.youtube.com/watch?v=91vsDDofzHE&t=4936s)]*
 
 > <sup>[32](/bible/proverbs/6#v32)</sup> But whoso committeth adultery with a woman lacketh understanding: he that doeth it destroyeth his own soul.
 
@@ -431,7 +431,7 @@ Reading from The article  *[[23:29](https://www.youtube.com/watch?v=91vsDDofzHE&
 
 ## In Closing
 
-*[[1:22:45](https://www.youtube.com/watch?v=91vsDDofzHE&t=4965s)]* So all we can do is pray for the brother. May the Lord be merciful. When you put yourself in his seat, how would you brothers feel? Angry. Okay. Lord have mercy. So brothers, never give up.
+*[[1:23:08](https://www.youtube.com/watch?v=91vsDDofzHE&t=4988s)]* So all we can do is pray for the brother. May the Lord be merciful. When you put yourself in his seat, how would you brothers feel? Angry. Okay. Lord have mercy. So brothers, never give up.
 
 ---
 

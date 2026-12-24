@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "media", "mental-health", "wa
 
 ## Introduction
 
-*[[4:24](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=264s)]* Shalom, shalom, shalom, shalom, brothers. Happy Sabbath to you all. I'm glad to be back in Atlanta. Today we're going to talk about psychological warfare.
+*[[5:15](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=315s)]* Shalom, shalom, shalom, shalom, brothers. Happy Sabbath to you all. I'm glad to be back in Atlanta. Today we're going to talk about psychological warfare.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from The words on the screen  *[[5:46](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=346s)]*
+Reading from The words on the screen  *[[6:08](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=368s)]*
 
 > I am always worthy of greatness, for greatness is within me. Greatness belonged to me.
 
@@ -32,7 +32,7 @@ Reading from The words on the screen  *[[5:46](https://www.youtube.com/watch?v=K
 </div>
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[7:01](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=421s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[7:42](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=462s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -43,7 +43,7 @@ Reading from The words on the screen  *[[5:46](https://www.youtube.com/watch?v=K
 
 <div class="reading">
 
-Reading from Definition of psychological warfare  *[[8:45](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=525s)]*
+Reading from Definition of psychological warfare  *[[8:47](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=527s)]*
 
 > Psychological warfare: the use of propaganda, threats, and other psychological techniques to mislead, intimidate, demoralize, or otherwise influence the thinking or behavior of an opponent.
 
@@ -52,21 +52,21 @@ Reading from Definition of psychological warfare  *[[8:45](https://www.youtube.c
 </div>
 
 
-*[[9:46](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=586s)]* **In The News: The video "The Power of Propaganda and Psychological Warfare": "In a situation like this, words are weapons."** — Now remember what he said: words are weapon. Propaganda, America been doing the same thing. They use the same thing on us they've been using for over 400 years. It's the same thing today. Today is worse because of social media.
+*[[9:38](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=578s)]* **In The News: The video "The Power of Propaganda and Psychological Warfare": "In a situation like this, words are weapons."** — Now remember what he said: words are weapon. Propaganda, America been doing the same thing. They use the same thing on us they've been using for over 400 years. It's the same thing today. Today is worse because of social media.
 
 *[[11:45](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=705s)]* **In The News: The same video, on disinformation: "It's basically an information deliberately misleading."** — What they're doing is they're putting information out there about us to mislead the people, because word is power, information is power. Now think about it: 90 percent of what we read, what we listen to, what we see, those are propaganda. So what they're doing is they're building a case against us to popular opinion. These guys, they're dangerous, they're this, they're that. That's why they put us number four in the list. They put the KKK number 20. Now think about it: the Ku Klux Klan, they do murder. We never kill nobody. All we're doing is we're fighting for the soul of our people. We use the Bible to wake up our people. So what they're doing is they're putting false information, because they know word is power.
 
 *[[14:31](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=871s)]* **In The News: The same video, on psychological operations in war** — They try to distract the opponent, the enemy. They try to put the enemy mind somewhere else. That's why they put the information out, they put false information, so the enemy, they can distract them. Is there something they're doing today? No different. That's what I'm showing you. This is psychological warfare. It's the same thing they're doing to us today.
 
-*[[15:26](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=926s)]* **In The News: The same video: "Warfare has changed dramatically in the years after 9/11. The development of the internet and social media has enabled the use of psyops and disinformation on a mass scale."** — This just happened last year. I want you to listen to what they did. That's why Donald Trump call it fake news.
+*[[15:48](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=948s)]* **In The News: The same video: "Warfare has changed dramatically in the years after 9/11. The development of the internet and social media has enabled the use of psyops and disinformation on a mass scale."** — This just happened last year. I want you to listen to what they did. That's why Donald Trump call it fake news.
 
-*[[16:50](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1010s)]* **In The News: The same video: "Memes can be used to target specific groups in order to build and solidify tribal bonds, and have been found to be very effective in doing so."** — Don't let the word go over your head. Memes can be used to target specific groups. Why they're using that? Because in the past it's been very effective. Again, if you don't break, don't try to fix it. It's been very effective, so guess what, they've been using the same tactic for the past 400 years against our people. It's the same thing you see today they're doing in Haiti, they're doing in Venezuela, they're doing in Cuba, they're doing in Mexico, they're doing in Africa. Is the same tactic. It never stopped, it never change. Today the most powerful weapon is the internet, social media. Why? They control 90 percent. Movies is white people. You might say to yourself, oh wow, that's because they're the majority. No, they're not. They're not the majority; we are the majority. That's because they control everything. They're thinking for you.
+*[[17:02](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1022s)]* **In The News: The same video: "Memes can be used to target specific groups in order to build and solidify tribal bonds, and have been found to be very effective in doing so."** — Don't let the word go over your head. Memes can be used to target specific groups. Why they're using that? Because in the past it's been very effective. Again, if you don't break, don't try to fix it. It's been very effective, so guess what, they've been using the same tactic for the past 400 years against our people. It's the same thing you see today they're doing in Haiti, they're doing in Venezuela, they're doing in Cuba, they're doing in Mexico, they're doing in Africa. Is the same tactic. It never stopped, it never change. Today the most powerful weapon is the internet, social media. Why? They control 90 percent. Movies is white people. You might say to yourself, oh wow, that's because they're the majority. No, they're not. They're not the majority; we are the majority. That's because they control everything. They're thinking for you.
 
 *[[19:32](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1172s)]* **In The News: The same video, to its end** — What I'm showing you, brothers: the same thing they was doing World War One, World War II, the same thing they use back in the 1400s, is the same thing today. Nothing changed.
 
 <div class="reading">
 
-Reading from "These six corporations control 90 percent of media outlets in America: the illusion of choice and objectivity" (an article on screen)  *[[20:27](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1227s)]*
+Reading from "These six corporations control 90 percent of media outlets in America: the illusion of choice and objectivity" (an article on screen)  *[[20:55](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1255s)]*
 
 > These six corporations control ninety percent of media outlets in America: the illusion of choice and objectivity.
 
@@ -75,11 +75,11 @@ Reading from "These six corporations control 90 percent of media outlets in Amer
 </div>
 
 
-*[[22:12](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1332s)]* But you know what I find so amazing about that? Remember when the so-called Black Lives Matter first rise up, remember what we was doing? We want them to remove those statues. Do you guys remember what we said? That's the most stupid thing to do. What you guys understand is the white man's not stupid. You notice when those statues was coming down, not a lot of politicians were speaking against that. You didn't know why? Because they know if we take these statues down, we can wash history. We can say it never happened. That's what I'm telling you. I'm sorry, I know some of you might get offended, but some black people stupid as hell. Some of the statues was white man was in the KKK, some of them with the Confederate flags. You say you taking them down: what you think you're doing? You're saying it never happened. That's what you're saying. So now when they pass laws, you got mad. Why you got mad? You remove the statues, idiot. If you notice, even black people is now saying we never went to slave, they cannot find these slave ships. Where do you think that come from? The dumb take that from social media. You think he research that? Because they control 90 of your thinking. That's what they control.
+*[[22:30](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1350s)]* But you know what I find so amazing about that? Remember when the so-called Black Lives Matter first rise up, remember what we was doing? We want them to remove those statues. Do you guys remember what we said? That's the most stupid thing to do. What you guys understand is the white man's not stupid. You notice when those statues was coming down, not a lot of politicians were speaking against that. You didn't know why? Because they know if we take these statues down, we can wash history. We can say it never happened. That's what I'm telling you. I'm sorry, I know some of you might get offended, but some black people stupid as hell. Some of the statues was white man was in the KKK, some of them with the Confederate flags. You say you taking them down: what you think you're doing? You're saying it never happened. That's what you're saying. So now when they pass laws, you got mad. Why you got mad? You remove the statues, idiot. If you notice, even black people is now saying we never went to slave, they cannot find these slave ships. Where do you think that come from? The dumb take that from social media. You think he research that? Because they control 90 of your thinking. That's what they control.
 
 <div class="reading">
 
-Reading from Definition of elite  *[[24:01](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1441s)]*
+Reading from Definition of elite  *[[24:46](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1486s)]*
 
 > Elite is a word we use in our daily conversations, but few people probably know the origin and the history of the word. Elites (French élite, from Latin eligere, to select or to sort out) are a small group of powerful people who hold a disproportionate amount of wealth, privilege, political power, or skill in society.
 
@@ -90,7 +90,7 @@ Reading from Definition of elite  *[[24:01](https://www.youtube.com/watch?v=Kx_a
 
 <div class="reading">
 
-Reading from "These six corporations control 90 percent of media outlets in America" (the article, read on)  *[[25:03](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1503s)]*
+Reading from "These six corporations control 90 percent of media outlets in America" (the article, read on)  *[[25:31](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1531s)]*
 
 > Today Americans think they have an unlimited variety of entertainment and media options right at their fingertips, but it is all a lie. This illusion of choice was fabricated by the media elites in the early 90s, before the mainstream adoption of the internet. The media landscape used to be simple and straightforward. Today six media giants control a whopping 90 percent of what we read, watch or listen to.
 
@@ -109,7 +109,7 @@ Reading from "These six corporations control 90 percent of media outlets in Amer
 </div>
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[32:34](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=1954s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[33:31](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2011s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -130,7 +130,7 @@ Reading from "These six corporations control 90 percent of media outlets in Amer
 - and make not haste in time of trouble: Make not haste means when problem come, do not run. Because problem is going to come. Is that a matter of if? It's a matter of when. Problem is going to come. Satan is coming for you. Satan's coming for the sisters. Satan is coming for all of us. Because when he come, if your house don't be on that rock that's called Christ, you will fall. I'm telling you right now, you're going to fall, and you're gonna fall hard.
 
 
-**[Exodus 3:4-5](/bible/exodus/3#v4)**  *[[38:40](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2320s)]*
+**[Exodus 3:4-5](/bible/exodus/3#v4)**  *[[39:19](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2359s)]*
 
 > <sup>[4](/bible/exodus/3#v4)</sup> And when the Lord saw that he turned aside to see, God called unto him out of the midst of the bush, and said, Moses, Moses. And he said, Here am I.
 
@@ -145,7 +145,7 @@ Reading from "These six corporations control 90 percent of media outlets in Amer
 
 <div class="reading">
 
-Reading from Definition of social construct  *[[43:25](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2605s)]*
+Reading from Definition of social construct  *[[43:48](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2628s)]*
 
 > Social construct: an idea that has been created and accepted by the people in a society.
 
@@ -156,7 +156,7 @@ Reading from Definition of social construct  *[[43:25](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from "What is an example of a social construct?" (a Google search on screen)  *[[44:28](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2668s)]*
+Reading from "What is an example of a social construct?" (a Google search on screen)  *[[44:50](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=2690s)]*
 
 > Examples of social constructs include race, gender, nationality, childhood, madness, age, intelligence and beauty.
 
@@ -171,9 +171,9 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 </div>
 
 
-*[[50:51](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3051s)]* **The picture of the beast and the picture IUIC put up** — Social construct is basically saying this picture they created, they know it's not real, you make it real. Society make it real. That's what social construct did. They create something that's not real; because society believe in it, you make it real. Guess what, that's why in IUIC we come up with that picture, contrary to that beast. You know what we try to do with this? We try to replace that picture you got in your brain. Like Bishop Yawasap said, this is called a clear glass of water. A clear picture. Now you remove that picture, you replace it with this. We don't tell our people to bow down to this, but we know what picture you got in your brain. We replace it with this. That's all this is. Because over 400 years, more than 400 years, we have that other beast picture in our head. That social construct, we make it real, because they control 90 of our thought. If somebody create that garbage and society make it real, that's what social construct do. That's some heavy witchcraft. That's some heavy, heavy psychological witchcraft. That's some heavy stuff, and they don't do that overnight.
+*[[50:47](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3047s)]* **The picture of the beast and the picture IUIC put up** — Social construct is basically saying this picture they created, they know it's not real, you make it real. Society make it real. That's what social construct did. They create something that's not real; because society believe in it, you make it real. Guess what, that's why in IUIC we come up with that picture, contrary to that beast. You know what we try to do with this? We try to replace that picture you got in your brain. Like Bishop Yawasap said, this is called a clear glass of water. A clear picture. Now you remove that picture, you replace it with this. We don't tell our people to bow down to this, but we know what picture you got in your brain. We replace it with this. That's all this is. Because over 400 years, more than 400 years, we have that other beast picture in our head. That social construct, we make it real, because they control 90 of our thought. If somebody create that garbage and society make it real, that's what social construct do. That's some heavy witchcraft. That's some heavy, heavy psychological witchcraft. That's some heavy stuff, and they don't do that overnight.
 
-**[Psalms 19:7-8](/bible/psalms/19#v7)**  *[[52:48](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3168s)]*
+**[Psalms 19:7-8](/bible/psalms/19#v7)**  *[[53:35](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3215s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -186,7 +186,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 - enlightening the eyes: You hear that, daughters? The law is what open your eyes. The law is what open your eyes, because 90 of your thought is trash, is garbage. The only way to get rid of them is the law of God. That's what enlighten you; that's what open your eyes. Now you're in the light. The whole earth is full of darkness. The whole world is full of darkness. If you tell me 25 years ago America would have turned the way it is, I would have said no, that's not true. I would tell you that's impossible. And it's only going to get worse and worse and worse. I know some of you think it's going to come back to normal. It will never go back to normal. America is going to face the same destiny with Sodom and Gomorrah. When you look at what's going in society, this place have to go, period.
 
 
-**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[56:47](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3407s)]*
+**[Isaiah 29:16](/bible/isaiah/29#v16)**  *[[57:16](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3436s)]*
 
 > <sup>[16](/bible/isaiah/29#v16)</sup> Surely your turning of things upside down shall be esteemed as the potter’s clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?
 
@@ -195,7 +195,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 - Let me tell you something. In Haiti, I remember in Haiti, when I was growing up, if you as a young man have sex with somebody daughter, you don't marry her, you die. Plain and simple. I'm serious. You think you're just gonna take somebody's daughter, lay down with them and walk away? That's not happening. You either marry her or you're gonna die. You choose. That's how it was when I was growing up. Oh, not today. Not today. Being a single mother is the thing to do, easy thing to do. I never thought I would have see how crazy this society turned. But that's the type of society we live in. That's the type of warfare we live in.
 
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[1:00:06](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3606s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[1:00:31](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3631s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -206,7 +206,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 - Guess what, that's why they created the Christian church. The whole week you're sleeping with different guys. Sunday you get up, you take a shower, you go to church, the pastor tell you how good you look. The pastor tell you, don't worry about it. You sleep with 60 men, don't worry about it, you're gonna get the kingdom. All you have to say: Jesus, come into my heart.
 
 
-**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:02:53](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3773s)]*
+**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:04:09](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=3849s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -223,11 +223,11 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 
 *[[1:12:43](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4363s)]* **In The News: The same video: "Africa, the entire continent, is responsible for only 3.8 percent of global greenhouse gas emissions."** — The richest 10 percent. In other words, she's talking about the one percent. You guys heard about the one percent and the 99. Those are the same rich people who's pushing this climate change. America is not a freaking democracy country. But this is what they push outside of America. They're coming down hard on Africa, but she just tell you: 54 country and the continent, they only produce 3.9 percent. 10 percent produce 50. You see the hypocrisy? They're the most powerful. You cannot stop them.
 
-*[[1:17:56](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4676s)]* **In The News: The same video, on the population control movement** — By the way, when they speak about population control, they talk about us. I know what you're thinking: you're thinking they talk about themselves. No, no. The idea is to wipe out half of the country of Africa. But you know what they forgot? There is a God. There is a God.
+*[[1:17:58](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4678s)]* **In The News: The same video, on the population control movement** — By the way, when they speak about population control, they talk about us. I know what you're thinking: you're thinking they talk about themselves. No, no. The idea is to wipe out half of the country of Africa. But you know what they forgot? There is a God. There is a God.
 
-*[[1:18:59](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4739s)]* **In The News: A video, "What is social constructionism?": "Social constructs might be so ingrained that they feel natural, but they are not."** — You know what they say? Your reality is not true. It's so ingrained in our brain, that's what he's saying, it feel natural. She said social construct is so ingrained in your mind. This is why Esau is pushing this, and it's feel natural, it's feel normal.
+*[[1:19:00](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4740s)]* **In The News: A video, "What is social constructionism?": "Social constructs might be so ingrained that they feel natural, but they are not."** — You know what they say? Your reality is not true. It's so ingrained in our brain, that's what he's saying, it feel natural. She said social construct is so ingrained in your mind. This is why Esau is pushing this, and it's feel natural, it's feel normal.
 
-**[Romans 1:23-27](/bible/romans/1#v23)**  *[[1:20:13](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4813s)]*
+**[Romans 1:23-27](/bible/romans/1#v23)**  *[[1:21:09](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=4869s)]*
 
 > <sup>[23](/bible/romans/1#v23)</sup> And changed the glory of the uncorruptible God into an image made like to corruptible man, and to birds, and fourfooted beasts, and creeping things.
 
@@ -258,7 +258,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 - receiving in themselves that recompence of their error which was meet: You know what the recompense is? Death. That's what the recompense is.
 
 
-**[Romans 1:32](/bible/romans/1#v32)**  *[[1:26:04](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=5164s)]*
+**[Romans 1:32](/bible/romans/1#v32)**  *[[1:26:21](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=5181s)]*
 
 > <sup>[32](/bible/romans/1#v32)</sup> Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them.
 
@@ -269,7 +269,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 
 *[[1:28:01](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=5281s)]* **In The News: The social constructionism video, read on: "The knowledge created in a community has social, cultural and political consequences."** — That's what I said about how they control 90 of your knowledge, 90 of what you see, what you hear, the music you listen to, what you see on television, movies. There's a message on all of them. There's a spirit, especially on music. There's a spirit in music. You think is a coincidence young men is killing each other like that? There's a spirit in music. That's what I said earlier: there's more gods in this captivity than ever. That's because they control it. The only thing for you to do is to turn the radio off. Guess what happened? Your phone. Now you're on Instagram, you're on Telegram, you're on Facebook. What did you see? Same exact thing. No matter where you turn, they control you. That's what psychological warfare is.
 
-**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[1:32:04](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=5524s)]*
+**[Jeremiah 28:8-9](/bible/jeremiah/28#v8)**  *[[1:33:06](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=5586s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -292,7 +292,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 
 *[[1:39:26](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=5966s)]* **In The News: A man in another video: "Look at the risk reward of getting into a relationship with a woman, potentially for a family and kids."** — So what he's saying, he's saying man is more into marriage than woman. Society come to a point where the man is saying, what is the benefit of me getting married? Because I'm watching a video, the brother said, listen, I make my own money, I got my own house, I got my own cars, I got everything I needed. I can cook my food. I can do everything. Why should I marry you? You know what she said? She said, because I'm pretty. The brother said, you know there is like millions of pretty faces out there; why should I pick you? This is a mindset of our people. That's a crazy mindset. She said, I'm pretty. That's it.
 
-**[Ephesians 6:10-14](/bible/ephesians/6#v10)**  *[[1:43:52](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=6232s)]*
+**[Ephesians 6:10-14](/bible/ephesians/6#v10)**  *[[1:43:55](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=6235s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 
@@ -323,7 +323,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 - Don't come here later on, say, Deacon, what you think my trial is going to be? I don't know. How the hell do I know? I ain't God. You know what you're fighting with. You know what you're in the midst of right now as we speak. All of y'all know what you're doing. Your wife knows what you're doing, your husband know what you're doing. They stay quiet. When you judgment come, his judgment is coming too, because you want to stay quiet. All I can tell you is fast, pray and stay in the scriptures.
 
 
-**[2 Corinthians 10:3-7](/bible/2-corinthians/10#v3)**  *[[1:51:16](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=6676s)]*
+**[2 Corinthians 10:3-7](/bible/2-corinthians/10#v3)**  *[[1:51:36](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=6696s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -354,11 +354,11 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 - If any man trust to himself that he is Christ's: You say you're a follower of Christ, but you don't do nothing Christ do. You have to be that example. You want to be a leader, but you don't want to be an example? That makes no sense, because they go hand in hand. You have to be an example to that man, that woman that sit next to you. Don't be a dragon to them. Don't be mean to them. Be kind, be nice. If a sister ask you a question you don't know: sis, let me ask my husband, I get back to you. Don't be nasty. For some reason the woman always in competition with each other. That's not a good spirit to have, especially in this truth. That's a mean spirit.
 
 
-*[[2:06:08](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7568s)]* In other words, when you look at our history, who write our history? It's not us. So whoever have the power to rewrite our history, guess what, they're the dominant. If they control 90 percent of everything, you know what that mean? That means they control the narrative. Whatever they said about you, it must be true. Esau study us. Esau don't have to prove it; they just have to say it, and you believe it. That's what you call control the narrative. They call us the Black Hebrew Israelite. They said we did this, we did that. They put us number four as a threat. They put the KKK number 20. Guess what, some of our people believe that, and have no proof. But we can show you in history what the KKK done to our people. We never murder nobody. We never killed nobody. We never rape nobody. But we number four in the list. That's called control the narrative.
+*[[2:06:19](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7579s)]* In other words, when you look at our history, who write our history? It's not us. So whoever have the power to rewrite our history, guess what, they're the dominant. If they control 90 percent of everything, you know what that mean? That means they control the narrative. Whatever they said about you, it must be true. Esau study us. Esau don't have to prove it; they just have to say it, and you believe it. That's what you call control the narrative. They call us the Black Hebrew Israelite. They said we did this, we did that. They put us number four as a threat. They put the KKK number 20. Guess what, some of our people believe that, and have no proof. But we can show you in history what the KKK done to our people. We never murder nobody. We never killed nobody. We never rape nobody. But we number four in the list. That's called control the narrative.
 
-*[[2:09:30](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7770s)]* The ways to use our mind to destroy us. And not only do we destroy ourselves, but we destroy each other. When I look at you, I don't see you in the light of Christ. When you look at me, you don't see it. Now we turn against each other. That's some powerful witchcraft. There was a time, brothers, we love each other, we care about each other, we take care of each other, we look out for each other. I know some of you thinking we was always where we are today. No, we was not. There was a time we know who the enemy is, and we was fighting for the same cause. But what did they do? They turn us against each other. And the only thing that can turn us back to the way we was is the word of God. So that same psychology they use, guess what, God is going to turn it around on them.
+*[[2:09:28](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7768s)]* The ways to use our mind to destroy us. And not only do we destroy ourselves, but we destroy each other. When I look at you, I don't see you in the light of Christ. When you look at me, you don't see it. Now we turn against each other. That's some powerful witchcraft. There was a time, brothers, we love each other, we care about each other, we take care of each other, we look out for each other. I know some of you thinking we was always where we are today. No, we was not. There was a time we know who the enemy is, and we was fighting for the same cause. But what did they do? They turn us against each other. And the only thing that can turn us back to the way we was is the word of God. So that same psychology they use, guess what, God is going to turn it around on them.
 
-**[2 Esdras 7:57](/bible/2-esdras/7#v57)**  *[[2:10:21](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7821s)]*
+**[2 Esdras 7:57](/bible/2-esdras/7#v57)**  *[[2:12:04](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7924s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 
@@ -373,7 +373,7 @@ Reading from "What is an example of a social construct?" (a Google search on scr
 
 ## In Closing
 
-*[[2:12:25](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7945s)]* Now let me see if you believe this now, because at the beginning you didn't believe it. I am always worthy of greatness, for greatness is within me. Greatness belonged to me. Come on, brothers, stand up. I am always worthy of greatness, for greatness is within me. Greatness belonged to me. Amen. You finally believe that, brothers and sisters.
+*[[2:12:34](https://www.youtube.com/watch?v=Kx_akZvwAbU&t=7954s)]* Now let me see if you believe this now, because at the beginning you didn't believe it. I am always worthy of greatness, for greatness is within me. Greatness belonged to me. Come on, brothers, stand up. I am always worthy of greatness, for greatness is within me. Greatness belonged to me. Amen. You finally believe that, brothers and sisters.
 
 ---
 

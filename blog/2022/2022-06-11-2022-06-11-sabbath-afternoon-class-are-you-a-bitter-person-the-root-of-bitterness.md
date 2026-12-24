@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 
 ## Introduction
 
-*[[15:51](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=951s)]* All praise to the Most High. Happy Sabbath, Israel. So this is a topic I actually did a version of last year, never got aired or anything, but I wanted to expound upon it, take this opportunity, because I see this spirit moving in the body again, and it's a dangerous spirit to have, because we're talking about the root of bitterness. As is with most spirits, when you're in it, it's hard to see that you're guilty of that, that you have that spirit on you. But bitterness, as the Bible will teach us and explain to us, is that much more dangerous, because unless you have some early warning signs of it, you won't see it until it's already sprouted beyond the roots. And we'll do the comparison with like a weed, for example, later. There's so much more underneath by the time you see the little sprout of it manifest. So it's important that we understand how to identify it as best as possible, and what the Bible says on how we combat those things and how we should address it.
+*[[16:18](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=978s)]* All praise to the Most High. Happy Sabbath, Israel. So this is a topic I actually did a version of last year, never got aired or anything, but I wanted to expound upon it, take this opportunity, because I see this spirit moving in the body again, and it's a dangerous spirit to have, because we're talking about the root of bitterness. As is with most spirits, when you're in it, it's hard to see that you're guilty of that, that you have that spirit on you. But bitterness, as the Bible will teach us and explain to us, is that much more dangerous, because unless you have some early warning signs of it, you won't see it until it's already sprouted beyond the roots. And we'll do the comparison with like a weed, for example, later. There's so much more underneath by the time you see the little sprout of it manifest. So it's important that we understand how to identify it as best as possible, and what the Bible says on how we combat those things and how we should address it.
 
 ## Scriptures Opened
 
-**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[17:38](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1058s)]*
+**[1 Peter 4:12](/bible/1-peter/4#v12)**  *[[17:53](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1073s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 - What you say, the first step in solving a problem is realizing there is a problem, and that's so hard for us individually to be able to acknowledge those things. The way we move in this world, the way we've been raised and how we see things, it's always a lack of accountability, it's somebody else.
 
 
-**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[21:33](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1293s)]*
+**[Jeremiah 17:9-10](/bible/jeremiah/17#v9)**  *[[21:45](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1305s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
@@ -55,7 +55,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 - and according to the fruit of his doings: They tell you that's how the immune system works. You build up immunity to something, it realizes the antibodies you need for it. So it doesn't mean that you can't get infected again, but now your body doesn't have to go through this whole learning curve. And some people, they do not build up the proper immune response, so they reap what they sow.
 
 
-**[1 Samuel 16:7](/bible/1-samuel/16#v7)**  *[[28:34](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1714s)]*
+**[1 Samuel 16:7](/bible/1-samuel/16#v7)**  *[[28:35](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1715s)]*
 
 > <sup>[7](/bible/1-samuel/16#v7)</sup> But the Lord said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the Lord seeth not as man seeth; for man looketh on the outward appearance, but the Lord looketh on the heart.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 - but the Lord looketh on the heart: If the Bible says that we're gods, then we need to start moving like gods. And if God looks on the things of the heart and not the outward thing, then we need to be better at looking at the things of the heart as well and examine those things. That's god-like behavior. So you can deceive yourself with your own self-talk, but God is the one where that refuge is.
 
 
-**[1 Corinthians 3:11-14](/bible/1-corinthians/3#v11)**  *[[30:14](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1814s)]*
+**[1 Corinthians 3:11-14](/bible/1-corinthians/3#v11)**  *[[30:56](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=1856s)]*
 
 > <sup>[11](/bible/1-corinthians/3#v11)</sup> For other foundation can no man lay than that is laid, which is Jesus Christ.
 >
@@ -83,7 +83,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 - he shall receive a reward: Ultimately at that last day you'll receive that reward.
 
 
-**[Proverbs 3:4-8](/bible/proverbs/3#v4)**  *[[34:11](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=2051s)]*
+**[Proverbs 3:4-8](/bible/proverbs/3#v4)**  *[[35:06](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=2106s)]*
 
 > <sup>[4](/bible/proverbs/3#v4)</sup> So shalt thou find favour and good understanding in the sight of God and man.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 > <sup>[8](/bible/proverbs/3#v8)</sup> It shall be health to thy navel, and marrow to thy bones.
 
 
-**[Jeremiah 32:19](/bible/jeremiah/32#v19)**  *[[37:21](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=2241s)]*
+**[Jeremiah 32:19](/bible/jeremiah/32#v19)**  *[[37:49](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=2269s)]*
 
 > <sup>[19](/bible/jeremiah/32#v19)</sup> Great in counsel, and mighty in work: for thine eyes are open upon all the ways of the sons of men: to give every one according to his ways, and according to the fruit of his doings:
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 - for thine eyes are open upon all the ways of the sons of men: Because he's the one who encoded us. He's the one who created us.
 
 
-**[Sirach 2:1-6](/bible/sirach/2#v1)**  *[[41:19](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=2479s)]*
+**[Sirach 2:1-6](/bible/sirach/2#v1)**  *[[41:49](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=2509s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 - And bitterness is a little worse, because the spirit of bitterness will actually manipulate the conversation about who they're bitter with, to try to flip it and make it seem like you're the one that has an issue with them, like the object of their bitterness.
 
 
-**[Hebrews 12:14](/bible/hebrews/12#v14)**  *[[51:52](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3112s)]*
+**[Hebrews 12:14](/bible/hebrews/12#v14)**  *[[52:17](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3137s)]*
 
 > <sup>[14](/bible/hebrews/12#v14)</sup> Follow peace with all men, and holiness, without which no man shall see the Lord:
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "endurance", "mercy",
 
 <div class="reading">
 
-Reading from The definitions of "peace" and "mutual", read on screen  *[[54:17](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3257s)]*
+Reading from The definitions of "peace" and "mutual", read on screen  *[[54:44](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3284s)]*
 
 > Peace: a state of mutual harmony between people or groups, especially in personal relations.
 
@@ -172,7 +172,7 @@ Reading from The definitions of "peace" and "mutual", read on screen  *[[54:17](
 </div>
 
 
-**[Hebrews 12:14-15](/bible/hebrews/12#v14)**  *[[56:08](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3368s)]*
+**[Hebrews 12:14-15](/bible/hebrews/12#v14)**  *[[56:20](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3380s)]*
 
   Precepts:
   - **[Psalms 34:14](/bible/psalms/34#v14)**
@@ -191,7 +191,7 @@ Reading from The definitions of "peace" and "mutual", read on screen  *[[54:17](
 
 <div class="reading">
 
-Reading from The definitions of "diligently" and "bitterness", read on screen  *[[1:00:26](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3626s)]*
+Reading from The definitions of "diligently" and "bitterness", read on screen  *[[1:01:07](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3667s)]*
 
 > Diligently: with conscientious and persistent effort; continually.
 
@@ -208,7 +208,7 @@ Reading from The definitions of "diligently" and "bitterness", read on screen  *
 
 <div class="reading">
 
-Reading from *What causes the root of bitterness and how to get rid of it*, a Christian article read on screen  *[[1:03:13](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3793s)]*
+Reading from *What causes the root of bitterness and how to get rid of it*, a Christian article read on screen  *[[1:04:29](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=3869s)]*
 
 > Bitterness blows out the candle of joy and leaves the soul in darkness.
 
@@ -253,11 +253,11 @@ Reading from *What causes the root of bitterness and how to get rid of it*, a Ch
 </div>
 
 
-*[[1:16:19](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4579s)]* Meaning they spoke about it, they dealt with it, and five years later he's like, your apology wasn't sincere. Man, that's a bitter person.
+*[[1:16:59](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4619s)]* Meaning they spoke about it, they dealt with it, and five years later he's like, your apology wasn't sincere. Man, that's a bitter person.
 
 <div class="reading">
 
-Reading from The definition of "grudge", read on screen  *[[1:16:59](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4619s)]*
+Reading from The definition of "grudge", read on screen  *[[1:17:55](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4675s)]*
 
 
 
@@ -270,7 +270,7 @@ Reading from The definition of "grudge", read on screen  *[[1:16:59](https://www
 </div>
 
 
-**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[1:18:51](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4731s)]*
+**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[1:19:19](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4759s)]*
 
 > <sup>[18](/bible/leviticus/19#v18)</sup> Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the Lord.
 
@@ -279,7 +279,7 @@ Reading from The definition of "grudge", read on screen  *[[1:16:59](https://www
 - but thou shalt love thy neighbour as thyself: Because the opposite of having ill will or resentment is that sincere love of your neighbor. You got to let that go.
 
 
-**[James 5:8-9](/bible/james/5#v8)**  *[[1:20:36](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4836s)]*
+**[James 5:8-9](/bible/james/5#v8)**  *[[1:21:59](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=4919s)]*
 
 - You gotta acknowledge if you're a bitter person. There's no way you're ever gonna be able to overcome it and be at peace and think you're right with God if you have that in you.
 
@@ -294,7 +294,7 @@ Reading from The definition of "grudge", read on screen  *[[1:16:59](https://www
 
 <div class="reading">
 
-Reading from The definition of "patience", read on screen  *[[1:23:44](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5024s)]*
+Reading from The definition of "patience", read on screen  *[[1:24:27](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5067s)]*
 
 > Patience: the capacity to accept or tolerate delay, trouble, or suffering without getting angry or upset.
 
@@ -303,7 +303,7 @@ Reading from The definition of "patience", read on screen  *[[1:23:44](https://w
 </div>
 
 
-**[1 John 4:20-21](/bible/1-john/4#v20)**  *[[1:25:29](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5129s)]*
+**[1 John 4:20-21](/bible/1-john/4#v20)**  *[[1:26:00](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5160s)]*
 
 > <sup>[20](/bible/1-john/4#v20)</sup> If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?
 
@@ -314,14 +314,14 @@ Reading from The definition of "patience", read on screen  *[[1:23:44](https://w
 > <sup>[21](/bible/1-john/4#v21)</sup> And this commandment have we from him, That he who loveth God love his brother also.
 
 
-**[James 2:8](/bible/james/2#v8)**  *[[1:27:06](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5226s)]*
+**[James 2:8](/bible/james/2#v8)**  *[[1:27:24](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5244s)]*
 
 > <sup>[8](/bible/james/2#v8)</sup> If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well:
 
 - If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well: And why is it called royal? Are we supposed to be a nation of kings and priests? Doesn't Israel mean prince of God? One of the main things that makes you royal is loving your neighbor as yourself.
 
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[1:28:02](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5282s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[1:28:40](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5320s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -334,7 +334,7 @@ Reading from The definition of "patience", read on screen  *[[1:23:44](https://w
 - but thou shalt love thy neighbour as thyself: You should say, damn, thank you. Thank you, this is something that I couldn't see in myself. It's a spiritual gift to have. Self-examination means you're checking and you're trying these things so that you can see where you fall short.
 
 
-**[Luke 17:1-3](/bible/luke/17#v1)**  *[[1:31:12](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5472s)]*
+**[Luke 17:1-3](/bible/luke/17#v1)**  *[[1:32:03](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5523s)]*
 
 > <sup>[1](/bible/luke/17#v1)</sup> Then said he unto the disciples, It is impossible but that offences will come: but woe unto him, through whom they come!
 
@@ -351,7 +351,7 @@ Reading from The definition of "patience", read on screen  *[[1:23:44](https://w
 
 <div class="reading">
 
-Reading from The definition of "forgive", read on screen  *[[1:33:42](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5622s)]*
+Reading from The definition of "forgive", read on screen  *[[1:34:01](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5641s)]*
 
 > Forgive: stop feeling angry or resentful toward someone for an offense, flaw, or mistake.
 
@@ -364,7 +364,7 @@ Reading from The definition of "forgive", read on screen  *[[1:33:42](https://ww
 </div>
 
 
-**[Luke 17:3-4](/bible/luke/17#v3)**  *[[1:35:30](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5730s)]*
+**[Luke 17:3-4](/bible/luke/17#v3)**  *[[1:35:38](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5738s)]*
 
 > <sup>[3](/bible/luke/17#v3)</sup> Take heed to yourselves: If thy brother trespass against thee, rebuke him; and if he repent, forgive him.
 >
@@ -373,7 +373,7 @@ Reading from The definition of "forgive", read on screen  *[[1:33:42](https://ww
 - thou shalt forgive him: And that takes patience, because remember, patience is that you're not annoyed or angry by it. When that forgiveness comes, you gotta let it go.
 
 
-**[Sirach 10:25](/bible/sirach/10#v25)**  *[[1:36:15](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5775s)]*
+**[Sirach 10:25](/bible/sirach/10#v25)**  *[[1:36:44](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5804s)]*
 
 > <sup>[25](/bible/sirach/10#v25)</sup> Unto the servant that is wise shall they that are free do service: and he that hath knowledge will not grudge when he is reformed.
 
@@ -382,7 +382,7 @@ Reading from The definition of "forgive", read on screen  *[[1:33:42](https://ww
 
 <div class="reading">
 
-Reading from *What causes the root of bitterness and how to get rid of it*, a Christian article read on screen  *[[1:37:05](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5825s)]*
+Reading from *What causes the root of bitterness and how to get rid of it*, a Christian article read on screen  *[[1:37:35](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=5855s)]*
 
 > Bitterness will affect you physically, emotionally and spiritually, because the fruit of bitterness is an acid that destroys its container.
 
@@ -399,7 +399,7 @@ Reading from *What causes the root of bitterness and how to get rid of it*, a Ch
 </div>
 
 
-**[Hebrews 12:14-16](/bible/hebrews/12#v14)**  *[[1:41:29](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6089s)]*
+**[Hebrews 12:14-16](/bible/hebrews/12#v14)**  *[[1:41:55](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6115s)]*
 
 > <sup>[14](/bible/hebrews/12#v14)</sup> Follow peace with all men, and holiness, without which no man shall see the Lord:
 >
@@ -414,7 +414,7 @@ Reading from *What causes the root of bitterness and how to get rid of it*, a Ch
 
 <div class="reading">
 
-Reading from The definition of "profane", read on screen  *[[1:43:06](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6186s)]*
+Reading from The definition of "profane", read on screen  *[[1:43:33](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6213s)]*
 
 > Profane: one characterized by irreverence or contempt for God or sacred principles or things; irreligious.
 
@@ -423,14 +423,14 @@ Reading from The definition of "profane", read on screen  *[[1:43:06](https://ww
 </div>
 
 
-**[Sirach 40:5](/bible/sirach/40#v5)**  *[[1:45:22](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6322s)]*
+**[Sirach 40:5](/bible/sirach/40#v5)**  *[[1:46:30](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6390s)]*
 
 > <sup>[5](/bible/sirach/40#v5)</sup> Wrath, and envy, trouble, and unquietness, fear of death, and anger, and strife, and in the time of rest upon his bed his night sleep, do change his knowledge.
 
 - and in the time of rest upon his bed his night sleep, do change his knowledge: That grudge, if it turns into a root of bitterness, all these feelings start to come, and what will happen is it starts to change your knowledge. Because it'll change your understanding away from God. It's not a purposeful one. It hits you subtly.
 
 
-**[Sirach 6:2-3](/bible/sirach/6#v2)**  *[[1:46:59](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6419s)]*
+**[Sirach 6:2-3](/bible/sirach/6#v2)**  *[[1:47:38](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6458s)]*
 
 > <sup>[2](/bible/sirach/6#v2)</sup> Extol not thyself in the counsel of thine own heart; that thy soul be not torn in pieces as a bull straying alone.
 
@@ -441,7 +441,7 @@ Reading from The definition of "profane", read on screen  *[[1:43:06](https://ww
 - Thou shalt eat up thy leaves, and lose thy fruit, and leave thyself as a dry tree: Because you could cut off the top and the roots still there, which is that outward appearance of how you roll and move things, but deep down you got the roots. So here, when you're in your own spirit, you're not using God to resolve your issues, your emotional problems, your emotional distress. It says you eat up your own leaves, you lose your own fruit, and you become a dry tree.
 
 
-**[Ephesians 4:26-27](/bible/ephesians/4#v26)**  *[[1:49:56](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6596s)]*
+**[Ephesians 4:26-27](/bible/ephesians/4#v26)**  *[[1:50:56](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6656s)]*
 
 > <sup>[26](/bible/ephesians/4#v26)</sup> Be ye angry, and sin not: let not the sun go down upon your wrath:
 
@@ -452,7 +452,7 @@ Reading from The definition of "profane", read on screen  *[[1:43:06](https://ww
 - Neither give place to the devil: So what happens is you wind up giving place to the devil. And the thing is, it don't mean just read it. You got to let that thing seep into you. And every time those thoughts pop in your head, you remind yourself. You could say something simple like, oh yeah, that's this scripture. And what it does is it breaks that chain of you continuing on in that thought process.
 
 
-**[Ephesians 4:20-25](/bible/ephesians/4#v20)**  *[[1:52:55](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6775s)]*
+**[Ephesians 4:20-25](/bible/ephesians/4#v20)**  *[[1:53:16](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6796s)]*
 
 > <sup>[20](/bible/ephesians/4#v20)</sup> But ye have not so learned Christ;
 
@@ -473,9 +473,9 @@ Reading from The definition of "profane", read on screen  *[[1:43:06](https://ww
 - Wherefore putting away lying, speak every man truth with his neighbour: All those things go into that royal law.
 
 
-*[[1:54:59](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6899s)]* Before you hold a grudge, hold a conversation. What you are feeling may be a result of a misunderstanding or a miscommunication. So before you hold a grudge, hold a conversation. And guess what? That's Matthew 18.
+*[[1:55:45](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6945s)]* Before you hold a grudge, hold a conversation. What you are feeling may be a result of a misunderstanding or a miscommunication. So before you hold a grudge, hold a conversation. And guess what? That's Matthew 18.
 
-**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[1:55:43](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6943s)]*
+**[Matthew 18:15-17](/bible/matthew/18#v15)**  *[[1:56:25](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=6985s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -492,7 +492,7 @@ Reading from The definition of "profane", read on screen  *[[1:43:06](https://ww
 - but if he neglect to hear the church, let him be unto thee as an heathen man and a publican: So meaning somebody who's just not going to get over that and hold those grudges, you got to put them out. Because why? That's somebody that's been giving over to a reprobate mind. There's no gaining them, there's no winning them back again.
 
 
-**[Sirach 3:24-27](/bible/sirach/3#v24)**  *[[1:59:21](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7161s)]*
+**[Sirach 3:24-27](/bible/sirach/3#v24)**  *[[2:00:43](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7243s)]*
 
 > <sup>[24](/bible/sirach/3#v24)</sup> For many are deceived by their own vain opinion; and an evil suspicion hath overthrown their judgment.
 
@@ -509,7 +509,7 @@ Reading from The definition of "profane", read on screen  *[[1:43:06](https://ww
 
 <div class="reading">
 
-Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7335s)]*
+Reading from The definition of "obstinate", read on screen  *[[2:02:53](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7373s)]*
 
 > Obstinate: stubbornly refusing to change one's opinion or chosen course of action, despite attempts to persuade one to do so.
 
@@ -518,7 +518,7 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 </div>
 
 
-**[Sirach 3:28-29](/bible/sirach/3#v28)**  *[[2:03:45](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7425s)]*
+**[Sirach 3:28-29](/bible/sirach/3#v28)**  *[[2:03:53](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7433s)]*
 
 > <sup>[28](/bible/sirach/3#v28)</sup> In the punishment of the proud there is no remedy; for the plant of wickedness hath taken root in him.
 
@@ -533,7 +533,7 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - The heart of the prudent will understand a parable: Acting with or showing care and thought for the future, that's prudence. And whose future? Yours.
 
 
-**[Jude 1:17-20](/bible/jude/1#v17)**  *[[2:08:27](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7707s)]*
+**[Jude 1:17-20](/bible/jude/1#v17)**  *[[2:08:46](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7726s)]*
 
 > <sup>[17](/bible/jude/1#v17)</sup> But, beloved, remember ye the words which were spoken before of the apostles of our Lord Jesus Christ;
 >
@@ -550,7 +550,7 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - But ye, beloved, building up yourselves on your most holy faith: When you see those type of things even creeping up in you, it says that's the time for you to build up your most holy faith.
 
 
-**[2 Peter 2:17-19](/bible/2-peter/2#v17)**  *[[2:10:00](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7800s)]*
+**[2 Peter 2:17-19](/bible/2-peter/2#v17)**  *[[2:10:12](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7812s)]*
 
 > <sup>[17](/bible/2-peter/2#v17)</sup> These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.
 
@@ -563,14 +563,14 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - for of whom a man is overcome, of the same is he brought in bondage: So that becomes infectious. So you got one weed, it grows into a plant. That type of spirit is gonna jump on others. And a lot of the people that ran up out of here, that get all over the internet talking crap, that's exactly what they do. So you can infect others with your seeds of bitterness if you're a bitter person, and those type of people will fall prey.
 
 
-**[Proverbs 24:10](/bible/proverbs/24#v10)**  *[[2:12:14](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7934s)]*
+**[Proverbs 24:10](/bible/proverbs/24#v10)**  *[[2:12:32](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=7952s)]*
 
 > <sup>[10](/bible/proverbs/24#v10)</sup> If thou faint in the day of adversity, thy strength is small.
 
 - If thou faint in the day of adversity, thy strength is small: So you'll stumble, like on a diet for example. Damn, man, I had a bad meal, I had a bad day, and you say, all right, well, I'll just get back on track tomorrow, and you eat like crap that whole day. And then you don't realize it, the weeks turn to months, you all jacked up. Lack of discipline. You gotta rule your spirit. So even people who are taking a long time to get themselves together, as long as you're still in the fight, you just got to get up. It's really that simple. You're not crippled. You have everything you need in front of you to move forward and fight the adversity.
 
 
-**[Luke 18:9-14](/bible/luke/18#v9)**  *[[2:13:47](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8027s)]*
+**[Luke 18:9-14](/bible/luke/18#v9)**  *[[2:14:31](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8071s)]*
 
 > <sup>[9](/bible/luke/18#v9)</sup> And he spake this parable unto certain which trusted in themselves that they were righteous, and despised others:
 
@@ -593,7 +593,7 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - for every one that exalteth himself shall be abased: You want to be able to always ask for that and include that in your prayers, because all of us can be deceived by our own selves.
 
 
-**[Proverbs 4:23](/bible/proverbs/4#v23)**  *[[2:16:57](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8217s)]*
+**[Proverbs 4:23](/bible/proverbs/4#v23)**  *[[2:17:14](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8234s)]*
 
 > <sup>[23](/bible/proverbs/4#v23)</sup> Keep thy heart with all diligence; for out of it are the issues of life.
 
@@ -602,7 +602,7 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - for out of it are the issues of life: Life and death starts here, because what's here then gives birth to either sin or righteousness. Good and evil conceived in here, and then from there that's going to determine where you move. Just like you would exercise for your body, exercise your mind with these scriptures constantly.
 
 
-**[1 Corinthians 13:1-5](/bible/1-corinthians/13#v1)**  *[[2:18:54](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8334s)]*
+**[1 Corinthians 13:1-5](/bible/1-corinthians/13#v1)**  *[[2:18:47](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8327s)]*
 
 > <sup>[1](/bible/1-corinthians/13#v1)</sup> Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal.
 
@@ -621,14 +621,14 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - thinketh no evil: This is another way to disrupt those thoughts that come into your head. Think of these ways that charity is supposed to behave itself, and when those thoughts come in your head say, hey, is this the way Paul said charity's supposed to behave? And disrupt that thought process, instead of just sitting there wallowing in that stuff.
 
 
-**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[2:22:01](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8521s)]*
+**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[2:22:25](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8545s)]*
 
 > <sup>[11](/bible/1-corinthians/13#v11)</sup> When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things.
 
 - but when I became a man, I put away childish things: And what's heavy about this is childish things goes into things like malice.
 
 
-**[1 Corinthians 14:20](/bible/1-corinthians/14#v20)**  *[[2:22:01](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8521s)]*
+**[1 Corinthians 14:20](/bible/1-corinthians/14#v20)**  *[[2:22:49](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8569s)]*
 
 > <sup>[20](/bible/1-corinthians/14#v20)</sup> Brethren, be not children in understanding: howbeit in malice be ye children, but in understanding be men.
 
@@ -637,14 +637,14 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - but in understanding be men: That goes into that emotional maturity that I was talking about earlier.
 
 
-**[Deuteronomy 4:9](/bible/deuteronomy/4#v9)**  *[[2:23:37](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8617s)]*
+**[Deuteronomy 4:9](/bible/deuteronomy/4#v9)**  *[[2:24:07](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8647s)]*
 
 > <sup>[9](/bible/deuteronomy/4#v9)</sup> Only take heed to thyself, and keep thy soul diligently, lest thou forget the things which thine eyes have seen, and lest they depart from thy heart all the days of thy life: but teach them thy sons, and thy sons’ sons;
 
 - Only take heed to thyself, and keep thy soul diligently, lest thou forget the things which thine eyes have seen: With this understanding comes a heavy responsibility. You have to be able to hold on to that thing. That's the same thing where it talks about when you're looking in the Bible and it's like looking in the glass, but then as soon as you look away from that you forget yourself, and that natural man comes back. We must always strive to look at ourselves to the lens of the scripture.
 
 
-**[Ephesians 4:1-3](/bible/ephesians/4#v1)**  *[[2:25:16](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8716s)]*
+**[Ephesians 4:1-3](/bible/ephesians/4#v1)**  *[[2:25:56](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8756s)]*
 
 > <sup>[1](/bible/ephesians/4#v1)</sup> I therefore, the prisoner of the Lord, beseech you that ye walk worthy of the vocation wherewith ye are called,
 >
@@ -657,14 +657,14 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 - Endeavouring to keep the unity of the Spirit in the bond of peace: Meaning it's not going to be easy to keep the unity of the spirit in peace. It's one of the trials of our faith.
 
 
-**[Ephesians 4:7](/bible/ephesians/4#v7)**  *[[2:26:50](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8810s)]*
+**[Ephesians 4:7](/bible/ephesians/4#v7)**  *[[2:27:04](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8824s)]*
 
 > <sup>[7](/bible/ephesians/4#v7)</sup> But unto every one of us is given grace according to the measure of the gift of Christ.
 
 - But unto every one of us is given grace according to the measure of the gift of Christ: It's a continual battle and a continual struggle that we're going to have.
 
 
-**[Ephesians 4:13-15](/bible/ephesians/4#v13)**  *[[2:27:39](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8859s)]*
+**[Ephesians 4:13-15](/bible/ephesians/4#v13)**  *[[2:27:43](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8863s)]*
 
 > <sup>[13](/bible/ephesians/4#v13)</sup> Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ:
 >
@@ -677,7 +677,7 @@ Reading from The definition of "obstinate", read on screen  *[[2:02:15](https://
 
 ## In Closing
 
-*[[2:28:29](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8909s)]* Because I'm telling you, those emotions are strong, especially that one dealing with bitterness. The biggest and best thing you can do for yourself is let this be your mirror into your behavior and your actions, so that you can help overcome those type of things. That grudge resides; that's the planting of that seed of that weed. It moves into the roots taking place, and you saw the graphic with the roots, and before you know it, once that plant is up, it's too late. So the best defense you have against this is yourself, and leaning on this, acknowledging those things, and grow up. Stop being like little children.
+*[[2:28:41](https://www.youtube.com/watch?v=AbEE1lQ-_Ps&t=8921s)]* Because I'm telling you, those emotions are strong, especially that one dealing with bitterness. The biggest and best thing you can do for yourself is let this be your mirror into your behavior and your actions, so that you can help overcome those type of things. That grudge resides; that's the planting of that seed of that weed. It moves into the roots taking place, and you saw the graphic with the roots, and before you know it, once that plant is up, it's too late. So the best defense you have against this is yourself, and leaning on this, acknowledging those things, and grow up. Stop being like little children.
 
 ---
 

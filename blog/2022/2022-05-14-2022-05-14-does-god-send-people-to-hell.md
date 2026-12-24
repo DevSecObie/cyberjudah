@@ -17,21 +17,21 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "salvation", "wisdom"]
 
 ## Introduction
 
-*[[3:57](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=237s)]* So look, I want to jump right into the topic, because I'll take some questions after we're finished, and we'll take it from there. So the reason why I picked this topic about hell is because I was watching a video, and I've heard this before all the time, where people say, what kind of God sends people to hell, or if God is so good, why is he sending people to hell, to make me burn for eternity? And the answer is, God don't send nobody to hell. That's a choice you make. You make a choice. God promises everlasting life and to live forever. And you, with your free will, you make the decision to go against God, and there must be consequences. When you go into a courtroom, you can't just apologize to the judge and he lets you off the hook. So we got to figure out where this confusion comes from when we're reading the Bible, that people believe that there's a place where there's a red man with horns and a pitchfork. Where did that foolishness come from?
+*[[4:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=284s)]* So look, I want to jump right into the topic, because I'll take some questions after we're finished, and we'll take it from there. So the reason why I picked this topic about hell is because I was watching a video, and I've heard this before all the time, where people say, what kind of God sends people to hell, or if God is so good, why is he sending people to hell, to make me burn for eternity? And the answer is, God don't send nobody to hell. That's a choice you make. You make a choice. God promises everlasting life and to live forever. And you, with your free will, you make the decision to go against God, and there must be consequences. When you go into a courtroom, you can't just apologize to the judge and he lets you off the hook. So we got to figure out where this confusion comes from when we're reading the Bible, that people believe that there's a place where there's a red man with horns and a pitchfork. Where did that foolishness come from?
 
 ## Scriptures Opened
 
-*[[7:32](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=452s)]* God don't send nobody to hell. Hell is not a place where there's a red man with a pitchfork laughing, ha ha ha ha, I've been waiting for you. That's the white man made that up. That's Greek mythology. Hell is a condition, it's not a place. There's no place that you go to where there's a red man with a tail and a pitchfork, and every time you try to jump out the pot he pushes you back in it, like in the Tom and Jerry cartoon. You will not find that in the Bible.
+*[[7:28](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=448s)]* God don't send nobody to hell. Hell is not a place where there's a red man with a pitchfork laughing, ha ha ha ha, I've been waiting for you. That's the white man made that up. That's Greek mythology. Hell is a condition, it's not a place. There's no place that you go to where there's a red man with a tail and a pitchfork, and every time you try to jump out the pot he pushes you back in it, like in the Tom and Jerry cartoon. You will not find that in the Bible.
 
-*[[8:34](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=514s)]* This is the white man for you. He made this foolishness up. It is what a lot of you believe when you die. Well, there is a red man walking the earth that's going to assist you with your death. His name is Esau. The Bible describes a red man. And that red man is going to be instrumental in making sure that a lot of you die, by keeping you in sin.
+*[[9:26](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=566s)]* This is the white man for you. He made this foolishness up. It is what a lot of you believe when you die. Well, there is a red man walking the earth that's going to assist you with your death. His name is Esau. The Bible describes a red man. And that red man is going to be instrumental in making sure that a lot of you die, by keeping you in sin.
 
-*[[10:06](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=606s)]* Because the red, when it speaks about the red dragon, is speaking about Esau, because of how he deals with us. A dragon is mythical, but it's the condition that he creates for us.
+*[[11:30](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=690s)]* Because the red, when it speaks about the red dragon, is speaking about Esau, because of how he deals with us. A dragon is mythical, but it's the condition that he creates for us.
 
-*[[11:32](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=692s)]* This foolishness, this is the white man's imagination of what hell is. We right now, we're living it. We are in hell right now. The condition that we live in as a people of the Most High is hell. Anything can happen to us at any time and there's nothing we could do about it. We cried to the Most High, we set up prayers, we complain, and every day feels like hell.
+*[[12:21](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=741s)]* This foolishness, this is the white man's imagination of what hell is. We right now, we're living it. We are in hell right now. The condition that we live in as a people of the Most High is hell. Anything can happen to us at any time and there's nothing we could do about it. We cried to the Most High, we set up prayers, we complain, and every day feels like hell.
 
-*[[12:58](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=778s)]* I want you to understand that a lot of the ideologies and the misconception is because people don't understand the Bible. God made it so that a specific group of people would understand the Bible, which are the 12 tribes of Israel. Adam and Eve in the beginning, that was a parable. That's why people really believe that there was a snake, and they believed that Eve ate apple. The word apple is not there, but they will tell you that Eve ate the apple because the snake came. No, that was one big parable.
+*[[14:21](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=861s)]* I want you to understand that a lot of the ideologies and the misconception is because people don't understand the Bible. God made it so that a specific group of people would understand the Bible, which are the 12 tribes of Israel. Adam and Eve in the beginning, that was a parable. That's why people really believe that there was a snake, and they believed that Eve ate apple. The word apple is not there, but they will tell you that Eve ate the apple because the snake came. No, that was one big parable.
 
-**[Numbers 23:7](/bible/numbers/23#v7)**  *[[14:55](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=895s)]*
+**[Numbers 23:7](/bible/numbers/23#v7)**  *[[15:39](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=939s)]*
 
 > <sup>[7](/bible/numbers/23#v7)</sup> And he took up his parable, and said, Balak the king of Moab hath brought me from Aram, out of the mountains of the east, saying, Come, curse me Jacob, and come, defy Israel.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "salvation", "wisdom"]
 
 <div class="reading">
 
-Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=987s)]*
+Reading from A definition of parable, on screen  *[[16:11](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=971s)]*
 
 > A simple story used to illustrate a moral or spiritual lesson, as told by Jesus.
 
@@ -51,7 +51,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 </div>
 
 
-**[Job 27:1-2](/bible/job/27#v1)**  *[[17:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1064s)]*
+**[Job 27:1-2](/bible/job/27#v1)**  *[[18:06](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1086s)]*
 
 > <sup>[1](/bible/job/27#v1)</sup> Moreover Job continued his parable, and said,
 
@@ -60,7 +60,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 > <sup>[2](/bible/job/27#v2)</sup> As God liveth, who hath taken away my judgment; and the Almighty, who hath vexed my soul;
 
 
-**[Psalms 78:1-2](/bible/psalms/78#v1)**  *[[17:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1064s)]*
+**[Psalms 78:1-2](/bible/psalms/78#v1)**  *[[18:06](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1086s)]*
 
 > <sup>[1](/bible/psalms/78#v1)</sup> Give ear, O my people, to my law: incline your ears to the words of my mouth.
 >
@@ -71,7 +71,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - I will utter dark sayings of old: A lot of it people don't understand. These sayings are dark. So that's why there's a lot of confusion, a lot of different religious denominations, a lot of different interpretations. God wanted it that way.
 
 
-**[Ezekiel 17:1-2](/bible/ezekiel/17#v1)**  *[[19:15](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1155s)]*
+**[Ezekiel 17:1-2](/bible/ezekiel/17#v1)**  *[[18:59](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1139s)]*
 
 > <sup>[1](/bible/ezekiel/17#v1)</sup> And the word of the Lord came unto me, saying,
 >
@@ -80,21 +80,21 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - Son of man, put forth a riddle, and speak a parable unto the house of Israel: A state of confusion and misunderstanding are consequences for us going against God.
 
 
-**[Matthew 13:34](/bible/matthew/13#v34)**  *[[20:25](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1225s)]*
+**[Matthew 13:34](/bible/matthew/13#v34)**  *[[21:27](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1287s)]*
 
 > <sup>[34](/bible/matthew/13#v34)</sup> All these things spake Jesus unto the multitude in parables; and without a parable spake he not unto them:
 
 - without a parable spake he not unto them: Christ consistently used parables, and that's why a lot of people hate him and don't understand him.
 
 
-**[John 10:6](/bible/john/10#v6)**  *[[21:46](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1306s)]*
+**[John 10:6](/bible/john/10#v6)**  *[[22:11](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1331s)]*
 
 > <sup>[6](/bible/john/10#v6)</sup> This parable spake Jesus unto them: but they understood not what things they were which he spake unto them.
 
 - but they understood not what things they were which he spake unto them: So when Christ spoke, people did not understand. And we read and we don't understand these things.
 
 
-**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[22:56](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1376s)]*
+**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[23:07](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1387s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 >
@@ -107,7 +107,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - Because it is given unto you to know the mysteries of the kingdom of heaven: Because to get salvation, which is the kingdom of heaven, this kingdom is going to be destroyed, a new kingdom is going to get set up. You're not walking into it.
 
 
-**[Genesis 3:22-24](/bible/genesis/3#v22)**  *[[26:29](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1589s)]*
+**[Genesis 3:22-24](/bible/genesis/3#v22)**  *[[28:05](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=1685s)]*
 
 > <sup>[22](/bible/genesis/3#v22)</sup> And the Lord God said, Behold, the man is become as one of us, to know good and evil: and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever:
 
@@ -132,7 +132,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - to keep the way of the tree of life: Us listening to God and doing what he says is how we get everlasting life. When we don't have these commandments, when we turn our back on God, he cuts our life short. We don't have the understanding. We don't know what it means to keep the Sabbath, honor the Sabbath and keep it holy. Everything God is telling us is to give us longevity on this earth. It all makes sense now.
 
 
-**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[46:28](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=2788s)]*
+**[Numbers 15:38-39](/bible/numbers/15#v38)**  *[[47:53](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=2873s)]*
 
 > <sup>[38](/bible/numbers/15#v38)</sup> Speak unto the children of Israel, and bid them that they make them fringes in the borders of their garments throughout their generations, and that they put upon the fringe of the borders a ribband of blue:
 
@@ -147,9 +147,9 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - and remember all the commandments of the Lord: Remember the commandments, because Adam and Eve forgot the commandments, and what happened? They got kicked out by security.
 
 
-*[[52:50](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3170s)]* So I'm showing you that the purpose of the parables is you must be able to be in a place spiritually with God to understand this. If you're in a place of rebellion, then you're not going to understand the parables. You're going to be in confusion, and you're going to make things up that are not in the Bible.
+*[[53:26](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3206s)]* So I'm showing you that the purpose of the parables is you must be able to be in a place spiritually with God to understand this. If you're in a place of rebellion, then you're not going to understand the parables. You're going to be in confusion, and you're going to make things up that are not in the Bible.
 
-**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[55:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3344s)]*
+**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[56:15](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3375s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 
@@ -160,7 +160,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - Because it is given unto you to know the mysteries of the kingdom of heaven: Because the mysteries of the kingdom of heaven is going to get you everlasting life, what Adam and Eve lost. Death was introduced to them when God cut off understanding from them, and security was put in place so that they cannot get that information no more. So the security device now is to make the scriptures in a way so people don't understand it, so that they can die in their ignorance.
 
 
-**[Sirach 37:19](/bible/sirach/37#v19)**  *[[57:42](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3462s)]*
+**[Sirach 37:19](/bible/sirach/37#v19)**  *[[58:42](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3522s)]*
 
 > <sup>[19](/bible/sirach/37#v19)</sup> There is one that is wise and teacheth many, and yet is unprofitable to himself.
 
@@ -169,7 +169,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - and yet is unprofitable to himself: What does that mean? That they're gonna die when judgment comes. There's a camp, I ain't gonna say the name, every time the Bishop teach something, they watch and then they go back and repeat it like they just brought it out. That's why Paul speaks about emulation.
 
 
-**[Galatians 5:19-20](/bible/galatians/5#v19)**  *[[59:07](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3547s)]*
+**[Galatians 5:19-20](/bible/galatians/5#v19)**  *[[1:00:39](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3639s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -180,7 +180,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - variance, emulations: Emulations mean you're watching another man teaching that Bible and you're trying to emulate him. The Bishop just dropped some stuff, now they're trying to repeat it on their page a different way. That's emulation. You're trying to appear wise to teach many, but in the end you ain't getting no kingdom. That's an evil thing. That's works of the flesh.
 
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[1:06:38](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=3998s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[1:07:38](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4058s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
@@ -191,9 +191,9 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - That's why Adam got kicked out. He left from the way of understanding of God, so God said, you got to stay with these dead right here. Because we can have awareness of evil, but not knowledge of it. Knowledge means to dig into it, to try it, to test it, like Solomon. With all his wisdom he dabbled in witchcraft, and that's why he lost the kingdom.
 
 
-*[[1:08:43](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4123s)]* My title is Deacon Asaph here with Israel United in Christ. The reason why we can't say it in Clubhouse is because they have restrictions on us. You people know me as A1 or AO in Clubhouse.
+*[[1:09:19](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4159s)]* My title is Deacon Asaph here with Israel United in Christ. The reason why we can't say it in Clubhouse is because they have restrictions on us. You people know me as A1 or AO in Clubhouse.
 
-**[Sirach 19:21-23](/bible/sirach/19#v21)**  *[[1:12:05](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4325s)]*
+**[Sirach 19:21-23](/bible/sirach/19#v21)**  *[[1:12:09](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4329s)]*
 
 > <sup>[21](/bible/sirach/19#v21)</sup> If a servant say to his master, I will not do as it pleaseth thee; though afterward he do it, he angereth him that nourisheth him.
 
@@ -216,14 +216,14 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - and there is a fool wanting in wisdom: And that's what you got on YouTube, a lot of fools that are wanting, that are lacking in wisdom. They just sound deep. That's why YouTube is a blessing and a curse.
 
 
-**[1 Corinthians 11:4](/bible/1-corinthians/11#v4)**  *[[1:17:50](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4670s)]*
+**[1 Corinthians 11:4](/bible/1-corinthians/11#v4)**  *[[1:18:03](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=4683s)]*
 
 > <sup>[4](/bible/1-corinthians/11#v4)</sup> Every man praying or prophesying, having his head covered, dishonoureth his head.
 
 - Every man praying or prophesying, having his head covered, dishonoureth his head: Our head is Christ. When you're teaching the Bible, that's a form of prophecy. So when you see all our men, we have nothing on our head, because we adhere to the teachings of Christ. They'll put a do-rag on to be cool. The Bible says that when you're out in the street teaching, don't have your head covered.
 
 
-**[Matthew 21:45-46](/bible/matthew/21#v45)**  *[[1:29:47](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=5387s)]*
+**[Matthew 21:45-46](/bible/matthew/21#v45)**  *[[1:30:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=5444s)]*
 
 > <sup>[45](/bible/matthew/21#v45)</sup> And when the chief priests and Pharisees had heard his parables, they perceived that he spake of them.
 
@@ -236,7 +236,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - they feared the multitude: They feared the people. That's why eventually they couldn't grab Christ, because the people knew, yo, this dude is different right here. They don't know how to reach the people. They don't know how to teach. They don't know no scriptures. So they figure if they defame us, they could get a name for them.
 
 
-**[Sirach 38:23](/bible/sirach/38#v23)**  *[[1:38:25](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=5905s)]*
+**[Sirach 38:23](/bible/sirach/38#v23)**  *[[1:38:40](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=5920s)]*
 
 > <sup>[23](/bible/sirach/38#v23)</sup> When the dead is at rest, let his remembrance rest; and be comforted for him, when his spirit is departed from him.
 
@@ -245,7 +245,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - and be comforted for him, when his spirit is departed from him: You should be comfortable, not trying to incite the multitude to come and attack.
 
 
-**[Proverbs 26:9](/bible/proverbs/26#v9)**  *[[1:40:22](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6022s)]*
+**[Proverbs 26:9](/bible/proverbs/26#v9)**  *[[1:41:08](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6068s)]*
 
 > <sup>[9](/bible/proverbs/26#v9)</sup> As a thorn goeth up into the hand of a drunkard, so is a parable in the mouth of fools.
 
@@ -254,7 +254,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - so is a parable in the mouth of fools: The same way Leroy is with that thorn in his hand, and he has no knowledge of it being there, is you black Hebrew Israelite with these parables. You're like a drunk with a thorn in your hand. You're of no use to nobody. You're not even aware of what these parables are.
 
 
-**[Proverbs 26:7](/bible/proverbs/26#v7)**  *[[1:42:16](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6136s)]*
+**[Proverbs 26:7](/bible/proverbs/26#v7)**  *[[1:42:34](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6154s)]*
 
 > <sup>[7](/bible/proverbs/26#v7)</sup> The legs of the lame are not equal: so is a parable in the mouth of fools.
 
@@ -263,7 +263,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - so is a parable in the mouth of fools: God says that you black Hebrew Israelites that don't understand this Bible are like cripples. The same way their leg is unequal, your understanding is unequal. You don't understand this Bible, so you make up stupid stuff. That's why they make up a mythology about hell. There's no place of a red guy with horns and a tail and a pitchfork stabbing you.
 
 
-**[Deuteronomy 32:21-22](/bible/deuteronomy/32#v21)**  *[[1:44:31](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6271s)]*
+**[Deuteronomy 32:21-22](/bible/deuteronomy/32#v21)**  *[[1:44:58](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6298s)]*
 
 > <sup>[21](/bible/deuteronomy/32#v21)</sup> They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.
 
@@ -276,7 +276,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - and shall burn unto the lowest hell: So are you saying that Christ is in hell being burned up? Again, it's an analogy, it's a parable. Here we have an analogy of God's anger being burning to the lowest hell. This is not a place where a man with a pitchfork with horns trying to keep you in a pot like Tom and Jerry cartoon.
 
 
-**[2 Samuel 22:1-6](/bible/2-samuel/22#v1)**  *[[1:48:35](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6515s)]*
+**[2 Samuel 22:1-6](/bible/2-samuel/22#v1)**  *[[1:49:07](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6547s)]*
 
 > <sup>[1](/bible/2-samuel/22#v1)</sup> And David spake unto the Lord the words of this song in the day that the Lord had delivered him out of the hand of all his enemies, and out of the hand of Saul:
 
@@ -299,7 +299,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - The sorrows of hell compassed me about: It feels like we're in hell with the behavior of these ungodly men. Hell is not a place, it's a condition, it's a feeling, and David wrote that in his song, the sorrows of hell, because it's an uncomfortable feeling, because you can't do nothing. You got to wait on God, and you don't know what's going to happen from one day to the next.
 
 
-**[Psalms 116:3-6](/bible/psalms/116#v3)**  *[[1:55:35](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6935s)]*
+**[Psalms 116:3-6](/bible/psalms/116#v3)**  *[[1:56:39](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=6999s)]*
 
 > <sup>[3](/bible/psalms/116#v3)</sup> The sorrows of death compassed me, and the pains of hell gat hold upon me: I found trouble and sorrow.
 
@@ -316,7 +316,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - I was brought low, and he helped me: It's a feeling, it's a condition, it's not a place.
 
 
-**[Psalms 86:4-12](/bible/psalms/86#v4)**  *[[1:58:59](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7139s)]*
+**[Psalms 86:4-12](/bible/psalms/86#v4)**  *[[1:59:49](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7189s)]*
 
 > <sup>[4](/bible/psalms/86#v4)</sup> Rejoice the soul of thy servant: for unto thee, O Lord, do I lift up my soul.
 
@@ -347,7 +347,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 
 *[[2:03:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7424s)]* But society has taught us, remember, what's his name, Samuel L. Jackson: you're damn right I did it, and I hope they burn in hell. No, there's not a place that they're gonna burn in hell. There's judgment that awaits them. There's not a red man waiting for you for the pitchfork. And the torment that God has for you when you die, you don't want to wrap your mind around that, because the Apocrypha says you're gonna know what pain is when you die.
 
-**[2 Esdras 9:7-12](/bible/2-esdras/9#v7)**  *[[2:05:24](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7524s)]*
+**[2 Esdras 9:7-12](/bible/2-esdras/9#v7)**  *[[2:06:02](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7562s)]*
 
 > <sup>[7](/bible/2-esdras/9#v7)</sup> And every one that shall be saved, and shall be able to escape by his works, and by faith, whereby ye have believed,
 
@@ -374,7 +374,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - The same must know it after death by pain: So God says you're going to feel pain when you die. God has a special death reserve that's going to feel like hellish conditions, But he says you're going to feel pain when you die, because of the disrespect and the evil you did while you walked the earth. You're going to pay, and it's going to be very painful. You're going to have a clear depiction of what hell is like.
 
 
-**[Psalms 86:12-13](/bible/psalms/86#v12)**  *[[2:12:04](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7924s)]*
+**[Psalms 86:12-13](/bible/psalms/86#v12)**  *[[2:12:31](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=7951s)]*
 
 > <sup>[12](/bible/psalms/86#v12)</sup> I will praise thee, O Lord my God, with all my heart: and I will glorify thy name for evermore.
 >
@@ -383,7 +383,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - and thou hast delivered my soul from the lowest hell: It's a condition, it's a feeling, it's not a place. That low point where I felt destitute, where I felt broken, where I felt nobody could help me at this moment, when you're overpowered, you got the king chasing you to try to kill you, then the Lord steps in and says enough, and you get pulled out of that hell.
 
 
-**[Proverbs 5:1-5](/bible/proverbs/5#v1)**  *[[2:15:00](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8100s)]*
+**[Proverbs 5:1-5](/bible/proverbs/5#v1)**  *[[2:16:16](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8176s)]*
 
 > <sup>[1](/bible/proverbs/5#v1)</sup> My son, attend unto my wisdom, and bow thine ear to my understanding:
 
@@ -408,7 +408,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - her steps take hold on hell: Her steps will bring you to hell. That's what happened to Adam. A woman took on other philosophies that went against God and introduced Adam to hell, a bad condition. A woman found some strange stuff to eat and brought it to him and put him in hell.
 
 
-**[Proverbs 7:6-27](/bible/proverbs/7#v6)**  *[[2:18:35](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8315s)]*
+**[Proverbs 7:6-27](/bible/proverbs/7#v6)**  *[[2:19:29](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8369s)]*
 
 > <sup>[6](/bible/proverbs/7#v6)</sup> For at the window of my house I looked through my casement,
 >
@@ -469,7 +469,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - Her house is the way to hell: Although everything sound good, she was looking like a hoe, she was saying all the right words, it was sweet and smelling good, she said I've been diligently looking for you, she's gonna put you in a condition of hell. Hell is not a place, it's a condition.
 
 
-**[Luke 16:19-21](/bible/luke/16#v19)**  *[[2:27:33](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8853s)]*
+**[Luke 16:19-21](/bible/luke/16#v19)**  *[[2:28:16](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8896s)]*
 
 > <sup>[19](/bible/luke/16#v19)</sup> There was a certain rich man, which was clothed in purple and fine linen, and fared sumptuously every day:
 
@@ -486,7 +486,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - moreover the dogs came and licked his sores: Now remember, this is a parable. This is Israel. The dogs are these pastors, these lying teachers taking advantage. And dogs are around us licking our sores and not healing us, because what could you get from dogs licking your sores? An infection. This is a parable, this is an analogy of our life. There's a precept that says that the pastors are dumb dogs that cannot bark.
 
 
-**[Isaiah 56:9-11](/bible/isaiah/56#v9)**  *[[2:29:48](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=8988s)]*
+**[Isaiah 56:9-11](/bible/isaiah/56#v9)**  *[[2:30:55](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=9055s)]*
 
 > <sup>[9](/bible/isaiah/56#v9)</sup> All ye beasts of the field, come to devour, yea, all ye beasts in the forest.
 
@@ -550,7 +550,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - neither will they be persuaded: Nothing could persuade them. And that's why we adhere to this Bible wholeheartedly. If you reject the scriptures, nothing can save you.
 
 
-**[Isaiah 14:1-15](/bible/isaiah/14#v1)**  *[[2:44:01](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=9841s)]*
+**[Isaiah 14:1-15](/bible/isaiah/14#v1)**  *[[2:44:55](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=9895s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -617,9 +617,9 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 - Yet thou shalt be brought down to hell: So they gonna feel what hell is like. We're in it now, and the condition is gonna change.
 
 
-*[[2:58:20](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=10700s)]* So I'm gonna end it there. I just wanted to show you hell is not a place, it's a condition. I gave you a lot of parables and a lot of explanation. God don't send you to hell. You choose it when you go against God. God wants to give us everlasting life, but a lot of you don't want that.
+*[[2:58:29](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=10709s)]* So I'm gonna end it there. I just wanted to show you hell is not a place, it's a condition. I gave you a lot of parables and a lot of explanation. God don't send you to hell. You choose it when you go against God. God wants to give us everlasting life, but a lot of you don't want that.
 
-**[Matthew 6:25-26](/bible/matthew/6#v25)**  *[[2:59:44](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=10784s)]*
+**[Matthew 6:25-26](/bible/matthew/6#v25)**  *[[3:00:51](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=10851s)]*
 
 > <sup>[25](/bible/matthew/6#v25)</sup> Therefore I say unto you, Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on. Is not the life more than meat, and the body than raiment?
 
@@ -641,7 +641,7 @@ Reading from A definition of parable, on screen  *[[16:27](https://www.youtube.c
 
 ## In Closing
 
-*[[3:04:19](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=11059s)]* Thank you guys again for tuning in to another Sabbath class. I love you guys. Y'all keep me going, y'all keep me strong. As long as you want to hear, I will be here. Without you I'm nothing. So I thank the Most High for the audience, for the diligence, for the love, for the support. I showed you scripture: the same way the enemy couldn't touch Christ is the way I want you brothers and sisters to hinder the enemy from attacking, because Christ had the support of the multitude, and that's all I ask. All right, may the Most High bless and keep you in his mercy. Shalom.
+*[[3:04:40](https://www.youtube.com/watch?v=nvEb1F1F6JY&t=11080s)]* Thank you guys again for tuning in to another Sabbath class. I love you guys. Y'all keep me going, y'all keep me strong. As long as you want to hear, I will be here. Without you I'm nothing. So I thank the Most High for the audience, for the diligence, for the love, for the support. I showed you scripture: the same way the enemy couldn't touch Christ is the way I want you brothers and sisters to hinder the enemy from attacking, because Christ had the support of the multitude, and that's all I ask. All right, may the Most High bless and keep you in his mercy. Shalom.
 
 ---
 

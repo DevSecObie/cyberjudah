@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "so-called-jews", "the-americas", "war"]
 
 ## Introduction
 
-*[[3:42](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=222s)]* Shalom, all praise to the Most High. We are going to start our afternoon class, and the title is They Were Trying To Tell Us. They were trying to tell us. I'm going to go through this class kind of quick; I have a lot here. Lord willing, I hope that is delineated pretty easy to follow. What Deacon Malachi had brought out, he was bringing out the fact that we are at war, and being that we are at war, that means there's all kinds of tactics that are being laid, that are being plotted, consulted. There's meetings on how to stop the nation of Israel, to stop us from getting back where we belong. That's what the whole point is about, and they'll attach any label, they'll come up with any plot, anything to stop the progress of Israel. They want to keep us separated from the Most High.
+*[[4:08](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=248s)]* Shalom, all praise to the Most High. We are going to start our afternoon class, and the title is They Were Trying To Tell Us. They were trying to tell us. I'm going to go through this class kind of quick; I have a lot here. Lord willing, I hope that is delineated pretty easy to follow. What Deacon Malachi had brought out, he was bringing out the fact that we are at war, and being that we are at war, that means there's all kinds of tactics that are being laid, that are being plotted, consulted. There's meetings on how to stop the nation of Israel, to stop us from getting back where we belong. That's what the whole point is about, and they'll attach any label, they'll come up with any plot, anything to stop the progress of Israel. They want to keep us separated from the Most High.
 
 ## Scriptures Opened
 
-*[[5:48](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=348s)]* That's the diabolical people that we are under in our captivity, because we broke the laws of God. But in our repentance we seek to mend our relationship with the Most High through the Son, Jesus the Christ, whose blood was that atonement that allowed us to be gathered back unto him, and because of that our enemies are mad. They don't like this truth. But they hate to see us stand up like beautiful people of the Bible.
+*[[5:46](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=346s)]* That's the diabolical people that we are under in our captivity, because we broke the laws of God. But in our repentance we seek to mend our relationship with the Most High through the Son, Jesus the Christ, whose blood was that atonement that allowed us to be gathered back unto him, and because of that our enemies are mad. They don't like this truth. But they hate to see us stand up like beautiful people of the Bible.
 
 <div class="reading">
 
-Reading from An article on the screen  *[[8:23](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=503s)]*
+Reading from An article on the screen  *[[8:58](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=538s)]*
 
 > Anti-Semitic incidents hit a record high in 2021: what's behind the rise of the hate
 
@@ -36,7 +36,7 @@ Reading from An article on the screen  *[[8:23](https://www.youtube.com/watch?v=
 </div>
 
 
-**[2 Thessalonians 2:6](/bible/2-thessalonians/2#v6)**  *[[11:36](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=696s)]*
+**[2 Thessalonians 2:6](/bible/2-thessalonians/2#v6)**  *[[12:26](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=746s)]*
 
 > <sup>[6](/bible/2-thessalonians/2#v6)</sup> And now ye know what withholdeth that he might be revealed in his time.
 
@@ -45,7 +45,7 @@ Reading from An article on the screen  *[[8:23](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=749s)]*
+Reading from The word perdition, on the screen  *[[13:11](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=791s)]*
 
 > In Christian theology, the state of eternal punishment and damnation
 
@@ -54,7 +54,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 </div>
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[14:40](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=880s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[15:01](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=901s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -67,7 +67,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - until the times of the Gentiles be fulfilled: Until their time is up, until their rulership is up, till when the Most High said that is it.
 
 
-**[2 Peter 3:7](/bible/2-peter/3#v7)**  *[[16:43](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1003s)]*
+**[2 Peter 3:7](/bible/2-peter/3#v7)**  *[[16:49](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1009s)]*
 
 > <sup>[7](/bible/2-peter/3#v7)</sup> But the heavens and the earth, which are now, by the same word are kept in store, reserved unto fire against the day of judgment and perdition of ungodly men.
 
@@ -76,7 +76,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - and perdition of ungodly men: And destruction of ungodly men. That's what it's talking about.
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[17:27](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1047s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[18:02](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1082s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -85,21 +85,21 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - and destruction of the enemies: And the destruction of the enemy and the perdition of ungodly men. We accept that.
 
 
-**[2 Thessalonians 2:6](/bible/2-thessalonians/2#v6)**  *[[18:12](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1092s)]*
+**[2 Thessalonians 2:6](/bible/2-thessalonians/2#v6)**  *[[18:33](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1113s)]*
 
 > <sup>[6](/bible/2-thessalonians/2#v6)</sup> And now ye know what withholdeth that he might be revealed in his time.
 
 - And now ye know: Y'all got to understand that this is talking about Esau. Don't reveal him yet, because I still have more work for him. I need for him to blaspheme, saying that he's Jews. I need him to completely destroy my people, so that when I smash him, everybody will know that I am God, and besides me there is no other God. And what helped them to continue? The weapons that his father gave him before he died, on the bed, when he blessed them with the weapons.
 
 
-**[Genesis 27:39](/bible/genesis/27#v39)**  *[[20:29](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1229s)]*
+**[Genesis 27:39](/bible/genesis/27#v39)**  *[[20:27](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1227s)]*
 
 > <sup>[39](/bible/genesis/27#v39)</sup> And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;
 
 - thy dwelling shall be the fatness of the earth: That bastard, he went around and claimed all the earth, and think he's going to be recognized as a power of God. He's the Edomite, and he's going to pay for that. And I'm using the word bastard the right way, because that's in the Bible. That's not hate speech, that's Bible.
 
 
-**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[21:11](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1271s)]*
+**[Ezekiel 35:10](/bible/ezekiel/35#v10)**  *[[21:23](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1283s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
@@ -108,7 +108,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - whereas the Lord was there: Well, the 12 tribes of Israel was there.
 
 
-**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[22:02](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1322s)]*
+**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[22:28](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1348s)]*
 
 > <sup>[39](/bible/genesis/27#v39)</sup> And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;
 
@@ -119,7 +119,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - And by thy sword shalt thou live: How is he going to get these places? By that sword, which is the mark of Cain. By the mark of Cain he was able to take these places down. That's how he took Israel, and that's how he took America.
 
 
-**[Genesis 4:12-14](/bible/genesis/4#v12)**  *[[23:27](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1407s)]*
+**[Genesis 4:12-14](/bible/genesis/4#v12)**  *[[23:46](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1426s)]*
 
 > <sup>[12](/bible/genesis/4#v12)</sup> When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.
 
@@ -136,7 +136,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - thou hast driven me out this day: Because the people were looking to kill him because of what he did.
 
 
-**[Obadiah 1:2-4](/bible/obadiah/1#v2)**  *[[25:53](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1553s)]*
+**[Obadiah 1:2-4](/bible/obadiah/1#v2)**  *[[26:23](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1583s)]*
 
 > <sup>[2](/bible/obadiah/1#v2)</sup> Behold, I have made thee small among the heathen: thou art greatly despised.
 
@@ -163,7 +163,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - thence will I bring thee down: We in that time right now. He's been coming down, and while that's happening Israel is being on the rise, and that's the reason why he's going so hard at brothers when they're trying to bring this truth out, because he knows he has but a short time.
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[31:07](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1867s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[31:32](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=1892s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -180,7 +180,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - so that he as God sitteth in the temple of God: Showing himself that he is God, teaching you that he's about Jesus Christ; and are you going to learn anything about Jesus, you got to come to my churches.
 
 
-**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[33:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2005s)]*
+**[2 Thessalonians 2:7-8](/bible/2-thessalonians/2#v7)**  *[[33:43](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2023s)]*
 
 > <sup>[7](/bible/2-thessalonians/2#v7)</sup> For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.
 
@@ -197,7 +197,7 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - and shall destroy with the brightness of his coming: With the missile warfare and the nuclear bombs, all of that's coming at the same time. The Most High is coming with the weapons.
 
 
-**[Isaiah 13:5](/bible/isaiah/13#v5)**  *[[36:50](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2210s)]*
+**[Isaiah 13:5](/bible/isaiah/13#v5)**  *[[37:07](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2227s)]*
 
 > <sup>[5](/bible/isaiah/13#v5)</sup> They come from a far country, from the end of heaven, even the Lord, and the weapons of his indignation, to destroy the whole land.
 
@@ -210,15 +210,15 @@ Reading from The word perdition, on the screen  *[[12:29](https://www.youtube.co
 - to destroy the whole land: So that's what the Most High is bringing; he's coming with those weapons.
 
 
-*[[37:28](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2248s)]* So the Most High want the word to go out first; then he's going to back up the words. You're going to find out that we're not, you're gonna find out that we're the men of God.
+*[[37:38](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2258s)]* So the Most High want the word to go out first; then he's going to back up the words. You're going to find out that we're not, you're gonna find out that we're the men of God.
 
-*[[38:42](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2322s)]* **In The News: A NewsHour report: "The Anti-Defamation League, which tracks anti-Semitic behavior nationwide, found 2,717 incidents in 2021."** — Who's documenting the hatred against us? These people ain't in no damn tribulation; get the hell out of here. We're the ones in tribulation: scared to read the Bible out loud, scared to say that Christ is a black man; that's tribulation. Manufactured people, manufactured the nationality. They are. You're the real Jews, you so-called Negroes and West Indian, Haitian, Puerto Ricans, Dominicans.
+*[[39:11](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2351s)]* **In The News: A NewsHour report: "The Anti-Defamation League, which tracks anti-Semitic behavior nationwide, found 2,717 incidents in 2021."** — Who's documenting the hatred against us? These people ain't in no damn tribulation; get the hell out of here. We're the ones in tribulation: scared to read the Bible out loud, scared to say that Christ is a black man; that's tribulation. Manufactured people, manufactured the nationality. They are. You're the real Jews, you so-called Negroes and West Indian, Haitian, Puerto Ricans, Dominicans.
 
 *[[40:29](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2429s)]* **In The News: The interviewer, to Jonathan Greenblatt of the Anti-Defamation League: "This report documents the most anti-Semitic attacks in the U.S. since the ADL started recording these events back in the 1970s."** — What's amazing about this is that they put that word anti-Semitism up there as if it's an actual word, and they're actually going to have a discussion about something that they completely made up. Semitism, or Semite, gets its name from Shem, which was the son of Noah, and out of Shem came many Semitic families.
 
 <div class="reading">
 
-Reading from The word Semitic, on the screen  *[[41:21](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2481s)]*
+Reading from The word Semitic, on the screen  *[[41:42](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2502s)]*
 
 > Semitic: of relating to or constituting a subfamily of the Afro-Asiatic
 
@@ -227,13 +227,13 @@ Reading from The word Semitic, on the screen  *[[41:21](https://www.youtube.com/
 </div>
 
 
-*[[44:46](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2686s)]* When you have the truth, you're supposed to tell it. So that's what we're doing, and because you don't like it, you want to manufacture a label, a label of repression, so that you can't say anything. That's terrorism. Now despite the lies, despite the deception, despite the terrorism and repression, we're still going back home to Jerusalem. No matter what they try, we're still going back to Jerusalem. But that doesn't mean that they're not going to try some extreme measures, as they've been doing, to try their best to separate us from our power, until the Lord executes his plans, which is what he's doing right now.
+*[[45:12](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2712s)]* When you have the truth, you're supposed to tell it. So that's what we're doing, and because you don't like it, you want to manufacture a label, a label of repression, so that you can't say anything. That's terrorism. Now despite the lies, despite the deception, despite the terrorism and repression, we're still going back home to Jerusalem. No matter what they try, we're still going back to Jerusalem. But that doesn't mean that they're not going to try some extreme measures, as they've been doing, to try their best to separate us from our power, until the Lord executes his plans, which is what he's doing right now.
 
-*[[46:58](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2818s)]* They had a plan to keep us bewildered, keep us down, to keep us in a stupor. Willie Lynch is all so-called white people. I'm not going to even entertain the Negro and his shenanigans, because the reality of what you read in that information is what I see with my own eyes.
+*[[47:06](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2826s)]* They had a plan to keep us bewildered, keep us down, to keep us in a stupor. Willie Lynch is all so-called white people. I'm not going to even entertain the Negro and his shenanigans, because the reality of what you read in that information is what I see with my own eyes.
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[47:48](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2868s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[48:00](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2880s)]*
 
 > by reversing the positions of the male and the female savages
 
@@ -248,7 +248,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[47:48](http
 
 <div class="reading">
 
-Reading from The word repression, on the screen  *[[49:24](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2964s)]*
+Reading from The word repression, on the screen  *[[49:50](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=2990s)]*
 
 > the act of controlling strong emotions and desires and not allowing them to be expressed
 
@@ -259,7 +259,7 @@ Reading from The word repression, on the screen  *[[49:24](https://www.youtube.c
 
 <div class="reading">
 
-Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[51:06](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3066s)]*
+Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[51:42](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3102s)]*
 
 > we had created an orbiting cycle that turns on its own axis forever
 
@@ -278,7 +278,7 @@ Reading from *The Willie Lynch Letter and the Making of a Slave*  *[[51:06](http
 
 <div class="reading">
 
-Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3403s)]*
+Reading from *Puerto Rico: The Flame of Resistance*  *[[56:54](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3414s)]*
 
 > There is an old Latin American legend about a foreign tyrant who tried to bury the truth. This tyrant used arms to conquer another nation.
 
@@ -299,7 +299,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 </div>
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:03:24](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3804s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:04:05](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3845s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -314,7 +314,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - but are the synagogue of Satan: Christ is telling you straight that they are not the Jews. They are the synagogue of Satan.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:05:02](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3902s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:05:49](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=3949s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -325,7 +325,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - and to know that I have loved thee: And for us to know that God really loves us. That's the world that Christ died for: for God so loved the world that he gave his only begotten Son.
 
 
-**[Romans 9:22-23](/bible/romans/9#v22)**  *[[1:08:15](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4095s)]*
+**[Romans 9:22-23](/bible/romans/9#v22)**  *[[1:08:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4105s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -346,7 +346,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - which he had afore prepared unto glory: If he had afore prepared Israel to glory, how in the world are you going to talk about Christianity, where other people can just join in?
 
 
-**[1 Corinthians 12:1-2](/bible/1-corinthians/12#v1)**  *[[1:10:37](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4237s)]*
+**[1 Corinthians 12:1-2](/bible/1-corinthians/12#v1)**  *[[1:11:18](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4278s)]*
 
 > <sup>[1](/bible/1-corinthians/12#v1)</sup> Now concerning spiritual gifts, brethren, I would not have you ignorant.
 
@@ -359,7 +359,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - carried away unto these dumb idols: The idol worshiping that we were doing caused Judah to call the other tribes Gentiles.
 
 
-**[Romans 9:24-25](/bible/romans/9#v24)**  *[[1:11:28](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4288s)]*
+**[Romans 9:24-25](/bible/romans/9#v24)**  *[[1:13:40](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4420s)]*
 
 > <sup>[24](/bible/romans/9#v24)</sup> Even us, whom he hath called, not of the Jews only, but also of the Gentiles?
 
@@ -372,7 +372,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - and her beloved, which was not beloved: Even though you Israelites that were scattered around, calling yourselves all of these different nations, following idols and all that, when you repent and clean yourselves up by these commandments, you are going to be my beloved.
 
 
-**[Matthew 11:11-12](/bible/matthew/11#v11)**  *[[1:15:24](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4524s)]*
+**[Matthew 11:11-12](/bible/matthew/11#v11)**  *[[1:15:40](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4540s)]*
 
 > <sup>[11](/bible/matthew/11#v11)</sup> Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he.
 
@@ -383,7 +383,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - the kingdom of heaven suffereth violence: The Israelites are the kingdom of heaven. The Most High got order out there in heavens. The chaotic madness is here on this earth.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:17:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4645s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:17:27](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4647s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -394,14 +394,14 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - the kingdom of God is within you: So the kingdom of God is within the Israelites, so we just need power to establish it.
 
 
-**[Acts 1:6](/bible/acts/1#v6)**  *[[1:18:10](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4690s)]*
+**[Acts 1:6](/bible/acts/1#v6)**  *[[1:19:12](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4752s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
 - restore again the kingdom to Israel: That's the day that we was talking about in Thessalonians. That's why the Christ said, don't be deceived, it shall not come, because the whole nation of Israel had to go completely down, and that devil, the white man, the man of sin, has to be revealed. So what were they asking for? They said, we want the power back to get these Romans out of here. We want our kingdom back.
 
 
-**[Revelation 12:1-4](/bible/revelation/12#v1)**  *[[1:19:37](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4777s)]*
+**[Revelation 12:1-4](/bible/revelation/12#v1)**  *[[1:20:06](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=4806s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
@@ -446,7 +446,7 @@ Reading from *Puerto Rico: The Flame of Resistance*  *[[56:43](https://www.youtu
 - for to devour her child as soon as it was born: What's the child that they were looking to devour? Christ.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[1:24:07](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5047s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[1:24:50](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5090s)]*
 
 > <sup>[13](/bible/matthew/2#v13)</sup> And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.
 
@@ -470,7 +470,7 @@ Reading from *Herod: King of the Jews and Friend of the Romans* by Peter Richard
 
 <div class="reading">
 
-Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5313s)]*
+Reading from *Picture History of Jewish Civilization*  *[[1:30:17](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5417s)]*
 
 > Antipater's son Herod was appointed governor of Galilee
 
@@ -479,7 +479,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 </div>
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:31:15](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5475s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:31:29](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5489s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -488,7 +488,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - which had been brought up with Herod: Because Herod was learning how to be a Jew. So they were brought up together because they were converts.
 
 
-**[Revelation 12:5-6](/bible/revelation/12#v5)**  *[[1:32:58](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5578s)]*
+**[Revelation 12:5-6](/bible/revelation/12#v5)**  *[[1:33:17](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5597s)]*
 
 > <sup>[5](/bible/revelation/12#v5)</sup> And she brought forth a man child, who was to rule all nations with a rod of iron: and her child was caught up unto God, and to his throne.
 
@@ -503,16 +503,16 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - a thousand two hundred and threescore days: Twelve hundred and sixty days. That represents three and a half years.
 
 
-*[[1:36:10](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5770s)]* Who's the children of Esau? Rome. So the Idumeans is the Romans; that's the so-called white people, the red dragon that was occupying our land. That's the same ones that Christ cursed out when he said that you are not the Jews, you are the synagogue of Satan. So when they're attacking Kyrie Irving, and they're attacking Ye, these brothers, they're attacking them because they don't want them to know what we just read.
+*[[1:36:30](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5790s)]* Who's the children of Esau? Rome. So the Idumeans is the Romans; that's the so-called white people, the red dragon that was occupying our land. That's the same ones that Christ cursed out when he said that you are not the Jews, you are the synagogue of Satan. So when they're attacking Kyrie Irving, and they're attacking Ye, these brothers, they're attacking them because they don't want them to know what we just read.
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:38:32](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5912s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:38:48](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5928s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
 - which spiritually is called Sodom and Egypt: This spiritual Sodom and spiritual Egypt is America and the rest of our captivity, but it's mainly here. This is the valley of the dry bones; that's where we're at.
 
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[1:39:57](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=5997s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[1:40:26](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6026s)]*
 
 > <sup>[14](/bible/revelation/12#v14)</sup> And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
 
@@ -523,7 +523,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - for a time, and times, and half a time: That's the three and a half again. Do y'all see the numbers connecting?
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:42:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6145s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:42:56](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6176s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -534,7 +534,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - until he have destroyed thee: Until he have destroyed us, till we don't even want freedom anymore. That's what we was reading about: repression. That's how these scriptures connect. Who did it happen to? Only us. You're the Jews.
 
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:44:37](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6277s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[1:45:26](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6326s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
@@ -545,7 +545,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - which accused them before our God day and night: They accuse the real Jews in their synagogues, in the synagogue of Satan, by keeping in place that we never return to the Most High. That's what they're praying for when they go in there: that the real Jews never wake up.
 
 
-**[Psalms 83:5-6](/bible/psalms/83#v5)**  *[[1:47:00](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6420s)]*
+**[Psalms 83:5-6](/bible/psalms/83#v5)**  *[[1:47:33](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6453s)]*
 
 > <sup>[5](/bible/psalms/83#v5)</sup> For they have consulted together with one consent: they are confederate against thee:
 
@@ -556,7 +556,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - The tabernacles of Edom: The tabernacles of the white man, the tabernacles of Rome, the tabernacles of Edom, Idumea, and they're all the same people.
 
 
-**[Psalms 83:3](/bible/psalms/83#v3)**  *[[1:47:44](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6464s)]*
+**[Psalms 83:3](/bible/psalms/83#v3)**  *[[1:48:04](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6484s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -565,7 +565,7 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - and consulted against thy hidden ones: The Bible says that these are the Israelites, and they are hidden, meaning, who knows the real Jews? Who knows where they're at?
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:50:17](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6617s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:50:07](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6607s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -574,14 +574,14 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - I would make the remembrance of them to cease from among men: So that means nobody's going to really point to the real Jews and say, you're the Jews.
 
 
-**[Psalms 83:4](/bible/psalms/83#v4)**  *[[1:51:08](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6668s)]*
+**[Psalms 83:4](/bible/psalms/83#v4)**  *[[1:51:10](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6670s)]*
 
 > <sup>[4](/bible/psalms/83#v4)</sup> They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
 - that the name of Israel may be no more in remembrance: So our nationality is a mystery, is hidden. That's not these people that you call Jews. They are impostors, straight up.
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:51:08](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6668s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:52:02](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6722s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -590,11 +590,11 @@ Reading from *Picture History of Jewish Civilization*  *[[1:28:33](https://www.y
 - my people doth not consider: Because the repression made us stop even asking. We don't even ask anymore, because the repression on us was so great, we gave up.
 
 
-*[[1:52:53](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6773s)]* When an enemy looks to conquer a nation, they must learn everything about that nation, take away that very thing that united them in the first place. They'll give you the Bible, but they will lie on it, because they know that we're spiritually connected to it. That's how they got us to celebrate Christmas. That's how they get us to celebrate pagan holidays. The Christian churches are more like precincts to make sure that we stay sleep. These churches are more like enemy precincts, in our communities, to make sure that we stay sleep, and the preacher is the captain of the precinct.
+*[[1:53:12](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6792s)]* When an enemy looks to conquer a nation, they must learn everything about that nation, take away that very thing that united them in the first place. They'll give you the Bible, but they will lie on it, because they know that we're spiritually connected to it. That's how they got us to celebrate Christmas. That's how they get us to celebrate pagan holidays. The Christian churches are more like precincts to make sure that we stay sleep. These churches are more like enemy precincts, in our communities, to make sure that we stay sleep, and the preacher is the captain of the precinct.
 
 <div class="reading">
 
-Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=6965s)]*
+Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:57](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=7017s)]*
 
 > A free negro of the African race whose ancestors were brought to this country and sold as slaves is not a citizen within the meaning of the Constitution of the United States.
 
@@ -619,7 +619,7 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 </div>
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[2:10:49](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=7849s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[2:10:52](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=7852s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -628,7 +628,7 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 - even with a sore destruction: Because at the end of the deal we gonna get destroyed, like the scripture say: come out of her, my people, that you be not partakers of her sins. If we don't learn that, we're going to be destroyed with this place. What the hell you want to save this place for? We'll abide by the laws. The Lord said obey the powers that be, but we're doing that because we want God to send Christ to get the hell out of it and let this damn place burn the hell up.
 
 
-**[Matthew 11:13-14](/bible/matthew/11#v13)**  *[[2:13:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8005s)]*
+**[Matthew 11:13-14](/bible/matthew/11#v13)**  *[[2:13:42](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8022s)]*
 
 > <sup>[13](/bible/matthew/11#v13)</sup> For all the prophets and the law prophesied until John.
 
@@ -639,7 +639,7 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 - this is Elias, which was for to come: Elias, a Greek way of spelling Elijah. The spirit of Elijah was going to come back in the last days to bring us back to our Father.
 
 
-**[Revelation 7:1](/bible/revelation/7#v1)**  *[[2:16:01](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8161s)]*
+**[Revelation 7:1](/bible/revelation/7#v1)**  *[[2:16:30](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8190s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -650,7 +650,7 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 - nor on any tree: Because when that fire comes, it's going to burn these trees up. That's what we just read over here in Malachi.
 
 
-**[Revelation 7:2-4](/bible/revelation/7#v2)**  *[[2:17:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8245s)]*
+**[Revelation 7:2-4](/bible/revelation/7#v2)**  *[[2:17:54](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8274s)]*
 
 > <sup>[2](/bible/revelation/7#v2)</sup> And I saw another angel ascending from the east, having the seal of the living God: and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea,
 
@@ -673,7 +673,7 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 - and there were sealed: So how are they going to wake up? They got to be taught; that's what our job is. When the Israelites fully wake up, when that last person wake up, he's going to make them press the button to destroy each other. That's how great you are. So literally it's us that's holding this thing back. So we realize that we're Public Enemy Number One for real, because we got this Bible.
 
 
-**[Malachi 4:1-6](/bible/malachi/4#v1)**  *[[2:23:27](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8607s)]*
+**[Malachi 4:1-6](/bible/malachi/4#v1)**  *[[2:23:41](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8621s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
@@ -702,17 +702,17 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 - lest I come and smite the earth with a curse: I have to do this before I tell the angels to let those four kingdoms shoot their weapons. You see why these people don't want to play with us? Because we tear their ass up in this Bible.
 
 
-*[[2:29:22](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8962s)]* **In The News: Martin Luther King: "We say to America is be true to what you said on paper."** — This is why he tried to tell us. He tried to tell us. Not only him: Malcolm, and rappers.
+*[[2:29:40](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8980s)]* **In The News: Martin Luther King: "We say to America is be true to what you said on paper."** — This is why he tried to tell us. He tried to tell us. Not only him: Malcolm, and rappers.
 
-*[[2:29:50](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=8990s)]* **In The News: Martin Luther King: "Maybe I could understand some of these illegal injunctions."** — Like Draconian laws: they just come against us to just shut us down for nothing. A hate group, that's another example. They call us a hate group; we ain't advocating nothing, no violence on nobody, but they will create and manufacture a label.
+*[[2:30:02](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9002s)]* **In The News: Martin Luther King: "Maybe I could understand some of these illegal injunctions."** — Like Draconian laws: they just come against us to just shut us down for nothing. A hate group, that's another example. They call us a hate group; we ain't advocating nothing, no violence on nobody, but they will create and manufacture a label.
 
-*[[2:30:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9025s)]* **In The News: Martin Luther King: "Somewhere I read of the freedom of assembly."** — Special immunities, and those things do not apply to us. That's the reason why they treat us the way they treat us.
+*[[2:30:49](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9049s)]* **In The News: Martin Luther King: "Somewhere I read of the freedom of assembly."** — Special immunities, and those things do not apply to us. That's the reason why they treat us the way they treat us.
 
-*[[2:31:25](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9085s)]* **In The News: Martin Luther King: "I've been to the mountaintop."** — You wanna know what he's really saying? He knows that we're the Jews. He said it doesn't matter with me now; he was looking death in the face. You know, they killed him the very next day.
+*[[2:31:49](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9109s)]* **In The News: Martin Luther King: "I've been to the mountaintop."** — You wanna know what he's really saying? He knows that we're the Jews. He said it doesn't matter with me now; he was looking death in the face. You know, they killed him the very next day.
 
-*[[2:33:17](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9197s)]* **In The News: CBS News: "The Reverend Martin Luther King Jr. was shot to death by an assassin late today as he stood on a balcony in Memphis, Tennessee."** — That was on April 3rd, 1968. They killed him April 4th, the very next day. That was the assassination. You're not allowed to say that; you're not allowed to bring this truth out.
+*[[2:34:21](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9261s)]* **In The News: CBS News: "The Reverend Martin Luther King Jr. was shot to death by an assassin late today as he stood on a balcony in Memphis, Tennessee."** — That was on April 3rd, 1968. They killed him April 4th, the very next day. That was the assassination. You're not allowed to say that; you're not allowed to bring this truth out.
 
-**[Revelation 11:11-14](/bible/revelation/11#v11)**  *[[2:34:37](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9277s)]*
+**[Revelation 11:11-14](/bible/revelation/11#v11)**  *[[2:34:44](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9284s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -737,7 +737,7 @@ Reading from *Dred Scott v. Sandford*, December term 1856  *[[1:56:05](https://w
 
 ## In Closing
 
-*[[2:37:21](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9441s)]* So with that we say shalom. We'll deal with part two later on; it'll be announced. Get ready for Bishop Nathanyel. And we say shalom.
+*[[2:38:00](https://www.youtube.com/watch?v=WSJJCCPHEoE&t=9480s)]* So with that we say shalom. We'll deal with part two later on; it'll be announced. Get ready for Bishop Nathanyel. And we say shalom.
 
 ---
 

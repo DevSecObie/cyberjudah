@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 
 ## Introduction
 
-*[[13:11](https://www.youtube.com/watch?v=eUTczC9DiVM&t=791s)]* Happy Sabbath, Israel. I hope you're all doing fine out there. Okay, now today topic that I'm going to touch on is the elect be deceived. All right, the elect cannot be deceived. We all wanna be of that number, we all wanna be the elect. But guess what, the elect, they going to endure these commandments, they're going to do what's right. If you fall, guess what, you're going to rise, you're gonna rise up back if you is of the elect. Guess what, nobody gonna be able to confuse you with no doctrines, no heresies. You are not going to be confused if you are of the elect. All right, so first and foremost, who is the elect? Because a lot of the time, you know, we be on Clubhouse, we hear the Christians, the old Christians, always running around talking about once you believe you are of the elect, or anybody could be of the elect. But let's see who are the elect.
+*[[13:46](https://www.youtube.com/watch?v=eUTczC9DiVM&t=826s)]* Happy Sabbath, Israel. I hope you're all doing fine out there. Okay, now today topic that I'm going to touch on is the elect be deceived. All right, the elect cannot be deceived. We all wanna be of that number, we all wanna be the elect. But guess what, the elect, they going to endure these commandments, they're going to do what's right. If you fall, guess what, you're going to rise, you're gonna rise up back if you is of the elect. Guess what, nobody gonna be able to confuse you with no doctrines, no heresies. You are not going to be confused if you are of the elect. All right, so first and foremost, who is the elect? Because a lot of the time, you know, we be on Clubhouse, we hear the Christians, the old Christians, always running around talking about once you believe you are of the elect, or anybody could be of the elect. But let's see who are the elect.
 
 ## Scriptures Opened
 
-**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[15:29](https://www.youtube.com/watch?v=eUTczC9DiVM&t=929s)]*
+**[Isaiah 45:4](/bible/isaiah/45#v4)**  *[[15:44](https://www.youtube.com/watch?v=eUTczC9DiVM&t=944s)]*
 
 > <sup>[4](/bible/isaiah/45#v4)</sup> For Jacob my servant’s sake, and Israel mine elect, I have even called thee by thy name: I have surnamed thee, though thou hast not known me.
 
@@ -32,14 +32,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - I have surnamed thee: And he surnamed us that name, a prince, a power.
 
 
-**[Isaiah 65:9](/bible/isaiah/65#v9)**  *[[16:28](https://www.youtube.com/watch?v=eUTczC9DiVM&t=988s)]*
+**[Isaiah 65:9](/bible/isaiah/65#v9)**  *[[16:57](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1017s)]*
 
 > <sup>[9](/bible/isaiah/65#v9)</sup> And I will bring forth a seed out of Jacob, and out of Judah an inheritor of my mountains: and mine elect shall inherit it, and my servants shall dwell there.
 
 - And mine elect shall inherit it, and my servants shall dwell there: So God says his elect is gonna inherit it. His elect and his servants is who? Is the children of Israel. That's who God's elect is, that's who God's servant is. All right, ain't nothing change.
 
 
-**[1 Peter 1:1](/bible/1-peter/1#v1)**  *[[17:33](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1053s)]*
+**[1 Peter 1:1](/bible/1-peter/1#v1)**  *[[17:55](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1075s)]*
 
 > <sup>[1](/bible/1-peter/1#v1)</sup> Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - Elect according to the foreknowledge of God the Father: Okay, we just read in Isaiah who is God's elect: God's elect is Israel. We became strangers when we was taken out of the land under the Babylonians, and we was living in all these different countries. Okay, so when you hear the word stranger, it's just talking about Israelite foreigners, that's all it's talking about.
 
 
-**[Genesis 22:18](/bible/genesis/22#v18)**  *[[23:01](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1381s)]*
+**[Genesis 22:18](/bible/genesis/22#v18)**  *[[23:48](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1428s)]*
 
 > <sup>[18](/bible/genesis/22#v18)</sup> And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - And in thy seed shall all the nations of the earth be blessed: And the seed there is talking about Christ, okay, that's who the seed is talking about. So it says, and in thy seed, which is Christ, shall all the nations of the earth be blessed. All the nations, meaning all those Israelites that is scattered throughout the four corners of the earth, we gonna be blessed through Christ.
 
 
-**[Acts 3:26](/bible/acts/3#v26)**  *[[26:48](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1608s)]*
+**[Acts 3:26](/bible/acts/3#v26)**  *[[26:55](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1615s)]*
 
 > <sup>[26](/bible/acts/3#v26)</sup> Unto you first God, having raised up his Son Jesus, sent him to bless you, in turning away every one of you from his iniquities.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - In turning away every one of you from his iniquities: So you all see what the blessings is: the blessing is that we should turn away from our sins. The blessing is that you stop being an adulterer, okay, that's the blessing. The blessing is that you stop being a homosexual, the blessing is that you stop being a lesbian. Okay, and that blessing is him sending Christ to die for our sins, that we may be able to repent.
 
 
-**[Matthew 24:31](/bible/matthew/24#v31)**  *[[28:34](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1714s)]*
+**[Matthew 24:31](/bible/matthew/24#v31)**  *[[29:27](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1767s)]*
 
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - From one end of heaven to the other: The blessing was that in thy seed all the nations of the earth be blessed. Why? Because Israel would have been scattered into all the nations, to the four corners of the earth, right? And that blessing is that me and you, brothers, we are able to repent. Used to be a Christian, used to worship white Jesus? Guess what, you could repent today.
 
 
-**[Matthew 24:24](/bible/matthew/24#v24)**  *[[32:56](https://www.youtube.com/watch?v=eUTczC9DiVM&t=1976s)]*
+**[Matthew 24:24](/bible/matthew/24#v24)**  *[[33:34](https://www.youtube.com/watch?v=eUTczC9DiVM&t=2014s)]*
 
 > <sup>[24](/bible/matthew/24#v24)</sup> For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - And shall shew great signs and wonders: So the great signs and wonders, what is the great signs and wonders that they're going to show? Okay, the prophet is talking about these leaders in society, the prophet is talking about these politicians, all of them. Most of them faith healers is bogus, man. You know them things is not real, because if it's real, when the coronavirus hit, where were all these pastors? They were dying, and they were quarantined, and they were hiding in the house too. Why they didn't go in the church and heal everybody in the church of the coronavirus?
 
 
-**[1 Timothy 6:20-21](/bible/1-timothy/6#v20)**  *[[42:46](https://www.youtube.com/watch?v=eUTczC9DiVM&t=2566s)]*
+**[1 Timothy 6:20-21](/bible/1-timothy/6#v20)**  *[[43:43](https://www.youtube.com/watch?v=eUTczC9DiVM&t=2623s)]*
 
 > <sup>[20](/bible/1-timothy/6#v20)</sup> O Timothy, keep that which is committed to thy trust, avoiding profane and vain babblings, and oppositions of science falsely so called:
 
@@ -135,14 +135,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - Which some professing have erred concerning the faith: All right, so the point is, the signs and wonders, that's why I wanted to explain what is the signs and wonders. The signs and wonders is going into what? Is going into science. Okay, that's how they work their miracles, and I'm gonna show you all that.
 
 
-**[Revelation 13:13](/bible/revelation/13#v13)**  *[[54:29](https://www.youtube.com/watch?v=eUTczC9DiVM&t=3269s)]*
+**[Revelation 13:13](/bible/revelation/13#v13)**  *[[54:53](https://www.youtube.com/watch?v=eUTczC9DiVM&t=3293s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
 - And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men: I'm going to show you all a wonder that Esau did. This is talking about Esau technology, this is talking about Esau science. This is talking about when America dropped that atom bomb on Hiroshima and Nagasaki. When John the Revelator saw this, he literally saw that bomb being dropped on that country, you understand what I'm saying, on Japan. John the Revelator literally saw that, and when he saw that he said that's a wonder. So when America dropped the atom bomb on Japan, that was called a wonder.
 
 
-**[Matthew 24:24](/bible/matthew/24#v24)**  *[[56:17](https://www.youtube.com/watch?v=eUTczC9DiVM&t=3377s)]*
+**[Matthew 24:24](/bible/matthew/24#v24)**  *[[56:29](https://www.youtube.com/watch?v=eUTczC9DiVM&t=3389s)]*
 
 > <sup>[24](/bible/matthew/24#v24)</sup> For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - Insomuch that, if it were possible, they shall deceive the very elect: The scripture says if it was possible they're going to deceive the elect, but the elect cannot be deceived. Understand that there's a group of brothers and sisters, and they're gonna repent, and they're gonna do what's right, and they're gonna go through things, and they're gonna overcome, and they're gonna endure. That's who the elect is.
 
 
-**[Isaiah 47:1-5](/bible/isaiah/47#v1)**  *[[1:07:29](https://www.youtube.com/watch?v=eUTczC9DiVM&t=4049s)]*
+**[Isaiah 47:1-5](/bible/isaiah/47#v1)**  *[[1:07:34](https://www.youtube.com/watch?v=eUTczC9DiVM&t=4054s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - For thou shalt no more be called, The lady of kingdoms: The lady of kingdoms: when we read Revelation, they talk about she that sitteth upon many waters. It's talking about America. When you pull up in New York, you see the Statue of Liberty: that's what she represents.
 
 
-**[Isaiah 47:6-9](/bible/isaiah/47#v6)**  *[[1:16:38](https://www.youtube.com/watch?v=eUTczC9DiVM&t=4598s)]*
+**[Isaiah 47:6-9](/bible/isaiah/47#v6)**  *[[1:17:14](https://www.youtube.com/watch?v=eUTczC9DiVM&t=4634s)]*
 
 > <sup>[6](/bible/isaiah/47#v6)</sup> I was wroth with my people, I have polluted mine inheritance, and given them into thine hand: thou didst shew them no mercy; upon the ancient hast thou very heavily laid thy yoke.
 
@@ -255,21 +255,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - And for the great abundance of thine enchantments: The enchantments that Esau have done all over the earth. Christopher Columbus discover the world, okay, teachers in the schools. He came here and stole the land, he stole the land from the North American Indian, then he come and say Christopher Columbus discover the land. Okay, when it comes to evil we accept it; a lot of our people accept it. But some of us gonna be like Job. We gonna prophesy against that evil stuff, man.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:33:27](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5607s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:33:51](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5631s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
 - Let no man deceive you by any means: So you all see, Edom is the daughter of Babylon. The daughter of Babylon is talking about America. If you are deceived, you are not of the elect. That's if it's possible, but it's not possible to deceive the elect.
 
 
-**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[1:34:27](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5667s)]*
+**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[1:34:43](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5683s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
 - Even him, whose coming is after the working of Satan: So whose coming is after the working of Satan, who this is talking about? America, America, America. Meaning Satan set that person up, Satan gave him the seat of authority and power.
 
 
-**[Revelation 13:2-4](/bible/revelation/13#v2)**  *[[1:35:23](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5723s)]*
+**[Revelation 13:2-4](/bible/revelation/13#v2)**  *[[1:36:03](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5763s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
@@ -290,7 +290,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - And they worshipped the dragon which gave power unto the beast: So the dragon is the devil, and the devil gave the white man his power, that same power that he was given to Christ, and Christ denied it. Guess what, Satan gave that power to who? To the so-called white man. He able to build airplanes, go to the moon, he's able to come up with all these technology and science, all of that. Okay, America was given his power by Satan.
 
 
-**[2 Thessalonians 2:9-12](/bible/2-thessalonians/2#v9)**  *[[1:39:53](https://www.youtube.com/watch?v=eUTczC9DiVM&t=5993s)]*
+**[2 Thessalonians 2:9-12](/bible/2-thessalonians/2#v9)**  *[[1:40:01](https://www.youtube.com/watch?v=eUTczC9DiVM&t=6001s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
@@ -323,7 +323,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - But had pleasure in unrighteousness: And because you all had pleasure in unrighteousness. Okay, what is unrighteousness? Unrighteousness is when you go against God's laws. That is unrighteousness.
 
 
-**[Romans 11:7](/bible/romans/11#v7)**  *[[1:49:13](https://www.youtube.com/watch?v=eUTczC9DiVM&t=6553s)]*
+**[Romans 11:7](/bible/romans/11#v7)**  *[[1:50:20](https://www.youtube.com/watch?v=eUTczC9DiVM&t=6620s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - And the rest were blinded: That blinded is that strong delusion that's put on our people. Why? Because you don't have a love for the truth. You understand, you love Esau, you love the white man, you love Babylon the great. As I said, the elect cannot be confused. They're gonna make mistakes, but they're gonna fix it, you understand.
 
 
-**[Ephesians 1:4-5](/bible/ephesians/1#v4)**  *[[1:51:53](https://www.youtube.com/watch?v=eUTczC9DiVM&t=6713s)]*
+**[Ephesians 1:4-5](/bible/ephesians/1#v4)**  *[[1:52:28](https://www.youtube.com/watch?v=eUTczC9DiVM&t=6748s)]*
 
 > <sup>[4](/bible/ephesians/1#v4)</sup> According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love:
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - Having predestinated us unto the adoption of children by Jesus Christ to himself: So we were predestined, those of us that is of the elect. We was predestined and we were chosen from the foundation. If you're of the elect, nobody could trick you and fool you.
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[1:56:53](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7013s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[1:59:06](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7146s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
@@ -364,7 +364,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - Who were before of old ordained to this condemnation: So some brothers is ordained for condemnation. Before of old: of when? Before the foundation of the world. Ordained meaning it's written: this brother right here, he's gonna be a demon, he's gonna come up with this heresy, he gonna do this and he gonna do that; this sister right here, she's gonna do that. That's what it means: it was preordained. Some of you all are preordained to be demons, and as you all rise up, we gonna handle you all, you understand.
 
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[2:01:04](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7264s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[2:01:28](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7288s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
@@ -389,14 +389,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
     They're going to deceive the elect, but it's not possible to deceive the elect. Why? Because the elect was preordained from the beginning, before the world were created, you'll understand. And if you are of that elect, you're going to do what's right. If you fall, you make a mistake, you're going to repent, and you're going to fix it, you understand. Now check it: if you and your husband is of the elect, when you're going through problems, guess what that husband gonna do or that wife gonna do? They both gonna apply the scriptures. The sister gonna say, you know what, the Bible says my husband is my head, I'm going to listen to that. Same thing with you brothers, man. If your wife used to rule over you, guess what, you're going to put on the spirit of Christ, you ain't gonna be a simp no more, you're gonna rule your house. So that's why I say, if you're of the elect, you want to apply what these scriptures say, you want to apply it.
 
 
-**[Jude 1:4](/bible/jude/1#v4)**  *[[2:06:31](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7591s)]*
+**[Jude 1:4](/bible/jude/1#v4)**  *[[2:06:35](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7595s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
 - Who were before of old ordained to this condemnation: So there is some people that is ordained for condemnation, that is condemned. We don't condemn brothers and sisters, but your actions that you do, that determine whether you condemned or not, you understand. But there is some brothers and sisters that was preordained to be condemned, like Judas. It's nothing Judas could do; it was preordained. Okay, so Judas had to do what he had to do.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[2:07:22](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7642s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[2:08:18](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7698s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -407,7 +407,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "deceit", "edom-esau", "sabba
 - And acceptable men in the furnace of adversity: Now let me show you all one thing about the elect, right: the elect, they're gonna go through that fire. The elect gonna be tried on every level. You brothers gonna be tried in the congregation, you're gonna be tried amongst friends, that you call friends in the truth, you're gonna be tried in your house with your wife, you're gonna be tried with your kids, you understand. You're not going to go back into the world no matter what you go through; you're going to stay and fight. Now I see a lot of brothers leave up over here talking crap. I'm like, yo, you know what I mean, guess what, they were preordained to do that.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:11:11](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7871s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:11:24](https://www.youtube.com/watch?v=eUTczC9DiVM&t=7884s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 

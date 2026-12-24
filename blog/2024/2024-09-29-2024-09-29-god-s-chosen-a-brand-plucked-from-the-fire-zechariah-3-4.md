@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "passover-feasts", "praye
 
 ## Introduction
 
-*[[8:26](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=506s)]* All Praises. How are you sisters doing this Sabbath day? I'm sorry, brothers, how you doing? Good. All Praises. Today is a much needed day. I know we always look forward to Feast of Tabernacles or Passover, however the day of atonement is the day that we all need. When we get in trouble, whether it's with family, our jobs, when things go wrong, always ask yourself, Lord, what did I do? And that's when you self-examine. Nine times out of 10 you know what you did. We know what we've done, and it's time to repent. So the best thing to do is confess. These type of things will continue until you take accountability. That goes for all of us, me too.
+*[[8:22](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=502s)]* All Praises. How are you sisters doing this Sabbath day? I'm sorry, brothers, how you doing? Good. All Praises. Today is a much needed day. I know we always look forward to Feast of Tabernacles or Passover, however the day of atonement is the day that we all need. When we get in trouble, whether it's with family, our jobs, when things go wrong, always ask yourself, Lord, what did I do? And that's when you self-examine. Nine times out of 10 you know what you did. We know what we've done, and it's time to repent. So the best thing to do is confess. These type of things will continue until you take accountability. That goes for all of us, me too.
 
 ## Scriptures Opened
 
-**[Isaiah 44:1](/bible/isaiah/44#v1)**  *[[10:56](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=656s)]*
+**[Isaiah 44:1](/bible/isaiah/44#v1)**  *[[11:00](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=660s)]*
 
 > <sup>[1](/bible/isaiah/44#v1)</sup> Yet now hear, O Jacob my servant; and Israel, whom I have chosen:
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "passover-feasts", "praye
 - The time is not come: The Lord sent the prophet Haggai to prophesy to Zerubbabel and to Joshua the high priest. They were given a job to do. They fell back and started to fall, what I call battle fatigue. That's what Zerubbabel and Joshua was saying. They were saying because of so much turmoil and affliction it was not time for the temple to be rebuilt. So the Lord sent Haggai to tell them you're wrong, and this is the time.
 
 
-**[Haggai 1:4-6](/bible/haggai/1#v4)**  *[[15:51](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=951s)]*
+**[Haggai 1:4-6](/bible/haggai/1#v4)**  *[[15:54](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=954s)]*
 
 > <sup>[4](/bible/haggai/1#v4)</sup> Is it time for you, O ye, to dwell in your cieled houses, and this house lie waste?
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "passover-feasts", "praye
 
 <div class="reading">
 
-Reading from Man-made religions (on screen)  *[[26:57](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=1617s)]*
+Reading from Man-made religions (on screen)  *[[27:17](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=1637s)]*
 
 > Created the Mormons religion in 1830: Joseph Smith.
 >
@@ -108,9 +108,9 @@ Reading from Man-made religions (on screen)  *[[26:57](https://www.youtube.com/w
 </div>
 
 
-*[[28:37](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=1717s)]* **Their secret plots** — 25 black faith leaders leading the charge that you should be following: some of them are part of the LGBT community. And if that don't work, they always got politics as a part of their popular persuasions. And if that don't work, hell, we can always use force. And the Pope, the mother of harlots, the false prophet that the Bible speaks of. Christians United for Israel, where they send all their monies, or large chunk of it at least, to the support of the false state of Israel set up in 1948. You got this demon of the Anti-Defamation League, which these so-called Israelis put up to slander anyone that criticizes the fake state of Israel.
+*[[28:56](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=1736s)]* **Their secret plots** — 25 black faith leaders leading the charge that you should be following: some of them are part of the LGBT community. And if that don't work, they always got politics as a part of their popular persuasions. And if that don't work, hell, we can always use force. And the Pope, the mother of harlots, the false prophet that the Bible speaks of. Christians United for Israel, where they send all their monies, or large chunk of it at least, to the support of the false state of Israel set up in 1948. You got this demon of the Anti-Defamation League, which these so-called Israelis put up to slander anyone that criticizes the fake state of Israel.
 
-**[Zechariah 3:1](/bible/zechariah/3#v1)**  *[[32:01](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=1921s)]*
+**[Zechariah 3:1](/bible/zechariah/3#v1)**  *[[32:05](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=1925s)]*
 
 > <sup>[1](/bible/zechariah/3#v1)</sup> And he shewed me Joshua the high priest standing before the angel of the Lord, and Satan standing at his right hand to resist him.
 
@@ -142,14 +142,14 @@ Reading from Man-made religions (on screen)  *[[26:57](https://www.youtube.com/w
 - and sin, when: Now that's not just a one time thing. This is years after years after. This is why the day of atonement is so, so important.
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[41:17](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=2477s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[41:19](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=2479s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
 - but now much: A brother was dealing with fornication. I said do you do that in our midst, or when you're not around us? He goes, when I'm not around you guys. I said exactly. Everybody in here is a righteous Israelite 101 amongst each other. But what about when there's no believers around you? In our absence, that's when we got to be strongest.
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[43:09](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=2589s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[43:12](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=2592s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -169,7 +169,7 @@ Reading from Man-made religions (on screen)  *[[26:57](https://www.youtube.com/w
 - so that ye cannot: We want to do the commandments. We want to walk perfect, but Paul is saying that's a hard thing to do in this world. There's so much opposition against us, spiritually and physically.
 
 
-**[Wisdom of Solomon 9:15](/bible/wisdom-of-solomon/9#v15)**  *[[47:48](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=2868s)]*
+**[Wisdom of Solomon 9:15](/bible/wisdom-of-solomon/9#v15)**  *[[47:52](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=2872s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/9#v15)</sup> For the corruptible body presseth down the soul, and the earthy tabernacle weigheth down the mind that museth upon many things.
 
@@ -198,7 +198,7 @@ Reading from Man-made religions (on screen)  *[[26:57](https://www.youtube.com/w
 - We have sinned: So that's the part where Paul said O wretched man that I am. Some of you men and some of you sisters don't believe you're wretched. Some of you really think you're holy. We're all still broken, trying to be fixed, from the teachers on down.
 
 
-**[Zechariah 3:2](/bible/zechariah/3#v2)**  *[[56:26](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3386s)]*
+**[Zechariah 3:2](/bible/zechariah/3#v2)**  *[[56:36](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3396s)]*
 
 > <sup>[2](/bible/zechariah/3#v2)</sup> And the Lord said unto Satan, The Lord rebuke thee, O Satan; even the Lord that hath chosen Jerusalem rebuke thee: is not this a brand plucked out of the fire?
 
@@ -220,7 +220,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 </div>
 
 
-**[Amos 4:11](/bible/amos/4#v11)**  *[[59:01](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3541s)]*
+**[Amos 4:11](/bible/amos/4#v11)**  *[[59:05](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3545s)]*
 
 > <sup>[11](/bible/amos/4#v11)</sup> I have overthrown some of you, as God overthrew Sodom and Gomorrah, and ye were as a firebrand plucked out of the burning: yet have ye not returned unto me, saith the Lord.
 
@@ -236,7 +236,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - one man among: So brothers, you got to realize how special you are. You men in here are one of a thousand. The Lord could have raised up other people from other countries, other locations, but no, he said I'm going start here.
 
 
-**[Job 33:23-24](/bible/job/33#v23)**  *[[1:01:48](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3708s)]*
+**[Job 33:23-24](/bible/job/33#v23)**  *[[1:01:52](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3712s)]*
 
 > <sup>[23](/bible/job/33#v23)</sup> If there be a messenger with him, an interpreter, one among a thousand, to shew unto man his uprightness:
 
@@ -260,7 +260,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - Having predestinated us: It was predestined. You have Christians say there's no such thing as predestination. It's in the Bible. So it was predestined that we would be adopted back into this truth again by Jesus Christ.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:06:26](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3986s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:06:30](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=3990s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -292,35 +292,35 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - they shall say: So rebuking Satan, in relation to us being chosen, God's elect: the Lord is defending and protecting his chosen people, that's you and me, from the accusations of the adversary.
 
 
-**[Matthew 22:11](/bible/matthew/22#v11)**  *[[1:13:25](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4405s)]*
+**[Matthew 22:11](/bible/matthew/22#v11)**  *[[1:13:28](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4408s)]*
 
 > <sup>[11](/bible/matthew/22#v11)</sup> And when the king came in to see the guests, he saw there a man which had not on a wedding garment:
 
 - a man which: So this man did not have on a wedding garment, meaning his spirit wasn't right. That wedding garment means we're clothed with God's laws.
 
 
-**[Isaiah 64:6](/bible/isaiah/64#v6)**  *[[1:13:59](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4439s)]*
+**[Isaiah 64:6](/bible/isaiah/64#v6)**  *[[1:14:01](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4441s)]*
 
 > <sup>[6](/bible/isaiah/64#v6)</sup> But we are all as an unclean thing, and all our righteousnesses are as filthy rags; and we all do fade as a leaf; and our iniquities, like the wind, have taken us away.
 
 - all our righteousnesses: So that's why none of us can boast. No man, no woman can boast of how holy you are, or you think you are.
 
 
-**[Ephesians 5:27](/bible/ephesians/5#v27)**  *[[1:14:31](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4471s)]*
+**[Ephesians 5:27](/bible/ephesians/5#v27)**  *[[1:14:34](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4474s)]*
 
 > <sup>[27](/bible/ephesians/5#v27)</sup> That he might present it to himself a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish.
 
 - not having spot: That which translates to sin: not having adultery or thievery, not having witchcraft or child molestation, not having hatred or malice or guile, deceit.
 
 
-**[Zechariah 3:4](/bible/zechariah/3#v4)**  *[[1:15:29](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4529s)]*
+**[Zechariah 3:4](/bible/zechariah/3#v4)**  *[[1:15:38](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4538s)]*
 
 > <sup>[4](/bible/zechariah/3#v4)</sup> And he answered and spake unto those that stood before him, saying, Take away the filthy garments from him. And unto him he said, Behold, I have caused thine iniquity to pass from thee, and I will clothe thee with change of raiment.
 
 - Behold, I have caused: What was his iniquity? He gave up. Joshua stopped doing what God commanded him to do.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[1:16:30](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4590s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[1:16:34](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4594s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
@@ -345,14 +345,14 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - who walk not after: There's no condemnation to those men and women who walk not after sin but after the spirit of Christ. That's the New Covenant.
 
 
-**[1 John 1:5](/bible/1-john/1#v5)**  *[[1:22:33](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4953s)]*
+**[1 John 1:5](/bible/1-john/1#v5)**  *[[1:22:38](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4958s)]*
 
 > <sup>[5](/bible/1-john/1#v5)</sup> This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.
 
 - God is light: It says God is light, and means God is law. It don't mean, oh, it's just a light. It means law.
 
 
-**[1 John 1:7](/bible/1-john/1#v7)**  *[[1:23:16](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4996s)]*
+**[1 John 1:7](/bible/1-john/1#v7)**  *[[1:23:19](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=4999s)]*
 
 > <sup>[7](/bible/1-john/1#v7)</sup> But if we walk in the light, as he is in the light, we have fellowship one with another, and the blood of Jesus Christ his Son cleanseth us from all sin.
 
@@ -361,7 +361,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - the blood of Jesus: Not the blood of bulls and goats, but the blood of Jesus Christ. That's the blood that cleanses us from all sin.
 
 
-**[Revelation 12:11](/bible/revelation/12#v11)**  *[[1:23:56](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5036s)]*
+**[Revelation 12:11](/bible/revelation/12#v11)**  *[[1:24:22](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5062s)]*
 
 > <sup>[11](/bible/revelation/12#v11)</sup> And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.
 
@@ -370,7 +370,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - they loved not their lives: We are willing to die for this truth. That's how devoted we must be in this truth.
 
 
-**[Isaiah 43:25](/bible/isaiah/43#v25)**  *[[1:26:30](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5190s)]*
+**[Isaiah 43:25](/bible/isaiah/43#v25)**  *[[1:26:34](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5194s)]*
 
 > <sup>[25](/bible/isaiah/43#v25)</sup> I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.
 
@@ -379,7 +379,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - and will not remember: That's what we all want. On the day of judgment I don't want nothing to be said about me.
 
 
-**[Isaiah 61:10](/bible/isaiah/61#v10)**  *[[1:28:26](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5306s)]*
+**[Isaiah 61:10](/bible/isaiah/61#v10)**  *[[1:28:28](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5308s)]*
 
 > <sup>[10](/bible/isaiah/61#v10)</sup> I will greatly rejoice in the Lord, my soul shall be joyful in my God; for he hath clothed me with the garments of salvation, he hath covered me with the robe of righteousness, as a bridegroom decketh himself with ornaments, and as a bride adorneth herself with her jewels.
 
@@ -392,7 +392,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - as a bride: That's us. We making ourselves ready for that great day.
 
 
-**[Zechariah 3:4](/bible/zechariah/3#v4)**  *[[1:29:41](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5381s)]*
+**[Zechariah 3:4](/bible/zechariah/3#v4)**  *[[1:29:48](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5388s)]*
 
 > <sup>[4](/bible/zechariah/3#v4)</sup> And he answered and spake unto those that stood before him, saying, Take away the filthy garments from him. And unto him he said, Behold, I have caused thine iniquity to pass from thee, and I will clothe thee with change of raiment.
 
@@ -401,7 +401,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - I will clothe: I want to put on those white robes of salvation and righteousness.
 
 
-**[Isaiah 52:1](/bible/isaiah/52#v1)**  *[[1:30:58](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5458s)]*
+**[Isaiah 52:1](/bible/isaiah/52#v1)**  *[[1:31:04](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5464s)]*
 
 > <sup>[1](/bible/isaiah/52#v1)</sup> Awake, awake; put on thy strength, O Zion; put on thy beautiful garments, O Jerusalem, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean.
 
@@ -410,21 +410,21 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - put on thy beautiful: Now that's a twofold meaning right there. Yes, we put back on the proper dress code that God gave us, but it also means in our spirit, our spiritual garment.
 
 
-**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:32:32](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5552s)]*
+**[Nehemiah 8:10](/bible/nehemiah/8#v10)**  *[[1:32:36](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5556s)]*
 
 > <sup>[10](/bible/nehemiah/8#v10)</sup> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the Lord is your strength.
 
 - for the joy: This is why many of us give up when trials come, cuz we ain't got no joy. This is why we are depressed.
 
 
-**[1 John 5:3](/bible/1-john/5#v3)**  *[[1:33:46](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5626s)]*
+**[1 John 5:3](/bible/1-john/5#v3)**  *[[1:33:50](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5630s)]*
 
 > <sup>[3](/bible/1-john/5#v3)</sup> For this is the love of God, that we keep his commandments: and his commandments are not grievous.
 
 - and his commandments: That same grievous spirit our forefathers had, some of us got today. This is why you always got a doctrine. This is why you always confused. That's why you always stumble in your personal life.
 
 
-**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[1:34:37](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5677s)]*
+**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[1:34:39](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5679s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -438,7 +438,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - the fruit of the Spirit: The first one is the commandments, that's the love. The second one is joy.
 
 
-**[Isaiah 52:1](/bible/isaiah/52#v1)**  *[[1:35:57](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5757s)]*
+**[Isaiah 52:1](/bible/isaiah/52#v1)**  *[[1:36:01](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5761s)]*
 
 > <sup>[1](/bible/isaiah/52#v1)</sup> Awake, awake; put on thy strength, O Zion; put on thy beautiful garments, O Jerusalem, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean.
 
@@ -447,7 +447,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - there shall no: Meaning the other nations will never overthrow us again.
 
 
-**[Zechariah 3:7](/bible/zechariah/3#v7)**  *[[1:37:42](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5862s)]*
+**[Zechariah 3:7](/bible/zechariah/3#v7)**  *[[1:37:45](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=5865s)]*
 
 > <sup>[7](/bible/zechariah/3#v7)</sup> Thus saith the Lord of hosts; If thou wilt walk in my ways, and if thou wilt keep my charge, then thou shalt also judge my house, and shalt also keep my courts, and I will give thee places to walk among these that stand by.
 
@@ -475,7 +475,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - shall be given: We're going to rule the world, brothers and sisters. That's Old Testament and New Testament.
 
 
-**[Revelation 3:12](/bible/revelation/3#v12)**  *[[1:40:55](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6055s)]*
+**[Revelation 3:12](/bible/revelation/3#v12)**  *[[1:41:03](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6063s)]*
 
 > <sup>[12](/bible/revelation/3#v12)</sup> Him that overcometh will I make a pillar in the temple of my God, and he shall go no more out: and I will write upon him the name of my God, and the name of the city of my God, which is new Jerusalem, which cometh down out of heaven from my God: and I will write upon him my new name.
 
@@ -484,14 +484,14 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - he shall go: We ain't going into captivity no more again.
 
 
-**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[1:44:15](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6255s)]*
+**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[1:44:20](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6260s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
 - for we are made: The men with Joshua are men wondered at. So the apostles are a spectacle unto the world.
 
 
-**[Zechariah 3:8](/bible/zechariah/3#v8)**  *[[1:45:23](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6323s)]*
+**[Zechariah 3:8](/bible/zechariah/3#v8)**  *[[1:45:27](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6327s)]*
 
 > <sup>[8](/bible/zechariah/3#v8)</sup> Hear now, O Joshua the high priest, thou, and thy fellows that sit before thee: for they are men wondered at: for, behold, I will bring forth my servant the BRANCH.
 
@@ -512,7 +512,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - And Zorobabel begat: So out of the lineage of Jesus Christ was Zerubbabel.
 
 
-**[Zechariah 3:8](/bible/zechariah/3#v8)**  *[[1:48:27](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6507s)]*
+**[Zechariah 3:8](/bible/zechariah/3#v8)**  *[[1:48:29](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6509s)]*
 
 > <sup>[8](/bible/zechariah/3#v8)</sup> Hear now, O Joshua the high priest, thou, and thy fellows that sit before thee: for they are men wondered at: for, behold, I will bring forth my servant the BRANCH.
 
@@ -526,7 +526,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - are made nigh: We are brought now into this truth by the blood of Christ. So that stone is Christ.
 
 
-**[Zechariah 3:9](/bible/zechariah/3#v9)**  *[[1:50:25](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6625s)]*
+**[Zechariah 3:9](/bible/zechariah/3#v9)**  *[[1:50:31](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6631s)]*
 
 > <sup>[9](/bible/zechariah/3#v9)</sup> For behold the stone that I have laid before Joshua; upon one stone shall be seven eyes: behold, I will engrave the graving thereof, saith the Lord of hosts, and I will remove the iniquity of that land in one day.
 
@@ -535,7 +535,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - upon one stone: That's the angels.
 
 
-**[Revelation 5:6](/bible/revelation/5#v6)**  *[[1:50:51](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6651s)]*
+**[Revelation 5:6](/bible/revelation/5#v6)**  *[[1:50:55](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6655s)]*
 
 > <sup>[6](/bible/revelation/5#v6)</sup> And I beheld, and, lo, in the midst of the throne and of the four beasts, and in the midst of the elders, stood a Lamb as it had been slain, having seven horns and seven eyes, which are the seven Spirits of God sent forth into all the earth.
 
@@ -549,7 +549,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - this he did: He says he's going to remove the iniquity in one day. This he did how many times? Once, when he offered up himself.
 
 
-**[Romans 5:6](/bible/romans/5#v6)**  *[[1:54:43](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6883s)]*
+**[Romans 5:6](/bible/romans/5#v6)**  *[[1:54:45](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=6885s)]*
 
 > <sup>[6](/bible/romans/5#v6)</sup> For when we were yet without strength, in due time Christ died for the ungodly.
 
@@ -629,21 +629,21 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - we will walk: And we going to walk in the name of our God forever and ever.
 
 
-**[Zechariah 4:2](/bible/zechariah/4#v2)**  *[[2:09:21](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=7761s)]*
+**[Zechariah 4:2](/bible/zechariah/4#v2)**  *[[2:09:31](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=7771s)]*
 
 > <sup>[2](/bible/zechariah/4#v2)</sup> And said unto me, What seest thou? And I said, I have looked, and behold a candlestick all of gold, with a bowl upon the top of it, and his seven lamps thereon, and seven pipes to the seven lamps, which are upon the top thereof:
 
 - a candlestick all: He saw a menorah all of gold.
 
 
-**[Zechariah 4:6](/bible/zechariah/4#v6)**  *[[2:11:36](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=7896s)]*
+**[Zechariah 4:6](/bible/zechariah/4#v6)**  *[[2:11:34](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=7894s)]*
 
 > <sup>[6](/bible/zechariah/4#v6)</sup> Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts.
 
 - Not by might: Now that's strange. Why does the angel say that? Because Zerubbabel was a mighty man.
 
 
-**[1 Esdras 3:4](/bible/1-esdras/3#v4)**  *[[2:12:13](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=7933s)]*
+**[1 Esdras 3:4](/bible/1-esdras/3#v4)**  *[[2:12:19](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=7939s)]*
 
 > <sup>[4](/bible/1-esdras/3#v4)</sup> Then three young men, that were of the guard that kept the king’s body, spake one to another;
 
@@ -666,7 +666,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - but the woman: She's our glory. She's not made in the image of God. But in Christianity they teach the woman, she's the image of God. Wrong. She comes from the man. That's why Zerubbabel said women bring glory to men.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[2:19:15](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8355s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[2:19:19](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8359s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -679,7 +679,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - Casting down imaginations: Society might imagine that same-sex marriage is legal with God: we got to pull that down. They may say abortion is legal: we got to pull that thought down.
 
 
-**[Isaiah 44:3](/bible/isaiah/44#v3)**  *[[2:20:24](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8424s)]*
+**[Isaiah 44:3](/bible/isaiah/44#v3)**  *[[2:20:28](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8428s)]*
 
 > <sup>[3](/bible/isaiah/44#v3)</sup> For I will pour water upon him that is thirsty, and floods upon the dry ground: I will pour my spirit upon thy seed, and my blessing upon thine offspring:
 
@@ -717,7 +717,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - the Spirit of the Lord: The Lord is not going to allow our enemies to kill all of us. So tribulation is coming.
 
 
-**[Zechariah 4:6-7](/bible/zechariah/4#v6)**  *[[2:24:43](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8683s)]*
+**[Zechariah 4:6-7](/bible/zechariah/4#v6)**  *[[2:24:47](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8687s)]*
 
 > <sup>[6](/bible/zechariah/4#v6)</sup> Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts.
 
@@ -728,14 +728,14 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - Who art thou: Many books would say the great mountain was of all the problems that Zerubbabel had at that time, but I'm going tell you something else: Zerubbabel is back today.
 
 
-**[Revelation 8:8](/bible/revelation/8#v8)**  *[[2:26:29](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8789s)]*
+**[Revelation 8:8](/bible/revelation/8#v8)**  *[[2:26:33](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8793s)]*
 
 > <sup>[8](/bible/revelation/8#v8)</sup> And the second angel sounded, and as it were a great mountain burning with fire was cast into the sea: and the third part of the sea became blood;
 
 - as it were: That's the United States of America.
 
 
-**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:27:09](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8829s)]*
+**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:27:12](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8832s)]*
 
 > <sup>[25](/bible/jeremiah/51#v25)</sup> Behold, I am against thee, O destroying mountain, saith the Lord, which destroyest all the earth: and I will stretch out mine hand upon thee, and roll thee down from the rocks, and will make thee a burnt mountain.
 
@@ -753,7 +753,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - he shall bring: Zerubbabel shall bring forth the headstone. Who's the headstone?
 
 
-**[Ephesians 2:20](/bible/ephesians/2#v20)**  *[[2:29:29](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8969s)]*
+**[Ephesians 2:20](/bible/ephesians/2#v20)**  *[[2:29:32](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=8972s)]*
 
 > <sup>[20](/bible/ephesians/2#v20)</sup> And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;
 
@@ -769,7 +769,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - crying, Grace, grace: Zerubbabel in these last days will cry grace, grace unto Christ.
 
 
-**[Hebrews 11:39-40](/bible/hebrews/11#v39)**  *[[2:31:27](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9087s)]*
+**[Hebrews 11:39-40](/bible/hebrews/11#v39)**  *[[2:31:40](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9100s)]*
 
 > <sup>[39](/bible/hebrews/11#v39)</sup> And these all, having obtained a good report through faith, received not the promise:
 
@@ -780,14 +780,14 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - that they without: Our forefathers can't be made perfect without us. Meaning what? There's certain souls of spirit that must come back. They all had to come back and go through Christ.
 
 
-**[2 Timothy 1:9](/bible/2-timothy/1#v9)**  *[[2:33:13](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9193s)]*
+**[2 Timothy 1:9](/bible/2-timothy/1#v9)**  *[[2:33:22](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9202s)]*
 
 > <sup>[9](/bible/2-timothy/1#v9)</sup> Who hath saved us, and called us with an holy calling, not according to our works, but according to his own purpose and grace, which was given us in Christ Jesus before the world began,
 
 - not according to our works: Meaning yes, we to keep the commandments, but not according to the works of animal sacrifice.
 
 
-**[1 Peter 1:2](/bible/1-peter/1#v2)**  *[[2:34:22](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9262s)]*
+**[1 Peter 1:2](/bible/1-peter/1#v2)**  *[[2:34:28](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9268s)]*
 
 > <sup>[2](/bible/1-peter/1#v2)</sup> Elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you, and peace, be multiplied.
 
@@ -796,7 +796,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - unto obedience: So we must keep the commandments.
 
 
-**[Titus 2:11-12](/bible/titus/2#v11)**  *[[2:35:08](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9308s)]*
+**[Titus 2:11-12](/bible/titus/2#v11)**  *[[2:35:14](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9314s)]*
 
 > <sup>[11](/bible/titus/2#v11)</sup> For the grace of God that bringeth salvation hath appeared to all men,
 
@@ -809,7 +809,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - we should live: Not high on weed, marijuana, cannabis or alcohol.
 
 
-**[Romans 6:1-2](/bible/romans/6#v1)**  *[[2:36:20](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9380s)]*
+**[Romans 6:1-2](/bible/romans/6#v1)**  *[[2:36:23](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9383s)]*
 
 > <sup>[1](/bible/romans/6#v1)</sup> What shall we say then? Shall we continue in sin, that grace may abound?
 
@@ -829,14 +829,14 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - crying, Grace, grace: So that's what we to be teaching and preaching on the streets: the grace of Christ. You breaking the commandments, where you have grace, but repent of those sins.
 
 
-**[Ezra 6:14](/bible/ezra/6#v14)**  *[[2:38:39](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9519s)]*
+**[Ezra 6:14](/bible/ezra/6#v14)**  *[[2:38:43](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9523s)]*
 
 > <sup>[14](/bible/ezra/6#v14)</sup> And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded, and finished it, according to the commandment of the God of Israel, and according to the commandment of Cyrus, and Darius, and Artaxerxes king of Persia.
 
 - they prospered through: Zerubbabel was instrumental once he got his mind right, once Haggai got on his last nerve. Notice he wasn't trying to take their seat. The Lord said no, I chose them to do it. That's their job.
 
 
-**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[2:40:07](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9607s)]*
+**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[2:40:09](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9609s)]*
 
 > <sup>[5](/bible/1-peter/2#v5)</sup> Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.
 
@@ -867,7 +867,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - they are the eyes: We don't see the angels, but the Lord was telling Haggai and Zechariah, Zerubbabel and Joshua: the angels is around them.
 
 
-**[Zechariah 4:12](/bible/zechariah/4#v12)**  *[[2:44:21](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9861s)]*
+**[Zechariah 4:12](/bible/zechariah/4#v12)**  *[[2:44:18](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=9858s)]*
 
 > <sup>[12](/bible/zechariah/4#v12)</sup> And I answered again, and said unto him, What be these two olive branches which through the two golden pipes empty the golden oil out of themselves?
 
@@ -903,7 +903,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - These are the two: These are the two olive trees.
 
 
-**[Jeremiah 5:14](/bible/jeremiah/5#v14)**  *[[2:48:19](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=10099s)]*
+**[Jeremiah 5:14](/bible/jeremiah/5#v14)**  *[[2:48:27](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=10107s)]*
 
 > <sup>[14](/bible/jeremiah/5#v14)</sup> Wherefore thus saith the Lord God of hosts, Because ye speak this word, behold, I will make my words in thy mouth fire, and this people wood, and it shall devour them.
 
@@ -917,7 +917,7 @@ Reading from Etymology of the word brand (on screen)  *[[58:19](https://www.yout
 - shall not God: This is the fire coming out of y'all mouth. When we speak the word of God, if anybody will harm us, God says you better speak my words and pray for vengeance.
 
 
-**[Revelation 11:5-6](/bible/revelation/11#v5)**  *[[2:49:23](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=10163s)]*
+**[Revelation 11:5-6](/bible/revelation/11#v5)**  *[[2:49:26](https://www.youtube.com/watch?v=vqgIIpKqCFM&t=10166s)]*
 
 > <sup>[5](/bible/revelation/11#v5)</sup> And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed.
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 
 ## Introduction
 
-*[[12:03](https://www.youtube.com/watch?v=QffQN6SrgDE&t=723s)]* Shalom, brothers and sisters. Most High in Christ blessed to you all, to those of you who are online. I pray you had a good week, I hope your Sabbath day is going well. As you see, the whole world is upside down, righteous against evil. The nations are at each other's throat, basically over the rights to murder, because that's what abortion is. Esau has given you the right to murder your baby. Today we're gonna go into that, and our prayers is that our brothers and sisters are not seduced by that. Our job is to keep the commandments while the Most High turns this kingdom right side up.
+*[[13:00](https://www.youtube.com/watch?v=QffQN6SrgDE&t=780s)]* Shalom, brothers and sisters. Most High in Christ blessed to you all, to those of you who are online. I pray you had a good week, I hope your Sabbath day is going well. As you see, the whole world is upside down, righteous against evil. The nations are at each other's throat, basically over the rights to murder, because that's what abortion is. Esau has given you the right to murder your baby. Today we're gonna go into that, and our prayers is that our brothers and sisters are not seduced by that. Our job is to keep the commandments while the Most High turns this kingdom right side up.
 
 ## Scriptures Opened
 
-**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[13:08](https://www.youtube.com/watch?v=QffQN6SrgDE&t=788s)]*
+**[Isaiah 33:6](/bible/isaiah/33#v6)**  *[[14:00](https://www.youtube.com/watch?v=QffQN6SrgDE&t=840s)]*
 
 > <sup>[6](/bible/isaiah/33#v6)</sup> And wisdom and knowledge shall be the stability of thy times, and strength of salvation: the fear of the Lord is his treasure.
 
@@ -36,9 +36,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - shall be the stability of thy times: That's going to keep you from going insane. God's commandments is what gives us sanity. Why is God wording it like that? Because right now we are in an unstable environment where there's doctrines of devils, there's seductive doctrines and witchcraft and all sorts of fornication and witchcraft going on into today's society, where our people are swallowed up in it. When you see black and Hispanic people out there marching, partaking in this foolishness, we know that we are insane people. Why? Because we lost our way.
 
 
-*[[16:19](https://www.youtube.com/watch?v=QffQN6SrgDE&t=979s)]* **The topic** — So today's topic is called The Abortion Deception, Menstruous Murderers. Matter of fact, I'ma re-title that: Abortion Deception, Merciless Menstruous Murderers, because that's what abortion is. Although the higher-ups and the oligarchs of society, they try to dress it up and make it seem like it's about reproductive rights, and they use these fancy words, these less threatening words, to code it, to sugarcoat it, at the end of day God calls it murder. And that's what every priest should be saying, every pastor, every reverend, every minister.
+*[[16:33](https://www.youtube.com/watch?v=QffQN6SrgDE&t=993s)]* **The topic** — So today's topic is called The Abortion Deception, Menstruous Murderers. Matter of fact, I'ma re-title that: Abortion Deception, Merciless Menstruous Murderers, because that's what abortion is. Although the higher-ups and the oligarchs of society, they try to dress it up and make it seem like it's about reproductive rights, and they use these fancy words, these less threatening words, to code it, to sugarcoat it, at the end of day God calls it murder. And that's what every priest should be saying, every pastor, every reverend, every minister.
 
-**[Acts 5:29](/bible/acts/5#v29)**  *[[17:10](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1030s)]*
+**[Acts 5:29](/bible/acts/5#v29)**  *[[17:52](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1072s)]*
 
 > <sup>[29](/bible/acts/5#v29)</sup> Then Peter and the other apostles answered and said, We ought to obey God rather than men.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - are given into their hands: Given into the hands of the heathen. Why? Because we broke God's commandments.
 
 
-**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[25:50](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1550s)]*
+**[Genesis 1:26-28](/bible/genesis/1#v26)**  *[[26:35](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1595s)]*
 
 > <sup>[26](/bible/genesis/1#v26)</sup> And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.
 
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - over every living thing that moveth upon the earth: So Adam was a god, and he exercised dominion before Eve was created.
 
 
-**[Genesis 2:19-20](/bible/genesis/2#v19)**  *[[29:06](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1746s)]*
+**[Genesis 2:19-20](/bible/genesis/2#v19)**  *[[29:16](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1756s)]*
 
 > <sup>[19](/bible/genesis/2#v19)</sup> And out of the ground the Lord God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - And Adam gave names to all cattle: All the cattle that you see on earth today in your zoos, that was named by a black man.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[30:38](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1838s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[31:14](https://www.youtube.com/watch?v=QffQN6SrgDE&t=1874s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -123,28 +123,28 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
     Judah was black; all the other tribes was black as well. They are black like the ground.
 
 
-**[Genesis 9:1](/bible/genesis/9#v1)**  *[[34:45](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2085s)]*
+**[Genesis 9:1](/bible/genesis/9#v1)**  *[[35:27](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2127s)]*
 
 > <sup>[1](/bible/genesis/9#v1)</sup> And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.
 
 - Be fruitful, and multiply, and replenish the earth: So that fruitful there is making reference to sex. But notice, Noah had a wife. And these same commandments that God gave to Noah, he gave to our patriarchs, mainly Abraham, Isaac and Jacob.
 
 
-**[Genesis 17:2](/bible/genesis/17#v2)**  *[[35:37](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2137s)]*
+**[Genesis 17:2](/bible/genesis/17#v2)**  *[[36:35](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2195s)]*
 
 > <sup>[2](/bible/genesis/17#v2)</sup> And I will make my covenant between me and thee, and will multiply thee exceedingly.
 
 - and will multiply thee exceedingly: Now if our forefathers, the righteous forefathers, if they had this murderous abortion mentality, we would not be here. To go out, to spread your legs bald eagle and murder your baby, guess what, that is an act of selfishness, idolatry, adultery. So many sins involved with that one thing.
 
 
-**[Genesis 17:6](/bible/genesis/17#v6)**  *[[37:22](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2242s)]*
+**[Genesis 17:6](/bible/genesis/17#v6)**  *[[37:15](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2235s)]*
 
 > <sup>[6](/bible/genesis/17#v6)</sup> And I will make thee exceeding fruitful, and I will make nations of thee, and kings shall come out of thee.
 
 - and kings shall come out of thee: Notice there's an s there, right, brothers? It didn't say and a king shall come out of thee. Kings shall come out of thee.
 
 
-**[Genesis 26:22-24](/bible/genesis/26#v22)**  *[[38:06](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2286s)]*
+**[Genesis 26:22-24](/bible/genesis/26#v22)**  *[[38:39](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2319s)]*
 
 > <sup>[22](/bible/genesis/26#v22)</sup> And he removed from thence, and digged another well; and for that they strove not: and he called the name of it Rehoboth; and he said, For now the Lord hath made room for us, and we shall be fruitful in the land.
 
@@ -157,28 +157,28 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - and will bless thee, and multiply thy seed: So along with a blessing, brothers and sisters, comes what? The multiplying of your seed, the multiplying of your nation. So when you go and spread your legs and abort your babies, guess what, you're trying to stop the blessing. Because these Esau is not running up in the houses and the projects and just dragging the woman out and murdering the babies like what Herod did in Matthew the second chapter. They setting up little shops, Planned Parenthood. They coat it with nice words and make things look nice and friendly, and you willingly go into Planned Parenthood and murder your babies.
 
 
-**[Genesis 28:1](/bible/genesis/28#v1)**  *[[41:26](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2486s)]*
+**[Genesis 28:1](/bible/genesis/28#v1)**  *[[41:32](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2492s)]*
 
 > <sup>[1](/bible/genesis/28#v1)</sup> And Isaac called Jacob, and blessed him, and charged him, and said unto him, Thou shalt not take a wife of the daughters of Canaan.
 
 - Thou shalt not take a wife of the daughters of Canaan: Because we had a law in Israel that we weren't supposed to what? Marry the other nations. God gave us that as a law, because the nations would become a snare and a trap unto us.
 
 
-**[Genesis 28:3](/bible/genesis/28#v3)**  *[[43:00](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2580s)]*
+**[Genesis 28:3](/bible/genesis/28#v3)**  *[[42:50](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2570s)]*
 
 > <sup>[3](/bible/genesis/28#v3)</sup> And God Almighty bless thee, and make thee fruitful, and multiply thee, that thou mayest be a multitude of people;
 
 - that thou mayest be a multitude of people: In today's time we look at being fruitful as a dreadful things. You'll have parents who will tell their kids, stop having children, you had four, you need to tie your tubes. Father tells his daughter-in-law your husband hates you because he gave you so much kids. That's wicked as hell. But when we read the Bible, our forefathers would glory in having the multitude of children.
 
 
-**[Genesis 35:11](/bible/genesis/35#v11)**  *[[44:35](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2675s)]*
+**[Genesis 35:11](/bible/genesis/35#v11)**  *[[45:27](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2727s)]*
 
 > <sup>[11](/bible/genesis/35#v11)</sup> And God said unto him, I am God Almighty: be fruitful and multiply; a nation and a company of nations shall be of thee, and kings shall come out of thy loins;
 
 - and kings shall come out of thy loins: There's that word again. And kings, plural, shall come out of thy loins. But as we read the Bible, the record of our forefathers, we know that we fell into sin.
 
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[47:25](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2845s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[47:12](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2832s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -187,9 +187,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - ye shall flee when none pursueth you: So the reigning over us is them having dominion over us, power over our bodies.
 
 
-*[[49:54](https://www.youtube.com/watch?v=QffQN6SrgDE&t=2994s)]* Because think about it, Esau is very cunning and crafty, brothers and sisters. This happened right before the elections. Don't be surprised if this was just a political ploy. Don't be surprised if this is just a political game behind the scenes, puppet master Esau just at work, so he could manipulate the elections for his cause.
+*[[50:48](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3048s)]* Because think about it, Esau is very cunning and crafty, brothers and sisters. This happened right before the elections. Don't be surprised if this was just a political ploy. Don't be surprised if this is just a political game behind the scenes, puppet master Esau just at work, so he could manipulate the elections for his cause.
 
-**[Nehemiah 9:36-37](/bible/nehemiah/9#v36)**  *[[51:33](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3093s)]*
+**[Nehemiah 9:36-37](/bible/nehemiah/9#v36)**  *[[51:37](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3097s)]*
 
 > <sup>[36](/bible/nehemiah/9#v36)</sup> Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - and we are in great distress: Are we in great distress in the land of our captivities? Hells to the yes. So even in the land wherever we catching hell, in great distress, God still blesses us and continues to multiply us.
 
 
-**[Exodus 1:5-7](/bible/exodus/1#v5)**  *[[57:05](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3425s)]*
+**[Exodus 1:5-7](/bible/exodus/1#v5)**  *[[57:44](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3464s)]*
 
 > <sup>[5](/bible/exodus/1#v5)</sup> And all the souls that came out of the loins of Jacob were seventy souls: for Joseph was in Egypt already.
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - and waxed exceeding mighty: Meaning they were able to take over everything. Whatever we put our hands to, Israel, we dominate. Why do we dominate? Because that's only when we walk in the fear of the Lord, the Most High is with us.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[59:33](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3573s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:01:00](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3660s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - if not, where, and who is he: If it's not Esau, where and who is he? It's the so-called white man.
 
 
-**[Exodus 1:8-12](/bible/exodus/1#v8)**  *[[1:02:10](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3730s)]*
+**[Exodus 1:8-12](/bible/exodus/1#v8)**  *[[1:02:42](https://www.youtube.com/watch?v=QffQN6SrgDE&t=3762s)]*
 
 > <sup>[8](/bible/exodus/1#v8)</sup> Now there arose up a new king over Egypt, which knew not Joseph.
 >
@@ -257,7 +257,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 - And they were grieved because of the children of Israel: We have them in great distress and they still multiplying. They were grieved, same way Esau is grieved.
 
 
-**[Exodus 1:14-16](/bible/exodus/1#v14)**  *[[1:09:39](https://www.youtube.com/watch?v=QffQN6SrgDE&t=4179s)]*
+**[Exodus 1:14-16](/bible/exodus/1#v14)**  *[[1:10:15](https://www.youtube.com/watch?v=QffQN6SrgDE&t=4215s)]*
 
 > <sup>[14](/bible/exodus/1#v14)</sup> And they made their lives bitter with hard bondage, in morter, and in brick, and in all manner of service in the field: all their service, wherein they made them serve, was with rigour.
 
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "obedience", "sabbath", "women"]
 
 <div class="reading">
 
-Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com/watch?v=QffQN6SrgDE&t=4422s)]*
+Reading from Abortion statistics, on screen  *[[1:13:44](https://www.youtube.com/watch?v=QffQN6SrgDE&t=4424s)]*
 
 > Most abortions in the United States are obtained by minority women
 
@@ -299,7 +299,7 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
 </div>
 
 
-**[Exodus 1:16-19](/bible/exodus/1#v16)**  *[[1:21:20](https://www.youtube.com/watch?v=QffQN6SrgDE&t=4880s)]*
+**[Exodus 1:16-19](/bible/exodus/1#v16)**  *[[1:21:56](https://www.youtube.com/watch?v=QffQN6SrgDE&t=4916s)]*
 
 > <sup>[16](/bible/exodus/1#v16)</sup> And he said, When ye do the office of a midwife to the Hebrew women, and see them upon the stools; if it be a son, then ye shall kill him: but if it be a daughter, then she shall live.
 
@@ -318,14 +318,14 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
 - for they are lively: They got soul. They are lively in every aspect, from the spiritual to the physical.
 
 
-**[Wisdom of Solomon 7:30](/bible/wisdom-of-solomon/7#v30)**  *[[1:27:59](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5279s)]*
+**[Wisdom of Solomon 7:30](/bible/wisdom-of-solomon/7#v30)**  *[[1:28:35](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5315s)]*
 
 > <sup>[30](/bible/wisdom-of-solomon/7#v30)</sup> For after this cometh night: but vice shall not prevail against wisdom.
 
 - but vice shall not prevail against wisdom: Vice, crafty devices, shall not prevail against wisdom. That vice can also translate into enterprise and crafty counsel. So our foremothers who were lively understood and knew. Guess what, they had enough wisdom to not murder their babies.
 
 
-**[Psalms 83:3-5](/bible/psalms/83#v3)**  *[[1:31:25](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5485s)]*
+**[Psalms 83:3-5](/bible/psalms/83#v3)**  *[[1:31:55](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5515s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -340,14 +340,14 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
 - For they have consulted together with one consent: So they could flatter you with nice words: the woman should be able to choose what she decides to do with her own body. That sounds like Aleister Crowley: do what thou wilt. At the end of the day, they have consulted together with one consent, and that's to stop the rise of a messiah from the lineage of Israel.
 
 
-**[Job 5:12](/bible/job/5#v12)**  *[[1:35:23](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5723s)]*
+**[Job 5:12](/bible/job/5#v12)**  *[[1:35:42](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5742s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 
 - so that their hands cannot perform their enterprise: The overturning of Roe versus Wade, that's a tumult. God is what? He's disappointing the device of their craftiness. Now you think that's gonna cause our people to repent? No, it's not. The black woman is still going to find a way to murder her baby, and guess what, Esau is going to make it available. Now is God doing this because of something we did? No, but he's doing it because of the oath that he swore to our fathers, that he would what? Multiply us as the stars of heaven.
 
 
-**[Revelation 12:4-5](/bible/revelation/12#v4)**  *[[1:37:44](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5864s)]*
+**[Revelation 12:4-5](/bible/revelation/12#v4)**  *[[1:38:23](https://www.youtube.com/watch?v=QffQN6SrgDE&t=5903s)]*
 
 > <sup>[4](/bible/revelation/12#v4)</sup> And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born.
 
@@ -366,7 +366,7 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
 - who was to rule all nations with a rod of iron: That's why Herod wanted to kill Jesus Christ, because he understood that the Messiah would come out of the loins of the tribe of Judah.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:42:46](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6166s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:42:57](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6177s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 >
@@ -381,7 +381,7 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
     We are heirs to the promise, we are heirs to the throne, heirs to the kingdom.
 
 
-**[2 Corinthians 11:13-14](/bible/2-corinthians/11#v13)**  *[[1:44:24](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6264s)]*
+**[2 Corinthians 11:13-14](/bible/2-corinthians/11#v13)**  *[[1:44:56](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6296s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -398,7 +398,7 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
 > <sup>[14](/bible/2-corinthians/11#v14)</sup> And no marvel; for Satan himself is transformed into an angel of light.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:46:09](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6369s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:46:50](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6410s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -411,7 +411,7 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
     Some of you might still think that this dragon, this serpent, is talking about a literal snake, when it's not. It's talking about a nation of people. When you tell women, oh, it's about reproductive rights, but behind the scenes your agenda is to stop the black messiah, stop the kings from rising up and murder black babies, guess what, you are a devil. And the devil has agents, and the agents are in these churches. You know who else is the agent of the devil, unknowingly? The black woman, Eve.
 
 
-**[2 Corinthians 11:15](/bible/2-corinthians/11#v15)**  *[[1:48:38](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6518s)]*
+**[2 Corinthians 11:15](/bible/2-corinthians/11#v15)**  *[[1:49:31](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6571s)]*
 
 > <sup>[15](/bible/2-corinthians/11#v15)</sup> Therefore it is no great thing if his ministers also be transformed as the ministers of righteousness; whose end shall be according to their works.
 
@@ -420,7 +420,7 @@ Reading from Abortion statistics, on screen  *[[1:13:42](https://www.youtube.com
 
 <div class="reading">
 
-Reading from A post of Reverend Raphael Warnock, on screen  *[[1:50:24](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6624s)]*
+Reading from A post of Reverend Raphael Warnock, on screen  *[[1:51:23](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6683s)]*
 
 > I am outraged by the Supreme Court's decision. As a pro-choice pastor, I'll never back down from this fight. Women must be able to make their own health care decisions
 
@@ -433,7 +433,7 @@ Reading from A post of Reverend Raphael Warnock, on screen  *[[1:50:24](https://
 </div>
 
 
-**[Genesis 3:4-6](/bible/genesis/3#v4)**  *[[1:53:54](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6834s)]*
+**[Genesis 3:4-6](/bible/genesis/3#v4)**  *[[1:54:16](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6856s)]*
 
 > <sup>[4](/bible/genesis/3#v4)</sup> And the serpent said unto the woman, Ye shall not surely die:
 
@@ -456,7 +456,7 @@ Reading from A post of Reverend Raphael Warnock, on screen  *[[1:50:24](https://
 
 <div class="reading">
 
-Reading from Excerpts from a book, on screen  *[[1:56:11](https://www.youtube.com/watch?v=QffQN6SrgDE&t=6971s)]*
+Reading from Excerpts from a book, on screen  *[[1:57:27](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7047s)]*
 
 > First, let's remember that such a situation is exceedingly rare.
 
@@ -473,14 +473,14 @@ Reading from Excerpts from a book, on screen  *[[1:56:11](https://www.youtube.co
 </div>
 
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[2:02:31](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7351s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[2:02:53](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7373s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
 - if they speak not according to this word, it is because there is no light in them: So he's not outraged by the 20 million blacks that was aborted, but he's outraged by the Supreme Court's decision.
 
 
-**[2 Peter 2:17-18](/bible/2-peter/2#v17)**  *[[2:03:17](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7397s)]*
+**[2 Peter 2:17-18](/bible/2-peter/2#v17)**  *[[2:04:15](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7455s)]*
 
 > <sup>[17](/bible/2-peter/2#v17)</sup> These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.
 
@@ -491,7 +491,7 @@ Reading from Excerpts from a book, on screen  *[[1:56:11](https://www.youtube.co
 - they allure through the lusts of the flesh: They're having sex outside of marriage, they get unplanned pregnancy, and instead of taking on the responsibility that you took on in the first place to lay down and have sex, you run to the abortion clinic. And the pastors know that. Because they know the woman is gonna make up the majority of the church, so they could get that tithing money. But the Most High says what? We ought to obey God rather than men.
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:06:28](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7588s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:06:40](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7600s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -510,7 +510,7 @@ Reading from Excerpts from a book, on screen  *[[1:56:11](https://www.youtube.co
 
 <div class="reading">
 
-Reading from Lizzo, on screen  *[[2:12:04](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7924s)]*
+Reading from Lizzo, on screen  *[[2:12:21](https://www.youtube.com/watch?v=QffQN6SrgDE&t=7941s)]*
 
 > Lizzo pledges 1 million to Planned Parenthood and abortion funds
 
@@ -523,7 +523,7 @@ Reading from Lizzo, on screen  *[[2:12:04](https://www.youtube.com/watch?v=QffQN
 
 *[[2:16:14](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8174s)]* **In The News: A woman in the same street interview: "Yes, I think them kids ... 100 times. I'd do it multiple times."** — She said I think f them kids. If her mother and her father would have thought the same way, she would not be there. She surpassed the evil that the red man before her said. That's the black woman for you.
 
-*[[2:18:56](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8336s)]* Remember, Roe was a made-up name, that wasn't her real name. She used it to disguise her true nationality, her true identity.
+*[[2:19:01](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8341s)]* Remember, Roe was a made-up name, that wasn't her real name. She used it to disguise her true nationality, her true identity.
 
 *[[2:19:01](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8341s)]* **In The News: A news report on Jane Roe: "You were raped while you were in Georgia?" "No, I wasn't."** — So her real name was Norma McCorvey. That was Jane Roe, and she lied about being gang raped in Georgia. So you got the law that was passed, Roe versus Wade, right? That was based on what? A lie.
 
@@ -531,7 +531,7 @@ Reading from Lizzo, on screen  *[[2:12:04](https://www.youtube.com/watch?v=QffQN
 
 <div class="reading">
 
-Reading from On screen  *[[2:24:50](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8690s)]*
+Reading from On screen  *[[2:25:00](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8700s)]*
 
 > Planned Parenthood targets minority neighborhoods. 79 Planned Parenthood surgical abortion facilities are near minority neighborhoods
 
@@ -540,11 +540,11 @@ Reading from On screen  *[[2:24:50](https://www.youtube.com/watch?v=QffQN6SrgDE&
 </div>
 
 
-*[[2:25:39](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8739s)]* **In The News: Kamala Harris: "This is a health care crisis."** — Because I understand they disguise it in the name of health care, but they all confederate against us in the demise of our people.
+*[[2:26:29](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8789s)]* **In The News: Kamala Harris: "This is a health care crisis."** — Because I understand they disguise it in the name of health care, but they all confederate against us in the demise of our people.
 
 <div class="reading">
 
-Reading from An article: the U.S. companies that will cover travel for employees  *[[2:26:59](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8819s)]*
+Reading from An article: the U.S. companies that will cover travel for employees  *[[2:28:20](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8900s)]*
 
 > Microsoft, Apple, Meta, Yelp, Disney, Uber, Netflix, Bumble, Match Group, Box.com, Levi Strauss, Comcast NBCUniversal, Warner Bros. Discovery, Condé Nast, JPMorgan Chase, Nike, Starbucks, Dick's Sporting Goods, Kroger, Alaska Airlines, Goldman Sachs, Zillow
 
@@ -553,21 +553,21 @@ Reading from An article: the U.S. companies that will cover travel for employees
 </div>
 
 
-**[Genesis 3:20](/bible/genesis/3#v20)**  *[[2:29:04](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8944s)]*
+**[Genesis 3:20](/bible/genesis/3#v20)**  *[[2:29:21](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8961s)]*
 
 > <sup>[20](/bible/genesis/3#v20)</sup> And Adam called his wife’s name Eve; because she was the mother of all living.
 
 - because she was the mother of all living: Now Eve has become what? The Eve of destruction. Instead of the mother of all living, the mother of all dead. Those 20 million aborted babies.
 
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[2:29:53](https://www.youtube.com/watch?v=QffQN6SrgDE&t=8993s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[2:30:06](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9006s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
 - and menstruous women shall bring forth monsters: Menstruous women shall bring forth monsters.
 
 
-**[Lamentations 4:3](/bible/lamentations/4#v3)**  *[[2:30:46](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9046s)]*
+**[Lamentations 4:3](/bible/lamentations/4#v3)**  *[[2:30:50](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9050s)]*
 
 > <sup>[3](/bible/lamentations/4#v3)</sup> Even the sea monsters draw out the breast, they give suck to their young ones: the daughter of my people is become cruel, like the ostriches in the wilderness.
 
@@ -578,7 +578,7 @@ Reading from An article: the U.S. companies that will cover travel for employees
 - like the ostriches in the wilderness: What does the ostrich do? Lay eggs, forget where they put them, and step on them, crush them. Same thing you do when you go to the doctor, and they crush your babies right in front of you, and you feel no remorse. Don't we tell the sisters, once you give up the child, there's many people inside of Israel who can't have kids, they would love to adopt your kids. No. What do you do? You become selfish. So even the ostrich has better care of her children.
 
 
-**[Wisdom of Solomon 12:5-6](/bible/wisdom-of-solomon/12#v5)**  *[[2:33:03](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9183s)]*
+**[Wisdom of Solomon 12:5-6](/bible/wisdom-of-solomon/12#v5)**  *[[2:33:42](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9222s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/12#v5)</sup> And also those merciless murderers of children, and devourers of man’s flesh, and the feasts of blood,
 
@@ -589,7 +589,7 @@ Reading from An article: the U.S. companies that will cover travel for employees
 - souls destitute of help: That soul was that child that was in the womb. The child is helpless when he or she is inside of a mother's womb. That child, that soul, is relying on you as a nurturing mother.
 
 
-**[Leviticus 18:20-21](/bible/leviticus/18#v20)**  *[[2:35:35](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9335s)]*
+**[Leviticus 18:20-21](/bible/leviticus/18#v20)**  *[[2:36:27](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9387s)]*
 
 > <sup>[20](/bible/leviticus/18#v20)</sup> Moreover thou shalt not lie carnally with thy neighbour’s wife, to defile thyself with her.
 
@@ -600,7 +600,7 @@ Reading from An article: the U.S. companies that will cover travel for employees
 - pass through the fire to Molech: Like Bishop always says, many of these children were children of adultery from idolatrous occasions, whether it was the worship of Molech, Baal or Bacchus.
 
 
-**[Ezekiel 23:35-37](/bible/ezekiel/23#v35)**  *[[2:38:08](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9488s)]*
+**[Ezekiel 23:35-37](/bible/ezekiel/23#v35)**  *[[2:39:08](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9548s)]*
 
 > <sup>[35](/bible/ezekiel/23#v35)</sup> Therefore thus saith the Lord God; Because thou hast forgotten me, and cast me behind thy back, therefore bear thou also thy lewdness and thy whoredoms.
 
@@ -615,56 +615,56 @@ Reading from An article: the U.S. companies that will cover travel for employees
 - and blood is in their hands: Because with the adultery came forth a child, and you sacrificed it unto these gods. You murdered your black baby.
 
 
-**[Psalms 127:3](/bible/psalms/127#v3)**  *[[2:40:32](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9632s)]*
+**[Psalms 127:3](/bible/psalms/127#v3)**  *[[2:40:56](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9656s)]*
 
 > <sup>[3](/bible/psalms/127#v3)</sup> Lo, children are an heritage of the Lord: and the fruit of the womb is his reward.
 
 
-**[Exodus 34:19](/bible/exodus/34#v19)**  *[[2:41:45](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9705s)]*
+**[Exodus 34:19](/bible/exodus/34#v19)**  *[[2:41:37](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9697s)]*
 
 > <sup>[19](/bible/exodus/34#v19)</sup> All that openeth the matrix is mine; and every firstling among thy cattle, whether ox or sheep, that is male.
 
 - All that openeth the matrix is mine: That's going into the womb. When I say offer it unto God, it's not talking about murder the child, but that child was supposed to be sanctified to the most high God.
 
 
-**[Ezekiel 23:39](/bible/ezekiel/23#v39)**  *[[2:42:28](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9748s)]*
+**[Ezekiel 23:39](/bible/ezekiel/23#v39)**  *[[2:42:44](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9764s)]*
 
 > <sup>[39](/bible/ezekiel/23#v39)</sup> For when they had slain their children to their idols, then they came the same day into my sanctuary to profane it; and, lo, thus have they done in the midst of mine house.
 
 - then they came the same day into my sanctuary to profane it: The same week, the same day, you go right back into the sanctuary. You go right back to your church.
 
 
-*[[2:43:12](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9792s)]* Because the argument is, those who advocate abortion, that there's no life there. And those same people will agree with astrologers and scientists that there's life on Mars. So they'll say with the same crusty lips, they'll say there's life on Mars, but there's no life in the uterus. You see the hypocrisy in America?
+*[[2:43:27](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9807s)]* Because the argument is, those who advocate abortion, that there's no life there. And those same people will agree with astrologers and scientists that there's life on Mars. So they'll say with the same crusty lips, they'll say there's life on Mars, but there's no life in the uterus. You see the hypocrisy in America?
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[2:44:09](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9849s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[2:44:20](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9860s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
 - Before I formed thee in the belly I knew thee: That soul was already a living soul.
 
 
-**[Psalms 139:16](/bible/psalms/139#v16)**  *[[2:44:09](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9849s)]*
+**[Psalms 139:16](/bible/psalms/139#v16)**  *[[2:45:06](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9906s)]*
 
 > <sup>[16](/bible/psalms/139#v16)</sup> Thine eyes did see my substance, yet being unperfect; and in thy book all my members were written, which in continuance were fashioned, when as yet there was none of them.
 
 - in thy book all my members were written: So God already has it written. Your arms, your legs, your ten fingers. Because you was already written to be born. But the Eve of destruction, along with the white man, they're trying to go against what God has written.
 
 
-**[Wisdom of Solomon 7:2](/bible/wisdom-of-solomon/7#v2)**  *[[2:45:51](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9951s)]*
+**[Wisdom of Solomon 7:2](/bible/wisdom-of-solomon/7#v2)**  *[[2:46:37](https://www.youtube.com/watch?v=QffQN6SrgDE&t=9997s)]*
 
 > <sup>[2](/bible/wisdom-of-solomon/7#v2)</sup> And in my mother’s womb was fashioned to be flesh in the time of ten months, being compacted in blood, of the seed of man, and the pleasure that came with sleep.
 
 - being compacted in blood: These little chunks of blood clots that come out, do you know what's inside of that blood? Life. So there's no way around it. Plan B is abortion as well.
 
 
-**[Leviticus 17:11](/bible/leviticus/17#v11)**  *[[2:46:44](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10004s)]*
+**[Leviticus 17:11](/bible/leviticus/17#v11)**  *[[2:47:38](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10058s)]*
 
 > <sup>[11](/bible/leviticus/17#v11)</sup> For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul.
 
 - For the life of the flesh is in the blood: Because there's life in the blood.
 
 
-**[Exodus 21:22-23](/bible/exodus/21#v22)**  *[[2:47:38](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10058s)]*
+**[Exodus 21:22-23](/bible/exodus/21#v22)**  *[[2:47:56](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10076s)]*
 
 > <sup>[22](/bible/exodus/21#v22)</sup> If men strive, and hurt a woman with child, so that her fruit depart from her, and yet no mischief follow: he shall be surely punished, according as the woman’s husband will lay upon him; and he shall pay as the judges determine.
 
@@ -675,7 +675,7 @@ Reading from An article: the U.S. companies that will cover travel for employees
 - then thou shalt give life for life: You know why? Because there was life inside of her stomach. God has everything covered.
 
 
-**[Isaiah 32:5-8](/bible/isaiah/32#v5)**  *[[2:49:16](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10156s)]*
+**[Isaiah 32:5-8](/bible/isaiah/32#v5)**  *[[2:49:28](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10168s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -694,14 +694,14 @@ Reading from An article: the U.S. companies that will cover travel for employees
 - and by liberal things shall he stand: And guess what, the same thing America stands on is the same thing that's going to bring its decadence and destruction.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[2:52:24](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10344s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[2:52:45](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10365s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
 - Marriage is honourable in all: That's why the statistics of abortions amongst marriages is extremely low. There's no need to have an abortion when you're married.
 
 
-**[Wisdom of Solomon 2:9](/bible/wisdom-of-solomon/2#v9)**  *[[2:53:52](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10432s)]*
+**[Wisdom of Solomon 2:9](/bible/wisdom-of-solomon/2#v9)**  *[[2:53:49](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10429s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/2#v9)</sup> Let none of us go without his part of our voluptuousness: let us leave tokens of our joyfulness in every place: for this is our portion, and our lot is this.
 
@@ -710,14 +710,14 @@ Reading from An article: the U.S. companies that will cover travel for employees
 
 *[[2:54:35](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10475s)]* **In The News: A man in a video: "The Bible is actually pro-abortion. That's a fact. It's Numbers 5:11-31."** — We just read a whole bunch of scriptures that's against abortion, but the white man says no, the Bible is pro-abortion. That's that vile liberal mentality, and black women love this. They soak it up like a sponge.
 
-**[Numbers 5:15](/bible/numbers/5#v15)**  *[[2:57:40](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10660s)]*
+**[Numbers 5:15](/bible/numbers/5#v15)**  *[[2:58:14](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10694s)]*
 
 > <sup>[15](/bible/numbers/5#v15)</sup> Then shall the man bring his wife unto the priest, and he shall bring her offering for her, the tenth part of an ephah of barley meal; he shall pour no oil upon it, nor put frankincense thereon; for it is an offering of jealousy, an offering of memorial, bringing iniquity to remembrance.
 
 - Then shall the man bring his wife unto the priest: This is why I was so heavy on the King James Version translation. When you read on, nowhere does it mention a child. But in the new translations, the damn white man that transformed into the angel of light, he added words in, to make the Bible what? Pro-murder, pro-abortion.
 
 
-**[1 Timothy 2:14-15](/bible/1-timothy/2#v14)**  *[[2:59:08](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10748s)]*
+**[1 Timothy 2:14-15](/bible/1-timothy/2#v14)**  *[[2:59:15](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10755s)]*
 
 > <sup>[14](/bible/1-timothy/2#v14)</sup> And Adam was not deceived, but the woman being deceived was in the transgression.
 >
@@ -733,7 +733,7 @@ Reading from An article: the U.S. companies that will cover travel for employees
 
 ## In Closing
 
-*[[2:59:53](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10793s)]* And hell to the no, the Bible is not pro-abortion. All right, we're going to close it out on that, brothers and sisters. Hopefully you got something from today's class. Most High in Christ blessed. Shalom.
+*[[3:00:02](https://www.youtube.com/watch?v=QffQN6SrgDE&t=10802s)]* And hell to the no, the Bible is not pro-abortion. All right, we're going to close it out on that, brothers and sisters. Hopefully you got something from today's class. Most High in Christ blessed. Shalom.
 
 ---
 

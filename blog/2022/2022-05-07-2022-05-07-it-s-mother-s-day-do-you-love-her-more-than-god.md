@@ -21,13 +21,13 @@ tags: ["IUIC in the ClassRoom", "idolatry", "marriage-family", "the-word"]
 
 ## Scriptures Opened
 
-*[[15:13](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=913s)]* **Would this be the title if it was Father's Day?** — No different. Do you love your father more than you love God? Do you love your mother more than you love God?
+*[[15:26](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=926s)]* **Would this be the title if it was Father's Day?** — No different. Do you love your father more than you love God? Do you love your mother more than you love God?
 
-*[[35:38](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=2138s)]* **How do I know if something is an idol?** — If you're putting it before the worship of God, it's an idol. A woman could be a idol, your children could be an idol, your job could be an idol. If you're putting that before the worship of God, it's an idol. Your mother could be an idol, your father could be an idol.
+*[[36:47](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=2207s)]* **How do I know if something is an idol?** — If you're putting it before the worship of God, it's an idol. A woman could be a idol, your children could be an idol, your job could be an idol. If you're putting that before the worship of God, it's an idol. Your mother could be an idol, your father could be an idol.
 
-*[[1:08:41](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=4121s)]* **In my family I'm the only one in the truth now. What should I do?** — Thank God. You should thank God that in your family you're the only one in the truth. Praise the Lord. Get on your knees and thank God.
+*[[1:09:18](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=4158s)]* **In my family I'm the only one in the truth now. What should I do?** — Thank God. You should thank God that in your family you're the only one in the truth. Praise the Lord. Get on your knees and thank God.
 
-**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[1:08:41](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=4121s)]*
+**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[1:10:08](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=4208s)]*
 
 > <sup>[14](/bible/jeremiah/3#v14)</sup> Turn, O backsliding children, saith the Lord; for I am married unto you: and I will take you one of a city, and two of a family, and I will bring you to Zion:
 
@@ -38,13 +38,13 @@ tags: ["IUIC in the ClassRoom", "idolatry", "marriage-family", "the-word"]
 - and I will bring you to Zion: Zion is our place of deliverance, because America's gonna be burned. Those are the statistics.
 
 
-*[[1:12:58](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=4378s)]* My mother did the same thing. The security was like, yo, it's freezing out there, you gonna leave her out there? I said she walking up in here with no pants on. I said you're not going to embarrass me in front of my men here. You stay out there and you freeze. She never did that again.
+*[[1:13:44](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=4424s)]* My mother did the same thing. The security was like, yo, it's freezing out there, you gonna leave her out there? I said she walking up in here with no pants on. I said you're not going to embarrass me in front of my men here. You stay out there and you freeze. She never did that again.
 
-*[[1:35:03](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5703s)]* So let's go into Mother's Day real quick.
+*[[1:34:56](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5696s)]* So let's go into Mother's Day real quick.
 
-*[[1:37:26](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5846s)]* For those of you who don't know about Mother's Day, or you want to learn about it, because it's coming up, it's on the website. I'm going to go through it real quick. Everyone loves their mother. Even the law teaches us in Exodus chapter 20 verse 12.
+*[[1:38:04](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5884s)]* For those of you who don't know about Mother's Day, or you want to learn about it, because it's coming up, it's on the website. I'm going to go through it real quick. Everyone loves their mother. Even the law teaches us in Exodus chapter 20 verse 12.
 
-**[Exodus 20:12](/bible/exodus/20#v12)**  *[[1:37:26](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5846s)]*
+**[Exodus 20:12](/bible/exodus/20#v12)**  *[[1:38:50](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5930s)]*
 
 > <sup>[12](/bible/exodus/20#v12)</sup> Honour thy father and thy mother: that thy days may be long upon the land which the Lord thy God giveth thee.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "idolatry", "marriage-family", "the-word"]
 
 <div class="reading">
 
-Reading from Mother's Day, on the website  *[[1:38:55](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5935s)]*
+Reading from Mother's Day, on the website  *[[1:39:23](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=5963s)]*
 
 > Man has established his own day of reverence to honor mothers. This is not scriptural to do, but is based on satanic adulterous practices.
 
@@ -74,14 +74,14 @@ Reading from Mother's Day, on the website  *[[1:38:55](https://www.youtube.com/w
 </div>
 
 
-**[Matthew 5:19](/bible/matthew/5#v19)**  *[[1:41:51](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6111s)]*
+**[Matthew 5:19](/bible/matthew/5#v19)**  *[[1:42:05](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6125s)]*
 
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
 
 <div class="reading">
 
-Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6111s)]*
+Reading from Mother's Day, on the website  *[[1:42:19](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6139s)]*
 
 > All the godlike qualities and the title of queen were later attributed to Mary, the mother god and queen of heaven, by the Catholic Church. As Christianity spread throughout Europe, the celebration of the Mother Church, Roman Catholic Church, replaced the pagan tradition of honoring mythical goddesses and was replaced by honoring Mary. Since people believed the Mother Church, Catholic Church, was a spiritual power that gave them life and protected them from harm, it was customary to bring gifts to the church where one was baptized, in celebration of Mary, the mother god, the queen of heaven.
 >
@@ -90,7 +90,7 @@ Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/w
 </div>
 
 
-**[Luke 11:27-28](/bible/luke/11#v27)**  *[[1:42:39](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6159s)]*
+**[Luke 11:27-28](/bible/luke/11#v27)**  *[[1:43:05](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6185s)]*
 
 > <sup>[27](/bible/luke/11#v27)</sup> And it came to pass, as he spake these things, a certain woman of the company lifted up her voice, and said unto him, Blessed is the womb that bare thee, and the paps which thou hast sucked.
 
@@ -101,7 +101,7 @@ Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/w
 - blessed are they that hear the word of god and keep it: Yes, Mary was blessed among women, but we are commanded to learn the law of God and keep it. That's more important to God, not giving reverence to the woman.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:43:29](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6209s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:43:50](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6230s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -117,14 +117,14 @@ Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/w
 > <sup>[10](/bible/1-corinthians/6#v10)</sup> Nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God.
 
 
-**[Jeremiah 44:23](/bible/jeremiah/44#v23)**  *[[1:44:19](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6259s)]*
+**[Jeremiah 44:23](/bible/jeremiah/44#v23)**  *[[1:44:50](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6290s)]*
 
 > <sup>[23](/bible/jeremiah/44#v23)</sup> Because ye have burned incense, and because ye have sinned against the Lord, and have not obeyed the voice of the Lord, nor walked in his law, nor in his statutes, nor in his testimonies; therefore this evil is happened unto you, as at this day.
 
 - therefore this evil happened unto you as it is this day: Whenever we do things that are outside of the Bible, that's it, judgment comes to us.
 
 
-**[Deuteronomy 4:1-6](/bible/deuteronomy/4#v1)**  *[[1:45:12](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6312s)]*
+**[Deuteronomy 4:1-6](/bible/deuteronomy/4#v1)**  *[[1:45:31](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6331s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
@@ -151,9 +151,9 @@ Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/w
 - this is your wisdom and your understanding: Because the other nations make you think you're smart because you went to college, you got a degree. You need that stuff to thrive in their world, but when judgment comes to this world, your college degree is not going to help you. Whatever company you control is not going to help you. Your position that you have in this world will be worthless when the judgment of God comes. When judgment comes from God, those men are going to be asking us for help.
 
 
-*[[1:49:57](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6597s)]* Y'all don't believe that Bill Gates, Jeff Bezos, Elon Musk is going to be humbled.
+*[[1:50:35](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6635s)]* Y'all don't believe that Bill Gates, Jeff Bezos, Elon Musk is going to be humbled.
 
-**[Isaiah 2:6-12](/bible/isaiah/2#v6)**  *[[1:49:57](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6597s)]*
+**[Isaiah 2:6-12](/bible/isaiah/2#v6)**  *[[1:50:55](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=6655s)]*
 
 > <sup>[6](/bible/isaiah/2#v6)</sup> Therefore thou hast forsaken thy people the house of Jacob, because they be replenished from the east, and are soothsayers like the Philistines, and they please themselves in the children of strangers.
 
@@ -204,7 +204,7 @@ Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/w
 - that is proud and lofty: Everybody that's proud and lofty, they gonna get handled. So that's why we're doing these classes, because God is coming to make his presence known on this earth. This is not a game.
 
 
-**[Jeremiah 10:1-3](/bible/jeremiah/10#v1)**  *[[2:02:24](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7344s)]*
+**[Jeremiah 10:1-3](/bible/jeremiah/10#v1)**  *[[2:03:08](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7388s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -221,11 +221,11 @@ Reading from Mother's Day, on the website  *[[1:41:51](https://www.youtube.com/w
 - the customs of the people: The customs that they come up with, they're vain. They're of no profit. To take out a day to worship your mother, that's vain, that's of no profit. Your mother should feel loved every day.
 
 
-*[[2:04:27](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7467s)]* I said, listen, I'm honoring God first. I ain't listening to you. Google Two Babylons by Alexander Hislop. This was the first book that I read about Mother's Day in. This book goes into where all the pagan worship started. It shows you where Easter came from, Mother's Day came from, the queen of heaven came from, and it goes into the information about the Israelites, how they stop serving their God.
+*[[2:04:54](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7494s)]* I said, listen, I'm honoring God first. I ain't listening to you. Google Two Babylons by Alexander Hislop. This was the first book that I read about Mother's Day in. This book goes into where all the pagan worship started. It shows you where Easter came from, Mother's Day came from, the queen of heaven came from, and it goes into the information about the Israelites, how they stop serving their God.
 
 <div class="reading">
 
-Reading from *Two Babylons* by Alexander Hislop, chapter 2, section 2, "The Mother and the Child"  *[[2:06:50](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7610s)]*
+Reading from *Two Babylons* by Alexander Hislop, chapter 2, section 2, "The Mother and the Child"  *[[2:09:04](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7744s)]*
 
 > So also it is in those countries of Europe where the papal system is most completely developed, in papal Italy, as travelers universally admit, except where the gospel has recently entered, all appearance of worshiping the King eternal and invisible is almost extinct, while the mother and the child are the grand objects of worship.
 
@@ -244,11 +244,11 @@ Reading from *Two Babylons* by Alexander Hislop, chapter 2, section 2, "The Moth
 </div>
 
 
-*[[2:10:52](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7852s)]* The first worship of mother and child was black people. These are actual images. It was never no white people. They were all black, because at that time, when we were forming into idolatry, this started around the time when they started to push Christianity, before the Europeans adopted it. This is ancient artwork. Look how small they make Christ, and look how big they make the worship of the mother. This idolatry started with our people, because it's an ancient Babylonian custom, and our people adopted it. Then when the Europeans took it over, you started to see white images of the mother and child. This is all to pull you away from worshiping God. This is not biblical. It started with Babylon. Y'all learn this when y'all came out of slavery. Y'all was not doing this, and we went into slavery for doing this. The white man handed that stuff to you.
+*[[2:11:34](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=7894s)]* The first worship of mother and child was black people. These are actual images. It was never no white people. They were all black, because at that time, when we were forming into idolatry, this started around the time when they started to push Christianity, before the Europeans adopted it. This is ancient artwork. Look how small they make Christ, and look how big they make the worship of the mother. This idolatry started with our people, because it's an ancient Babylonian custom, and our people adopted it. Then when the Europeans took it over, you started to see white images of the mother and child. This is all to pull you away from worshiping God. This is not biblical. It started with Babylon. Y'all learn this when y'all came out of slavery. Y'all was not doing this, and we went into slavery for doing this. The white man handed that stuff to you.
 
 <div class="reading">
 
-Reading from *Two Babylons* by Alexander Hislop  *[[2:17:52](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8272s)]*
+Reading from *Two Babylons* by Alexander Hislop  *[[2:18:22](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8302s)]*
 
 > Now assuming that this is the father of the gods, by whom Rhea, whose common title is that of the mother of gods,
 >
@@ -268,14 +268,14 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Genesis 3:6](/bible/genesis/3#v6)**  *[[2:18:53](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8333s)]*
+**[Genesis 3:6](/bible/genesis/3#v6)**  *[[2:19:24](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8364s)]*
 
 > <sup>[6](/bible/genesis/3#v6)</sup> And when the woman saw that the tree was good for food, and that it was pleasant to the eyes, and a tree to be desired to make one wise, she took of the fruit thereof, and did eat, and gave also unto her husband with her; and he did eat.
 
 - and when the woman saw that the tree was good for food: When Eve ate in the garden, it was the philosophies of the other nations. There was no snake. The story of Adam and Eve was a parable, and the snake is a characteristics of a man. The serpent is a characteristics of a man, the subtlety.
 
 
-**[James 1:15](/bible/james/1#v15)**  *[[2:19:47](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8387s)]*
+**[James 1:15](/bible/james/1#v15)**  *[[2:19:58](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8398s)]*
 
 > <sup>[15](/bible/james/1#v15)</sup> Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.
 
@@ -284,7 +284,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8387s)]*
+Reading from *Two Babylons* by Alexander Hislop  *[[2:20:14](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8414s)]*
 
 > Muth, or Death, was the son of Rhea. This progeny of hers came to be regarded as not as death in the abstract, but as the god of death.
 >
@@ -313,9 +313,9 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 </div>
 
 
-*[[2:23:24](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8604s)]* Now the Bible says to honor your parents, and Christ spoke about that. Christ condemn the Pharisees in Matthew chapter 15 verse 1. The book is called Two Babylons by Alexander Hislop. That's a good read, and it'll help you with a lot of the pagan stuff, to arm yourself when you have to challenge your wicked family members who want to uphold these things that go against God.
+*[[2:24:20](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8660s)]* Now the Bible says to honor your parents, and Christ spoke about that. Christ condemn the Pharisees in Matthew chapter 15 verse 1. The book is called Two Babylons by Alexander Hislop. That's a good read, and it'll help you with a lot of the pagan stuff, to arm yourself when you have to challenge your wicked family members who want to uphold these things that go against God.
 
-**[Matthew 15:1-14](/bible/matthew/15#v1)**  *[[2:24:23](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8663s)]*
+**[Matthew 15:1-14](/bible/matthew/15#v1)**  *[[2:25:11](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=8711s)]*
 
 > <sup>[1](/bible/matthew/15#v1)</sup> Then came to Jesus scribes and Pharisees, which were of Jerusalem, saying,
 >
@@ -378,7 +378,7 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 - if the blind lead the blind: A lot of y'all are gonna fall in the ditch by these foolish teachings. That's why I always make it clear to you, all Israelite groups are not the same.
 
 
-**[Sirach 3:11-17](/bible/sirach/3#v11)**  *[[2:35:50](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=9350s)]*
+**[Sirach 3:11-17](/bible/sirach/3#v11)**  *[[2:36:32](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=9392s)]*
 
 > <sup>[11](/bible/sirach/3#v11)</sup> For the glory of a man is from the honour of his father; and a mother in dishonour is a reproach to the children.
 
@@ -413,16 +413,16 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 - my son go on with thy business: So always be meek to the word of God. A lot of us have had tumultuous relationships. As bad as things was in my house with my parents, I wouldn't trade anything for where I am right now. I know God, and now I feel sorry for them, because I'm in a place that they're not, and they can never be, because they're gone. I'm more humble now and I'm more merciful now, and I thank God through everything that I've been through, he brought me into this truth and he preserved me.
 
 
-*[[2:49:33](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10173s)]* Sometimes you just gotta look at your life and then look at other people and thank God for where you are. You may not have a big car, nice house, the best job or whatever, but just take solace in the fact that you know the Lord and you understand him, and this world is about to be destroyed and you got a one-way ticket out of here.
+*[[2:50:03](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10203s)]* Sometimes you just gotta look at your life and then look at other people and thank God for where you are. You may not have a big car, nice house, the best job or whatever, but just take solace in the fact that you know the Lord and you understand him, and this world is about to be destroyed and you got a one-way ticket out of here.
 
-**[Proverbs 28:24](/bible/proverbs/28#v24)**  *[[2:49:33](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10173s)]*
+**[Proverbs 28:24](/bible/proverbs/28#v24)**  *[[2:50:58](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10258s)]*
 
 > <sup>[24](/bible/proverbs/28#v24)</sup> Whoso robbeth his father or his mother, and saith, It is no transgression; the same is the companion of a destroyer.
 
 - the same is the companion of a destroyer: You are a companion of a destroyer. They'll take from them, they'll destroy them. They just got their hand out. They're draining through their mother's savings, their father's 401k, everything. The Bible says you're a companion of a destroyer.
 
 
-**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[2:54:21](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10461s)]*
+**[Ephesians 6:1-4](/bible/ephesians/6#v1)**  *[[2:55:22](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10522s)]*
 
 > <sup>[1](/bible/ephesians/6#v1)</sup> Children, obey your parents in the Lord: for this is right.
 
@@ -443,7 +443,7 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 
 *[[3:02:05](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=10925s)]* This is the reason why y'all need people around you in the truth, when you have to resort to your ungodly family members. This is the importance of having people in the truth. I'm not gonna watch my children be destroyed at the hands of my mother.
 
-**[Matthew 12:46-50](/bible/matthew/12#v46)**  *[[3:03:58](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11038s)]*
+**[Matthew 12:46-50](/bible/matthew/12#v46)**  *[[3:04:01](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11041s)]*
 
 > <sup>[46](/bible/matthew/12#v46)</sup> While he yet talked to the people, behold, his mother and his brethren stood without, desiring to speak with him.
 
@@ -474,7 +474,7 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 - the same is my brother and sister and mother: So he's saying that my family is the people that I'm teaching the word of God to. That's my priority. His family had no respect for him as Christ, so he had a rough job. His brothers didn't believe in him as Christ. They knew who his mother was, they knew who his father was, they knew who his sister was. They had no respect for him.
 
 
-**[Luke 14:25-26](/bible/luke/14#v25)**  *[[3:07:35](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11255s)]*
+**[Luke 14:25-26](/bible/luke/14#v25)**  *[[3:08:11](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11291s)]*
 
 > <sup>[25](/bible/luke/14#v25)</sup> And there went great multitudes with him: and he turned, and said unto them,
 
@@ -489,7 +489,7 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 - he cannot be my disciple: So what Christ is saying here is, I don't care about your family. I don't care about who you hold dear to your heart. The instructions that God give us, to put us at the forefront of repairing this world and raising his people up, that is priority. Because our mother, our father, our sisters, our brothers, our spouse, our children, they all come with issues, especially if they wasn't raised in this truth, and you cannot let their issues interfere with your walk with God. You can't be like, oh, that's my mother, they raised me, they took care of me. If their ways go against God, you must hate it. If your children's ways go against God, you must hate it. You got to examine yourself to see if you're going against God, and hate it.
 
 
-**[Matthew 10:34-37](/bible/matthew/10#v34)**  *[[3:10:18](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11418s)]*
+**[Matthew 10:34-37](/bible/matthew/10#v34)**  *[[3:10:53](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11453s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -514,11 +514,11 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 
 *[[3:13:20](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11600s)]* So I'm gonna end it there. I'll take some questions.
 
-*[[3:15:10](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11710s)]* It takes a while, but you got to stay strong. You got to stay firm. You're being tested. God says you cannot love your mother or your father more than him.
+*[[3:15:18](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=11718s)]* It takes a while, but you got to stay strong. You got to stay firm. You're being tested. God says you cannot love your mother or your father more than him.
 
-*[[3:21:09](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=12069s)]* For some of you, you can't change your situation right now. The best thing for you to do is pray. Keep watching classes until your situation changes.
+*[[3:21:12](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=12072s)]* For some of you, you can't change your situation right now. The best thing for you to do is pray. Keep watching classes until your situation changes.
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[3:21:09](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=12069s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[3:21:44](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=12104s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -531,7 +531,7 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 - and turn again: And they're going to attack you. Some of you just need to keep your mouth shut. If you're under the mercy of your family members, keep your mouth shut. Some stuff you're just gonna have to deal with until your situation changes.
 
 
-**[Matthew 10:11-13](/bible/matthew/10#v11)**  *[[3:24:31](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=12271s)]*
+**[Matthew 10:11-13](/bible/matthew/10#v11)**  *[[3:25:06](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=12306s)]*
 
 > <sup>[11](/bible/matthew/10#v11)</sup> And into whatsoever city or town ye shall enter, enquire who in it is worthy; and there abide till ye go thence.
 
@@ -548,9 +548,9 @@ Reading from *Two Babylons* by Alexander Hislop  *[[2:19:47](https://www.youtube
 - let your peace come upon it: If you see they don't want nothing to do with the Bible, stop talking to them about it and then complaining that they're attacking you. You're going against the scriptures. Don't start ramming the scriptures down their throat and they don't want to hear it. That's you. You brought that on yourself.
 
 
-*[[3:40:03](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=13203s)]* **How come there are pastors that can prophesy about people and know about their lives?** — God said he was going to allow people to have that spiritual power for one reason only. That doesn't mean they're connected to God.
+*[[3:39:26](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=13166s)]* **How come there are pastors that can prophesy about people and know about their lives?** — God said he was going to allow people to have that spiritual power for one reason only. That doesn't mean they're connected to God.
 
-**[Deuteronomy 13:1-3](/bible/deuteronomy/13#v1)**  *[[3:40:03](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=13203s)]*
+**[Deuteronomy 13:1-3](/bible/deuteronomy/13#v1)**  *[[3:40:33](https://www.youtube.com/watch?v=B0PtUlhR7nI&t=13233s)]*
 
 > <sup>[1](/bible/deuteronomy/13#v1)</sup> If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder,
 

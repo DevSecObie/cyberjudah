@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "sabbath", "salvat
 
 <div class="reading">
 
-Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=1318s)]*
+Reading from Google: Calvinist, on the screen  *[[23:21](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=1401s)]*
 
 > Calvinist believed that at the beginning of time God selected a limited number of souls to grant salvation
 
@@ -36,9 +36,9 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 </div>
 
 
-*[[25:59](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=1559s)]* **The Calvinist on Clubhouse** — She's saying that Christ is Arabic, meanwhile what's circulated through the Earth is a white man with blue eyes and pale skin. Ain't no Arabic pictures of Christ being circulated. Nowhere in her mind could Christ be a black man. I'd rather give him to the Arabs who want nothing to do with him. I wanted to show y'all how much our own people hate Christ.
+*[[27:06](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=1626s)]* **The Calvinist on Clubhouse** — She's saying that Christ is Arabic, meanwhile what's circulated through the Earth is a white man with blue eyes and pale skin. Ain't no Arabic pictures of Christ being circulated. Nowhere in her mind could Christ be a black man. I'd rather give him to the Arabs who want nothing to do with him. I wanted to show y'all how much our own people hate Christ.
 
-*[[37:03](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=2223s)]* **I wonder why they keep joining the Biblical Smoke room even after they say they don't agree with anything you teach.** — Because Satan sends them there. They hurting themselves, they ain't doing nothing to me. I get paid whether you repent or don't repent. My payment is from God, not from man.
+*[[37:15](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=2235s)]* **I wonder why they keep joining the Biblical Smoke room even after they say they don't agree with anything you teach.** — Because Satan sends them there. They hurting themselves, they ain't doing nothing to me. I get paid whether you repent or don't repent. My payment is from God, not from man.
 
 **[Mark 4:14-15](/bible/mark/4#v14)**  *[[37:57](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=2277s)]*
 
@@ -53,7 +53,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - and taketh away the word that was sown in their hearts: So those people come in only to take away the word that was sown in the hearts.
 
 
-**[Acts 8:34-38](/bible/acts/8#v34)**  *[[44:34](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=2674s)]*
+**[Acts 8:34-38](/bible/acts/8#v34)**  *[[46:14](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=2774s)]*
 
 > <sup>[34](/bible/acts/8#v34)</sup> And the eunuch answered Philip, and said, I pray thee, of whom speaketh the prophet this? of himself, or of some other man?
 
@@ -76,7 +76,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - they went down both into the water: He didn't just dip them in the water. He said, if you believe, then I'll do it, because remember, John the Baptist was to bring people to Christ.
 
 
-**[John 3:28-30](/bible/john/3#v28)**  *[[49:24](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=2964s)]*
+**[John 3:28-30](/bible/john/3#v28)**  *[[50:22](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3022s)]*
 
 > <sup>[28](/bible/john/3#v28)</sup> Ye yourselves bear me witness, that I said, I am not the Christ, but that I am sent before him.
 
@@ -93,9 +93,9 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - He must increase, but I must decrease: Christ's teaching is going to increase, and eventually water baptism was going to decrease. It didn't abruptly stop. So that's why Philip told him, I'm not going to dip you in water unless you understand that Christ comes before me dipping you in water. The people dipping people in water today is 'cause they don't understand salvation in Christ.
 
 
-*[[54:41](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3281s)]* **Why is honoring your parents so important that it will prolong your life?** — It's going to tell you why that's important.
+*[[54:32](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3272s)]* **Why is honoring your parents so important that it will prolong your life?** — It's going to tell you why that's important.
 
-**[Ephesians 6:1-3](/bible/ephesians/6#v1)**  *[[54:52](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3292s)]*
+**[Ephesians 6:1-3](/bible/ephesians/6#v1)**  *[[54:55](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3295s)]*
 
 > <sup>[1](/bible/ephesians/6#v1)</sup> Children, obey your parents in the Lord: for this is right.
 >
@@ -115,9 +115,9 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - and yet offend in one point, he is guilty of all: You've picked one law that you think, just because you did all 99 of them, that you have license to break this one law. That's what he's talking about. 'Cause some people pick and choose, and what he's letting you know is you cannot pick and choose.
 
 
-*[[1:03:20](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3800s)]* **How is someone who feels distant from God because of their sins get back closer to God?** — If you feel distant from God, then who are you close to? The way to come back to him is repentance.
+*[[1:04:07](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3847s)]* **How is someone who feels distant from God because of their sins get back closer to God?** — If you feel distant from God, then who are you close to? The way to come back to him is repentance.
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:04:29](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3869s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[1:04:57](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3897s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -126,16 +126,16 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - old things are passed away: Your old sins, let them go. Don't say, oh, I did so much sins, I can't be connected to God. That's not biblical.
 
 
-*[[1:06:31](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=3991s)]* **What will be the first mercy we see?** — The first mercy I saw was understanding that I get a second chance in Christ. Grace and mercy came through Jesus Christ.
+*[[1:06:50](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4010s)]* **What will be the first mercy we see?** — The first mercy I saw was understanding that I get a second chance in Christ. Grace and mercy came through Jesus Christ.
 
-**[John 1:17](/bible/john/1#v17)**  *[[1:07:45](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4065s)]*
+**[John 1:17](/bible/john/1#v17)**  *[[1:07:49](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4069s)]*
 
 > <sup>[17](/bible/john/1#v17)</sup> For the law was given by Moses, but grace and truth came by Jesus Christ.
 
 - but grace and truth came by Jesus Christ: That's why when he stepped on the scene, they was about to stone a woman for adultery, he had mercy on her. Mercy was expounded to us through Christ coming on the scene.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[1:12:02](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4322s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[1:12:06](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4326s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -148,7 +148,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - to take away our reproach: What's the reproach? She's a gold digger. All she care about is money.
 
 
-**[Joel 2:1-2](/bible/joel/2#v1)**  *[[1:15:06](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4506s)]*
+**[Joel 2:1-2](/bible/joel/2#v1)**  *[[1:15:15](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4515s)]*
 
 > <sup>[1](/bible/joel/2#v1)</sup> Blow ye the trumpet in Zion, and sound an alarm in my holy mountain: let all the inhabitants of the land tremble: for the day of the Lord cometh, for it is nigh at hand;
 
@@ -161,23 +161,23 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - a day of clouds and of thick darkness: 'Cause nothing is going to be clear to you. When God judges you, you're not going to know what's going on, because you never paid attention to the tribulation that we spoke about.
 
 
-**[Joel 2:8](/bible/joel/2#v8)**  *[[1:17:59](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4679s)]*
+**[Joel 2:8](/bible/joel/2#v8)**  *[[1:18:11](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=4691s)]*
 
 > <sup>[8](/bible/joel/2#v8)</sup> Neither shall one thrust another; they shall walk every one in his path: and when they fall upon the sword, they shall not be wounded.
 
 - when they fall upon the sword, they shall not be wounded: So the only people that are not going to be wounded are the Israelites that God gives spiritual power to. So a great day of judgment is coming to this earth, and only the believing Israelites will survive.
 
 
-*[[1:23:23](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5003s)]* **I'm dating a black guy but he's not support black Christ. He thinks I'm brainwashed. What should I do?** — Cut him off, because when he dies, you die. If you know who Christ is and you attach yourself to somebody that doesn't believe, you just signed your death.
+*[[1:24:19](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5059s)]* **I'm dating a black guy but he's not support black Christ. He thinks I'm brainwashed. What should I do?** — Cut him off, because when he dies, you die. If you know who Christ is and you attach yourself to somebody that doesn't believe, you just signed your death.
 
-**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:24:43](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5083s)]*
+**[Proverbs 12:26](/bible/proverbs/12#v26)**  *[[1:24:51](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5091s)]*
 
 > <sup>[26](/bible/proverbs/12#v26)</sup> The righteous is more excellent than his neighbour: but the way of the wicked seduceth them.
 
 - but the way of the wicked seduceth them: You're the one that's being seduced. The problem is you, not him. He's already with the devil. You put your lust for him over your loyalty to Christ.
 
 
-**[Matthew 10:37](/bible/matthew/10#v37)**  *[[1:25:24](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5124s)]*
+**[Matthew 10:37](/bible/matthew/10#v37)**  *[[1:25:34](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5134s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -186,11 +186,11 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - and he that loveth son or daughter more than me is not worthy of me: So if he's telling you that your biological family members cannot govern where you are with God, how are you going to take some person that you met off the street that don't believe in Christ and you think that you're going to be worthy?
 
 
-*[[1:26:11](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5171s)]* **He never heard about Black Jesus before.** — There's only one Jesus, and he's black. So the one that he loves is fake. That's why they gave us a white guy with blond hair and blue eyes to fall in love with.
+*[[1:26:45](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5205s)]* **He never heard about Black Jesus before.** — There's only one Jesus, and he's black. So the one that he loves is fake. That's why they gave us a white guy with blond hair and blue eyes to fall in love with.
 
-*[[1:27:03](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5223s)]* **How do I deal with trauma?** — This is how you deal with trauma.
+*[[1:27:40](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5260s)]* **How do I deal with trauma?** — This is how you deal with trauma.
 
-**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[1:27:31](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5251s)]*
+**[Isaiah 30:20](/bible/isaiah/30#v20)**  *[[1:27:45](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5265s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 
@@ -201,7 +201,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - but thine eyes shall see thy teachers: That's how you deal with your trauma. You got to learn about God to deal with your trauma. Very important that you understand that God is the one that put us through everything we went through.
 
 
-*[[1:28:46](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5326s)]* **What advice do I have for new people in the truth?** — Learn. You're new, you don't know nothing. Be quiet and learn.
+*[[1:29:18](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5358s)]* **What advice do I have for new people in the truth?** — Learn. You're new, you don't know nothing. Be quiet and learn.
 
 **[Ecclesiastes 5:1](/bible/ecclesiastes/5#v1)**  *[[1:29:39](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5379s)]*
 
@@ -214,7 +214,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - for they consider not that they do evil: That's evil, when you keep running your mouth and you don't know what you're talking about. Gather the information, then afterwards ask.
 
 
-**[Sirach 34:1-3](/bible/sirach/34#v1)**  *[[1:33:30](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5610s)]*
+**[Sirach 34:1-3](/bible/sirach/34#v1)**  *[[1:33:37](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5617s)]*
 
 > <sup>[1](/bible/sirach/34#v1)</sup> The hopes of a man void of understanding are vain and false: and dreams lift up fools.
 
@@ -231,9 +231,9 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - The vision of dreams is the resemblance of one thing to another: Meaning it doesn't always mean what you think it mean.
 
 
-*[[1:35:49](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5749s)]* **I don't know how to be a stepdad or husband.** — You'll learn. As you become a man of God, you'll learn. Nobody's ever ready.
+*[[1:36:17](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5777s)]* **I don't know how to be a stepdad or husband.** — You'll learn. As you become a man of God, you'll learn. Nobody's ever ready.
 
-**[Sirach 4:10](/bible/sirach/4#v10)**  *[[1:37:41](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5861s)]*
+**[Sirach 4:10](/bible/sirach/4#v10)**  *[[1:37:48](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5868s)]*
 
 > <sup>[10](/bible/sirach/4#v10)</sup> Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High, and he shall love thee more than thy mother doth.
 
@@ -242,13 +242,13 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - so shalt thou be as the son of the most High: Because a lot of us, our biological parents abandon us, so if you have the opportunity to nurture a child that's fatherless, do it. Don't be afraid. The child may grow up and be rebellious. It is what it is. You at least follow the commandments of God.
 
 
-*[[1:39:33](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5973s)]* **Can you tell us about the scripture about one being taken, the other one left?** — It's just going to be a separation. Your whole house is not going. A lot of you think that you can pray your family into the kingdom. It's not happening. That's why I told you to watch the movie Knowing. The father did not believe the whole movie until the destruction came. That's how some of you are going to be when you realize that what I was saying was true.
+*[[1:39:31](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=5971s)]* **Can you tell us about the scripture about one being taken, the other one left?** — It's just going to be a separation. Your whole house is not going. A lot of you think that you can pray your family into the kingdom. It's not happening. That's why I told you to watch the movie Knowing. The father did not believe the whole movie until the destruction came. That's how some of you are going to be when you realize that what I was saying was true.
 
 *[[1:45:05](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6305s)]* **In The News: A video of floods: roads covered, cars pushed away (played the week before)** — You people keep taking God for a joke. So that was in Noah's time. Imagine how the fire is going to be.
 
 *[[1:47:45](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6465s)]* **Trying to get my friend to stop eating pork, but she sends me Mark 7:18.** — They forgot everything that started the dialogue and just went to 18. That's what church Christians do. Christians isolate one scripture and forget the context. Let's start from the top.
 
-**[Mark 7:2-4](/bible/mark/7#v2)**  *[[1:49:00](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6540s)]*
+**[Mark 7:2-4](/bible/mark/7#v2)**  *[[1:49:17](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6557s)]*
 
 > <sup>[2](/bible/mark/7#v2)</sup> And when they saw some of his disciples eat bread with defiled, that is to say, with unwashen, hands, they found fault.
 
@@ -263,7 +263,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - as the washing of cups, and pots, brasen vessels, and of tables: Christ dismissed that. The argument was, why didn't you wash your hands before you ate, and Christ is explaining it, but you jump down to 18 now and say that means you can eat pork. There was no discussion about what type of food they were eating.
 
 
-**[Mark 7:18-20](/bible/mark/7#v18)**  *[[1:52:37](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6757s)]*
+**[Mark 7:18-20](/bible/mark/7#v18)**  *[[1:52:45](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6765s)]*
 
 > <sup>[18](/bible/mark/7#v18)</sup> And he saith unto them, Are ye so without understanding also? Do ye not perceive, that whatsoever thing from without entereth into the man, it cannot defile him;
 
@@ -282,7 +282,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 
 *[[1:55:28](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=6928s)]* **Do we have to get circumcised?** — So the question came up because when I was in Clubhouse going back and forth with that Hamite that believes in the Quran, in Islam, he said the Bible contradicts itself, because Paul said that you are not supposed to get circumcised, and Paul spoke against Christ. I let him say all his stuff, and he pulled 1 Corinthians chapter 7 verse 18.
 
-**[1 Corinthians 7:18](/bible/1-corinthians/7#v18)**  *[[1:56:41](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7001s)]*
+**[1 Corinthians 7:18](/bible/1-corinthians/7#v18)**  *[[1:56:45](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7005s)]*
 
 > <sup>[18](/bible/1-corinthians/7#v18)</sup> Is any man called being circumcised? let him not become uncircumcised. Is any called in uncircumcision? let him not be circumcised.
 
@@ -291,7 +291,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - let him not be circumcised: Don't make that your priority.
 
 
-**[Acts 15:1-2](/bible/acts/15#v1)**  *[[1:57:35](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7055s)]*
+**[Acts 15:1-2](/bible/acts/15#v1)**  *[[1:57:38](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7058s)]*
 
 > <sup>[1](/bible/acts/15#v1)</sup> And certain men which came down from Judea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.
 
@@ -302,14 +302,14 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - had no small dissension: This was a big deal. Because 99% of you don't study, it turns into a big deal. It's easy to clear up.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[1:59:29](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7169s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[1:59:33](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7173s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
 - Think not that I am come to destroy the law, or the prophets: I did not come to destroy what's written in the law. Because you believe in Christ, that don't mean you could break the law. But the problem was, as they were trying to teach salvation in Christ, there were men trying to say, no, forget about Christ, if you're not circumcised you're not getting saved. Just like the Black Hebrew Israelites today that say if you don't say Yahawashi you're not being saved. You don't read that in the Bible.
 
 
-**[Matthew 7:21](/bible/matthew/7#v21)**  *[[2:01:28](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7288s)]*
+**[Matthew 7:21](/bible/matthew/7#v21)**  *[[2:01:31](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7291s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -327,9 +327,9 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - yea, thy law is within my heart: You ask him, do you have God's laws in your heart? Do you honor your mother and father? Honor the Sabbath day and keep it holy.
 
 
-*[[2:05:10](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7510s)]* Let me show you why this was happening, because a lot of you don't know the history. This why it was such a big deal in the New Testament about circumcision.
+*[[2:05:22](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7522s)]* Let me show you why this was happening, because a lot of you don't know the history. This why it was such a big deal in the New Testament about circumcision.
 
-**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[2:05:41](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7541s)]*
+**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[2:05:44](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=7544s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -383,18 +383,18 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - And they hanged the infants about their necks: Could you imagine hanging a baby? This is how violent these white people were, who you people are trying to say are civilized. They're the same people today.
 
 
-*[[2:24:11](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=8651s)]* So I just had to show you that there's a historical account of circumcision that you don't know about, that Paul had to deal with 300 years later as he was reforming the church.
+*[[2:24:52](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=8692s)]* So I just had to show you that there's a historical account of circumcision that you don't know about, that Paul had to deal with 300 years later as he was reforming the church.
 
-**[Acts 15:1](/bible/acts/15#v1)**  *[[2:25:19](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=8719s)]*
+**[Acts 15:1](/bible/acts/15#v1)**  *[[2:25:23](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=8723s)]*
 
 > <sup>[1](/bible/acts/15#v1)</sup> And certain men which came down from Judea taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved.
 
 - Except ye be circumcised after the manner of Moses, ye cannot be saved: Why did they do that? Because they don't believe on Christ. It's just like the Black Hebrew Israelites. A lot of them, they know that they're Israel, they know that the real Jews are black, but they don't believe on Christ.
 
 
-*[[2:29:56](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=8996s)]* So the point of what I'm trying to show you here is they were starting confusion about the circumcision, because these men knew that a lot of Israelites were not circumcised. So to pull them away from Christ, they said if you're not circumcised there's no salvation for you. There's a lot of people who are not circumcised, not because they wanted to break the law. Me, I went and got my circumcision as soon as I came into the truth. It was extremely painful and costly. Some people can't afford it, some people for medical reasons. The Bible does say you are supposed to be circumcised, but remember, we went through hundreds of years of Greek rule where they stopped us from doing it.
+*[[2:29:58](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=8998s)]* So the point of what I'm trying to show you here is they were starting confusion about the circumcision, because these men knew that a lot of Israelites were not circumcised. So to pull them away from Christ, they said if you're not circumcised there's no salvation for you. There's a lot of people who are not circumcised, not because they wanted to break the law. Me, I went and got my circumcision as soon as I came into the truth. It was extremely painful and costly. Some people can't afford it, some people for medical reasons. The Bible does say you are supposed to be circumcised, but remember, we went through hundreds of years of Greek rule where they stopped us from doing it.
 
-**[Acts 15:2-10](/bible/acts/15#v2)**  *[[2:31:32](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9092s)]*
+**[Acts 15:2-10](/bible/acts/15#v2)**  *[[2:32:03](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9123s)]*
 
 > <sup>[2](/bible/acts/15#v2)</sup> When therefore Paul and Barnabas had no small dissension and disputation with them, they determined that Paul and Barnabas, and certain other of them, should go up to Jerusalem unto the apostles and elders about this question.
 
@@ -431,23 +431,23 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - Now therefore why tempt ye God, to put a yoke upon the neck of the disciples: You're putting them back in bondage. Now we can let go of animal sacrifice. And Christ said, if you love me, keep my commandments.
 
 
-*[[2:40:01](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9601s)]* Christ never said for you to break the law, never ever. Paul never ever said for you to break the law, but they were explaining that belief on Christ is primary over these other things.
+*[[2:40:23](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9623s)]* Christ never said for you to break the law, never ever. Paul never ever said for you to break the law, but they were explaining that belief on Christ is primary over these other things.
 
-**[John 15:3](/bible/john/15#v3)**  *[[2:40:40](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9640s)]*
+**[John 15:3](/bible/john/15#v3)**  *[[2:40:42](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9642s)]*
 
 > <sup>[3](/bible/john/15#v3)</sup> Now ye are clean through the word which I have spoken unto you.
 
 - Now ye are clean through the word which I have spoken unto you: What word he spoke? It was the laws, the laws, the laws.
 
 
-**[John 14:15](/bible/john/14#v15)**  *[[2:41:00](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9660s)]*
+**[John 14:15](/bible/john/14#v15)**  *[[2:40:54](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9654s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
 - If ye love me, keep my commandments: So why is a Christian saying the laws are done away with, Paul nailed them to the cross? What he nailed to the cross was the animal sacrifice custom of the Pharisees. He never said now you can steal, you could kill, you could rob, you could commit adultery.
 
 
-**[Acts 15:10-20](/bible/acts/15#v10)**  *[[2:42:24](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9744s)]*
+**[Acts 15:10-20](/bible/acts/15#v10)**  *[[2:42:28](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=9748s)]*
 
 > <sup>[10](/bible/acts/15#v10)</sup> Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?
 
@@ -501,7 +501,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - being read in the synagogues every sabbath day: Every Sabbath you're going to hear law. So eventually you say, oh, I didn't know I had to get circumcised. The churches were set up to go over God's laws.
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[2:57:05](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=10625s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[2:57:08](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=10628s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
@@ -519,7 +519,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 - let him not become uncircumcised: So he's speaking about a hyperbole. Christ spoke in similitudes, allegories, parables and hyperboles.
 
 
-**[1 Corinthians 7:19-24](/bible/1-corinthians/7#v19)**  *[[3:03:54](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11034s)]*
+**[1 Corinthians 7:19-24](/bible/1-corinthians/7#v19)**  *[[3:04:11](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11051s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 
@@ -550,7 +550,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 
 *[[3:08:15](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11295s)]* So I just wanted to show you that Paul was not telling you don't get circumcised. He was telling the Pharisees, you're not better than the Israelites living as Gentiles who are not circumcised.
 
-**[Genesis 17:10-12](/bible/genesis/17#v10)**  *[[3:10:34](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11434s)]*
+**[Genesis 17:10-12](/bible/genesis/17#v10)**  *[[3:10:47](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11447s)]*
 
 > <sup>[10](/bible/genesis/17#v10)</sup> This is my covenant, which ye shall keep, between me and you and thy seed after thee; Every man child among you shall be circumcised.
 
@@ -561,7 +561,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 > <sup>[12](/bible/genesis/17#v12)</sup> And he that is eight days old shall be circumcised among you, every man child in your generations, he that is born in the house, or bought with money of any stranger, which is not of thy seed.
 
 
-**[Joshua 5:2-5](/bible/joshua/5#v2)**  *[[3:11:46](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11506s)]*
+**[Joshua 5:2-5](/bible/joshua/5#v2)**  *[[3:12:51](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11571s)]*
 
 > <sup>[2](/bible/joshua/5#v2)</sup> At that time the Lord said unto Joshua, Make thee sharp knives, and circumcise again the children of Israel the second time.
 >
@@ -576,7 +576,7 @@ Reading from Google: Calvinist, on the screen  *[[21:58](https://www.youtube.com
 
 <div class="reading">
 
-Reading from *Zondervan Compact Bible Dictionary*  *[[3:15:15](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11715s)]*
+Reading from *Zondervan Compact Bible Dictionary*  *[[3:15:56](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11756s)]*
 
 > It was made a legal institution in the wilderness by Moses, Leviticus 12:3 and John 7:22. Every male child was circumcised on the eighth day after its birth. Other nations also practiced the rite, Egyptians and Arabians. The Christian church refused to force Gentiles to circumcise,
 
@@ -585,7 +585,7 @@ Reading from *Zondervan Compact Bible Dictionary*  *[[3:15:15](https://www.youtu
 </div>
 
 
-**[John 7:22-24](/bible/john/7#v22)**  *[[3:16:52](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11812s)]*
+**[John 7:22-24](/bible/john/7#v22)**  *[[3:16:59](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11819s)]*
 
 > <sup>[22](/bible/john/7#v22)</sup> Moses therefore gave unto you circumcision; (not because it is of Moses, but of the fathers;) and ye on the sabbath day circumcise a man.
 
@@ -598,11 +598,11 @@ Reading from *Zondervan Compact Bible Dictionary*  *[[3:15:15](https://www.youtu
 - but judge righteous judgment: In Acts chapter 15, those men are not judging righteously. They were judging according to appearance. And it's in the law you're supposed to be circumcised. We read it with Abraham, and then we read it again with Joshua. And the reason why it was a discussion, because the Greeks stopped it for hundreds of years. So Paul had to clear up: no, the primary thing right now is believing on Christ and keeping the laws.
 
 
-*[[3:19:05](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11945s)]* Paul was not saying don't do it. He was saying that whether you're circumcised or whether you're not circumcised, it's nothing. What matters is your belief and your faith, that Christ can get you salvation. Because the men that were circumcised, they thought they were better than the Israelites living as Gentiles. That's the primary focus of the argument.
+*[[3:19:16](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=11956s)]* Paul was not saying don't do it. He was saying that whether you're circumcised or whether you're not circumcised, it's nothing. What matters is your belief and your faith, that Christ can get you salvation. Because the men that were circumcised, they thought they were better than the Israelites living as Gentiles. That's the primary focus of the argument.
 
-*[[3:24:55](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=12295s)]* **Is there a scripture that show the legitimacy of the Apocrypha? I was told that it was taking out because of canon.** — You was told that from the white man. It was white people that took it, and they said it wasn't canon because it explains their origin. It tells you about Alexander the Greek by name. It tells you about Antiochus Epiphanes by name. It tells you about Pompey by name. So hell yeah, they're going to tell you this is not canon. Apocrypha, which means hidden. Who hid them? White people.
+*[[3:24:32](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=12272s)]* **Is there a scripture that show the legitimacy of the Apocrypha? I was told that it was taking out because of canon.** — You was told that from the white man. It was white people that took it, and they said it wasn't canon because it explains their origin. It tells you about Alexander the Greek by name. It tells you about Antiochus Epiphanes by name. It tells you about Pompey by name. So hell yeah, they're going to tell you this is not canon. Apocrypha, which means hidden. Who hid them? White people.
 
-**[2 Corinthians 9:6-7](/bible/2-corinthians/9#v6)**  *[[3:29:35](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=12575s)]*
+**[2 Corinthians 9:6-7](/bible/2-corinthians/9#v6)**  *[[3:30:17](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=12617s)]*
 
 > <sup>[6](/bible/2-corinthians/9#v6)</sup> But this I say, He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.
 
@@ -617,9 +617,9 @@ Reading from *Zondervan Compact Bible Dictionary*  *[[3:15:15](https://www.youtu
 - for God loveth a cheerful giver: You're supposed to be happy to support the prophets. You should be happy to support a ministry that's changing your life.
 
 
-*[[3:37:10](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=13030s)]* **What scripture can we use to show that Saturday is the seventh day?** — What do you mean with scripture? Just get a calendar.
+*[[3:37:31](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=13051s)]* **What scripture can we use to show that Saturday is the seventh day?** — What do you mean with scripture? Just get a calendar.
 
-**[Exodus 35:2](/bible/exodus/35#v2)**  *[[3:38:08](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=13088s)]*
+**[Exodus 35:2](/bible/exodus/35#v2)**  *[[3:38:11](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=13091s)]*
 
 > <sup>[2](/bible/exodus/35#v2)</sup> Six days shall work be done, but on the seventh day there shall be to you an holy day, a sabbath of rest to the Lord: whosoever doeth work therein shall be put to death.
 
@@ -639,7 +639,7 @@ Reading from *Zondervan Compact Bible Dictionary*  *[[3:15:15](https://www.youtu
 
 ## In Closing
 
-*[[3:51:11](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=13871s)]* Most high Christ bless you, happy Sabbath. I love you guys. Thanks for your support, thanks for your patience, thanks for you brothers and sisters that's learning on all the platforms, watching in all the classes. Just keep studying, just keep learning. We almost home, Israel. Most high in Christ bless you, and shalom.
+*[[3:51:19](https://www.youtube.com/watch?v=pmmh8qs0mWk&t=13879s)]* Most high Christ bless you, happy Sabbath. I love you guys. Thanks for your support, thanks for your patience, thanks for you brothers and sisters that's learning on all the platforms, watching in all the classes. Just keep studying, just keep learning. We almost home, Israel. Most high in Christ bless you, and shalom.
 
 ---
 

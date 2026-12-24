@@ -17,19 +17,19 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "mental-health", "rome", "unity"]
 
 ## Introduction
 
-*[[4:19](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=259s)]* Shalom, brothers and sisters. Happy Sabbath. All praise to the Most High has given us another day for us to celebrate and to keep his holy days, his holy Sabbath. I'm going to get right into it. We got the different brothers and sisters who's going through some tough times, so keep them in your prayers. Today's topic is the Psychology of Unity, which actually means the mindset of unity. It's important that we gather together. It's important that we learn how to be a unified people, and all throughout this lesson I'm going to talk about the importance of it, because, like I've been saying, we don't understand it. We really don't understand the importance of unity and the benefits of unity. This particular class is going to be lengthy. This is part one of two. I'm not going to finish it today, but there's enough meat in this that you're going to have a whole lot on your biscuits to carry with you.
+*[[5:07](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=307s)]* Shalom, brothers and sisters. Happy Sabbath. All praise to the Most High has given us another day for us to celebrate and to keep his holy days, his holy Sabbath. I'm going to get right into it. We got the different brothers and sisters who's going through some tough times, so keep them in your prayers. Today's topic is the Psychology of Unity, which actually means the mindset of unity. It's important that we gather together. It's important that we learn how to be a unified people, and all throughout this lesson I'm going to talk about the importance of it, because, like I've been saying, we don't understand it. We really don't understand the importance of unity and the benefits of unity. This particular class is going to be lengthy. This is part one of two. I'm not going to finish it today, but there's enough meat in this that you're going to have a whole lot on your biscuits to carry with you.
 
 ## Scriptures Opened
 
-*[[7:17](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=437s)]* This title infers that there is a mindset. When I said a mindset, I mean a comfort in unity. We don't understand the mindset of unity, meaning we're so not used to it we don't even know the benefits of it. We can't even imagine what it's like to live in a society where you feel like everybody's around you as your family. If you get stopped by the police, those are my family. If I go to court, those are my family. Everywhere we go we are on pins and needles. We're nervous. We know that we're the object of everybody's hate, and that transcends into our behavior. So we are a long way from normality in terms of understanding the benefits of unity.
+*[[7:29](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=449s)]* This title infers that there is a mindset. When I said a mindset, I mean a comfort in unity. We don't understand the mindset of unity, meaning we're so not used to it we don't even know the benefits of it. We can't even imagine what it's like to live in a society where you feel like everybody's around you as your family. If you get stopped by the police, those are my family. If I go to court, those are my family. Everywhere we go we are on pins and needles. We're nervous. We know that we're the object of everybody's hate, and that transcends into our behavior. So we are a long way from normality in terms of understanding the benefits of unity.
 
-*[[9:35](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=575s)]* I've went to the last couple of events dealing with our slain brother Kendrick Johnson, and you had others like Rasheem Carter. It's one thing to come together, show support, solidarity and all of that, but when the event is over, what do we do? We go right back to our filthiness. We go right back to our wickedness. We go right back to our not giving a damn. We are not our brother's keeper. We just don't care until another one gets killed, another one gets slaughtered, then we want to get back together again. When we leave there we need to show our anger by restricting our dollars. The other front that it will work on is that you will be pleasing the Most High, because the Lord do not want us to be dealing with these holidays. But as long as our people keep going away from God's laws, the afflictions are going to continue, the murders are going to continue, the lynching and everything else is going to continue.
+*[[9:28](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=568s)]* I've went to the last couple of events dealing with our slain brother Kendrick Johnson, and you had others like Rasheem Carter. It's one thing to come together, show support, solidarity and all of that, but when the event is over, what do we do? We go right back to our filthiness. We go right back to our wickedness. We go right back to our not giving a damn. We are not our brother's keeper. We just don't care until another one gets killed, another one gets slaughtered, then we want to get back together again. When we leave there we need to show our anger by restricting our dollars. The other front that it will work on is that you will be pleasing the Most High, because the Lord do not want us to be dealing with these holidays. But as long as our people keep going away from God's laws, the afflictions are going to continue, the murders are going to continue, the lynching and everything else is going to continue.
 
-*[[11:45](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=705s)]* We just heard of one situation in Henderson, North Carolina, then boom, another one in Mississippi, and I had to go back in time and look at what happened during the time of Emmett Till. And guess what they all have in common? They basically said no evidence of foul play. All of them. It just shows you how much of a disrespect that they have for people that do not know how to organize their dollars. When you have no ability or know-how to organize your dollars, people deal with you any kind of way they feel like it, cuz they say, you ain't going to do nothing anyway. Come Christmas you're going to spend. Come Thanksgiving you're going to spend. Come Easter you going to spend. And none of those have anything to do with God at all.
+*[[11:42](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=702s)]* We just heard of one situation in Henderson, North Carolina, then boom, another one in Mississippi, and I had to go back in time and look at what happened during the time of Emmett Till. And guess what they all have in common? They basically said no evidence of foul play. All of them. It just shows you how much of a disrespect that they have for people that do not know how to organize their dollars. When you have no ability or know-how to organize your dollars, people deal with you any kind of way they feel like it, cuz they say, you ain't going to do nothing anyway. Come Christmas you're going to spend. Come Thanksgiving you're going to spend. Come Easter you going to spend. And none of those have anything to do with God at all.
 
 <div class="reading">
 
-Reading from the screen, on spending power  *[[13:08](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=788s)]*
+Reading from the screen, on spending power  *[[13:31](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=811s)]*
 
 > Spending power in the United States is projected to reach $1.8 trillion in 2024. This is a significant increase from 2010 when black buying power was estimated to be much lower.
 
@@ -42,7 +42,7 @@ Reading from the screen, on spending power  *[[13:08](https://www.youtube.com/wa
 </div>
 
 
-**[Ezekiel 33:3-9](/bible/ezekiel/33#v3)**  *[[15:22](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=922s)]*
+**[Ezekiel 33:3-9](/bible/ezekiel/33#v3)**  *[[16:13](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=973s)]*
 
 > <sup>[3](/bible/ezekiel/33#v3)</sup> If when he seeth the sword come upon the land, he blow the trumpet, and warn the people;
 
@@ -77,7 +77,7 @@ Reading from the screen, on spending power  *[[13:08](https://www.youtube.com/wa
 - but thou hast delivered thy soul: You know why I'm glad to read this? Because every time that we bring this, we got wicked Israelites. We're telling them about their wickedness and they don't want to hear. When the Most High bring death on their behind, our hands will be clean. We have delivered our soul because we did what we were supposed to do.
 
 
-*[[26:56](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=1616s)]* So what are we trying to do? We're trying to bring out the benefits of unity that God talks about. This is what Zephaniah is talking about. This is what the book of Psalms 133 is talking about. And I'm going to show you that the insects understand unity better than we do. Ain't that something? Should make us ashamed, but that's the way it is.
+*[[27:35](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=1655s)]* So what are we trying to do? We're trying to bring out the benefits of unity that God talks about. This is what Zephaniah is talking about. This is what the book of Psalms 133 is talking about. And I'm going to show you that the insects understand unity better than we do. Ain't that something? Should make us ashamed, but that's the way it is.
 
 **[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[27:46](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=1666s)]*
 
@@ -107,7 +107,7 @@ Reading from the screen, on spending power  *[[13:08](https://www.youtube.com/wa
 - before the day of the Lord's anger come upon you: So what is the Most High saying? Come out of her, my people.
 
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[35:26](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=2126s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[35:31](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=2131s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -120,7 +120,7 @@ Reading from the screen, on spending power  *[[13:08](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from *Eternal Rome: The City and Its People from the Earliest Times to the Present Day* by Grant Showerman, p. 326  *[[38:01](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=2281s)]*
+Reading from *Eternal Rome: The City and Its People from the Earliest Times to the Present Day* by Grant Showerman, p. 326  *[[40:02](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=2402s)]*
 
 > The gladiatorial shows and the theater were still the delight of the Romans in the last years before Alaric.
 
@@ -133,7 +133,7 @@ Reading from *Eternal Rome: The City and Its People from the Earliest Times to t
 
 <div class="reading">
 
-Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultures) by Moses Hadas and the editors of Time-Life Books  *[[42:46](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=2566s)]*
+Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultures) by Moses Hadas and the editors of Time-Life Books  *[[44:43](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=2683s)]*
 
 > Hail, Emperor, those who are about to die salute you.
 
@@ -174,7 +174,7 @@ Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultur
 </div>
 
 
-**[Luke 21:20-24](/bible/luke/21#v20)**  *[[55:26](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=3326s)]*
+**[Luke 21:20-24](/bible/luke/21#v20)**  *[[55:50](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=3350s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -213,7 +213,7 @@ Reading from *Imperial Rome* (Great Ages of Man: A History of the World's Cultur
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu: A History of the Ancient Black Races Including the Black Hebrews* by Dr. Rudolph R. Windsor  *[[1:06:42](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4002s)]*
+Reading from *From Babylon to Timbuktu: A History of the Ancient Black Races Including the Black Hebrews* by Dr. Rudolph R. Windsor  *[[1:06:39](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=3999s)]*
 
 > In the year 65 BC the Roman armies under General Pompey captured Jerusalem and in 70 AD General Vespasian and his son Titus put an end to the Jewish state
 
@@ -222,9 +222,9 @@ Reading from *From Babylon to Timbuktu: A History of the Ancient Black Races Inc
 </div>
 
 
-*[[1:07:44](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4064s)]* Now, I did not forget the topic, the psychology of unity. In order for us to understand the need to be unified, we must understand at least basic history.
+*[[1:08:12](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4092s)]* Now, I did not forget the topic, the psychology of unity. In order for us to understand the need to be unified, we must understand at least basic history.
 
-**[Revelation 12:1-5](/bible/revelation/12#v1)**  *[[1:08:36](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4116s)]*
+**[Revelation 12:1-5](/bible/revelation/12#v1)**  *[[1:08:55](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4135s)]*
 
 > <sup>[1](/bible/revelation/12#v1)</sup> And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
 
@@ -283,7 +283,7 @@ Reading from *From Babylon to Timbuktu: A History of the Ancient Black Races Inc
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:20:04](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4804s)]*
+Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:20:28](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4828s)]*
 
 > Now in the year 65 BC the Roman armies under General Pompey captured Jerusalem. In 70 AD General Vespasian and his son Titus put an end to the Jewish state with great slaughter.
 
@@ -296,7 +296,7 @@ Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:20:04](h
 </div>
 
 
-**[Luke 21:22-24](/bible/luke/21#v22)**  *[[1:22:38](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4958s)]*
+**[Luke 21:22-24](/bible/luke/21#v22)**  *[[1:22:57](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=4977s)]*
 
 > <sup>[22](/bible/luke/21#v22)</sup> For these be the days of vengeance, that all things which are written may be fulfilled.
 
@@ -313,7 +313,7 @@ Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:20:04](h
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:25:41](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=5141s)]*
+Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:25:55](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=5155s)]*
 
 > During the period from Pompey to Julius it has been estimated that over 1 million Jews fled into Africa
 
@@ -324,7 +324,7 @@ Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:25:41](h
 
 <div class="reading">
 
-Reading from *They Stole It*, chapter four  *[[1:27:12](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=5232s)]*
+Reading from *They Stole It*, chapter four  *[[1:27:58](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=5278s)]*
 
 > What did White America do to the black father? Blacks came from a country where many men were warriors and family
 
@@ -357,7 +357,7 @@ Reading from *They Stole It*, chapter four  *[[1:27:12](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:44:18](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=6258s)]*
+Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:44:35](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=6275s)]*
 
 > fleeing from Roman persecution and slavery. The slave markets were full of black Jewish slaves.
 
@@ -368,7 +368,7 @@ Reading from *From Babylon to Timbuktu* by Dr. Rudolph R. Windsor  *[[1:44:18](h
 
 <div class="reading">
 
-Reading from *Imperial Rome*, p. 48  *[[1:46:34](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=6394s)]*
+Reading from *Imperial Rome*, p. 48  *[[1:46:47](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=6407s)]*
 
 > Tournament of beasts. In amphitheaters like the one above, Romans could see, according to Pliny the Younger, that the love of glory and the desire to win inhabited the bodies of even slaves and criminals.
 
@@ -399,11 +399,11 @@ Reading from *Imperial Rome*, p. 48  *[[1:46:34](https://www.youtube.com/watch?v
 </div>
 
 
-*[[1:55:29](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=6929s)]* **The mindset of true unity** — Our job is to tell our people to come out of these pagan holidays, because the objective is to promote the mindset of true unity in God's laws. And our people need to understand the benefit of having that kind of psychology that joins you with your brothers. When you see your brothers in trouble, you supposed to do things to aid him, because that could be your son next week, that could be your daughter the next month. But when we stand by and let our brothers and sisters get slaughtered one by one, what's stopping it from coming to your doorstep? Five people singular could be organized into one group, and they could kill a million people one by one. Consequently, we give how many trillions of dollars? $1.8 trillion. 3.6. Add those two numbers up, 5.2 trillion. All of those dollars and we can't do nothing. So here you got five people that are organized against a million of people, and they have much more effect on us than we have with our trillions of dollars, showing you how important unity truly is. These are the kinds of things that should force us to unify, to come together under God's laws. We must do this or we will be dead. That's how we got to think.
+*[[1:56:01](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=6961s)]* **The mindset of true unity** — Our job is to tell our people to come out of these pagan holidays, because the objective is to promote the mindset of true unity in God's laws. And our people need to understand the benefit of having that kind of psychology that joins you with your brothers. When you see your brothers in trouble, you supposed to do things to aid him, because that could be your son next week, that could be your daughter the next month. But when we stand by and let our brothers and sisters get slaughtered one by one, what's stopping it from coming to your doorstep? Five people singular could be organized into one group, and they could kill a million people one by one. Consequently, we give how many trillions of dollars? $1.8 trillion. 3.6. Add those two numbers up, 5.2 trillion. All of those dollars and we can't do nothing. So here you got five people that are organized against a million of people, and they have much more effect on us than we have with our trillions of dollars, showing you how important unity truly is. These are the kinds of things that should force us to unify, to come together under God's laws. We must do this or we will be dead. That's how we got to think.
 
 <div class="reading">
 
-Reading from *Eternal Rome* by Grant Showerman  *[[1:57:26](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7046s)]*
+Reading from *Eternal Rome* by Grant Showerman  *[[1:58:09](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7089s)]*
 
 > The gladiatorial shows and the theater were still the delight of the Romans in the last years before Alaric. It was impossible for the spiritual leaders of the church to destroy the world of pagan spirits existing in the minds of the people.
 
@@ -426,7 +426,7 @@ Reading from *Eternal Rome* by Grant Showerman  *[[1:57:26](https://www.youtube.
 
 <div class="reading">
 
-Reading from the wiki on the Robigalia  *[[2:03:19](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7399s)]*
+Reading from the wiki on the Robigalia  *[[2:03:43](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7423s)]*
 
 > The Robigalia was an ancient Roman festival celebrated on April 25th to honor the god Robigus and protect the fields from disease.
 
@@ -437,7 +437,7 @@ Reading from the wiki on the Robigalia  *[[2:03:19](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from a lookup on the Ambarvalia  *[[2:06:19](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7579s)]*
+Reading from a lookup on the Ambarvalia  *[[2:06:52](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7612s)]*
 
 > The Ambarvalia was an ancient Roman agricultural fertility
 
@@ -448,7 +448,7 @@ Reading from a lookup on the Ambarvalia  *[[2:06:19](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from *Eternal Rome* by Grant Showerman  *[[2:07:26](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7646s)]*
+Reading from *Eternal Rome* by Grant Showerman  *[[2:07:46](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7666s)]*
 
 > The old pagan holidays were replaced by Christian festivals:
 
@@ -467,7 +467,7 @@ Reading from *Eternal Rome* by Grant Showerman  *[[2:07:26](https://www.youtube.
 
 <div class="reading">
 
-Reading from the wiki on Sol Invictus  *[[2:09:16](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7756s)]*
+Reading from the wiki on Sol Invictus  *[[2:09:28](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=7768s)]*
 
 > Sol Invictus (classical Latin: Invincible Sun or Unconquered Sun)
 
@@ -490,7 +490,7 @@ Reading from the wiki on Sol Invictus  *[[2:09:16](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from a lookup on the Greek Helios  *[[2:14:15](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8055s)]*
+Reading from a lookup on the Greek Helios  *[[2:15:27](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8127s)]*
 
 > Helios, the sun god, who drove a chariot across the sky each day from east to west. Helios was originally a Titan
 
@@ -501,7 +501,7 @@ Reading from a lookup on the Greek Helios  *[[2:14:15](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from *The Two Babylons*  *[[2:16:22](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8182s)]*
+Reading from *The Two Babylons*  *[[2:16:45](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8205s)]*
 
 > We have seen that Shem was the actual slayer of Tammuz. As the grand adversary of the pagan Messiah, those who hated him for his deed called him, for that very deed, by the name of the grand adversary of all, Typhon, or the Devil.
 
@@ -510,9 +510,9 @@ Reading from *The Two Babylons*  *[[2:16:22](https://www.youtube.com/watch?v=Cf7
 </div>
 
 
-*[[2:18:26](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8306s)]* Sol Invictus, the temple of Sol, which was dedicated on December 25th, and what are they celebrating? Satan. Now you understand why our people was fighting against it while they were trying to convert us in Rome to follow these things, because we was remembering what the prophet Jeremiah told us.
+*[[2:18:35](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8315s)]* Sol Invictus, the temple of Sol, which was dedicated on December 25th, and what are they celebrating? Satan. Now you understand why our people was fighting against it while they were trying to convert us in Rome to follow these things, because we was remembering what the prophet Jeremiah told us.
 
-**[Jeremiah 10:2-3](/bible/jeremiah/10#v2)**  *[[2:18:26](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8306s)]*
+**[Jeremiah 10:2-3](/bible/jeremiah/10#v2)**  *[[2:19:08](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8348s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 
@@ -525,14 +525,14 @@ Reading from *The Two Babylons*  *[[2:16:22](https://www.youtube.com/watch?v=Cf7
 - For the customs of the people are vain: In other words, they have no value, these gods. That's what our people knew then, and the Romans was trying to subvert us to these pagan gods.
 
 
-**[Acts 18:1-2](/bible/acts/18#v1)**  *[[2:20:05](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8405s)]*
+**[Acts 18:1-2](/bible/acts/18#v1)**  *[[2:20:21](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8421s)]*
 
 > <sup>[1](/bible/acts/18#v1)</sup> After these things Paul departed from Athens, and came to Corinth;
 >
 > <sup>[2](/bible/acts/18#v2)</sup> And found a certain Jew named Aquila, born in Pontus, lately come from Italy, with his wife Priscilla; (because that Claudius had commanded all Jews to depart from Rome:) and came unto them.
 
 
-**[Acts 17:22-24](/bible/acts/17#v22)**  *[[2:21:37](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8497s)]*
+**[Acts 17:22-24](/bible/acts/17#v22)**  *[[2:22:29](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8549s)]*
 
 > <sup>[22](/bible/acts/17#v22)</sup> Then Paul stood in the midst of Mars’ hill, and said, Ye men of Athens, I perceive that in all things ye are too superstitious.
 
@@ -549,7 +549,7 @@ Reading from *The Two Babylons*  *[[2:16:22](https://www.youtube.com/watch?v=Cf7
 - dwelleth not in temples made with hands: Because they were believing that these temples and these idols was about the Most High, because they were brainwashed.
 
 
-**[Jeremiah 10:3-5](/bible/jeremiah/10#v3)**  *[[2:24:13](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8653s)]*
+**[Jeremiah 10:3-5](/bible/jeremiah/10#v3)**  *[[2:24:28](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=8668s)]*
 
 > <sup>[3](/bible/jeremiah/10#v3)</sup> For the customs of the people are vain: for one cutteth a tree out of the forest, the work of the hands of the workman, with the axe.
 
@@ -576,19 +576,19 @@ Reading from *The Two Babylons*  *[[2:16:22](https://www.youtube.com/watch?v=Cf7
 - for they cannot do evil, neither also is it in them to do good: The tree can't do evil to you. Neither is it in the tree to do good. He knows when you are sleeping, he knows when you are awake, he knows when you've been bad or good, so be good for goodness sake. For Satan's sake. That's what it's saying. Are people singing that don't know what the hell they singing? And Easter, the same damn thing. What the hell does a bunny rabbit and eggs got to do with Christ? So before we even get into the psychology of unity, we got to deal with this.
 
 
-*[[2:32:36](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9156s)]* Kenneth Johnson, which is Kendrick Johnson's father, he called in. We was on PSR, Patient Saints Radio. He made the point of saying that the people in Valdosta are so damn scared.
+*[[2:33:13](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9193s)]* Kenneth Johnson, which is Kendrick Johnson's father, he called in. We was on PSR, Patient Saints Radio. He made the point of saying that the people in Valdosta are so damn scared.
 
 *[[2:34:34](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9274s)]* When Emmett Till was murdered, his mother had to have the courage to go and identify her son, and when she saw how mutilated his body was, she said, we going to show the world this. They did not want her to do that, and that brought all kinds of attention on Mississippi, and then the trial had to happen. And when the trial happened, they had the suspects that did it, the two white boys, and the fear on the black people there was so great they were afraid to say, yes, he's guilty. My point is that this was in 1955. In 2024 the same thing exists in Valdosta, Georgia right now. The Jim Crow feeling still exist right now.
 
 *[[2:35:28](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9328s)]* **In The News: A documentary on the Emmett Till murder trial: "Among African-Americans there was outright fear. Too Tight Collins, who worked for J.W. Milam and had been seen washing blood from Milam's truck, disappeared."** — Milam was one of the men that murdered Emmett Till, and he was one of the witnesses that worked for him, and his job was he had to wash Emmett Till's blood out of the back of Milam's truck. Same thing that they tell us: your son committed suicide, he did it to himself. Basically no foul play. That's what they do. The mentality does not change.
 
-*[[2:38:07](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9487s)]* **In The News: The documentary: "The message to black people was clear: hide what you know, hide even what you think, or face the consequences." A young man is asked, "Do you think these two men should be indicted?" and answers, "I don't know."** — Did y'all hear that? It just shows you the fear that was in 1955. This was right before the quote unquote Civil Rights Movement, with the boycott of the buses. It was this kind of affliction that said, enough of this, we ain't riding your buses. That's effective, by the way, and that's just on a small scale, and black folks need to get that in their mind today. The dag on Christmas, you ain't celebrating nothing holy. Cut all that out and keep God's commandments, and see the Lord open the windows of heaven, open the windows of blessings and bless you and destroy your dag on enemies, where you can really enjoy the real comforts of unity and see the real benefits of it.
+*[[2:37:59](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9479s)]* **In The News: The documentary: "The message to black people was clear: hide what you know, hide even what you think, or face the consequences." A young man is asked, "Do you think these two men should be indicted?" and answers, "I don't know."** — Did y'all hear that? It just shows you the fear that was in 1955. This was right before the quote unquote Civil Rights Movement, with the boycott of the buses. It was this kind of affliction that said, enough of this, we ain't riding your buses. That's effective, by the way, and that's just on a small scale, and black folks need to get that in their mind today. The dag on Christmas, you ain't celebrating nothing holy. Cut all that out and keep God's commandments, and see the Lord open the windows of heaven, open the windows of blessings and bless you and destroy your dag on enemies, where you can really enjoy the real comforts of unity and see the real benefits of it.
 
-*[[2:39:46](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9586s)]* **In The News: The documentary: "On September 19th, less than 3 weeks after Emmett's body was found, Roy Bryant and J.W. Milam's trial for murder opened in Sumner, Mississippi, which touted itself as a good place to raise a boy."** — Wow, what a slap in the face.
+*[[2:39:37](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9577s)]* **In The News: The documentary: "On September 19th, less than 3 weeks after Emmett's body was found, Roy Bryant and J.W. Milam's trial for murder opened in Sumner, Mississippi, which touted itself as a good place to raise a boy."** — Wow, what a slap in the face.
 
 *[[2:40:38](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9638s)]* **In The News: Kenneth Johnson, Kendrick Johnson's father, calling in to Patient Saints Radio: "It's been hell in Valdosta. You got so many people's afraid to even speak on Kendrick's name. They steer so much fear into the people in Valdosta, it's like it's no different from Jim Crow area."** — Kendrick is the son, Kenneth is the father. I admire the courage that these people have, because they remind me of what happened with Mrs. Till. The people got to get involved. They're fighting in the courts, fighting hard, but they need support from the people on the outside. Come these damn holidays, don't buy a damn thing. Just start with that. That's the kind of support that they need, and let the Lord do his work. That's crazy for us to have to go through this kind of suffering. So when I ask that thing about us being our brother's keeper, that's the point that I was making when I was down there. We got to be our brother's keeper.
 
-*[[2:46:16](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=9976s)]* **In The News: A video of bees: "Most people will just keep it playing. Most people will turn the music down. Most people will be spectators in your bad times, but only bad times can reveal true people."** — Here's a bee that's stuck. You might as well say this is Kendrick Johnson. This could be Rasheem Carter. This could be Sandra Bland. This bee could be any of our people. And the only thing that is being asked or commanded by God is to just, right now, stop the damn wicked holidays. That's where we could at least start. You unify on that alone and then we'll get the rest of it. That's easy to do. They don't care. That's our people. But watch what one of the bees do. Did y'all see that? He rescued. That's it.
+*[[2:47:03](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=10023s)]* **In The News: A video of bees: "Most people will just keep it playing. Most people will turn the music down. Most people will be spectators in your bad times, but only bad times can reveal true people."** — Here's a bee that's stuck. You might as well say this is Kendrick Johnson. This could be Rasheem Carter. This could be Sandra Bland. This bee could be any of our people. And the only thing that is being asked or commanded by God is to just, right now, stop the damn wicked holidays. That's where we could at least start. You unify on that alone and then we'll get the rest of it. That's easy to do. They don't care. That's our people. But watch what one of the bees do. Did y'all see that? He rescued. That's it.
 
 *[[2:47:51](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=10071s)]* **In The News: A clip on the 60s: "Your unity is what's going to bring change. So when you ask me, am I my brother's keeper, the answer is yes. We have to learn how to be a unified people."** — All praise to the Most High. Y'all got that? So the psychology of unity is about just that.
 
@@ -598,7 +598,7 @@ Reading from *The Two Babylons*  *[[2:16:22](https://www.youtube.com/watch?v=Cf7
 
 ## In Closing
 
-*[[2:48:35](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=10115s)]* I just hit the tip of the iceberg. I ain't even got into the rest of the lesson, but all praise to the Most High, I think what we dropped today was pretty significant. So brothers and sisters, I say shalom to you. Most High and Christ bless you. Happy Sabbath. Stay tuned for Bishop Nathanyel. He's coming right at you.
+*[[2:49:03](https://www.youtube.com/watch?v=Cf7NIvuINQE&t=10143s)]* I just hit the tip of the iceberg. I ain't even got into the rest of the lesson, but all praise to the Most High, I think what we dropped today was pretty significant. So brothers and sisters, I say shalom to you. Most High and Christ bless you. Happy Sabbath. Stay tuned for Bishop Nathanyel. He's coming right at you.
 
 ---
 

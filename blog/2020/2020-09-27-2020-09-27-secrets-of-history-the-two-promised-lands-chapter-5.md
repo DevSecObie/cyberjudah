@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "passover-feasts", "the-americas"]
 
 <div class="reading">
 
-Reading from A book on the ancient nations of Mexico, page 23  *[[13:07](https://www.youtube.com/watch?v=et2QscoZjjA&t=787s)]*
+Reading from A book on the ancient nations of Mexico, page 23  *[[13:22](https://www.youtube.com/watch?v=et2QscoZjjA&t=802s)]*
 
 > The Toltecs appeared first in the year 648, the Chichimecs in 1170.
 
@@ -35,7 +35,7 @@ Reading from A book on the ancient nations of Mexico, page 23  *[[13:07](https:/
 </div>
 
 
-**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[15:32](https://www.youtube.com/watch?v=et2QscoZjjA&t=932s)]*
+**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[16:29](https://www.youtube.com/watch?v=et2QscoZjjA&t=989s)]*
 
 > <sup>[20](/bible/deuteronomy/33#v20)</sup> And of Gad he said, Blessed be he that enlargeth Gad: he dwelleth as a lion, and teareth the arm with the crown of the head.
 
@@ -48,7 +48,7 @@ Reading from A book on the ancient nations of Mexico, page 23  *[[13:07](https:/
 - Teareth the arm with the crown of the head: the war chief's crown of feathers; each feather represented a war he survived and his success in battle, sometimes down to his ankles.
 
 
-**[Deuteronomy 33:21](/bible/deuteronomy/33#v21)**  *[[18:32](https://www.youtube.com/watch?v=et2QscoZjjA&t=1112s)]*
+**[Deuteronomy 33:21](/bible/deuteronomy/33#v21)**  *[[19:00](https://www.youtube.com/watch?v=et2QscoZjjA&t=1140s)]*
 
 > <sup>[21](/bible/deuteronomy/33#v21)</sup> And he provided the first part for himself, because there, in a portion of the lawgiver, was he seated; and he came with the heads of the people, he executed the justice of the Lord, and his judgments with Israel.
 
@@ -69,7 +69,7 @@ Reading from A book on the ancient nations of Mexico, page 23  *[[13:07](https:/
 
 <div class="reading">
 
-Reading from The Pulpit Commentary on Deuteronomy 33:21  *[[23:26](https://www.youtube.com/watch?v=et2QscoZjjA&t=1406s)]*
+Reading from The Pulpit Commentary on Deuteronomy 33:21  *[[23:43](https://www.youtube.com/watch?v=et2QscoZjjA&t=1423s)]*
 
 > Verse 21 refers to Gad's obtaining inheritance for himself from Moses beyond Jordan. And he provided the first part for himself; literally, he saw for himself; he chose the first, i.e. either the most excellent part or the first fruits of the conquest.
 
@@ -88,7 +88,7 @@ Reading from The Pulpit Commentary on Deuteronomy 33:21  *[[23:26](https://www.y
 
 <div class="reading">
 
-Reading from View of the Hebrews, page 85  *[[33:04](https://www.youtube.com/watch?v=et2QscoZjjA&t=1984s)]*
+Reading from View of the Hebrews, page 85  *[[33:31](https://www.youtube.com/watch?v=et2QscoZjjA&t=2011s)]*
 
 > One, the American natives have one origin.
 
@@ -109,7 +109,7 @@ Reading from View of the Hebrews, page 85  *[[33:04](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from View of the Hebrews, pages 108 and 109  *[[38:16](https://www.youtube.com/watch?v=et2QscoZjjA&t=2296s)]*
+Reading from View of the Hebrews, pages 108 and 109  *[[36:51](https://www.youtube.com/watch?v=et2QscoZjjA&t=2211s)]*
 
 > Mr. Penn proceeds to describe their splendid feast of the first fruits, one of which he had attended. He informs, all that go to this feast must take a piece of money, which is made of the bone of a fish. None shall appear before me empty.
 
@@ -136,14 +136,14 @@ Reading from View of the Hebrews, pages 108 and 109  *[[38:16](https://www.youtu
 </div>
 
 
-**[Deuteronomy 12:19](/bible/deuteronomy/12#v19)**  *[[49:05](https://www.youtube.com/watch?v=et2QscoZjjA&t=2945s)]*
+**[Deuteronomy 12:19](/bible/deuteronomy/12#v19)**  *[[49:51](https://www.youtube.com/watch?v=et2QscoZjjA&t=2991s)]*
 
 > <sup>[19](/bible/deuteronomy/12#v19)</sup> Take heed to thyself that thou forsake not the Levite as long as thou livest upon the earth.
 
 - A brother of Levi on the panel brought it out: take heed that thou forsake not the Levite as long as thou livest upon the earth. Levi was found among all the tribes, so the Mohawks got that Levitical way from Levi in the land.
 
 
-**[Exodus 39:14](/bible/exodus/39#v14)**  *[[49:53](https://www.youtube.com/watch?v=et2QscoZjjA&t=2993s)]*
+**[Exodus 39:14](/bible/exodus/39#v14)**  *[[50:29](https://www.youtube.com/watch?v=et2QscoZjjA&t=3029s)]*
 
 > <sup>[14](/bible/exodus/39#v14)</sup> And the stones were according to the names of the children of Israel, twelve, according to their names, like the engravings of a signet, every one with his name, according to the twelve tribes.
 
@@ -167,7 +167,7 @@ Reading from View of the Hebrews, pages 108 and 109  *[[38:16](https://www.youtu
     And beneath upon the hem of it thou shalt make pomegranates of blue, and of purple, and of scarlet, round about the hem thereof; and bells of gold between them round about:
 
 
-**[2 Esdras 13:42](/bible/2-esdras/13#v42)**  *[[59:45](https://www.youtube.com/watch?v=et2QscoZjjA&t=3585s)]*
+**[2 Esdras 13:42](/bible/2-esdras/13#v42)**  *[[59:59](https://www.youtube.com/watch?v=et2QscoZjjA&t=3599s)]*
 
 > <sup>[42](/bible/2-esdras/13#v42)</sup> That they might there keep their statutes, which they never kept in their own land.
 
@@ -176,7 +176,7 @@ Reading from View of the Hebrews, pages 108 and 109  *[[38:16](https://www.youtu
 
 <div class="reading">
 
-Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://www.youtube.com/watch?v=et2QscoZjjA&t=3735s)]*
+Reading from An article on the Taino stones of Puerto Rico  *[[1:03:28](https://www.youtube.com/watch?v=et2QscoZjjA&t=3808s)]*
 
 > A remnant of ancient stones, 20 of 800, made its way halfway across the world, solving a 3,500-year-old mystery. What did these stones whisper about the pre-Columbian indigenous people of the island of Puerto Rico? After rigorous academic testing, anthropologists, historians, academics and millions of Puerto Ricans finally have scientific evidence that revealed the language of the stones.
 
@@ -209,14 +209,14 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
 </div>
 
 
-**[Luke 8:10](/bible/luke/8#v10)**  *[[1:38:19](https://www.youtube.com/watch?v=et2QscoZjjA&t=5899s)]*
+**[Luke 8:10](/bible/luke/8#v10)**  *[[1:39:37](https://www.youtube.com/watch?v=et2QscoZjjA&t=5977s)]*
 
 > <sup>[10](/bible/luke/8#v10)</sup> And he said, Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand.
 
 - An officer: why would people take their short lives to go against the truth? These books we were forbidden to read now confirm the Bible. Unto you it is given to know the mysteries of the kingdom; some of you will still not understand, but those God chose will.
 
 
-**[Luke 21:15](/bible/luke/21#v15)**  *[[1:39:58](https://www.youtube.com/watch?v=et2QscoZjjA&t=5998s)]*
+**[Luke 21:15](/bible/luke/21#v15)**  *[[1:40:30](https://www.youtube.com/watch?v=et2QscoZjjA&t=6030s)]*
 
 > <sup>[15](/bible/luke/21#v15)</sup> For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist.
 
@@ -225,7 +225,7 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
 
 *[[1:41:26](https://www.youtube.com/watch?v=et2QscoZjjA&t=6086s)]* **In The News: Charles V, Carlos Quinto, Holy Roman Emperor, shown white in his portraits and statue; then a painting in the Larco Museum in Lima, Peru, of the Inca emperors from Manco Capac and his sister Mama Huaco, with Charles V as the first European emperor of the Inca and the Spanish kings after him** — Black rulers took over Rome after Septimius Severus, and it became the Holy Roman Empire. Charlemagne, Charles the great, father of Europe, was undeniably a black man, and Charles V is his descendant. In the Peruvian painting he's the same brown color as the Incas, next to Atahualpa, who was burned at the stake; the Spanish rulers below him are all white. I'm not saying he was righteous, but that's how he looked.
 
-*[[1:47:19](https://www.youtube.com/watch?v=et2QscoZjjA&t=6439s)]* **In The News: Photos from the Native American museum: a jacket covered in fringes and ribbon of blue; a Native woman and her granddaughter; pants bordered with ribbon of blue and fringes; and a placard: the Chickasaw, Creek and Seminole sent to Oklahoma on what became known as the Trail of Tears, taking with them the people they held as slaves, of African American and African Native American ancestry** — They live long and look better than Esau at 25. Andrew Jackson's Indian Removal Act walked them thousands of miles. They stripped us of our clothes and gems and painted us as naked savages, then the cowboys stole our style.
+*[[1:47:59](https://www.youtube.com/watch?v=et2QscoZjjA&t=6479s)]* **In The News: Photos from the Native American museum: a jacket covered in fringes and ribbon of blue; a Native woman and her granddaughter; pants bordered with ribbon of blue and fringes; and a placard: the Chickasaw, Creek and Seminole sent to Oklahoma on what became known as the Trail of Tears, taking with them the people they held as slaves, of African American and African Native American ancestry** — They live long and look better than Esau at 25. Andrew Jackson's Indian Removal Act walked them thousands of miles. They stripped us of our clothes and gems and painted us as naked savages, then the cowboys stole our style.
 
 *[[1:51:59](https://www.youtube.com/watch?v=et2QscoZjjA&t=6719s)]* **In The News: A photo over a hundred years old of a Carolina Cherokee: Cherokee tribes in the Carolinas were reclassified as Negro and other slaves** — Look at his face: he's real Asian, you dummies.
 
@@ -235,7 +235,7 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
 
 *[[2:09:38](https://www.youtube.com/watch?v=et2QscoZjjA&t=7778s)]* **In The News: The description of Chief Joseph RiverWind's book That's What the Old Ones Say: pre-colonial revelations of God to Native America, stories told by elders of the Comanche, Cherokee, Creek, Cheyenne, Lakota and Mohawk before missionary contact, that he had heard before from another ancient tribe called the Bible; and his biography: raised by his grandparents in the mountains of Boriken, his family Heberos, tracing his lineage to the Bnei Anusim who fled Spain and Portugal in 1492** — Elders of all these tribes give the same oral testimony as the Bible. Anusim means the forced converts who fled the Inquisition and came here around 1492; the Spanish and Portuguese Jews and the Native Americans are the same people, conquered under the same conditions.
 
-**[Hosea 1:1](/bible/hosea/1#v1)**  *[[2:14:40](https://www.youtube.com/watch?v=et2QscoZjjA&t=8080s)]*
+**[Hosea 1:1](/bible/hosea/1#v1)**  *[[2:15:14](https://www.youtube.com/watch?v=et2QscoZjjA&t=8114s)]*
 
 > <sup>[1](/bible/hosea/1#v1)</sup> The word of the Lord that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.
 
@@ -258,7 +258,7 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
     Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
 
-**[Ezekiel 37:16](/bible/ezekiel/37#v16)**  *[[2:20:02](https://www.youtube.com/watch?v=et2QscoZjjA&t=8402s)]*
+**[Ezekiel 37:16](/bible/ezekiel/37#v16)**  *[[2:20:31](https://www.youtube.com/watch?v=et2QscoZjjA&t=8431s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 
@@ -273,7 +273,7 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
     And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:
 
 
-**[John 10:15](/bible/john/10#v15)**  *[[2:23:00](https://www.youtube.com/watch?v=et2QscoZjjA&t=8580s)]*
+**[John 10:15](/bible/john/10#v15)**  *[[2:23:18](https://www.youtube.com/watch?v=et2QscoZjjA&t=8598s)]*
 
 > <sup>[15](/bible/john/10#v15)</sup> As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep.
 
@@ -286,7 +286,7 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
     And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd.
 
 
-**[John 11:49](/bible/john/11#v49)**  *[[2:24:45](https://www.youtube.com/watch?v=et2QscoZjjA&t=8685s)]*
+**[John 11:49](/bible/john/11#v49)**  *[[2:24:40](https://www.youtube.com/watch?v=et2QscoZjjA&t=8680s)]*
 
 > <sup>[49](/bible/john/11#v49)</sup> And one of them, named Caiaphas, being the high priest that same year, said unto them, Ye know nothing at all,
 
@@ -301,7 +301,7 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
     And not for that nation only, but that also he should gather together in one the children of God that were scattered abroad.
 
 
-**[Isaiah 7:1](/bible/isaiah/7#v1)**  *[[2:29:23](https://www.youtube.com/watch?v=et2QscoZjjA&t=8963s)]*
+**[Isaiah 7:1](/bible/isaiah/7#v1)**  *[[2:29:33](https://www.youtube.com/watch?v=et2QscoZjjA&t=8973s)]*
 
 > <sup>[1](/bible/isaiah/7#v1)</sup> And it came to pass in the days of Ahaz the son of Jotham, the son of Uzziah, king of Judah, that Rezin the king of Syria, and Pekah the son of Remaliah, king of Israel, went up toward Jerusalem to war against it, but could not prevail against it.
 
@@ -314,14 +314,14 @@ Reading from An article on the Taino stones of Puerto Rico  *[[1:02:15](https://
     For the head of Syria is Damascus, and the head of Damascus is Rezin; and within threescore and five years shall Ephraim be broken, that it be not a people.
 
 
-**[Isaiah 56:8](/bible/isaiah/56#v8)**  *[[2:32:27](https://www.youtube.com/watch?v=et2QscoZjjA&t=9147s)]*
+**[Isaiah 56:8](/bible/isaiah/56#v8)**  *[[2:32:39](https://www.youtube.com/watch?v=et2QscoZjjA&t=9159s)]*
 
 > <sup>[8](/bible/isaiah/56#v8)</sup> The Lord God which gathereth the outcasts of Israel saith, Yet will I gather others to him, beside those that are gathered unto him.
 
 - Yet will I gather others to him, beside those that are gathered unto him: Judah was already gathered at the temple with the priests; the others are the other sheep of John 10, the children scattered abroad of John 11, Ephraim, the outcasts.
 
 
-**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[2:33:20](https://www.youtube.com/watch?v=et2QscoZjjA&t=9200s)]*
+**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[2:33:54](https://www.youtube.com/watch?v=et2QscoZjjA&t=9234s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 

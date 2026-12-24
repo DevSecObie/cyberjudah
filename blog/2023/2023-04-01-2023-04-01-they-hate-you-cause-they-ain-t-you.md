@@ -21,13 +21,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 
 ## Scriptures Opened
 
-*[[19:11](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1151s)]* You know nothing about God, you know nothing about prophecy, you know nothing about history, and you don't know what's going on in the scriptures. So the purpose of Israel United in Christ is to unite the people of God back to Christ, because there's been lies concerning him. So as this truth gets brought out in a way that the world has never seen it, there's going to be opposition, there's going to be liars, there's going to be people who challenge us, there's going to be people who want to attack us and slander us.
+*[[19:18](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1158s)]* You know nothing about God, you know nothing about prophecy, you know nothing about history, and you don't know what's going on in the scriptures. So the purpose of Israel United in Christ is to unite the people of God back to Christ, because there's been lies concerning him. So as this truth gets brought out in a way that the world has never seen it, there's going to be opposition, there's going to be liars, there's going to be people who challenge us, there's going to be people who want to attack us and slander us.
 
 *[[21:44](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1304s)]* **In The News: Bishop Nathanyel's video to the Jewish community, with Jonathan Greenblatt of the Anti-Defamation League on The Breakfast Club: "December 2019 two black Hebrew Israelites went into a Kosher Supermarket in Jersey City and killed three people because they said they weren't real Jews."** — First I want to address that. We denounce any killing, any bodily harm, any hurt towards any race, creed, culture, ethnicity, religion. We don't condone that; we're 100 against that. We don't train anybody or teach anybody or indoctrinate anybody to cause harm to anybody of another religion, gender, creed, color, race. So for him to go on that show and to insinuate that that's what's being pushed in the Israelite community, that's inflammatory, and that's just to set the tone for more finger-pointing. Because when that shooting happened, we don't know what group they were going to, because there's many groups.
 
-*[[25:45](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1545s)]* I don't know of any group teaching that, and if there is, if you guys do know the group teaching that, report them to the authorities. Do you know of a group inciting or indoctrinating people to go cause harm to any race, any gender, any ethnicity, any group of people? You should contact the proper authorities, because this is what the Bible says. And a lot of people have done harm in the name of God, and it's not biblical. Just because people do something and attach the Bible to it, that doesn't mean that they're justified, or that's the common consensus of everybody else.
+*[[25:53](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1553s)]* I don't know of any group teaching that, and if there is, if you guys do know the group teaching that, report them to the authorities. Do you know of a group inciting or indoctrinating people to go cause harm to any race, any gender, any ethnicity, any group of people? You should contact the proper authorities, because this is what the Bible says. And a lot of people have done harm in the name of God, and it's not biblical. Just because people do something and attach the Bible to it, that doesn't mean that they're justified, or that's the common consensus of everybody else.
 
-**[Romans 12:18-19](/bible/romans/12#v18)**  *[[26:30](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1590s)]*
+**[Romans 12:18-19](/bible/romans/12#v18)**  *[[26:36](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1596s)]*
 
 > <sup>[18](/bible/romans/12#v18)</sup> If it be possible, as much as lieth in you, live peaceably with all men.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - but rather give place unto wrath: So if you come across a group that is teaching to go and harm someone, God says in his writings to give place to your wrath. I'm showing you what the Bible says for anybody who tries to teach that the doctrine is otherwise.
 
 
-**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[27:21](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1641s)]*
+**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[28:22](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1702s)]*
 
 > <sup>[1](/bible/leviticus/5#v1)</sup> And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - then he shall bear his iniquity: You are complicit in the actions of that person. This is what the Bible says.
 
 
-**[Matthew 10:6-7](/bible/matthew/10#v6)**  *[[30:12](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1812s)]*
+**[Matthew 10:6-7](/bible/matthew/10#v6)**  *[[31:09](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1869s)]*
 
 > <sup>[6](/bible/matthew/10#v6)</sup> But go rather to the lost sheep of the house of Israel.
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - The kingdom of heaven is at hand: Because a new kingdom is going to be set up here. This kingdom on earth goes against God, and God says that he's going to destroy it. When you say something, always make sure that you use God's words.
 
 
-**[Amos 9:8-9](/bible/amos/9#v8)**  *[[33:18](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=1998s)]*
+**[Amos 9:8-9](/bible/amos/9#v8)**  *[[33:31](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2011s)]*
 
 > <sup>[8](/bible/amos/9#v8)</sup> Behold, the eyes of the Lord God are upon the sinful kingdom, and I will destroy it from off the face of the earth; saving that I will not utterly destroy the house of Jacob, saith the Lord.
 
@@ -79,16 +79,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - yet shall not the least grain fall upon the earth: Because God has an elect number of the Israelites that he's going to deliver before this destruction comes, and the way that he's delivering them is with the men of God going into the Bible and prophesying, so they don't die when the chariots fly. Because God said he's going to send chariots to deliver us from the destruction.
 
 
-*[[37:32](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2252s)]* Destruction is coming to the people who sin against God, and the only way to be delivered is to hear the gospel. So at the same time the gospel is being preached, of peace and deliverance of the captives and to walk in righteousness, there are people in opposition to that who are going to fabricate lies and slander and deceit, and use all their resources to stop the gospel from going out. So you just heard that man, Mr. Greenblatt, go on popular television station to the black community, to say that there's people trying to teach harm to another community of people, and that is a lie.
+*[[37:41](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2261s)]* Destruction is coming to the people who sin against God, and the only way to be delivered is to hear the gospel. So at the same time the gospel is being preached, of peace and deliverance of the captives and to walk in righteousness, there are people in opposition to that who are going to fabricate lies and slander and deceit, and use all their resources to stop the gospel from going out. So you just heard that man, Mr. Greenblatt, go on popular television station to the black community, to say that there's people trying to teach harm to another community of people, and that is a lie.
 
-**[Romans 12:20](/bible/romans/12#v20)**  *[[38:27](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2307s)]*
+**[Romans 12:20](/bible/romans/12#v20)**  *[[39:38](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2378s)]*
 
 > <sup>[20](/bible/romans/12#v20)</sup> Therefore if thine enemy hunger, feed him; if he thirst, give him drink: for in so doing thou shalt heap coals of fire on his head.
 
 - for in so doing thou shalt heap coals of fire on his head: So you have people that hate us, and we're not going to reciprocate the same hate to them. So we don't have to incite violence or cause bodily harm to anyone. That's non-productive; that goes against what the scriptures say.
 
 
-**[Galatians 6:10](/bible/galatians/6#v10)**  *[[40:16](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2416s)]*
+**[Galatians 6:10](/bible/galatians/6#v10)**  *[[40:53](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2453s)]*
 
 > <sup>[10](/bible/galatians/6#v10)</sup> As we have therefore opportunity, let us do good unto all men, especially unto them who are of the household of faith.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - especially unto them who are of the household of faith: Especially people who believe in this Bible. Unfortunately, that's why we always have to repeat that we are not affiliated with any other group, because there are some groups that they don't follow the scripture, they lie on us, they join in with the people who are in opposition with us to attack us.
 
 
-**[Galatians 6:12-13](/bible/galatians/6#v12)**  *[[42:06](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2526s)]*
+**[Galatians 6:12-13](/bible/galatians/6#v12)**  *[[42:53](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2573s)]*
 
 > <sup>[12](/bible/galatians/6#v12)</sup> As many as desire to make a fair shew in the flesh, they constrain you to be circumcised; only lest they should suffer persecution for the cross of Christ.
 
@@ -114,25 +114,25 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - that they may glory in your flesh: So they'll glory in what they did to you. Here at Israel United in Christ, all we teach you to do is repent and see Christ as your savior, so that when this destruction comes you'll be delivered from the destruction.
 
 
-**[John 14:15](/bible/john/14#v15)**  *[[46:16](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2776s)]*
+**[John 14:15](/bible/john/14#v15)**  *[[46:55](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2815s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
 - If ye love me, keep my commandments: If you love Christ, you keep the Commandments. That was the order that he gave. And Christ wasn't forcing people to do circumcision, or a lot of other foolishness that some of these other Israelite groups are doing. So to what Greenblatt is saying, we don't know nothing about that. We ain't teaching nobody to harm nobody.
 
 
-*[[47:20](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2840s)]* There's no class of us teaching to go and harm people, especially innocent people, go and harm them because they're not who they say they are. We don't teach that. So we got to make that clear right now, because when you do have other groups that go out and do something, they're gonna lump everybody together. Nothing like you saw with January 6 at the White House. We ain't for that. That's why the bishop opened up saying we'll sit down with your leaders, so the people in your community could stop lying. We don't want no smoke with you.
+*[[48:06](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2886s)]* There's no class of us teaching to go and harm people, especially innocent people, go and harm them because they're not who they say they are. We don't teach that. So we got to make that clear right now, because when you do have other groups that go out and do something, they're gonna lump everybody together. Nothing like you saw with January 6 at the White House. We ain't for that. That's why the bishop opened up saying we'll sit down with your leaders, so the people in your community could stop lying. We don't want no smoke with you.
 
-**[John 8:32](/bible/john/8#v32)**  *[[49:18](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2958s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[49:49](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=2989s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - And ye shall know the truth, and the truth shall make you free: That's all we want: it's for the truth of the Bible to come out, because lies have been told, and the only way freedom can come to our people, true freedom, is from the truth of God coming out.
 
 
-*[[50:05](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3005s)]* We got to kill that from right now, that we are not inciting any violence. We're going to make it clear tonight what we're trying to do as far as Israelites, because people will hate us because they ain't us, and that's what we've been dealing with. So we know that there's a history of that in this line of people hating us because they ain't us. So what we're going to do differently is we're going to use the word of God and see if we could appeal to their sanity, so that this doesn't turn crazy, because it looks like that's what the direction is going in.
+*[[50:32](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3032s)]* We got to kill that from right now, that we are not inciting any violence. We're going to make it clear tonight what we're trying to do as far as Israelites, because people will hate us because they ain't us, and that's what we've been dealing with. So we know that there's a history of that in this line of people hating us because they ain't us. So what we're going to do differently is we're going to use the word of God and see if we could appeal to their sanity, so that this doesn't turn crazy, because it looks like that's what the direction is going in.
 
-**[1 Peter 2:13-15](/bible/1-peter/2#v13)**  *[[51:54](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3114s)]*
+**[1 Peter 2:13-15](/bible/1-peter/2#v13)**  *[[52:18](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3138s)]*
 
 > <sup>[13](/bible/1-peter/2#v13)</sup> Submit yourselves to every ordinance of man for the Lord’s sake: whether it be to the king, as supreme;
 
@@ -155,23 +155,23 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - ye may put to silence the ignorance of foolish men: So we already know what this Bible says: if you instruct the people to do well, when foolish people attack you, they'll be put to silence.
 
 
-*[[53:53](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3233s)]* You brothers and sisters, y'all got to learn how to download these videos. Y'all gotta learn how to circulate these videos, because there may come a time when they pull them off, and now you have to defend yourself, or people are gonna point fingers at you, and you could always go back to this video and say, no, that's not what they teach. Those people that put that video together are liars.
+*[[54:31](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3271s)]* You brothers and sisters, y'all got to learn how to download these videos. Y'all gotta learn how to circulate these videos, because there may come a time when they pull them off, and now you have to defend yourself, or people are gonna point fingers at you, and you could always go back to this video and say, no, that's not what they teach. Those people that put that video together are liars.
 
-**[Amos 9:10](/bible/amos/9#v10)**  *[[1:03:39](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3819s)]*
+**[Amos 9:10](/bible/amos/9#v10)**  *[[1:03:55](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3835s)]*
 
 > <sup>[10](/bible/amos/9#v10)</sup> All the sinners of my people shall die by the sword, which say, The evil shall not overtake nor prevent us.
 
 - All the sinners of my people shall die by the sword: So people will see that we're not making this up. Destruction is coming, and a lot of churches are not teaching you that, so we have to be the voice to warn you that destruction is coming.
 
 
-**[1 Peter 2:15](/bible/1-peter/2#v15)**  *[[1:04:49](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3889s)]*
+**[1 Peter 2:15](/bible/1-peter/2#v15)**  *[[1:04:40](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3880s)]*
 
 > <sup>[15](/bible/1-peter/2#v15)</sup> For so is the will of God, that with well doing ye may put to silence the ignorance of foolish men:
 
 - that with well doing ye may put to silence the ignorance of foolish men: The only way you could put to silence the lies is by doing well. Don't make the picture that they're painting of you become a reality. You are not to do the things that they're trying to accuse you of. This is a non-violent movement.
 
 
-**[Joel 2:28](/bible/joel/2#v28)**  *[[1:05:43](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=3943s)]*
+**[Joel 2:28](/bible/joel/2#v28)**  *[[1:06:51](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=4011s)]*
 
 > <sup>[28](/bible/joel/2#v28)</sup> And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:
 
@@ -180,9 +180,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - and your sons and your daughters shall prophesy: That's to go into the Bible and bring these things out. You can explain why you wear fringes, you can explain why you keep the Sabbath day, you're going to explain why you keep God's high holy days and not the made-up days that were given to you in captivity. That is a form of prophecy.
 
 
-*[[1:16:15](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=4575s)]* Y'all know today the last Friday of the month, and we on a fast. What I'm praying for now is to be defended, for the nation to be defended. That's the primary thing: for the Lord to raise up his hand and show his might against every single individual that's been trying to destroy us since our inception. I don't ask y'all for no money.
+*[[1:16:27](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=4587s)]* Y'all know today the last Friday of the month, and we on a fast. What I'm praying for now is to be defended, for the nation to be defended. That's the primary thing: for the Lord to raise up his hand and show his might against every single individual that's been trying to destroy us since our inception. I don't ask y'all for no money.
 
-**[Joel 2:30-32](/bible/joel/2#v30)**  *[[1:19:53](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=4793s)]*
+**[Joel 2:30-32](/bible/joel/2#v30)**  *[[1:20:15](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=4815s)]*
 
 > <sup>[30](/bible/joel/2#v30)</sup> And I will shew wonders in the heavens and in the earth, blood, and fire, and pillars of smoke.
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - for in mount Zion and in Jerusalem shall be deliverance: Because in Mount Zion, not the United States of America. The Bible says America is Babylon in prophecy, and the Bible says that fire is going to come here, because the people are in sin. All nations here are in sin. It has nothing to do with your skin color. It's not black or white, it's wrong versus right.
 
 
-**[1 Thessalonians 5:15](/bible/1-thessalonians/5#v15)**  *[[1:25:20](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5120s)]*
+**[1 Thessalonians 5:15](/bible/1-thessalonians/5#v15)**  *[[1:25:25](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5125s)]*
 
 > <sup>[15](/bible/1-thessalonians/5#v15)</sup> See that none render evil for evil unto any man; but ever follow that which is good, both among yourselves, and to all men.
 
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - and to all men: So we're not going to resort to lies. That's why the bishop said sit down with us and engage us in dialogue. Stop lying, stop slandering, stop making things up to turn public opinion against us. If we're wrong, we will admit our fault and we'll move on. But don't lie.
 
 
-**[1 Corinthians 9:25](/bible/1-corinthians/9#v25)**  *[[1:27:17](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5237s)]*
+**[1 Corinthians 9:25](/bible/1-corinthians/9#v25)**  *[[1:27:47](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5267s)]*
 
 > <sup>[25](/bible/1-corinthians/9#v25)</sup> And every man that striveth for the mastery is temperate in all things. Now they do it to obtain a corruptible crown; but we an incorruptible.
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - but we an incorruptible: We're not going to deal with the corruption that you're using, because we're striving for mastery with God, so we must have an incorruptible crown.
 
 
-**[1 Timothy 2:1-2](/bible/1-timothy/2#v1)**  *[[1:28:27](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5307s)]*
+**[1 Timothy 2:1-2](/bible/1-timothy/2#v1)**  *[[1:29:54](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5394s)]*
 
 > <sup>[1](/bible/1-timothy/2#v1)</sup> I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks, be made for all men;
 
@@ -242,7 +242,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 
 *[[1:33:05](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5585s)]* **In The News: The rest of Bishop Nathanyel's video, with Jonathan Greenblatt: "They're entitled to their beliefs until that justifies shooting Jewish people."** — And we don't justify that. We are 100 against that. We condemn that. We are a non-violent movement, and we don't want to cause no harm to nobody. So let's just make that perfectly clear now.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:38:47](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5927s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:39:07](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=5947s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - he covereth the faces of the judges thereof: So when they took control of the earth, they pushed wickedness, and they covered up the people of the book.
 
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:40:43](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6043s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:41:30](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6090s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - Come, and let us cut them off from being a nation: How are we cut off from being a nation? When they called us black, when they called us negro. That's why when Malcolm X found out, he did research and he studied history, and he saw that everything about him was given to him. He named himself Malcolm X because he lost his heritage, his identity, his culture.
 
 
-**[Psalms 82:2-4](/bible/psalms/82#v2)**  *[[1:44:12](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6252s)]*
+**[Psalms 82:2-4](/bible/psalms/82#v2)**  *[[1:45:07](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6307s)]*
 
 > <sup>[2](/bible/psalms/82#v2)</sup> How long will ye judge unjustly, and accept the persons of the wicked? Selah.
 
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - rid them out of the hand of the wicked: So we go into our Bible, for we request these things from God. We want it done God's way, according to what he said.
 
 
-**[Revelation 12:10-12](/bible/revelation/12#v10)**  *[[1:46:53](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6413s)]*
+**[Revelation 12:10-12](/bible/revelation/12#v10)**  *[[1:47:31](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6451s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - because he knoweth that he hath but a short time: He had a short time to rule, and now that God's people are raising up, they're nervous, they're scared, they're in shock, they're in disbelief. So the only way to combat the rise of God's people is to attack, lie and slander, and use deceit.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[1:51:16](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6676s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[1:52:06](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6726s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -327,7 +327,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - and have the testimony of Jesus Christ: And they're testifying about Christ as it is written. They're teaching about Christ, the Messiah, the Savior, the King, as it is written. So that's why these conditions exist, that's why the attacks are coming, that's why the evil is here. So we got to take a stance, and we got to make it clear where we stand.
 
 
-**[John 8:42-44](/bible/john/8#v42)**  *[[1:54:55](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6895s)]*
+**[John 8:42-44](/bible/john/8#v42)**  *[[1:56:24](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=6984s)]*
 
 > <sup>[42](/bible/john/8#v42)</sup> Jesus said unto them, If God were your Father, ye would love me: for I proceeded forth and came from God; neither came I of myself, but he sent me.
 
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - and abode not in the truth: And they don't want to deal with the truth, so they're going to lie. They are going to lie. So the best thing to do is to appeal to them, to let them know, look, we understand that you're in opposition of what the word of God is saying, but just don't lie.
 
 
-**[Leviticus 26:16-17](/bible/leviticus/26#v16)**  *[[2:00:17](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7217s)]*
+**[Leviticus 26:16-17](/bible/leviticus/26#v16)**  *[[2:01:55](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7315s)]*
 
 > <sup>[16](/bible/leviticus/26#v16)</sup> I also will do this unto you; I will even appoint over you terror, consumption, and the burning ague, that shall consume the eyes, and cause sorrow of heart: and ye shall sow your seed in vain, for your enemies shall eat it.
 
@@ -375,7 +375,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - and ye shall flee when none pursueth you: It's people chasing us right now, so we have to stop and take time to address this. There are people pursuing us trying to cause harm.
 
 
-**[Proverbs 10:18](/bible/proverbs/10#v18)**  *[[2:03:40](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7420s)]*
+**[Proverbs 10:18](/bible/proverbs/10#v18)**  *[[2:04:05](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7445s)]*
 
 > <sup>[18](/bible/proverbs/10#v18)</sup> He that hideth hatred with lying lips, and he that uttereth a slander, is a fool.
 
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - is a fool: That's a foolish thing to do, because you don't believe that there's a God that's watching, that's going to bring forth judgment to you.
 
 
-**[Psalms 101:5-7](/bible/psalms/101#v5)**  *[[2:04:37](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7477s)]*
+**[Psalms 101:5-7](/bible/psalms/101#v5)**  *[[2:05:06](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7506s)]*
 
 > <sup>[5](/bible/psalms/101#v5)</sup> Whoso privily slandereth his neighbour, him will I cut off: him that hath an high look and a proud heart will not I suffer.
 
@@ -415,7 +415,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - he that telleth lies shall not tarry in my sight: They're not going to tarry. Eventually God don't like that. There is a God, and eventually you're gonna have to answer to him, especially when you repeat things that you cannot prove, things that you cannot substantiate.
 
 
-**[Sirach 26:5](/bible/sirach/26#v5)**  *[[2:08:04](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7684s)]*
+**[Sirach 26:5](/bible/sirach/26#v5)**  *[[2:08:47](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=7727s)]*
 
 > <sup>[5](/bible/sirach/26#v5)</sup> There be three things that mine heart feareth; and for the fourth I was sore afraid: the slander of a city, the gathering together of an unruly multitude, and a false accusation: all these are worse than death.
 
@@ -471,9 +471,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - the same shall be saved: There's salvation for you.
 
 
-*[[2:23:18](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=8598s)]* So I'm not going to drag this out. I want this to be the primary focus of the lesson. You saw the bishop appealing to the people that's lying on us for a sit-down, and let's straighten the matter out, and you saw that we don't condone the stuff that they're trying to say. You know our posture, you know how it stands. I'm going to take some questions.
+*[[2:23:21](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=8601s)]* So I'm not going to drag this out. I want this to be the primary focus of the lesson. You saw the bishop appealing to the people that's lying on us for a sit-down, and let's straighten the matter out, and you saw that we don't condone the stuff that they're trying to say. You know our posture, you know how it stands. I'm going to take some questions.
 
-**[Matthew 25:8-10](/bible/matthew/25#v8)**  *[[3:30:08](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=12608s)]*
+**[Matthew 25:8-10](/bible/matthew/25#v8)**  *[[3:31:40](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=12700s)]*
 
 > <sup>[8](/bible/matthew/25#v8)</sup> And the foolish said unto the wise, Give us of your oil; for our lamps are gone out.
 
@@ -486,7 +486,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 - and the door was shut: There's gonna be a cut-off. You people that's not paying attention, you're gonna pay with your lives. That Parable just goes into the people who are prepared and the people are not aware. Some people are not preparing for what's about to take place on this Earth.
 
 
-**[Amos 8:11-12](/bible/amos/8#v11)**  *[[3:33:40](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=12820s)]*
+**[Amos 8:11-12](/bible/amos/8#v11)**  *[[3:34:12](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=12852s)]*
 
 > <sup>[11](/bible/amos/8#v11)</sup> Behold, the days come, saith the Lord God, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the Lord:
 
@@ -531,7 +531,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "sabbath"]
 
 ## In Closing
 
-*[[3:38:54](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=13134s)]* So look, I'm gonna let y'all go. Continue this fast and continue in prayer. Christ blessed you, happy Sabbath and shalom.
+*[[3:39:29](https://www.youtube.com/watch?v=t6wuIHBAhPM&t=13169s)]* So look, I'm gonna let y'all go. Continue this fast and continue in prayer. Christ blessed you, happy Sabbath and shalom.
 
 ---
 

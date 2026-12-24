@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 
 ## Introduction
 
-*[[14:39](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=879s)]* Shalom, shalom Israel. Happy Sabbath. Christ bless you all. I hope you all have been a blessed Sabbath. I hope you all been enduring through the trials, the tribulations and all of those things that been going on. I don't know how much of you paying attention to world news and what's going on in the world too, but I'll be getting chills watching at the news, man. I see China wanna invade Taiwan. I'm hearing about World War Three. I'm like, whoa, I'm getting goosebumps. I'm like, yo, is this the time? We keep telling you all this is the time we are living in, but when you see these things coming to pass, you like, whoa. Right now the U.S. government talking about putting sanctions on Russia, on Magog. That's them in the Bible. For those of you all that know history, Ukraine was part of Russia. It was the Soviet Union, right? The same thing with Taiwan. China gonna go and take back that land because that is part of China. These things gonna start happening. They're gonna go to war. But what's holding back that from taking place right now is, go to Revelation 7.
+*[[15:24](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=924s)]* Shalom, shalom Israel. Happy Sabbath. Christ bless you all. I hope you all have been a blessed Sabbath. I hope you all been enduring through the trials, the tribulations and all of those things that been going on. I don't know how much of you paying attention to world news and what's going on in the world too, but I'll be getting chills watching at the news, man. I see China wanna invade Taiwan. I'm hearing about World War Three. I'm like, whoa, I'm getting goosebumps. I'm like, yo, is this the time? We keep telling you all this is the time we are living in, but when you see these things coming to pass, you like, whoa. Right now the U.S. government talking about putting sanctions on Russia, on Magog. That's them in the Bible. For those of you all that know history, Ukraine was part of Russia. It was the Soviet Union, right? The same thing with Taiwan. China gonna go and take back that land because that is part of China. These things gonna start happening. They're gonna go to war. But what's holding back that from taking place right now is, go to Revelation 7.
 
 ## Scriptures Opened
 
-**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[19:58](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1198s)]*
+**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[20:17](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1217s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -38,16 +38,16 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - But you all pay attention to the news. Pay attention to what's going on around the world, because when Christ said to watch, that's what he mean: watch at the world events, watch at the things that you see taking place around you. That gonna let you know what time you are living in. That gonna let you know how close the time is.
 
 
-*[[22:23](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1343s)]* Play your role. That's the name of my topic. We all have a role to play, and sometimes that role is either good or evil, but you gonna tell what role you gotta play in this truth by your actions. You're going to prove what role you gonna play. So everybody got a role to play.
+*[[22:53](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1373s)]* Play your role. That's the name of my topic. We all have a role to play, and sometimes that role is either good or evil, but you gonna tell what role you gotta play in this truth by your actions. You're going to prove what role you gonna play. So everybody got a role to play.
 
-**[Matthew 24:13](/bible/matthew/24#v13)**  *[[24:17](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1457s)]*
+**[Matthew 24:13](/bible/matthew/24#v13)**  *[[25:03](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1503s)]*
 
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
 - But he that shall endure unto the end, the same shall be saved: So in this truth we all got to put in the work and we all got to endure to the end. When he says endure to the end, it means endure till either you die or Christ's return. Now when you look at these old pictures, I could pull up old pictures and we look at it, I'd be like, damn, I remember that brother. I remember that dude right there. As I tell you all, is a revolving door. And a lot of brothers and sisters, you all come, you all learn the scriptures, and a lot of you all, you played your role, and your role was to be evil. Now we don't see you no more. You didn't endure to the end.
 
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[26:14](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1574s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[26:19](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1579s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - You're gonna meet brothers and they gonna come up with heresies and try to confuse people. But everybody got a role to play, and you're gonna grow into who you really are. Let me tell you all some: Judas is back here today. When you read the scriptures about all these people that caused confusion and heretics in the past, they all are back here today.
 
 
-**[Revelation 17:14](/bible/revelation/17#v14)**  *[[29:55](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1795s)]*
+**[Revelation 17:14](/bible/revelation/17#v14)**  *[[30:16](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=1816s)]*
 
 > <sup>[14](/bible/revelation/17#v14)</sup> These shall make war with the Lamb, and the Lamb shall overcome them: for he is Lord of lords, and King of kings: and they that are with him are called, and chosen, and faithful.
 
@@ -75,9 +75,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - Faithful, because they kept the commandments, and they apply the commandments in every situation that arise in their life.
 
 
-*[[34:28](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=2068s)]* Now let me tell you all something, man. We keep warning you brothers and sisters over and over and over. The greater you are in this truth, the more harder things gonna be for you. But the key thing we'll be telling you all to prepare your souls for is the trials and tribulations that gonna come to the church. Now the Bishop did a class, he called it three trials of faith: your personal, congregational and marital. Some of you brothers, your wife is a damn devil. She left you, man. You coming to the truth and she said, "I don't want to do none of that stuff the Bible say," and she left. It is what it is. That's what this walk is about.
+*[[35:18](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=2118s)]* Now let me tell you all something, man. We keep warning you brothers and sisters over and over and over. The greater you are in this truth, the more harder things gonna be for you. But the key thing we'll be telling you all to prepare your souls for is the trials and tribulations that gonna come to the church. Now the Bishop did a class, he called it three trials of faith: your personal, congregational and marital. Some of you brothers, your wife is a damn devil. She left you, man. You coming to the truth and she said, "I don't want to do none of that stuff the Bible say," and she left. It is what it is. That's what this walk is about.
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[36:16](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=2176s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[36:28](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=2188s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - may be made manifest among you: They ain't gonna get confused. So when heresies arise and brothers and sisters bug up and bug out and leave up out of here, it show us: these brothers and sisters never really believed the teachings. They were not faithful. Because once them heresies pull you away, what they say? "Oh, you could just stay home and keep the Sabbath with one, two brothers around you," and when that happened, it's just a matter of time before each one of you brothers and sisters go back into the world. That's what always happened.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[45:29](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=2729s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[45:49](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=2749s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - Some of you all are here and you all are new. We are teaching you the scriptures. Don't get caught up in no foolishness. Everybody is called, but they are not chosen. Everybody going to play their role. Whether it's good or evil, you gonna play your role.
 
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[54:08](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=3248s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[54:38](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=3278s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - rightly dividing the word of truth: Some people just wrongly divide the word of truth. You talking about morning to morning Sabbath, you wrongly divide the word of truth. You talking about multiple wives in this captivity, you wrongly divide the word of truth. You talking about the resurrection took place already, you wrongly dividing the word of truth. There's a bunch of fake leaders popping up all over the internet. A lot of them is what you call YouTube Israelites. It's good how brothers and sisters is waking up online. They hearing the gospel and they're waking up, but what some of them is doing, they are waking up and they starting their own stuff and making up heresies, man.
 
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[56:46](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=3406s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[57:35](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=3455s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - lest being lifted up with pride he fall into the condemnation of the devil: This is what happened to a lot of you brothers. That's why you bugging out and you coming up with all type of dumb heresies. And these same dudes, when you see things get crazy, they gonna disappear. Things gonna get bad here, brothers. It gonna get bad. You got brothers, sisters going to lose their job just for saying that they Israelites, just for wearing fringes. Some of you are going to be put in prison for teaching this gospel. We call them internet Israelites, keyboard Israelites. They're not gonna be around. They're gonna take down a page and they're gonna disappear into nothingness. Don't come up in here with no damn heresies. You're going to be made an example out of.
 
 
-**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[1:00:03](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=3603s)]*
+**[2 Peter 2:1](/bible/2-peter/2#v1)**  *[[1:00:42](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=3642s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -148,9 +148,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - even denying the Lord that bought them: And some people even deny Christ. You got people that deny Christ, man. Even today we got people coming with dumb heresies trying to debate if Jesus Christ was real. I ain't got no time for that foolishness, man. You look around the world and see what's happening all over the world, and see if Christ didn't prophesy about these things. As I said, we ain't got to tell nobody they ain't chosen. When you align it with the scriptures, it's going to tell whether you chosen or not.
 
 
-*[[1:09:38](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4178s)]* Your wife is causing confusion and we talked to you once. We ain't talking to you again, man. I never really saw Ahab recovers. Every last Ahab that we've been dealing with for years, we be like, okay, we're gonna show the brother mercy. We're gonna try to help the brother get himself together and overcome that dragon. We gonna help the brother, give him the scriptures and show him how to slay the dragon or how to tame the dragon. But the brother don't want to slay or tame the dragon. He want to play with the dragon. If you're in the congregation right now and your wife is manipulating you, you carrying things against people in the congregation because your wife got a problem with the people in the congregation. When you speak, it's not really you speaking but your wife speaking through you. You are Ahab.
+*[[1:09:46](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4186s)]* Your wife is causing confusion and we talked to you once. We ain't talking to you again, man. I never really saw Ahab recovers. Every last Ahab that we've been dealing with for years, we be like, okay, we're gonna show the brother mercy. We're gonna try to help the brother get himself together and overcome that dragon. We gonna help the brother, give him the scriptures and show him how to slay the dragon or how to tame the dragon. But the brother don't want to slay or tame the dragon. He want to play with the dragon. If you're in the congregation right now and your wife is manipulating you, you carrying things against people in the congregation because your wife got a problem with the people in the congregation. When you speak, it's not really you speaking but your wife speaking through you. You are Ahab.
 
-**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[1:11:14](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4274s)]*
+**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[1:11:53](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4313s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -171,14 +171,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - So people go and speak evil of the truth. The work that you brothers and sisters doing, people go and speak evil of it, and that's just what it is. It's predestined for them to do that.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:19:00](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4740s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:19:48](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4788s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
 - and despise government: So the government is talking about what government?
 
 
-**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[1:19:55](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4795s)]*
+**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[1:21:10](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4870s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - For unto us a child is born: And that child is Christ.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:20:50](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4850s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:21:34](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=4894s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
@@ -196,7 +196,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - Even in the damn Esau military, even in this wicked society, they have structures set up, which is what? Government, meaning authority. You go to work, there's a boss over you, a supervisor. There's a structure set up where you work at and you got to follow that structure. You ain't doing what you want in IUIC. You're gonna follow structure. You're gonna follow order. The same order I'm following, you got to follow it, because I don't do what the hell I want. I follow order. Order come out, we all follow the order. That's why the scripture says they hate government. They hate structure and order. You hate order, you hate instruction. That's what it really is.
 
 
-**[Luke 19:27](/bible/luke/19#v27)**  *[[1:24:19](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5059s)]*
+**[Luke 19:27](/bible/luke/19#v27)**  *[[1:24:41](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5081s)]*
 
 > <sup>[27](/bible/luke/19#v27)</sup> But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me.
 
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - But those mine enemies: The enemies is those of you all that don't respect the men that Christ set up to rule over you. It's talking about you not listening to the man that he put over you. It don't matter who it came from. It came from the government. We all have one mind. If I tell you something, trust me, the Bishops say the same thing. That's government. So when Christ said they that don't want me to rule over them, is that Christ gonna give the decree, the order, and some of you are gonna rebel, and some of you are gonna be put to death in the wilderness. That's Ezekiel 20.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:28:26](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5306s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:28:37](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5317s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - You know what scripture says is an abomination? Them that caused discord amongst brethren. The Lord said he hate that. When you speak evil of dignities or leaders and so forth, that's different. Like you are amongst us and you say, "Shalom Deacon, how are you doing, Bishop," and behind our back you talking evil. A snake don't change, man. That's some snake stuff, some double tongue stuff. A snake will always be a snake. A snake just become a bigger snake. You did some evil stuff, you was murmuring, we showed you some mercy, and you came back and you became a bigger snake. Some things is a no-no, man. Some of you brothers is snakes, and you all need to stay online and learn online. You all come back, you're gonna just become a bigger snake, unless you truly repent.
 
 
-**[Job 12:16-17](/bible/job/12#v16)**  *[[1:36:04](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5764s)]*
+**[Job 12:16-17](/bible/job/12#v16)**  *[[1:37:40](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5860s)]*
 
 > <sup>[16](/bible/job/12#v16)</sup> With him is strength and wisdom: the deceived and the deceiver are his.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - and maketh the judges fools: All your counsel that you're coming up with, it's going to be foolishness. If you are the deceiver, you belong to the Lord.
 
 
-**[2 Thessalonians 2:11-12](/bible/2-thessalonians/2#v11)**  *[[1:39:27](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5967s)]*
+**[2 Thessalonians 2:11-12](/bible/2-thessalonians/2#v11)**  *[[1:39:59](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=5999s)]*
 
 > <sup>[11](/bible/2-thessalonians/2#v11)</sup> And for this cause God shall send them strong delusion, that they should believe a lie:
 
@@ -254,9 +254,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - that they should believe a lie: So why people believe lies? You are under an illusion. You believe that Jesus Christ is white. Come on, man. You believe a lie. You are under a strong delusion.
 
 
-*[[1:45:07](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6307s)]* Now remember I told you all that some of us is ordained. And the righteous gonna play their role too.
+*[[1:45:44](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6344s)]* Now remember I told you all that some of us is ordained. And the righteous gonna play their role too.
 
-**[Romans 8:28-29](/bible/romans/8#v28)**  *[[1:46:06](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6366s)]*
+**[Romans 8:28-29](/bible/romans/8#v28)**  *[[1:46:23](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6383s)]*
 
 > <sup>[28](/bible/romans/8#v28)</sup> And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 >
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - he also did predestinate: For whom he did foreknow, he predestined. We was there with the Lord in the beginning, and those of us that is chosen, we were predestined to be chosen. Those of us that the Lord knew from the beginning, he chose us from the beginning. We were predestined from the beginning to get the kingdom of heaven. But guess what, we gonna come on this earth and we gonna play our role. We gonna make mistakes. We're gonna get up. We're gonna fix it. That's a key thing with those that he predestined, with those that are chosen. Even though they make mistakes, they're gonna fix it and they're gonna get it right.
 
 
-**[2 Esdras 2:26](/bible/2-esdras/2#v26)**  *[[1:48:41](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6521s)]*
+**[2 Esdras 2:26](/bible/2-esdras/2#v26)**  *[[1:48:46](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6526s)]*
 
 > <sup>[26](/bible/2-esdras/2#v26)</sup> As for the servants whom I have given thee, there shall not one of them perish; for I will require them from among thy number.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 - for I will require them from among thy number: So amongst the number, the 144, the Most High go and require them, meaning he gonna be with them and guide them and make sure they right, and set them up as leaders over the people. They gonna be the head over the government. And you're gonna have people speaking evil of them. They're going to be set up as dignities, because the wisdom going to show through these men.
 
 
-**[Jude 1:4-8](/bible/jude/1#v4)**  *[[1:50:18](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6618s)]*
+**[Jude 1:4-8](/bible/jude/1#v4)**  *[[1:50:28](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=6628s)]*
 
 > <sup>[4](/bible/jude/1#v4)</sup> For there are certain men crept in unawares, who were before of old ordained to this condemnation, ungodly men, turning the grace of our God into lasciviousness, and denying the only Lord God, and our Lord Jesus Christ.
 
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "faith", "leadership", "sabbath", "
 
 ## In Closing
 
-*[[1:58:25](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=7105s)]* Any one of you brothers and sisters, you all hear people speaking evil and you listen to that, listen, we find out about the evil, that person gotta go and you gotta go, straight up. So with that, brothers and sisters online, I say shalom. You all have a blessed Sabbath.
+*[[1:58:19](https://www.youtube.com/watch?v=rT-BuYe6eQU&t=7099s)]* Any one of you brothers and sisters, you all hear people speaking evil and you listen to that, listen, we find out about the evil, that person gotta go and you gotta go, straight up. So with that, brothers and sisters online, I say shalom. You all have a blessed Sabbath.
 
 ---
 

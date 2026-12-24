@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "prayer", "sabbath", "satan", "the-word"]
 
 ## Introduction
 
-*[[9:09](https://www.youtube.com/watch?v=JqixtK0yym0&t=549s)]* I know what you fight to be here today. I was listening to the captain class a little bit, but what he's saying is true, man. Sometimes our mind is so focused in the world we forgot what we're here for, what we was created to do. I'm gonna start with Christ. Because we all have to come to a conclusion and understand what is our purpose in this life: is to keep God's commandment and fear him as always, then pray him that he may put his fear upon each one of us, we may be able to stand against the evil days. That's the only way, family. That's the only way.
+*[[10:13](https://www.youtube.com/watch?v=JqixtK0yym0&t=613s)]* I know what you fight to be here today. I was listening to the captain class a little bit, but what he's saying is true, man. Sometimes our mind is so focused in the world we forgot what we're here for, what we was created to do. I'm gonna start with Christ. Because we all have to come to a conclusion and understand what is our purpose in this life: is to keep God's commandment and fear him as always, then pray him that he may put his fear upon each one of us, we may be able to stand against the evil days. That's the only way, family. That's the only way.
 
 ## Scriptures Opened
 
-**[Hebrews 10:9](/bible/hebrews/10#v9)**  *[[11:21](https://www.youtube.com/watch?v=JqixtK0yym0&t=681s)]*
+**[Hebrews 10:9](/bible/hebrews/10#v9)**  *[[11:39](https://www.youtube.com/watch?v=JqixtK0yym0&t=699s)]*
 
 > <sup>[9](/bible/hebrews/10#v9)</sup> Then said he, Lo, I come to do thy will, O God. He taketh away the first, that he may establish the second.
 
 - Then said he, Lo, I come to do thy will, O God: I want you guys to focus in what Christ said. So the Lord said he come to do the will of the Father. So us likewise, family, we come to do the will of the Fathers as well. So we don't have time for foolishness. We don't have time for gossip. We should not have time for bitterness. We should not have time for fornication. We should be focused in this. That's why Paul said what he said in First Corinthians.
 
 
-**[1 Corinthians 16:15](/bible/1-corinthians/16#v15)**  *[[12:17](https://www.youtube.com/watch?v=JqixtK0yym0&t=737s)]*
+**[1 Corinthians 16:15](/bible/1-corinthians/16#v15)**  *[[12:48](https://www.youtube.com/watch?v=JqixtK0yym0&t=768s)]*
 
 > <sup>[15](/bible/1-corinthians/16#v15)</sup> I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and that they have addicted themselves to the ministry of the saints,)
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "prayer", "sabbath", "satan", "the-word"]
 
 <div class="reading">
 
-Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=JqixtK0yym0&t=790s)]*
+Reading from The word *addicted*  *[[13:52](https://www.youtube.com/watch?v=JqixtK0yym0&t=832s)]*
 
 > physically and mentally dependent on a particular substance
 
@@ -50,13 +50,13 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 </div>
 
 
-*[[15:28](https://www.youtube.com/watch?v=JqixtK0yym0&t=928s)]* This is the force we fight in against. We got ourselves addicted to these things, believe it or not. All these force is against us. So that's why we have to be addicted to this truth. This is the work of Satan. But we can also use these force to better our people, to reach out to our people. When you find yourself you're not using this force to help your people, something physically, mentally wrong with you. We can also use them to benefit us, by pushing the truth out to all these media outlets.
+*[[16:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=989s)]* This is the force we fight in against. We got ourselves addicted to these things, believe it or not. All these force is against us. So that's why we have to be addicted to this truth. This is the work of Satan. But we can also use these force to better our people, to reach out to our people. When you find yourself you're not using this force to help your people, something physically, mentally wrong with you. We can also use them to benefit us, by pushing the truth out to all these media outlets.
 
-*[[18:19](https://www.youtube.com/watch?v=JqixtK0yym0&t=1099s)]* They're giving you wrong information every day. We're not learning anything, because these things created to keep us in sin. If we don't know the use of it, they're gonna keep us in sin. That's why we have to be addicted to the ministry of the saints, because we got these forces that's going there against us. The wicked, when they see these things, they're gonna use it as well for their benefits.
+*[[18:32](https://www.youtube.com/watch?v=JqixtK0yym0&t=1112s)]* They're giving you wrong information every day. We're not learning anything, because these things created to keep us in sin. If we don't know the use of it, they're gonna keep us in sin. That's why we have to be addicted to the ministry of the saints, because we got these forces that's going there against us. The wicked, when they see these things, they're gonna use it as well for their benefits.
 
 *[[20:05](https://www.youtube.com/watch?v=JqixtK0yym0&t=1205s)]* **In The News: A woman, in a clip titled "Why I left IUIC": "He wanted us there every day, and I'm in college, I'm in grad school at this time, and so I was just like, this is ridiculous."** — Why they want you to be there all the time? It's because you've been destroyed as a people, sis. But all these media outlets, you didn't complain about none of them. But now the word of God said we have to come with the spirit of addict ourselves to the will of God. But you so focused on folly, you forgot what the Lord is trying to show on us. We've got to be addicted to this thing.
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[23:06](https://www.youtube.com/watch?v=JqixtK0yym0&t=1386s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[23:36](https://www.youtube.com/watch?v=JqixtK0yym0&t=1416s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -65,7 +65,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 - but thou shalt meditate therein day and night: Because there's a reason why you meditate on it days and night: because you got different force that's against you while you're in this.
 
 
-**[1 Timothy 4:15-16](/bible/1-timothy/4#v15)**  *[[25:47](https://www.youtube.com/watch?v=JqixtK0yym0&t=1547s)]*
+**[1 Timothy 4:15-16](/bible/1-timothy/4#v15)**  *[[26:45](https://www.youtube.com/watch?v=JqixtK0yym0&t=1605s)]*
 
 > <sup>[15](/bible/1-timothy/4#v15)</sup> Meditate upon these things; give thyself wholly to them; that thy profiting may appear to all.
 
@@ -84,7 +84,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 
 *[[27:21](https://www.youtube.com/watch?v=JqixtK0yym0&t=1641s)]* **In The News: The woman, in the clip: "And so I felt in my heart..."** — What's the heart? Let's get into your mind. What's the heart? I fell in my heart, you dumb idiot. We crazy people, man. I'm hoping you're guys ready for the fire, man. I'm telling you, y'all follow these dumb people all you want. Let's get there in Jeremiah, man: the heart is the most deceitful above all things.
 
-**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[29:14](https://www.youtube.com/watch?v=JqixtK0yym0&t=1754s)]*
+**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[29:40](https://www.youtube.com/watch?v=JqixtK0yym0&t=1780s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
@@ -97,7 +97,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 
 *[[34:57](https://www.youtube.com/watch?v=JqixtK0yym0&t=2097s)]* **In The News: A former member, interviewed in the clip: "Keeping the laws of the Old Testament, you know, following the laws, ...holy days and Sabbath, doing everything that Moses taught."** — Y'all notice what he said? They'll teach people how to keep their commandments.
 
-**[Matthew 5:19](/bible/matthew/5#v19)**  *[[34:57](https://www.youtube.com/watch?v=JqixtK0yym0&t=2097s)]*
+**[Matthew 5:19](/bible/matthew/5#v19)**  *[[35:30](https://www.youtube.com/watch?v=JqixtK0yym0&t=2130s)]*
 
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
@@ -112,7 +112,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 
 *[[36:42](https://www.youtube.com/watch?v=JqixtK0yym0&t=2202s)]* **In The News: The former member, in the clip: "When the money started coming in... the brother that came from Orlando... got caught stealing... and that's when I took the leadership role... and from there, you know, stuff just started going downhill."** — He never said he'd done anything. You notice that? Brother, what about you? What did you do? If you explain what you did, brother, nobody gonna listen to you. But these are the demons we fighting with. If your guys not right, you'll be on YouTube listen to foolish things like that, then they're gonna take away your mind. You've been with us for four or five years, dummy; you didn't have no common sense. They refuse to use the Bible. That's why they're outside the media.
 
-**[Matthew 18:15-16](/bible/matthew/18#v15)**  *[[39:11](https://www.youtube.com/watch?v=JqixtK0yym0&t=2351s)]*
+**[Matthew 18:15-16](/bible/matthew/18#v15)**  *[[39:23](https://www.youtube.com/watch?v=JqixtK0yym0&t=2363s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
@@ -127,14 +127,14 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 - then take with thee one or two more: If we love one another, if we respect one another, we don't have to go to the second part. First part will be okay. We brush it off. When you understand offense, you're going to understand the prayer that Christ said.
 
 
-**[Matthew 6:12](/bible/matthew/6#v12)**  *[[42:56](https://www.youtube.com/watch?v=JqixtK0yym0&t=2576s)]*
+**[Matthew 6:12](/bible/matthew/6#v12)**  *[[43:08](https://www.youtube.com/watch?v=JqixtK0yym0&t=2588s)]*
 
 > <sup>[12](/bible/matthew/6#v12)</sup> And forgive us our debts, as we forgive our debtors.
 
 - And forgive us our debts, as we forgive our debtors: What that mean? When we know that we ain't right, we have to learn how to forgive others, because we ain't right. Every day we go in front of the Lord with the prayer, Lord, forgive me for my sin. But the brother or sister will do something to you; don't let Satan get in the mix of it. When your mind is right, you go in front of the Lord to forgive your sin, then likewise, brother, forgive one another. It's just plain words. Just plain words. You don't need nobody to explain it. That's plain words.
 
 
-**[Titus 1:15](/bible/titus/1#v15)**  *[[43:50](https://www.youtube.com/watch?v=JqixtK0yym0&t=2630s)]*
+**[Titus 1:15](/bible/titus/1#v15)**  *[[44:33](https://www.youtube.com/watch?v=JqixtK0yym0&t=2673s)]*
 
 > <sup>[15](/bible/titus/1#v15)</sup> Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
 
@@ -143,16 +143,16 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 - but unto them that are defiled and unbelieving is nothing pure: You see that? It's not gonna sound good to him. That's why it's hard for him to just take it to his brother one and one. The word of God doesn't make sense to the unbeliever. But those who believe, soon you say, brother, you offend me: all right, brother, what did I do? But if I love you enough, if I care about you enough, I'm gonna heard what you said, whether you offend me, then I'm gonna use exactly what Christ said. Brother or sister, apologize and keep it moving.
 
 
-**[Matthew 18:15](/bible/matthew/18#v15)**  *[[47:15](https://www.youtube.com/watch?v=JqixtK0yym0&t=2835s)]*
+**[Matthew 18:15](/bible/matthew/18#v15)**  *[[47:48](https://www.youtube.com/watch?v=JqixtK0yym0&t=2868s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
 - Moreover if thy brother shall trespass against thee: We're gonna see a lot of reject that left us is because they don't want to apply this scripture right there. When you talk to them, you say, brother, sister, why you didn't use that verse right here? Because he was unreasoned, now you're on Facebook talking evil? Where in the scripture say that? You get two witnesses. If the two witness is not enough, now you've been in front of that congregation, because the brother need to be kicked out. These things desire to destroy you.
 
 
-*[[48:56](https://www.youtube.com/watch?v=JqixtK0yym0&t=2936s)]* The reason we messed up in the head so bad is because we learned the philosophy of the other nation, with their selfishness, with their wickedness. When the Lord said that we're not supposed to shave our head, what you think we was doing in Egypt? Those things we was doing in Egypt, it's the same thing today in America. Your mind ain't right. Don't bring it up in here, man. You have to come here with a willful heart, with a willful mind, to come to learn.
+*[[49:00](https://www.youtube.com/watch?v=JqixtK0yym0&t=2940s)]* The reason we messed up in the head so bad is because we learned the philosophy of the other nation, with their selfishness, with their wickedness. When the Lord said that we're not supposed to shave our head, what you think we was doing in Egypt? Those things we was doing in Egypt, it's the same thing today in America. Your mind ain't right. Don't bring it up in here, man. You have to come here with a willful heart, with a willful mind, to come to learn.
 
-**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[50:21](https://www.youtube.com/watch?v=JqixtK0yym0&t=3021s)]*
+**[2 Corinthians 11:13-15](/bible/2-corinthians/11#v13)**  *[[50:58](https://www.youtube.com/watch?v=JqixtK0yym0&t=3058s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -169,7 +169,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 - Therefore it is no great thing if his ministers also be transformed as the ministers of righteousness: That's why Paul put it there, because guess what? These things desire to destroy soul. They're not here to build soul up. That's why you have to continue laboring this, because Israel will get you so mad they will get you back to your old you. Yeah, the old . They're all a grimy if you're not paying attention, if you're not studying. They will turn you to that . But guess what? The old you ain't gonna help you but put you behind bars. We're going to stay in the spirit.
 
 
-**[Philippians 1:29-30](/bible/philippians/1#v29)**  *[[56:19](https://www.youtube.com/watch?v=JqixtK0yym0&t=3379s)]*
+**[Philippians 1:29-30](/bible/philippians/1#v29)**  *[[57:07](https://www.youtube.com/watch?v=JqixtK0yym0&t=3427s)]*
 
 > <sup>[29](/bible/philippians/1#v29)</sup> For unto you it is given in the behalf of Christ, not only to believe on him, but also to suffer for his sake;
 
@@ -182,7 +182,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 - Having the same conflict which ye saw in me: Because Paul went to it, man. They almost put him to death, then Paul was put to death. It's the tribulation and the afflictions and the prosecution. You're gonna go through that. Which of the prophets your forefather did not kill, or murder, or prosecute? But this is what Christ said.
 
 
-**[Matthew 5:10](/bible/matthew/5#v10)**  *[[1:00:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=3629s)]*
+**[Matthew 5:10](/bible/matthew/5#v10)**  *[[1:01:04](https://www.youtube.com/watch?v=JqixtK0yym0&t=3664s)]*
 
 > <sup>[10](/bible/matthew/5#v10)</sup> Blessed are they which are persecuted for righteousness’ sake: for theirs is the kingdom of heaven.
 
@@ -191,7 +191,7 @@ Reading from The word *addicted*  *[[13:10](https://www.youtube.com/watch?v=Jqix
 
 <div class="reading">
 
-Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=JqixtK0yym0&t=3684s)]*
+Reading from The word *persecute*  *[[1:01:53](https://www.youtube.com/watch?v=JqixtK0yym0&t=3713s)]*
 
 > subject someone to hostility and ill-treatment
 
@@ -210,7 +210,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 </div>
 
 
-**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[1:05:07](https://www.youtube.com/watch?v=JqixtK0yym0&t=3907s)]*
+**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[1:05:27](https://www.youtube.com/watch?v=JqixtK0yym0&t=3927s)]*
 
 > <sup>[25](/bible/deuteronomy/6#v25)</sup> And it shall be our righteousness, if we observe to do all these commandments before the Lord our God, as he hath commanded us.
 
@@ -219,7 +219,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - before the Lord our God, as he hath commanded us: If you see your people in the mix of sin, what do you do? You correct him. You rebuked him.
 
 
-**[Matthew 5:10-12](/bible/matthew/5#v10)**  *[[1:08:20](https://www.youtube.com/watch?v=JqixtK0yym0&t=4100s)]*
+**[Matthew 5:10-12](/bible/matthew/5#v10)**  *[[1:09:00](https://www.youtube.com/watch?v=JqixtK0yym0&t=4140s)]*
 
 > <sup>[10](/bible/matthew/5#v10)</sup> Blessed are they which are persecuted for righteousness’ sake: for theirs is the kingdom of heaven.
 
@@ -240,7 +240,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - Rejoice, and be exceeding glad: You notice the people that's against us, they don't want us to rejoice. They don't want us to be glad. That's why they will find any way to get you outside.
 
 
-**[Deuteronomy 28:46-47](/bible/deuteronomy/28#v46)**  *[[1:14:58](https://www.youtube.com/watch?v=JqixtK0yym0&t=4498s)]*
+**[Deuteronomy 28:46-47](/bible/deuteronomy/28#v46)**  *[[1:15:32](https://www.youtube.com/watch?v=JqixtK0yym0&t=4532s)]*
 
 > <sup>[46](/bible/deuteronomy/28#v46)</sup> And they shall be upon thee for a sign and for a wonder, and upon thy seed for ever.
 
@@ -253,7 +253,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - for the abundance of all things: You see that? When we serve him, everything a man need, God going to provide. The whole planet Earth belonged to that man. Why not worship him? Why worship the devil? That little moment of pleasure gonna be away with soon. Because we didn't have the spirit of joy in us, because we didn't have the spirit of gladness, the Lord say, you know what, I'm gonna give you to the hands of your enemy; let me show how many joy you're going to have with them. It's because we didn't believe what Moses said.
 
 
-**[Philippians 2:14](/bible/philippians/2#v14)**  *[[1:17:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=4649s)]*
+**[Philippians 2:14](/bible/philippians/2#v14)**  *[[1:18:14](https://www.youtube.com/watch?v=JqixtK0yym0&t=4694s)]*
 
 > <sup>[14](/bible/philippians/2#v14)</sup> Do all things without murmurings and disputings:
 
@@ -293,7 +293,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - But your little ones, which ye said should be a prey, them will I bring in: You see that? He said, I'm gonna dealing with your children. But as your knucklehead from 20 up, I'm gonna kill all of you. It's the same thing today, man. You're gonna have to get it right.
 
 
-**[Numbers 16:23-30](/bible/numbers/16#v23)**  *[[1:26:23](https://www.youtube.com/watch?v=JqixtK0yym0&t=5183s)]*
+**[Numbers 16:23-30](/bible/numbers/16#v23)**  *[[1:26:57](https://www.youtube.com/watch?v=JqixtK0yym0&t=5217s)]*
 
 > <sup>[23](/bible/numbers/16#v23)</sup> And the Lord spake unto Moses, saying,
 >
@@ -326,7 +326,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - then ye shall understand that these men have provoked the Lord: You see that? They thought that they was talking against Moses. I'm just talking against Bishop Nathanyel, I'm just talking about the government. Now the Lord said, when you talk against this man, you speaking against him. When you remove Moses out of the way, who leading Moses? God did. They could not even honor the position God put in. When you are righteous men, people follow you. That's why these people following us, because we are about God's business.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[1:38:02](https://www.youtube.com/watch?v=JqixtK0yym0&t=5882s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[1:39:02](https://www.youtube.com/watch?v=JqixtK0yym0&t=5942s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -335,7 +335,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - that we through patience and comfort of the scriptures might have hope: You see that? Brothers, is clear. The Bible is there to comfort us, then to see what our forefathers went through, the good or bad, so we may entertain the good, not the bad, because they already set a good example for us. The whole thing is because we refuse to humble ourselves. We too wise for the Lord. The Lord gonna put you to death.
 
 
-**[Numbers 16:31-32](/bible/numbers/16#v31)**  *[[1:39:50](https://www.youtube.com/watch?v=JqixtK0yym0&t=5990s)]*
+**[Numbers 16:31-32](/bible/numbers/16#v31)**  *[[1:40:09](https://www.youtube.com/watch?v=JqixtK0yym0&t=6009s)]*
 
 > <sup>[31](/bible/numbers/16#v31)</sup> And it came to pass, as he had made an end of speaking all these words, that the ground clave asunder that was under them:
 >
@@ -344,7 +344,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - and all the men that appertained unto Korah, and all their goods: I want you to focus. You remember they mentioned three mens, right? Then let's see: all that man that was with them, they're all put to death. So that's why we tell your guys, pay attention to who you talk to. Pay attention to your surrounding: who's speaking evil. That's your job, to protect your soul. Likewise today, when you see this example, love your soul, man. These things are set up for our example.
 
 
-**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[1:41:30](https://www.youtube.com/watch?v=JqixtK0yym0&t=6090s)]*
+**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[1:42:18](https://www.youtube.com/watch?v=JqixtK0yym0&t=6138s)]*
 
 > <sup>[1](/bible/leviticus/5#v1)</sup> And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity.
 
@@ -353,14 +353,14 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - if he do not utter it, then he shall bear his iniquity: You see that? So you don't know what you're playing with. That mean you're gonna bear that person's sin. The scripture say you're gonna bear their sin of that person you didn't report. You checked the sister right away: sis, don't talk like that; next time I heard you talk, I'm gonna report you to the leadership. But a lot of us, when we don't report things like that, their sin is on you. Your job is to keep the house holy. We got to constantly check one another, constantly rebuke one another. That same demon she have on her might jump on you. Then now you found out you the gossiper. Now you find out you the ho.
 
 
-**[Numbers 16:33](/bible/numbers/16#v33)**  *[[1:44:01](https://www.youtube.com/watch?v=JqixtK0yym0&t=6241s)]*
+**[Numbers 16:33](/bible/numbers/16#v33)**  *[[1:44:07](https://www.youtube.com/watch?v=JqixtK0yym0&t=6247s)]*
 
 > <sup>[33](/bible/numbers/16#v33)</sup> They, and all that appertained to them, went down alive into the pit, and the earth closed upon them: and they perished from among the congregation.
 
 - and they perished from among the congregation: You see that? So the laws of God supposed to be a reflex, you checking yourself to say, you know what, I used to be that dude, so I have to change that. You're gonna find out the laws of God is given to you to change you, to make you a new man. But a lot of us don't want to take their way out, and you're going to find yourself outside these doors, man. So if I was you, I humble myself, quick and speedily.
 
 
-**[2 Peter 2:10-12](/bible/2-peter/2#v10)**  *[[1:45:43](https://www.youtube.com/watch?v=JqixtK0yym0&t=6343s)]*
+**[2 Peter 2:10-12](/bible/2-peter/2#v10)**  *[[1:46:03](https://www.youtube.com/watch?v=JqixtK0yym0&t=6363s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
@@ -379,7 +379,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - speak evil of the things that they understand not: You see that? They speak evil of the things they understand not. They are wicked men, evil men. We're trying to bring Israel back up, in the right frame of mind. But you got evil brothers, evil sister that among us, they're trying to keep on bringing us down. That's why they want the white man to get in the mix. So when they destroy IUIC, where you gonna go? They want to destroy it so you can go back in the world, be that pimp you was.
 
 
-**[Sirach 10:1](/bible/sirach/10#v1)**  *[[1:50:19](https://www.youtube.com/watch?v=JqixtK0yym0&t=6619s)]*
+**[Sirach 10:1](/bible/sirach/10#v1)**  *[[1:51:03](https://www.youtube.com/watch?v=JqixtK0yym0&t=6663s)]*
 
 > <sup>[1](/bible/sirach/10#v1)</sup> A wise judge will instruct his people; and the government of a prudent man is well ordered.
 
@@ -388,7 +388,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - and the government of a prudent man is well ordered: You see that? He's trying to set us in order. Not his order: God order, divine order. That's why the world going to despise you, because the world doesn't want you to be in order. The world wants you to stay with the spirit that is destroyed. But us that is judge, guess what we trying to do to you? We try to instruct you the right way. We're trying to set your mind in order.
 
 
-**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[1:51:53](https://www.youtube.com/watch?v=JqixtK0yym0&t=6713s)]*
+**[2 Esdras 14:13](/bible/2-esdras/14#v13)**  *[[1:52:30](https://www.youtube.com/watch?v=JqixtK0yym0&t=6750s)]*
 
 > <sup>[13](/bible/2-esdras/14#v13)</sup> Now therefore set thine house in order, and reprove thy people, comfort such of them as be in trouble, and now renounce corruption,
 
@@ -401,14 +401,14 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - and now renounce corruption: You see that? Corruption of who? Of government, corruption of our people. Our job is to teach you all these things. What these leaders set for? To put fear of God in you. Why God sent you here? To set you in order before your enemy. The world is not there to fix you. Never think that. The world set up to deceive you, to keep you outside of the tree of life.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[2:00:28](https://www.youtube.com/watch?v=JqixtK0yym0&t=7228s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[2:00:59](https://www.youtube.com/watch?v=JqixtK0yym0&t=7259s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
 - My son, if thou come to serve the Lord, prepare thy soul for temptation: Y'all see that, brothers? The Lord is telling you straightforward: my son, when you come to serve me, guess what? Who we were serving before? We are serving the white men. We were serving the white men as God, because when we look at who's Moses, he look white. So self-consciously we worship the white man as God, because we don't see God. We've been worshiped the white men all our lives. Now we are awake. Now Christ is black. Solomon is black. Moses is black. Job is black. But not in this society, though. The same spirit that was in the garden is the same spirit they're here today. That's why a great leader would do: they will set their people in order. Where the instruction going to be found is in the scripture.
 
 
-**[Sirach 11:9-10](/bible/sirach/11#v9)**  *[[2:03:54](https://www.youtube.com/watch?v=JqixtK0yym0&t=7434s)]*
+**[Sirach 11:9-10](/bible/sirach/11#v9)**  *[[2:04:00](https://www.youtube.com/watch?v=JqixtK0yym0&t=7440s)]*
 
 > <sup>[9](/bible/sirach/11#v9)</sup> Strive not in a matter that concerneth thee not; and sit not in judgment with sinners.
 
@@ -423,21 +423,21 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - for if thou meddle much, thou shalt not be innocent: What God said? You got to check the other party. But do you ever reach out to the brother to make sure what he telling you is true? God said you're in a mix of sin, brother, when you operate like that. When a person said, why I left IUIC, how many witness they got? Themselves. They're their own witnesses. If it's really your friend, what you're gonna do? Pray and fast for the brother, for a safe return. But you are here secretly reach out to him: you ain't no friend. You're his enemy.
 
 
-**[Proverbs 27:5](/bible/proverbs/27#v5)**  *[[2:10:31](https://www.youtube.com/watch?v=JqixtK0yym0&t=7831s)]*
+**[Proverbs 27:5](/bible/proverbs/27#v5)**  *[[2:11:04](https://www.youtube.com/watch?v=JqixtK0yym0&t=7864s)]*
 
 > <sup>[5](/bible/proverbs/27#v5)</sup> Open rebuke is better than secret love.
 
 - Open rebuke is better than secret love: You see that thing? You love the brother, you love the sister too much. When you love the brother too much, you will not rebuke him. You know he's off. Because why? Because of their secret love. Come on, man, it's time for us to get our mind right. Stop living the secret life. The secret life will lead you to sin. Open rebuke is better. That means you love him more with an open rebuke.
 
 
-**[Proverbs 28:23](/bible/proverbs/28#v23)**  *[[2:11:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=7889s)]*
+**[Proverbs 28:23](/bible/proverbs/28#v23)**  *[[2:12:26](https://www.youtube.com/watch?v=JqixtK0yym0&t=7946s)]*
 
 > <sup>[23](/bible/proverbs/28#v23)</sup> He that rebuketh a man afterwards shall find more favour than he that flattereth with the tongue.
 
 - He that rebuketh a man afterwards shall find more favour: Thank you, man, I appreciate you, man. At first I didn't get it, man. Thank you, man, because you saved me from that. But a wicked man is not going to look at it like that. Nah, brother, I don't know what's come over you, why you check me. You're out of the spirit, bro. That's why I had to check you. That's love, instead of like flattering you: yo, bro, you good, bro, you're good, man, you don't do nothing wrong.
 
 
-**[Sirach 7:5](/bible/sirach/7#v5)**  *[[2:13:28](https://www.youtube.com/watch?v=JqixtK0yym0&t=8008s)]*
+**[Sirach 7:5](/bible/sirach/7#v5)**  *[[2:14:41](https://www.youtube.com/watch?v=JqixtK0yym0&t=8081s)]*
 
 > <sup>[5](/bible/sirach/7#v5)</sup> Justify not thyself before the Lord; and boast not of thy wisdom before the king.
 
@@ -446,7 +446,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - and boast not of thy wisdom before the king: We ain't nothing. We just vessels that God used to get these people right. But a lot of us, we want to boast how great we are.
 
 
-**[Ecclesiastes 7:5](/bible/ecclesiastes/7#v5)**  *[[2:15:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=8129s)]*
+**[Ecclesiastes 7:5](/bible/ecclesiastes/7#v5)**  *[[2:15:59](https://www.youtube.com/watch?v=JqixtK0yym0&t=8159s)]*
 
 > <sup>[5](/bible/ecclesiastes/7#v5)</sup> It is better to hear the rebuke of the wise, than for a man to hear the song of fools.
 
@@ -455,21 +455,21 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 - than for a man to hear the song of fools: Because he's going to protect you. The rebuke gonna do you right. But when you listen to a fool, where are you gonna lead you? But the word of God gonna lead us somewhere. So it's good to listen to wise men. They're able to help you fighting your demon. We all fighting within. This is a battle. We got to fight to the end.
 
 
-**[Proverbs 19:5](/bible/proverbs/19#v5)**  *[[2:16:37](https://www.youtube.com/watch?v=JqixtK0yym0&t=8197s)]*
+**[Proverbs 19:5](/bible/proverbs/19#v5)**  *[[2:17:28](https://www.youtube.com/watch?v=JqixtK0yym0&t=8248s)]*
 
 > <sup>[5](/bible/proverbs/19#v5)</sup> A false witness shall not be unpunished, and he that speaketh lies shall not escape.
 
 - A false witness shall not be unpunished: That's why brothers on YouTube have to understand when you are a false witness. When you are witness to something, how many people they show up? God said you're going to be punished.
 
 
-**[Proverbs 19:9](/bible/proverbs/19#v9)**  *[[2:18:40](https://www.youtube.com/watch?v=JqixtK0yym0&t=8320s)]*
+**[Proverbs 19:9](/bible/proverbs/19#v9)**  *[[2:18:30](https://www.youtube.com/watch?v=JqixtK0yym0&t=8310s)]*
 
 > <sup>[9](/bible/proverbs/19#v9)</sup> A false witness shall not be unpunished, and he that speaketh lies shall perish.
 
 - and he that speaketh lies shall perish: That's what God said. So be very mindful with your lips. When you know that's not true, you speak lie. A lot of you are do it, because guess what, sentence of death is not quick enough. But the Lord wants you to know the sentence of it is death.
 
 
-**[Proverbs 19:21](/bible/proverbs/19#v21)**  *[[2:19:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=8369s)]*
+**[Proverbs 19:21](/bible/proverbs/19#v21)**  *[[2:20:09](https://www.youtube.com/watch?v=JqixtK0yym0&t=8409s)]*
 
 > <sup>[21](/bible/proverbs/19#v21)</sup> There are many devices in a man’s heart; nevertheless the counsel of the Lord, that shall stand.
 
@@ -480,7 +480,7 @@ Reading from The word *persecute*  *[[1:01:24](https://www.youtube.com/watch?v=J
 
 <div class="reading">
 
-Reading from The word *knowledge*  *[[2:27:01](https://www.youtube.com/watch?v=JqixtK0yym0&t=8821s)]*
+Reading from The word *knowledge*  *[[2:27:15](https://www.youtube.com/watch?v=JqixtK0yym0&t=8835s)]*
 
 > the fact or condition of knowing something with familiarity gained through experience or association
 
@@ -489,7 +489,7 @@ Reading from The word *knowledge*  *[[2:27:01](https://www.youtube.com/watch?v=J
 </div>
 
 
-**[Deuteronomy 6:7-8](/bible/deuteronomy/6#v7)**  *[[2:29:03](https://www.youtube.com/watch?v=JqixtK0yym0&t=8943s)]*
+**[Deuteronomy 6:7-8](/bible/deuteronomy/6#v7)**  *[[2:29:35](https://www.youtube.com/watch?v=JqixtK0yym0&t=8975s)]*
 
 - and when thou sittest in thine house, and when thou walkest by the way: Because these are the times parents will have with your children: before sleep, after sleep, when you walk with your children in the street, because there's things he gonna see. So you as a parent now, you put your kids in front of the TV, within the cartoon they're pushing what I'm telling you. So your guys as parents, guess what? You got bigger job to do now. Sisters, your job is bigger now, in a society that is wicked as America.
 
@@ -502,14 +502,14 @@ Reading from The word *knowledge*  *[[2:27:01](https://www.youtube.com/watch?v=J
 - And thou shalt bind them for a sign upon thine hand: Now my question to your brothers and my sisters: if you're not doing that, who's doing it? These demons will take over your children. When you decide not to teach your children, these things here, they desire to teach your children. So what we just learned about the society, what you think they're going to teach your children? Wickedness.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[2:37:10](https://www.youtube.com/watch?v=JqixtK0yym0&t=9430s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[2:37:30](https://www.youtube.com/watch?v=JqixtK0yym0&t=9450s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked: So you may understand, these media don't set up for righteousness. They set up to lie and deceit. Since the earth is giving the hands of wicked men and wicked women, which is the white folks. They're not here to teach you righteousness. They're here to teach you wickedness. That's how silly we are. That's how confused we are.
 
 
-**[Sirach 14:2](/bible/sirach/14#v2)**  *[[2:39:54](https://www.youtube.com/watch?v=JqixtK0yym0&t=9594s)]*
+**[Sirach 14:2](/bible/sirach/14#v2)**  *[[2:40:29](https://www.youtube.com/watch?v=JqixtK0yym0&t=9629s)]*
 
 > <sup>[2](/bible/sirach/14#v2)</sup> Blessed is he whose conscience hath not condemned him, and who is not fallen from his hope in the Lord.
 
@@ -518,7 +518,7 @@ Reading from The word *knowledge*  *[[2:27:01](https://www.youtube.com/watch?v=J
 - and who is not fallen from his hope in the Lord: You see that? Who have not fallen from the hope in the Lord. When your conscience condemn you, you fall. You gone.
 
 
-**[1 John 3:21-22](/bible/1-john/3#v21)**  *[[2:43:17](https://www.youtube.com/watch?v=JqixtK0yym0&t=9797s)]*
+**[1 John 3:21-22](/bible/1-john/3#v21)**  *[[2:43:44](https://www.youtube.com/watch?v=JqixtK0yym0&t=9824s)]*
 
 > <sup>[21](/bible/1-john/3#v21)</sup> Beloved, if our heart condemn us not, then have we confidence toward God.
 
@@ -531,14 +531,14 @@ Reading from The word *knowledge*  *[[2:27:01](https://www.youtube.com/watch?v=J
 - And whatsoever we ask, we receive of him: So when we're praying and fast for something, we know that he gonna give it to us, because our mind is right. Then you say, why did I pray, Lord did not answer my prayer? Brother, if you're not going to what you're going through, so what example you're gonna have for others? You can lead somebody to everlasting life, because you know what is good, you know what is evil for him. Trust me, you must go into the process before you see your blessing.
 
 
-**[Matthew 6:33](/bible/matthew/6#v33)**  *[[2:51:09](https://www.youtube.com/watch?v=JqixtK0yym0&t=10269s)]*
+**[Matthew 6:33](/bible/matthew/6#v33)**  *[[2:51:56](https://www.youtube.com/watch?v=JqixtK0yym0&t=10316s)]*
 
 > <sup>[33](/bible/matthew/6#v33)</sup> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
 - But seek ye first the kingdom of God, and his righteousness: You all want the kingdom of God, but they come with a price. Because for you to seek first the kingdom of God, brother, that come with trial. That come with affliction. They come with prosecution, am I right? The element was created to boost our spirit up. Their prosecution did not create to destroy you. It created to build you up. They have to talk negative of you to see the level you are in this truth. So if you've heard nobody talk negative about you, you ain't doing nothing. Is to build you up. Is not to destroy you.
 
 
-**[Sirach 7:17](/bible/sirach/7#v17)**  *[[2:53:33](https://www.youtube.com/watch?v=JqixtK0yym0&t=10413s)]*
+**[Sirach 7:17](/bible/sirach/7#v17)**  *[[2:54:04](https://www.youtube.com/watch?v=JqixtK0yym0&t=10444s)]*
 
 > <sup>[17](/bible/sirach/7#v17)</sup> Humble thy soul greatly: for the vengeance of the ungodly is fire and worms.
 
@@ -551,7 +551,7 @@ Reading from The word *knowledge*  *[[2:27:01](https://www.youtube.com/watch?v=J
 
 ## In Closing
 
-*[[2:54:46](https://www.youtube.com/watch?v=JqixtK0yym0&t=10486s)]* With that, I'm just saying I hope you get there. All right, pray for us. With that we say shalom.
+*[[2:55:08](https://www.youtube.com/watch?v=JqixtK0yym0&t=10508s)]* With that, I'm just saying I hope you get there. All right, pray for us. With that we say shalom.
 
 ---
 

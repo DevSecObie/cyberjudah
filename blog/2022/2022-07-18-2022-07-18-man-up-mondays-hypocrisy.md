@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
 
 ## Scriptures Opened
 
-**[Sirach 37:19](/bible/sirach/37#v19)**  *[[30:19](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=1819s)]*
+**[Sirach 37:19](/bible/sirach/37#v19)**  *[[30:55](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=1855s)]*
 
 > <sup>[19](/bible/sirach/37#v19)</sup> There is one that is wise and teacheth many, and yet is unprofitable to himself.
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
 - His Truth of God website shows locations in Africa, Australia, the Netherlands, Trinidad: he's got congregations all over the world.
 
 
-**[Luke 12:46](/bible/luke/12#v46)**  *[[32:46](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=1966s)]*
+**[Luke 12:46](/bible/luke/12#v46)**  *[[33:58](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=2038s)]*
 
 > <sup>[46](/bible/luke/12#v46)</sup> The lord of that servant will come in a day when he looketh not for him, and at an hour when he is not aware, and will cut him in sunder, and will appoint him his portion with the unbelievers.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
 
 *[[38:30](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=2310s)]* **In The News: Gino Jennings addressing the Israelites: "Are you in a religion that's plotting against some church… or you got some bum, some trifling no-good bum, as your leader?"** — He calls somebody a bum sitting inside a castle scared to come outside, because we're not walking around in the white man's monkey suit and bow tie, clean-shaven, looking like our oppressor. He has to paint us as plotting against them to keep his members close-minded.
 
-**[Sirach 11:1](/bible/sirach/11#v1)**  *[[43:10](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=2590s)]*
+**[Sirach 11:1](/bible/sirach/11#v1)**  *[[43:36](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=2616s)]*
 
 > <sup>[1](/bible/sirach/11#v1)</sup> Wisdom lifteth up the head of him that is of low degree, and maketh him to sit among great men.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
     Many mighty men have been greatly disgraced: Jimmy Swaggart crying, pastors apologizing for cheating, a Porsche bought with church money. And the honourable delivered into other men's hands: a church in Oklahoma put up a billboard calling the Israelites the new KKK.
 
 
-**[1 Corinthians 1:25](/bible/1-corinthians/1#v25)**  *[[48:54](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=2934s)]*
+**[1 Corinthians 1:25](/bible/1-corinthians/1#v25)**  *[[50:21](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3021s)]*
 
 > <sup>[25](/bible/1-corinthians/1#v25)</sup> Because the foolishness of God is wiser than men; and the weakness of God is stronger than men.
 
@@ -102,9 +102,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
     Things which are not, to bring to nought things that are.
 
 
-*[[54:06](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3246s)]* **In The News: Jennings: "Who sent you out to do the crime so you can do the time?" and calling the leader a sucker and "a cheap two dollar hoe"** — He says our bishop sends the men out and hides back at the church. That's Xbox Live talk, Call of Duty trash talk over the headphones; he wouldn't say that face to face.
+*[[54:31](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3271s)]* **In The News: Jennings: "Who sent you out to do the crime so you can do the time?" and calling the leader a sucker and "a cheap two dollar hoe"** — He says our bishop sends the men out and hides back at the church. That's Xbox Live talk, Call of Duty trash talk over the headphones; he wouldn't say that face to face.
 
-**[Jeremiah 10:21](/bible/jeremiah/10#v21)**  *[[55:00](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3300s)]*
+**[Jeremiah 10:21](/bible/jeremiah/10#v21)**  *[[55:55](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3355s)]*
 
 > <sup>[21](/bible/jeremiah/10#v21)</sup> For the pastors are become brutish, and have not sought the Lord: therefore they shall not prosper, and all their flocks shall be scattered.
 
@@ -115,14 +115,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
 
 *[[57:20](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3440s)]* **In The News: Bishop Nathanyel outside the church with the brothers, then Captain Josiah and the brothers outside Jennings' convention the next week** — Bishop Nathanyel pulled up, Bishop Yahwehshai pulled up, and Jennings' bow-tie crew was out there but he was nowhere to be found. You've got to be a high-level coward to let people come where you are and stay inside.
 
-**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[1:01:30](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3690s)]*
+**[Proverbs 6:23](/bible/proverbs/6#v23)**  *[[1:02:11](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3731s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 
 - Read by Bishop Nathanyel in the convention-center video: the commandment is a lamp, and the law is light. Christ comes in the volume of the whole book, not just the Old Testament or the New.
 
 
-**[Sirach 10:1](/bible/sirach/10#v1)**  *[[1:03:43](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3823s)]*
+**[Sirach 10:1](/bible/sirach/10#v1)**  *[[1:04:57](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=3897s)]*
 
 > <sup>[1](/bible/sirach/10#v1)</sup> A wise judge will instruct his people; and the government of a prudent man is well ordered.
 
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
 
 *[[1:17:36](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=4656s)]* **In The News: Jennings debating "Mr. Israel from Michigan"** — He only debates lone wolves, individual-lights in safety glasses, at his own church where he controls the mic, not the leader of an organized nation with schools and churches all over the world.
 
-**[1 Corinthians 1:19](/bible/1-corinthians/1#v19)**  *[[1:19:04](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=4744s)]*
+**[1 Corinthians 1:19](/bible/1-corinthians/1#v19)**  *[[1:19:22](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=4762s)]*
 
 > <sup>[19](/bible/1-corinthians/1#v19)</sup> For it is written, I will destroy the wisdom of the wise, and will bring to nothing the understanding of the prudent.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
     Hath not God made foolish the wisdom of this world?
 
 
-**[John 8:44](/bible/john/8#v44)**  *[[1:23:25](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5005s)]*
+**[John 8:44](/bible/john/8#v44)**  *[[1:23:45](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5025s)]*
 
 > <sup>[44](/bible/john/8#v44)</sup> Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "leadership", "purpo
 
 <div class="reading">
 
-Reading from Dictionary definitions of hypocrite and virtue, put on the screen  *[[1:25:07](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5107s)]*
+Reading from Dictionary definitions of hypocrite and virtue, put on the screen  *[[1:25:46](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5146s)]*
 
 > Hypocrite: a person who puts on a false appearance of virtue or religion.
 >
@@ -195,7 +195,7 @@ Reading from Dictionary definitions of hypocrite and virtue, put on the screen  
 </div>
 
 
-**[2 Peter 1:5](/bible/2-peter/1#v5)**  *[[1:28:43](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5323s)]*
+**[2 Peter 1:5](/bible/2-peter/1#v5)**  *[[1:29:07](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5347s)]*
 
 > <sup>[5](/bible/2-peter/1#v5)</sup> And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge;
 
@@ -214,7 +214,7 @@ Reading from Dictionary definitions of hypocrite and virtue, put on the screen  
 
 <div class="reading">
 
-Reading from Wikipedia on Gino Jennings, Holiness Pentecostalism and the Azusa Street Revival  *[[1:33:47](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5627s)]*
+Reading from Wikipedia on Gino Jennings, Holiness Pentecostalism and the Azusa Street Revival  *[[1:34:42](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=5682s)]*
 
 > Gino Jennings, born February 10, 1963, is an American religious leader in Oneness Pentecostalism, best known as being the founder of the fundamentalist and Holiness First Church of Our Lord Jesus Christ in Philadelphia, Pennsylvania.
 
@@ -243,7 +243,7 @@ Reading from Wikipedia on Gino Jennings, Holiness Pentecostalism and the Azusa S
 
 <div class="reading">
 
-Reading from Articles on Bishop C. H. Mason and the black church  *[[1:45:16](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=6316s)]*
+Reading from Articles on Bishop C. H. Mason and the black church  *[[1:45:56](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=6356s)]*
 
 > From Azusa Street to Memphis: sometimes reporters have to tell old stories to new readers.
 >
@@ -262,7 +262,7 @@ Reading from Articles on Bishop C. H. Mason and the black church  *[[1:45:16](ht
 
 <div class="reading">
 
-Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=6715s)]*
+Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:52:24](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=6744s)]*
 
 > The Kainos Movement: a new normal. Sociologists define a multi-ethnic church as being one in which no one ethnicity makes up more than 80% of the whole.
 >
@@ -277,7 +277,7 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
 </div>
 
 
-**[Deuteronomy 7:1](/bible/deuteronomy/7#v1)**  *[[1:57:03](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7023s)]*
+**[Deuteronomy 7:1](/bible/deuteronomy/7#v1)**  *[[1:58:03](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7083s)]*
 
 > <sup>[1](/bible/deuteronomy/7#v1)</sup> When the Lord thy God shall bring thee into the land whither thou goest to possess it, and hath cast out many nations before thee, the Hittites, and the Girgashites, and the Amorites, and the Canaanites, and the Perizzites, and the Hivites, and the Jebusites, seven nations greater and mightier than thou;
 
@@ -292,7 +292,7 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
     Neither shalt thou make marriages with them, for they will turn away thy son from following me. Jennings says there's no problem with interracial marriage.
 
 
-**[Amos 3:1](/bible/amos/3#v1)**  *[[2:01:52](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7312s)]*
+**[Amos 3:1](/bible/amos/3#v1)**  *[[2:02:41](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7361s)]*
 
 > <sup>[1](/bible/amos/3#v1)</sup> Hear this word that the Lord hath spoken against you, O children of Israel, against the whole family which I brought up from the land of Egypt, saying,
 
@@ -312,14 +312,14 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
 
 *[[2:09:53](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7793s)]* **In The News: Jennings on interracial marriage: any religion that would tell a man not to marry a woman of another ethnic group is racist** — It's making my ears bleed. This man is going straight against the Bible.
 
-**[1 Kings 11:1](/bible/1-kings/11#v1)**  *[[2:11:16](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7876s)]*
+**[1 Kings 11:1](/bible/1-kings/11#v1)**  *[[2:12:28](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7948s)]*
 
 > <sup>[1](/bible/1-kings/11#v1)</sup> But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites;
 
 - King Solomon loved many strange women: the daughter of Pharaoh, Moabites, Ammonites, Edomites, Zidonians, Hittites, of the nations which the Lord said ye shall not go in to them, for surely they will turn away your heart after their gods.
 
 
-**[Nehemiah 13:23](/bible/nehemiah/13#v23)**  *[[2:13:11](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=7991s)]*
+**[Nehemiah 13:23](/bible/nehemiah/13#v23)**  *[[2:13:44](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8024s)]*
 
 > <sup>[23](/bible/nehemiah/13#v23)</sup> In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:
 
@@ -336,14 +336,14 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
     And cursed them, and smote certain of them, and plucked off their hair, and made them swear by God, saying, Ye shall not give your daughters unto their sons.
 
 
-**[Tobit 4:12](/bible/tobit/4#v12)**  *[[2:16:34](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8194s)]*
+**[Tobit 4:12](/bible/tobit/4#v12)**  *[[2:17:19](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8239s)]*
 
 > <sup>[12](/bible/tobit/4#v12)</sup> Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers, and take not a strange woman to wife, which is not of thy father’s tribe: for we are the children of the prophets, Noe, Abraham, Isaac, and Jacob: remember, my son, that our fathers from the beginning, even that they all married wives of their own kindred, and were blessed in their children, and their seed shall inherit the land.
 
 - Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers: if you marry outside your race you're in the midst of whoredom. Christians hear a word in the Bible and say he said a bad word, while they listen to Boosie.
 
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[2:18:15](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8295s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[2:19:03](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8343s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -354,7 +354,7 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
 
 *[[2:21:57](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8517s)]* **In The News: Jennings with Jesse Lee Peterson: the Jews were not a white-skinned people, and Jesus came from a region of people of color** — It took all that for him to say it; Christ said let your yea be yea and your nay be nay. He had to smooth it over so his white counterparts would still like him.
 
-**[Ezra 4:1](/bible/ezra/4#v1)**  *[[2:23:55](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8635s)]*
+**[Ezra 4:1](/bible/ezra/4#v1)**  *[[2:24:15](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8655s)]*
 
 > <sup>[1](/bible/ezra/4#v1)</sup> Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded the temple unto the Lord God of Israel;
 
@@ -375,14 +375,14 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
     Then the people of the land weakened the hands of the people of Judah, and troubled them in building.
 
 
-**[Revelation 2:25](/bible/revelation/2#v25)**  *[[2:27:42](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8862s)]*
+**[Revelation 2:25](/bible/revelation/2#v25)**  *[[2:28:13](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=8893s)]*
 
 > <sup>[25](/bible/revelation/2#v25)</sup> But that which ye have already hold fast till I come.
 
 - Hold fast till I come, and he that overcometh and keepeth my works unto the end, to him will I give power over the nations, and he shall rule them with a rod of iron. That's the New Testament: not singing kumbaya hand in hand, ruling them.
 
 
-**[John 11:47](/bible/john/11#v47)**  *[[2:31:48](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9108s)]*
+**[John 11:47](/bible/john/11#v47)**  *[[2:32:03](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9123s)]*
 
 > <sup>[47](/bible/john/11#v47)</sup> Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.
 
@@ -403,7 +403,7 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
 
 *[[2:37:58](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9478s)]* **In The News: Jennings in 2022 on Revelation 1:14-15: "If that means God is black, why is his head white?"** — So Jesus Christ looks like one of the 101 Dalmatians, black feet and a white head, a chameleon. That's who you pay your tithes to, and who you think the Israelites are scared to debate.
 
-**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[2:40:58](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9658s)]*
+**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[2:41:10](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9670s)]*
 
 > <sup>[10](/bible/jeremiah/1#v10)</sup> See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.
 
@@ -416,7 +416,7 @@ Reading from An article on Eric Mason's Kainos conference, 2015  *[[1:51:55](htt
 
 ## In Closing
 
-*[[2:42:26](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9746s)]* I put this class together in about 30 minutes at the house while rushing to get here; it's just a little play play, like Bishop Kenaniah said one time. We're just getting started. In the day of your deliverance we're going to be ruling in the kingdom. Shout out to the IUIC Birmingham IT group for putting it together last minute. Shalom.
+*[[2:42:33](https://www.youtube.com/watch?v=zFYDv_cDdZs&t=9753s)]* I put this class together in about 30 minutes at the house while rushing to get here; it's just a little play play, like Bishop Kenaniah said one time. We're just getting started. In the day of your deliverance we're going to be ruling in the kingdom. Shout out to the IUIC Birmingham IT group for putting it together last minute. Shalom.
 
 ---
 

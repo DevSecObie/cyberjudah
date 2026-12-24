@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "idolatry", "sabbath"]
 
 ## Introduction
 
-*[[3:56](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=236s)]* Shalom shalom everybody, Most High in Christ bless you here. To leadership, to all Israel, happy Sabbath. All right, so today's class is witchcraft. But I was thinking about witchcraft and I was thinking about it on a different level, and I've loosely taught this class many of times differently, but I'm gonna do a different approach. Here's the point: there are subtleties with witchcraft all around us in our lives, pagan worship. It's gonna be impromptu.
+*[[4:11](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=251s)]* Shalom shalom everybody, Most High in Christ bless you here. To leadership, to all Israel, happy Sabbath. All right, so today's class is witchcraft. But I was thinking about witchcraft and I was thinking about it on a different level, and I've loosely taught this class many of times differently, but I'm gonna do a different approach. Here's the point: there are subtleties with witchcraft all around us in our lives, pagan worship. It's gonna be impromptu.
 
 ## Scriptures Opened
 
-**[Numbers 23:23](/bible/numbers/23#v23)**  *[[6:14](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=374s)]*
+**[Numbers 23:23](/bible/numbers/23#v23)**  *[[7:10](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=430s)]*
 
 > <sup>[23](/bible/numbers/23#v23)</sup> Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to this time it shall be said of Jacob and of Israel, What hath God wrought!
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "idolatry", "sabbath"]
 
 <div class="reading">
 
-Reading from The definition of witchcraft, on screen  *[[10:25](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=625s)]*
+Reading from The definition of witchcraft, on screen  *[[11:03](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=663s)]*
 
 > The practice of magic, especially black magic; the use of spells.
 >
@@ -45,7 +45,7 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 </div>
 
 
-**[Revelation 2:13-14](/bible/revelation/2#v13)**  *[[14:11](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=851s)]*
+**[Revelation 2:13-14](/bible/revelation/2#v13)**  *[[15:11](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=911s)]*
 
 > <sup>[13](/bible/revelation/2#v13)</sup> I know thy works, and where thou dwellest, even where Satan’s seat is: and thou holdest fast my name, and hast not denied my faith, even in those days wherein Antipas was my faithful martyr, who was slain among you, where Satan dwelleth.
 
@@ -62,7 +62,7 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 
 *[[20:06](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1206s)]* **In The News: A Liquid-Plumr "Double Impact" commercial: "I'm here to snake your drain." "I'm here to flush your pipe."** — I'm gonna show you how Esau plays. Remember, we're gonna read this in a second too: evil communication corrupt good manners.
 
-**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[20:06](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1206s)]*
+**[1 Corinthians 15:33](/bible/1-corinthians/15#v33)**  *[[20:59](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1259s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -71,14 +71,14 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 - Evil communications corrupt good manners: Evil communication will corrupt good manners. So that means you can have good manners, but something is communicated to you that now your manners become wicked. Now that commercial we just saw, you get the underlying theme behind it. You know what that's called? That's called witchcraft. It's an enchantment to get you to now be curious, and it's not for your behavior today. And we're going to go into Sigmund Freud, a top witch that was on this earth.
 
 
-**[Numbers 23:3](/bible/numbers/23#v3)**  *[[22:33](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1353s)]*
+**[Numbers 23:3](/bible/numbers/23#v3)**  *[[23:16](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1396s)]*
 
 > <sup>[3](/bible/numbers/23#v3)</sup> And Balaam said unto Balak, Stand by thy burnt offering, and I will go: peradventure the Lord will come to meet me: and whatsoever he sheweth me I will tell thee. And he went to an high place.
 
 - And he went to an high place: You hear about Baal-peor, I should say, which was a city on the east side of the Dead Sea. And we were finally coming into our land, and this was the king of the Moabites, and his fear was we were too big, and he felt he had to kill us off and get rid of us. So he hired Balaam to do the work.
 
 
-**[Numbers 23:19-21](/bible/numbers/23#v19)**  *[[24:18](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1458s)]*
+**[Numbers 23:19-21](/bible/numbers/23#v19)**  *[[24:56](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1496s)]*
 
 > <sup>[19](/bible/numbers/23#v19)</sup> God is not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do it? or hath he spoken, and shall he not make it good?
 
@@ -93,21 +93,21 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 - Some of you so-called Christian people, the religion Christianity, not the real Christians, because we are the real Christians, I'm talking about you that play church. Some of you ain't murderers or drug dealers or homosexuals or lesbians or thieves or none other things, but some of you are Democrats and Republicans. Some of you celebrate Christmas. Some of you, you believe that all nations could be saved. Those are all trick bags. Those are all enchantments set up to keep you in sin. But those of us that are spiritual, we have a clear vision. So here's the point: they had to learn that we have to find a way to keep the children of Israel in sin.
 
 
-**[Numbers 24:1](/bible/numbers/24#v1)**  *[[28:19](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1699s)]*
+**[Numbers 24:1](/bible/numbers/24#v1)**  *[[28:53](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1733s)]*
 
 > <sup>[1](/bible/numbers/24#v1)</sup> And when Balaam saw that it pleased the Lord to bless Israel, he went not, as at other times, to seek for enchantments, but he set his face toward the wilderness.
 
 - He went not, as at other times, to seek for enchantments: He wouldn't go back, because he saw it please God to bless us. So what was he? He's trying to find enchantments to destroy Israel. He was seeking out, but he said these enchantments are not working. You know what? God is with them. There's no perverseness in them.
 
 
-**[Numbers 24:8](/bible/numbers/24#v8)**  *[[30:00](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1800s)]*
+**[Numbers 24:8](/bible/numbers/24#v8)**  *[[30:43](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1843s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
 - He shall eat up the nations his enemies, and shall break their bones: So he's telling him this is what Israel is going to do: is going to destroy everything if they're keeping the commandments. So you understood why Balak was afraid.
 
 
-**[Numbers 24:14-20](/bible/numbers/24#v14)**  *[[30:53](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1853s)]*
+**[Numbers 24:14-20](/bible/numbers/24#v14)**  *[[31:26](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=1886s)]*
 
 > <sup>[14](/bible/numbers/24#v14)</sup> And now, behold, I go unto my people: come therefore, and I will advertise thee what this people shall do to thy people in the latter days.
 
@@ -130,7 +130,7 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 - Amalek was the first of the nations; but his latter end shall be that he perish for ever: So out of Esau came Amalek. Out of Edom comes Amalek. This is what Balaam is telling Balak: that in the latter end Israel going to rule over all of you.
 
 
-**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[33:28](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2008s)]*
+**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[34:06](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2046s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 
@@ -147,14 +147,14 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 - And Israel joined himself unto Baal-peor: That's how we bow down to them: we begin to commit sexual immorality. What happened? The enchantment worked. We made a covenant with our eyes and began to look at how they worship their gods. That's why it says evil communication. Communication is not just talking.
 
 
-**[Numbers 25:8](/bible/numbers/25#v8)**  *[[38:18](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2298s)]*
+**[Numbers 25:8](/bible/numbers/25#v8)**  *[[38:38](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2318s)]*
 
 > <sup>[8](/bible/numbers/25#v8)</sup> And he went after the man of Israel into the tent, and thrust both of them through, the man of Israel, and the woman through her belly. So the plague was stayed from the children of Israel.
 
 - And thrust both of them through: So the plague was stayed away from the children of Israel. Now the Lord told him to kill him. He said, ah, time for them to die.
 
 
-**[Numbers 25:13-14](/bible/numbers/25#v13)**  *[[39:06](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2346s)]*
+**[Numbers 25:13-14](/bible/numbers/25#v13)**  *[[39:32](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2372s)]*
 
 > <sup>[13](/bible/numbers/25#v13)</sup> And he shall have it, and his seed after him, even the covenant of an everlasting priesthood; because he was zealous for his God, and made an atonement for the children of Israel.
 
@@ -165,7 +165,7 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 - A prince of a chief house among the Simeonites: He was one of the chief houses of Simeon. So what was the example he's leaving? That it's all right to do the same thing.
 
 
-**[Numbers 25:18](/bible/numbers/25#v18)**  *[[39:56](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2396s)]*
+**[Numbers 25:18](/bible/numbers/25#v18)**  *[[40:29](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2429s)]*
 
 > <sup>[18](/bible/numbers/25#v18)</sup> For they vex you with their wiles, wherewith they have beguiled you in the matter of Peor, and in the matter of Cozbi, the daughter of a prince of Midian, their sister, which was slain in the day of the plague for Peor’s sake.
 
@@ -176,7 +176,7 @@ Reading from The definition of witchcraft, on screen  *[[10:25](https://www.yout
 
 <div class="reading">
 
-Reading from The definition of wiles, on screen  *[[40:52](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2452s)]*
+Reading from The definition of wiles, on screen  *[[41:42](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2502s)]*
 
 > Devious or cunning stratagems employed in manipulating or persuading someone to do what one wants.
 
@@ -185,7 +185,7 @@ Reading from The definition of wiles, on screen  *[[40:52](https://www.youtube.c
 </div>
 
 
-**[Ephesians 6:11](/bible/ephesians/6#v11)**  *[[43:07](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2587s)]*
+**[Ephesians 6:11](/bible/ephesians/6#v11)**  *[[43:26](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2606s)]*
 
 > <sup>[11](/bible/ephesians/6#v11)</sup> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
 
@@ -194,7 +194,7 @@ Reading from The definition of wiles, on screen  *[[40:52](https://www.youtube.c
 
 <div class="reading">
 
-Reading from The similar words for beguile, on screen  *[[44:16](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2656s)]*
+Reading from The similar words for beguile, on screen  *[[45:02](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2702s)]*
 
 > To woo, to captivate, bewitch.
 
@@ -203,7 +203,7 @@ Reading from The similar words for beguile, on screen  *[[44:16](https://www.you
 </div>
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[46:06](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2766s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[46:57](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=2817s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -214,7 +214,7 @@ Reading from The similar words for beguile, on screen  *[[44:16](https://www.you
 - But against principalities: His principalities are prince. There's a king, and a king has princes, and he put princes over different areas and things that he wants them to control. So in this case Satan would be the king, and he has his prince over Christianity, he got his prince over music, he got his prince over sexual immorality, and they go out and they do their bidding.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[50:34](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3034s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[51:35](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3095s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -223,7 +223,7 @@ Reading from The similar words for beguile, on screen  *[[44:16](https://www.you
 - He covereth the faces of the judges thereof: What does it mean, he covered the faces of the judges thereof? Very good. His artwork did it, by changing the image of Christ.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[52:28](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3148s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[53:02](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3182s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -243,21 +243,21 @@ Reading from The definition of iconoclast, on screen  *[[55:34](https://www.yout
 </div>
 
 
-**[1 Maccabees 2:48](/bible/1-maccabees/2#v48)**  *[[56:37](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3397s)]*
+**[1 Maccabees 2:48](/bible/1-maccabees/2#v48)**  *[[57:28](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3448s)]*
 
 > <sup>[48](/bible/1-maccabees/2#v48)</sup> So they recovered the law out of the hand of the Gentiles, and out of the hand of kings, neither suffered they the sinner to triumph.
 
 - So they recovered the law out of the hand of the Gentiles: So we recovered the laws out the hand of the Gentiles, because they took all laws: we got to disconnect them from that Bible. What do they do in slavery? They told you can't read, and they thought that was going to last, but then we learned how to read. Then when we learned how to read, you messed up then, you dummy.
 
 
-**[Psalms 83:3](/bible/psalms/83#v3)**  *[[58:22](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3502s)]*
+**[Psalms 83:3](/bible/psalms/83#v3)**  *[[58:56](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3536s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
 - They have taken crafty counsel against thy people: They've taken crafty counsel. Look at the word crafty.
 
 
-**[1 Maccabees 2:19-20](/bible/1-maccabees/2#v19)**  *[[59:16](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3556s)]*
+**[1 Maccabees 2:19-20](/bible/1-maccabees/2#v19)**  *[[59:25](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3565s)]*
 
 > <sup>[19](/bible/1-maccabees/2#v19)</sup> Then Mattathias answered and spake with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
 >
@@ -275,7 +275,7 @@ Reading from The definition of iconoclast, on screen  *[[55:34](https://www.yout
 - That the name of Israel may be no more in remembrance: For the name of Israel no more to be in remembrance, they have to now change the way you think. It's called witchcraft. They don't want you remember. How do we do that? We have to keep them in sin.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:01:16](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3676s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:02:32](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3752s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -288,7 +288,7 @@ Reading from The definition of iconoclast, on screen  *[[55:34](https://www.yout
     The law of life is our heritage. So it says we're going to be discontinued from the laws. They knew: get them disconnected from the laws. This was the crafty counsel.
 
 
-**[1 Maccabees 1:49-50](/bible/1-maccabees/1#v49)**  *[[1:03:34](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3814s)]*
+**[1 Maccabees 1:49-50](/bible/1-maccabees/1#v49)**  *[[1:03:47](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3827s)]*
 
 > <sup>[49](/bible/1-maccabees/1#v49)</sup> To the end they might forget the law, and change all the ordinances.
 
@@ -301,7 +301,7 @@ Reading from The definition of iconoclast, on screen  *[[55:34](https://www.yout
 - And whosoever would not do according to the commandment of the king, he said, he should die: Those that didn't want to do it, you will kill them. So part of this bewitching, they understood, is that you got to kill certain people to help change the minds of the other people.
 
 
-**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[1:06:02](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3962s)]*
+**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[1:06:24](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=3984s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -310,7 +310,7 @@ Reading from The definition of iconoclast, on screen  *[[55:34](https://www.yout
 - And whose heart departeth from the Lord: So they understood. That's why you trust in man. That's why we trust in Esau today. They choking you out in the streets, and you're still trusting him.
 
 
-**[Psalms 83:6-14](/bible/psalms/83#v6)**  *[[1:07:52](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4072s)]*
+**[Psalms 83:6-14](/bible/psalms/83#v6)**  *[[1:08:18](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4098s)]*
 
 > <sup>[6](/bible/psalms/83#v6)</sup> The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes;
 
@@ -343,7 +343,7 @@ Reading from The definition of iconoclast, on screen  *[[55:34](https://www.yout
 
 <div class="reading">
 
-Reading from Sigmund Freud, on Wikipedia  *[[1:16:08](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4568s)]*
+Reading from Sigmund Freud, on Wikipedia  *[[1:16:52](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4612s)]*
 
 > Neurologists is a branch of medicine dealing with disorders of the nervous system.
 
@@ -360,14 +360,14 @@ Reading from Sigmund Freud, on Wikipedia  *[[1:16:08](https://www.youtube.com/wa
 </div>
 
 
-**[Wisdom of Solomon 7:20](/bible/wisdom-of-solomon/7#v20)**  *[[1:20:21](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4821s)]*
+**[Wisdom of Solomon 7:20](/bible/wisdom-of-solomon/7#v20)**  *[[1:21:20](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4880s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/7#v20)</sup> The natures of living creatures, and the furies of wild beasts: the violence of winds, and the reasonings of men: the diversities of plants, and the virtues of roots:
 
 - And the reasonings of men: This is what they want to understand. We understood the reasons of men. God hath granted Solomon, God has granted us to understand the reasons of men.
 
 
-**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[1:21:28](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4888s)]*
+**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[1:22:13](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=4933s)]*
 
 > <sup>[20](/bible/1-timothy/6#v20)</sup> O Timothy, keep that which is committed to thy trust, avoiding profane and vain babblings, and oppositions of science falsely so called:
 
@@ -376,7 +376,7 @@ Reading from Sigmund Freud, on Wikipedia  *[[1:16:08](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from Sigmund Freud, on Wikipedia  *[[1:23:44](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5024s)]*
+Reading from Sigmund Freud, on Wikipedia  *[[1:24:27](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5067s)]*
 
 > In founding psychoanalysis, Freud developed therapeutic techniques such as the use of free association.
 >
@@ -397,7 +397,7 @@ Reading from Sigmund Freud, on Wikipedia  *[[1:23:44](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from On-screen text before the Edison film  *[[1:28:49](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5329s)]*
+Reading from On-screen text before the Edison film  *[[1:29:51](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5391s)]*
 
 > The film you're about to see here was shot sometime in late 1894, early 1895, at Thomas Edison's laboratory in West Orange, New Jersey, by William Kennedy Laurie Dickson. It was a test for Edison's Kinetophone project, the first attempt in history to record sound and moving image in synchronization.
 
@@ -408,7 +408,7 @@ Reading from On-screen text before the Edison film  *[[1:28:49](https://www.yout
 
 <div class="reading">
 
-Reading from Louis B. Mayer, on Wikipedia  *[[1:31:50](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5510s)]*
+Reading from Louis B. Mayer, on Wikipedia  *[[1:32:27](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5547s)]*
 
 > Louis Burt Mayer was a Canadian-American film producer and co-founder of Metro-Goldwyn-Mayer studios in 1924.
 
@@ -419,7 +419,7 @@ Reading from Louis B. Mayer, on Wikipedia  *[[1:31:50](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Adolph Zukor, on Wikipedia  *[[1:33:59](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5639s)]*
+Reading from Adolph Zukor, on Wikipedia  *[[1:34:35](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5675s)]*
 
 > Adolph Zukor was a Hungarian-American film producer best known as one of the three founders of Paramount Pictures. He produced one of America's first feature-length films, The Prisoner of Zenda, in 1913.
 
@@ -428,11 +428,11 @@ Reading from Adolph Zukor, on Wikipedia  *[[1:33:59](https://www.youtube.com/wat
 </div>
 
 
-*[[1:37:56](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5876s)]* **In The News: A cartoon: "Now that our audience is captivated, let us bend their will to ours. Disengage the subliminal enslavement program and put it on manual command."** — Disengage the what? The subliminal, whatever was control, and now we're going to put on manual. Now we're going to take over. It's programming. You're watching a program and it's programming you. And you'd be thinking you're doing your own will. No, no, no, you're doing the will of Satan. That's what he understands. What you don't realize: what they're seeing on the screen is not what the subconscious mind is inputting.
+*[[1:39:20](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=5960s)]* **In The News: A cartoon: "Now that our audience is captivated, let us bend their will to ours. Disengage the subliminal enslavement program and put it on manual command."** — Disengage the what? The subliminal, whatever was control, and now we're going to put on manual. Now we're going to take over. It's programming. You're watching a program and it's programming you. And you'd be thinking you're doing your own will. No, no, no, you're doing the will of Satan. That's what he understands. What you don't realize: what they're seeing on the screen is not what the subconscious mind is inputting.
 
-*[[1:40:54](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6054s)]* **In The News: The same cartoon: "Yes, you are all under the spell. You will do whatever we say."** — That's rap music today. Let's read that in the scripture.
+*[[1:41:22](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6082s)]* **In The News: The same cartoon: "Yes, you are all under the spell. You will do whatever we say."** — That's rap music today. Let's read that in the scripture.
 
-**[Daniel 3:5-6](/bible/daniel/3#v5)**  *[[1:42:14](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6134s)]*
+**[Daniel 3:5-6](/bible/daniel/3#v5)**  *[[1:43:33](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6213s)]*
 
 > <sup>[5](/bible/daniel/3#v5)</sup> That at what time ye hear the sound of the cornet, flute, harp, sackbut, psaltery, dulcimer, and all kinds of musick, ye fall down and worship the golden image that Nebuchadnezzar the king hath set up:
 
@@ -443,7 +443,7 @@ Reading from Adolph Zukor, on Wikipedia  *[[1:33:59](https://www.youtube.com/wat
 - And whoso falleth not down and worshippeth shall the same hour be cast into the midst of a burning fiery furnace: So we just watched that. The song goes off and he's gonna go on the street, he's looking to kill everybody.
 
 
-**[1 Peter 4:4](/bible/1-peter/4#v4)**  *[[1:45:02](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6302s)]*
+**[1 Peter 4:4](/bible/1-peter/4#v4)**  *[[1:45:51](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6351s)]*
 
 > <sup>[4](/bible/1-peter/4#v4)</sup> Wherein they think it strange that ye run not with them to the same excess of riot, speaking evil of you:
 
@@ -452,14 +452,14 @@ Reading from Adolph Zukor, on Wikipedia  *[[1:33:59](https://www.youtube.com/wat
 - Speaking evil of you: They speak evil of you because you don't do it. What do you mean you don't twerk? What do you mean you don't listen to rap? What do you mean you don't listen to Lil Nas X? What's wrong with you? Nah, that enchantment doesn't work.
 
 
-**[1 Samuel 16:23](/bible/1-samuel/16#v23)**  *[[1:46:49](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6409s)]*
+**[1 Samuel 16:23](/bible/1-samuel/16#v23)**  *[[1:47:30](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6450s)]*
 
 > <sup>[23](/bible/1-samuel/16#v23)</sup> And it came to pass, when the evil spirit from God was upon Saul, that David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him.
 
 - So Saul was refreshed, and was well, and the evil spirit departed from him: The power of sound and music, because it could be used for the right thing, but it also could be used for the wrong. Look at the power it had. IUIC, Original Royalty: we have our own music. But we have quality music, to put in our children's minds and our minds, to keep our mind refreshed. All this stuff, that's what we're fighting against. Come on, guys, we need the music.
 
 
-*[[1:49:42](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6582s)]* You know why? Because it's methodical. The sound is methodical. There's certain rhythmic rhythms that will move you a certain way, and they understand it, and they playing way over Jake head. They understand that on a subconscious level: if we get you like this, bopping to it, now pick up that gun, shoot your brother in the head; twerk, sister. That's an enchantment.
+*[[1:49:45](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6585s)]* You know why? Because it's methodical. The sound is methodical. There's certain rhythmic rhythms that will move you a certain way, and they understand it, and they playing way over Jake head. They understand that on a subconscious level: if we get you like this, bopping to it, now pick up that gun, shoot your brother in the head; twerk, sister. That's an enchantment.
 
 *[[1:50:25](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=6625s)]* **In The News: A comedy sketch: a rap crew shows off its clothing line** — This video is more than a decade old. Don't you see this generation just like this now? And here's the thing: when we watched it, we found it humorous, we laughed. That's part of Sigmund Freud's: get the unconscious mind. Let me tell you something: when you don't like something, you don't laugh at it. It's not humorous to you. So on some level, on a subconscious level, you find it funny. I'm telling you, I laughed when I saw it, and had to catch myself like, whoa, why'd I laugh at it?
 
@@ -485,11 +485,11 @@ Reading from Adolph Zukor, on Wikipedia  *[[1:33:59](https://www.youtube.com/wat
 
 *[[1:59:33](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7173s)]* **In The News: A caller to Oprah's spiritual panel: "Being gay is a gift from God, but our culture doesn't understand that."** — You got to be joking: being gay is a gift from God? You know what? We are disconnected from our heritage. All minds are gone, and we trusted man telling that being gay is a gift from God.
 
-*[[2:01:22](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7282s)]* **In The News: The same caller: "We simply can't do spirituality, we can't be our best self."** — So you can't do spiritual unless you understand being gay? What's spiritual? According to the scriptures, the law is spiritual. The laws are spiritual. That's where they understood: we have to take their records for them, we have to rewrite who they are. You're African-American, you're whatever we call you, but you're not going to be the Jews, because once you understand it, you're the Jews, you're going to understand that the laws are for you, and then you're going to read the laws, and you're going to repent.
+*[[2:01:29](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7289s)]* **In The News: The same caller: "We simply can't do spirituality, we can't be our best self."** — So you can't do spiritual unless you understand being gay? What's spiritual? According to the scriptures, the law is spiritual. The laws are spiritual. That's where they understood: we have to take their records for them, we have to rewrite who they are. You're African-American, you're whatever we call you, but you're not going to be the Jews, because once you understand it, you're the Jews, you're going to understand that the laws are for you, and then you're going to read the laws, and you're going to repent.
 
 <div class="reading">
 
-Reading from The definitions of sociology and psychology, on screen  *[[2:02:11](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7331s)]*
+Reading from The definitions of sociology and psychology, on screen  *[[2:03:35](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7415s)]*
 
 > Sociology: the study of the development, structure, and functioning of human society.
 
@@ -502,7 +502,7 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 </div>
 
 
-**[Acts 8:9](/bible/acts/8#v9)**  *[[2:07:40](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7660s)]*
+**[Acts 8:9](/bible/acts/8#v9)**  *[[2:08:17](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7697s)]*
 
 > <sup>[9](/bible/acts/8#v9)</sup> But there was a certain man, called Simon, which beforetime in the same city used sorcery, and bewitched the people of Samaria, giving out that himself was some great one:
 
@@ -511,14 +511,14 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 - Giving out that himself was some great one: What was the spell? He made him believe he was somebody special. He was able to convince them like he's somebody special by the way he spoke. He was able to communicate. Evil communication will corrupt. Why? Because you all are spiritual. You're supposed to see through BS when you're here.
 
 
-**[Romans 16:18](/bible/romans/16#v18)**  *[[2:09:04](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7744s)]*
+**[Romans 16:18](/bible/romans/16#v18)**  *[[2:09:52](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7792s)]*
 
 > <sup>[18](/bible/romans/16#v18)</sup> For they that are such serve not our Lord Jesus Christ, but their own belly; and by good words and fair speeches deceive the hearts of the simple.
 
 - And by good words and fair speeches deceive the hearts of the simple: By what? Good words and fair speeches. They're able to deceive the hearts by communicating. They're able to change the way the people think. That's that enchantment.
 
 
-**[Proverbs 7:21-22](/bible/proverbs/7#v21)**  *[[2:10:07](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7807s)]*
+**[Proverbs 7:21-22](/bible/proverbs/7#v21)**  *[[2:10:41](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7841s)]*
 
 > <sup>[21](/bible/proverbs/7#v21)</sup> With her much fair speech she caused him to yield, with the flattering of her lips she forced him.
 
@@ -529,7 +529,7 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 - As an ox goeth to the slaughter: She turned him into a dumb animal.
 
 
-**[Proverbs 7:27](/bible/proverbs/7#v27)**  *[[2:11:18](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7878s)]*
+**[Proverbs 7:27](/bible/proverbs/7#v27)**  *[[2:12:05](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=7925s)]*
 
 > <sup>[27](/bible/proverbs/7#v27)</sup> Her house is the way to hell, going down to the chambers of death.
 
@@ -538,7 +538,7 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 
 *[[2:13:58](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8038s)]* **In The News: A music video: a woman walks into an office meeting; the room goes dark** — I'ma show you about how Satan works in this music industry. You saw how she caught him, right? Look at the room: it gets dark. She took a soul. This is the subconscious mind playing. You're seeing his face, but there's another story in the background, where men like Sigmund Freud and all these men work their magic to now paint a picture.
 
-**[Proverbs 6:25](/bible/proverbs/6#v25)**  *[[2:15:35](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8135s)]*
+**[Proverbs 6:25](/bible/proverbs/6#v25)**  *[[2:16:47](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8207s)]*
 
 > <sup>[25](/bible/proverbs/6#v25)</sup> Lust not after her beauty in thine heart; neither let her take thee with her eyelids.
 
@@ -547,7 +547,7 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 
 *[[2:17:04](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8224s)]* **In The News: The same video, at 0:54** — What did he say? He gave his power.
 
-**[Sirach 33:19](/bible/sirach/33#v19)**  *[[2:17:04](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8224s)]*
+**[Sirach 33:19](/bible/sirach/33#v19)**  *[[2:18:09](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8289s)]*
 
 > <sup>[19](/bible/sirach/33#v19)</sup> Give not thy son and wife, thy brother and friend, power over thee while thou livest, and give not thy goods to another: lest it repent thee, and thou intreat for the same again.
 
@@ -556,7 +556,7 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 
 *[[2:18:32](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8312s)]* **In The News: The same video, from 2:16 to 2:30: an elevator going down, then the woman in a garden** — Which way is it going? It's going down, right?
 
-**[Proverbs 7:27](/bible/proverbs/7#v27)**  *[[2:18:32](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8312s)]*
+**[Proverbs 7:27](/bible/proverbs/7#v27)**  *[[2:19:36](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8376s)]*
 
 > <sup>[27](/bible/proverbs/7#v27)</sup> Her house is the way to hell, going down to the chambers of death.
 
@@ -565,9 +565,9 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 
 *[[2:20:12](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8412s)]* **In The News: The same video, at 2:36: fruit, grapes, apples and bananas** — Now look, there's fruit. We know that the scriptures don't talk about the apple. The grape is representing what? One worshiping the god of Bacchus, drunken and reveling. The apple, we know it ain't scripture, but what it's supposed to be representing: the forbidden fruit that they were supposed to eat. And what is the banana about?
 
-*[[2:22:28](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8548s)]* **In The News: On screen: "Hindu priest places banana on top of Shiva phallus" at their festival** — That's supposed to be a phallic symbol, which is supposed to be a penis. We got a real God. This dude is worshiping a stone.
+*[[2:22:41](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8561s)]* **In The News: On screen: "Hindu priest places banana on top of Shiva phallus" at their festival** — That's supposed to be a phallic symbol, which is supposed to be a penis. We got a real God. This dude is worshiping a stone.
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:22:28](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8548s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:23:24](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8604s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -578,21 +578,21 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 
 *[[2:27:41](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8861s)]* **In The News: A Toni Braxton music video: she runs through a grove** — Here's your girl Toni Braxton. For us older ones, she was a dime. Even she didn't know what she was being used for in this video. This was above her learning. She was just eye candy, but boy, you were serving Satan.
 
-**[Isaiah 66:17](/bible/isaiah/66#v17)**  *[[2:27:41](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8861s)]*
+**[Isaiah 66:17](/bible/isaiah/66#v17)**  *[[2:29:18](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8958s)]*
 
 > <sup>[17](/bible/isaiah/66#v17)</sup> They that sanctify themselves, and purify themselves in the gardens behind one tree in the midst, eating swine’s flesh, and the abomination, and the mouse, shall be consumed together, saith the Lord.
 
 - In the gardens behind one tree in the midst: She's running through a grove.
 
 
-**[Judges 3:7](/bible/judges/3#v7)**  *[[2:29:17](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8957s)]*
+**[Judges 3:7](/bible/judges/3#v7)**  *[[2:29:46](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8986s)]*
 
 > <sup>[7](/bible/judges/3#v7)</sup> And the children of Israel did evil in the sight of the Lord, and forgat the Lord their God, and served Baalim and the groves.
 
 - And served Baalim and the groves: So we went in the groves.
 
 
-**[1 Kings 14:23-24](/bible/1-kings/14#v23)**  *[[2:29:17](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=8957s)]*
+**[1 Kings 14:23-24](/bible/1-kings/14#v23)**  *[[2:30:21](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9021s)]*
 
 > <sup>[23](/bible/1-kings/14#v23)</sup> For they also built them high places, and images, and groves, on every high hill, and under every green tree.
 
@@ -605,7 +605,7 @@ Reading from The definitions of sociology and psychology, on screen  *[[2:02:11]
 
 <div class="reading">
 
-Reading from *The Prophet's Dictionary*, on Baal-peor  *[[2:32:19](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9139s)]*
+Reading from *The Prophet's Dictionary*, on Baal-peor  *[[2:33:42](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9222s)]*
 
 > A Moabite androgyny deity presented as a male and female figure at once.
 
@@ -614,7 +614,7 @@ Reading from *The Prophet's Dictionary*, on Baal-peor  *[[2:32:19](https://www.y
 </div>
 
 
-**[Epistle of Jeremiah 1:8-11](/bible/epistle-of-jeremiah/1#v8)**  *[[2:37:50](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9470s)]*
+**[Epistle of Jeremiah 1:8-11](/bible/epistle-of-jeremiah/1#v8)**  *[[2:38:58](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9538s)]*
 
 > <sup>[8](/bible/epistle-of-jeremiah/1#v8)</sup> As for their tongue, it is polished by the workman, and they themselves are gilded and laid over with silver; yet are they but false, and cannot speak.
 
@@ -633,9 +633,9 @@ Reading from *The Prophet's Dictionary*, on Baal-peor  *[[2:32:19](https://www.y
 
 *[[2:39:18](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9558s)]* **In The News: The Toni Braxton video again: the line of trees, the groves, and she undresses** — You see Bacchus in the background, right? You see the line of trees? Now look at the groves: this is where we went and we hid in these things to worship Bacchus and the other gods, the Baal-peor, whatever we was worshiping, committing sodomy. And this is the subliminals they put in the videos for you all to dance to, and guess what? It's programming you. This is all idolatry. That's why it says we wrestle not against flesh and blood, but against spiritual wickedness in high places. If you get caught now, after hearing this, you is a idiot.
 
-*[[2:43:27](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9807s)]* **Photos of the worship of Moab** — Remember Moab: this was their worship. This is what ran us out into idolatry. This is what Moab was doing. This why God killed us, for following them. These heathens, and this is why we went off into captivity, because we serve these gods.
+*[[2:44:58](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9898s)]* **Photos of the worship of Moab** — Remember Moab: this was their worship. This is what ran us out into idolatry. This is what Moab was doing. This why God killed us, for following them. These heathens, and this is why we went off into captivity, because we serve these gods.
 
-**[Isaiah 47:1-3](/bible/isaiah/47#v1)**  *[[2:45:24](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=9924s)]*
+**[Isaiah 47:1-3](/bible/isaiah/47#v1)**  *[[2:46:51](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=10011s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -650,7 +650,7 @@ Reading from *The Prophet's Dictionary*, on Baal-peor  *[[2:32:19](https://www.y
 - I will take vengeance, and I will not meet thee as a man: He said, next time you see me, I will not meet you like a man. Next time I come see you, I'm coming my full power, and I will destroy everything.
 
 
-**[Isaiah 47:6-11](/bible/isaiah/47#v6)**  *[[2:49:34](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=10174s)]*
+**[Isaiah 47:6-11](/bible/isaiah/47#v6)**  *[[2:50:15](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=10215s)]*
 
 > <sup>[6](/bible/isaiah/47#v6)</sup> I was wroth with my people, I have polluted mine inheritance, and given them into thine hand: thou didst shew them no mercy; upon the ancient hast thou very heavily laid thy yoke.
 
@@ -679,7 +679,7 @@ Reading from *The Prophet's Dictionary*, on Baal-peor  *[[2:32:19](https://www.y
 
 ## In Closing
 
-*[[2:56:07](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=10567s)]* Okay, so it's close to time now. I pray that you receive something from today's class.
+*[[2:56:26](https://www.youtube.com/watch?v=vdGxJt-MeiU&t=10586s)]* Okay, so it's close to time now. I pray that you receive something from today's class.
 
 ---
 

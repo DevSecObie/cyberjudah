@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "false-religion", "sabbath", "the-law"
 
 ## Introduction
 
-*[[10:20](https://www.youtube.com/watch?v=827vYpkNzYM&t=620s)]* Shalom, shalom, shalom. Happy Sabbath to everybody. Most High in Christ bless you all. So we're gonna continue on with the opportunity. I had cut out a lot from last week's class, and I wanted to make sure that we went over some things, so took the opportunity to go ahead and do a part two. This is a follow-on from last week's lesson. We are going to do a slight recap on the social engineering and the social constructs, get that definition back in our head. I had made a statement last week that whether or not you followed a certain denomination, whether or not you believed in a white Jesus, everybody in the earth is Christian based on this social engineering and this social construct in our mindset, until you start to repent and keep God's laws. So yes, even modern politics is shaped by religion, especially here in the United States. Social engineering covers a multitude of devices that the heathen have used against us, but we're specifically dealing with how they use Christianity as their main form of social engineering when it came to how they dealt specifically with us as a people.
+*[[10:48](https://www.youtube.com/watch?v=827vYpkNzYM&t=648s)]* Shalom, shalom, shalom. Happy Sabbath to everybody. Most High in Christ bless you all. So we're gonna continue on with the opportunity. I had cut out a lot from last week's class, and I wanted to make sure that we went over some things, so took the opportunity to go ahead and do a part two. This is a follow-on from last week's lesson. We are going to do a slight recap on the social engineering and the social constructs, get that definition back in our head. I had made a statement last week that whether or not you followed a certain denomination, whether or not you believed in a white Jesus, everybody in the earth is Christian based on this social engineering and this social construct in our mindset, until you start to repent and keep God's laws. So yes, even modern politics is shaped by religion, especially here in the United States. Social engineering covers a multitude of devices that the heathen have used against us, but we're specifically dealing with how they use Christianity as their main form of social engineering when it came to how they dealt specifically with us as a people.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from the definition of social engineering, on screen  *[[12:40](https://www.youtube.com/watch?v=827vYpkNzYM&t=760s)]*
+Reading from the definition of social engineering, on screen  *[[13:07](https://www.youtube.com/watch?v=827vYpkNzYM&t=787s)]*
 
 > Social engineering is a top-down effort to influence particular attitudes and social behaviors on a large scale
 
@@ -44,7 +44,7 @@ Reading from the definition of social engineering, on screen  *[[12:40](https://
 </div>
 
 
-**[2 Esdras 13:41-42](/bible/2-esdras/13#v41)**  *[[16:32](https://www.youtube.com/watch?v=827vYpkNzYM&t=992s)]*
+**[2 Esdras 13:41-42](/bible/2-esdras/13#v41)**  *[[16:54](https://www.youtube.com/watch?v=827vYpkNzYM&t=1014s)]*
 
 > <sup>[41](/bible/2-esdras/13#v41)</sup> But they took this counsel among themselves, that they would leave the multitude of the heathen, and go forth into a further country, where never mankind dwelt,
 
@@ -57,7 +57,7 @@ Reading from the definition of social engineering, on screen  *[[12:40](https://
 
 <div class="reading">
 
-Reading from the definition of social engineering, on screen  *[[17:20](https://www.youtube.com/watch?v=827vYpkNzYM&t=1040s)]*
+Reading from the definition of social engineering, on screen  *[[18:35](https://www.youtube.com/watch?v=827vYpkNzYM&t=1115s)]*
 
 > Some social engineers use the scientific method to analyze and understand social systems in order to design the appropriate methods to achieve the desired results in the human subject
 
@@ -68,7 +68,7 @@ Reading from the definition of social engineering, on screen  *[[17:20](https://
 
 <div class="reading">
 
-Reading from the definition of social constructionism, on screen  *[[19:37](https://www.youtube.com/watch?v=827vYpkNzYM&t=1177s)]*
+Reading from the definition of social constructionism, on screen  *[[20:08](https://www.youtube.com/watch?v=827vYpkNzYM&t=1208s)]*
 
 > arise from collaborative consensus instead of pure observation of said reality
 
@@ -79,7 +79,7 @@ Reading from the definition of social constructionism, on screen  *[[19:37](http
 
 <div class="reading">
 
-Reading from “What is a social construct?”, on screen  *[[21:12](https://www.youtube.com/watch?v=827vYpkNzYM&t=1272s)]*
+Reading from “What is a social construct?”, on screen  *[[22:15](https://www.youtube.com/watch?v=827vYpkNzYM&t=1335s)]*
 
 > It exists because humans agree that it exists.
 
@@ -88,7 +88,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 </div>
 
 
-**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[22:51](https://www.youtube.com/watch?v=827vYpkNzYM&t=1371s)]*
+**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[23:16](https://www.youtube.com/watch?v=827vYpkNzYM&t=1396s)]*
 
 > <sup>[73](/bible/1-esdras/5#v73)</sup> And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
@@ -97,7 +97,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 - and popular persuasions and commotions: The chief thing in the earth today that's been the popular persuasion is Christianity. It's a secret plot and a popular persuasion to destroy the minds of our people, because it don't matter what the other nations do and follow, it matters what we do.
 
 
-**[2 Timothy 3:2-5](/bible/2-timothy/3#v2)**  *[[24:33](https://www.youtube.com/watch?v=827vYpkNzYM&t=1473s)]*
+**[2 Timothy 3:2-5](/bible/2-timothy/3#v2)**  *[[25:10](https://www.youtube.com/watch?v=827vYpkNzYM&t=1510s)]*
 
 > <sup>[2](/bible/2-timothy/3#v2)</sup> For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,
 
@@ -116,7 +116,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 - but denying the power thereof: And we find that power in the laws through his son Christ Jesus. What's the power in God for us as Israelites? It's his laws. It's us waiting on that salvation that we have through his son Christ Jesus.
 
 
-**[Deuteronomy 4:3-8](/bible/deuteronomy/4#v3)**  *[[28:28](https://www.youtube.com/watch?v=827vYpkNzYM&t=1708s)]*
+**[Deuteronomy 4:3-8](/bible/deuteronomy/4#v3)**  *[[30:08](https://www.youtube.com/watch?v=827vYpkNzYM&t=1808s)]*
 
 > <sup>[3](/bible/deuteronomy/4#v3)</sup> Your eyes have seen what the Lord did because of Baal–peor: for all the men that followed Baal–peor, the Lord thy God hath destroyed them from among you.
 
@@ -143,7 +143,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 - And what nation is there so great, that hath statutes and judgments so righteous as all this law: That's power. What nation is there so great that has all this that God has set before us? None other. Just us.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[32:25](https://www.youtube.com/watch?v=827vYpkNzYM&t=1945s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[33:15](https://www.youtube.com/watch?v=827vYpkNzYM&t=1995s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -154,7 +154,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 - And he shall rule them with a rod of iron: With the commandments.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[34:07](https://www.youtube.com/watch?v=827vYpkNzYM&t=2047s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[34:31](https://www.youtube.com/watch?v=827vYpkNzYM&t=2071s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 >
@@ -165,7 +165,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 - and they shall rule over their oppressors: That's power. There is no weapon that will do that for us in this earth. There is no physical uprising that we can do other than what we've been commanded to do: to preach this gospel to our people, to show them repentance, to show them how to study, pray and apply as we gather ourselves together under this.
 
 
-**[1 Timothy 6:4-5](/bible/1-timothy/6#v4)**  *[[36:39](https://www.youtube.com/watch?v=827vYpkNzYM&t=2199s)]*
+**[1 Timothy 6:4-5](/bible/1-timothy/6#v4)**  *[[37:23](https://www.youtube.com/watch?v=827vYpkNzYM&t=2243s)]*
 
 > <sup>[4](/bible/1-timothy/6#v4)</sup> He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil surmisings,
 
@@ -176,44 +176,44 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 - from such withdraw thyself: Same thing here. It says, from such withdraw thyself.
 
 
-**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[39:02](https://www.youtube.com/watch?v=827vYpkNzYM&t=2342s)]*
+**[Isaiah 8:16](/bible/isaiah/8#v16)**  *[[39:44](https://www.youtube.com/watch?v=827vYpkNzYM&t=2384s)]*
 
 > <sup>[16](/bible/isaiah/8#v16)</sup> Bind up the testimony, seal the law among my disciples.
 
 - Bind up the testimony, seal the law among my disciples: It's dealing with the law, and they seek to invalidate it.
 
 
-**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[39:50](https://www.youtube.com/watch?v=827vYpkNzYM&t=2390s)]*
+**[Isaiah 8:20](/bible/isaiah/8#v20)**  *[[40:02](https://www.youtube.com/watch?v=827vYpkNzYM&t=2402s)]*
 
 > <sup>[20](/bible/isaiah/8#v20)</sup> To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.
 
 - if they speak not according to this word, it is because there is no light in them: And this is what's being revealed now through the power of the Most High, using us, that remnant, to go out there and show this.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[39:50](https://www.youtube.com/watch?v=827vYpkNzYM&t=2390s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[40:36](https://www.youtube.com/watch?v=827vYpkNzYM&t=2436s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
 - and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ: Is the dragon making war with the Christian church? No. They seek to establish them, they seek to perpetuate their lies. Why? Because they're not teaching the law and they're not teaching the testimony. They'll teach salvation through a Christ, but it's not the Christ that the Bible speaks of, it's not Christ who came from the tribe of Judah.
 
 
-**[Revelation 19:10](/bible/revelation/19#v10)**  *[[41:26](https://www.youtube.com/watch?v=827vYpkNzYM&t=2486s)]*
+**[Revelation 19:10](/bible/revelation/19#v10)**  *[[42:15](https://www.youtube.com/watch?v=827vYpkNzYM&t=2535s)]*
 
 > <sup>[10](/bible/revelation/19#v10)</sup> And I fell at his feet to worship him. And he said unto me, See thou do it not: I am thy fellowservant, and of thy brethren that have the testimony of Jesus: worship God: for the testimony of Jesus is the spirit of prophecy.
 
 - for the testimony of Jesus is the spirit of prophecy: See, this is why those Christian pastors, they don't teach any type of prophecy. They can't. They're unable to see it because they're not preaching the true Christ, they're not teaching any commandments.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[43:56](https://www.youtube.com/watch?v=827vYpkNzYM&t=2636s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[44:31](https://www.youtube.com/watch?v=827vYpkNzYM&t=2671s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - here are they that keep the commandments of God, and the faith of Jesus: Man, I think there's a pastor now saying now you don't even got to keep the Ten Commandments. There's one, is it Romans 13:9, there's one there where it talks about loving your neighbor as yourself. That's not in the Ten Commandments. So you go to show them that, see, there's more laws.
 
 
-*[[45:15](https://www.youtube.com/watch?v=827vYpkNzYM&t=2715s)]* So this is why I say we have to strengthen the simple mind, because our mind has been formed in simplicity. Our mind has been socially engineered with constructs that are not based on reality, though it's been in front of us all this time, because enough people have agreed about it.
+*[[45:47](https://www.youtube.com/watch?v=827vYpkNzYM&t=2747s)]* So this is why I say we have to strengthen the simple mind, because our mind has been formed in simplicity. Our mind has been socially engineered with constructs that are not based on reality, though it's been in front of us all this time, because enough people have agreed about it.
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[46:43](https://www.youtube.com/watch?v=827vYpkNzYM&t=2803s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[47:02](https://www.youtube.com/watch?v=827vYpkNzYM&t=2822s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -222,7 +222,7 @@ Reading from “What is a social construct?”, on screen  *[[21:12](https://www
 
 <div class="reading">
 
-Reading from the definition of concupiscence, on screen  *[[47:25](https://www.youtube.com/watch?v=827vYpkNzYM&t=2845s)]*
+Reading from the definition of concupiscence, on screen  *[[47:59](https://www.youtube.com/watch?v=827vYpkNzYM&t=2879s)]*
 
 > ardent, usually sensuous longing
 
@@ -233,7 +233,7 @@ Reading from the definition of concupiscence, on screen  *[[47:25](https://www.y
 
 <div class="reading">
 
-Reading from the definition of carnality, on screen  *[[48:16](https://www.youtube.com/watch?v=827vYpkNzYM&t=2896s)]*
+Reading from the definition of carnality, on screen  *[[48:36](https://www.youtube.com/watch?v=827vYpkNzYM&t=2916s)]*
 
 > preoccupation with or indulgence in the flesh or the body and its passions and appetites; sensuality
 
@@ -244,7 +244,7 @@ Reading from the definition of carnality, on screen  *[[48:16](https://www.youtu
 </div>
 
 
-*[[49:53](https://www.youtube.com/watch?v=827vYpkNzYM&t=2993s)]* And for a world that's supposedly based on science, that's not based on science, that's witchcraft, that if you get enough people believing something, everybody says that, now that becomes the new reality, that becomes the new social construct, regardless of what objective reality says. That's a heavy, heavy drug.
+*[[50:32](https://www.youtube.com/watch?v=827vYpkNzYM&t=3032s)]* And for a world that's supposedly based on science, that's not based on science, that's witchcraft, that if you get enough people believing something, everybody says that, now that becomes the new reality, that becomes the new social construct, regardless of what objective reality says. That's a heavy, heavy drug.
 
 <div class="reading">
 
@@ -261,7 +261,7 @@ Reading from the definition of simple, on screen  *[[51:30](https://www.youtube.
 </div>
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[52:27](https://www.youtube.com/watch?v=827vYpkNzYM&t=3147s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[52:54](https://www.youtube.com/watch?v=827vYpkNzYM&t=3174s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -270,9 +270,9 @@ Reading from the definition of simple, on screen  *[[51:30](https://www.youtube.
 - and the wandering of concupiscence doth undermine the simple mind: So then we must understand that, man, the mind is not as strong as you think it is. It'll play tricks on you, it'll tell you things that aren't there, it'll make you believe a lie even though the truth is right in front of you. So it needs to be built up. It must be strengthened.
 
 
-*[[54:03](https://www.youtube.com/watch?v=827vYpkNzYM&t=3243s)]* Essentially what you read in these chapters is the nuance of Solomon's prayer. You read in the Bible that he prayed for wisdom, and then you just get that verse that he prayed for wisdom, and that was it. But it was so much more, and God found him worthy in what he said.
+*[[54:21](https://www.youtube.com/watch?v=827vYpkNzYM&t=3261s)]* Essentially what you read in these chapters is the nuance of Solomon's prayer. You read in the Bible that he prayed for wisdom, and then you just get that verse that he prayed for wisdom, and that was it. But it was so much more, and God found him worthy in what he said.
 
-**[Sirach 17:5-7](/bible/sirach/17#v5)**  *[[55:38](https://www.youtube.com/watch?v=827vYpkNzYM&t=3338s)]*
+**[Sirach 17:5-7](/bible/sirach/17#v5)**  *[[56:17](https://www.youtube.com/watch?v=827vYpkNzYM&t=3377s)]*
 
 > <sup>[5](/bible/sirach/17#v5)</sup> They received the use of the five operations of the Lord, and in the sixth place he imparted them understanding, and in the seventh speech, an interpreter of the cogitations thereof.
 
@@ -289,7 +289,7 @@ Reading from the definition of simple, on screen  *[[51:30](https://www.youtube.
 - and shewed them good and evil: But Christianity just says evil's done away with. You ask 10 Christians what evil is, you'll get 10 different answers, when it's simple: evil's anything that's transgression against the law.
 
 
-**[Wisdom of Solomon 9:2-4](/bible/wisdom-of-solomon/9#v2)**  *[[58:56](https://www.youtube.com/watch?v=827vYpkNzYM&t=3536s)]*
+**[Wisdom of Solomon 9:2-4](/bible/wisdom-of-solomon/9#v2)**  *[[59:18](https://www.youtube.com/watch?v=827vYpkNzYM&t=3558s)]*
 
 > <sup>[2](/bible/wisdom-of-solomon/9#v2)</sup> And ordained man through thy wisdom, that he should have dominion over the creatures which thou hast made,
 
@@ -316,7 +316,7 @@ Reading from the definition of simple, on screen  *[[51:30](https://www.youtube.
 - Give me wisdom, that sitteth by thy throne: The understanding and the wisdom of the laws comes through the spirit of Christ, that Holy Spirit of Christ. That's that same spirit that was used to create everything in the universe, everything. So keeping those laws, there's power in that. It activates power.
 
 
-**[Wisdom of Solomon 9:14-18](/bible/wisdom-of-solomon/9#v14)**  *[[1:02:06](https://www.youtube.com/watch?v=827vYpkNzYM&t=3726s)]*
+**[Wisdom of Solomon 9:14-18](/bible/wisdom-of-solomon/9#v14)**  *[[1:02:22](https://www.youtube.com/watch?v=827vYpkNzYM&t=3742s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/9#v14)</sup> For the thoughts of mortal men are miserable, and our devices are but uncertain.
 
@@ -341,7 +341,7 @@ Reading from the definition of simple, on screen  *[[51:30](https://www.youtube.
 - and men were taught the things that are pleasing unto thee, and were saved through wisdom: So I said any morality you have, you just got lucky. You guessed that this was right. The reality is all morality comes from the scriptures, that tells you what's right and wrong.
 
 
-**[Matthew 24:24](/bible/matthew/24#v24)**  *[[1:07:04](https://www.youtube.com/watch?v=827vYpkNzYM&t=4024s)]*
+**[Matthew 24:24](/bible/matthew/24#v24)**  *[[1:07:13](https://www.youtube.com/watch?v=827vYpkNzYM&t=4033s)]*
 
 > <sup>[24](/bible/matthew/24#v24)</sup> For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.
 
@@ -350,7 +350,7 @@ Reading from the definition of simple, on screen  *[[51:30](https://www.youtube.
 
 <div class="reading">
 
-Reading from Wikipedia, “Christianity”  *[[1:08:53](https://www.youtube.com/watch?v=827vYpkNzYM&t=4133s)]*
+Reading from Wikipedia, “Christianity”  *[[1:09:07](https://www.youtube.com/watch?v=827vYpkNzYM&t=4147s)]*
 
 > It is the world's largest religion with about 2.8 billion followers
 
@@ -373,7 +373,7 @@ Reading from Wikipedia, “Christianity”  *[[1:08:53](https://www.youtube.com/
 </div>
 
 
-**[Acts 2:5-6](/bible/acts/2#v5)**  *[[1:12:53](https://www.youtube.com/watch?v=827vYpkNzYM&t=4373s)]*
+**[Acts 2:5-6](/bible/acts/2#v5)**  *[[1:13:20](https://www.youtube.com/watch?v=827vYpkNzYM&t=4400s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
@@ -386,7 +386,7 @@ Reading from Wikipedia, “Christianity”  *[[1:08:53](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from Wikipedia, “Christianity”  *[[1:15:19](https://www.youtube.com/watch?v=827vYpkNzYM&t=4519s)]*
+Reading from Wikipedia, “Christianity”  *[[1:16:01](https://www.youtube.com/watch?v=827vYpkNzYM&t=4561s)]*
 
 > which led to departure from Jewish customs, and after the fall of Jerusalem AD 70 which ended the Temple-based Judaism, Christianity slowly separated from Judaism
 
@@ -411,28 +411,28 @@ Reading from Wikipedia, “Christianity”  *[[1:15:19](https://www.youtube.com/
 </div>
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[1:22:04](https://www.youtube.com/watch?v=827vYpkNzYM&t=4924s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[1:22:57](https://www.youtube.com/watch?v=827vYpkNzYM&t=4977s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
 - will he go unto the dispersed among the Gentiles, and teach the Gentiles: A Christian pastor cannot give you an answer to that. Explain to me John 7:35. What does that mean? Because it's not teach the Gentiles. He said to the dispersed among the Gentiles. See, there's something that they understood that the simple mind does not understand.
 
 
-**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:23:36](https://www.youtube.com/watch?v=827vYpkNzYM&t=5016s)]*
+**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:24:14](https://www.youtube.com/watch?v=827vYpkNzYM&t=5054s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
 - And the Lord shall scatter you among the nations: They asked that question because they knew this.
 
 
-**[Deuteronomy 30:3](/bible/deuteronomy/30#v3)**  *[[1:24:25](https://www.youtube.com/watch?v=827vYpkNzYM&t=5065s)]*
+**[Deuteronomy 30:3](/bible/deuteronomy/30#v3)**  *[[1:24:53](https://www.youtube.com/watch?v=827vYpkNzYM&t=5093s)]*
 
 > <sup>[3](/bible/deuteronomy/30#v3)</sup> That then the Lord thy God will turn thy captivity, and have compassion upon thee, and will return and gather thee from all the nations, whither the Lord thy God hath scattered thee.
 
 - That then the Lord thy God will turn thy captivity: This is for us keeping the commandments.
 
 
-**[Matthew 28:19](/bible/matthew/28#v19)**  *[[1:25:10](https://www.youtube.com/watch?v=827vYpkNzYM&t=5110s)]*
+**[Matthew 28:19](/bible/matthew/28#v19)**  *[[1:25:52](https://www.youtube.com/watch?v=827vYpkNzYM&t=5152s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
@@ -441,7 +441,7 @@ Reading from Wikipedia, “Christianity”  *[[1:15:19](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from “Agents of socialization”, on screen  *[[1:26:39](https://www.youtube.com/watch?v=827vYpkNzYM&t=5199s)]*
+Reading from “Agents of socialization”, on screen  *[[1:27:52](https://www.youtube.com/watch?v=827vYpkNzYM&t=5272s)]*
 
 > Socialization is the process by which the new generation learns the knowledge, attitudes, and values that they will need as productive citizens.
 
@@ -458,11 +458,11 @@ Reading from “Agents of socialization”, on screen  *[[1:26:39](https://www.y
 </div>
 
 
-*[[1:31:34](https://www.youtube.com/watch?v=827vYpkNzYM&t=5494s)]* **The agents of socialization** — So then you understand why they try to break down the cycle and why they try to get at deconstructing the Israelite family, because they know that that family is the first agent of socialization for our children. Private practice makes for public performance. So all of this is to show you that all this stuff is set up in such a way to keep us subjected, to keep our minds in that simple state.
+*[[1:31:46](https://www.youtube.com/watch?v=827vYpkNzYM&t=5506s)]* **The agents of socialization** — So then you understand why they try to break down the cycle and why they try to get at deconstructing the Israelite family, because they know that that family is the first agent of socialization for our children. Private practice makes for public performance. So all of this is to show you that all this stuff is set up in such a way to keep us subjected, to keep our minds in that simple state.
 
 <div class="reading">
 
-Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/watch?v=827vYpkNzYM&t=5695s)]*
+Reading from an excerpt from Willie Lynch  *[[1:35:10](https://www.youtube.com/watch?v=827vYpkNzYM&t=5710s)]*
 
 > Continually through the breaking of uncivilized savage by throwing the female savage into a frozen psychological state of independence
 
@@ -487,7 +487,7 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 </div>
 
 
-**[Titus 1:15-16](/bible/titus/1#v15)**  *[[1:41:48](https://www.youtube.com/watch?v=827vYpkNzYM&t=6108s)]*
+**[Titus 1:15-16](/bible/titus/1#v15)**  *[[1:42:38](https://www.youtube.com/watch?v=827vYpkNzYM&t=6158s)]*
 
 > <sup>[15](/bible/titus/1#v15)</sup> Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
 
@@ -498,14 +498,14 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - and unto every good work reprobate: Every good work is those law statutes and commandments. Your Christian pastors have lied to you in this regard. They are part of the system. Religion is an agent of socialization.
 
 
-**[1 Corinthians 2:11](/bible/1-corinthians/2#v11)**  *[[1:43:35](https://www.youtube.com/watch?v=827vYpkNzYM&t=6215s)]*
+**[1 Corinthians 2:11](/bible/1-corinthians/2#v11)**  *[[1:44:07](https://www.youtube.com/watch?v=827vYpkNzYM&t=6247s)]*
 
 > <sup>[11](/bible/1-corinthians/2#v11)</sup> For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.
 
 - even so the things of God knoweth no man, but the Spirit of God: This is similar to what we read in Wisdom 9.
 
 
-**[1 Corinthians 2:13-14](/bible/1-corinthians/2#v13)**  *[[1:43:35](https://www.youtube.com/watch?v=827vYpkNzYM&t=6215s)]*
+**[1 Corinthians 2:13-14](/bible/1-corinthians/2#v13)**  *[[1:44:48](https://www.youtube.com/watch?v=827vYpkNzYM&t=6288s)]*
 
 > <sup>[13](/bible/1-corinthians/2#v13)</sup> Which things also we speak, not in the words which man’s wisdom teacheth, but which the Holy Ghost teacheth; comparing spiritual things with spiritual.
 
@@ -520,14 +520,14 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - neither can he know them, because they are spiritually discerned: And you discern things spiritually when you start keeping these commandments.
 
 
-**[Romans 11:28](/bible/romans/11#v28)**  *[[1:48:15](https://www.youtube.com/watch?v=827vYpkNzYM&t=6495s)]*
+**[Romans 11:28](/bible/romans/11#v28)**  *[[1:48:59](https://www.youtube.com/watch?v=827vYpkNzYM&t=6539s)]*
 
 > <sup>[28](/bible/romans/11#v28)</sup> As concerning the gospel, they are enemies for your sakes: but as touching the election, they are beloved for the fathers’ sakes.
 
 - but as touching the election, they are beloved for the fathers’ sakes: Meaning what? All Israel has a chance to be saved. We just don't know who those Israelites are, so we must go to all of them. It's that we must attack the doctrine and cast down the lies. That's what we're there to do.
 
 
-**[Wisdom of Solomon 8:17-18](/bible/wisdom-of-solomon/8#v17)**  *[[1:49:55](https://www.youtube.com/watch?v=827vYpkNzYM&t=6595s)]*
+**[Wisdom of Solomon 8:17-18](/bible/wisdom-of-solomon/8#v17)**  *[[1:50:05](https://www.youtube.com/watch?v=827vYpkNzYM&t=6605s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/8#v17)</sup> Now when I considered these things in myself, and pondered them in my heart, how that to be allied unto wisdom is immortality;
 
@@ -540,7 +540,7 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - I went about seeking how to take her to me: So your goal should be to seek her, how to take her to you. This was the reason why he prayed for wisdom so much, because he knew that all these other things would come with it.
 
 
-**[Ephesians 5:15-16](/bible/ephesians/5#v15)**  *[[1:54:14](https://www.youtube.com/watch?v=827vYpkNzYM&t=6854s)]*
+**[Ephesians 5:15-16](/bible/ephesians/5#v15)**  *[[1:54:29](https://www.youtube.com/watch?v=827vYpkNzYM&t=6869s)]*
 
 > <sup>[15](/bible/ephesians/5#v15)</sup> See then that ye walk circumspectly, not as fools, but as wise,
 
@@ -551,14 +551,14 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - Redeeming the time, because the days are evil: Redeeming the time means to recover the time, the time that you spend in these socialized environments. You need to deprogram that. That's what that daily bread is. Feed your spirit every day. So you redeemed the time by seeking wisdom, by bringing yourself back to these scriptures.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:56:43](https://www.youtube.com/watch?v=827vYpkNzYM&t=7003s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:57:03](https://www.youtube.com/watch?v=827vYpkNzYM&t=7023s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
 - and that man of sin be revealed, the son of perdition: One of the ways we're revealing that man of sin is showing you who's behind that Christian ideology, who's behind all those lies that's designed to socialize you.
 
 
-**[2 Thessalonians 2:8-11](/bible/2-thessalonians/2#v8)**  *[[1:57:31](https://www.youtube.com/watch?v=827vYpkNzYM&t=7051s)]*
+**[2 Thessalonians 2:8-11](/bible/2-thessalonians/2#v8)**  *[[1:57:43](https://www.youtube.com/watch?v=827vYpkNzYM&t=7063s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -577,7 +577,7 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - that they should believe a lie: This is why they believe the lies of Christianity. This is why they believe the lies of politics, of science falsely so-called, of mass media, of the school systems, all of that stuff.
 
 
-**[Ezekiel 3:3](/bible/ezekiel/3#v3)**  *[[2:02:41](https://www.youtube.com/watch?v=827vYpkNzYM&t=7361s)]*
+**[Ezekiel 3:3](/bible/ezekiel/3#v3)**  *[[2:03:12](https://www.youtube.com/watch?v=827vYpkNzYM&t=7392s)]*
 
 > <sup>[3](/bible/ezekiel/3#v3)</sup> And he said unto me, Son of man, cause thy belly to eat, and fill thy bowels with this roll that I give thee. Then did I eat it; and it was in my mouth as honey for sweetness.
 
@@ -586,7 +586,7 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - and it was in my mouth as honey for sweetness: Because there's nothing wrong with the law statutes and commandments. It's sweet.
 
 
-**[Ezekiel 3:8-9](/bible/ezekiel/3#v8)**  *[[2:03:35](https://www.youtube.com/watch?v=827vYpkNzYM&t=7415s)]*
+**[Ezekiel 3:8-9](/bible/ezekiel/3#v8)**  *[[2:04:08](https://www.youtube.com/watch?v=827vYpkNzYM&t=7448s)]*
 
 > <sup>[8](/bible/ezekiel/3#v8)</sup> Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads.
 
@@ -597,7 +597,7 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 - As an adamant harder than flint have I made thy forehead: Flint, it's just a hard stone. Flint was considered an adamant, meaning it's very hard. So they call it an adamant harder than flint. Mentally exercise that thing. Use that thing. Build that thing up.
 
 
-**[Proverbs 4:5-7](/bible/proverbs/4#v5)**  *[[2:05:06](https://www.youtube.com/watch?v=827vYpkNzYM&t=7506s)]*
+**[Proverbs 4:5-7](/bible/proverbs/4#v5)**  *[[2:06:23](https://www.youtube.com/watch?v=827vYpkNzYM&t=7583s)]*
 
 > <sup>[5](/bible/proverbs/4#v5)</sup> Get wisdom, get understanding: forget it not; neither decline from the words of my mouth.
 
@@ -614,7 +614,7 @@ Reading from an excerpt from Willie Lynch  *[[1:34:55](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](https://www.youtube.com/watch?v=827vYpkNzYM&t=7651s)]*
+Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:50](https://www.youtube.com/watch?v=827vYpkNzYM&t=7670s)]*
 
 > Knowledge: acquaintance with facts, truths, or principles, as from study or investigation; general erudition
 
@@ -627,7 +627,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 </div>
 
 
-**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[2:09:19](https://www.youtube.com/watch?v=827vYpkNzYM&t=7759s)]*
+**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[2:09:40](https://www.youtube.com/watch?v=827vYpkNzYM&t=7780s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 
@@ -638,7 +638,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 - therefore can no defiled thing fall into her: Meaning it's pure. Wisdom is pure.
 
 
-**[Sirach 1:19-21](/bible/sirach/1#v19)**  *[[2:10:14](https://www.youtube.com/watch?v=827vYpkNzYM&t=7814s)]*
+**[Sirach 1:19-21](/bible/sirach/1#v19)**  *[[2:11:07](https://www.youtube.com/watch?v=827vYpkNzYM&t=7867s)]*
 
 > <sup>[19](/bible/sirach/1#v19)</sup> Wisdom raineth down skill and knowledge of understanding, and exalteth them to honour that hold her fast.
 
@@ -655,7 +655,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 - and where it is present, it turneth away wrath: Because that means somebody who has wisdom, when you give them correction, they're not going to get angry, because wisdom resides with them.
 
 
-**[Sirach 1:26](/bible/sirach/1#v26)**  *[[2:13:25](https://www.youtube.com/watch?v=827vYpkNzYM&t=8005s)]*
+**[Sirach 1:26](/bible/sirach/1#v26)**  *[[2:14:05](https://www.youtube.com/watch?v=827vYpkNzYM&t=8045s)]*
 
 > <sup>[26](/bible/sirach/1#v26)</sup> If thou desire wisdom, keep the commandments, and the Lord shall give her unto thee.
 
@@ -664,7 +664,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 - and the Lord shall give her unto thee: You ain't gonna muscle your way to it. You ain't gonna study your way to it. Study gets you familiar with it. It gives you some knowledge. Keeping the laws, God will open up wisdom to you.
 
 
-**[Wisdom of Solomon 7:10-12](/bible/wisdom-of-solomon/7#v10)**  *[[2:15:00](https://www.youtube.com/watch?v=827vYpkNzYM&t=8100s)]*
+**[Wisdom of Solomon 7:10-12](/bible/wisdom-of-solomon/7#v10)**  *[[2:15:38](https://www.youtube.com/watch?v=827vYpkNzYM&t=8138s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/7#v10)</sup> I loved her above health and beauty, and chose to have her instead of light: for the light that cometh from her never goeth out.
 
@@ -677,21 +677,21 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 - and I knew not that she was the mother of them: Wisdom is the mother of all good things. Wisdom first, and then all that will come on to you.
 
 
-**[1 Corinthians 1:18](/bible/1-corinthians/1#v18)**  *[[2:17:19](https://www.youtube.com/watch?v=827vYpkNzYM&t=8239s)]*
+**[1 Corinthians 1:18](/bible/1-corinthians/1#v18)**  *[[2:17:44](https://www.youtube.com/watch?v=827vYpkNzYM&t=8264s)]*
 
 > <sup>[18](/bible/1-corinthians/1#v18)</sup> For the preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God.
 
 - but unto us which are saved it is the power of God: What are we teaching? We're really teaching repentance, keeping these commandments. That's our power in this life. Kingdoms will be toppled by something as simple as that.
 
 
-**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[2:18:12](https://www.youtube.com/watch?v=827vYpkNzYM&t=8292s)]*
+**[Isaiah 29:14](/bible/isaiah/29#v14)**  *[[2:18:58](https://www.youtube.com/watch?v=827vYpkNzYM&t=8338s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
 - for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid: So all this, because it's not really wisdom, it's this foolishness. It's not based on objective reality. It's based on a consensus of people agreeing to say this is what we're going to say is the norm.
 
 
-**[Isaiah 44:25](/bible/isaiah/44#v25)**  *[[2:19:01](https://www.youtube.com/watch?v=827vYpkNzYM&t=8341s)]*
+**[Isaiah 44:25](/bible/isaiah/44#v25)**  *[[2:19:48](https://www.youtube.com/watch?v=827vYpkNzYM&t=8388s)]*
 
 > <sup>[25](/bible/isaiah/44#v25)</sup> That frustrateth the tokens of the liars, and maketh diviners mad; that turneth wise men backward, and maketh their knowledge foolish;
 
@@ -726,7 +726,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
     Things that are not: where they said you're not my people, you are not the Israelites. It says there will be said unto you, you are the sons of the living God.
 
 
-**[Wisdom of Solomon 7:22-23](/bible/wisdom-of-solomon/7#v22)**  *[[2:25:49](https://www.youtube.com/watch?v=827vYpkNzYM&t=8749s)]*
+**[Wisdom of Solomon 7:22-23](/bible/wisdom-of-solomon/7#v22)**  *[[2:26:00](https://www.youtube.com/watch?v=827vYpkNzYM&t=8760s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/7#v22)</sup> For wisdom, which is the worker of all things, taught me: for in her is an understanding spirit, holy, one only, manifold, subtil, lively, clear, undefiled, plain, not subject to hurt, loving the thing that is good, quick, which cannot be letted, ready to do good,
 >
@@ -735,7 +735,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 - having all power, overseeing all things: That's all the power and things that are in wisdom. We must attain to that. We must strive for that.
 
 
-**[Wisdom of Solomon 7:26-27](/bible/wisdom-of-solomon/7#v26)**  *[[2:26:50](https://www.youtube.com/watch?v=827vYpkNzYM&t=8810s)]*
+**[Wisdom of Solomon 7:26-27](/bible/wisdom-of-solomon/7#v26)**  *[[2:27:04](https://www.youtube.com/watch?v=827vYpkNzYM&t=8824s)]*
 
 > <sup>[26](/bible/wisdom-of-solomon/7#v26)</sup> For she is the brightness of the everlasting light, the unspotted mirror of the power of God, and the image of his goodness.
 >
@@ -752,7 +752,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
     When it says it makes you a friend of God, it don't mean you're his buddy. It says you will now have God's praise, by the application of wisdom and all those characteristics of wisdom.
 
 
-**[Wisdom of Solomon 7:28-30](/bible/wisdom-of-solomon/7#v28)**  *[[2:28:28](https://www.youtube.com/watch?v=827vYpkNzYM&t=8908s)]*
+**[Wisdom of Solomon 7:28-30](/bible/wisdom-of-solomon/7#v28)**  *[[2:28:48](https://www.youtube.com/watch?v=827vYpkNzYM&t=8928s)]*
 
 > <sup>[28](/bible/wisdom-of-solomon/7#v28)</sup> For God loveth none but him that dwelleth with wisdom.
 
@@ -767,7 +767,7 @@ Reading from the definitions of knowledge and wisdom, on screen  *[[2:07:31](htt
 
 ## In Closing
 
-*[[2:30:11](https://www.youtube.com/watch?v=827vYpkNzYM&t=9011s)]* So I pray y'all get some understanding on this. Enjoy the rest of the Sabbath. With that we say shalom.
+*[[2:30:21](https://www.youtube.com/watch?v=827vYpkNzYM&t=9021s)]* So I pray y'all get some understanding on this. Enjoy the rest of the Sabbath. With that we say shalom.
 
 ---
 

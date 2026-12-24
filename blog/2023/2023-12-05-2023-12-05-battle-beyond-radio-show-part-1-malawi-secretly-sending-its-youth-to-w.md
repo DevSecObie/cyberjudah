@@ -18,7 +18,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "nations", "so-called-jew
 
 ## Introduction
 
-*[[0:28](https://www.youtube.com/watch?v=ImeHZKJwobA&t=28s)]* Battle Beyond Radio Show, IUIC Columbus's show on what is being done to our people in Africa, hosted by Captain Joel with his officers. This week: Malawi secretly airlifting over 200 of its young people to work on Israeli farms during the war on Gaza, after a $60 million aid package from Israel. Part 1 of the broadcast: the article, the history of John Chilembwe, and the minister's interview.
+*[[0:58](https://www.youtube.com/watch?v=ImeHZKJwobA&t=58s)]* Battle Beyond Radio Show, IUIC Columbus's show on what is being done to our people in Africa, hosted by Captain Joel with his officers. This week: Malawi secretly airlifting over 200 of its young people to work on Israeli farms during the war on Gaza, after a $60 million aid package from Israel. Part 1 of the broadcast: the article, the history of John Chilembwe, and the minister's interview.
 
 ## Scriptures Opened
 
@@ -26,7 +26,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "money", "nations", "so-called-jew
 
 <div class="reading">
 
-Reading from An article: Malawi slammed for secretly exporting labour to Israel amid war on Gaza  *[[5:05](https://www.youtube.com/watch?v=ImeHZKJwobA&t=305s)]*
+Reading from An article: Malawi slammed for secretly exporting labour to Israel amid war on Gaza  *[[5:55](https://www.youtube.com/watch?v=ImeHZKJwobA&t=355s)]*
 
 > The labour export deal comes as between 30,000 and 40,000 workers have left Israel's farms, half of whom are Palestinians barred from entering Israel from the occupied West Bank since Hamas's October 7 attacks.
 >
@@ -41,7 +41,7 @@ Reading from An article: Malawi slammed for secretly exporting labour to Israel 
 </div>
 
 
-**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[7:55](https://www.youtube.com/watch?v=ImeHZKJwobA&t=475s)]*
+**[Isaiah 28:15](/bible/isaiah/28#v15)**  *[[8:26](https://www.youtube.com/watch?v=ImeHZKJwobA&t=506s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -52,14 +52,14 @@ Reading from An article: Malawi slammed for secretly exporting labour to Israel 
 - Aid ain't free: there's a secret agenda beyond the money. Zambia gave up its land and its airport to China. If it was sincere it would have been on the news, but they had to investigate to find it. All money ain't good money.
 
 
-**[Deuteronomy 24:7](/bible/deuteronomy/24#v7)**  *[[11:06](https://www.youtube.com/watch?v=ImeHZKJwobA&t=666s)]*
+**[Deuteronomy 24:7](/bible/deuteronomy/24#v7)**  *[[11:59](https://www.youtube.com/watch?v=ImeHZKJwobA&t=719s)]*
 
 > <sup>[7](/bible/deuteronomy/24#v7)</sup> If a man be found stealing any of his brethren of the children of Israel, and maketh merchandise of him, or selleth him; then that thief shall die; and thou shalt put evil away from among you.
 
 - The same spirit as the missing persons: if a man be found stealing any of his brethren of the children of Israel and maketh merchandise of him, or selleth him, that thief shall die. That's the punishment Esau is going to get; there's no repentance for Esau.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[15:23](https://www.youtube.com/watch?v=ImeHZKJwobA&t=923s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[16:28](https://www.youtube.com/watch?v=ImeHZKJwobA&t=988s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -91,14 +91,14 @@ Reading from An article: Malawi slammed for secretly exporting labour to Israel 
 
 *[[19:27](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1167s)]* **In The News: A video on John Chilembwe of Malawi: educated as a missionary in Virginia, he told malawians not to give their lives fighting the Germans in Tanzania for the white settlers, and led the January 1915 uprising against them** — Even he was indoctrinated with white Jesus, but he still loved his people. The chains on their necks in the pictures are Deuteronomy 28: Malawi suffered the same curses, and they are our people too, whom the Lord will recover (Isaiah 11:11).
 
-**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[28:56](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1736s)]*
+**[Jeremiah 2:14](/bible/jeremiah/2#v14)**  *[[29:07](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1747s)]*
 
 > <sup>[14](/bible/jeremiah/2#v14)</sup> Is Israel a servant? is he a homeborn slave? why is he spoiled?
 
 - Is Israel a servant? Is he a homeborn slave? Why is he spoiled? It seems all the children of God are in this earth is slaves and servants in hard bondage, because we broke God's commandments. We've got to repent and come back to God's laws.
 
 
-**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[29:59](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1799s)]*
+**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[30:20](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1820s)]*
 
 > <sup>[10](/bible/1-timothy/6#v10)</sup> For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.
 
@@ -109,7 +109,7 @@ Reading from An article: Malawi slammed for secretly exporting labour to Israel 
 - And pierced themselves through with many sorrows: after what he just did, a lot more sorrows are coming to Malawi, because they made a deal with the devil on earth.
 
 
-**[Proverbs 15:27](/bible/proverbs/15#v27)**  *[[31:53](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1913s)]*
+**[Proverbs 15:27](/bible/proverbs/15#v27)**  *[[32:24](https://www.youtube.com/watch?v=ImeHZKJwobA&t=1944s)]*
 
 > <sup>[27](/bible/proverbs/15#v27)</sup> He that is greedy of gain troubleth his own house; but he that hateth gifts shall live.
 
@@ -118,7 +118,7 @@ Reading from An article: Malawi slammed for secretly exporting labour to Israel 
 
 <div class="reading">
 
-Reading from The same article, continued after the break  *[[35:25](https://www.youtube.com/watch?v=ImeHZKJwobA&t=2125s)]*
+Reading from The same article, continued after the break  *[[37:44](https://www.youtube.com/watch?v=ImeHZKJwobA&t=2264s)]*
 
 > Exporting labour to various countries, including Israel, is one way of creating jobs for youth and generating foreign exchange for the southeastern African nation, which has a population of 20 million.
 >
@@ -145,7 +145,7 @@ Reading from The same article, continued after the break  *[[35:25](https://www.
 </div>
 
 
-**[Sirach 20:10](/bible/sirach/20#v10)**  *[[45:29](https://www.youtube.com/watch?v=ImeHZKJwobA&t=2729s)]*
+**[Sirach 20:10](/bible/sirach/20#v10)**  *[[46:56](https://www.youtube.com/watch?v=ImeHZKJwobA&t=2816s)]*
 
 > <sup>[10](/bible/sirach/20#v10)</sup> There is a gift that shall not profit thee; and there is a gift whose recompence is double.
 
@@ -166,7 +166,7 @@ Reading from The same article, continued after the break  *[[35:25](https://www.
 
 *[[54:37](https://www.youtube.com/watch?v=ImeHZKJwobA&t=3277s)]* **In The News: The airlift footage, shot at night** — They did it at night so the country sees no light. But those young people have phones; the Lord leaked it.
 
-**[Luke 8:17](/bible/luke/8#v17)**  *[[56:14](https://www.youtube.com/watch?v=ImeHZKJwobA&t=3374s)]*
+**[Luke 8:17](/bible/luke/8#v17)**  *[[56:40](https://www.youtube.com/watch?v=ImeHZKJwobA&t=3400s)]*
 
 > <sup>[17](/bible/luke/8#v17)</sup> For nothing is secret, that shall not be made manifest; neither any thing hid, that shall not be known and come abroad.
 
@@ -180,7 +180,7 @@ Reading from The same article, continued after the break  *[[35:25](https://www.
 - Esau came out of the womb speaking lies; whatever he interacts with dies, so death and hell follow him. They view everybody as peasants and themselves as superior, but God said the people of Malawi, the black, Hispanic and Native Americans, are a special people. Our self-esteem has got to go up.
 
 
-**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[58:36](https://www.youtube.com/watch?v=ImeHZKJwobA&t=3516s)]*
+**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[59:23](https://www.youtube.com/watch?v=ImeHZKJwobA&t=3563s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 

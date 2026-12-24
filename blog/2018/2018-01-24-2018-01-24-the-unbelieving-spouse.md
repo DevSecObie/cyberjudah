@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 
 ## Introduction
 
-*[[6:55](https://www.youtube.com/watch?v=g05iKJxYdyU&t=415s)]* The topic is the unbelieving spouse and raising teenagers new to the truth. Many times brothers and sisters come to the truth and their spouse does not believe; their spouse is under the spell of white supremacy, white man Jesus, so forth and so on. The Bible does speak on such a situation: there is a passive non-believer and there is an aggressive non-believer.
+*[[6:59](https://www.youtube.com/watch?v=g05iKJxYdyU&t=419s)]* The topic is the unbelieving spouse and raising teenagers new to the truth. Many times brothers and sisters come to the truth and their spouse does not believe; their spouse is under the spell of white supremacy, white man Jesus, so forth and so on. The Bible does speak on such a situation: there is a passive non-believer and there is an aggressive non-believer.
 
 ## Scriptures Opened
 
-**[1 Corinthians 7:12-15](/bible/1-corinthians/7#v12)**  *[[8:15](https://www.youtube.com/watch?v=g05iKJxYdyU&t=495s)]*
+**[1 Corinthians 7:12-15](/bible/1-corinthians/7#v12)**  *[[9:10](https://www.youtube.com/watch?v=g05iKJxYdyU&t=550s)]*
 
 > <sup>[12](/bible/1-corinthians/7#v12)</sup> But to the rest speak I, not the Lord: If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away.
 >
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - **Host:** It is good that you chose this topic, because yesterday we were having a discussion with one of the ladies, and what you are teaching is a classical example. When she came to the truth the unbelieving partner has been causing a lot of trouble, and he has never paid the bride price, so there is a whole lot of confusion. In some cases we need wisdom.
 
 
-**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[15:29](https://www.youtube.com/watch?v=g05iKJxYdyU&t=929s)]*
+**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[15:44](https://www.youtube.com/watch?v=g05iKJxYdyU&t=944s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - **Host:** Today there are some ladies, if you pay the bride price and do the engagement, still want you to do the church wedding, where you sit in the car with your bow tie and your suit. People like that are unbelievers; don't marry people like that. We are the ones practicing the culture in the Bible, but Christianity under the influence of white supremacy has changed a lot of things and is eating into the social fiber of our society.
 
 
-**[1 Peter 3:1-6](/bible/1-peter/3#v1)**  *[[19:06](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1146s)]*
+**[1 Peter 3:1-6](/bible/1-peter/3#v1)**  *[[19:28](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1168s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 >
@@ -99,7 +99,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - **Host:** Here in captivity, how do you contract your marriage? Here in America they allow us to officiate a marriage, which simply means there's documentation that I sign on the married couple's behalf; we may have a wedding feast for you. One family from Ghana did mention the dowry, so the brother had to pay the dowry to the parents of the girl, because the scriptures do mention the dowry. The vast majority of marriages in America, the parents are not even involved in the children's lives.
 
 
-**[Matthew 1:18](/bible/matthew/1#v18)**  *[[28:40](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1720s)]*
+**[Matthew 1:18](/bible/matthew/1#v18)**  *[[30:02](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1802s)]*
 
 > <sup>[18](/bible/matthew/1#v18)</sup> Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - 'Before they came together': Christians say, oh, that means before they had sex. No, no, no: you must know the customs and laws of Israel. That's why I was mentioning Judges.
 
 
-**[Judges 14:10](/bible/judges/14#v10)**  *[[30:37](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1837s)]*
+**[Judges 14:10](/bible/judges/14#v10)**  *[[31:58](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1918s)]*
 
 > <sup>[10](/bible/judges/14#v10)</sup> So his father went down unto the woman: and Samson made there a feast; for so used the young men to do.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - Then you took the tokens of virginity, which was the sheets proving she was a virgin because her blood was on it, and gave it to the parents.
 
 
-**[Judges 15:1](/bible/judges/15#v1)**  *[[32:11](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1931s)]*
+**[Judges 15:1](/bible/judges/15#v1)**  *[[32:26](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1946s)]*
 
 > <sup>[1](/bible/judges/15#v1)</sup> But it came to pass within a while after, in the time of wheat harvest, that Samson visited his wife with a kid; and he said, I will go in to my wife into the chamber. But her father would not suffer him to go in.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - During the wedding feast there was a wedding chamber, a marriage chamber, waiting to consummate the marriage.
 
 
-**[Tobit 7:13-18](/bible/tobit/7#v13)**  *[[33:03](https://www.youtube.com/watch?v=g05iKJxYdyU&t=1983s)]*
+**[Tobit 7:13-18](/bible/tobit/7#v13)**  *[[33:54](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2034s)]*
 
 > <sup>[13](/bible/tobit/7#v13)</sup> Then he called his daughter Sara, and she came to her father, and he took her by the hand, and gave her to be wife to Tobias, saying, Behold, take her after the law of Moses, and lead her away to thy father. And he blessed them;
 >
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - During the feast of eating and drinking and partying, the husband and wife entered the wedding chamber to consummate the marriage. That is what the Israelites did during the wedding feast.
 
 
-**[Matthew 1:18-19](/bible/matthew/1#v18)**  *[[35:47](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2147s)]*
+**[Matthew 1:18-19](/bible/matthew/1#v18)**  *[[36:37](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2197s)]*
 
 > <sup>[18](/bible/matthew/1#v18)</sup> Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost.
 >
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - **Host:** Immaculate Conception is causing a lot of confusion. People just see that it is the Holy Spirit that put the seed in the womb, like Osiris and Isis.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[38:46](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2326s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[39:36](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2376s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - That's what most brothers often forget, or reject and refuse to acknowledge, and it is a heavy point. During the time of Moses we had judges and officers; if you did an injustice to your wife or wives, there was judges in your city at the gate that handled you.
 
 
-**[1 Timothy 3:2](/bible/1-timothy/3#v2)**  *[[43:12](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2592s)]*
+**[1 Timothy 3:2](/bible/1-timothy/3#v2)**  *[[44:59](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2699s)]*
 
 > <sup>[2](/bible/1-timothy/3#v2)</sup> A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach;
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
     The husband of one wife, having faithful children, not accused of riot or unruly.
 
 
-**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[45:37](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2737s)]*
+**[1 Corinthians 7:2](/bible/1-corinthians/7#v2)**  *[[46:06](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2766s)]*
 
 > <sup>[2](/bible/1-corinthians/7#v2)</sup> Nevertheless, to avoid fornication, let every man have his own wife, and let every woman have her own husband.
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - During the time of European domination, under Rome and even up until today, we are instructed that while we are under domination to have one wife.
 
 
-**[Matthew 19:28-29](/bible/matthew/19#v28)**  *[[45:37](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2737s)]*
+**[Matthew 19:28-29](/bible/matthew/19#v28)**  *[[46:54](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2814s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 >
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
     Treat the elder as a father, the younger men as brethren, the elder women as mothers, the younger as sisters: that is what the hundredfold father and mother means.
 
 
-**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[49:04](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2944s)]*
+**[Isaiah 4:1-2](/bible/isaiah/4#v1)**  *[[49:40](https://www.youtube.com/watch?v=g05iKJxYdyU&t=2980s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 >
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - **Host:** A lot of people ask me questions when it comes to marriage. I have one wife, and I want to stick to Timothy.
 
 
-**[Deuteronomy 18:18](/bible/deuteronomy/18#v18)**  *[[53:20](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3200s)]*
+**[Deuteronomy 18:18](/bible/deuteronomy/18#v18)**  *[[54:10](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3250s)]*
 
 > <sup>[18](/bible/deuteronomy/18#v18)</sup> I will raise them up a Prophet from among their brethren, like unto thee, and will put my words in his mouth; and he shall speak unto them all that I shall command him.
 
@@ -304,21 +304,21 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - So they're telling you they knew that Christ was the son of Joseph, like it says in Matthew chapter 1 verse 16.
 
 
-**[Matthew 1:16](/bible/matthew/1#v16)**  *[[59:24](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3564s)]*
+**[Matthew 1:16](/bible/matthew/1#v16)**  *[[59:30](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3570s)]*
 
 > <sup>[16](/bible/matthew/1#v16)</sup> And Jacob begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ.
 
 - Notice it gives you all of Joseph's forefathers: Joseph came from Jacob, which came from Matthan, which came from Eleazar, which came from Eliud, and it goes all the way back to Abraham, showing you that Joseph was of that holy line through Aminadab.
 
 
-**[Acts 2:30](/bible/acts/2#v30)**  *[[59:24](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3564s)]*
+**[Acts 2:30](/bible/acts/2#v30)**  *[[1:00:52](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3652s)]*
 
 > <sup>[30](/bible/acts/2#v30)</sup> Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne;
 
 - Most people read past the fruit of his loins. His loins is referring to his penis. What is the fruit that comes from the penis? The seed. It's telling you right there.
 
 
-**[Hebrews 2:16-17](/bible/hebrews/2#v16)**  *[[1:00:56](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3656s)]*
+**[Hebrews 2:16-17](/bible/hebrews/2#v16)**  *[[1:01:29](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3689s)]*
 
 > <sup>[16](/bible/hebrews/2#v16)</sup> For verily he took not on him the nature of angels; but he took on him the seed of Abraham.
 >
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - Wherefore in all things it behoved him to be made like unto his brethren. How were his brethren made?
 
 
-**[Matthew 13:55-56](/bible/matthew/13#v55)**  *[[1:02:06](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3726s)]*
+**[Matthew 13:55-56](/bible/matthew/13#v55)**  *[[1:03:01](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3781s)]*
 
 > <sup>[55](/bible/matthew/13#v55)</sup> Is not this the carpenter’s son? is not his mother called Mary? and his brethren, James, and Joses, and Simon, and Judas?
 >
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 - Christ was the firstborn of Mary, of Joseph. That's what people got to realize.
 
 
-**[Wisdom of Solomon 7:1-6](/bible/wisdom-of-solomon/7#v1)**  *[[1:04:34](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3874s)]*
+**[Wisdom of Solomon 7:1-6](/bible/wisdom-of-solomon/7#v1)**  *[[1:04:44](https://www.youtube.com/watch?v=g05iKJxYdyU&t=3884s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/7#v1)</sup> I myself also am a mortal man, like to all, and the offspring of him that was first made of the earth,
 >
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "faith", "marriage-family", "women"]
 
 ## In Closing
 
-*[[1:07:24](https://www.youtube.com/watch?v=g05iKJxYdyU&t=4044s)]* To all the Saints: hold fast to what you have. Stay faithful, stay strong, be vigilant and be diligent in the teaching of the gospel. Keep doing it; don't stop. And I pray for brothers and sisters in Libya, and not just Libya: there are slaves in Yemen and Saudi Arabia and in parts of Mauritania; they keep these things secret. And we ask the Lord to destroy our enemies, smite them hardly.
+*[[1:08:09](https://www.youtube.com/watch?v=g05iKJxYdyU&t=4089s)]* To all the Saints: hold fast to what you have. Stay faithful, stay strong, be vigilant and be diligent in the teaching of the gospel. Keep doing it; don't stop. And I pray for brothers and sisters in Libya, and not just Libya: there are slaves in Yemen and Saudi Arabia and in parts of Mauritania; they keep these things secret. And we ask the Lord to destroy our enemies, smite them hardly.
 
 ## Announcements & References
 

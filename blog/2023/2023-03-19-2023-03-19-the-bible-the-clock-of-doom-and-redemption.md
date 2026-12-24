@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 
 ## Introduction
 
-*[[10:08](https://www.youtube.com/watch?v=6xkB_epkR_w&t=608s)]* Brothers, how y'all doing this Sabbath day? Sisters, how are y'all doing? All praises. Anyway, we'll cover a lot of stuff today, Lord's will. So where we at? What are we talking about? Oh, today's class, write this down: The Bible: The Clock of Doom and Redemption.
+*[[10:29](https://www.youtube.com/watch?v=6xkB_epkR_w&t=629s)]* Brothers, how y'all doing this Sabbath day? Sisters, how are y'all doing? All praises. Anyway, we'll cover a lot of stuff today, Lord's will. So where we at? What are we talking about? Oh, today's class, write this down: The Bible: The Clock of Doom and Redemption.
 
 ## Scriptures Opened
 
-**[2 Esdras 14:5-6](/bible/2-esdras/14#v5)**  *[[12:15](https://www.youtube.com/watch?v=6xkB_epkR_w&t=735s)]*
+**[2 Esdras 14:5-6](/bible/2-esdras/14#v5)**  *[[13:26](https://www.youtube.com/watch?v=6xkB_epkR_w&t=806s)]*
 
 > <sup>[5](/bible/2-esdras/14#v5)</sup> And told him many wondrous things, and shewed him the secrets of the times, and the end; and commanded him, saying,
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - these shalt thou hide: Those are the parables, for example Deuteronomy 32, Genesis 49, Deuteronomy 33.
 
 
-**[2 Esdras 14:11-13](/bible/2-esdras/14#v11)**  *[[14:05](https://www.youtube.com/watch?v=6xkB_epkR_w&t=845s)]*
+**[2 Esdras 14:11-13](/bible/2-esdras/14#v11)**  *[[15:18](https://www.youtube.com/watch?v=6xkB_epkR_w&t=918s)]*
 
 > <sup>[11](/bible/2-esdras/14#v11)</sup> For the world is divided into twelve parts, and the ten parts of it are gone already, and half of a tenth part:
 
@@ -60,14 +60,14 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - I shall write all that hath been done in the world since the beginning: He says put the Holy Ghost to me and I'll write everything Moses wrote from Genesis, I'll write it all over again, because remember our records were burnt, destroyed.
 
 
-**[Wisdom of Solomon 7:18](/bible/wisdom-of-solomon/7#v18)**  *[[22:48](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1368s)]*
+**[Wisdom of Solomon 7:18](/bible/wisdom-of-solomon/7#v18)**  *[[24:02](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1442s)]*
 
 > <sup>[18](/bible/wisdom-of-solomon/7#v18)</sup> The beginning, ending, and midst of the times: the alterations of the turning of the sun, and the change of seasons:
 
 - The beginning, ending, and midst of the times: He understood the beginning of time, he understood the ending of time. Then look: in the midst of the times. Let's go into what we call the Middle Ages today. Solomon saw all of that during his time.
 
 
-**[Job 30:1](/bible/job/30#v1)**  *[[23:43](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1423s)]*
+**[Job 30:1](/bible/job/30#v1)**  *[[24:29](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1469s)]*
 
 > <sup>[1](/bible/job/30#v1)</sup> But now they that are younger than I have me in derision, whose fathers I would have disdained to have set with the dogs of my flock.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - whose fathers I would have disdained to have set with the dogs of my flock: That word disdain means hated. So Job was saying in the spirit, this group of people, they not good enough to sit with my dogs. Now this ain't hate speech, this is Bible.
 
 
-**[Job 30:6-8](/bible/job/30#v6)**  *[[25:27](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1527s)]*
+**[Job 30:6-8](/bible/job/30#v6)**  *[[26:31](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1591s)]*
 
 > <sup>[6](/bible/job/30#v6)</sup> To dwell in the clifts of the valleys, in caves of the earth, and in the rocks.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - they were viler than the earth: Now us just reading this, that's hatred. All we can do is tell you the prophecies of what the Bible is saying, whether you like it or not.
 
 
-**[2 Esdras 7:28-31](/bible/2-esdras/7#v28)**  *[[29:56](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1796s)]*
+**[2 Esdras 7:28-31](/bible/2-esdras/7#v28)**  *[[30:57](https://www.youtube.com/watch?v=6xkB_epkR_w&t=1857s)]*
 
 > <sup>[28](/bible/2-esdras/7#v28)</sup> For my son Jesus shall be revealed with those that be with him, and they that remain shall rejoice within four hundred years.
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - that shall die that is corrupt: Anyone that is corrupt in their sins shall die. That die is talking about that condemnation.
 
 
-**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[34:26](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2066s)]*
+**[Malachi 1:3-4](/bible/malachi/1#v3)**  *[[34:39](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2079s)]*
 
 > <sup>[3](/bible/malachi/1#v3)</sup> And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - The people against whom the Lord hath indignation for ever: Indignation means righteous anger forever. So notice it says the people. So when y'all teaching, you got to stress those two words, the people, not the person. The people: that's man, woman, boy, girl. Forever, brothers and sisters, forever.
 
 
-**[Revelation 13:3-7](/bible/revelation/13#v3)**  *[[39:42](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2382s)]*
+**[Revelation 13:3-7](/bible/revelation/13#v3)**  *[[40:34](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2434s)]*
 
 > <sup>[3](/bible/revelation/13#v3)</sup> And I saw one of his heads as it were wounded to death; and his deadly wound was healed: and all the world wondered after the beast.
 
@@ -172,11 +172,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "europe-dark-ages", "rome", "spain-
 - and to overcome them: That means to enslave us. Because the Crusaders was Esau.
 
 
-*[[48:08](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2888s)]* This is what Revelation 13 and 7 is: they made war with us, because we were the ones living throughout Europe as well as Africa. We were in Spain, Portugal, France, Germany, Netherlands. That was us. The castles that you see, all those were our castles, and this is evidence and proof that they came against us and fought against us. They made war against us.
+*[[49:13](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2953s)]* This is what Revelation 13 and 7 is: they made war with us, because we were the ones living throughout Europe as well as Africa. We were in Spain, Portugal, France, Germany, Netherlands. That was us. The castles that you see, all those were our castles, and this is evidence and proof that they came against us and fought against us. They made war against us.
 
 <div class="reading">
 
-Reading from the writing on an image (on screen)  *[[49:28](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2968s)]*
+Reading from the writing on an image (on screen)  *[[49:48](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2988s)]*
 
 > Wild men and Moors
 
@@ -185,14 +185,14 @@ Reading from the writing on an image (on screen)  *[[49:28](https://www.youtube.
 </div>
 
 
-**[Micah 1:1](/bible/micah/1#v1)**  *[[49:28](https://www.youtube.com/watch?v=6xkB_epkR_w&t=2968s)]*
+**[Micah 1:1](/bible/micah/1#v1)**  *[[50:15](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3015s)]*
 
 > <sup>[1](/bible/micah/1#v1)</sup> The word of the Lord that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.
 
 - Micah the Morasthite: See that? Morasthite means black. The root word there, Moor, is black. This is where the terminology Moor comes from, but you never learned that in Sunday school.
 
 
-*[[51:28](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3088s)]* As you see again, this is what the popes instituted: war against us. Get us out of Europe, get us out of Spain, get us out of Portugal, get us out of France, get us out of Germany.
+*[[51:38](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3098s)]* As you see again, this is what the popes instituted: war against us. Get us out of Europe, get us out of Spain, get us out of Portugal, get us out of France, get us out of Germany.
 
 <div class="reading">
 
@@ -209,11 +209,11 @@ Reading from the writing on an image (on screen)  *[[52:28](https://www.youtube.
 </div>
 
 
-*[[55:09](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3309s)]* I want these images to sink in, in your minds, in your children's minds, that we were the rulers of Europe. That was us, the Israelites. And yes, we were not in our right minds. Remember what we just read earlier: and all men that had life had died. So we were not keeping the Commandments. We were not being righteous during the Dark Ages at all.
+*[[55:42](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3342s)]* I want these images to sink in, in your minds, in your children's minds, that we were the rulers of Europe. That was us, the Israelites. And yes, we were not in our right minds. Remember what we just read earlier: and all men that had life had died. So we were not keeping the Commandments. We were not being righteous during the Dark Ages at all.
 
 <div class="reading">
 
-Reading from *The Jews and Moors in Spain* by Joseph Krauskopf  *[[56:08](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3368s)]*
+Reading from *The Jews and Moors in Spain* by Joseph Krauskopf  *[[56:46](https://www.youtube.com/watch?v=6xkB_epkR_w&t=3406s)]*
 
 > On the 2nd day of January, 1481, the Inquisition commenced operation in the city of Seville, with Thomas de Torquemada as Inquisitor General of Castile and Aragon.
 
@@ -246,11 +246,11 @@ Reading from *The Jews and Moors in Spain* by Joseph Krauskopf  *[[56:08](https:
 </div>
 
 
-*[[1:10:27](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4227s)]* This is what they did when they took our children: baptized our kids, and our children became slaves. And I remember when I was in school we had art class, they would show us images like this, but they never told us our people were slaves. These were the Jew slaves, the Judean slaves for Esau, that were baptized as Christians. This is what Revelation 13 7 is talking about.
+*[[1:10:53](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4253s)]* This is what they did when they took our children: baptized our kids, and our children became slaves. And I remember when I was in school we had art class, they would show us images like this, but they never told us our people were slaves. These were the Jew slaves, the Judean slaves for Esau, that were baptized as Christians. This is what Revelation 13 7 is talking about.
 
 <div class="reading">
 
-Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:40](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4420s)]*
+Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:14:26](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4466s)]*
 
 > The spirituals never sing of African rivers; it's always the Jordan or the Red Sea. They don't sing about African chiefs or kings; it's David or Moses or some other Jewish characters from the Bible.
 
@@ -259,7 +259,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:40](https:/
 </div>
 
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[1:14:36](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4476s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[1:14:58](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4498s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -268,7 +268,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:40](https:/
 
 <div class="reading">
 
-Reading from a bust of the Savior (on screen)  *[[1:15:22](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4522s)]*
+Reading from a bust of the Savior (on screen)  *[[1:15:37](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4537s)]*
 
 > It is an open secret that Cesare Borgia, the son of Pope Alexander, had posed for it.
 
@@ -277,7 +277,7 @@ Reading from a bust of the Savior (on screen)  *[[1:15:22](https://www.youtube.c
 </div>
 
 
-**[Revelation 13:8](/bible/revelation/13#v8)**  *[[1:16:14](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4574s)]*
+**[Revelation 13:8](/bible/revelation/13#v8)**  *[[1:16:59](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4619s)]*
 
 > <sup>[8](/bible/revelation/13#v8)</sup> And all that dwell upon the earth shall worship him, whose names are not written in the book of life of the Lamb slain from the foundation of the world.
 
@@ -286,7 +286,7 @@ Reading from a bust of the Savior (on screen)  *[[1:15:22](https://www.youtube.c
 - whose names are not written in the book of life: That's the people that will never repent and change their life.
 
 
-**[Matthew 20:1](/bible/matthew/20#v1)**  *[[1:17:09](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4629s)]*
+**[Matthew 20:1](/bible/matthew/20#v1)**  *[[1:17:29](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4649s)]*
 
 > <sup>[1](/bible/matthew/20#v1)</sup> For the kingdom of heaven is like unto a man that is an householder, which went out early in the morning to hire labourers into his vineyard.
 
@@ -299,7 +299,7 @@ Reading from a bust of the Savior (on screen)  *[[1:15:22](https://www.youtube.c
     So the vineyard of the Lord of hosts is the house of Israel.
 
 
-**[Matthew 20:6](/bible/matthew/20#v6)**  *[[1:18:49](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4729s)]*
+**[Matthew 20:6](/bible/matthew/20#v6)**  *[[1:18:55](https://www.youtube.com/watch?v=6xkB_epkR_w&t=4735s)]*
 
 > <sup>[6](/bible/matthew/20#v6)</sup> And about the eleventh hour he went out, and found others standing idle, and saith unto them, Why stand ye here all the day idle?
 
@@ -308,7 +308,7 @@ Reading from a bust of the Savior (on screen)  *[[1:15:22](https://www.youtube.c
 
 <div class="reading">
 
-Reading from a Bulletin of the Atomic Scientists press release (on screen)  *[[1:23:21](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5001s)]*
+Reading from a Bulletin of the Atomic Scientists press release (on screen)  *[[1:23:55](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5035s)]*
 
 > Doomsday Clock set at 90 seconds to midnight
 
@@ -317,7 +317,7 @@ Reading from a Bulletin of the Atomic Scientists press release (on screen)  *[[1
 </div>
 
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:24:20](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5060s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:24:51](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5091s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -339,7 +339,7 @@ Reading from a *Haaretz* article (on screen)  *[[1:28:30](https://www.youtube.co
 </div>
 
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:37:03](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5823s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[1:37:22](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5842s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -348,21 +348,21 @@ Reading from a *Haaretz* article (on screen)  *[[1:28:30](https://www.youtube.co
 - until a time and times and the dividing of time: That's 350 years. Three and a half, 3.5, 350 years.
 
 
-**[Revelation 12:12](/bible/revelation/12#v12)**  *[[1:37:56](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5876s)]*
+**[Revelation 12:12](/bible/revelation/12#v12)**  *[[1:38:11](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5891s)]*
 
 > <sup>[12](/bible/revelation/12#v12)</sup> Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
 
 - the devil is come down unto you: The devil knows he has a short time, and the Lord has prophesied unto all of us that he's going to come down with great wrath. Don't think it's gonna be a walk in the park.
 
 
-**[Matthew 16:3](/bible/matthew/16#v3)**  *[[1:39:00](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5940s)]*
+**[Matthew 16:3](/bible/matthew/16#v3)**  *[[1:38:50](https://www.youtube.com/watch?v=6xkB_epkR_w&t=5930s)]*
 
 > <sup>[3](/bible/matthew/16#v3)</sup> And in the morning, It will be foul weather to day: for the sky is red and lowring. O ye hypocrites, ye can discern the face of the sky; but can ye not discern the signs of the times?
 
 - can ye not discern the signs of the times: This is how we have to gauge our time. So Christ is telling us to look, look at what's happening in the world, to discern where we're at according to the word of God.
 
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[1:40:36](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6036s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[1:40:42](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6042s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
@@ -371,7 +371,7 @@ Reading from a *Haaretz* article (on screen)  *[[1:28:30](https://www.youtube.co
 - and earthquakes, in divers places: We saw earthquakes in Syria and Turkey recently, in many places.
 
 
-**[Revelation 6:5-6](/bible/revelation/6#v5)**  *[[1:41:25](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6085s)]*
+**[Revelation 6:5-6](/bible/revelation/6#v5)**  *[[1:41:19](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6079s)]*
 
 > <sup>[5](/bible/revelation/6#v5)</sup> And when he had opened the third seal, I heard the third beast say, Come and see. And I beheld, and lo a black horse; and he that sat on him had a pair of balances in his hand.
 
@@ -384,7 +384,7 @@ Reading from a *Haaretz* article (on screen)  *[[1:28:30](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6240s)]*
+Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:58](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6298s)]*
 
 > An astonishing epic of global discovery, imperial ambition, and the birth of America
 
@@ -393,7 +393,7 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 </div>
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:45:13](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6313s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:45:23](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6323s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -404,7 +404,7 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 - with the beasts of the earth: Write this word down: zoonosis. One time it was a literal beast. What they do now is take animal DNA and splice it with human DNA to make viruses. That's what they do. It's called zoonosis.
 
 
-**[2 Esdras 5:42](/bible/2-esdras/5#v42)**  *[[1:48:04](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6484s)]*
+**[2 Esdras 5:42](/bible/2-esdras/5#v42)**  *[[1:48:37](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6517s)]*
 
 > <sup>[42](/bible/2-esdras/5#v42)</sup> And he said unto me, I will liken my judgment unto a ring: like as there is no slackness of the last, even so there is no swiftness of the first.
 
@@ -421,14 +421,14 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 - I will liken my judgment unto a ring: A ring constantly goes around. Spain, Portugal, now we're in America. It's still on us. That's why in Jeremiah he said, is Israel a home-born slave? Because every time you open the Bible, the Israelites are in captivity. Why? Because we keep breaking God's laws.
 
 
-**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:50:43](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6643s)]*
+**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:51:17](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6677s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
 - judgment must begin at the house of God: What about the other nations? We ain't get to the other nations yet. We're talking about our people. The Apostle Peter says judgment must begin with the house of God. No matter how you go throughout the Bible, God's judgment starts with the Israelites, then once he gets the Israelites, then he gets the other nations. The problem is we keep getting judged over and over.
 
 
-**[Isaiah 10:1-2](/bible/isaiah/10#v1)**  *[[1:51:37](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6697s)]*
+**[Isaiah 10:1-2](/bible/isaiah/10#v1)**  *[[1:52:17](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6737s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -441,21 +441,21 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 - to take away the right from the poor of my people: That's what we mentioned in brief, what's happening in Mississippi. They're making the state police join with the local police, a new magistrate being set up, with five permanent judges, not appointed but picked by the social elites. They bring Jim Crow right now, but the goal is slavery.
 
 
-**[Acts 5:40](/bible/acts/5#v40)**  *[[1:55:56](https://www.youtube.com/watch?v=6xkB_epkR_w&t=6956s)]*
+**[Acts 5:40](/bible/acts/5#v40)**  *[[1:56:42](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7002s)]*
 
 > <sup>[40](/bible/acts/5#v40)</sup> And to him they agreed: and when they had called the apostles, and beaten them, they commanded that they should not speak in the name of Jesus, and let them go.
 
 - they commanded that they should not speak in the name of Jesus: They made decrees not to preach or teach in the name of Jesus. It was true back then. They're going to do the same today.
 
 
-**[Acts 8:1](/bible/acts/8#v1)**  *[[1:56:51](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7011s)]*
+**[Acts 8:1](/bible/acts/8#v1)**  *[[1:57:15](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7035s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
 - except the apostles: So the apostles stuck together, everybody else got scattered. This is how we know IUIC is not going to last forever. Very temporary. That's why when we're teaching you all, you better get it while you can get it. Those of you that got it, when you get scattered, you better keep preaching and teaching the word of the Most High.
 
 
-**[Acts 9:1-2](/bible/acts/9#v1)**  *[[1:57:42](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7062s)]*
+**[Acts 9:1-2](/bible/acts/9#v1)**  *[[1:58:06](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7086s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 >
@@ -466,7 +466,7 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 - whether they were men or women: Listen good, sisters. You get no pass in these last days.
 
 
-**[Acts 12:1-2](/bible/acts/12#v1)**  *[[1:59:15](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7155s)]*
+**[Acts 12:1-2](/bible/acts/12#v1)**  *[[1:59:22](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7162s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -475,7 +475,7 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 > <sup>[2](/bible/acts/12#v2)</sup> And he killed James the brother of John with the sword.
 
 
-**[2 Esdras 4:35-37](/bible/2-esdras/4#v35)**  *[[2:00:09](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7209s)]*
+**[2 Esdras 4:35-37](/bible/2-esdras/4#v35)**  *[[2:00:25](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7225s)]*
 
 > <sup>[35](/bible/2-esdras/4#v35)</sup> Did not the souls also of the righteous ask question of these things in their chambers, saying, How long shall I hope on this fashion? when cometh the fruit of the floor of our reward?
 
@@ -496,7 +496,7 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 - he doth not move nor stir them: We can't rush the Lord. He has everything balanced perfectly. We can't rush him. Sure, we can pray for a shorter time, that's all we can do, but he said he will not be stirred up. We can't force him to go quicker.
 
 
-**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[2:05:01](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7501s)]*
+**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[2:05:54](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7554s)]*
 
 > <sup>[3](/bible/revelation/7#v3)</sup> Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.
 
@@ -509,7 +509,7 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 - an hundred and forty and four thousand: That's a part of the seeds that we read about in Esdras. The Lord is looking for that number. We read about the 11th hour in Matthew 20. One hour left. Now we're waking up, and it's a remnant of seeds that have to be sealed, meaning they got to learn the laws of God, apply the laws.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[2:06:38](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7598s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[2:07:28](https://www.youtube.com/watch?v=6xkB_epkR_w&t=7648s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -541,11 +541,11 @@ Reading from *The Fourth Part of the World* (book cover, on screen)  *[[1:44:00]
 
 *[[2:15:08](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8108s)]* **In The News: The official in the hearing: "For us it's not about the ideology, it's about the violence."** — He said for us it's not about the ideology, it's about the violence. That's a lie. That's a lie.
 
-*[[2:18:37](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8317s)]* **In The News: The official later: "Those individuals were associated themselves with something called the Black Hebrew Israelite."** — There's no association between what happened in Jersey City with any Israelite group at all. At all.
+*[[2:19:03](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8343s)]* **In The News: The official later: "Those individuals were associated themselves with something called the Black Hebrew Israelite."** — There's no association between what happened in Jersey City with any Israelite group at all. At all.
 
 <div class="reading">
 
-Reading from an FBI guide on racially motivated violent extremism, 2020 (on screen)  *[[2:20:27](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8427s)]*
+Reading from an FBI guide on racially motivated violent extremism, 2020 (on screen)  *[[2:22:05](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8525s)]*
 
 > Some RMVEs who adhere to Black Hebrew Israelite (BHI) religious teachings interpret these beliefs to justify violence and use anti-Semitic rhetoric as justification for violence
 
@@ -556,9 +556,9 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 
 *[[2:24:23](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8663s)]* **In The News: A Tampa news report: "Florida lawmakers say this legislation is a direct response to the rise in anti-Semitism."** — When Esau talks, they'll say hate speech, and everybody would say, yeah, hate is bad. Then they'll say violence, and everybody go, yeah, violence is bad, you shouldn't be hurting people. Then they'll throw in subtly speech, and nobody catches that word: any kind of speech in terms of anti-Semitism, or handing out flyers. But then they go, huh, we got him.
 
-*[[2:25:56](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8756s)]* **In The News: The report goes on: "This bill will make these hate speech offenses a third felony."** — She threw that in real quick: hate speech offenses. What do you mean, speech? Nobody in here is saying hey, go kill people. It's beyond that. It's saying you're not the real Jews of the Bible. Falls under that.
+*[[2:26:02](https://www.youtube.com/watch?v=6xkB_epkR_w&t=8762s)]* **In The News: The report goes on: "This bill will make these hate speech offenses a third felony."** — She threw that in real quick: hate speech offenses. What do you mean, speech? Nobody in here is saying hey, go kill people. It's beyond that. It's saying you're not the real Jews of the Bible. Falls under that.
 
-**[Matthew 10:17-18](/bible/matthew/10#v17)**  *[[2:51:05](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10265s)]*
+**[Matthew 10:17-18](/bible/matthew/10#v17)**  *[[2:51:27](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10287s)]*
 
 > <sup>[17](/bible/matthew/10#v17)</sup> But beware of men: for they will deliver you up to the councils, and they will scourge you in their synagogues;
 
@@ -571,7 +571,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - for a testimony against them and the Gentiles: So when they bring us before their governors, what a great day that's going to be. We're going to testify against them and the Gentiles.
 
 
-**[Matthew 10:21-22](/bible/matthew/10#v21)**  *[[2:52:01](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10321s)]*
+**[Matthew 10:21-22](/bible/matthew/10#v21)**  *[[2:52:29](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10349s)]*
 
 > <sup>[21](/bible/matthew/10#v21)</sup> And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death.
 
@@ -586,7 +586,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - he that endureth to the end shall be saved: No matter what, brothers, no matter what, sisters, we must endure what we're about to go through.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:53:34](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10414s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:54:24](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10464s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -601,7 +601,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - Then shall they be known, who are my chosen: So in this coming mayhem that's about to happen, the Lord said I'm going to reveal whom I chosen are, because only the chosen is going to endure this. Everybody else is going to kick rocks and run, head for the hills, and betray. You're gonna turn tail and betray the Son of God. Somebody's sitting here right now.
 
 
-**[Joel 2:17](/bible/joel/2#v17)**  *[[2:55:30](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10530s)]*
+**[Joel 2:17](/bible/joel/2#v17)**  *[[2:55:44](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10544s)]*
 
 > <sup>[17](/bible/joel/2#v17)</sup> Let the priests, the ministers of the Lord, weep between the porch and the altar, and let them say, Spare thy people, O Lord, and give not thine heritage to reproach, that the heathen should rule over them: wherefore should they say among the people, Where is their God?
 
@@ -610,7 +610,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - Where is their God: They're going to say, where is their God? Where's their God? We arrested them, we're persecuting them, we're killing them. Where's their God?
 
 
-**[Joel 2:20](/bible/joel/2#v20)**  *[[2:57:19](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10639s)]*
+**[Joel 2:20](/bible/joel/2#v20)**  *[[2:57:16](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10636s)]*
 
 > <sup>[20](/bible/joel/2#v20)</sup> But I will remove far off from you the northern army, and will drive him into a land barren and desolate, with his face toward the east sea, and his hinder part toward the utmost sea, and his stink shall come up, and his ill savour shall come up, because he hath done great things.
 
@@ -621,7 +621,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - his hinder part toward the utmost sea: So while we're getting persecuted, the Lord is going to intervene, based on that fasting that we do, and he's going to cause something to happen in the land of Israel, where the northern army is going to have to go over there and leave us alone.
 
 
-**[Jeremiah 25:18](/bible/jeremiah/25#v18)**  *[[2:59:44](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10784s)]*
+**[Jeremiah 25:18](/bible/jeremiah/25#v18)**  *[[3:00:10](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10810s)]*
 
 > <sup>[18](/bible/jeremiah/25#v18)</sup> To wit, Jerusalem, and the cities of Judah, and the kings thereof, and the princes thereof, to make them a desolation, an astonishment, an hissing, and a curse; as it is this day;
 
@@ -632,7 +632,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - and a curse; as it is this day: We're a curse right now, as it is this present day. Now he's going to get to the other nations, because we had to get judged first, and we have been judged first.
 
 
-**[Jeremiah 25:20](/bible/jeremiah/25#v20)**  *[[3:00:33](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10833s)]*
+**[Jeremiah 25:20](/bible/jeremiah/25#v20)**  *[[3:01:00](https://www.youtube.com/watch?v=6xkB_epkR_w&t=10860s)]*
 
 > <sup>[20](/bible/jeremiah/25#v20)</sup> And all the mingled people, and all the kings of the land of Uz, and all the kings of the land of the Philistines, and Ashkelon, and Azzah, and Ekron, and the remnant of Ashdod,
 
@@ -643,7 +643,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - and Azzah: Write this down: Gaza.
 
 
-**[Jeremiah 25:25-26](/bible/jeremiah/25#v25)**  *[[3:09:40](https://www.youtube.com/watch?v=6xkB_epkR_w&t=11380s)]*
+**[Jeremiah 25:25-26](/bible/jeremiah/25#v25)**  *[[3:09:44](https://www.youtube.com/watch?v=6xkB_epkR_w&t=11384s)]*
 
 > <sup>[25](/bible/jeremiah/25#v25)</sup> And all the kings of Zimri, and all the kings of Elam, and all the kings of the Medes,
 
@@ -664,7 +664,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
     So Sheshach makes reference to Babylon.
 
 
-**[Jeremiah 25:29-30](/bible/jeremiah/25#v29)**  *[[3:15:39](https://www.youtube.com/watch?v=6xkB_epkR_w&t=11739s)]*
+**[Jeremiah 25:29-30](/bible/jeremiah/25#v29)**  *[[3:15:36](https://www.youtube.com/watch?v=6xkB_epkR_w&t=11736s)]*
 
 > <sup>[29](/bible/jeremiah/25#v29)</sup> For, lo, I begin to bring evil on the city which is called by my name, and should ye be utterly unpunished? Ye shall not be unpunished: for I will call for a sword upon all the inhabitants of the earth, saith the Lord of hosts.
 
@@ -675,7 +675,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - Therefore prophesy thou against them all these words: The Lord commands us. This has nothing to do with hatred. He said prophesy all these words. All these nations are going down, every last one of you.
 
 
-**[2 Esdras 6:8-10](/bible/2-esdras/6#v8)**  *[[3:18:04](https://www.youtube.com/watch?v=6xkB_epkR_w&t=11884s)]*
+**[2 Esdras 6:8-10](/bible/2-esdras/6#v8)**  *[[3:18:58](https://www.youtube.com/watch?v=6xkB_epkR_w&t=11938s)]*
 
 > <sup>[8](/bible/2-esdras/6#v8)</sup> And he said unto me, From Abraham unto Isaac, when Jacob and Esau were born of him, Jacob’s hand held first the heel of Esau.
 
@@ -692,7 +692,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - The hand of man is betwixt the heel and the hand: That's the other nations. They don't matter in this great war. This whole thing is about the battle between Jacob and Esau.
 
 
-**[2 Esdras 11:39-46](/bible/2-esdras/11#v39)**  *[[3:21:18](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12078s)]*
+**[2 Esdras 11:39-46](/bible/2-esdras/11#v39)**  *[[3:21:59](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12119s)]*
 
 > <sup>[39](/bible/2-esdras/11#v39)</sup> Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them?
 
@@ -725,7 +725,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - That all the earth may be refreshed: You hear what God is saying? When they go down, the earth shall be refreshed. I know it might sound hard. I think some of you like oppression. Some of you like captivity.
 
 
-**[Job 14:4-5](/bible/job/14#v4)**  *[[3:26:09](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12369s)]*
+**[Job 14:4-5](/bible/job/14#v4)**  *[[3:26:30](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12390s)]*
 
 > <sup>[4](/bible/job/14#v4)</sup> Who can bring a clean thing out of an unclean? not one.
 
@@ -738,7 +738,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - thou hast appointed his bounds that he cannot pass: The white man cannot pass the bounds that God has set for him. His days are numbered, brothers. His days are numbered, sisters.
 
 
-**[Job 21:18-19](/bible/job/21#v18)**  *[[3:27:42](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12462s)]*
+**[Job 21:18-19](/bible/job/21#v18)**  *[[3:28:20](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12500s)]*
 
 > <sup>[18](/bible/job/21#v18)</sup> They are as stubble before the wind, and as chaff that the storm carrieth away.
 
@@ -757,7 +757,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - God layeth up his iniquity for his children: Although your ancestors did it, the children go and pay. That's what the Bible says.
 
 
-**[Psalms 37:19-20](/bible/psalms/37#v19)**  *[[3:32:39](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12759s)]*
+**[Psalms 37:19-20](/bible/psalms/37#v19)**  *[[3:33:20](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12800s)]*
 
 > <sup>[19](/bible/psalms/37#v19)</sup> They shall not be ashamed in the evil time: and in the days of famine they shall be satisfied.
 
@@ -768,7 +768,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - into smoke shall they consume away: Our enemy is going to be consumed away with thermonuclear fire, with the fire of God on this earth.
 
 
-**[2 Esdras 7:43-45](/bible/2-esdras/7#v43)**  *[[3:33:27](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12807s)]*
+**[2 Esdras 7:43-45](/bible/2-esdras/7#v43)**  *[[3:34:11](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12851s)]*
 
 > <sup>[43](/bible/2-esdras/7#v43)</sup> But the day of doom shall be the end of this time, and the beginning of the immortality for to come, wherein corruption is past,
 
@@ -785,7 +785,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - nor to oppress him that hath gotten the victory: We're going to have the victory. Nobody ever is going to oppress us ever again.
 
 
-**[2 Esdras 9:1-2](/bible/2-esdras/9#v1)**  *[[3:36:34](https://www.youtube.com/watch?v=6xkB_epkR_w&t=12994s)]*
+**[2 Esdras 9:1-2](/bible/2-esdras/9#v1)**  *[[3:36:41](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13001s)]*
 
 > <sup>[1](/bible/2-esdras/9#v1)</sup> He answered me then, and said, Measure thou the time diligently in itself: and when thou seest part of the signs past, which I have told thee before,
 
@@ -796,7 +796,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - the Highest will begin to visit the world which he made: The Lord is sending his angels to visit this world which he made.
 
 
-**[Hebrews 3:15](/bible/hebrews/3#v15)**  *[[3:37:23](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13043s)]*
+**[Hebrews 3:15](/bible/hebrews/3#v15)**  *[[3:37:35](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13055s)]*
 
 > <sup>[15](/bible/hebrews/3#v15)</sup> While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation.
 
@@ -805,7 +805,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 - harden not your hearts: Some of y'all right now got your plan, a meeting of adultery, a fornication meeting after class. Don't harden your hearts. You're being warned. Y'all better repent now. Repent today.
 
 
-**[Psalms 119:60](/bible/psalms/119#v60)**  *[[3:38:10](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13090s)]*
+**[Psalms 119:60](/bible/psalms/119#v60)**  *[[3:38:18](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13098s)]*
 
 > <sup>[60](/bible/psalms/119#v60)</sup> I made haste, and delayed not to keep thy commandments.
 
@@ -814,7 +814,7 @@ Reading from an FBI guide on racially motivated violent extremism, 2020 (on scre
 
 ## In Closing
 
-*[[3:38:10](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13090s)]* Brothers, what time is it? What time is it? Who's the king? Who's the king? And with that we say shalom.
+*[[3:38:39](https://www.youtube.com/watch?v=6xkB_epkR_w&t=13119s)]* Brothers, what time is it? What time is it? Who's the king? Who's the king? And with that we say shalom.
 
 ---
 

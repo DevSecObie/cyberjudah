@@ -21,21 +21,21 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 
 ## Scriptures Opened
 
-**[1 John 5:7](/bible/1-john/5#v7)**  *[[1:10](https://www.youtube.com/watch?v=2O_hrf78xoU&t=70s)]*
+**[1 John 5:7](/bible/1-john/5#v7)**  *[[1:13](https://www.youtube.com/watch?v=2O_hrf78xoU&t=73s)]*
 
 > <sup>[7](/bible/1-john/5#v7)</sup> For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.
 
 - For there are three that bear record in heaven: So it says the father is one. The word is another that bear record. And the Holy Ghost, the Holy Ghost also bears record. So we know as God the Father who was the father of Jesus Christ the son.
 
 
-**[2 John 1:3](/bible/2-john/1#v3)**  *[[1:10](https://www.youtube.com/watch?v=2O_hrf78xoU&t=70s)]*
+**[2 John 1:3](/bible/2-john/1#v3)**  *[[1:44](https://www.youtube.com/watch?v=2O_hrf78xoU&t=104s)]*
 
 > <sup>[3](/bible/2-john/1#v3)</sup> Grace be with you, mercy, and peace, from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love.
 
 - the Son of the Father, in truth and love: Interesting. Two sound like two different entities in this verse. God says God the father and from the Lord Jesus Christ who was the son of the father. Are Father and Son the same person?
 
 
-**[John 1:1-2](/bible/john/1#v1)**  *[[2:12](https://www.youtube.com/watch?v=2O_hrf78xoU&t=132s)]*
+**[John 1:1-2](/bible/john/1#v1)**  *[[2:54](https://www.youtube.com/watch?v=2O_hrf78xoU&t=174s)]*
 
 > <sup>[1](/bible/john/1#v1)</sup> In the beginning was the Word, and the Word was with God, and the Word was God.
 
@@ -46,14 +46,14 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - The same was in the beginning with God: That same word was in the beginning, that he was God and was with God.
 
 
-**[John 1:14](/bible/john/1#v14)**  *[[3:07](https://www.youtube.com/watch?v=2O_hrf78xoU&t=187s)]*
+**[John 1:14](/bible/john/1#v14)**  *[[3:13](https://www.youtube.com/watch?v=2O_hrf78xoU&t=193s)]*
 
 > <sup>[14](/bible/john/1#v14)</sup> And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
 
 - the glory as of the only begotten of the Father: Only begotten means a child. So once again Christ is that word.
 
 
-**[Acts 7:51](/bible/acts/7#v51)**  *[[4:04](https://www.youtube.com/watch?v=2O_hrf78xoU&t=244s)]*
+**[Acts 7:51](/bible/acts/7#v51)**  *[[4:45](https://www.youtube.com/watch?v=2O_hrf78xoU&t=285s)]*
 
 > <sup>[51](/bible/acts/7#v51)</sup> Ye stiffnecked and uncircumcised in heart and ears, ye do always resist the Holy Ghost: as your fathers did, so do ye.
 
@@ -62,14 +62,14 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - ye do always resist the Holy Ghost: So you do always resist the Holy Ghost as your fathers did resist it, so do you.
 
 
-**[Acts 7:53](/bible/acts/7#v53)**  *[[5:06](https://www.youtube.com/watch?v=2O_hrf78xoU&t=306s)]*
+**[Acts 7:53](/bible/acts/7#v53)**  *[[5:39](https://www.youtube.com/watch?v=2O_hrf78xoU&t=339s)]*
 
 > <sup>[53](/bible/acts/7#v53)</sup> Who have received the law by the disposition of angels, and have not kept it.
 
 - Who have received the law by the disposition of angels, and have not kept it: So the Holy Ghost is what? There you go.
 
 
-**[1 John 5:7-8](/bible/1-john/5#v7)**  *[[5:54](https://www.youtube.com/watch?v=2O_hrf78xoU&t=354s)]*
+**[1 John 5:7-8](/bible/1-john/5#v7)**  *[[6:03](https://www.youtube.com/watch?v=2O_hrf78xoU&t=363s)]*
 
 > <sup>[7](/bible/1-john/5#v7)</sup> For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - and these three agree in one: Verse eight explains verse seven about them being one. They all agree in one cuz they're all saying the exact same thing that the Father, the Word and the Holy Ghost is saying.
 
 
-**[John 17:20-23](/bible/john/17#v20)**  *[[6:45](https://www.youtube.com/watch?v=2O_hrf78xoU&t=405s)]*
+**[John 17:20-23](/bible/john/17#v20)**  *[[7:22](https://www.youtube.com/watch?v=2O_hrf78xoU&t=442s)]*
 
 > <sup>[20](/bible/john/17#v20)</sup> Neither pray I for these alone, but for them also which shall believe on me through their word;
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - and hast loved them, as thou hast loved me: Who sent him? Who loved him? The word thou means you, right? So it's not me.
 
 
-**[John 10:30](/bible/john/10#v30)**  *[[9:22](https://www.youtube.com/watch?v=2O_hrf78xoU&t=562s)]*
+**[John 10:30](/bible/john/10#v30)**  *[[10:47](https://www.youtube.com/watch?v=2O_hrf78xoU&t=647s)]*
 
 > <sup>[30](/bible/john/10#v30)</sup> I and my Father are one.
 
@@ -112,42 +112,42 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 
 *[[11:17](https://www.youtube.com/watch?v=2O_hrf78xoU&t=677s)]* The Old Testament calls it knit as one man. When you reading Judges it says the Israelites, when we fought against Benjamin, unfortunately against Benjamin, say that Israel was knit together as one man, meaning in one accord.
 
-**[Judges 20:8](/bible/judges/20#v8)**  *[[11:17](https://www.youtube.com/watch?v=2O_hrf78xoU&t=677s)]*
+**[Judges 20:8](/bible/judges/20#v8)**  *[[11:42](https://www.youtube.com/watch?v=2O_hrf78xoU&t=702s)]*
 
 > <sup>[8](/bible/judges/20#v8)</sup> And all the people arose as one man, saying, We will not any of us go to his tent, neither will we any of us turn into his house.
 
 - And all the people arose as one man: As one, like his father and the son are one.
 
 
-**[Judges 20:11](/bible/judges/20#v11)**  *[[11:17](https://www.youtube.com/watch?v=2O_hrf78xoU&t=677s)]*
+**[Judges 20:11](/bible/judges/20#v11)**  *[[11:56](https://www.youtube.com/watch?v=2O_hrf78xoU&t=716s)]*
 
 > <sup>[11](/bible/judges/20#v11)</sup> So all the men of Israel were gathered against the city, knit together as one man.
 
 - knit together as one man: What, they Transformers? What, they turn into a robot, a giant robot together? No. It means they all work together as one, not turn to Voltron.
 
 
-**[Exodus 2:23](/bible/exodus/2#v23)**  *[[12:04](https://www.youtube.com/watch?v=2O_hrf78xoU&t=724s)]*
+**[Exodus 2:23](/bible/exodus/2#v23)**  *[[12:31](https://www.youtube.com/watch?v=2O_hrf78xoU&t=751s)]*
 
 > <sup>[23](/bible/exodus/2#v23)</sup> And it came to pass in process of time, that the king of Egypt died: and the children of Israel sighed by reason of the bondage, and they cried, and their cry came up unto God by reason of the bondage.
 
 - and the children of Israel sighed by reason of the bondage: It got harder and harder.
 
 
-**[Exodus 2:25](/bible/exodus/2#v25)**  *[[13:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=780s)]*
+**[Exodus 2:25](/bible/exodus/2#v25)**  *[[13:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=791s)]*
 
 > <sup>[25](/bible/exodus/2#v25)</sup> And God looked upon the children of Israel, and God had respect unto them.
 
 - And God looked upon the children of Israel, and God had respect unto them: God do respect their persons when it comes to his own people. God had respect unto Israel.
 
 
-**[Exodus 3:2](/bible/exodus/3#v2)**  *[[13:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=780s)]*
+**[Exodus 3:2](/bible/exodus/3#v2)**  *[[13:37](https://www.youtube.com/watch?v=2O_hrf78xoU&t=817s)]*
 
 > <sup>[2](/bible/exodus/3#v2)</sup> And the angel of the Lord appeared unto him in a flame of fire out of the midst of a bush: and he looked, and, behold, the bush burned with fire, and the bush was not consumed.
 
 - And the angel of the Lord appeared unto him: This is the Angel of the Lord.
 
 
-**[Exodus 3:4-6](/bible/exodus/3#v4)**  *[[13:46](https://www.youtube.com/watch?v=2O_hrf78xoU&t=826s)]*
+**[Exodus 3:4-6](/bible/exodus/3#v4)**  *[[14:01](https://www.youtube.com/watch?v=2O_hrf78xoU&t=841s)]*
 
 > <sup>[4](/bible/exodus/3#v4)</sup> And when the Lord saw that he turned aside to see, God called unto him out of the midst of the bush, and said, Moses, Moses. And he said, Here am I.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - for he was afraid to look upon God: Interesting. Afraid to look upon God.
 
 
-**[Joshua 5:13-15](/bible/joshua/5#v13)**  *[[14:34](https://www.youtube.com/watch?v=2O_hrf78xoU&t=874s)]*
+**[Joshua 5:13-15](/bible/joshua/5#v13)**  *[[15:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=911s)]*
 
 > <sup>[13](/bible/joshua/5#v13)</sup> And it came to pass, when Joshua was by Jericho, that he lifted up his eyes and looked, and, behold, there stood a man over against him with his sword drawn in his hand: and Joshua went unto him, and said unto him, Art thou for us, or for our adversaries?
 
@@ -181,21 +181,21 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - Loose thy shoe from off thy foot: See, the same exact thing he said to Moses. The same person in the bush happened to say the same thing to Joshua. Interesting. It wasn't Heavenly Father standing in front of Joshua, he would have died immediately. We'll get into that later.
 
 
-**[Acts 7:30](/bible/acts/7#v30)**  *[[16:20](https://www.youtube.com/watch?v=2O_hrf78xoU&t=980s)]*
+**[Acts 7:30](/bible/acts/7#v30)**  *[[17:12](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1032s)]*
 
 > <sup>[30](/bible/acts/7#v30)</sup> And when forty years were expired, there appeared to him in the wilderness of mount Sina an angel of the Lord in a flame of fire in a bush.
 
 - an angel of the Lord in a flame of fire in a bush: So this is Stephen repeating the history that took place.
 
 
-**[Acts 7:35](/bible/acts/7#v35)**  *[[17:17](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1037s)]*
+**[Acts 7:35](/bible/acts/7#v35)**  *[[17:40](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1060s)]*
 
 > <sup>[35](/bible/acts/7#v35)</sup> This Moses whom they refused, saying, Who made thee a ruler and a judge? the same did God send to be a ruler and a deliverer by the hand of the angel which appeared to him in the bush.
 
 - by the hand of the angel which appeared to him in the bush: So the angel sent Moses to deliver Israel.
 
 
-**[Acts 7:38](/bible/acts/7#v38)**  *[[17:17](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1037s)]*
+**[Acts 7:38](/bible/acts/7#v38)**  *[[18:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1080s)]*
 
 > <sup>[38](/bible/acts/7#v38)</sup> This is he, that was in the church in the wilderness with the angel which spake to him in the mount Sina, and with our fathers: who received the lively oracles to give unto us:
 
@@ -206,9 +206,9 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - and with our fathers: And spoke to our forefathers that came after Moses.
 
 
-*[[18:57](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1137s)]* This is to prove that again there's no such thing as them being one. There's more than one up there: there a father and a son and the host of angels. But again Christianity is so brainwashing and so foolish you'll believe it.
+*[[19:13](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1153s)]* This is to prove that again there's no such thing as them being one. There's more than one up there: there a father and a son and the host of angels. But again Christianity is so brainwashing and so foolish you'll believe it.
 
-**[Exodus 23:20-22](/bible/exodus/23#v20)**  *[[19:49](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1189s)]*
+**[Exodus 23:20-22](/bible/exodus/23#v20)**  *[[20:23](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1223s)]*
 
 > <sup>[20](/bible/exodus/23#v20)</sup> Behold, I send an Angel before thee, to keep thee in the way, and to bring thee into the place which I have prepared.
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - then I will be an enemy unto thine enemies: That's if you obey his name, he will be an adversary to your adversary, as an enemy to your enemies. We became enemies to ourselves and so he became our enemy as well, and said to let the nations come in and overthrow us.
 
 
-**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[24:12](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1452s)]*
+**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[25:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1511s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -242,14 +242,14 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - The everlasting Father: Same Everlasting father he spoke to in that bush also.
 
 
-**[Isaiah 9:8](/bible/isaiah/9#v8)**  *[[25:59](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1559s)]*
+**[Isaiah 9:8](/bible/isaiah/9#v8)**  *[[26:36](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1596s)]*
 
 > <sup>[8](/bible/isaiah/9#v8)</sup> The Lord sent a word into Jacob, and it hath lighted upon Israel.
 
 - The Lord sent a word into Jacob: That word is that same son given to us in verse six. It's the same exact thing being said again.
 
 
-**[1 John 1:1-3](/bible/1-john/1#v1)**  *[[26:43](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1603s)]*
+**[1 John 1:1-3](/bible/1-john/1#v1)**  *[[27:04](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1624s)]*
 
 > <sup>[1](/bible/1-john/1#v1)</sup> That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life;
 
@@ -270,7 +270,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - and truly our fellowship is with the Father, and with his Son Jesus Christ: It's just too many, it's too clear, but Christianity makes it something else. The father and the son of the father, that's what that last verse just said. And with his son. Unto us the son is given.
 
 
-**[Revelation 19:12-13](/bible/revelation/19#v12)**  *[[28:22](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1702s)]*
+**[Revelation 19:12-13](/bible/revelation/19#v12)**  *[[29:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1740s)]*
 
 > <sup>[12](/bible/revelation/19#v12)</sup> His eyes were as a flame of fire, and on his head were many crowns; and he had a name written, that no man knew, but he himself.
 >
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - and his name is called The Word of God: Or the Word of Life, which bears one in heaven with the father and the Holy Ghost. You understand? All that ties together. They all agree in one, they all are as one man knit together as one, all agree together, all the same mind.
 
 
-**[John 1:2-3](/bible/john/1#v2)**  *[[29:23](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1763s)]*
+**[John 1:2-3](/bible/john/1#v2)**  *[[30:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1800s)]*
 
 > <sup>[2](/bible/john/1#v2)</sup> The same was in the beginning with God.
 
@@ -290,7 +290,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - All things were made by him: What does that mean? That means the father used his son to make everything. The father is the architect and Christ will be the builder, the foreman, the master builder.
 
 
-**[Proverbs 8:22-24](/bible/proverbs/8#v22)**  *[[30:22](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1822s)]*
+**[Proverbs 8:22-24](/bible/proverbs/8#v22)**  *[[31:34](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1894s)]*
 
 > <sup>[22](/bible/proverbs/8#v22)</sup> The Lord possessed me in the beginning of his way, before his works of old.
 
@@ -303,21 +303,21 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - When there were no depths, I was brought forth: Those things didn't exist.
 
 
-**[Proverbs 8:29](/bible/proverbs/8#v29)**  *[[32:18](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1938s)]*
+**[Proverbs 8:29](/bible/proverbs/8#v29)**  *[[32:30](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1950s)]*
 
 > <sup>[29](/bible/proverbs/8#v29)</sup> When he gave to the sea his decree, that the waters should not pass his commandment: when he appointed the foundations of the earth:
 
 - When he gave to the sea his decree, that the waters should not pass his commandment: Mean the waters don't go past the beach. The Lord said, don't go past there, stay right there, and the water listens. That's a God we serve, a true God.
 
 
-**[Proverbs 8:31](/bible/proverbs/8#v31)**  *[[32:56](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1976s)]*
+**[Proverbs 8:31](/bible/proverbs/8#v31)**  *[[33:15](https://www.youtube.com/watch?v=2O_hrf78xoU&t=1995s)]*
 
 > <sup>[31](/bible/proverbs/8#v31)</sup> Rejoicing in the habitable part of his earth; and my delights were with the sons of men.
 
 - and my delights were with the sons of men: He explains it. The habitable part of Earth is the sons of men. But what particular sons of men is the Lord's habitable part of the earth?
 
 
-**[John 17:5](/bible/john/17#v5)**  *[[33:48](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2028s)]*
+**[John 17:5](/bible/john/17#v5)**  *[[34:12](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2052s)]*
 
 > <sup>[5](/bible/john/17#v5)</sup> And now, O Father, glorify thou me with thine own self with the glory which I had with thee before the world was.
 
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - with the glory which I had with thee before the world was: Which the glory I had with you before the world was, saying the exact same thing Solomon spoke about in Proverbs, because Solomon saw it. He saw all that stuff.
 
 
-**[Exodus 15:13](/bible/exodus/15#v13)**  *[[34:52](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2092s)]*
+**[Exodus 15:13](/bible/exodus/15#v13)**  *[[35:12](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2112s)]*
 
 > <sup>[13](/bible/exodus/15#v13)</sup> Thou in thy mercy hast led forth the people which thou hast redeemed: thou hast guided them in thy strength unto thy holy habitation.
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 - unto thy holy habitation: That's his habitable part. Jerusalem is this holy habitation, the habitable part of his Earth.
 
 
-**[Psalms 132:13](/bible/psalms/132#v13)**  *[[34:52](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2092s)]*
+**[Psalms 132:13](/bible/psalms/132#v13)**  *[[35:48](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2148s)]*
 
 > <sup>[13](/bible/psalms/132#v13)</sup> For the Lord hath chosen Zion; he hath desired it for his habitation.
 
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "angels", "the-word", "unity", "wisdom"]
 
 <div class="reading">
 
-Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2172s)]*
+Reading from The prologue of Ecclesiasticus  *[[36:15](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2175s)]*
 
 > It containeth therefore wise sayings
 
@@ -365,7 +365,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 </div>
 
 
-**[Sirach 24:1-3](/bible/sirach/24#v1)**  *[[37:52](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2272s)]*
+**[Sirach 24:1-3](/bible/sirach/24#v1)**  *[[38:23](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2303s)]*
 
 > <sup>[1](/bible/sirach/24#v1)</sup> Wisdom shall praise herself, and shall glory in the midst of her people.
 
@@ -380,7 +380,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - I came out of the mouth of the most High: I, wisdom, came out of the mouth, meaning he spoke it and it was so.
 
 
-**[Sirach 24:8-10](/bible/sirach/24#v8)**  *[[39:28](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2368s)]*
+**[Sirach 24:8-10](/bible/sirach/24#v8)**  *[[39:36](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2376s)]*
 
 > <sup>[8](/bible/sirach/24#v8)</sup> So the Creator of all things gave me a commandment, and he that made me caused my tabernacle to rest, and said, Let thy dwelling be in Jacob, and thine inheritance in Israel.
 
@@ -397,7 +397,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - In the holy tabernacle I served before him: In the Holy Tabernacle, cuz there's one in heaven also. The temple that was made by Solomon was modeled after the blueprints of the temple in the heavens, which is far more glorious. In the Holy Tabernacle in the heavens I, wisdom, served him.
 
 
-**[Sirach 24:12](/bible/sirach/24#v12)**  *[[41:03](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2463s)]*
+**[Sirach 24:12](/bible/sirach/24#v12)**  *[[41:05](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2465s)]*
 
 > <sup>[12](/bible/sirach/24#v12)</sup> And I took root in an honourable people, even in the portion of the Lord’s inheritance.
 
@@ -406,16 +406,16 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - even in the portion of the Lord's inheritance: That's us.
 
 
-*[[41:53](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2513s)]* This is someone speaking as wisdom through this man here, as he did through Solomon.
+*[[42:32](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2552s)]* This is someone speaking as wisdom through this man here, as he did through Solomon.
 
-**[Wisdom of Solomon 9:1](/bible/wisdom-of-solomon/9#v1)**  *[[42:42](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2562s)]*
+**[Wisdom of Solomon 9:1](/bible/wisdom-of-solomon/9#v1)**  *[[42:52](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2572s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/9#v1)</sup> O God of my fathers, and Lord of mercy, who hast made all things with thy word,
 
 - who hast made all things with thy word: He made all things with his word. That's his son right there again.
 
 
-**[Wisdom of Solomon 9:9](/bible/wisdom-of-solomon/9#v9)**  *[[42:42](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2562s)]*
+**[Wisdom of Solomon 9:9](/bible/wisdom-of-solomon/9#v9)**  *[[43:06](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2586s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/9#v9)</sup> And wisdom was with thee: which knoweth thy works, and was present when thou madest the world, and knew what was acceptable in thy sight, and right in thy commandments.
 
@@ -426,28 +426,28 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - and knew what was acceptable in thy sight: Back in Proverbs 8.
 
 
-**[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**  *[[43:36](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2616s)]*
+**[1 Corinthians 1:24](/bible/1-corinthians/1#v24)**  *[[43:51](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2631s)]*
 
 > <sup>[24](/bible/1-corinthians/1#v24)</sup> But unto them which are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.
 
 - Christ the power of God, and the wisdom of God: Christ is the power of God, and Christ is the wisdom of God. Christ is the wisdom of God. So these men wrote in dark saying about Christ in their sayings.
 
 
-**[1 Corinthians 1:30](/bible/1-corinthians/1#v30)**  *[[44:24](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2664s)]*
+**[1 Corinthians 1:30](/bible/1-corinthians/1#v30)**  *[[44:31](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2671s)]*
 
 > <sup>[30](/bible/1-corinthians/1#v30)</sup> But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption:
 
 - who of God is made unto us wisdom: So Christ Jesus has made unto us wisdom and righteousness. He is wisdom. He's the spirit of wisdom itself that had been there from the very beginning, before the Earth was.
 
 
-**[Matthew 13:10](/bible/matthew/13#v10)**  *[[44:24](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2664s)]*
+**[Matthew 13:10](/bible/matthew/13#v10)**  *[[45:01](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2701s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 
 - Why speakest thou unto them in parables: The disciples asked them, why you speaking to the people in parables?
 
 
-**[John 16:25](/bible/john/16#v25)**  *[[45:16](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2716s)]*
+**[John 16:25](/bible/john/16#v25)**  *[[45:31](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2731s)]*
 
 > <sup>[25](/bible/john/16#v25)</sup> These things have I spoken unto you in proverbs: but the time cometh, when I shall no more speak unto you in proverbs, but I shall shew you plainly of the Father.
 
@@ -456,7 +456,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - but I shall shew you plainly of the Father: You know that Proverbs is dark sayings or Parables, but it will come a time, he said to the disciples, I will speak to you clear and plain, you understand. So Proverbs and parables are one in the same. So when Solomon wrote about wisdom, about her being a she and so forth, that was a dark saying, that was a parable. He was speaking about her in terms of her being gentle and kind to us, when we apply to her in our lives.
 
 
-**[Wisdom of Solomon 8:1-2](/bible/wisdom-of-solomon/8#v1)**  *[[46:07](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2767s)]*
+**[Wisdom of Solomon 8:1-2](/bible/wisdom-of-solomon/8#v1)**  *[[46:43](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2803s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/8#v1)</sup> Wisdom reacheth from one end to another mightily: and sweetly doth she order all things.
 >
@@ -467,7 +467,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - and I was a lover of her beauty: And he loved wisdom. Wisdom is beautiful, it's the beautiful thing.
 
 
-**[Wisdom of Solomon 8:9](/bible/wisdom-of-solomon/8#v9)**  *[[46:53](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2813s)]*
+**[Wisdom of Solomon 8:9](/bible/wisdom-of-solomon/8#v9)**  *[[47:14](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2834s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/8#v9)</sup> Therefore I purposed to take her to me to live with me, knowing that she would be a counsellor of good things, and a comfort in cares and grief.
 
@@ -476,7 +476,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - knowing that she would be a counsellor of good things: Like a wife would be, a pillar of rest. So he speaks of wisdom as a spouse, as a companion, a partner. But we know Spirit of wisdom is actually referring to Christ in a dark saying form, in a similitude, being a relationship with the Lord, because Christ is our relationship to the father.
 
 
-**[1 Peter 1:10-11](/bible/1-peter/1#v10)**  *[[47:42](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2862s)]*
+**[1 Peter 1:10-11](/bible/1-peter/1#v10)**  *[[48:21](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2901s)]*
 
 > <sup>[10](/bible/1-peter/1#v10)</sup> Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you:
 
@@ -489,7 +489,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - when it testified beforehand the sufferings of Christ, and the glory that should follow: Before it took place. And what should happen after he died. So Christ spoke through the prophets regarding himself, how he would be killed and what happened after he was killed. He spoke those things to the prophets.
 
 
-**[2 Samuel 23:1-3](/bible/2-samuel/23#v1)**  *[[48:40](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2920s)]*
+**[2 Samuel 23:1-3](/bible/2-samuel/23#v1)**  *[[49:45](https://www.youtube.com/watch?v=2O_hrf78xoU&t=2985s)]*
 
 > <sup>[1](/bible/2-samuel/23#v1)</sup> Now these be the last words of David. David the son of Jesse said, and the man who was raised up on high, the anointed of the God of Jacob, and the sweet psalmist of Israel, said,
 
@@ -506,7 +506,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - The God of Israel said, the Rock of Israel spake to me: The God, same Angel, spoke to me. And he clarifies who that God is: the rock of Israel spoke to me.
 
 
-**[1 Corinthians 10:1-4](/bible/1-corinthians/10#v1)**  *[[50:18](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3018s)]*
+**[1 Corinthians 10:1-4](/bible/1-corinthians/10#v1)**  *[[51:14](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3074s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 
@@ -523,21 +523,21 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - and that Rock was Christ: That rock was Christ.
 
 
-**[2 Samuel 23:3](/bible/2-samuel/23#v3)**  *[[52:09](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3129s)]*
+**[2 Samuel 23:3](/bible/2-samuel/23#v3)**  *[[52:44](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3164s)]*
 
 > <sup>[3](/bible/2-samuel/23#v3)</sup> The God of Israel said, the Rock of Israel spake to me, He that ruleth over men must be just, ruling in the fear of God.
 
 - He that ruleth over men must be just: So the Rock of Israel spake by David, through David, about himself, through all the other prophets as well.
 
 
-**[Psalms 22:1](/bible/psalms/22#v1)**  *[[52:56](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3176s)]*
+**[Psalms 22:1](/bible/psalms/22#v1)**  *[[53:30](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3210s)]*
 
 > <sup>[1](/bible/psalms/22#v1)</sup> My God, my God, why hast thou forsaken me? why art thou so far from helping me, and from the words of my roaring?
 
 - My God, my God, why hast thou forsaken me: A quick example what I mean about signifying what should happen to him, like it said in 1 Peters 1:10. Who said this?
 
 
-**[Psalms 22:16-17](/bible/psalms/22#v16)**  *[[52:56](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3176s)]*
+**[Psalms 22:16-17](/bible/psalms/22#v16)**  *[[53:44](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3224s)]*
 
 > <sup>[16](/bible/psalms/22#v16)</sup> For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet.
 
@@ -550,7 +550,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 - I may tell all my bones: So when David said the rock spoke by him, he literally spoke by David. He spoke regarding himself, and all the other prophets said the exact same thing in different ways or another.
 
 
-**[Colossians 1:13-17](/bible/colossians/1#v13)**  *[[54:52](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3292s)]*
+**[Colossians 1:13-17](/bible/colossians/1#v13)**  *[[55:46](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3346s)]*
 
 > <sup>[13](/bible/colossians/1#v13)</sup> Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son:
 
@@ -575,7 +575,7 @@ Reading from The prologue of Ecclesiasticus  *[[36:12](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from The word consist, looked up on screen  *[[56:56](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3416s)]*
+Reading from The word consist, looked up on screen  *[[57:52](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3472s)]*
 
 > be composed or made up of
 
@@ -586,14 +586,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 </div>
 
 
-**[Colossians 1:17](/bible/colossians/1#v17)**  *[[58:02](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3482s)]*
+**[Colossians 1:17](/bible/colossians/1#v17)**  *[[58:18](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3498s)]*
 
 > <sup>[17](/bible/colossians/1#v17)</sup> And he is before all things, and by him all things consist.
 
 - and by him all things consist: Mean all things are formed or created, that's what it means. He made everything in and out, in heaven and in Earth.
 
 
-**[John 1:15](/bible/john/1#v15)**  *[[58:02](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3482s)]*
+**[John 1:15](/bible/john/1#v15)**  *[[58:40](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3520s)]*
 
 > <sup>[15](/bible/john/1#v15)</sup> John bare witness of him, and cried, saying, This was he of whom I spake, He that cometh after me is preferred before me: for he was before me.
 
@@ -604,7 +604,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - for he was before me: For he was around before me. Because John understood where Christ was from the very, very beginning.
 
 
-**[John 1:18](/bible/john/1#v18)**  *[[59:03](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3543s)]*
+**[John 1:18](/bible/john/1#v18)**  *[[59:26](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3566s)]*
 
 > <sup>[18](/bible/john/1#v18)</sup> No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.
 
@@ -613,14 +613,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - he hath declared him: You know what declare means? It means showed him.
 
 
-**[2 John 1:3](/bible/2-john/1#v3)**  *[[59:03](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3543s)]*
+**[2 John 1:3](/bible/2-john/1#v3)**  *[[1:00:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3611s)]*
 
 > <sup>[3](/bible/2-john/1#v3)</sup> Grace be with you, mercy, and peace, from God the Father, and from the Lord Jesus Christ, the Son of the Father, in truth and love.
 
 - from God the Father, and from the Lord Jesus Christ: God the father. Two separate entities, so-called entities.
 
 
-**[Exodus 24:9-10](/bible/exodus/24#v9)**  *[[1:00:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3611s)]*
+**[Exodus 24:9-10](/bible/exodus/24#v9)**  *[[1:00:51](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3651s)]*
 
 > <sup>[9](/bible/exodus/24#v9)</sup> Then went up Moses, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel:
 
@@ -631,14 +631,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - And they saw the God of Israel: Stop, wait a minute. No man have seen God at any time, then it says here they saw the God of Israel. That's very confusing.
 
 
-**[Exodus 24:11](/bible/exodus/24#v11)**  *[[1:01:22](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3682s)]*
+**[Exodus 24:11](/bible/exodus/24#v11)**  *[[1:01:25](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3685s)]*
 
 > <sup>[11](/bible/exodus/24#v11)</sup> And upon the nobles of the children of Israel he laid not his hand: also they saw God, and did eat and drink.
 
 - also they saw God, and did eat and drink: So who did they see? Remember Isaiah 9:6. That's who they saw up there. They didn't see his father.
 
 
-**[Numbers 12:8](/bible/numbers/12#v8)**  *[[1:01:22](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3682s)]*
+**[Numbers 12:8](/bible/numbers/12#v8)**  *[[1:02:06](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3726s)]*
 
 > <sup>[8](/bible/numbers/12#v8)</sup> With him will I speak mouth to mouth, even apparently, and not in dark speeches; and the similitude of the Lord shall he behold: wherefore then were ye not afraid to speak against my servant Moses?
 
@@ -649,7 +649,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - wherefore then were ye not afraid to speak against my servant Moses: Because Miriam got reckless with Aaron and she got turned lepers for that.
 
 
-**[Deuteronomy 4:12-13](/bible/deuteronomy/4#v12)**  *[[1:03:13](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3793s)]*
+**[Deuteronomy 4:12-13](/bible/deuteronomy/4#v12)**  *[[1:03:24](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3804s)]*
 
 > <sup>[12](/bible/deuteronomy/4#v12)</sup> And the Lord spake unto you out of the midst of the fire: ye heard the voice of the words, but saw no similitude; only ye heard a voice.
 
@@ -660,14 +660,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - and he wrote them upon two tables of stone: Ten Commandments means there's Ten Commandments and each of those 10 had laws under it. The Ten Commandments is simply the foundation of hundreds of other Commandments. Where is rape in Ten Commandments? Where was homosexuality in the Ten Commandments? Obviously within those 10.
 
 
-**[Exodus 24:12](/bible/exodus/24#v12)**  *[[1:05:29](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3929s)]*
+**[Exodus 24:12](/bible/exodus/24#v12)**  *[[1:05:47](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3947s)]*
 
 > <sup>[12](/bible/exodus/24#v12)</sup> And the Lord said unto Moses, Come up to me into the mount, and be there: and I will give thee tables of stone, and a law, and commandments which I have written; that thou mayest teach them.
 
 - and commandments which I have written: It's not just 10, there's more than that, you understand. Hundreds.
 
 
-**[Deuteronomy 4:15-16](/bible/deuteronomy/4#v15)**  *[[1:05:29](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3929s)]*
+**[Deuteronomy 4:15-16](/bible/deuteronomy/4#v15)**  *[[1:06:28](https://www.youtube.com/watch?v=2O_hrf78xoU&t=3988s)]*
 
 > <sup>[15](/bible/deuteronomy/4#v15)</sup> Take ye therefore good heed unto yourselves; for ye saw no manner of similitude on the day that the Lord spake unto you in Horeb out of the midst of the fire:
 
@@ -678,14 +678,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - Lest ye corrupt yourselves, and make you a graven image, the similitude of any figure: So a similitude also goes into what? An image. Remember in Colossians 1 it says that Christ is the image of the invisible God, and Moses saw the similitude of the Lord, or the image of the Lord, you understand.
 
 
-**[Exodus 33:13](/bible/exodus/33#v13)**  *[[1:07:18](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4038s)]*
+**[Exodus 33:13](/bible/exodus/33#v13)**  *[[1:08:10](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4090s)]*
 
 > <sup>[13](/bible/exodus/33#v13)</sup> Now therefore, I pray thee, if I have found grace in thy sight, shew me now thy way, that I may know thee, that I may find grace in thy sight: and consider that this nation is thy people.
 
 - shew me now thy way: Tell me where I have to go. If I found favor in your eyes, what do I do next, he's asking.
 
 
-**[Exodus 33:17-18](/bible/exodus/33#v17)**  *[[1:08:59](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4139s)]*
+**[Exodus 33:17-18](/bible/exodus/33#v17)**  *[[1:09:02](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4142s)]*
 
 > <sup>[17](/bible/exodus/33#v17)</sup> And the Lord said unto Moses, I will do this thing also that thou hast spoken: for thou hast found grace in my sight, and I know thee by name.
 
@@ -696,7 +696,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - I beseech thee, shew me thy glory: I beg you, show me your glory. What do you look like?
 
 
-**[Exodus 33:20-23](/bible/exodus/33#v20)**  *[[1:09:41](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4181s)]*
+**[Exodus 33:20-23](/bible/exodus/33#v20)**  *[[1:09:48](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4188s)]*
 
 > <sup>[20](/bible/exodus/33#v20)</sup> And he said, Thou canst not see my face: for there shall no man see me, and live.
 
@@ -719,7 +719,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - and thou shalt see my back parts: Why? Cuz he'll die if he sees him face to face. So God has back parts. He's not a spirit. Well, he has back parts. But his son, he declared him, we saw him. That's who we did see, that's who he declared us to see, that's who Moses saw in that bush.
 
 
-**[Hebrews 11:27](/bible/hebrews/11#v27)**  *[[1:12:45](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4365s)]*
+**[Hebrews 11:27](/bible/hebrews/11#v27)**  *[[1:13:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4380s)]*
 
 > <sup>[27](/bible/hebrews/11#v27)</sup> By faith he forsook Egypt, not fearing the wrath of the king: for he endured, as seeing him who is invisible.
 
@@ -728,7 +728,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - for he endured, as seeing him who is invisible: So he saw the invisible God, like Exodus 33 says. So he did see the father, and Christ is the image of that invisible God whom Moses was allowed to see. Y'all understand.
 
 
-**[Hebrews 1:2-6](/bible/hebrews/1#v2)**  *[[1:13:54](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4434s)]*
+**[Hebrews 1:2-6](/bible/hebrews/1#v2)**  *[[1:14:29](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4469s)]*
 
 > <sup>[2](/bible/hebrews/1#v2)</sup> Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
 
@@ -757,7 +757,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - And let all the angels of God worship him: That's why it's a more excellent name, because he was first. That name that was given to him when he walked this Earth was a common name. Joshua had it. So that name is referring to his position, his status above the other angels, as being the only begotten, the first begotten of everything else. The angels are going to bow down and worship.
 
 
-**[1 Peter 3:22](/bible/1-peter/3#v22)**  *[[1:18:48](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4728s)]*
+**[1 Peter 3:22](/bible/1-peter/3#v22)**  *[[1:19:21](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4761s)]*
 
 > <sup>[22](/bible/1-peter/3#v22)</sup> Who is gone into heaven, and is on the right hand of God; angels and authorities and powers being made subject unto him.
 
@@ -768,21 +768,21 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - angels and authorities and powers being made subject unto him: Cuz he made them, so they're subject to him, cuz he was the firstborn of all of them, you understand.
 
 
-**[Acts 7:56](/bible/acts/7#v56)**  *[[1:19:37](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4777s)]*
+**[Acts 7:56](/bible/acts/7#v56)**  *[[1:20:28](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4828s)]*
 
 > <sup>[56](/bible/acts/7#v56)</sup> And said, Behold, I see the heavens opened, and the Son of man standing on the right hand of God.
 
 - and the Son of man standing on the right hand of God: He saw the son of man standing on the right hand of God the Father.
 
 
-**[Revelation 1:6](/bible/revelation/1#v6)**  *[[1:20:39](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4839s)]*
+**[Revelation 1:6](/bible/revelation/1#v6)**  *[[1:21:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4860s)]*
 
 > <sup>[6](/bible/revelation/1#v6)</sup> And hath made us kings and priests unto God and his Father; to him be glory and dominion for ever and ever. Amen.
 
 - And hath made us kings and priests unto God and his Father: So once again we're seeing a division between the two, not one in the same. Unto God and his father: God the son and God the father.
 
 
-**[John 14:8-9](/bible/john/14#v8)**  *[[1:20:39](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4839s)]*
+**[John 14:8-9](/bible/john/14#v8)**  *[[1:21:49](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4909s)]*
 
 > <sup>[8](/bible/john/14#v8)</sup> Philip saith unto him, Lord, shew us the Father, and it sufficeth us.
 
@@ -793,9 +793,9 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - he that hath seen me hath seen the Father: What does that mean? That means he who has seen me have seen the father. If you seen my father you see me, I look just like him. I was the Everlasting father from the time of Abraham, Isaac and Jacob. So Christ walk on earth as a black man, being made in the express image of his father's person.
 
 
-*[[1:22:39](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4959s)]* **In The News: A T-Mobile commercial: the heavenly father needs a cell phone** — Esau, he knows. He makes mock of it, but he knows. Bruce Almighty is an example, but they always find a black man with white hair. They show how he looks: black man, white woolly hair.
+*[[1:23:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=4980s)]* **In The News: A T-Mobile commercial: the heavenly father needs a cell phone** — Esau, he knows. He makes mock of it, but he knows. Bruce Almighty is an example, but they always find a black man with white hair. They show how he looks: black man, white woolly hair.
 
-**[Daniel 7:13-14](/bible/daniel/7#v13)**  *[[1:24:13](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5053s)]*
+**[Daniel 7:13-14](/bible/daniel/7#v13)**  *[[1:24:51](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5091s)]*
 
 > <sup>[13](/bible/daniel/7#v13)</sup> I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.
 
@@ -810,14 +810,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - and his kingdom that which shall not be destroyed: The Ancient of Days is the heavenly father. He's the Ancient of Days. He's before time, older than time.
 
 
-**[Matthew 16:13](/bible/matthew/16#v13)**  *[[1:26:02](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5162s)]*
+**[Matthew 16:13](/bible/matthew/16#v13)**  *[[1:26:17](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5177s)]*
 
 > <sup>[13](/bible/matthew/16#v13)</sup> When Jesus came into the coasts of Cesarea Philippi, he asked his disciples, saying, Whom do men say that I the Son of man am?
 
 - Whom do men say that I the Son of man am: That's the same son of man that Daniel saw in that night vision approaching the Ancient of Days.
 
 
-**[Luke 9:44](/bible/luke/9#v44)**  *[[1:26:02](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5162s)]*
+**[Luke 9:44](/bible/luke/9#v44)**  *[[1:27:00](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5220s)]*
 
 > <sup>[44](/bible/luke/9#v44)</sup> Let these sayings sink down into your ears: for the Son of man shall be delivered into the hands of men.
 
@@ -826,7 +826,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - for the Son of man shall be delivered into the hands of men: Now this is twofold, there two things. One, he calls himself the son of man, and two, he is the son of a man. That's why he called himself that. He calls himself the son of man, not son of woman. The immaculate deception is a Catholic Doctrine, it's madness, established in the 1800s.
 
 
-**[1 Corinthians 15:22-25](/bible/1-corinthians/15#v22)**  *[[1:28:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5291s)]*
+**[1 Corinthians 15:22-25](/bible/1-corinthians/15#v22)**  *[[1:28:26](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5306s)]*
 
 > <sup>[22](/bible/1-corinthians/15#v22)</sup> For as in Adam all die, even so in Christ shall all be made alive.
 
@@ -847,14 +847,14 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - For he must reign, till he hath put all enemies under his feet: For he, the Son of God, must reign.
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[1:29:54](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5394s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[1:30:15](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5415s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
 - and the head of Christ is God: There's an order. He has a head. That's he the head of himself? Doesn't make any sense.
 
 
-**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[1:29:54](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5394s)]*
+**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[1:30:48](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5448s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -867,7 +867,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - but if thou wilt enter into life, keep the commandments: Keep the Commandments.
 
 
-**[Matthew 17:5](/bible/matthew/17#v5)**  *[[1:31:05](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5465s)]*
+**[Matthew 17:5](/bible/matthew/17#v5)**  *[[1:32:28](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5548s)]*
 
 > <sup>[5](/bible/matthew/17#v5)</sup> While he yet spake, behold, a bright cloud overshadowed them: and behold a voice out of the cloud, which said, This is my beloved Son, in whom I am well pleased; hear ye him.
 
@@ -876,16 +876,16 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 - This is my beloved Son, in whom I am well pleased; hear ye him: Who's talking? This is a father speaking and saying, this is my son, hear ye him. Catholics disregard these scriptures.
 
 
-*[[1:32:57](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5577s)]* So we got to count ourselves blessed to be in this knowledge, because a lot of us in the Catholic church or the Christian Church, which is the same thing really, that's an ignorance that even the Lord can move us out of, because that ignorance is very strong. Some of us came into this truth in our 30s, 40s, 50s, 60s, 70s. Moses came out of it in the 80s, 80 years old. But there not hopeless.
+*[[1:33:40](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5620s)]* So we got to count ourselves blessed to be in this knowledge, because a lot of us in the Catholic church or the Christian Church, which is the same thing really, that's an ignorance that even the Lord can move us out of, because that ignorance is very strong. Some of us came into this truth in our 30s, 40s, 50s, 60s, 70s. Moses came out of it in the 80s, 80 years old. But there not hopeless.
 
-**[Colossians 1:9](/bible/colossians/1#v9)**  *[[1:34:31](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5671s)]*
+**[Colossians 1:9](/bible/colossians/1#v9)**  *[[1:35:05](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5705s)]*
 
 > <sup>[9](/bible/colossians/1#v9)</sup> For this cause we also, since the day we heard it, do not cease to pray for you, and to desire that ye might be filled with the knowledge of his will in all wisdom and spiritual understanding;
 
 - that ye might be filled with the knowledge of his will in all wisdom and spiritual understanding: Understand this Bible is a spiritual thing. It's spiritual. It's not something you just pick it up and just read it. Like in The Matrix: why I can't open my eyes? You never use them before. Cuz that Christianity, man, that is the Matrix.
 
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[1:36:45](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5805s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[1:36:49](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5809s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
@@ -903,7 +903,7 @@ Reading from The word consist, looked up on screen  *[[56:56](https://www.youtub
 
 ## In Closing
 
-*[[1:36:45](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5805s)]* That's what happens when you lack spiritual understanding.
+*[[1:37:11](https://www.youtube.com/watch?v=2O_hrf78xoU&t=5831s)]* That's what happens when you lack spiritual understanding.
 
 ---
 

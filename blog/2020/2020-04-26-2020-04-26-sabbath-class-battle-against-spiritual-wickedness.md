@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 
 ## Introduction
 
-*[[19:44](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1184s)]* Shalom, Shalom Israel. Whoo, it's good to be back. It's good to be back. Ah, we're in Atlanta. We just want to thank Messiah for His mercy. Man, the past couple of weeks been tough, but we still, we still here. There is a God, that's one thing I know for sure. All you gotta do is keep my laws, I will fight for you. I just want to thank God for all his mercy, cuz I know a lot of us brothers and sisters got hit, some of us still getting hit. But again, we still here. We don't die, we multiply. I know some of you thinking you're healing yourself. No, you didn't do a damn thing. Trust me, you don't do nothing. You only here because of the mercy of Messiah. Don't get it twisted, that's the only reason we're here. This is a difficult time, but we're gonna be alright. Well, today we're gonna talk about battle against spiritual wickedness, and we're gonna open up with Matthew the 24th chapter.
+*[[20:24](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1224s)]* Shalom, Shalom Israel. Whoo, it's good to be back. It's good to be back. Ah, we're in Atlanta. We just want to thank Messiah for His mercy. Man, the past couple of weeks been tough, but we still, we still here. There is a God, that's one thing I know for sure. All you gotta do is keep my laws, I will fight for you. I just want to thank God for all his mercy, cuz I know a lot of us brothers and sisters got hit, some of us still getting hit. But again, we still here. We don't die, we multiply. I know some of you thinking you're healing yourself. No, you didn't do a damn thing. Trust me, you don't do nothing. You only here because of the mercy of Messiah. Don't get it twisted, that's the only reason we're here. This is a difficult time, but we're gonna be alright. Well, today we're gonna talk about battle against spiritual wickedness, and we're gonna open up with Matthew the 24th chapter.
 
 ## Scriptures Opened
 
-**[Matthew 24:7](/bible/matthew/24#v7)**  *[[25:59](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1559s)]*
+**[Matthew 24:7](/bible/matthew/24#v7)**  *[[26:14](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1574s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
     God said he forms the light. He creates darkness. I make peace, he makes peace. And create evil, and he creates, God creates evil. That's what the Bible says. So the white man, that's the devil? Yes, God created him. The white man is creating all these evil things? Yes, God created that. Everybody understand that, don't be confused in Christianity.
 
 
-**[Matthew 24:10-13](/bible/matthew/24#v10)**  *[[27:49](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1669s)]*
+**[Matthew 24:10-13](/bible/matthew/24#v10)**  *[[29:07](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1747s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - But he that shall endure unto the end, the same shall be saved: Now that's what I wanted to get to. But he that shall endure unto the end. Endure what? Go back to verse 7. It talks about nation against nation, kingdom against kingdom. It talks about famine, it talks about pestilence, it talks about earthquakes in diverse places.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[32:00](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1920s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[32:18](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1938s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - and of evil, and of pestilence: You know, we've read this many times on the street, on video, on TV shows. We've been prophesying these scriptures here, and the angels have been activated. Now we in the midst of it, and we are shocked like, what the hell? Well, you've been prophesying these scriptures for years, and that was coming to fruition. What you shocked about now?
 
 
-**[Ezekiel 12:16](/bible/ezekiel/12#v16)**  *[[32:51](https://www.youtube.com/watch?v=PDLYnSIbPto&t=1971s)]*
+**[Ezekiel 12:16](/bible/ezekiel/12#v16)**  *[[33:23](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2003s)]*
 
 > <sup>[16](/bible/ezekiel/12#v16)</sup> But I will leave a few men of them from the sword, from the famine, and from the pestilence; that they may declare all their abominations among the heathen whither they come; and they shall know that I am the Lord.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - that they may declare all their abominations among the heathen: So we in captivity because of our wickedness, because of our sins. We're to declare that thing.
 
 
-**[2 Esdras 7:6-10](/bible/2-esdras/7#v6)**  *[[33:46](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2026s)]*
+**[2 Esdras 7:6-10](/bible/2-esdras/7#v6)**  *[[34:18](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2058s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - Even so also is Israel's portion: See what the Lord said. Israel's portion is, if you want the kingdom, you got to go through that narrow path. If you never want to go that way, he said, you're not gonna inherit the kingdom of heaven. We must go through that thing.
 
 
-**[2 Esdras 7:57-61](/bible/2-esdras/7#v57)**  *[[41:07](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2467s)]*
+**[2 Esdras 7:57-61](/bible/2-esdras/7#v57)**  *[[42:47](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2567s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - as shall be joy over them that are persuaded to salvation: We've been persuaded to salvation. That's how we all came in. We were persuaded by the things we heard from the Bible. We weren't persuaded because we knew this brother in the world. No, no, it's the Word of God that persuaded us, and we came into this truth.
 
 
-**[Luke 13:24](/bible/luke/13#v24)**  *[[45:53](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2753s)]*
+**[Luke 13:24](/bible/luke/13#v24)**  *[[46:37](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2797s)]*
 
 > <sup>[24](/bible/luke/13#v24)</sup> Strive to enter in at the strait gate: for many, I say unto you, will seek to enter in, and shall not be able.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - for many, I say unto you, will seek to enter in, and shall not be able: There's gonna be a lot of Christians and Muslims that seek to enter in. Christ said they shall not be able to. Why? Because they want to bring in a touch of Christianity, they want to bring in a touch of Islam. No, you can't enter in like that. You got to be 100 percent Bible. You cannot come in with these mixed doctrines, it ain't gonna work.
 
 
-**[1 Timothy 6:11-12](/bible/1-timothy/6#v11)**  *[[47:38](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2858s)]*
+**[1 Timothy 6:11-12](/bible/1-timothy/6#v11)**  *[[47:49](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2869s)]*
 
 > <sup>[11](/bible/1-timothy/6#v11)</sup> But thou, O man of God, flee these things; and follow after righteousness, godliness, faith, love, patience, meekness.
 >
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - and hast professed a good profession before many witnesses: We've professed a good profession before many witnesses.
 
 
-**[2 Timothy 2:3-5](/bible/2-timothy/2#v3)**  *[[48:36](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2916s)]*
+**[2 Timothy 2:3-5](/bible/2-timothy/2#v3)**  *[[49:07](https://www.youtube.com/watch?v=PDLYnSIbPto&t=2947s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - yet is he not crowned, except he strive lawfully: So we all want to be chosen. We want to get that crown. You cannot be in this truth and strive deceitfully against your brothers, against your sisters, and think the Lord don't see you, and think you're gonna get a crown in the kingdom. No, you ain't gonna get the crown.
 
 
-**[2 Corinthians 10:2-5](/bible/2-corinthians/10#v2)**  *[[51:43](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3103s)]*
+**[2 Corinthians 10:2-5](/bible/2-corinthians/10#v2)**  *[[51:51](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3111s)]*
 
 > <sup>[2](/bible/2-corinthians/10#v2)</sup> But I beseech you, that I may not be bold when I am present with that confidence, wherewith I think to be bold against some, which think of us as if we walked according to the flesh.
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - and bringing into captivity every thought to the obedience of Christ: Your thoughts must be Bible. You can't bring no parts of Islam into this truth. You cannot bring no parts of white Christianity into this truth. It says every thought must be brought into captivity to the obedience of Christ, meaning whatever this Bible says, that's it. Don't bring no other doctrine.
 
 
-*[[56:44](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3404s)]* So yes, we are in a battle, we are in a war, and it's only going to increase. Christ said, in these last days, it's gonna be like a woman in travail. This is one of those, what they call them, birthing pains, until Christ comes, until the Son of God comes. This is a birth pain. Men and women dropping dead, men and women in hospital. This is a pain.
+*[[57:12](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3432s)]* So yes, we are in a battle, we are in a war, and it's only going to increase. Christ said, in these last days, it's gonna be like a woman in travail. This is one of those, what they call them, birthing pains, until Christ comes, until the Son of God comes. This is a birth pain. Men and women dropping dead, men and women in hospital. This is a pain.
 
 **[2 Chronicles 20:15](/bible/2-chronicles/20#v15)**  *[[57:33](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3453s)]*
 
@@ -226,7 +226,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
     That's why in Psalms 124 David said, if it had not been the Lord who was on our side, now may Israel say. So it's the Lord's battle. He's the one fighting for us.
 
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[59:10](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3550s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[59:25](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3565s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - they refused to let them go: You see that? They refused to let us go.
 
 
-**[Nehemiah 9:36-37](/bible/nehemiah/9#v36)**  *[[1:02:11](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3731s)]*
+**[Nehemiah 9:36-37](/bible/nehemiah/9#v36)**  *[[1:02:32](https://www.youtube.com/watch?v=PDLYnSIbPto&t=3752s)]*
 
 > <sup>[36](/bible/nehemiah/9#v36)</sup> Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - and we are in great distress: How much more us today? I want you men and women to think about it. You got these idiots on YouTube talking about, no, we can fight the government. The white man just let a virus loose, and here you are coughing, sneezing, fever, get a pneumonia, chills, you're in a hospital. How you gonna fight against that? What is a gun going to do against that?
 
 
-**[Psalms 140:1](/bible/psalms/140#v1)**  *[[1:09:10](https://www.youtube.com/watch?v=PDLYnSIbPto&t=4150s)]*
+**[Psalms 140:1](/bible/psalms/140#v1)**  *[[1:10:04](https://www.youtube.com/watch?v=PDLYnSIbPto&t=4204s)]*
 
 > <sup>[1](/bible/psalms/140#v1)</sup> Deliver me, O Lord, from the evil man: preserve me from the violent man;
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
     The kingdom of the Lord over Israel. So what is the kingdom of heaven? It's Israel on earth, that's what it's talking about.
 
 
-**[Psalms 140:2-9](/bible/psalms/140#v2)**  *[[1:13:36](https://www.youtube.com/watch?v=PDLYnSIbPto&t=4416s)]*
+**[Psalms 140:2-9](/bible/psalms/140#v2)**  *[[1:13:53](https://www.youtube.com/watch?v=PDLYnSIbPto&t=4433s)]*
 
 > <sup>[2](/bible/psalms/140#v2)</sup> Which imagine mischiefs in their heart; continually are they gathered together for war.
 
@@ -306,9 +306,9 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - let the mischief of their own lips cover them: You see that? So now we gotta ask the Lord to let their own mischief cover them. Whatever the white man puts out against us, oh, it's hitting African Americans phenomenally like never before, let that turn back on them, Lord, let that turn back on them.
 
 
-*[[1:22:33](https://www.youtube.com/watch?v=PDLYnSIbPto&t=4953s)]* You see the top words in Latin, annuit coeptis. That means our enterprise success. That's what that means. Then under the all-seeing eye, at the bottom, you see the Roman numerals. It says 1776. That's when it began, they laid the foundation there. New world order, our enterprise success. And if y'all remember the history, who was the slaves that built them pyramids? The Israelites, the twelve tribes of Israel in Egypt. And this place is spiritually called Egypt. We're the ones that keep forgetting.
+*[[1:23:25](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5005s)]* You see the top words in Latin, annuit coeptis. That means our enterprise success. That's what that means. Then under the all-seeing eye, at the bottom, you see the Roman numerals. It says 1776. That's when it began, they laid the foundation there. New world order, our enterprise success. And if y'all remember the history, who was the slaves that built them pyramids? The Israelites, the twelve tribes of Israel in Egypt. And this place is spiritually called Egypt. We're the ones that keep forgetting.
 
-**[Job 5:12-15](/bible/job/5#v12)**  *[[1:23:41](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5021s)]*
+**[Job 5:12-15](/bible/job/5#v12)**  *[[1:24:24](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5064s)]*
 
 > <sup>[12](/bible/job/5#v12)</sup> He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.
 
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - But he saveth the poor from the sword, from their mouth, and from the hand of the mighty: The poor in spirit. He saves the poor from the sword, from their mouth, which is their media, and from the hand of the mighty.
 
 
-**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[1:26:03](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5163s)]*
+**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[1:26:30](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5190s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 >
@@ -348,7 +348,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - against principalities, against powers, against the rulers of the darkness of this world: We are wrestling, that means fighting, battling, against principalities. We are at war against the rulers of the darkness of this world. This is letting us know they are spirits at work in the government. They are working with Satan. They are working with all the demonic forces of hell, that's who they're working with. They are working with spirits, brothers. They are working with spirits, sisters.
 
 
-**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:28:36](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5316s)]*
+**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:28:39](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5319s)]*
 
 > <sup>[7](/bible/genesis/4#v7)</sup> If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him.
 
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - There's a movie, Wonder Woman. Remember the woman with the scar on her face was trying to create a poison, and she couldn't figure it out, and then a spirit walked by her and told her something, and she got that. But I want you to see, when that spirit walked by and showed her the formula, that's what the Bible is saying about Satan and Cain's seed. See, this is how Esau was able to figure all these things out. Spirits is working with him. You beat that white man up, knock the hell out of him, another one gonna rise up.
 
 
-**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[1:30:24](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5424s)]*
+**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[1:32:06](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5526s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -384,7 +384,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 - Even him, whose coming is after the working of Satan: Esau. That precepts with what we just read in Genesis 4: if thou doest not well, sin lieth at the door, and unto thee shall be his desire, and Satan shall rule over you. Now Paul is saying the same thing about Esau.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:34:40](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5680s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:34:57](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5697s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -397,7 +397,7 @@ tags: ["IUIC in the ClassRoom", "angels", "media", "sabbath", "satan", "war"]
 
 <div class="reading">
 
-Reading from Wikipedia: Council on Foreign Relations  *[[1:36:32](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5792s)]*
+Reading from Wikipedia: Council on Foreign Relations  *[[1:36:58](https://www.youtube.com/watch?v=PDLYnSIbPto&t=5818s)]*
 
 > a United States non-profit think tank
 
@@ -412,17 +412,17 @@ Reading from Wikipedia: Council on Foreign Relations  *[[1:36:32](https://www.yo
 </div>
 
 
-*[[1:40:11](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6011s)]* Remember what we read, it said CIA directors is in the Council of Foreign Relations. Every news media you can imagine on earth is controlled by the CFR, the Council of Foreign Relations, with the CIA directors. They even got Google. The government runs Google, YouTube. You see right there, you see Facebook. You've got DC Comics right there, you got Warner Brothers right there, you got Disney right there, you got CNN, CBS. They control it all. So when you're reading the Bible about the mouth of the beast, this is it right here. They all speak the same thing.
+*[[1:40:54](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6054s)]* Remember what we read, it said CIA directors is in the Council of Foreign Relations. Every news media you can imagine on earth is controlled by the CFR, the Council of Foreign Relations, with the CIA directors. They even got Google. The government runs Google, YouTube. You see right there, you see Facebook. You've got DC Comics right there, you got Warner Brothers right there, you got Disney right there, you got CNN, CBS. They control it all. So when you're reading the Bible about the mouth of the beast, this is it right here. They all speak the same thing.
 
-*[[1:49:57](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6597s)]* **In The News: The documentary: "a CIA program developed by the CIA after world war ii"** — I know you love Marvel, but listen, the devil runs Marvel. Avengers of Infinity Wars, right now. You know Thanos? What was Thanos' problem? He said there's too many people. What is that called? Population control. That's what the CIA is pushing. And then in a movie, guess what? In order to defeat Thanos, they had to resurrect 144,000 heroes to try to fight against them.
+*[[1:49:59](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6599s)]* **In The News: The documentary: "a CIA program developed by the CIA after world war ii"** — I know you love Marvel, but listen, the devil runs Marvel. Avengers of Infinity Wars, right now. You know Thanos? What was Thanos' problem? He said there's too many people. What is that called? Population control. That's what the CIA is pushing. And then in a movie, guess what? In order to defeat Thanos, they had to resurrect 144,000 heroes to try to fight against them.
 
-*[[1:52:18](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6738s)]* **In The News: The documentary: "nothing and no one can explain away why a movie called Black Panther made Black Liberation the central evil plot and had a CIA agent as a hero"** — Because if you notice, Black Panther, he was like mister neutral. He didn't want to get involved in nothing. But the brother who wanted to liberate black people, they made him crazy. Remember his second kill was the black woman that loved him. He killed her. When you sit down and really think about it, why was Black Liberation evil? That's the message they want to put out.
+*[[1:53:20](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6800s)]* **In The News: The documentary: "nothing and no one can explain away why a movie called Black Panther made Black Liberation the central evil plot and had a CIA agent as a hero"** — Because if you notice, Black Panther, he was like mister neutral. He didn't want to get involved in nothing. But the brother who wanted to liberate black people, they made him crazy. Remember his second kill was the black woman that loved him. He killed her. When you sit down and really think about it, why was Black Liberation evil? That's the message they want to put out.
 
-*[[1:54:15](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6855s)]* **In The News: The documentary: "if you stop and you say the word, tell a vision, television"** — So he's explaining that a television, it's telling a vision. But it's not God's vision for the world, it's not our vision for the world, it's the white man's vision for the world.
+*[[1:56:08](https://www.youtube.com/watch?v=PDLYnSIbPto&t=6968s)]* **In The News: The documentary: "if you stop and you say the word, tell a vision, television"** — So he's explaining that a television, it's telling a vision. But it's not God's vision for the world, it's not our vision for the world, it's the white man's vision for the world.
 
 <div class="reading">
 
-Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7016s)]*
+Reading from On-screen definition of media  *[[1:57:07](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7027s)]*
 
 > media: an intermediate layer, in the wall of a blood vessel or lymphatic vessel
 
@@ -433,7 +433,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 </div>
 
 
-**[Revelation 18:23](/bible/revelation/18#v23)**  *[[2:01:49](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7309s)]*
+**[Revelation 18:23](/bible/revelation/18#v23)**  *[[2:02:39](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7359s)]*
 
 > <sup>[23](/bible/revelation/18#v23)</sup> And the light of a candle shall shine no more at all in thee; and the voice of the bridegroom and of the bride shall be heard no more at all in thee: for thy merchants were the great men of the earth; for by thy sorceries were all nations deceived.
 
@@ -442,7 +442,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - for by thy sorceries were all nations deceived: Here God said, for by thy sorceries, by their media, their medium, was all nations deceived. That's the same thing.
 
 
-**[Nahum 3:4](/bible/nahum/3#v4)**  *[[2:02:48](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7368s)]*
+**[Nahum 3:4](/bible/nahum/3#v4)**  *[[2:03:40](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7420s)]*
 
 > <sup>[4](/bible/nahum/3#v4)</sup> Because of the multitude of the whoredoms of the wellfavoured harlot, the mistress of witchcrafts, that selleth nations through her whoredoms, and families through her witchcrafts.
 
@@ -455,7 +455,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 
 *[[2:11:26](https://www.youtube.com/watch?v=PDLYnSIbPto&t=7886s)]* **In The News: The documentary: "a classic example, at least for me, is Katy Perry"** — She's a witch, that woman's a witch. They said you either join their cult thing or you can be compromised. That's why y'all be waiting for these Hollywood stars, these musicians, to come into this truth. I'm not saying it's impossible, but I'm saying don't hold your breath. They are controlled.
 
-**[Genesis 4:11-17](/bible/genesis/4#v11)**  *[[2:17:49](https://www.youtube.com/watch?v=PDLYnSIbPto&t=8269s)]*
+**[Genesis 4:11-17](/bible/genesis/4#v11)**  *[[2:18:04](https://www.youtube.com/watch?v=PDLYnSIbPto&t=8284s)]*
 
 > <sup>[11](/bible/genesis/4#v11)</sup> And now art thou cursed from the earth, which hath opened her mouth to receive thy brother’s blood from thy hand;
 
@@ -490,7 +490,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - and he builded a city: Cain built a city on the east of Eden. Why do you need a city? Cain was building a city for people to inhabit. Esau built cities all over the place. He built a city for people to inhabit, that he controlled: the way they think, what they say, their monetary. Cain controlled it all. Esau did the same exact thing.
 
 
-**[Revelation 13:16](/bible/revelation/13#v16)**  *[[2:23:39](https://www.youtube.com/watch?v=PDLYnSIbPto&t=8619s)]*
+**[Revelation 13:16](/bible/revelation/13#v16)**  *[[2:23:43](https://www.youtube.com/watch?v=PDLYnSIbPto&t=8623s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -501,7 +501,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - Somebody, one of these dumb bum camps, said the vaccine is the mark of the beast. It says you receive a mark in your right hand or in your forehead. So you mean to tell me, me getting a vaccine in my forehead? These brothers are dumber than a rock.
 
 
-**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[2:28:05](https://www.youtube.com/watch?v=PDLYnSIbPto&t=8885s)]*
+**[2 Thessalonians 2:10-12](/bible/2-thessalonians/2#v10)**  *[[2:29:08](https://www.youtube.com/watch?v=PDLYnSIbPto&t=8948s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -518,13 +518,13 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 
 *[[2:30:36](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9036s)]* **In The News: Dr. Rashid Buttar, on a speech made in 2017: "during the Trump administration there will be a surprise outbreak"** — This is letting you know the white man is the devil the Bible speaks of. And that guy, Dr. Fauci, he gave millions of millions of dollars to China, Wuhan China, to experiment on viruses. All of a sudden, poof, there's an outbreak, and they're all like, oh, I wonder how this happened.
 
-*[[2:31:58](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9118s)]* **In The News: On screen: "in October of 2019 Bill Gates sponsored event 201, a simulation that estimated 65 million people killed by coronavirus"** — No, I'm not saying take a vaccine. I'm not saying that. I'm saying the white man is the devil and they want to kill us. Do y'all understand what I'm saying?
+*[[2:32:37](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9157s)]* **In The News: On screen: "in October of 2019 Bill Gates sponsored event 201, a simulation that estimated 65 million people killed by coronavirus"** — No, I'm not saying take a vaccine. I'm not saying that. I'm saying the white man is the devil and they want to kill us. Do y'all understand what I'm saying?
 
-*[[2:34:31](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9271s)]* So now we understand, as we've been going through this lesson, that we're fighting against spiritual wickedness in high places. And our fight, God said, the battle is not yours, it's mine. We have to humble down to what the Lord says.
+*[[2:34:54](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9294s)]* So now we understand, as we've been going through this lesson, that we're fighting against spiritual wickedness in high places. And our fight, God said, the battle is not yours, it's mine. We have to humble down to what the Lord says.
 
-*[[2:35:18](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9318s)]* In this battle against these infectious diseases, we must improve our health and wellness, every last, especially the tribe of Judah.
+*[[2:35:11](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9311s)]* In this battle against these infectious diseases, we must improve our health and wellness, every last, especially the tribe of Judah.
 
-**[1 Timothy 4:8](/bible/1-timothy/4#v8)**  *[[2:38:53](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9533s)]*
+**[1 Timothy 4:8](/bible/1-timothy/4#v8)**  *[[2:38:56](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9536s)]*
 
 > <sup>[8](/bible/1-timothy/4#v8)</sup> For bodily exercise profiteth little: but godliness is profitable unto all things, having promise of the life that now is, and of that which is to come.
 
@@ -533,7 +533,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - This is a spiritual battle. We got to prepare. We got to prepare spiritually and physically. And when I say physically, all I'm saying is, our bodies must be maintained and somewhat decent, in good health. The processed foods, Judah, Judah, Judah. If you want to prepare for this coming second wave this winter, get your body, your temple, in somewhat decent shape.
 
 
-**[Sirach 30:14-17](/bible/sirach/30#v14)**  *[[2:41:09](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9669s)]*
+**[Sirach 30:14-17](/bible/sirach/30#v14)**  *[[2:41:15](https://www.youtube.com/watch?v=PDLYnSIbPto&t=9675s)]*
 
 > <sup>[14](/bible/sirach/30#v14)</sup> Better is the poor, being sound and strong of constitution, than a rich man that is afflicted in his body.
 
@@ -556,7 +556,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - Death is better than a bitter life or continual sickness: I don't know about y'all, I don't want to have continual sickness. None of us want continual sickness.
 
 
-**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[3:06:12](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11172s)]*
+**[Wisdom of Solomon 16:12](/bible/wisdom-of-solomon/16#v12)**  *[[3:06:44](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11204s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/16#v12)</sup> For it was neither herb, nor mollifying plaister, that restored them to health: but thy word, O Lord, which healeth all things.
 
@@ -565,7 +565,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - but thy word, O Lord, which healeth all things: I want y'all to highlight that in your Bibles, write it down. Without God being on our side, the herbs is not going to do nothing for us, understand it. That's why prayer is essential.
 
 
-**[2 Chronicles 16:12](/bible/2-chronicles/16#v12)**  *[[3:07:03](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11223s)]*
+**[2 Chronicles 16:12](/bible/2-chronicles/16#v12)**  *[[3:07:35](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11255s)]*
 
 > <sup>[12](/bible/2-chronicles/16#v12)</sup> And Asa in the thirty and ninth year of his reign was diseased in his feet, until his disease was exceeding great: yet in his disease he sought not to the Lord, but to the physicians.
 
@@ -574,7 +574,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - yet in his disease he sought not to the Lord, but to the physicians: See his mistake. He went to the doctors first and foremost. And remember, our doctors in the Land of Israel dealt with herbs and mint and stuff like that, but it did no good, because he rejected going to the Lord first. That's what Wisdom of Solomon 16 and 12 is saying. We must go to the Lord first and foremost. Then he will bless us with the herbs, then the herbs will affect our body, our minds, our soul. It will help us.
 
 
-**[2 Esdras 9:23-27](/bible/2-esdras/9#v23)**  *[[3:08:54](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11334s)]*
+**[2 Esdras 9:23-27](/bible/2-esdras/9#v23)**  *[[3:09:43](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11383s)]*
 
 > <sup>[23](/bible/2-esdras/9#v23)</sup> Nevertheless, if thou wilt cease yet seven days more, (but thou shalt not fast in them,
 
@@ -595,7 +595,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - After seven days I sat upon the grass: So what I want y'all to see: then the Lord came and spoke with him. We gotta get to this point. Now I know Judah, Judah, I know we love chicken, hamburgers, french fries, or any kind of greasy food. We love it. We got to cut that out. Winter is coming. You gonna get hit, brothers. We gotta prepare.
 
 
-**[Sirach 37:27-31](/bible/sirach/37#v27)**  *[[3:13:23](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11603s)]*
+**[Sirach 37:27-31](/bible/sirach/37#v27)**  *[[3:13:58](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11638s)]*
 
 > <sup>[27](/bible/sirach/37#v27)</sup> My son, prove thy soul in thy life, and see what is evil for it, and give not that unto it.
 
@@ -626,7 +626,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 - but he that taketh heed prolongeth his life: We gotta take heed, brothers, sisters. Let's take heed.
 
 
-**[Jeremiah 30:7-10](/bible/jeremiah/30#v7)**  *[[3:18:15](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11895s)]*
+**[Jeremiah 30:7-10](/bible/jeremiah/30#v7)**  *[[3:19:49](https://www.youtube.com/watch?v=PDLYnSIbPto&t=11989s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -653,7 +653,7 @@ Reading from On-screen definition of media  *[[1:56:56](https://www.youtube.com/
 
 ## In Closing
 
-*[[3:21:32](https://www.youtube.com/watch?v=PDLYnSIbPto&t=12092s)]* Everybody understand that thing right there? All praises to the Lord. All praises.
+*[[3:21:38](https://www.youtube.com/watch?v=PDLYnSIbPto&t=12098s)]* Everybody understand that thing right there? All praises to the Lord. All praises.
 
 ---
 

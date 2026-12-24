@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 
 ## Introduction
 
-*[[6:41](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=401s)]* Shalom, shalom, shalom brothers, shalom sisters, happy Sabbath. It's good to be back. The last time I was with you we was talking about the seven churches. We talked about the church of Ephesus, Smyrna, Pergamos, Thyatira, Sardis, Philadelphia, and we haven't talked about the church of Laodicea. By the way, today's topic is the second coming: get yourself ready for the second exodus. So what I'm going to show you guys is those letters that went to those churches. Get yourself ready for the second coming of the black messiah: that's what it's about. The past couple of weeks, months, all these brothers, they've been going in class to prepare your guys for the second coming, because as you guys can see, I don't know how many of you watching the news, it's closer than you think, and it's coming faster than you think. So these classes is to prepare your mind, because some of us still don't take this serious. Some of us still playing games. Especially your brothers who's supposed to be leaders, do not be careless. Take this very serious, because your life and the life of your nation depend on this.
+*[[7:18](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=438s)]* Shalom, shalom, shalom brothers, shalom sisters, happy Sabbath. It's good to be back. The last time I was with you we was talking about the seven churches. We talked about the church of Ephesus, Smyrna, Pergamos, Thyatira, Sardis, Philadelphia, and we haven't talked about the church of Laodicea. By the way, today's topic is the second coming: get yourself ready for the second exodus. So what I'm going to show you guys is those letters that went to those churches. Get yourself ready for the second coming of the black messiah: that's what it's about. The past couple of weeks, months, all these brothers, they've been going in class to prepare your guys for the second coming, because as you guys can see, I don't know how many of you watching the news, it's closer than you think, and it's coming faster than you think. So these classes is to prepare your mind, because some of us still don't take this serious. Some of us still playing games. Especially your brothers who's supposed to be leaders, do not be careless. Take this very serious, because your life and the life of your nation depend on this.
 
 ## Scriptures Opened
 
-**[Revelation 3:14](/bible/revelation/3#v14)**  *[[9:27](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=567s)]*
+**[Revelation 3:14](/bible/revelation/3#v14)**  *[[10:00](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=600s)]*
 
 > <sup>[14](/bible/revelation/3#v14)</sup> And unto the angel of the church of the Laodiceans write; These things saith the Amen, the faithful and true witness, the beginning of the creation of God;
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
     So Christ is saying, if you was not faithful. So who's gonna commit to the kingdom? When the big thing come, you can be faithful. That's what he's saying.
 
 
-**[Revelation 3:15-17](/bible/revelation/3#v15)**  *[[11:18](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=678s)]*
+**[Revelation 3:15-17](/bible/revelation/3#v15)**  *[[11:19](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=679s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - And keepeth his garments, lest he walk naked: Lest you walk naked, without the law. Watch and pray. Some of you're gonna find yourself naked out here, because you're not paying attention. You're clueless.
 
 
-**[Revelation 3:18](/bible/revelation/3#v18)**  *[[26:37](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=1597s)]*
+**[Revelation 3:18](/bible/revelation/3#v18)**  *[[26:39](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=1599s)]*
 
 > <sup>[18](/bible/revelation/3#v18)</sup> I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
     That's what that's saying: Christ, Most High, don't want nothing from you, he just wants you to repent. Get yourself right for the second coming of the black messiah, that's what he's saying. He's free: just repent, start keeping the laws in the spirit of Jesus Christ. That's all he's saying.
 
 
-**[Revelation 3:19](/bible/revelation/3#v19)**  *[[31:12](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=1872s)]*
+**[Revelation 3:19](/bible/revelation/3#v19)**  *[[31:43](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=1903s)]*
 
 > <sup>[19](/bible/revelation/3#v19)</sup> As many as I love, I rebuke and chasten: be zealous therefore, and repent.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - Be zealous therefore, and repent: He's telling us to repent. Change your ways, so you can get ready for the second coming. Stay in these churches, you're only going to die. Come out of these churches and repent, start keeping the laws in the spirit of Jesus Christ. Get yourself right.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[33:00](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=1980s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[33:06](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=1986s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - And acceptable men in the furnace of adversity: Difficulty, misfortune, bad luck, trouble, hardship. In the furnace of adversity there's gonna be trial, there's gonna be hard time. It's coming; it's already here. We went to Ghana, we went to these radio shows, to the schools, to these TV shows. You think that they're not watching? They are watching. The war, brothers, is already here. You just don't see it because you don't want to see it. The war against our people, it's been here.
 
 
-**[Hebrews 12:5-6](/bible/hebrews/12#v5)**  *[[35:10](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2110s)]*
+**[Hebrews 12:5-6](/bible/hebrews/12#v5)**  *[[35:14](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2114s)]*
 
 > <sup>[5](/bible/hebrews/12#v5)</sup> And ye have forgotten the exhortation which speaketh unto you as unto children, My son, despise not thou the chastening of the Lord, nor faint when thou art rebuked of him:
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - For whom the Lord loveth he chasteneth: Whom the Lord love, he correct. So if you've been in sin for the past season, you never get corrected, that means you might not be Israelite. That's what the Bible just said.
 
 
-**[Revelation 3:20-22](/bible/revelation/3#v20)**  *[[36:52](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2212s)]*
+**[Revelation 3:20-22](/bible/revelation/3#v20)**  *[[37:33](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2253s)]*
 
 > <sup>[20](/bible/revelation/3#v20)</sup> Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.
 >
@@ -143,14 +143,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 
 *[[42:17](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2537s)]* Prepare for the second coming, the second exodus. And this exodus, all of us is not coming out. Listen to what I'm about to say: the exodus that happened in the whole Egypt, every single Israelite come out. This exodus, all of us not coming out. Only one third is coming out. Of course we all know when the bomb drop here, it's gonna hit the islands like Haiti, Jamaica, Cuba. Don't be one of those that's not coming out. That's what the class is about today.
 
-**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[43:21](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2601s)]*
+**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[44:01](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2641s)]*
 
 > <sup>[8](/bible/1-timothy/3#v8)</sup> Likewise must the deacons be grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
 
 - Likewise must the deacons be grave: I know what you say right now: but I'm not a deacon. What is the definition of a deacon? A minister, preacher, priest, a leader. He's giving you qualification. All of you here was called to be a deacon, to be a teacher, to be a leader, to raise the 12 tribes of the nation of Israel.
 
 
-**[Nehemiah 6:1-3](/bible/nehemiah/6#v1)**  *[[46:20](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2780s)]*
+**[Nehemiah 6:1-3](/bible/nehemiah/6#v1)**  *[[46:35](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=2795s)]*
 
 > <sup>[1](/bible/nehemiah/6#v1)</sup> Now it came to pass, when Sanballat, and Tobiah, and Geshem the Arabian, and the rest of our enemies, heard that I had builded the wall, and that there was no breach left therein; (though at that time I had not set up the doors upon the gates;)
 
@@ -169,14 +169,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - Why should the work cease, whilst I leave it, and come down to you: So Nehemiah said, why should I stop the work I'm doing to come talk to you? We got nothing to talk about. It's the same thing we tell you guys today.
 
 
-**[Titus 2:2](/bible/titus/2#v2)**  *[[51:00](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3060s)]*
+**[Titus 2:2](/bible/titus/2#v2)**  *[[51:03](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3063s)]*
 
 > <sup>[2](/bible/titus/2#v2)</sup> That the aged men be sober, grave, temperate, sound in faith, in charity, in patience.
 
 - That the aged men be sober, grave: Grave mean serious. As a deacon you gotta be very serious. Nehemiah was very serious about rebuilding his people. You have to be serious. Sober: not a drunk.
 
 
-**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[52:10](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3130s)]*
+**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[52:03](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3123s)]*
 
 > <sup>[8](/bible/1-timothy/3#v8)</sup> Likewise must the deacons be grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
     That's a double-minded man. You cannot be a double-minded man. If you double minded, you unstable, you cannot be a leader. We don't know when you're going to change your mind. That's what Christ was talking about earlier, about one foot and one foot out. You don't really know what you want.
 
 
-**[Sirach 28:13-15](/bible/sirach/28#v13)**  *[[53:14](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3194s)]*
+**[Sirach 28:13-15](/bible/sirach/28#v13)**  *[[53:55](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3235s)]*
 
 > <sup>[13](/bible/sirach/28#v13)</sup> Curse the whisperer and doubletongued: for such have destroyed many that were at peace.
 
@@ -206,14 +206,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - A backbiting tongue hath cast out virtuous women: That's how dangerous the tongue can be. You can destroy or you can build. We're not in the business to destroy nobody.
 
 
-**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[55:21](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3321s)]*
+**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[56:24](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3384s)]*
 
 > <sup>[8](/bible/1-timothy/3#v8)</sup> Likewise must the deacons be grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
 
 - Not given to much wine: What are we doing? We're reading the qualification of a leader. Not given to much wine: a leader must know your limit.
 
 
-**[1 Esdras 3:17-20](/bible/1-esdras/3#v17)**  *[[56:23](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3383s)]*
+**[1 Esdras 3:17-20](/bible/1-esdras/3#v17)**  *[[57:31](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3451s)]*
 
 > <sup>[17](/bible/1-esdras/3#v17)</sup> And he said unto them, Declare unto us your mind concerning the writings. Then began the first, who had spoken of the strength of wine;
 >
@@ -236,14 +236,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - So what he's saying is, a leader cannot be like that. You should know your limit, because some of you, you drink a little bit, you start bug the hell out, and we're gonna have to throw you out, because you don't know how to control yourself. Just be mindful what you can handle.
 
 
-**[Sirach 31:25](/bible/sirach/31#v25)**  *[[1:03:19](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3799s)]*
+**[Sirach 31:25](/bible/sirach/31#v25)**  *[[1:03:59](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3839s)]*
 
 > <sup>[25](/bible/sirach/31#v25)</sup> Shew not thy valiantness in wine; for wine hath destroyed many.
 
 - Shew not thy valiantness in wine; for wine hath destroyed many: Liquor have destroyed many. Some brothers, when they get drunk, they think they're big. Well brother, you got knocked out last night. We ain't going to tell you who knock you out, but yes. You thought you was bigger than him. Liquor make you think you bigger than you are. A small-ass dude, he got drunk, now he think he's big. Okay, good luck.
 
 
-**[Proverbs 20:1](/bible/proverbs/20#v1)**  *[[1:05:27](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3927s)]*
+**[Proverbs 20:1](/bible/proverbs/20#v1)**  *[[1:06:23](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=3983s)]*
 
 > <sup>[1](/bible/proverbs/20#v1)</sup> Wine is a mocker, strong drink is raging: and whosoever is deceived thereby is not wise.
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - And whosoever is deceived thereby is not wise: You can be deceived by both of them. You're not wise; in other words, you're not a leader. A wise men don't get deceived by these things. Some of your sisters, oh yes, sisters get drunk too, and trust me, there is nothing more uglier than a drunk-ass woman. That's the most ugliest thing you've ever seen. A lot of times society make you believe only men get drunk. No, woman get that too.
 
 
-**[Proverbs 23:20-21](/bible/proverbs/23#v20)**  *[[1:09:28](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4168s)]*
+**[Proverbs 23:20-21](/bible/proverbs/23#v20)**  *[[1:09:56](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4196s)]*
 
 > <sup>[20](/bible/proverbs/23#v20)</sup> Be not among winebibbers; among riotous eaters of flesh:
 
@@ -263,14 +263,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - For the drunkard and the glutton shall come to poverty: You know why you're gonna come to poverty? You take the money for the rent, you get drunk with it. I know we're talking about drunk right now, but some of you, you got gambling problem. Your wife, your kids end up in the street. You have to control yourself.
 
 
-**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[1:12:26](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4346s)]*
+**[1 Timothy 3:8](/bible/1-timothy/3#v8)**  *[[1:13:05](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4385s)]*
 
 > <sup>[8](/bible/1-timothy/3#v8)</sup> Likewise must the deacons be grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
 
 - Not greedy of filthy lucre: Covetousness. That's one sneaky spirit. What the hell you're gonna do with five, six bedroom house? It's only you and your wife. Now we barely see you on the Sabbath. Why? Because you got to pay mortgage. You're making twenty thousand dollars a year, you buying a forty thousand dollar car. Oh yeah, I'm talking to you. You're making twenty thousand dollars a year, you buy a three hundred thousand dollar house. How in the hell you gonna pay for it? Now you're gonna have to get three jobs. Now we cannot see you no more. Now you break the law. That's the covetous spirit. You buying things you don't even need. Why? Because so-and-so got one too, I need one.
 
 
-**[Sirach 14:9](/bible/sirach/14#v9)**  *[[1:15:16](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4516s)]*
+**[Sirach 14:9](/bible/sirach/14#v9)**  *[[1:15:37](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4537s)]*
 
 > <sup>[9](/bible/sirach/14#v9)</sup> A covetous man’s eye is not satisfied with his portion; and the iniquity of the wicked drieth up his soul.
 
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - The Babylonian woman put the AC so high, she put the freaking jacket on inside the damn house, when all she has to do is turn it down. That's the Babylonian mindset. Like the AC is free. It's not free. Because she's not paying for it, that's what she think is free. This is survival. Support your husband to survive this until this come to an end. Survive this until Christ's second coming.
 
 
-**[Sirach 34:9-10](/bible/sirach/34#v9)**  *[[1:22:35](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4955s)]*
+**[Sirach 34:9-10](/bible/sirach/34#v9)**  *[[1:23:19](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=4999s)]*
 
 > <sup>[9](/bible/sirach/34#v9)</sup> A man that hath travelled knoweth many things; and he that hath much experience will declare wisdom.
 
@@ -296,9 +296,9 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 - He that hath no experience knoweth little: If you have no experience, you only know little, but if you travel you're going to gain a lot of experience. There's nothing wrong if you travel, you're going to visit New York camp or Chicago camp, you bring your wife with you, but make sure you let your wife know you're not on vacation. Your wife's supposed to talk to other sisters, find out what's going on. You there to do the work. Talk to the officers, what's going on. As a leader, that's what you're there for. You're not there for the food. My point is, brothers, take this serious. Stop playing game. This is serious business.
 
 
-*[[1:28:24](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5304s)]* We basically invade YouTube, but also keep that in mind: anything that doesn't belong to you, they can shut it down. It's good to always have our own. We have things that we're working on behind the scene, that we building our own. The same way they can push that garbage on us, we gotta push that righteous on our people too. You have to know how the enemy work for you to beat the enemy.
+*[[1:29:22](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5362s)]* We basically invade YouTube, but also keep that in mind: anything that doesn't belong to you, they can shut it down. It's good to always have our own. We have things that we're working on behind the scene, that we building our own. The same way they can push that garbage on us, we gotta push that righteous on our people too. You have to know how the enemy work for you to beat the enemy.
 
-**[1 Peter 4:7](/bible/1-peter/4#v7)**  *[[1:30:21](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5421s)]*
+**[1 Peter 4:7](/bible/1-peter/4#v7)**  *[[1:30:28](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5428s)]*
 
 > <sup>[7](/bible/1-peter/4#v7)</sup> But the end of all things is at hand: be ye therefore sober, and watch unto prayer.
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "love", "repentance", "sabbath", "
 
 <div class="reading">
 
-Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*, part six, an article shown on screen  *[[1:31:27](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5487s)]*
+Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*, part six, an article shown on screen  *[[1:32:15](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5535s)]*
 
 > It's interesting to me as I see scripture being played out with my own eyes. I truly believe we are living in 2 Thessalonians chapter 2 verse 1 through 3. We are actual witnesses, in my humble opinion, to the great falling away.
 
@@ -334,7 +334,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 </div>
 
 
-**[1 Peter 1:10-11](/bible/1-peter/1#v10)**  *[[1:39:18](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5958s)]*
+**[1 Peter 1:10-11](/bible/1-peter/1#v10)**  *[[1:39:31](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=5971s)]*
 
 > <sup>[10](/bible/1-peter/1#v10)</sup> Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you:
 >
@@ -345,7 +345,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - The Spirit of Christ which was in them: Guess who spirit is in us today, brothers? The spirit of Christ. So when you see garbage like that, don't worry about that. We have the spirit of Christ in us; they don't. That's the difference between us and them. I'm watching this, I'm laughing. This dude is a joke.
 
 
-**[1 Peter 4:8-11](/bible/1-peter/4#v8)**  *[[1:42:08](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=6128s)]*
+**[1 Peter 4:8-11](/bible/1-peter/4#v8)**  *[[1:42:09](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=6129s)]*
 
 > <sup>[8](/bible/1-peter/4#v8)</sup> And above all things have fervent charity among yourselves: for charity shall cover the multitude of sins.
 
@@ -397,7 +397,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - And Ezra the scribe stood upon a pulpit of wood: So what he did is he make us a little stand, so he can be taller than them. He stand on top of it, so everybody can see him.
 
 
-**[2 Chronicles 17:7-9](/bible/2-chronicles/17#v7)**  *[[2:01:01](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=7261s)]*
+**[2 Chronicles 17:7-9](/bible/2-chronicles/17#v7)**  *[[2:01:49](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=7309s)]*
 
 > <sup>[7](/bible/2-chronicles/17#v7)</sup> Also in the third year of his reign he sent to his princes, even to Ben–hail, and to Obadiah, and to Zechariah, and to Nethaneel, and to Michaiah, to teach in the cities of Judah.
 
@@ -412,7 +412,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - And went about throughout all the cities of Judah: Wait a minute, brothers. When he said the city of Judah is talking about the nation of Israel. So is the nation of Israel in America? No. So Bishop always said, a prophet must have a passport. Some of you never even get in a plane. You think I'm joking? I'm serious. They drive everywhere they want to go; if it's too far, they don't go. A prophet must have a passport. We got brothers in Ghana, Kumasi; we got brothers everywhere. You have no excuse, and a lot of these brothers, they need help. But of course some of you love America too much.
 
 
-**[Nehemiah 4:7-9](/bible/nehemiah/4#v7)**  *[[2:05:31](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=7531s)]*
+**[Nehemiah 4:7-9](/bible/nehemiah/4#v7)**  *[[2:06:12](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=7572s)]*
 
 - As you prepare your people for the second exodus, also remember the enemy also is prepared. Keep that in mind: the enemy's always watching.
 
@@ -433,7 +433,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - And set a watch against them day and night: Nehemiah was like, you know what, is a matter of time before they come and start attacking us physically. Actually the physical is here.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:10:28](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=7828s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:11:10](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=7870s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -444,7 +444,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - They got commercials, advertising, everywhere. Multi-billion dollar industry, and that thing is destroying our people. They even have the Christian churches advertised for that thing. That's how heavy that thing is over there.
 
 
-**[Acts 15:16-17](/bible/acts/15#v16)**  *[[2:14:45](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=8085s)]*
+**[Acts 15:16-17](/bible/acts/15#v16)**  *[[2:15:18](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=8118s)]*
 
 > <sup>[16](/bible/acts/15#v16)</sup> After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will set it up:
 
@@ -455,7 +455,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - That the residue of men might seek after the Lord: And all the residue of men is the Israelite. That's our job, brothers. So we build the nation of Israel that have been destroyed for so long. That's you job.
 
 
-**[Proverbs 11:14](/bible/proverbs/11#v14)**  *[[2:17:50](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=8270s)]*
+**[Proverbs 11:14](/bible/proverbs/11#v14)**  *[[2:17:59](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=8279s)]*
 
 > <sup>[14](/bible/proverbs/11#v14)</sup> Where no counsel is, the people fall: but in the multitude of counsellors there is safety.
 
@@ -466,7 +466,7 @@ Reading from *10 Things to Study Before Engaging BHI or Black Hebrew Israelites*
 - Esau is taking slavery out of the school, and some of our people, they are coons, they agree with it. Never remove them. Leave them up, so you can take your kids to look at and see: hey, that's the devil right there. When you remove history, what you're saying is is never happen. When you remove these statues, ten years, twenties from now, you cannot prove it's happened.
 
 
-**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[2:22:08](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=8528s)]*
+**[2 Peter 1:10](/bible/2-peter/1#v10)**  *[[2:23:12](https://www.youtube.com/watch?v=QlT2iF4gWuc&t=8592s)]*
 
 > <sup>[10](/bible/2-peter/1#v10)</sup> Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall:
 

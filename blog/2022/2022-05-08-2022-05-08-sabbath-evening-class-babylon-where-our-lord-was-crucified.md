@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "christ", "sabbath", "the-wor
 
 ## Introduction
 
-*[[4:41](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=281s)]* Let me ask you brothers a question: what time is it? Oh, we gonna see about that today. We gonna see about that today. It's gonna be all right. We're gonna talk about a few things today. I gotta put some things in perspective for us all. One thing about me, I've never been a man of numbers, because I don't trust numbers.
+*[[5:07](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=307s)]* Let me ask you brothers a question: what time is it? Oh, we gonna see about that today. We gonna see about that today. It's gonna be all right. We're gonna talk about a few things today. I gotta put some things in perspective for us all. One thing about me, I've never been a man of numbers, because I don't trust numbers.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=354s)]*
+Reading from a picture on the screen  *[[6:08](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=368s)]*
 
 > A revolutionary understands that five percent of his people will love him, ten will hate him and 85 don't give a
 
@@ -36,7 +36,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 </div>
 
 
-**[Job 36:15](/bible/job/36#v15)**  *[[7:39](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=459s)]*
+**[Job 36:15](/bible/job/36#v15)**  *[[8:32](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=512s)]*
 
 > <sup>[15](/bible/job/36#v15)</sup> He delivereth the poor in his affliction, and openeth their ears in oppression.
 
@@ -45,16 +45,16 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - And openeth their ears in oppression: And a lot of times you can't hear the word of God until you come out of the Christian church. You got to understand affliction and oppression for your spiritual ears to be opened. It's when that affliction and oppression comes on you that now I can understand.
 
 
-**[Psalms 119:71](/bible/psalms/119#v71)**  *[[8:38](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=518s)]*
+**[Psalms 119:71](/bible/psalms/119#v71)**  *[[9:32](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=572s)]*
 
 > <sup>[71](/bible/psalms/119#v71)</sup> It is good for me that I have been afflicted; that I might learn thy statutes.
 
 - That I might learn thy statutes: That's when you start to learn. You just got to know the difference: is it chastised because you did something wicked? Only you and God know that answer. But regardless of what you did, your spiritual eyes and ears will be opened to the word of God. Why? Because it forces you to get into the word of God, if you're part of his elect.
 
 
-*[[10:14](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=614s)]* Once you leaders understand that, you're gonna be all right. Once you start thinking everybody loves you, you are in the midst of darkness. You're in a valley. You lost. A lot of them dudes that left in 2018, they got fooled by that. Where are they today? It was all game, just to get you out of this truth.
+*[[10:44](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=644s)]* Once you leaders understand that, you're gonna be all right. Once you start thinking everybody loves you, you are in the midst of darkness. You're in a valley. You lost. A lot of them dudes that left in 2018, they got fooled by that. Where are they today? It was all game, just to get you out of this truth.
 
-**[Mark 4:15-20](/bible/mark/4#v15)**  *[[12:02](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=722s)]*
+**[Mark 4:15-20](/bible/mark/4#v15)**  *[[12:27](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=747s)]*
 
 > <sup>[15](/bible/mark/4#v15)</sup> And these are they by the way side, where the word is sown; but when they have heard, Satan cometh immediately, and taketh away the word that was sown in their hearts.
 
@@ -85,7 +85,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - Such as hear the word, and receive it, and bring forth fruit: You see that? So Christ gave us four groups of Israelites. And that offense, you know what that offense turns into? Betrayal.
 
 
-**[Matthew 24:10](/bible/matthew/24#v10)**  *[[18:18](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1098s)]*
+**[Matthew 24:10](/bible/matthew/24#v10)**  *[[18:39](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1119s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
@@ -94,7 +94,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - And shall betray one another: That's what the offense does. They betray one another. Their friends are murmurers, complainers. If a brother likes coming to you and feels comfortable complaining and murmuring, check your soul. You got the devil on you.
 
 
-**[John 6:66-70](/bible/john/6#v66)**  *[[20:27](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1227s)]*
+**[John 6:66-70](/bible/john/6#v66)**  *[[22:41](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1361s)]*
 
 > <sup>[66](/bible/john/6#v66)</sup> From that time many of his disciples went back, and walked no more with him.
 
@@ -113,7 +113,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - Have not I chosen you twelve, and one of you is a devil?: And Christ said, I chose you 12, but one of you ain't right. He knew Judas was the devil.
 
 
-**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[27:19](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1639s)]*
+**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[28:16](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1696s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -138,30 +138,30 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord: See that? That's what Christ was talking about, Matthew 24 verse 9 and 10 that we read. Not the group of you that's here, the 85 percent. Not the 10 that hate. Is talking about that five percent.
 
 
-*[[32:26](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1946s)]* And you brothers from out of state, be mindful. Don't think it's just New York. It ain't. It's in every IUIC school. I'm telling you, do not sleep. Some of them are just sitting here buying time, waiting for the right time to attack and to strike, and when they feel the time is right, then they're going to come out the woodworks.
+*[[32:23](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=1943s)]* And you brothers from out of state, be mindful. Don't think it's just New York. It ain't. It's in every IUIC school. I'm telling you, do not sleep. Some of them are just sitting here buying time, waiting for the right time to attack and to strike, and when they feel the time is right, then they're going to come out the woodworks.
 
-**[John 3:12](/bible/john/3#v12)**  *[[33:56](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2036s)]*
+**[John 3:12](/bible/john/3#v12)**  *[[34:06](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2046s)]*
 
 > <sup>[12](/bible/john/3#v12)</sup> If I have told you earthly things, and ye believe not, how shall ye believe, if I tell you of heavenly things?
 
 - If I have told you earthly things, and ye believe not, how shall ye believe, if I tell you of heavenly things?: Flattery don't work on me. I see through the smoke. That's another level.
 
 
-**[1 Corinthians 3:1](/bible/1-corinthians/3#v1)**  *[[34:58](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2098s)]*
+**[1 Corinthians 3:1](/bible/1-corinthians/3#v1)**  *[[35:00](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2100s)]*
 
 > <sup>[1](/bible/1-corinthians/3#v1)</sup> And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ.
 
 - And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ: So there were things Paul wanted to bring out in the spirit with the Corinthians. He said y'all in the midst of sin. You're evil, you're hiding, you've got secret sins. You see, y'all like babes in Christ, so I can't get into the things I really would like to talk to you about.
 
 
-**[Revelation 14:8](/bible/revelation/14#v8)**  *[[34:58](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2098s)]*
+**[Revelation 14:8](/bible/revelation/14#v8)**  *[[35:38](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2138s)]*
 
 > <sup>[8](/bible/revelation/14#v8)</sup> And there followed another angel, saying, Babylon is fallen, is fallen, that great city, because she made all nations drink of the wine of the wrath of her fornication.
 
 - Babylon is fallen, is fallen, that great city: So now here in Revelation 14:8, the great city is Babylon. Write that down.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[35:51](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2151s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[36:02](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2162s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -174,7 +174,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - Where also our Lord was crucified: Now that part right there, we always skim through it. No, it's saying something.
 
 
-**[Matthew 23:36-37](/bible/matthew/23#v36)**  *[[40:31](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2431s)]*
+**[Matthew 23:36-37](/bible/matthew/23#v36)**  *[[40:52](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2452s)]*
 
 > <sup>[36](/bible/matthew/23#v36)</sup> Verily I say unto you, All these things shall come upon this generation.
 
@@ -185,7 +185,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - And ye would not!: They didn't want that thing. See, Christ, he did not sleep on Israelites. This is what he was saying about Jerusalem.
 
 
-**[Matthew 27:35-37](/bible/matthew/27#v35)**  *[[42:20](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2540s)]*
+**[Matthew 27:35-37](/bible/matthew/27#v35)**  *[[42:49](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2569s)]*
 
 > <sup>[35](/bible/matthew/27#v35)</sup> And they crucified him, and parted his garments, casting lots: that it might be fulfilled which was spoken by the prophet, They parted my garments among them, and upon my vesture did they cast lots.
 
@@ -198,7 +198,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - THIS IS JESUS THE KING OF THE JEWS: Meaning he was against Caesar. That's what they were saying.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[44:07](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2647s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[44:43](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2683s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -207,37 +207,37 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 - Where also our Lord was crucified: Now we know literally Christ was not crucified in Babylon, but spiritually he is. Not just his image, but his teachings. And guess what? His people, who the great insurrection shall come against. That's that five percent we were talking about earlier. The five percent that truly believe, a lot of them will be put to death here in Babylon.
 
 
-**[Romans 3:7](/bible/romans/3#v7)**  *[[46:01](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2761s)]*
+**[Romans 3:7](/bible/romans/3#v7)**  *[[46:26](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2786s)]*
 
 > <sup>[7](/bible/romans/3#v7)</sup> For if the truth of God hath more abounded through my lie unto his glory; why yet am I also judged as a sinner?
 
 - For if the truth of God hath more abounded through my lie unto his glory: They were accusing Paul of being a liar, a deceiver, but he said the truth of God has more abounded through my life. You calling me a liar, but I took the gospel to Corinth, Thessalonica, I took the strange countries, Melita.
 
 
-*[[46:55](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2815s)]* Let your work speak for you. That's what Paul did. His works spoke for him. But if your work is gossip, murmuring, complaining, your whole crew as a group of bitter brothers or bitter sisters, check your spirit. You ain't gonna be here long.
+*[[47:09](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2829s)]* Let your work speak for you. That's what Paul did. His works spoke for him. But if your work is gossip, murmuring, complaining, your whole crew as a group of bitter brothers or bitter sisters, check your spirit. You ain't gonna be here long.
 
-**[2 Esdras 1:32](/bible/2-esdras/1#v32)**  *[[47:42](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2862s)]*
+**[2 Esdras 1:32](/bible/2-esdras/1#v32)**  *[[48:16](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2896s)]*
 
 > <sup>[32](/bible/2-esdras/1#v32)</sup> I sent unto you my servants the prophets, whom ye have taken and slain, and torn their bodies in pieces, whose blood I will require of your hands, saith the Lord.
 
 - Whose blood I will require of your hands, saith the Lord: You see that? He's talking to Israelites. Jerusalem.
 
 
-**[Matthew 23:35](/bible/matthew/23#v35)**  *[[48:40](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2920s)]*
+**[Matthew 23:35](/bible/matthew/23#v35)**  *[[49:40](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=2980s)]*
 
 > <sup>[35](/bible/matthew/23#v35)</sup> That upon you may come all the righteous blood shed upon the earth, from the blood of righteous Abel unto the blood of Zacharias son of Barachias, whom ye slew between the temple and the altar.
 
 - That upon you may come all the righteous blood shed upon the earth, from the blood of righteous Abel: He said I'm going to charge you Israelites with that death. That's what he's saying. But you may be saying, but that was Cain. Guess what? If you ain't in the right spirit, who spirit are you in? Cain. Cause Cain hated his brother.
 
 
-**[Revelation 18:24](/bible/revelation/18#v24)**  *[[50:32](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3032s)]*
+**[Revelation 18:24](/bible/revelation/18#v24)**  *[[51:20](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3080s)]*
 
 > <sup>[24](/bible/revelation/18#v24)</sup> And in her was found the blood of prophets, and of saints, and of all that were slain upon the earth.
 
 - And in her was found the blood of prophets, and of saints, and of all that were slain upon the earth: In her, meaning the her is Babylon. He said this generation here in Babylon is no damn good. All those wicked souls is back here today. But the spiritual man, a spiritual woman will understand it.
 
 
-**[Revelation 2:13](/bible/revelation/2#v13)**  *[[53:04](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3184s)]*
+**[Revelation 2:13](/bible/revelation/2#v13)**  *[[53:19](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3199s)]*
 
 > <sup>[13](/bible/revelation/2#v13)</sup> I know thy works, and where thou dwellest, even where Satan’s seat is: and thou holdest fast my name, and hast not denied my faith, even in those days wherein Antipas was my faithful martyr, who was slain among you, where Satan dwelleth.
 
@@ -248,7 +248,7 @@ Reading from a picture on the screen  *[[5:54](https://www.youtube.com/watch?v=C
 
 <div class="reading">
 
-Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3184s)]*
+Reading from a dictionary, on screen  *[[53:55](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3235s)]*
 
 > Martyr, noun: a person who was killed because of their religious or other beliefs.
 
@@ -257,7 +257,7 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Revelation 2:14-15](/bible/revelation/2#v14)**  *[[54:07](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3247s)]*
+**[Revelation 2:14-15](/bible/revelation/2#v14)**  *[[54:16](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3256s)]*
 
 > <sup>[14](/bible/revelation/2#v14)</sup> But I have a few things against thee, because thou hast there them that hold the doctrine of Balaam, who taught Balac to cast a stumblingblock before the children of Israel, to eat things sacrificed unto idols, and to commit fornication.
 
@@ -270,14 +270,14 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 - Them that hold the doctrine of the Nicolaitans, which thing I hate: Now the Nicolaitans goes back to the Greek god Nike.
 
 
-**[Matthew 14:10](/bible/matthew/14#v10)**  *[[54:59](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3299s)]*
+**[Matthew 14:10](/bible/matthew/14#v10)**  *[[55:42](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3342s)]*
 
 > <sup>[10](/bible/matthew/14#v10)</sup> And he sent, and beheaded John in the prison.
 
 - And he sent, and beheaded John in the prison: So John the Baptist was beheaded. I want y'all to just marinate on that just for a moment. We just want the love and happiness, love and happiness. No, it's not gonna be that.
 
 
-**[Revelation 20:4](/bible/revelation/20#v4)**  *[[55:57](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3357s)]*
+**[Revelation 20:4](/bible/revelation/20#v4)**  *[[56:24](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3384s)]*
 
 > <sup>[4](/bible/revelation/20#v4)</sup> And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years.
 
@@ -292,7 +292,7 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 - And they lived and reigned with Christ a thousand years: That's the group right there that's gonna reign with Christ, those that stand so stiffly for this truth, that give their life for this truth. He's not looking for half steppers.
 
 
-**[Revelation 6:8-11](/bible/revelation/6#v8)**  *[[59:36](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3576s)]*
+**[Revelation 6:8-11](/bible/revelation/6#v8)**  *[[1:00:24](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=3624s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -327,7 +327,7 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 - Until their fellowservants also and their brethren, that should be killed as they were, should be fulfilled: There's a number that must be fulfilled of death of the prophets. I'm putting you in perspective, because a lot of you in la la land, you think nothing's going to happen. You're fighting against the last ruling gentile empire. They ain't giving us up without a fight.
 
 
-**[Matthew 10:20-22](/bible/matthew/10#v20)**  *[[1:06:45](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4005s)]*
+**[Matthew 10:20-22](/bible/matthew/10#v20)**  *[[1:07:03](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4023s)]*
 
 > <sup>[20](/bible/matthew/10#v20)</sup> For it is not ye that speak, but the Spirit of your Father which speaketh in you.
 
@@ -344,14 +344,14 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 - But he that endureth to the end shall be saved: The dead never die. The righteous never die.
 
 
-**[Mark 12:27](/bible/mark/12#v27)**  *[[1:09:05](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4145s)]*
+**[Mark 12:27](/bible/mark/12#v27)**  *[[1:09:52](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4192s)]*
 
 > <sup>[27](/bible/mark/12#v27)</sup> He is not the God of the dead, but the God of the living: ye therefore do greatly err.
 
 - He is not the God of the dead, but the God of the living: Christ will let you know, Abraham, Isaac, and he said they're not dead. They're alive. But they couldn't see it.
 
 
-**[Revelation 17:6-7](/bible/revelation/17#v6)**  *[[1:09:58](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4198s)]*
+**[Revelation 17:6-7](/bible/revelation/17#v6)**  *[[1:10:21](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4221s)]*
 
 > <sup>[6](/bible/revelation/17#v6)</sup> And I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: and when I saw her, I wondered with great admiration.
 
@@ -362,14 +362,14 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 - Which hath the seven heads and ten horns: Those ten horns, that's NATO. Those seven major empires that support the United States of America, all of them work in conjunction. They all work together. That's why Africa's poor.
 
 
-**[Revelation 18:10](/bible/revelation/18#v10)**  *[[1:11:40](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4300s)]*
+**[Revelation 18:10](/bible/revelation/18#v10)**  *[[1:12:22](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4342s)]*
 
 > <sup>[10](/bible/revelation/18#v10)</sup> Standing afar off for the fear of her torment, saying, Alas, alas, that great city Babylon, that mighty city! for in one hour is thy judgment come.
 
 - For in one hour is thy judgment come: The judgment's going to come on the United States of America in one hour.
 
 
-**[Revelation 18:13](/bible/revelation/18#v13)**  *[[1:13:17](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4397s)]*
+**[Revelation 18:13](/bible/revelation/18#v13)**  *[[1:13:40](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4420s)]*
 
 > <sup>[13](/bible/revelation/18#v13)</sup> And cinnamon, and odours, and ointments, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.
 
@@ -378,7 +378,7 @@ Reading from a dictionary, on screen  *[[53:04](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:14:54](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4494s)]*
+Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:16:01](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4561s)]*
 
 > New age globalization mission versus America's Christian globalization mission.
 
@@ -391,7 +391,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 </div>
 
 
-**[Revelation 11:18](/bible/revelation/11#v18)**  *[[1:18:15](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4695s)]*
+**[Revelation 11:18](/bible/revelation/11#v18)**  *[[1:19:28](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4768s)]*
 
 > <sup>[18](/bible/revelation/11#v18)</sup> And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.
 
@@ -402,7 +402,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 
 <div class="reading">
 
-Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:20:32](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4832s)]*
+Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:22:31](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=4951s)]*
 
 > The U.S. rulers keep over 700 military bases in 130 countries.
 
@@ -415,7 +415,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 </div>
 
 
-**[1 Maccabees 8:13-15](/bible/1-maccabees/8#v13)**  *[[1:24:05](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5045s)]*
+**[1 Maccabees 8:13-15](/bible/1-maccabees/8#v13)**  *[[1:24:07](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5047s)]*
 
 > <sup>[13](/bible/1-maccabees/8#v13)</sup> Also that, whom they would help to a kingdom, those reign; and whom again they would, they displace: finally, that they were greatly exalted:
 
@@ -434,7 +434,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 
 <div class="reading">
 
-Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:26:36](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5196s)]*
+Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:27:02](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5222s)]*
 
 > The United States has a political economy based on the concept of Christian imperium
 
@@ -447,7 +447,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 </div>
 
 
-**[Revelation 17:18](/bible/revelation/17#v18)**  *[[1:29:53](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5393s)]*
+**[Revelation 17:18](/bible/revelation/17#v18)**  *[[1:30:25](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5425s)]*
 
 > <sup>[18](/bible/revelation/17#v18)</sup> And the woman which thou sawest is that great city, which reigneth over the kings of the earth.
 
@@ -456,7 +456,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 
 <div class="reading">
 
-Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:33:51](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5631s)]*
+Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:34:15](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5655s)]*
 
 > The popular American view is that this nation has a unique global Christian mission as a great nation to extend the frontiers of democracy
 
@@ -465,7 +465,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 </div>
 
 
-**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:34:43](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5683s)]*
+**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:35:29](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5729s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -482,7 +482,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 
 <div class="reading">
 
-Reading from a dictionary, on screen  *[[1:37:17](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5837s)]*
+Reading from a dictionary, on screen  *[[1:37:29](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5849s)]*
 
 > Decree: an official order issued by a legal authority.
 
@@ -493,7 +493,7 @@ Reading from a dictionary, on screen  *[[1:37:17](https://www.youtube.com/watch?
 </div>
 
 
-**[Isaiah 10:1](/bible/isaiah/10#v1)**  *[[1:37:17](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5837s)]*
+**[Isaiah 10:1](/bible/isaiah/10#v1)**  *[[1:37:51](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5871s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -504,7 +504,7 @@ Reading from a dictionary, on screen  *[[1:37:17](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:38:12](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5892s)]*
+Reading from "New Age Globalization and the Coming World Order", an article on screen (written June 3rd 2011, updated August 8th 2012)  *[[1:39:09](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5949s)]*
 
 > Its globalization mission is to create a world wherein all nations have a subservience to the U.S. type of government
 
@@ -513,7 +513,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 </div>
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:39:04](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5944s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:39:54](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=5994s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -524,7 +524,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 - And all that dwell upon the earth shall worship him: And all that dwell upon earth worship this white man. Y'all have no idea how many white images. They got white images of Jesus on Campbell's soup cans, license plates, the back of a cab with a white Jesus smiling.
 
 
-**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[1:40:48](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6048s)]*
+**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[1:41:14](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6074s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -545,7 +545,7 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 - I have also called my mighty ones for mine anger: Those are the angels.
 
 
-**[Jeremiah 20:10](/bible/jeremiah/20#v10)**  *[[1:42:27](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6147s)]*
+**[Jeremiah 20:10](/bible/jeremiah/20#v10)**  *[[1:43:24](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6204s)]*
 
 > <sup>[10](/bible/jeremiah/20#v10)</sup> For I heard the defaming of many, fear on every side. Report, say they, and we will report it. All my familiars watched for my halting, saying, Peradventure he will be enticed, and we shall prevail against him, and we shall take our revenge on him.
 
@@ -556,14 +556,14 @@ Reading from "New Age Globalization and the Coming World Order", an article on s
 - And we shall take our revenge on him: Do y'all realize people want revenge on us? Y'all think everybody loves you because nothing pop off. The Lord is waiting for us to strengthen our spirits, strengthen our faith, increase our faith. Then it's really going to be on.
 
 
-**[Matthew 20:23](/bible/matthew/20#v23)**  *[[1:44:59](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6299s)]*
+**[Matthew 20:23](/bible/matthew/20#v23)**  *[[1:45:15](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6315s)]*
 
 > <sup>[23](/bible/matthew/20#v23)</sup> And he saith unto them, Ye shall drink indeed of my cup, and be baptized with the baptism that I am baptized with: but to sit on my right hand, and on my left, is not mine to give, but it shall be given to them for whom it is prepared of my Father.
 
 - But to sit on my right hand, and on my left, is not mine to give: You got to be baptized with death to be sitting on the side of the Lord. You got to be willing to give your life for this truth. We got spiritual bodies.
 
 
-**[Matthew 7:6](/bible/matthew/7#v6)**  *[[1:46:30](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6390s)]*
+**[Matthew 7:6](/bible/matthew/7#v6)**  *[[1:47:18](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6438s)]*
 
 > <sup>[6](/bible/matthew/7#v6)</sup> Give not that which is holy unto the dogs, neither cast ye your pearls before swine, lest they trample them under their feet, and turn again and rend you.
 
@@ -585,21 +585,21 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 </div>
 
 
-**[Jeremiah 1:8](/bible/jeremiah/1#v8)**  *[[1:49:09](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6549s)]*
+**[Jeremiah 1:8](/bible/jeremiah/1#v8)**  *[[1:49:43](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6583s)]*
 
 > <sup>[8](/bible/jeremiah/1#v8)</sup> Be not afraid of their faces: for I am with thee to deliver thee, saith the Lord.
 
 - Be not afraid of their faces: Why? Because our people make some hard faces, like I'll kill you.
 
 
-**[Jeremiah 1:17](/bible/jeremiah/1#v17)**  *[[1:49:54](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6594s)]*
+**[Jeremiah 1:17](/bible/jeremiah/1#v17)**  *[[1:50:09](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6609s)]*
 
 > <sup>[17](/bible/jeremiah/1#v17)</sup> Thou therefore gird up thy loins, and arise, and speak unto them all that I command thee: be not dismayed at their faces, lest I confound thee before them.
 
 - Lest I confound thee before them: You brothers, if you go on the street in that spirit of fear, the Lord said, I'ma confound you. You know what a camp muscle brother is? He'll only say certain things if he got 13 brothers behind him, but if it's just you and one other, you ain't talking big talk like that. Put two in the corner, put three over there, put five right there. Then you're gonna see the real men.
 
 
-**[Ezekiel 3:8-11](/bible/ezekiel/3#v8)**  *[[1:51:24](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6684s)]*
+**[Ezekiel 3:8-11](/bible/ezekiel/3#v8)**  *[[1:52:10](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6730s)]*
 
 > <sup>[8](/bible/ezekiel/3#v8)</sup> Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads.
 
@@ -618,14 +618,14 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - Whether they will hear, or whether they will forbear: Still tell them: this is what the Bible says. Do it or die. Repent or die. That's it.
 
 
-**[Mark 14:1](/bible/mark/14#v1)**  *[[1:53:40](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6820s)]*
+**[Mark 14:1](/bible/mark/14#v1)**  *[[1:53:56](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6836s)]*
 
 > <sup>[1](/bible/mark/14#v1)</sup> After two days was the feast of the passover, and of unleavened bread: and the chief priests and the scribes sought how they might take him by craft, and put him to death.
 
 - The chief priests and the scribes sought how they might take him by craft: They said, we gotta figure something out to kill this guy. Don't think these plots have ended.
 
 
-**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[1:54:37](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6877s)]*
+**[1 Esdras 5:73](/bible/1-esdras/5#v73)**  *[[1:54:44](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=6884s)]*
 
 > <sup>[73](/bible/1-esdras/5#v73)</sup> And by their secret plots, and popular persuasions and commotions, they hindered the finishing of the building all the time that king Cyrus lived: so they were hindered from building for the space of two years, until the reign of Darius.
 
@@ -636,7 +636,7 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - They hindered the finishing of the building: This is where Zerubbabel and Joshua got scared and stopped building, and the Lord sent Haggai to curse him out.
 
 
-**[Luke 13:33-35](/bible/luke/13#v33)**  *[[1:57:03](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7023s)]*
+**[Luke 13:33-35](/bible/luke/13#v33)**  *[[1:56:56](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7016s)]*
 
 > <sup>[33](/bible/luke/13#v33)</sup> Nevertheless I must walk to day, and to morrow, and the day following: for it cannot be that a prophet perish out of Jerusalem.
 
@@ -651,7 +651,7 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - Blessed is he that cometh in the name of the Lord: That's that one third that's gonna come back. That's the five percent that's going to love the revolutionaries in this truth.
 
 
-**[Luke 20:20](/bible/luke/20#v20)**  *[[1:57:42](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7062s)]*
+**[Luke 20:20](/bible/luke/20#v20)**  *[[1:58:09](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7089s)]*
 
 > <sup>[20](/bible/luke/20#v20)</sup> And they watched him, and sent forth spies, which should feign themselves just men, that they might take hold of his words, that so they might deliver him unto the power and authority of the governor.
 
@@ -660,7 +660,7 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - That so they might deliver him unto the power and authority of the governor: That's that, we made a covenant with death and hell, are we at agreement.
 
 
-**[2 Esdras 1:30](/bible/2-esdras/1#v30)**  *[[1:58:24](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7104s)]*
+**[2 Esdras 1:30](/bible/2-esdras/1#v30)**  *[[1:59:24](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7164s)]*
 
 > <sup>[30](/bible/2-esdras/1#v30)</sup> I gathered you together, as a hen gathereth her chickens under her wings: but now, what shall I do unto you? I will cast you out from my face.
 
@@ -678,42 +678,42 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - And ye shall be betrayed both by parents, and brethren, and kinsfolks, and friends: Everybody you think is your friend ain't your friend.
 
 
-**[Luke 22:48](/bible/luke/22#v48)**  *[[2:00:37](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7237s)]*
+**[Luke 22:48](/bible/luke/22#v48)**  *[[2:00:35](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7235s)]*
 
 > <sup>[48](/bible/luke/22#v48)</sup> But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss?
 
 - Judas, betrayest thou the Son of man with a kiss?: Ultimate betrayal. Sit with you, eat with you, break bread with you, but all the while plotting to kill you, to destroy you. We saw that in 2018, and we ain't seen nothing yet.
 
 
-**[John 7:46](/bible/john/7#v46)**  *[[2:00:37](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7237s)]*
+**[John 7:46](/bible/john/7#v46)**  *[[2:01:17](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7277s)]*
 
 > <sup>[46](/bible/john/7#v46)</sup> The officers answered, Never man spake like this man.
 
 - The officers answered, Never man spake like this man: Because Christ taught with authority. When you brothers teach, you got to teach with authority, not your uncertain, your questioning. If you got that spirit, stay off the street.
 
 
-**[John 12:6](/bible/john/12#v6)**  *[[2:03:07](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7387s)]*
+**[John 12:6](/bible/john/12#v6)**  *[[2:03:22](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7402s)]*
 
 > <sup>[6](/bible/john/12#v6)</sup> This he said, not that he cared for the poor; but because he was a thief, and had the bag, and bare what was put therein.
 
 - Because he was a thief, and had the bag, and bare what was put therein: Not Judas. He held that thing, thinking Christ didn't know what type of spirit he was in.
 
 
-**[John 12:10](/bible/john/12#v10)**  *[[2:04:37](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7477s)]*
+**[John 12:10](/bible/john/12#v10)**  *[[2:04:44](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7484s)]*
 
 > <sup>[10](/bible/john/12#v10)</sup> But the chief priests consulted that they might put Lazarus also to death;
 
 - But the chief priests consulted that they might put Lazarus also to death: So these dudes, Lazarus was just raised from death, they wanted to put him back to death. These were some evil Israelites here.
 
 
-**[Acts 8:3](/bible/acts/8#v3)**  *[[2:09:03](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7743s)]*
+**[Acts 8:3](/bible/acts/8#v3)**  *[[2:09:05](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7745s)]*
 
 > <sup>[3](/bible/acts/8#v3)</sup> As for Saul, he made havock of the church, entering into every house, and haling men and women committed them to prison.
 
 - Committed them to prison: Why? Because they were going against Rome's edicts, their decrees, their mandates. It's all going to happen here again, here in Babylon the great, the United States of America.
 
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:09:50](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7790s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:10:36](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7836s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -728,21 +728,21 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - He proceeded further to take Peter also: He wanted to make Peter, who was the head, a public example.
 
 
-**[Job 13:15](/bible/job/13#v15)**  *[[2:12:46](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=7966s)]*
+**[Job 13:15](/bible/job/13#v15)**  *[[2:13:35](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8015s)]*
 
 > <sup>[15](/bible/job/13#v15)</sup> Though he slay me, yet will I trust in him: but I will maintain mine own ways before him.
 
 - Though he slay me, yet will I trust in him: Job didn't see death the way we see death. We see death today like that's the end. Christ said he's the God of the living, not of the dead.
 
 
-**[John 21:18](/bible/john/21#v18)**  *[[2:14:13](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8053s)]*
+**[John 21:18](/bible/john/21#v18)**  *[[2:15:09](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8109s)]*
 
 > <sup>[18](/bible/john/21#v18)</sup> Verily, verily, I say unto thee, When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou wouldest not.
 
 - When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: When you were young you did what you wanted to do, where you wanted to go. That's why it says give diligence to make your calling and election sure. You can't get in the kingdom on your husband's back.
 
 
-**[2 Peter 1:15-16](/bible/2-peter/1#v15)**  *[[2:15:44](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8144s)]*
+**[2 Peter 1:15-16](/bible/2-peter/1#v15)**  *[[2:15:50](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8150s)]*
 
 > <sup>[15](/bible/2-peter/1#v15)</sup> Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance.
 
@@ -753,7 +753,7 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - For we have not followed cunningly devised fables: We have not followed Christianity. We have not followed democracy.
 
 
-**[2 Timothy 4:6-7](/bible/2-timothy/4#v6)**  *[[2:17:14](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8234s)]*
+**[2 Timothy 4:6-7](/bible/2-timothy/4#v6)**  *[[2:17:40](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8260s)]*
 
 > <sup>[6](/bible/2-timothy/4#v6)</sup> For I am now ready to be offered, and the time of my departure is at hand.
 
@@ -764,7 +764,7 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - I have finished my course: He knew his time was up.
 
 
-**[Philippians 1:21-24](/bible/philippians/1#v21)**  *[[2:19:37](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8377s)]*
+**[Philippians 1:21-24](/bible/philippians/1#v21)**  *[[2:19:54](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8394s)]*
 
 > <sup>[21](/bible/philippians/1#v21)</sup> For to me to live is Christ, and to die is gain.
 
@@ -781,28 +781,28 @@ Reading from a dictionary, on screen  *[[1:47:22](https://www.youtube.com/watch?
 - Nevertheless to abide in the flesh is more needful for you: So he can teach you and guide you and help build your faith and show you what's to come.
 
 
-**[Hebrews 10:34](/bible/hebrews/10#v34)**  *[[2:21:46](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8506s)]*
+**[Hebrews 10:34](/bible/hebrews/10#v34)**  *[[2:22:20](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8540s)]*
 
 > <sup>[34](/bible/hebrews/10#v34)</sup> For ye had compassion of me in my bonds, and took joyfully the spoiling of your goods, knowing in yourselves that ye have in heaven a better and an enduring substance.
 
 - And took joyfully the spoiling of your goods: The word spoiling means robbing. Your houses, your possessions, your property. Everything was being taken. The five percent, get ready to lose it. Your bank account: gone, frozen. Why? Because you went against the mandate.
 
 
-**[2 Esdras 16:72](/bible/2-esdras/16#v72)**  *[[2:23:27](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8607s)]*
+**[2 Esdras 16:72](/bible/2-esdras/16#v72)**  *[[2:24:02](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8642s)]*
 
 > <sup>[72](/bible/2-esdras/16#v72)</sup> For they shall waste and take away their goods, and cast them out of their houses.
 
 - For they shall waste and take away their goods, and cast them out of their houses: Some of you don't believe that. You think this place will last forever. That's why you're in a Babylonian state of mind. All that was a test run. But the main goal is against the Israelites.
 
 
-**[Psalms 116:15](/bible/psalms/116#v15)**  *[[2:24:16](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8656s)]*
+**[Psalms 116:15](/bible/psalms/116#v15)**  *[[2:24:58](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8698s)]*
 
 > <sup>[15](/bible/psalms/116#v15)</sup> Precious in the sight of the Lord is the death of his saints.
 
 
 <div class="reading">
 
-Reading from "Does the Bible record the death of the apostles?", an article on screen  *[[2:25:10](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8710s)]*
+Reading from "Does the Bible record the death of the apostles?", an article on screen  *[[2:25:25](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8725s)]*
 
 > The only apostle whose death the Bible records is James (Acts 12:2).
 
@@ -815,14 +815,14 @@ Reading from "Does the Bible record the death of the apostles?", an article on s
 </div>
 
 
-**[Matthew 24:9](/bible/matthew/24#v9)**  *[[2:28:26](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8906s)]*
+**[Matthew 24:9](/bible/matthew/24#v9)**  *[[2:28:42](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=8922s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
 - And ye shall be hated of all nations for my name’s sake: Because all nations are against the word of God. They hate this Bible.
 
 
-**[2 Esdras 13:23-24](/bible/2-esdras/13#v23)**  *[[2:32:20](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9140s)]*
+**[2 Esdras 13:23-24](/bible/2-esdras/13#v23)**  *[[2:32:51](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9171s)]*
 
 > <sup>[23](/bible/2-esdras/13#v23)</sup> He that shall endure the peril in that time hath kept himself: they that be fallen into danger are such as have works, and faith toward the Almighty.
 
@@ -833,14 +833,14 @@ Reading from "Does the Bible record the death of the apostles?", an article on s
 - Know this therefore, that they which be left behind are more blessed than they that be dead: Because they're gonna see the salvation.
 
 
-**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[2:33:45](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9225s)]*
+**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[2:34:29](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9269s)]*
 
 > <sup>[26](/bible/2-esdras/6#v26)</sup> And the men that are received shall see it, who have not tasted death from their birth: and the heart of the inhabitants shall be changed, and turned into another meaning.
 
 - Who have not tasted death from their birth: There's a remnant, that one-third, they will not see death from their birth. But there's another remnant that will see death. It's allotted already.
 
 
-**[Matthew 24:29-30](/bible/matthew/24#v29)**  *[[2:34:34](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9274s)]*
+**[Matthew 24:29-30](/bible/matthew/24#v29)**  *[[2:35:18](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9318s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -851,14 +851,14 @@ Reading from "Does the Bible record the death of the apostles?", an article on s
 - With power and great glory: That remnant that's left behind, that's that one-third. They will not have tasted death.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[2:36:47](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9407s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[2:37:10](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9430s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
 - These are they which came out of great tribulation: Now to prove who that is, you got to go to Deuteronomy 4.
 
 
-**[Deuteronomy 4:29-30](/bible/deuteronomy/4#v29)**  *[[2:37:29](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9449s)]*
+**[Deuteronomy 4:29-30](/bible/deuteronomy/4#v29)**  *[[2:37:59](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9479s)]*
 
 > <sup>[29](/bible/deuteronomy/4#v29)</sup> But if from thence thou shalt seek the Lord thy God, thou shalt find him, if thou seek him with all thy heart and with all thy soul.
 
@@ -876,7 +876,7 @@ Reading from "Does the Bible record the death of the apostles?", an article on s
 
 ## In Closing
 
-*[[2:38:15](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9495s)]* Now brother, let me ask you all a question: what time is it really? That's what we're going to do tomorrow, Lord's will. Tomorrow is so-called Mother's Day. What we want to do every Sunday: we're going to find these little local churches. You don't need a whole bunch of men. Y'all can scatter, because there's a lot of brothers, and hand out flyers and teach when they're coming out to church. Y'all understand that? It's a game plan. We're gonna make them go to the gates of the noble. I know y'all scared. If you're scared, just stay home under your wife's skirt. We gotta bring the fight to the churches. A lot of them gonna repent. A lot of them going to repent. So every Sunday. Okay, captains, your officers who got sense and they're not afraid, you get a couple of men, set up outside these churches, wait till they're coming out. Maybe an hour at the most. Maybe an hour. Wait till they're coming out, hand them flyers, challenge what they learn, show them who they are, and that's it, and keep it moving. Everyone understand that? What time is it, brothers? What time is it? We gonna see about that thing. So with that, we're gonna say shalom.
+*[[2:38:41](https://www.youtube.com/watch?v=CpYUwDs9tXI&t=9521s)]* Now brother, let me ask you all a question: what time is it really? That's what we're going to do tomorrow, Lord's will. Tomorrow is so-called Mother's Day. What we want to do every Sunday: we're going to find these little local churches. You don't need a whole bunch of men. Y'all can scatter, because there's a lot of brothers, and hand out flyers and teach when they're coming out to church. Y'all understand that? It's a game plan. We're gonna make them go to the gates of the noble. I know y'all scared. If you're scared, just stay home under your wife's skirt. We gotta bring the fight to the churches. A lot of them gonna repent. A lot of them going to repent. So every Sunday. Okay, captains, your officers who got sense and they're not afraid, you get a couple of men, set up outside these churches, wait till they're coming out. Maybe an hour at the most. Maybe an hour. Wait till they're coming out, hand them flyers, challenge what they learn, show them who they are, and that's it, and keep it moving. Everyone understand that? What time is it, brothers? What time is it? We gonna see about that thing. So with that, we're gonna say shalom.
 
 ---
 

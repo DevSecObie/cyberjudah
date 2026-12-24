@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 
 ## Introduction
 
-*[[17:45](https://www.youtube.com/watch?v=DEBiH-edn54&t=1065s)]* All praise to the most high man, we come together and the day like this, you know why the world is celebrate whatever the hell they celebrate, but the Lord give us the opportunity to come here today, to learn this wisdom, to learning this knowledge and understanding. Happy new moon, happy new moon brothers, happy new moon sisters. Today's a new moon, but also I think a lot of brothers and sisters got the day off because they got that wicked holiday. So what I going to do, I'm not going to go too heavy today. I going to try to touch on a little things that I did wasn't able to touch on last time I taught. So first I got some on my mind I want to touch on first.
+*[[17:54](https://www.youtube.com/watch?v=DEBiH-edn54&t=1074s)]* All praise to the most high man, we come together and the day like this, you know why the world is celebrate whatever the hell they celebrate, but the Lord give us the opportunity to come here today, to learn this wisdom, to learning this knowledge and understanding. Happy new moon, happy new moon brothers, happy new moon sisters. Today's a new moon, but also I think a lot of brothers and sisters got the day off because they got that wicked holiday. So what I going to do, I'm not going to go too heavy today. I going to try to touch on a little things that I did wasn't able to touch on last time I taught. So first I got some on my mind I want to touch on first.
 
 ## Scriptures Opened
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[20:14](https://www.youtube.com/watch?v=DEBiH-edn54&t=1214s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[20:36](https://www.youtube.com/watch?v=DEBiH-edn54&t=1236s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -37,16 +37,16 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and a brother is born for adversity: Meaning a brother going, you going to go through problems in with brothers in this truth.
 
 
-**[Sirach 12:8](/bible/sirach/12#v8)**  *[[22:16](https://www.youtube.com/watch?v=DEBiH-edn54&t=1336s)]*
+**[Sirach 12:8](/bible/sirach/12#v8)**  *[[23:10](https://www.youtube.com/watch?v=DEBiH-edn54&t=1390s)]*
 
 > <sup>[8](/bible/sirach/12#v8)</sup> A friend cannot be known in prosperity: and an enemy cannot be hidden in adversity.
 
 - A friend cannot be known in prosperity: What that going into, that's going into when everything is good, everything is good, everything is dandy, you're not going to tell who that person is or if that person is a friend, because everything is going good. You and that person never got into a disagreement. Everything is good in your life, so that person is around you. So you're not going to really be able to tell if that person is really a friend.
 
 
-*[[27:09](https://www.youtube.com/watch?v=DEBiH-edn54&t=1629s)]* But the point is is that you must know each other shortcomings. That's what I always tell couples: find out that person's shortcomings before you marry that person. Find out their bad ways, find out the things about them that you don't like before you marry them, because guess what, there is things about that person that you're not going to like. Some people it might take 8 months, some people might take 6 months, some people might take a year, some people might take two years, but you got to try each other.
+*[[29:19](https://www.youtube.com/watch?v=DEBiH-edn54&t=1759s)]* But the point is is that you must know each other shortcomings. That's what I always tell couples: find out that person's shortcomings before you marry that person. Find out their bad ways, find out the things about them that you don't like before you marry them, because guess what, there is things about that person that you're not going to like. Some people it might take 8 months, some people might take 6 months, some people might take a year, some people might take two years, but you got to try each other.
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[34:06](https://www.youtube.com/watch?v=DEBiH-edn54&t=2046s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[34:56](https://www.youtube.com/watch?v=DEBiH-edn54&t=2096s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -59,9 +59,9 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - whether they are of God: Because you want to make sure that person you're talking to is of God. You got to find out if that sister or that brother you speaking to is of God, and understand, they might be of God but they might have bad ways, but it's up to that person whether they going to work on their shortcomings and become better. Everybody have little things about them that they got to fix, but is whether they willing to fix it.
 
 
-*[[44:14](https://www.youtube.com/watch?v=DEBiH-edn54&t=2654s)]* **Christopher Columbus** — Today's Columbus Day, I'm going to touch on that a little. Christopher Columbus, he was a murderer, he was a conqueror, and he was a damn demon, as Deacon Labachaa said. He was the damn devil the Bible speaks of, and he was a damn liar too. Now American history teaches, I got to say American history because I grew up in the Caribbean islands, and in the islands, when I went to high school, they told us that he rediscovered Trinidad and Tobago. The island we up from, there were the tribe of Dan over there. There was the Caribs and the Arawaks, the tribe of Dan. They were called the Amerindians. Christopher Columbus came and he slaughtered them too. But in America here they push that narrative that Christopher Columbus discovered this place, when there was already our brothers living here. Because he didn't come and discover nothing, he came and conquer. Puerto Rico and all these lands, did he conquer and steal it for himself? No, he did it for the Queen of England, he did it for his people, the Caucasian race.
+*[[44:09](https://www.youtube.com/watch?v=DEBiH-edn54&t=2649s)]* **Christopher Columbus** — Today's Columbus Day, I'm going to touch on that a little. Christopher Columbus, he was a murderer, he was a conqueror, and he was a damn demon, as Deacon Labachaa said. He was the damn devil the Bible speaks of, and he was a damn liar too. Now American history teaches, I got to say American history because I grew up in the Caribbean islands, and in the islands, when I went to high school, they told us that he rediscovered Trinidad and Tobago. The island we up from, there were the tribe of Dan over there. There was the Caribs and the Arawaks, the tribe of Dan. They were called the Amerindians. Christopher Columbus came and he slaughtered them too. But in America here they push that narrative that Christopher Columbus discovered this place, when there was already our brothers living here. Because he didn't come and discover nothing, he came and conquer. Puerto Rico and all these lands, did he conquer and steal it for himself? No, he did it for the Queen of England, he did it for his people, the Caucasian race.
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[48:48](https://www.youtube.com/watch?v=DEBiH-edn54&t=2928s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[49:55](https://www.youtube.com/watch?v=DEBiH-edn54&t=2995s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - How are the things of Esau searched out: The things of Esau is the evil that he have done on this earth. Brothers, is our job to bring out all the evil wickedness that this demon people been doing on the earth, that these been doing, the sons of Satan. Is our job to bring forth the wicked and evil that Christopher Columbus was doing when he came over here. Is our job to bring to light that they put him up as some great adventurer. No, that dude was a conqueror and a demon. And the Bible says is destruction coming to him and his people for what they did.
 
 
-**[Zechariah 5:1-4](/bible/zechariah/5#v1)**  *[[56:37](https://www.youtube.com/watch?v=DEBiH-edn54&t=3397s)]*
+**[Zechariah 5:1-4](/bible/zechariah/5#v1)**  *[[56:51](https://www.youtube.com/watch?v=DEBiH-edn54&t=3411s)]*
 
 > <sup>[1](/bible/zechariah/5#v1)</sup> Then I turned, and lifted up mine eyes, and looked, and behold a flying roll.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and shall consume it with the timber thereof and the stones thereof: And that's what's going to ultimately happen. Christ is going to come back in them same vessels, in that same flying roll, and he's going to destroy this place. That's thus says the Lord.
 
 
-**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[1:01:29](https://www.youtube.com/watch?v=DEBiH-edn54&t=3689s)]*
+**[Genesis 27:39-40](/bible/genesis/27#v39)**  *[[1:02:03](https://www.youtube.com/watch?v=DEBiH-edn54&t=3723s)]*
 
 > <sup>[39](/bible/genesis/27#v39)</sup> And Isaac his father answered and said unto him, Behold, thy dwelling shall be the fatness of the earth, and of the dew of heaven from above;
 >
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - Behold, thy dwelling shall be the fatness of the earth: So Esau dwelling shall be the fatness of the earth, meaning all the rich parts on this earth he's going to inhabit, and he going to be ruling there. And by the sword shalt thou live: this letting you know how he's going to inherit the best places on earth. He's going to inherit it by the sword. He's going to conquer and kill to get it. Who is Esau today? The so-called white man, the Caucasian race.
 
 
-**[Revelation 6:2](/bible/revelation/6#v2)**  *[[1:04:02](https://www.youtube.com/watch?v=DEBiH-edn54&t=3842s)]*
+**[Revelation 6:2](/bible/revelation/6#v2)**  *[[1:05:20](https://www.youtube.com/watch?v=DEBiH-edn54&t=3920s)]*
 
 > <sup>[2](/bible/revelation/6#v2)</sup> And I saw, and behold a white horse: and he that sat on him had a bow; and a crown was given unto him: and he went forth conquering, and to conquer.
 
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and he went forth conquering, and to conquer: This is Christopher Columbus. This is the so-called white man. That's the Conquistadors. The word conquistador mean conquerors.
 
 
-**[Ezekiel 35:7-10](/bible/ezekiel/35#v7)**  *[[1:09:52](https://www.youtube.com/watch?v=DEBiH-edn54&t=4192s)]*
+**[Ezekiel 35:7-10](/bible/ezekiel/35#v7)**  *[[1:10:45](https://www.youtube.com/watch?v=DEBiH-edn54&t=4245s)]*
 
 > <sup>[7](/bible/ezekiel/35#v7)</sup> Thus will I make mount Seir most desolate, and cut off from it him that passeth out and him that returneth.
 
@@ -148,7 +148,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - These two nations and these two countries shall be mine: It's going into South America, talking about all the land that you all had on this side of the world, because the 10 tribes came over here. How you all think you all get over here? The Most High God guide you all over here, and this land was given to y'all. So when it says that these two nation and these two land shall be his, he's talking about the land of Israel, and he's also talking about the Americas, the new world over here that you was occupying.
 
 
-**[Deuteronomy 33:20-21](/bible/deuteronomy/33#v20)**  *[[1:16:46](https://www.youtube.com/watch?v=DEBiH-edn54&t=4606s)]*
+**[Deuteronomy 33:20-21](/bible/deuteronomy/33#v20)**  *[[1:17:19](https://www.youtube.com/watch?v=DEBiH-edn54&t=4639s)]*
 
 > <sup>[20](/bible/deuteronomy/33#v20)</sup> And of Gad he said, Blessed be he that enlargeth Gad: he dwelleth as a lion, and teareth the arm with the crown of the head.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - And he provided the first part for himself: The first part that he provide for himself is talking about the Americas here. The tribe of Gad, they chose this side of the world, this country right here. They said we going to take this land right here. And then you had the tribe of Ephraim, they took the island of Hispaniola and so forth.
 
 
-**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[1:17:58](https://www.youtube.com/watch?v=DEBiH-edn54&t=4678s)]*
+**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[1:18:52](https://www.youtube.com/watch?v=DEBiH-edn54&t=4732s)]*
 
 > <sup>[13](/bible/isaiah/14#v13)</sup> For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - the mount of the congregation: The congregation is who? The congregation is Israel. Because he brought Judah and Benjamin and Levi over here too as slaves, in cargo slave ships, and he oppressed us together. He sit upon us together. While he was oppressing the Mexican, he was oppressing us too.
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[1:23:06](https://www.youtube.com/watch?v=DEBiH-edn54&t=4986s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[1:23:20](https://www.youtube.com/watch?v=DEBiH-edn54&t=5000s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -183,16 +183,16 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - that dwellest with the daughter of Babylon: Where is the daughter of Babylon? The land of the north. So the daughter of Babylon is who, brothers? Esau. The daughter of Babylon is talking about the Caucasian race, the so-called white man. So according to the prophecy, it says that the congregation going to be dwelling with the daughter of Babylon in the land of the north.
 
 
-**[Jeremiah 16:15](/bible/jeremiah/16#v15)**  *[[1:23:57](https://www.youtube.com/watch?v=DEBiH-edn54&t=5037s)]*
+**[Jeremiah 16:15](/bible/jeremiah/16#v15)**  *[[1:24:37](https://www.youtube.com/watch?v=DEBiH-edn54&t=5077s)]*
 
 > <sup>[15](/bible/jeremiah/16#v15)</sup> But, The Lord liveth, that brought up the children of Israel from the land of the north, and from all the lands whither he had driven them: and I will bring them again into their land that I gave unto their fathers.
 
 - But, The Lord liveth, that brought up the children of Israel from the land of the north: So the prophecy is that the Lord going to deliver the children of Israel from the land of the north. The land of the north is talking about where? It's talking about America. It's talking about Israel being oppressed here in North America. It's talking about the children of Israel being bought here slaves, the children of Israel being conquered by the conquistadors here in the land of the north.
 
 
-*[[1:25:37](https://www.youtube.com/watch?v=DEBiH-edn54&t=5137s)]* Christopher Columbus, he's a thief, he's a murderer, he's a conqueror, and we are not to honor this demon. His death and destruction going to come to him and his people for what they have done to the nation of Israel, for what they have done to the so-called Mexicans, for what they have done to the so-called Puerto Ricans, to the Dominicans, the Cubans. They going to pay for all the evil that they have done to our people. That's the judgment.
+*[[1:26:37](https://www.youtube.com/watch?v=DEBiH-edn54&t=5197s)]* Christopher Columbus, he's a thief, he's a murderer, he's a conqueror, and we are not to honor this demon. His death and destruction going to come to him and his people for what they have done to the nation of Israel, for what they have done to the so-called Mexicans, for what they have done to the so-called Puerto Ricans, to the Dominicans, the Cubans. They going to pay for all the evil that they have done to our people. That's the judgment.
 
-**[Genesis 6:1-2](/bible/genesis/6#v1)**  *[[1:27:19](https://www.youtube.com/watch?v=DEBiH-edn54&t=5239s)]*
+**[Genesis 6:1-2](/bible/genesis/6#v1)**  *[[1:28:03](https://www.youtube.com/watch?v=DEBiH-edn54&t=5283s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 >
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and they took them wives of all which they chose: Let me tell you all brother, from the beginning in Genesis it was always a problem with brothers want to marry outside of their nation. You hating the black woman, you hating the Hispanic woman, you want some Moabite, you want something exotic. Ever since the beginning, even till today, we always want to go outside of our nation and deal with women outside of our nation, and that been our downfall from ever since back then. God is against that. And that's why the sons of God was cast down in the beginning, from interracially marrying.
 
 
-**[Tobit 4:12](/bible/tobit/4#v12)**  *[[1:32:49](https://www.youtube.com/watch?v=DEBiH-edn54&t=5569s)]*
+**[Tobit 4:12](/bible/tobit/4#v12)**  *[[1:33:23](https://www.youtube.com/watch?v=DEBiH-edn54&t=5603s)]*
 
 > <sup>[12](/bible/tobit/4#v12)</sup> Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers, and take not a strange woman to wife, which is not of thy father’s tribe: for we are the children of the prophets, Noe, Abraham, Isaac, and Jacob: remember, my son, that our fathers from the beginning, even that they all married wives of their own kindred, and were blessed in their children, and their seed shall inherit the land.
 
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and were blessed in their children: And that's how your children end up being blessed, when you marry of your own people. Here you marry a damn Chinese, and you telling her Jesus Christ is black and Christ coming to deliver his people. She watching you like you crazy. Nations cannot relate to you or your condition or the things you're going through. You can't be fighting oppression and you marry the oppressor. That make no damn sense.
 
 
-**[Genesis 6:3-4](/bible/genesis/6#v3)**  *[[1:36:57](https://www.youtube.com/watch?v=DEBiH-edn54&t=5817s)]*
+**[Genesis 6:3-4](/bible/genesis/6#v3)**  *[[1:37:39](https://www.youtube.com/watch?v=DEBiH-edn54&t=5859s)]*
 
 > <sup>[3](/bible/genesis/6#v3)</sup> And the Lord said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years.
 
@@ -233,7 +233,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - the same became mighty men which were of old, men of renown: Now Moses is saying a lot of stuff here, and Moses had it written in a way where everybody's not going to understand it. Now who were the giants that was around in them days? Was the giant another race of people on the earth? No, they were not. Now I'm going to show you all who the giants were.
 
 
-**[Mark 8:23-25](/bible/mark/8#v23)**  *[[1:41:21](https://www.youtube.com/watch?v=DEBiH-edn54&t=6081s)]*
+**[Mark 8:23-25](/bible/mark/8#v23)**  *[[1:42:17](https://www.youtube.com/watch?v=DEBiH-edn54&t=6137s)]*
 
 > <sup>[23](/bible/mark/8#v23)</sup> And he took the blind man by the hand, and led him out of the town; and when he had spit on his eyes, and put his hands upon him, he asked him if he saw ought.
 >
@@ -246,7 +246,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and saw every man clearly: And then he starts seeing everybody clearly. So this man saw some things. Christ show him something heavy. He saw a vision of Genesis, he saw men walking around as tall as trees.
 
 
-**[Ezekiel 31:9](/bible/ezekiel/31#v9)**  *[[1:44:20](https://www.youtube.com/watch?v=DEBiH-edn54&t=6260s)]*
+**[Ezekiel 31:9](/bible/ezekiel/31#v9)**  *[[1:44:54](https://www.youtube.com/watch?v=DEBiH-edn54&t=6294s)]*
 
 > <sup>[9](/bible/ezekiel/31#v9)</sup> I have made him fair by the multitude of his branches: so that all the trees of Eden, that were in the garden of God, envied him.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - that were in the garden of God, envied him: So all the trees that was in the garden, they envied him. The him is talking about who? Adam. So when we read I saw men as trees, it's talking about the men that was in the garden, they were very tall.
 
 
-**[Ezekiel 31:5](/bible/ezekiel/31#v5)**  *[[1:45:22](https://www.youtube.com/watch?v=DEBiH-edn54&t=6322s)]*
+**[Ezekiel 31:5](/bible/ezekiel/31#v5)**  *[[1:46:12](https://www.youtube.com/watch?v=DEBiH-edn54&t=6372s)]*
 
 > <sup>[5](/bible/ezekiel/31#v5)</sup> Therefore his height was exalted above all the trees of the field, and his boughs were multiplied, and his branches became long because of the multitude of waters, when he shot forth.
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and his boughs were multiplied: So Adam was what? He was a giant. Adam was a giant. He was very big, he was very tall. When we read about Goliath and these big tall, Adam was big like that. He will be considered a giant. If Adam was alive today, he will be considered a giant. It says he was taller than all the trees in the garden. He was taller than everybody.
 
 
-**[2 Esdras 5:52-53](/bible/2-esdras/5#v52)**  *[[1:49:25](https://www.youtube.com/watch?v=DEBiH-edn54&t=6565s)]*
+**[2 Esdras 5:52-53](/bible/2-esdras/5#v52)**  *[[1:50:09](https://www.youtube.com/watch?v=DEBiH-edn54&t=6609s)]*
 
 > <sup>[52](/bible/2-esdras/5#v52)</sup> Say unto her, Wherefore are not they whom thou hast now brought forth like those that were before, but less of stature?
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - Even the other generation, Generation Z, everybody's so short and man. Everybody look like midgets, these little kids and them. They like 20, 24, 25, 26, they look weaker and weaker. That's not how it was in the beginning. The way how we look today, that's not how it was in the beginning. We all was bigger, stronger, taller. And Adam was bigger and stronger than everybody, him and his sons.
 
 
-**[Sirach 49:16](/bible/sirach/49#v16)**  *[[1:55:19](https://www.youtube.com/watch?v=DEBiH-edn54&t=6919s)]*
+**[Sirach 49:16](/bible/sirach/49#v16)**  *[[1:55:43](https://www.youtube.com/watch?v=DEBiH-edn54&t=6943s)]*
 
 > <sup>[16](/bible/sirach/49#v16)</sup> Sem and Seth were in great honour among men, and so was Adam above every living thing in the creation.
 
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and so was Adam above every living thing in the creation: Adam also had great honor amongst all men, and he was above all living thing in creation. Adam was above all living thing, and Shem and Seth, they had power above all living things too. So Adam descendants, they had honor.
 
 
-**[2 Esdras 5:54-55](/bible/2-esdras/5#v54)**  *[[1:57:30](https://www.youtube.com/watch?v=DEBiH-edn54&t=7050s)]*
+**[2 Esdras 5:54-55](/bible/2-esdras/5#v54)**  *[[1:59:20](https://www.youtube.com/watch?v=DEBiH-edn54&t=7160s)]*
 
 > <sup>[54](/bible/2-esdras/5#v54)</sup> Consider thou therefore also, how that ye are less of stature than those that were before you.
 
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - And so are they that come after you less than ye: I be measuring my son, I said damn bro, I'm taller than you. I thinking my son going to be tall like me. As time goes on, people get smaller and smaller and smaller, and it got something to do with the earth, which I'm going to bring out for you all a little later on.
 
 
-**[Sirach 16:6-7](/bible/sirach/16#v6)**  *[[2:01:06](https://www.youtube.com/watch?v=DEBiH-edn54&t=7266s)]*
+**[Sirach 16:6-7](/bible/sirach/16#v6)**  *[[2:01:03](https://www.youtube.com/watch?v=DEBiH-edn54&t=7263s)]*
 
 > <sup>[6](/bible/sirach/16#v6)</sup> In the congregation of the ungodly shall a fire be kindled; and in a rebellious nation wrath is set on fire.
 >
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - He was not pacified toward the old giants, who fell away: So the old giants, they fell away in the strength of their foolishness. That's why God had to take his power away from them, cuz he said listen, I got to cut their days down short and I got to take my power away from them. Why? Because the sons of God was being evil on the earth. And they fell away, and was into all type of evil and wickedness. That's why when you keep on reading, what God did, he killed everybody on the earth.
 
 
-**[Genesis 6:4](/bible/genesis/6#v4)**  *[[2:05:35](https://www.youtube.com/watch?v=DEBiH-edn54&t=7535s)]*
+**[Genesis 6:4](/bible/genesis/6#v4)**  *[[2:05:23](https://www.youtube.com/watch?v=DEBiH-edn54&t=7523s)]*
 
 > <sup>[4](/bible/genesis/6#v4)</sup> There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare children to them, the same became mighty men which were of old, men of renown.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - men of renown: They became mighty men which was of old, men of renown, meaning men well known. This is the kids that came out of the daughters of men who the sons of God slept with. They were demigods, they were mighty men, they were well known.
 
 
-**[Baruch 3:26-27](/bible/baruch/3#v26)**  *[[2:06:40](https://www.youtube.com/watch?v=DEBiH-edn54&t=7600s)]*
+**[Baruch 3:26-27](/bible/baruch/3#v26)**  *[[2:07:42](https://www.youtube.com/watch?v=DEBiH-edn54&t=7662s)]*
 
 > <sup>[26](/bible/baruch/3#v26)</sup> There were the giants famous from the beginning, that were of so great stature, and so expert in war.
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - neither gave he the way of knowledge unto them: They went off the way of knowledge. They went off.
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[2:08:37](https://www.youtube.com/watch?v=DEBiH-edn54&t=7717s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[2:09:54](https://www.youtube.com/watch?v=DEBiH-edn54&t=7794s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -345,7 +345,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - only evil continually: So who is a man? This is talking about everybody. It's talking about his sons, it's talking about the sons of men, it's talking about everybody. Everybody was wicked at this point of time, including his sons. So that's why God destroy the whole planet, destroy everybody, every living creature on the planet earth at that time.
 
 
-**[Deuteronomy 3:11](/bible/deuteronomy/3#v11)**  *[[2:10:30](https://www.youtube.com/watch?v=DEBiH-edn54&t=7830s)]*
+**[Deuteronomy 3:11](/bible/deuteronomy/3#v11)**  *[[2:11:10](https://www.youtube.com/watch?v=DEBiH-edn54&t=7870s)]*
 
 > <sup>[11](/bible/deuteronomy/3#v11)</sup> For only Og king of Bashan remained of the remnant of giants; behold, his bedstead was a bedstead of iron; is it not in Rabbath of the children of Ammon? nine cubits was the length thereof, and four cubits the breadth of it, after the cubit of a man.
 
@@ -356,9 +356,9 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - nine cubits was the length thereof: So as you all could see, for example, it says that the king of the giants, he was 14 ft tall. So if you all want to know how tall a giant was, that's a scripture right there, Deuteronomy 3 and 11. Nine cubits is 14 ft tall.
 
 
-*[[2:14:57](https://www.youtube.com/watch?v=DEBiH-edn54&t=8097s)]* So what happened to the giants? The giants was all destroyed with the flood. God killed all the giants, everybody from off the face of the earth, in the time of the flood. So the giants and them, they were all killed off, and the earth was repopulated back by who? By Noah's sons. So where did the giants came back from? Because everybody was killed off, except for Noah and his sons. Let me explain it to you all.
+*[[2:15:18](https://www.youtube.com/watch?v=DEBiH-edn54&t=8118s)]* So what happened to the giants? The giants was all destroyed with the flood. God killed all the giants, everybody from off the face of the earth, in the time of the flood. So the giants and them, they were all killed off, and the earth was repopulated back by who? By Noah's sons. So where did the giants came back from? Because everybody was killed off, except for Noah and his sons. Let me explain it to you all.
 
-**[Galatians 4:26](/bible/galatians/4#v26)**  *[[2:17:14](https://www.youtube.com/watch?v=DEBiH-edn54&t=8234s)]*
+**[Galatians 4:26](/bible/galatians/4#v26)**  *[[2:17:52](https://www.youtube.com/watch?v=DEBiH-edn54&t=8272s)]*
 
 > <sup>[26](/bible/galatians/4#v26)</sup> But Jerusalem which is above is free, which is the mother of us all.
 
@@ -367,7 +367,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - which is the mother of us all: So Jerusalem is the motherland. Jerusalem is the beginning of civilization. Jerusalem is the garden of Eden. Now I'm going to show you all how that correlates with how the giants came back on the earth.
 
 
-**[Genesis 4:12](/bible/genesis/4#v12)**  *[[2:19:38](https://www.youtube.com/watch?v=DEBiH-edn54&t=8378s)]*
+**[Genesis 4:12](/bible/genesis/4#v12)**  *[[2:20:21](https://www.youtube.com/watch?v=DEBiH-edn54&t=8421s)]*
 
 > <sup>[12](/bible/genesis/4#v12)</sup> When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.
 
@@ -376,7 +376,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - it shall not henceforth yield unto thee her strength: Now I'm about to hit y'all with some heavy. In the time of Genesis, the fruits was bigger, the trees was taller, the apples was bigger, everything was bigger. Everything was bigger in the time of Genesis. The animals was bigger, the snakes was bigger, the goat was bigger, the sheep was bigger, everything was bigger, because the earth was yielding forth its strength.
 
 
-**[Ezekiel 36:8-11](/bible/ezekiel/36#v8)**  *[[2:21:58](https://www.youtube.com/watch?v=DEBiH-edn54&t=8518s)]*
+**[Ezekiel 36:8-11](/bible/ezekiel/36#v8)**  *[[2:22:35](https://www.youtube.com/watch?v=DEBiH-edn54&t=8555s)]*
 
 > <sup>[8](/bible/ezekiel/36#v8)</sup> But ye, O mountains of Israel, ye shall shoot forth your branches, and yield your fruit to my people of Israel; for they are at hand to come.
 
@@ -395,21 +395,21 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and will do better unto you than at your beginnings: So God say he going to do better to the land of Israel than at the beginning. Meaning what? Than in Genesis. The land going to be better than how it was in Genesis.
 
 
-**[2 Esdras 14:17](/bible/2-esdras/14#v17)**  *[[2:25:12](https://www.youtube.com/watch?v=DEBiH-edn54&t=8712s)]*
+**[2 Esdras 14:17](/bible/2-esdras/14#v17)**  *[[2:26:05](https://www.youtube.com/watch?v=DEBiH-edn54&t=8765s)]*
 
 > <sup>[17](/bible/2-esdras/14#v17)</sup> For look how much the world shall be weaker through age, so much the more shall evils increase upon them that dwell therein.
 
 - For look how much the world shall be weaker through age: Through age, the older it get, the weaker it get. That's why, guess what, we are becoming smaller. The fruits is smaller, the trees is smaller, everything is smaller. Why? Because the earth is weaker through age. But in age everything become weaker, everything become smaller.
 
 
-**[Numbers 13:2](/bible/numbers/13#v2)**  *[[2:27:56](https://www.youtube.com/watch?v=DEBiH-edn54&t=8876s)]*
+**[Numbers 13:2](/bible/numbers/13#v2)**  *[[2:28:20](https://www.youtube.com/watch?v=DEBiH-edn54&t=8900s)]*
 
 > <sup>[2](/bible/numbers/13#v2)</sup> Send thou men, that they may search the land of Canaan, which I give unto the children of Israel: of every tribe of their fathers shall ye send a man, every one a ruler among them.
 
 - Send thou men, that they may search the land of Canaan: The land of Canaan is where, brothers? The land of Israel, or the garden of Eden. That's where the garden of Eden was, over there in the land of Canaan.
 
 
-**[Numbers 13:23](/bible/numbers/13#v23)**  *[[2:28:57](https://www.youtube.com/watch?v=DEBiH-edn54&t=8937s)]*
+**[Numbers 13:23](/bible/numbers/13#v23)**  *[[2:29:09](https://www.youtube.com/watch?v=DEBiH-edn54&t=8949s)]*
 
 > <sup>[23](/bible/numbers/13#v23)</sup> And they came unto the brook of Eshcol, and cut down from thence a branch with one cluster of grapes, and they bare it between two upon a staff; and they brought of the pomegranates, and of the figs.
 
@@ -418,7 +418,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and they bare it between two upon a staff: The grapes in the land of Canaan, at that time, he needed two men to carry one cluster of grapes. Because why? It's something spiritual with the land of Canaan, the land of Israel. Even though the whole earth was becoming weak, there was some form of spiritual essence still there in the land of Canaan. So the crops were still growing big, the grapes were still growing big.
 
 
-**[Numbers 13:31-33](/bible/numbers/13#v31)**  *[[2:29:48](https://www.youtube.com/watch?v=DEBiH-edn54&t=8988s)]*
+**[Numbers 13:31-33](/bible/numbers/13#v31)**  *[[2:30:46](https://www.youtube.com/watch?v=DEBiH-edn54&t=9046s)]*
 
 > <sup>[31](/bible/numbers/13#v31)</sup> But the men that went up with him said, We be not able to go up against the people; for they are stronger than we.
 
@@ -437,7 +437,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - and so we were in their sight: So you all understand, when we went back in the land of Israel, the grapes, everything was very big. The land was still producing food and people how it was producing it in Genesis, before the flood. Because even though the earth became weaker, the land of Israel, remember, that land is spiritual. It still retains some of that spiritual essence from the beginning. Now right now it's totally a wasteland, ain't nothing growing over there no more, but this was in the time of Moses.
 
 
-**[Deuteronomy 2:19-21](/bible/deuteronomy/2#v19)**  *[[2:34:10](https://www.youtube.com/watch?v=DEBiH-edn54&t=9250s)]*
+**[Deuteronomy 2:19-21](/bible/deuteronomy/2#v19)**  *[[2:35:13](https://www.youtube.com/watch?v=DEBiH-edn54&t=9313s)]*
 
 > <sup>[19](/bible/deuteronomy/2#v19)</sup> And when thou comest nigh over against the children of Ammon, distress them not, nor meddle with them: for I will not give thee of the land of the children of Ammon any possession; because I have given it unto the children of Lot for a possession.
 
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - So I'm showing you all the giants that was around in them days. It's not fairy tale, brothers and sisters, it's real. This is a history book that we reading.
 
 
-**[1 Samuel 17:4](/bible/1-samuel/17#v4)**  *[[2:38:27](https://www.youtube.com/watch?v=DEBiH-edn54&t=9507s)]*
+**[1 Samuel 17:4](/bible/1-samuel/17#v4)**  *[[2:38:52](https://www.youtube.com/watch?v=DEBiH-edn54&t=9532s)]*
 
 > <sup>[4](/bible/1-samuel/17#v4)</sup> And there went out a champion out of the camp of the Philistines, named Goliath, of Gath, whose height was six cubits and a span.
 
@@ -469,7 +469,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 
 *[[2:39:51](https://www.youtube.com/watch?v=DEBiH-edn54&t=9591s)]* **In The News: A clip from Telegram, played by a captain, of a woman in South Sudan: "South Sudan, as you can see, is a land of the tall and dark."** — Now these people that that cap just show, they are the Egyptians, you understand, and I'm going to show you what the Bible talk about, what it says about the Egyptians.
 
-**[1 Chronicles 11:23](/bible/1-chronicles/11#v23)**  *[[2:42:32](https://www.youtube.com/watch?v=DEBiH-edn54&t=9752s)]*
+**[1 Chronicles 11:23](/bible/1-chronicles/11#v23)**  *[[2:43:20](https://www.youtube.com/watch?v=DEBiH-edn54&t=9800s)]*
 
 > <sup>[23](/bible/1-chronicles/11#v23)</sup> And he slew an Egyptian, a man of great stature, five cubits high; and in the Egyptian’s hand was a spear like a weaver’s beam; and he went down to him with a staff, and plucked the spear out of the Egyptian’s hand, and slew him with his own spear.
 
@@ -478,14 +478,14 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - five cubits high: That's the Sudanese. That's who we just saw. Those people, that is what you call the Egyptians today, the so-called Sudanese. They was pushed all the way to South Sudan by the Greeks, I think. 7 and a half ft. That's how tall the Egyptian was, 7 and half feet. The Egyptian was always men of stature.
 
 
-**[Isaiah 45:14](/bible/isaiah/45#v14)**  *[[2:43:30](https://www.youtube.com/watch?v=DEBiH-edn54&t=9810s)]*
+**[Isaiah 45:14](/bible/isaiah/45#v14)**  *[[2:44:26](https://www.youtube.com/watch?v=DEBiH-edn54&t=9866s)]*
 
 > <sup>[14](/bible/isaiah/45#v14)</sup> Thus saith the Lord, The labour of Egypt, and merchandise of Ethiopia and of the Sabeans, men of stature, shall come over unto thee, and they shall be thine: they shall come after thee; in chains they shall come over, and they shall fall down unto thee, they shall make supplication unto thee, saying, Surely God is in thee; and there is none else, there is no God.
 
 - and of the Sabeans, men of stature: Men of stature, meaning the Egyptian was always very tall men.
 
 
-**[Joshua 13:12](/bible/joshua/13#v12)**  *[[2:44:41](https://www.youtube.com/watch?v=DEBiH-edn54&t=9881s)]*
+**[Joshua 13:12](/bible/joshua/13#v12)**  *[[2:45:24](https://www.youtube.com/watch?v=DEBiH-edn54&t=9924s)]*
 
 > <sup>[12](/bible/joshua/13#v12)</sup> All the kingdom of Og in Bashan, which reigned in Ashtaroth and in Edrei, who remained of the remnant of the giants: for these did Moses smite, and cast them out.
 
@@ -494,7 +494,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 - for these did Moses smite, and cast them out: So Moses smite them and cast them out. When we went into the land of Israel, the land of Canaan, a lot of them giants, we killed them. Moses killed them. We fought against them and we killed them.
 
 
-**[2 Samuel 21:15-19](/bible/2-samuel/21#v15)**  *[[2:45:46](https://www.youtube.com/watch?v=DEBiH-edn54&t=9946s)]*
+**[2 Samuel 21:15-19](/bible/2-samuel/21#v15)**  *[[2:46:38](https://www.youtube.com/watch?v=DEBiH-edn54&t=9998s)]*
 
 > <sup>[15](/bible/2-samuel/21#v15)</sup> Moreover the Philistines had yet war again with Israel; and David went down, and his servants with him, and fought against the Philistines: and David waxed faint.
 
@@ -521,7 +521,7 @@ tags: ["IUIC in the ClassRoom", "the-body"]
 
 ## In Closing
 
-*[[2:53:48](https://www.youtube.com/watch?v=DEBiH-edn54&t=10428s)]* So hey, we gonna take a break and we gonna be back. So I had to touch on that stuff with the giants in Genesis. I hope you all understand. Everybody was big and tall in those days. I hope you all understand what I went over thus far. Israel, we going to be back man. As I said, I ain't going to go too heavy, but I'm going to go heavy, but not too heavy. So we'll be back, y'all stay tuned.
+*[[2:54:21](https://www.youtube.com/watch?v=DEBiH-edn54&t=10461s)]* So hey, we gonna take a break and we gonna be back. So I had to touch on that stuff with the giants in Genesis. I hope you all understand. Everybody was big and tall in those days. I hope you all understand what I went over thus far. Israel, we going to be back man. As I said, I ain't going to go too heavy, but I'm going to go heavy, but not too heavy. So we'll be back, y'all stay tuned.
 
 ---
 

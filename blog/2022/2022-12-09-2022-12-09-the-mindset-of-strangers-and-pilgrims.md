@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "faith", "heaven-hell", "salvation"]
 
 ## Introduction
 
-*[[10:41](https://www.youtube.com/watch?v=uankyWomuVw&t=641s)]* To the nation of Israel. Happy New Moon. Almost New Moon here. We still got a little more time out here in the west. So tonight's topic is actually something I taught here locally maybe close about 3 years ago, or a version of it. And we're going to run it back a little bit. And the title's called the mindset of strangers and pilgrims, all right? And we'll see, Lord willing, this edifying for everybody. So I want to start with a definition. And I want y'all to have this in your head as we go through this.
+*[[11:31](https://www.youtube.com/watch?v=uankyWomuVw&t=691s)]* To the nation of Israel. Happy New Moon. Almost New Moon here. We still got a little more time out here in the west. So tonight's topic is actually something I taught here locally maybe close about 3 years ago, or a version of it. And we're going to run it back a little bit. And the title's called the mindset of strangers and pilgrims, all right? And we'll see, Lord willing, this edifying for everybody. So I want to start with a definition. And I want y'all to have this in your head as we go through this.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Definition of *devotion*  *[[12:02](https://www.youtube.com/watch?v=uankyWomuVw&t=722s)]*
+Reading from Definition of *devotion*  *[[12:41](https://www.youtube.com/watch?v=uankyWomuVw&t=761s)]*
 
 > Profound dedication, especially to religion.
 >
@@ -36,7 +36,7 @@ Reading from Definition of *devotion*  *[[12:02](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from Definition of *stranger*, Webster  *[[15:04](https://www.youtube.com/watch?v=uankyWomuVw&t=904s)]*
+Reading from Definition of *stranger*, Webster  *[[15:06](https://www.youtube.com/watch?v=uankyWomuVw&t=906s)]*
 
 > One who is strange, such as foreigner, a resident alien, one in the house of another as a guest, visitor, or intruder.
 >
@@ -49,7 +49,7 @@ Reading from Definition of *stranger*, Webster  *[[15:04](https://www.youtube.co
 
 <div class="reading">
 
-Reading from Definition of *foreigner*  *[[15:59](https://www.youtube.com/watch?v=uankyWomuVw&t=959s)]*
+Reading from Definition of *foreigner*  *[[16:39](https://www.youtube.com/watch?v=uankyWomuVw&t=999s)]*
 
 > One not native to a place or community.
 
@@ -60,7 +60,7 @@ Reading from Definition of *foreigner*  *[[15:59](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=uankyWomuVw&t=1004s)]*
+Reading from Definition of *pilgrim*  *[[17:12](https://www.youtube.com/watch?v=uankyWomuVw&t=1032s)]*
 
 > One who journeys in foreign lands.
 
@@ -84,21 +84,21 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - declare plainly that they seek a country: In order to have the mindset of a stranger and a pilgrim, what you're really saying is that you realize that this place is not your home. You realize that this place is not your rest. But our behaviors aren't indicative of being here on a pilgrimage. We seek a country cuz we have none. This particular place, this earth in its current manifestation is a present wilderness. We are here to wander, we are here to purge out. We're without a land, we're strangers because the world doesn't know or accept us as Israelites. I hear a lot of people all the time say, "Oh, I can't wait to go home." But yet we act like we want to maintain the state of this place. So, the class is going to focus on kind of leveling up how we see this walk, the sense of urgency that we move in while we're here.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[21:23](https://www.youtube.com/watch?v=uankyWomuVw&t=1283s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[21:35](https://www.youtube.com/watch?v=uankyWomuVw&t=1295s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - among all nations whither the Lord shall lead thee: In all nations, we are strangers to them. Because we're not called by our name here. Our last names are not our real names. We can be anything under the sun here except the Israelites, except those that are the chosen of the book, despite the evidence to the contrary.
 
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[22:12](https://www.youtube.com/watch?v=uankyWomuVw&t=1332s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[22:27](https://www.youtube.com/watch?v=uankyWomuVw&t=1347s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
 - in the place where it was said unto them, Ye are not my people: This is that place. Meaning, it's not necessarily just a particular location as much as it is a certain epoch in the times of the earth and where we're at. In that place in the land of our captivities, in that time period.
 
 
-**[Daniel 9:7](/bible/daniel/9#v7)**  *[[23:09](https://www.youtube.com/watch?v=uankyWomuVw&t=1389s)]*
+**[Daniel 9:7](/bible/daniel/9#v7)**  *[[24:31](https://www.youtube.com/watch?v=uankyWomuVw&t=1471s)]*
 
 > <sup>[7](/bible/daniel/9#v7)</sup> O Lord, righteousness belongeth unto thee, but unto us confusion of faces, as at this day; to the men of Judah, and to the inhabitants of Jerusalem, and unto all Israel, that are near, and that are far off, through all the countries whither thou hast driven them, because of their trespass that they have trespassed against thee.
 
@@ -107,7 +107,7 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - unto all Israel, that are near, and that are far off: It's not just talking about here in America, that's everywhere in the world where we're scattered, where the Lord said he would scatter us.
 
 
-**[Hebrews 11:15-16](/bible/hebrews/11#v15)**  *[[27:41](https://www.youtube.com/watch?v=uankyWomuVw&t=1661s)]*
+**[Hebrews 11:15-16](/bible/hebrews/11#v15)**  *[[27:58](https://www.youtube.com/watch?v=uankyWomuVw&t=1678s)]*
 
 > <sup>[15](/bible/hebrews/11#v15)</sup> And truly, if they had been mindful of that country from whence they came out, they might have had opportunity to have returned.
 
@@ -122,7 +122,7 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - for he hath prepared for them a city: About the kingdom of heaven. So we don't and didn't live a life of devotion, so we lost that opportunity.
 
 
-**[Deuteronomy 32:18-20](/bible/deuteronomy/32#v18)**  *[[30:38](https://www.youtube.com/watch?v=uankyWomuVw&t=1838s)]*
+**[Deuteronomy 32:18-20](/bible/deuteronomy/32#v18)**  *[[30:36](https://www.youtube.com/watch?v=uankyWomuVw&t=1836s)]*
 
 > <sup>[18](/bible/deuteronomy/32#v18)</sup> Of the Rock that begat thee thou art unmindful, and hast forgotten God that formed thee.
 
@@ -139,7 +139,7 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - for they are a very froward generation: Meaning we're self-willed. We want to do our own thing and not what's prescribed to us.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[33:29](https://www.youtube.com/watch?v=uankyWomuVw&t=2009s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[33:44](https://www.youtube.com/watch?v=uankyWomuVw&t=2024s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -148,7 +148,7 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - I will cause thee to serve thine enemies in the land which thou knowest not: He caused us to serve our enemies in strange places, in foreign lands.
 
 
-**[Hosea 3:4-5](/bible/hosea/3#v4)**  *[[34:14](https://www.youtube.com/watch?v=uankyWomuVw&t=2054s)]*
+**[Hosea 3:4-5](/bible/hosea/3#v4)**  *[[34:28](https://www.youtube.com/watch?v=uankyWomuVw&t=2068s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 
@@ -159,42 +159,42 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - Afterward shall the children of Israel return, and seek the Lord their God: Afterward we would return to devotion, that we would get our mindset and see the matrix for what it is, so to speak, and see what this place was constructed for by the Most High, why it is the way it is. So everything that you see going on is here for a judgment. And within that lifetime this world will beat you down. This world will stress you out. But the scripture will help you with that if you can acknowledge that it's temporary.
 
 
-**[Psalms 39:12](/bible/psalms/39#v12)**  *[[37:20](https://www.youtube.com/watch?v=uankyWomuVw&t=2240s)]*
+**[Psalms 39:12](/bible/psalms/39#v12)**  *[[37:58](https://www.youtube.com/watch?v=uankyWomuVw&t=2278s)]*
 
 > <sup>[12](/bible/psalms/39#v12)</sup> Hear my prayer, O Lord, and give ear unto my cry; hold not thy peace at my tears: for I am a stranger with thee, and a sojourner, as all my fathers were.
 
 - for I am a stranger with thee, and a sojourner, as all my fathers were: So David is acknowledging in his prayers to the Most High that he is a stranger. I'm always thinking of ways and layers to add to our prayers so they don't become monotonous. If you study and you keep these things present in your mind, you'll always find something meaningful to pray about. And one of the things he acknowledged was that he's a sojourner. Which means what? A pilgrim. And I don't mean the pilgrim with the hats. Them that came here to create genocide, what they call the American Holocaust on our brothers and sisters here in this side of the world. It's talking about a pilgrim meaning it was temporary. That you've come from another place to serve a certain dispensation of time here. And I truly believe that if you hold to that in tough times, you're going to find yourself better equipped to deal with the tragedies, with the shamefulness, with the sighing and crying that you see for our people here.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[40:23](https://www.youtube.com/watch?v=uankyWomuVw&t=2423s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[40:32](https://www.youtube.com/watch?v=uankyWomuVw&t=2432s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
 - abstain from fleshly lusts, which war against the soul: Because it's temporary, because you're foreigners here, don't pick up the ways of this place, those fleshly lusts, because those things war against your soul. They'll put you in a place of comfort and you'll feel like this place is your rest. You'll wind up treating this truth like a job versus a mission. A job is something that you do to maintain. A profession is something that you throw yourself into.
 
 
-**[2 Esdras 8:39](/bible/2-esdras/8#v39)**  *[[41:09](https://www.youtube.com/watch?v=uankyWomuVw&t=2469s)]*
+**[2 Esdras 8:39](/bible/2-esdras/8#v39)**  *[[41:47](https://www.youtube.com/watch?v=uankyWomuVw&t=2507s)]*
 
 > <sup>[39](/bible/2-esdras/8#v39)</sup> But I will rejoice over the disposition of the righteous, and I will remember also their pilgrimage, and the salvation, and the reward, that they shall have.
 
 - I will remember also their pilgrimage: He will focus and rejoice over our disposition of the righteous. What makes us righteous? The law. So yes, he's looking that we keep the commandments, but then it also says that he will remember our pilgrimage. He will remember our time here and how we dealt with it and how we moved in that spirit.
 
 
-**[2 Esdras 8:41](/bible/2-esdras/8#v41)**  *[[42:47](https://www.youtube.com/watch?v=uankyWomuVw&t=2567s)]*
+**[2 Esdras 8:41](/bible/2-esdras/8#v41)**  *[[42:37](https://www.youtube.com/watch?v=uankyWomuVw&t=2557s)]*
 
 > <sup>[41](/bible/2-esdras/8#v41)</sup> For as the husbandman soweth much seed upon the ground, and planteth many trees, and yet the thing that is sown good in his season cometh not up, neither doth all that is planted take root: even so is it of them that are sown in the world; they shall not all be saved.
 
 - they shall not all be saved: He's using the example of farming to tell you sometimes the crop, no matter how you plant it, no matter how you sow it, it don't come. So don't be too comfortable. We won't all be saved. And the reason he says that he will remember our pilgrimage is because he is going to remember that we were purged out here. That we were able to endure the temptations of this place.
 
 
-**[2 Esdras 8:50](/bible/2-esdras/8#v50)**  *[[43:26](https://www.youtube.com/watch?v=uankyWomuVw&t=2606s)]*
+**[2 Esdras 8:50](/bible/2-esdras/8#v50)**  *[[43:56](https://www.youtube.com/watch?v=uankyWomuVw&t=2636s)]*
 
 > <sup>[50](/bible/2-esdras/8#v50)</sup> For many great miseries shall be done to them that in the latter time shall dwell in the world, because they have walked in great pride.
 
 - because they have walked in great pride: They have walked in great pride and not as strangers, not as pilgrims in the earth. Those people who don't acknowledge that this is temporary, that you're just here to labor and toil for a season, that's your pride that prevents you from embracing that.
 
 
-**[Exodus 12:40](/bible/exodus/12#v40)**  *[[44:10](https://www.youtube.com/watch?v=uankyWomuVw&t=2650s)]*
+**[Exodus 12:40](/bible/exodus/12#v40)**  *[[44:43](https://www.youtube.com/watch?v=uankyWomuVw&t=2683s)]*
 
 > <sup>[40](/bible/exodus/12#v40)</sup> Now the sojourning of the children of Israel, who dwelt in Egypt, was four hundred and thirty years.
 
@@ -203,21 +203,21 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - who dwelt in Egypt: So that's the same as now. We're sojourning in spiritual Egypt. So, you look historically, our people have always been in that frame. Even when we had the kingdom set up and established here, we were in the midst of all those strangers. That was just temporary. That was a dispensation of rulership that was given unto us.
 
 
-**[1 Chronicles 29:15](/bible/1-chronicles/29#v15)**  *[[45:41](https://www.youtube.com/watch?v=uankyWomuVw&t=2741s)]*
+**[1 Chronicles 29:15](/bible/1-chronicles/29#v15)**  *[[46:20](https://www.youtube.com/watch?v=uankyWomuVw&t=2780s)]*
 
 > <sup>[15](/bible/1-chronicles/29#v15)</sup> For we are strangers before thee, and sojourners, as were all our fathers: our days on the earth are as a shadow, and there is none abiding.
 
 - For we are strangers before thee, and sojourners, as were all our fathers: And when was this? This was during the time of rulership. So even then our forefathers acknowledged that this was all temporary. Meaning they got wealthy, they had power, they had power over the nations. They didn't think that this was the final place. I know so many of our people, simple things like that will put us in a frame of mind that we think this is our rest. That's the level of faith to understand that no matter what, whether it's prosperity that God gives us in this life, or poverty to a certain extent, we always have to hold dear to us that this is temporary.
 
 
-**[Ephesians 2:12](/bible/ephesians/2#v12)**  *[[48:33](https://www.youtube.com/watch?v=uankyWomuVw&t=2913s)]*
+**[Ephesians 2:12](/bible/ephesians/2#v12)**  *[[48:40](https://www.youtube.com/watch?v=uankyWomuVw&t=2920s)]*
 
 > <sup>[12](/bible/ephesians/2#v12)</sup> That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:
 
 - and strangers from the covenants of promise, having no hope, and without God in the world: Like most things in the scriptures, there's multiple meanings. So, it's not just strangers in identity, it's not just strangers in being temporary. Meaning we were alienated from keeping his commandments, we were alienated from Christ as our salvation. You have to believe that you're in captivity. You have to believe that salvation is needed in order for that thing to come into fruition for you in your walk. So, we were strangers to God and in the earth. It's kind of like a job. You go to work, but you can't wait to go home. That's how we should feel while we're here. You do what you got to do. You do what's required to maintain. Even in the best of situations, you'd rather be home.
 
 
-**[John 1:39](/bible/john/1#v39)**  *[[51:31](https://www.youtube.com/watch?v=uankyWomuVw&t=3091s)]*
+**[John 1:39](/bible/john/1#v39)**  *[[51:37](https://www.youtube.com/watch?v=uankyWomuVw&t=3097s)]*
 
 > <sup>[39](/bible/john/1#v39)</sup> He saith unto them, Come and see. They came and saw where he dwelt, and abode with him that day: for it was about the tenth hour.
 
@@ -231,14 +231,14 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - the Son of man hath not where to lay his head: Notice, that was a scribe that asked him that. Meaning that was someone that was keeping commandments. But he told them that specifically for him, you too comfortable here. That's indicative of the scribes and Pharisees, no? They were very comfortable in their seat. They wouldn't have the mindset of a stranger. They not looking forward to the kingdom. They looking forward to maintaining their power, their state of the way things are. Because he knew that this was not his rest, that he was a stranger, that he was a pilgrim here.
 
 
-**[John 17:9](/bible/john/17#v9)**  *[[54:18](https://www.youtube.com/watch?v=uankyWomuVw&t=3258s)]*
+**[John 17:9](/bible/john/17#v9)**  *[[54:41](https://www.youtube.com/watch?v=uankyWomuVw&t=3281s)]*
 
 > <sup>[9](/bible/john/17#v9)</sup> I pray for them: I pray not for the world, but for them which thou hast given me; for they are thine.
 
 - I pray not for the world: Now we're dealing with Christ that understood that he was a stranger, that understood that he was a pilgrim, that he was just sojourning here for a mission, for a dispensation of time. I'm not praying for the state of things here. I pray for them. Them that understand that this is temporary, that don't want to maintain the state of this present world. Meaning they were in the world, but not of the world.
 
 
-**[John 17:14-17](/bible/john/17#v14)**  *[[55:06](https://www.youtube.com/watch?v=uankyWomuVw&t=3306s)]*
+**[John 17:14-17](/bible/john/17#v14)**  *[[55:25](https://www.youtube.com/watch?v=uankyWomuVw&t=3325s)]*
 
 > <sup>[14](/bible/john/17#v14)</sup> I have given them thy word; and the world hath hated them, because they are not of the world, even as I am not of the world.
 
@@ -255,7 +255,7 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 - Sanctify them through thy truth: thy word is truth: And sanctify means to cleanse. And he's saying, "Cleanse them from this evil world," through thy word. Thy word is truth. Meaning the laws. So, we have to be in this world and labor and struggle, but keep ourself from the pollutions of this place.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[57:18](https://www.youtube.com/watch?v=uankyWomuVw&t=3438s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[57:24](https://www.youtube.com/watch?v=uankyWomuVw&t=3444s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
@@ -266,7 +266,7 @@ Reading from Definition of *pilgrim*  *[[16:44](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from Definition of *pollute*  *[[59:25](https://www.youtube.com/watch?v=uankyWomuVw&t=3565s)]*
+Reading from Definition of *pollute*  *[[59:37](https://www.youtube.com/watch?v=uankyWomuVw&t=3577s)]*
 
 > To make ceremonially or morally impure; defile, debase.
 >
@@ -277,7 +277,7 @@ Reading from Definition of *pollute*  *[[59:25](https://www.youtube.com/watch?v=
 </div>
 
 
-**[1 Corinthians 15:33-34](/bible/1-corinthians/15#v33)**  *[[1:00:20](https://www.youtube.com/watch?v=uankyWomuVw&t=3620s)]*
+**[1 Corinthians 15:33-34](/bible/1-corinthians/15#v33)**  *[[1:00:56](https://www.youtube.com/watch?v=uankyWomuVw&t=3656s)]*
 
 > <sup>[33](/bible/1-corinthians/15#v33)</sup> Be not deceived: evil communications corrupt good manners.
 
@@ -292,7 +292,7 @@ Reading from Definition of *pollute*  *[[59:25](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch?v=uankyWomuVw&t=3754s)]*
+Reading from Definition of *sanctify*  *[[1:03:14](https://www.youtube.com/watch?v=uankyWomuVw&t=3794s)]*
 
 > To make holy; set apart as sacred; consecrate.
 >
@@ -303,7 +303,7 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 </div>
 
 
-**[Wisdom of Solomon 4:10-11](/bible/wisdom-of-solomon/4#v10)**  *[[1:04:13](https://www.youtube.com/watch?v=uankyWomuVw&t=3853s)]*
+**[Wisdom of Solomon 4:10-11](/bible/wisdom-of-solomon/4#v10)**  *[[1:04:37](https://www.youtube.com/watch?v=uankyWomuVw&t=3877s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/4#v10)</sup> He pleased God, and was beloved of him: so that living among sinners he was translated.
 >
@@ -312,14 +312,14 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - lest that wickedness should alter his understanding: Oftentimes we talk about this from the perspective of Christ, but this also goes into Enoch as well. They both pleased God, they were beloved of him. But living among sinners, they were translated. Why? Because they had that proper mindset. Because with that mindset comes the awareness of you don't want to lose your identity. So, what's that heritage, like we read in Jeremiah 17 and 4? It's dealing with the laws. That's our identity.
 
 
-**[Sirach 44:16](/bible/sirach/44#v16)**  *[[1:05:41](https://www.youtube.com/watch?v=uankyWomuVw&t=3941s)]*
+**[Sirach 44:16](/bible/sirach/44#v16)**  *[[1:05:59](https://www.youtube.com/watch?v=uankyWomuVw&t=3959s)]*
 
 > <sup>[16](/bible/sirach/44#v16)</sup> Enoch pleased the Lord, and was translated, being an example of repentance to all generations.
 
 - being an example of repentance to all generations: He was an example of repentance to all generations.
 
 
-**[Genesis 5:24](/bible/genesis/5#v24)**  *[[1:06:30](https://www.youtube.com/watch?v=uankyWomuVw&t=3990s)]*
+**[Genesis 5:24](/bible/genesis/5#v24)**  *[[1:06:36](https://www.youtube.com/watch?v=uankyWomuVw&t=3996s)]*
 
 > <sup>[24](/bible/genesis/5#v24)</sup> And Enoch walked with God: and he was not; for God took him.
 
@@ -328,7 +328,7 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - for God took him: That's what it means when he translated him.
 
 
-**[Hebrews 11:5](/bible/hebrews/11#v5)**  *[[1:07:16](https://www.youtube.com/watch?v=uankyWomuVw&t=4036s)]*
+**[Hebrews 11:5](/bible/hebrews/11#v5)**  *[[1:07:27](https://www.youtube.com/watch?v=uankyWomuVw&t=4047s)]*
 
 > <sup>[5](/bible/hebrews/11#v5)</sup> By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God.
 
@@ -337,14 +337,14 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - he had this testimony, that he pleased God: Enoch's book, his testimony pleased God. His ways and how he moved, he confessed that he was a stranger and pilgrim in the earth. It pleased the Most High.
 
 
-**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:08:03](https://www.youtube.com/watch?v=uankyWomuVw&t=4083s)]*
+**[Hebrews 4:15](/bible/hebrews/4#v15)**  *[[1:08:34](https://www.youtube.com/watch?v=uankyWomuVw&t=4114s)]*
 
 > <sup>[15](/bible/hebrews/4#v15)</sup> For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.
 
 - but was in all points tempted like as we are, yet without sin: So, even Christ, even Enoch was tempted. They lived with that mindset of a pilgrimage that is temporary, but they held firmly. It's not like the place was not polluted when they were here. It was.
 
 
-**[Wisdom of Solomon 4:12-14](/bible/wisdom-of-solomon/4#v12)**  *[[1:08:56](https://www.youtube.com/watch?v=uankyWomuVw&t=4136s)]*
+**[Wisdom of Solomon 4:12-14](/bible/wisdom-of-solomon/4#v12)**  *[[1:09:24](https://www.youtube.com/watch?v=uankyWomuVw&t=4164s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -368,7 +368,7 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - and acceptable men in the furnace of adversity: Acceptable unto God in that furnace of adversity. So there's a job here. We are to be tried. We are to labor and not claim this place as our rest, to have the mindset, and not just the mindset, but to confess it, the scripture says, that we're strangers and pilgrims. Your prayers should wind up getting better. They should wind up being more meaningful to you. Put some meaning into it. Put some conviction. And you won't be here just keeping the seat all hot. Never got up to do anything, assist in anything. Thinking that you're doing okay. It don't go that way.
 
 
-**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[1:12:39](https://www.youtube.com/watch?v=uankyWomuVw&t=4359s)]*
+**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[1:13:01](https://www.youtube.com/watch?v=uankyWomuVw&t=4381s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 
@@ -379,14 +379,14 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - so that ye cannot do the things that ye would: So there's always going to be some resistance from within yourself on how to address these things.
 
 
-**[John 10:34](/bible/john/10#v34)**  *[[1:13:24](https://www.youtube.com/watch?v=uankyWomuVw&t=4404s)]*
+**[John 10:34](/bible/john/10#v34)**  *[[1:13:50](https://www.youtube.com/watch?v=uankyWomuVw&t=4430s)]*
 
 > <sup>[34](/bible/john/10#v34)</sup> Jesus answered them, Is it not written in your law, I said, Ye are gods?
 
 - I said, Ye are gods: We are not gods like you see Thor and everything else. Not equal with God. But we are meant to be powerful, we are meant to be leaders. So we should move and operate and walk God-like.
 
 
-**[Psalms 82:5-6](/bible/psalms/82#v5)**  *[[1:14:14](https://www.youtube.com/watch?v=uankyWomuVw&t=4454s)]*
+**[Psalms 82:5-6](/bible/psalms/82#v5)**  *[[1:14:57](https://www.youtube.com/watch?v=uankyWomuVw&t=4497s)]*
 
 > <sup>[5](/bible/psalms/82#v5)</sup> They know not, neither will they understand; they walk on in darkness: all the foundations of the earth are out of course.
 
@@ -397,14 +397,14 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 > <sup>[6](/bible/psalms/82#v6)</sup> I have said, Ye are gods; and all of you are children of the most High.
 
 
-**[Micah 3:1](/bible/micah/3#v1)**  *[[1:15:52](https://www.youtube.com/watch?v=uankyWomuVw&t=4552s)]*
+**[Micah 3:1](/bible/micah/3#v1)**  *[[1:16:09](https://www.youtube.com/watch?v=uankyWomuVw&t=4569s)]*
 
 > <sup>[1](/bible/micah/3#v1)</sup> And I said, Hear, I pray you, O heads of Jacob, and ye princes of the house of Israel; Is it not for you to know judgment?
 
 - Is it not for you to know judgment: He's saying you leaders in Israel. We should know better. We're supposed to be gods. We're supposed to be leaders of the people. But we not rolling in that spirit.
 
 
-**[Deuteronomy 4:6-7](/bible/deuteronomy/4#v6)**  *[[1:16:52](https://www.youtube.com/watch?v=uankyWomuVw&t=4612s)]*
+**[Deuteronomy 4:6-7](/bible/deuteronomy/4#v6)**  *[[1:17:20](https://www.youtube.com/watch?v=uankyWomuVw&t=4640s)]*
 
 > <sup>[6](/bible/deuteronomy/4#v6)</sup> Keep therefore and do them; for this is your wisdom and your understanding in the sight of the nations, which shall hear all these statutes, and say, Surely this great nation is a wise and understanding people.
 
@@ -419,7 +419,7 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - For what nation is there so great, who hath God so nigh unto them: The answer to that question is there's none except Israel that has God nigh unto us in all the things that we call him for.
 
 
-**[Psalms 82:7-8](/bible/psalms/82#v7)**  *[[1:19:11](https://www.youtube.com/watch?v=uankyWomuVw&t=4751s)]*
+**[Psalms 82:7-8](/bible/psalms/82#v7)**  *[[1:19:41](https://www.youtube.com/watch?v=uankyWomuVw&t=4781s)]*
 
 > <sup>[7](/bible/psalms/82#v7)</sup> But ye shall die like men, and fall like one of the princes.
 
@@ -447,7 +447,7 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 - Choose thee life, that thou mayest live: There's conditions to this battle. Choose that mindset of a stranger and a pilgrim.
 
 
-**[2 Esdras 7:61](/bible/2-esdras/7#v61)**  *[[1:21:35](https://www.youtube.com/watch?v=uankyWomuVw&t=4895s)]*
+**[2 Esdras 7:61](/bible/2-esdras/7#v61)**  *[[1:22:02](https://www.youtube.com/watch?v=uankyWomuVw&t=4922s)]*
 
 > <sup>[61](/bible/2-esdras/7#v61)</sup> That there should not be such heaviness in their destruction, as shall be joy over them that are persuaded to salvation.
 
@@ -456,7 +456,7 @@ Reading from Definition of *sanctify*  *[[1:02:34](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Definition of *persuade*  *[[1:22:18](https://www.youtube.com/watch?v=uankyWomuVw&t=4938s)]*
+Reading from Definition of *persuade*  *[[1:22:41](https://www.youtube.com/watch?v=uankyWomuVw&t=4961s)]*
 
 > To induce to believe by appealing to reason or understanding.
 
@@ -465,14 +465,14 @@ Reading from Definition of *persuade*  *[[1:22:18](https://www.youtube.com/watch
 </div>
 
 
-**[Acts 13:43](/bible/acts/13#v43)**  *[[1:23:02](https://www.youtube.com/watch?v=uankyWomuVw&t=4982s)]*
+**[Acts 13:43](/bible/acts/13#v43)**  *[[1:23:33](https://www.youtube.com/watch?v=uankyWomuVw&t=5013s)]*
 
 > <sup>[43](/bible/acts/13#v43)</sup> Now when the congregation was broken up, many of the Jews and religious proselytes followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God.
 
 - persuaded them to continue in the grace of God: I think some of us need persuading. This isn't so much so that you can go and persuade others, but it's to persuade ourselves to step up our repentance.
 
 
-**[Acts 18:4](/bible/acts/18#v4)**  *[[1:23:49](https://www.youtube.com/watch?v=uankyWomuVw&t=5029s)]*
+**[Acts 18:4](/bible/acts/18#v4)**  *[[1:23:58](https://www.youtube.com/watch?v=uankyWomuVw&t=5038s)]*
 
 > <sup>[4](/bible/acts/18#v4)</sup> And he reasoned in the synagogue every sabbath, and persuaded the Jews and the Greeks.
 
@@ -488,7 +488,7 @@ Reading from Definition of *persuade*  *[[1:22:18](https://www.youtube.com/watch
 - whether it be good or bad: Now, that's pretty persuasive. That's something that you should be focused on daily in your walk. That basically there's judgment for everything that we do, and all of us individually must sit in that judgment seat and face that judgment.
 
 
-**[Romans 4:19-22](/bible/romans/4#v19)**  *[[1:25:20](https://www.youtube.com/watch?v=uankyWomuVw&t=5120s)]*
+**[Romans 4:19-22](/bible/romans/4#v19)**  *[[1:25:46](https://www.youtube.com/watch?v=uankyWomuVw&t=5146s)]*
 
 > <sup>[19](/bible/romans/4#v19)</sup> And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sara’s womb:
 
@@ -505,7 +505,7 @@ Reading from Definition of *persuade*  *[[1:22:18](https://www.youtube.com/watch
 - And therefore it was imputed to him for righteousness: He had to believe that within himself. And you have to be fully persuaded for all these things in order for you to be found pleasing to the Most High. So, we lack faith when we're not devoted, believing what's to come.
 
 
-**[2 Corinthians 1:20-22](/bible/2-corinthians/1#v20)**  *[[1:29:12](https://www.youtube.com/watch?v=uankyWomuVw&t=5352s)]*
+**[2 Corinthians 1:20-22](/bible/2-corinthians/1#v20)**  *[[1:29:47](https://www.youtube.com/watch?v=uankyWomuVw&t=5387s)]*
 
 > <sup>[20](/bible/2-corinthians/1#v20)</sup> For all the promises of God in him are yea, and in him Amen, unto the glory of God by us.
 
@@ -520,7 +520,7 @@ Reading from Definition of *persuade*  *[[1:22:18](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?v=uankyWomuVw&t=5401s)]*
+Reading from Definition of *earnest*  *[[1:30:30](https://www.youtube.com/watch?v=uankyWomuVw&t=5430s)]*
 
 > Serious and zealous in intention, purpose, or effort.
 >
@@ -531,7 +531,7 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 </div>
 
 
-**[2 Corinthians 5:1-2](/bible/2-corinthians/5#v1)**  *[[1:30:58](https://www.youtube.com/watch?v=uankyWomuVw&t=5458s)]*
+**[2 Corinthians 5:1-2](/bible/2-corinthians/5#v1)**  *[[1:31:14](https://www.youtube.com/watch?v=uankyWomuVw&t=5474s)]*
 
 > <sup>[1](/bible/2-corinthians/5#v1)</sup> For we know that if our earthly house of this tabernacle were dissolved, we have a building of God, an house not made with hands, eternal in the heavens.
 
@@ -542,16 +542,16 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - earnestly desiring to be clothed upon with our house which is from heaven: Some of us are so caught up in the here and the now and dealing with this tabernacle that we're in now. I can't wait till I get into my heavenly form. Lord's will I make it. Again, that mentality of a stranger, of a foreigner, that you know that there's something better on the other side. So, our earnest should be that kingdom.
 
 
-**[Matthew 6:33](/bible/matthew/6#v33)**  *[[1:32:35](https://www.youtube.com/watch?v=uankyWomuVw&t=5555s)]*
+**[Matthew 6:33](/bible/matthew/6#v33)**  *[[1:33:01](https://www.youtube.com/watch?v=uankyWomuVw&t=5581s)]*
 
 > <sup>[33](/bible/matthew/6#v33)</sup> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
 - But seek ye first the kingdom of God, and his righteousness: You know how you seek first the kingdom of God? You acknowledge that this place is just temporary, that you're just visiting here. Again, the commandments are the principal things, because that keeps you clean from all the pollution that's here. But there has to be a driving urgency and intent behind it. You're keeping them so that your testimony is sure. Now, that doesn't mean be a zero here.
 
 
-*[[1:33:27](https://www.youtube.com/watch?v=uankyWomuVw&t=5607s)]* Some people hear that, yeah, I'm just waiting. I'm a stranger here, so I don't got to do nothing with myself. There's roles and things that need to be fulfilled in the body while we're here. We are so in desperate need of lawyers that are commandment keepers that will not shy away from representing us to help us in certain matters. We are in desperate need of our own doctors that can give us the straight facts without the taintedness of the drug company. So it's not that being a stranger means being nothing, being a zero.
+*[[1:34:05](https://www.youtube.com/watch?v=uankyWomuVw&t=5645s)]* Some people hear that, yeah, I'm just waiting. I'm a stranger here, so I don't got to do nothing with myself. There's roles and things that need to be fulfilled in the body while we're here. We are so in desperate need of lawyers that are commandment keepers that will not shy away from representing us to help us in certain matters. We are in desperate need of our own doctors that can give us the straight facts without the taintedness of the drug company. So it's not that being a stranger means being nothing, being a zero.
 
-**[Jeremiah 29:5-6](/bible/jeremiah/29#v5)**  *[[1:34:56](https://www.youtube.com/watch?v=uankyWomuVw&t=5696s)]*
+**[Jeremiah 29:5-6](/bible/jeremiah/29#v5)**  *[[1:35:25](https://www.youtube.com/watch?v=uankyWomuVw&t=5725s)]*
 
 > <sup>[5](/bible/jeremiah/29#v5)</sup> Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them;
 
@@ -562,21 +562,21 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - that ye may be increased there, and not diminished: He's talking about building generations. So, it's not a contradiction. Remember, David in his kingship was acknowledging that we were strangers. But it's just the awareness that there's something else, that there's something on the other side. While you build the nation here.
 
 
-**[Jeremiah 29:11](/bible/jeremiah/29#v11)**  *[[1:35:42](https://www.youtube.com/watch?v=uankyWomuVw&t=5742s)]*
+**[Jeremiah 29:11](/bible/jeremiah/29#v11)**  *[[1:36:21](https://www.youtube.com/watch?v=uankyWomuVw&t=5781s)]*
 
 > <sup>[11](/bible/jeremiah/29#v11)</sup> For I know the thoughts that I think toward you, saith the Lord, thoughts of peace, and not of evil, to give you an expected end.
 
 - to give you an expected end: So, though this place may be polluted, though this place may be desperately wicked, he tells you, I have plans to prosper you. It's not to end you. What the God says going to happen is going to get done.
 
 
-**[2 Corinthians 5:3](/bible/2-corinthians/5#v3)**  *[[1:37:12](https://www.youtube.com/watch?v=uankyWomuVw&t=5832s)]*
+**[2 Corinthians 5:3](/bible/2-corinthians/5#v3)**  *[[1:37:41](https://www.youtube.com/watch?v=uankyWomuVw&t=5861s)]*
 
 > <sup>[3](/bible/2-corinthians/5#v3)</sup> If so be that being clothed we shall not be found naked.
 
 - being clothed we shall not be found naked: Clothed with what? The scripture tells you all will be dissolved. So, how are we not found naked?
 
 
-**[Ephesians 6:11-12](/bible/ephesians/6#v11)**  *[[1:38:01](https://www.youtube.com/watch?v=uankyWomuVw&t=5881s)]*
+**[Ephesians 6:11-12](/bible/ephesians/6#v11)**  *[[1:38:16](https://www.youtube.com/watch?v=uankyWomuVw&t=5896s)]*
 
 > <sup>[11](/bible/ephesians/6#v11)</sup> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
 
@@ -587,7 +587,7 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - against the rulers of the darkness of this world: Because he says of this world, because we're strangers here. We're foreigners. We are pilgrims here. And we are here to wrestle. Remember it said, "This is the condition of the battle." We are here to war against what's here.
 
 
-**[2 Corinthians 5:4-9](/bible/2-corinthians/5#v4)**  *[[1:39:33](https://www.youtube.com/watch?v=uankyWomuVw&t=5973s)]*
+**[2 Corinthians 5:4-9](/bible/2-corinthians/5#v4)**  *[[1:40:06](https://www.youtube.com/watch?v=uankyWomuVw&t=6006s)]*
 
 > <sup>[4](/bible/2-corinthians/5#v4)</sup> For we that are in this tabernacle do groan, being burdened: not for that we would be unclothed, but clothed upon, that mortality might be swallowed up of life.
 
@@ -610,7 +610,7 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - Wherefore we labour, that, whether present or absent, we may be accepted of him: We are here to labor in this wilderness. That's what a pilgrimage is. That's what it is to be a stranger. You're not just here to bide your time and enjoy the things and the lust of this world. Whatever measure of prosperity God gives you, you roll with that. But you always desiring and earnestly waiting for you to return to the Father.
 
 
-**[Ephesians 1:9-10](/bible/ephesians/1#v9)**  *[[1:43:25](https://www.youtube.com/watch?v=uankyWomuVw&t=6205s)]*
+**[Ephesians 1:9-10](/bible/ephesians/1#v9)**  *[[1:43:28](https://www.youtube.com/watch?v=uankyWomuVw&t=6208s)]*
 
 > <sup>[9](/bible/ephesians/1#v9)</sup> Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself:
 
@@ -623,14 +623,14 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - both which are in heaven, and which are on earth: He says he's going to gather the ones that are in heaven. Those that have been translated, those that have died and have been preserved with him, and the ones that are here in the earth.
 
 
-**[Ephesians 1:14](/bible/ephesians/1#v14)**  *[[1:44:49](https://www.youtube.com/watch?v=uankyWomuVw&t=6289s)]*
+**[Ephesians 1:14](/bible/ephesians/1#v14)**  *[[1:44:51](https://www.youtube.com/watch?v=uankyWomuVw&t=6291s)]*
 
 > <sup>[14](/bible/ephesians/1#v14)</sup> Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory.
 
 - Which is the earnest of our inheritance: When you don't accept that you're a pilgrim, that you're a stranger in this earth, you're saying you don't want what's promised.
 
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[1:45:41](https://www.youtube.com/watch?v=uankyWomuVw&t=6341s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[1:45:50](https://www.youtube.com/watch?v=uankyWomuVw&t=6350s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -639,14 +639,14 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - from ancient times the things that are not yet done: This goes back to the opening verses, where it said, having seen the things afar off, those promises, but not having seen them in their lifetimes, were still persuaded to confess that they were strangers and pilgrims.
 
 
-**[2 Esdras 16:2](/bible/2-esdras/16#v2)**  *[[1:46:27](https://www.youtube.com/watch?v=uankyWomuVw&t=6387s)]*
+**[2 Esdras 16:2](/bible/2-esdras/16#v2)**  *[[1:47:09](https://www.youtube.com/watch?v=uankyWomuVw&t=6429s)]*
 
 > <sup>[2](/bible/2-esdras/16#v2)</sup> Gird up yourselves with cloths of sack and hair, bewail your children, and be sorry; for your destruction is at hand.
 
 - for your destruction is at hand: Let's remember what's in store for this place and this world. Destruction is at hand for this place.
 
 
-**[2 Esdras 16:20-21](/bible/2-esdras/16#v20)**  *[[1:47:31](https://www.youtube.com/watch?v=uankyWomuVw&t=6451s)]*
+**[2 Esdras 16:20-21](/bible/2-esdras/16#v20)**  *[[1:47:55](https://www.youtube.com/watch?v=uankyWomuVw&t=6475s)]*
 
 > <sup>[20](/bible/2-esdras/16#v20)</sup> But for all these things they shall not turn from their wickedness, nor be alway mindful of the scourges.
 
@@ -657,7 +657,7 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 - that they shall think themselves to be in good case: Think that this is your rest. Things will be so good here that you not going to seek the kingdom of heaven first in your mind and your spirit.
 
 
-**[2 Esdras 16:39-40](/bible/2-esdras/16#v39)**  *[[1:48:18](https://www.youtube.com/watch?v=uankyWomuVw&t=6498s)]*
+**[2 Esdras 16:39-40](/bible/2-esdras/16#v39)**  *[[1:49:12](https://www.youtube.com/watch?v=uankyWomuVw&t=6552s)]*
 
 > <sup>[39](/bible/2-esdras/16#v39)</sup> Even so shall not the plagues be slack to come upon the earth, and the world shall mourn, and sorrows shall come upon it on every side.
 
@@ -674,7 +674,7 @@ Reading from Definition of *earnest*  *[[1:30:01](https://www.youtube.com/watch?
 
 ## In Closing
 
-*[[1:49:44](https://www.youtube.com/watch?v=uankyWomuVw&t=6584s)]* I pray that we've given us a bit of a guideline and how you can have that mindset and apply it to yourself as we continue to see so many marvelous works and prophecies come to life in these last days, all right? So we going to get ready to break bread, and with that I say shalom.
+*[[1:50:17](https://www.youtube.com/watch?v=uankyWomuVw&t=6617s)]* I pray that we've given us a bit of a guideline and how you can have that mindset and apply it to yourself as we continue to see so many marvelous works and prophecies come to life in these last days, all right? So we going to get ready to break bread, and with that I say shalom.
 
 ---
 

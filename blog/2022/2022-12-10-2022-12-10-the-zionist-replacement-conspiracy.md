@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "deceit", "so-called-jews"]
 
 ## Introduction
 
-*[[9:55](https://www.youtube.com/watch?v=msICi3n6684&t=595s)]* To the honorable mothers and daughters of Sarah, we say shalom, shalom, shalom. Happy Sabbath to the nation, Most High in Christ bless everybody, and happy closing of the Feast of Dedication. So today's topic is the Zionist Replacement Conspiracy. Celebrities like Kyrie and Yay, just by the statement of who we are as a people, having brought more awareness to who we are according to the scriptures, it's given us an opportunity for us to be able to speak on it.
+*[[10:19](https://www.youtube.com/watch?v=msICi3n6684&t=619s)]* To the honorable mothers and daughters of Sarah, we say shalom, shalom, shalom. Happy Sabbath to the nation, Most High in Christ bless everybody, and happy closing of the Feast of Dedication. So today's topic is the Zionist Replacement Conspiracy. Celebrities like Kyrie and Yay, just by the statement of who we are as a people, having brought more awareness to who we are according to the scriptures, it's given us an opportunity for us to be able to speak on it.
 
 ## Scriptures Opened
 
-*[[12:38](https://www.youtube.com/watch?v=msICi3n6684&t=758s)]* We're going to start with an article from The Daily Caller that Bishop Nathanyel did recently. I believe they quoted him fairly, but here's the power of the media. Media is not neutral anymore in these last days. I think this was okay, but she mixed the article with a lot of negativity from some other groups, including those of our own people.
+*[[12:39](https://www.youtube.com/watch?v=msICi3n6684&t=759s)]* We're going to start with an article from The Daily Caller that Bishop Nathanyel did recently. I believe they quoted him fairly, but here's the power of the media. Media is not neutral anymore in these last days. I think this was okay, but she mixed the article with a lot of negativity from some other groups, including those of our own people.
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[13:33](https://www.youtube.com/watch?v=msICi3n6684&t=813s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[14:23](https://www.youtube.com/watch?v=msICi3n6684&t=863s)]*
 
 > Black Hebrew Israelite (BHI) ideology is growing in America, according to several experts that spoke with the Daily Caller News Foundation.
 
@@ -40,7 +40,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[13:33](https://www.y
 
 <div class="reading">
 
-Reading from A picture with a quote of J. Edgar Hoover  *[[17:34](https://www.youtube.com/watch?v=msICi3n6684&t=1054s)]*
+Reading from A picture with a quote of J. Edgar Hoover  *[[17:38](https://www.youtube.com/watch?v=msICi3n6684&t=1058s)]*
 
 > When FBI director J. Edgar Hoover was asked what in his opinion was the single greatest threat to the United States of America, he responded: negro unity.
 
@@ -51,7 +51,7 @@ Reading from A picture with a quote of J. Edgar Hoover  *[[17:34](https://www.yo
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[17:34](https://www.youtube.com/watch?v=msICi3n6684&t=1054s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[18:05](https://www.youtube.com/watch?v=msICi3n6684&t=1085s)]*
 
 > Black Hebrew Israelite (BHI) ideology is growing in America, experts told the Daily Caller News Foundation, as high-profile individuals echo its claims and anti-Semitism becomes more visible.
 
@@ -72,14 +72,14 @@ Reading from The Daily Caller article, by Kate Anderson  *[[17:34](https://www.y
 </div>
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[20:32](https://www.youtube.com/watch?v=msICi3n6684&t=1232s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[21:12](https://www.youtube.com/watch?v=msICi3n6684&t=1272s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
 - they are black unto the ground: The tribe of Judah is black.
 
 
-**[Job 30:30](/bible/job/30#v30)**  *[[21:20](https://www.youtube.com/watch?v=msICi3n6684&t=1280s)]*
+**[Job 30:30](/bible/job/30#v30)**  *[[21:34](https://www.youtube.com/watch?v=msICi3n6684&t=1294s)]*
 
 > <sup>[30](/bible/job/30#v30)</sup> My skin is black upon me, and my bones are burned with heat.
 
@@ -93,7 +93,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[17:34](https://www.y
 - I am black, but comely: This is Solomon, King Solomon. He said I am black but comely. I am black but handsome, good looking.
 
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[22:03](https://www.youtube.com/watch?v=msICi3n6684&t=1323s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[22:35](https://www.youtube.com/watch?v=msICi3n6684&t=1355s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -104,7 +104,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[17:34](https://www.y
 
 <div class="reading">
 
-Reading from The definition of visage  *[[22:52](https://www.youtube.com/watch?v=msICi3n6684&t=1372s)]*
+Reading from The definition of visage  *[[23:06](https://www.youtube.com/watch?v=msICi3n6684&t=1386s)]*
 
 > a person's face, with reference to the form or proportions of the feature
 
@@ -115,7 +115,7 @@ Reading from The definition of visage  *[[22:52](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Zondervan Compact Bible Dictionary*, “Ruddy”  *[[23:44](https://www.youtube.com/watch?v=msICi3n6684&t=1424s)]*
+Reading from *Zondervan Compact Bible Dictionary*, “Ruddy”  *[[24:47](https://www.youtube.com/watch?v=msICi3n6684&t=1487s)]*
 
 > Ruddy: a word used to refer to a red or fair complexion
 
@@ -130,7 +130,7 @@ Reading from *Zondervan Compact Bible Dictionary*, “Ruddy”  *[[23:44](https:
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[25:52](https://www.youtube.com/watch?v=msICi3n6684&t=1552s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[26:27](https://www.youtube.com/watch?v=msICi3n6684&t=1587s)]*
 
 > Both the chairman of the Louis D. Brandeis Center, Kenneth Marcus, and Israel365 founder Rabbi Tuly Weisz told the DCNF that replacement theory has become very prominent among members of BHI
 
@@ -153,7 +153,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[25:52](https://www.y
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[31:15](https://www.youtube.com/watch?v=msICi3n6684&t=1875s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[31:53](https://www.youtube.com/watch?v=msICi3n6684&t=1913s)]*
 
 > Bishop Glenn Plummer of the Church of God in Christ in Israel, the largest black church in the world, confirmed that membership with the ideology of the Black Hebrew Israelites is growing, describing it as a philosophical movement. Plummer called BHI the greatest threat to Black America
 
@@ -164,7 +164,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[31:15](https://www.y
 
 <div class="reading">
 
-Reading from A page on Bishop Glenn Plummer  *[[34:09](https://www.youtube.com/watch?v=msICi3n6684&t=2049s)]*
+Reading from A page on Bishop Glenn Plummer  *[[34:32](https://www.youtube.com/watch?v=msICi3n6684&t=2072s)]*
 
 > Bishop Glenn Plummer has been integral to the success and furtherance of Christian television in America. He created three national television networks.
 
@@ -175,7 +175,7 @@ Reading from A page on Bishop Glenn Plummer  *[[34:09](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[35:38](https://www.youtube.com/watch?v=msICi3n6684&t=2138s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[35:56](https://www.youtube.com/watch?v=msICi3n6684&t=2156s)]*
 
 > Now in the United States, the so-called Black Hebrew Israelite movement is a headless, leaderless movement
 
@@ -184,7 +184,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[35:38](https://www.y
 </div>
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[36:23](https://www.youtube.com/watch?v=msICi3n6684&t=2183s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[36:40](https://www.youtube.com/watch?v=msICi3n6684&t=2200s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -195,7 +195,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[35:38](https://www.y
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[37:48](https://www.youtube.com/watch?v=msICi3n6684&t=2268s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[38:13](https://www.youtube.com/watch?v=msICi3n6684&t=2293s)]*
 
 > headless, leaderless, Plummer explained. So you can't point to one leader there or one organization there. It's a philosophy and it's splintered into all these little groups
 
@@ -208,7 +208,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[37:48](https://www.y
 </div>
 
 
-**[Romans 9:1-5](/bible/romans/9#v1)**  *[[40:06](https://www.youtube.com/watch?v=msICi3n6684&t=2406s)]*
+**[Romans 9:1-5](/bible/romans/9#v1)**  *[[40:25](https://www.youtube.com/watch?v=msICi3n6684&t=2425s)]*
 
 > <sup>[1](/bible/romans/9#v1)</sup> I say the truth in Christ, I lie not, my conscience also bearing me witness in the Holy Ghost,
 
@@ -237,7 +237,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[37:48](https://www.y
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[42:57](https://www.youtube.com/watch?v=msICi3n6684&t=2577s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[43:35](https://www.youtube.com/watch?v=msICi3n6684&t=2615s)]*
 
 > our history has been changed
 
@@ -250,15 +250,15 @@ Reading from The Daily Caller article, by Kate Anderson  *[[42:57](https://www.y
 </div>
 
 
-*[[45:51](https://www.youtube.com/watch?v=msICi3n6684&t=2751s)]* **In The News: The host, to the head of the Anti-Defamation League: "What is the difference between saying hey, which is a fact, there are black Jews, and what you all consider anti-Semitic?"** — You are going to see the head of the Anti-Defamation League blatantly defame the Israelites.
+*[[46:16](https://www.youtube.com/watch?v=msICi3n6684&t=2776s)]* **In The News: The host, to the head of the Anti-Defamation League: "What is the difference between saying hey, which is a fact, there are black Jews, and what you all consider anti-Semitic?"** — You are going to see the head of the Anti-Defamation League blatantly defame the Israelites.
 
-*[[46:38](https://www.youtube.com/watch?v=msICi3n6684&t=2798s)]* **In The News: The head of the Anti-Defamation League: "Orthodox Jews who speak Yiddish."** — Notice he didn't say Hebrew. He said they speak Yiddish. We've been saying that for years. They'll call it Hebrew. It's not Hebrew.
+*[[46:16](https://www.youtube.com/watch?v=msICi3n6684&t=2776s)]* **In The News: The head of the Anti-Defamation League: "Orthodox Jews who speak Yiddish."** — Notice he didn't say Hebrew. He said they speak Yiddish. We've been saying that for years. They'll call it Hebrew. It's not Hebrew.
 
-*[[48:37](https://www.youtube.com/watch?v=msICi3n6684&t=2917s)]* **In The News: The head of the Anti-Defamation League: "December 2019, two Black Hebrew Israelites went into a kosher supermarket in Jersey City and killed three people."** — That's a lie. We have proof. When they came to investigate, they knew that it was not the Israelites. Somebody placed a flyer there. You know how many flyers we give out?
+*[[46:16](https://www.youtube.com/watch?v=msICi3n6684&t=2776s)]* **In The News: The head of the Anti-Defamation League: "December 2019, two Black Hebrew Israelites went into a kosher supermarket in Jersey City and killed three people."** — That's a lie. We have proof. When they came to investigate, they knew that it was not the Israelites. Somebody placed a flyer there. You know how many flyers we give out?
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[51:45](https://www.youtube.com/watch?v=msICi3n6684&t=3105s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[52:00](https://www.youtube.com/watch?v=msICi3n6684&t=3120s)]*
 
 > On Sunday, November 22nd, a group of protesters from the church Israel United in Christ (IUIC) showed up outside the Barclays Center where the Nets were playing. The group, dressed in matching purple hoodies with gold fringes sewn on the hems, chanted: we've got some good news, we are the Jews.
 
@@ -281,7 +281,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[51:45](https://www.y
 
 <div class="reading">
 
-Reading from Posts by the Bishop  *[[55:32](https://www.youtube.com/watch?v=msICi3n6684&t=3332s)]*
+Reading from Posts by the Bishop  *[[55:41](https://www.youtube.com/watch?v=msICi3n6684&t=3341s)]*
 
 > Lies don't become true, wrongs don't become right, evils don't become good, even if they become acceptable to the majority.
 
@@ -296,7 +296,7 @@ Reading from Posts by the Bishop  *[[55:32](https://www.youtube.com/watch?v=msIC
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[57:58](https://www.youtube.com/watch?v=msICi3n6684&t=3478s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[58:12](https://www.youtube.com/watch?v=msICi3n6684&t=3492s)]*
 
 > Most vulnerable to these kinds of beliefs, according to Plummer, are young men, due to their need for discipline
 
@@ -311,7 +311,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[57:58](https://www.y
 
 <div class="reading">
 
-Reading from Wikipedia, “Anti-Zionism”  *[[1:00:11](https://www.youtube.com/watch?v=msICi3n6684&t=3611s)]*
+Reading from Wikipedia, “Anti-Zionism”  *[[1:01:16](https://www.youtube.com/watch?v=msICi3n6684&t=3676s)]*
 
 > Orthodox Jews opposed Zionism on religious grounds as preempting the Messiah
 
@@ -326,7 +326,7 @@ Reading from Wikipedia, “Anti-Zionism”  *[[1:00:11](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[1:02:26](https://www.youtube.com/watch?v=msICi3n6684&t=3746s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[1:02:48](https://www.youtube.com/watch?v=msICi3n6684&t=3768s)]*
 
 > Weisz told DCNF that the solution to this growing problem is to prevent ignorance.
 
@@ -339,7 +339,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[1:02:26](https://www
 </div>
 
 
-**[Romans 11:28](/bible/romans/11#v28)**  *[[1:03:55](https://www.youtube.com/watch?v=msICi3n6684&t=3835s)]*
+**[Romans 11:28](/bible/romans/11#v28)**  *[[1:04:38](https://www.youtube.com/watch?v=msICi3n6684&t=3878s)]*
 
 > <sup>[28](/bible/romans/11#v28)</sup> As concerning the gospel, they are enemies for your sakes: but as touching the election, they are beloved for the fathers’ sakes.
 
@@ -348,7 +348,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[1:02:26](https://www
 - they are beloved for the fathers’ sakes: Because you can repent, Bishop Plummer, you and all your followers. You are beloved because all Israel has that chance to repent.
 
 
-**[Romans 11:26](/bible/romans/11#v26)**  *[[1:04:38](https://www.youtube.com/watch?v=msICi3n6684&t=3878s)]*
+**[Romans 11:26](/bible/romans/11#v26)**  *[[1:05:06](https://www.youtube.com/watch?v=msICi3n6684&t=3906s)]*
 
 > <sup>[26](/bible/romans/11#v26)</sup> And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob:
 
@@ -359,7 +359,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[1:02:26](https://www
 
 <div class="reading">
 
-Reading from The Daily Caller article, by Kate Anderson  *[[1:06:06](https://www.youtube.com/watch?v=msICi3n6684&t=3966s)]*
+Reading from The Daily Caller article, by Kate Anderson  *[[1:06:21](https://www.youtube.com/watch?v=msICi3n6684&t=3981s)]*
 
 > Plummer said the church is the one that will talk them out of that, and the church is the one that preaches the Bible
 
@@ -372,7 +372,7 @@ Reading from The Daily Caller article, by Kate Anderson  *[[1:06:06](https://www
 </div>
 
 
-**[Wisdom of Solomon 1:3-6](/bible/wisdom-of-solomon/1#v3)**  *[[1:08:20](https://www.youtube.com/watch?v=msICi3n6684&t=4100s)]*
+**[Wisdom of Solomon 1:3-6](/bible/wisdom-of-solomon/1#v3)**  *[[1:08:38](https://www.youtube.com/watch?v=msICi3n6684&t=4118s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/1#v3)</sup> For froward thoughts separate from God: and his power, when it is tried, reproveth the unwise.
 
@@ -393,26 +393,26 @@ Reading from The Daily Caller article, by Kate Anderson  *[[1:06:06](https://www
 - For wisdom is a loving spirit: That's love. That's why we say don't suffer sin upon your people. That's loving your neighbor like yourself.
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[1:09:47](https://www.youtube.com/watch?v=msICi3n6684&t=4187s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[1:10:27](https://www.youtube.com/watch?v=msICi3n6684&t=4227s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
 - the law is holy, and the commandment holy, and just, and good: Discipline, morality and character are good things.
 
 
-*[[1:11:11](https://www.youtube.com/watch?v=msICi3n6684&t=4271s)]* It's scary how uninformed people in general can be. There's a level of willful ignorance, because the information is there in these last days. Your eyes shall see thy teachers. The waters are rising more and more. If you don't see it, it's because God has put you in that deep sleep for you not to see that thing.
+*[[1:11:36](https://www.youtube.com/watch?v=msICi3n6684&t=4296s)]* It's scary how uninformed people in general can be. There's a level of willful ignorance, because the information is there in these last days. Your eyes shall see thy teachers. The waters are rising more and more. If you don't see it, it's because God has put you in that deep sleep for you not to see that thing.
 
-*[[1:11:53](https://www.youtube.com/watch?v=msICi3n6684&t=4313s)]* Remember, they were saying that we preach replacement theology, and I'm going to line this up before I show you what biblically the replacement theology really is.
+*[[1:12:25](https://www.youtube.com/watch?v=msICi3n6684&t=4345s)]* Remember, they were saying that we preach replacement theology, and I'm going to line this up before I show you what biblically the replacement theology really is.
 
 *[[1:12:37](https://www.youtube.com/watch?v=msICi3n6684&t=4357s)]* **In The News: Rudy Rochman, on Godfrey's show: "Zionism is the right for the Jewish people to self-determine on their ancestral homeland."** — The preempting of the Messiah, meaning they did it themselves. It was not God who was with them when they set this up. The scripture tells us how we would go back there, and it's not the way they've set this up. Let's say you were going to take over a hospital, but you weren't doctors, you weren't nurses, but you dress like them, and you're pretending that. If somebody walks into there, you're gonna accept that: well, they're here, they're in the hospital, they must be. So this was a crafty thing. It was a conspiracy.
 
-*[[1:15:51](https://www.youtube.com/watch?v=msICi3n6684&t=4551s)]* Now they're starting to say that those in the Caribbean, in Central and South America, yes, they're Israelites. So their new strategy is to say, well look man, we can't contain this anymore, it's out the box, so let's just try to see if we embrace them. But we'll embrace them in the lies that we have, and that'll still keep them away from their true repentance and their true nationality. They had never done that in history. Satan's stepping up the tactics.
+*[[1:15:55](https://www.youtube.com/watch?v=msICi3n6684&t=4555s)]* Now they're starting to say that those in the Caribbean, in Central and South America, yes, they're Israelites. So their new strategy is to say, well look man, we can't contain this anymore, it's out the box, so let's just try to see if we embrace them. But we'll embrace them in the lies that we have, and that'll still keep them away from their true repentance and their true nationality. They had never done that in history. Satan's stepping up the tactics.
 
-*[[1:17:55](https://www.youtube.com/watch?v=msICi3n6684&t=4675s)]* **In The News: Rudy Rochman: "We're called Israelites, we're called Hebrews, we're called Jews."** — They're not called Israelites.
+*[[1:18:07](https://www.youtube.com/watch?v=msICi3n6684&t=4687s)]* **In The News: Rudy Rochman: "We're called Israelites, we're called Hebrews, we're called Jews."** — They're not called Israelites.
 
 <div class="reading">
 
-Reading from Online Etymology Dictionary, “Israeli”  *[[1:18:32](https://www.youtube.com/watch?v=msICi3n6684&t=4712s)]*
+Reading from Online Etymology Dictionary, “Israeli”  *[[1:18:49](https://www.youtube.com/watch?v=msICi3n6684&t=4729s)]*
 
 > Israeli: citizen of the state of Israel, 1948, from Israel plus Hebrew national designation. Used in English as the adjective, it distinguishes the citizens of the modern state from the ancient people who had been known in English since 14th century as Israelites.
 
@@ -421,11 +421,11 @@ Reading from Online Etymology Dictionary, “Israeli”  *[[1:18:32](https://www
 </div>
 
 
-*[[1:20:50](https://www.youtube.com/watch?v=msICi3n6684&t=4850s)]* **In The News: Rudy Rochman: "So two thousand years of that is mental colonization."** — He's trying to say that they don't accept us because of that, but not because they are that. They are the ones.
+*[[1:21:27](https://www.youtube.com/watch?v=msICi3n6684&t=4887s)]* **In The News: Rudy Rochman: "So two thousand years of that is mental colonization."** — He's trying to say that they don't accept us because of that, but not because they are that. They are the ones.
 
 <div class="reading">
 
-Reading from Colonial mentality  *[[1:21:28](https://www.youtube.com/watch?v=msICi3n6684&t=4888s)]*
+Reading from Colonial mentality  *[[1:22:00](https://www.youtube.com/watch?v=msICi3n6684&t=4920s)]*
 
 > A colonial mentality is the internalized attitude of ethnic or cultural inferiority
 
@@ -438,11 +438,11 @@ Reading from Colonial mentality  *[[1:21:28](https://www.youtube.com/watch?v=msI
 </div>
 
 
-*[[1:28:28](https://www.youtube.com/watch?v=msICi3n6684&t=5308s)]* They've upped the warfare. When you talk about spiritual wickedness in high places, they've upped the warfare. They've been working on a documentary in Africa, all the places that Bishop has visited, IUIC has gone to to preach the truth, where we have congregations. Now they went and they targeted those places, to try to have them follow Judaism as a religion, and not their true heritage as Israelites.
+*[[1:28:17](https://www.youtube.com/watch?v=msICi3n6684&t=5297s)]* They've upped the warfare. When you talk about spiritual wickedness in high places, they've upped the warfare. They've been working on a documentary in Africa, all the places that Bishop has visited, IUIC has gone to to preach the truth, where we have congregations. Now they went and they targeted those places, to try to have them follow Judaism as a religion, and not their true heritage as Israelites.
 
 <div class="reading">
 
-Reading from A Facebook post by Rudy Rochman  *[[1:29:10](https://www.youtube.com/watch?v=msICi3n6684&t=5350s)]*
+Reading from A Facebook post by Rudy Rochman  *[[1:29:24](https://www.youtube.com/watch?v=msICi3n6684&t=5364s)]*
 
 > bringing light to all of the tribes of Israel, not only those with Judean experiences
 
@@ -451,13 +451,13 @@ Reading from A Facebook post by Rudy Rochman  *[[1:29:10](https://www.youtube.co
 </div>
 
 
-*[[1:30:37](https://www.youtube.com/watch?v=msICi3n6684&t=5437s)]* We would never get access to celebrities like that to that degree. Because of that colonial mentality they won't give us an audience, but they use that to their advantage, and they'll give these people that audience. So they're trying to tell them, hey, you are Israelites, but we are too.
+*[[1:30:26](https://www.youtube.com/watch?v=msICi3n6684&t=5426s)]* We would never get access to celebrities like that to that degree. Because of that colonial mentality they won't give us an audience, but they use that to their advantage, and they'll give these people that audience. So they're trying to tell them, hey, you are Israelites, but we are too.
 
-*[[1:31:21](https://www.youtube.com/watch?v=msICi3n6684&t=5481s)]* Now they mentioned replacement theory. When I looked up replacement theory, there's two things that come up: the tiki torch guys, that they say the Jews are supposed to replace whites, which I said is a misnomer, because the fake Jews, the Jewish people, are white. There is nothing written that talks about replacement theology as saying that they're not the Jews. That's gonna be the new term that they're going to use, that we preach replacement theology.
+*[[1:31:29](https://www.youtube.com/watch?v=msICi3n6684&t=5489s)]* Now they mentioned replacement theory. When I looked up replacement theory, there's two things that come up: the tiki torch guys, that they say the Jews are supposed to replace whites, which I said is a misnomer, because the fake Jews, the Jewish people, are white. There is nothing written that talks about replacement theology as saying that they're not the Jews. That's gonna be the new term that they're going to use, that we preach replacement theology.
 
 <div class="reading">
 
-Reading from Supersessionism  *[[1:32:39](https://www.youtube.com/watch?v=msICi3n6684&t=5559s)]*
+Reading from Supersessionism  *[[1:32:41](https://www.youtube.com/watch?v=msICi3n6684&t=5561s)]*
 
 > Supersessionism, also called replacement theology or fulfillment theology, is a Christian theology which asserts that the New Covenant through Jesus Christ has superseded or replaced the Mosaic covenant exclusive to the Jews.
 
@@ -470,7 +470,7 @@ Reading from Supersessionism  *[[1:32:39](https://www.youtube.com/watch?v=msICi3
 </div>
 
 
-*[[1:35:06](https://www.youtube.com/watch?v=msICi3n6684&t=5706s)]* I'm going to show you that in modern times Zionism actually originated in the late 1800s, and biblically Zionism predates even that. This is an ancient form of replacement theology that has always been set up by our enemies, spearheaded by Edom, the so-called white man.
+*[[1:35:37](https://www.youtube.com/watch?v=msICi3n6684&t=5737s)]* I'm going to show you that in modern times Zionism actually originated in the late 1800s, and biblically Zionism predates even that. This is an ancient form of replacement theology that has always been set up by our enemies, spearheaded by Edom, the so-called white man.
 
 **[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[1:35:52](https://www.youtube.com/watch?v=msICi3n6684&t=5752s)]*
 
@@ -489,7 +489,7 @@ Reading from Supersessionism  *[[1:32:39](https://www.youtube.com/watch?v=msICi3
 - that the name of Israel may be no more in remembrance: How do you do that? Replace them on multiple fronts: replace them in the Bible, replace them in imagery. They set up a playbook that would last them for generations. Remember the example of the hospital I gave you: they went in, took out all the nurses and doctors, and said no, we're gonna act like them now.
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:38:44](https://www.youtube.com/watch?v=msICi3n6684&t=5924s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[1:39:22](https://www.youtube.com/watch?v=msICi3n6684&t=5962s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -504,14 +504,14 @@ Reading from Supersessionism  *[[1:32:39](https://www.youtube.com/watch?v=msICi3
 - shewing himself that he is God: They replaced us. They showed themselves as the people of God. They put themselves as the face of God. They called themselves by the name. They blasphemed God's name by saying that they are the Jews, and they do so to this day. That's the real replacement theology in the scriptures, and they try to say we're teaching that.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:41:50](https://www.youtube.com/watch?v=msICi3n6684&t=6110s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:42:01](https://www.youtube.com/watch?v=msICi3n6684&t=6121s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - wherein the heathen had sought to paint the likeness of their images: So this goes with Thessalonians, where they show themselves as God. They took the Bible, and in slavery, in captivity, we could not read. They started to write the scriptures in different languages that we were not able to read, and then they taught it to us in their manner. They've studied this Bible, and as much as they've been able to see prophetically, they go and they check that out, and then they watch us. But there will be a remnant of our people that are going to be confederate with them as well.
 
 
-**[Psalms 83:5](/bible/psalms/83#v5)**  *[[1:43:48](https://www.youtube.com/watch?v=msICi3n6684&t=6228s)]*
+**[Psalms 83:5](/bible/psalms/83#v5)**  *[[1:44:09](https://www.youtube.com/watch?v=msICi3n6684&t=6249s)]*
 
 > <sup>[5](/bible/psalms/83#v5)</sup> For they have consulted together with one consent: they are confederate against thee:
 
@@ -522,7 +522,7 @@ Reading from Supersessionism  *[[1:32:39](https://www.youtube.com/watch?v=msICi3
 
 <div class="reading">
 
-Reading from The definition of confederacy  *[[1:44:37](https://www.youtube.com/watch?v=msICi3n6684&t=6277s)]*
+Reading from The definition of confederacy  *[[1:44:57](https://www.youtube.com/watch?v=msICi3n6684&t=6297s)]*
 
 > a combination of persons for unlawful purposes; conspiracy.
 
@@ -538,7 +538,7 @@ Reading from The definition of confederacy  *[[1:44:37](https://www.youtube.com/
 - and the people imagine a vain thing: So who are these people? This includes many of our people, the Israelites.
 
 
-**[Acts 4:25-28](/bible/acts/4#v25)**  *[[1:46:34](https://www.youtube.com/watch?v=msICi3n6684&t=6394s)]*
+**[Acts 4:25-28](/bible/acts/4#v25)**  *[[1:46:26](https://www.youtube.com/watch?v=msICi3n6684&t=6386s)]*
 
 > <sup>[25](/bible/acts/4#v25)</sup> Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things?
 
@@ -555,7 +555,7 @@ Reading from The definition of confederacy  *[[1:44:37](https://www.youtube.com/
 - For to do whatsoever thy hand and thy counsel determined before to be done: They took their counsel, but remember, it's all of the Lord that this thing was set up.
 
 
-**[Psalms 2:2-3](/bible/psalms/2#v2)**  *[[1:47:17](https://www.youtube.com/watch?v=msICi3n6684&t=6437s)]*
+**[Psalms 2:2-3](/bible/psalms/2#v2)**  *[[1:47:53](https://www.youtube.com/watch?v=msICi3n6684&t=6473s)]*
 
 > <sup>[2](/bible/psalms/2#v2)</sup> The kings of the earth set themselves, and the rulers take counsel together, against the Lord, and against his anointed, saying,
 
@@ -566,7 +566,7 @@ Reading from The definition of confederacy  *[[1:44:37](https://www.youtube.com/
 - Let us break their bands asunder: One of the ways we are going to do this is to break their bands asunder. So what are the bands?
 
 
-**[Zechariah 11:14](/bible/zechariah/11#v14)**  *[[1:48:57](https://www.youtube.com/watch?v=msICi3n6684&t=6537s)]*
+**[Zechariah 11:14](/bible/zechariah/11#v14)**  *[[1:48:55](https://www.youtube.com/watch?v=msICi3n6684&t=6535s)]*
 
 > <sup>[14](/bible/zechariah/11#v14)</sup> Then I cut asunder mine other staff, even Bands, that I might break the brotherhood between Judah and Israel.
 
@@ -575,7 +575,7 @@ Reading from The definition of confederacy  *[[1:44:37](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from The definition of Zionism  *[[1:50:23](https://www.youtube.com/watch?v=msICi3n6684&t=6623s)]*
+Reading from The definition of Zionism  *[[1:51:15](https://www.youtube.com/watch?v=msICi3n6684&t=6675s)]*
 
 > Zionism: a movement originally for the re-establishment, and now the development and protection, of a Jewish nation in what is now Israel. It was established as a political organization in 1897 under Theodor Herzl and was later led by Chaim Weizmann.
 
@@ -586,11 +586,11 @@ Reading from The definition of Zionism  *[[1:50:23](https://www.youtube.com/watc
 
 *[[1:52:47](https://www.youtube.com/watch?v=msICi3n6684&t=6767s)]* **In The News: A Hasidic man, in the video: "A Jew, not a Zionist, and pray for the speedy peaceful dismantlement of the state of Israel."** — How come they're not saying he's anti-Semitic? They try to discredit you rather than face the information that you're bringing out. With us they'll say we're criminals.
 
-*[[1:54:21](https://www.youtube.com/watch?v=msICi3n6684&t=6861s)]* **In The News: The Hasidic man: "Zionism is a new movement, a relatively new movement, a transformation from the religion into a base materialistic nationalistic movement."** — He says Zionism is not biblical. God explained exactly how he would deliver us to that land, and that has not happened yet.
+*[[1:54:45](https://www.youtube.com/watch?v=msICi3n6684&t=6885s)]* **In The News: The Hasidic man: "Zionism is a new movement, a relatively new movement, a transformation from the religion into a base materialistic nationalistic movement."** — He says Zionism is not biblical. God explained exactly how he would deliver us to that land, and that has not happened yet.
 
 <div class="reading">
 
-Reading from The definition of nationalism  *[[1:55:51](https://www.youtube.com/watch?v=msICi3n6684&t=6951s)]*
+Reading from The definition of nationalism  *[[1:55:43](https://www.youtube.com/watch?v=msICi3n6684&t=6943s)]*
 
 > nationalism, noun: identification with one's own nation and support for its interests, especially to the exclusion or detriment of the interests of other nations
 
@@ -599,11 +599,11 @@ Reading from The definition of nationalism  *[[1:55:51](https://www.youtube.com/
 </div>
 
 
-*[[2:03:27](https://www.youtube.com/watch?v=msICi3n6684&t=7407s)]* **In The News: The Hasidic man: "Then they realized, practically speaking, you need a massive backing as far as money goes, and the way to get that from the world is to go to Palestine and claim that they're doing God's will."** — The only way we were going to get that support was if we went to what they call Palestine now.
+*[[2:03:49](https://www.youtube.com/watch?v=msICi3n6684&t=7429s)]* **In The News: The Hasidic man: "Then they realized, practically speaking, you need a massive backing as far as money goes, and the way to get that from the world is to go to Palestine and claim that they're doing God's will."** — The only way we were going to get that support was if we went to what they call Palestine now.
 
 <div class="reading">
 
-Reading from Wikipedia, “Zionism”  *[[2:04:51](https://www.youtube.com/watch?v=msICi3n6684&t=7491s)]*
+Reading from Wikipedia, “Zionism”  *[[2:04:53](https://www.youtube.com/watch?v=msICi3n6684&t=7493s)]*
 
 > Zionism is a nationalist movement that espouses the establishment of and support for a homeland for the Jewish people centered in the area roughly corresponding to what is known in Jewish tradition as the land of Israel
 
@@ -618,7 +618,7 @@ Reading from Wikipedia, “Zionism”  *[[2:04:51](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Negation of the diaspora  *[[2:07:53](https://www.youtube.com/watch?v=msICi3n6684&t=7673s)]*
+Reading from Negation of the diaspora  *[[2:07:59](https://www.youtube.com/watch?v=msICi3n6684&t=7679s)]*
 
 > The negation of the diaspora is a central assumption in many currents of Zionism. It is used to justify the denial of the feasibility of Jewish emancipation in the diaspora.
 
@@ -631,7 +631,7 @@ Reading from Negation of the diaspora  *[[2:07:53](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from History Channel, “Zionism”  *[[2:10:45](https://www.youtube.com/watch?v=msICi3n6684&t=7845s)]*
+Reading from History Channel, “Zionism”  *[[2:11:14](https://www.youtube.com/watch?v=msICi3n6684&t=7874s)]*
 
 > The name comes from the word Zion, which is a Hebrew term that refers to Jerusalem.
 
@@ -651,7 +651,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Psalms 91:1-2](/bible/psalms/91#v1)**  *[[2:12:17](https://www.youtube.com/watch?v=msICi3n6684&t=7937s)]*
+**[Psalms 91:1-2](/bible/psalms/91#v1)**  *[[2:12:28](https://www.youtube.com/watch?v=msICi3n6684&t=7948s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
@@ -664,14 +664,14 @@ Strong's Hebrew dictionary
 - He is my refuge: God is our refuge. You don't need to negate no diaspora. We're supposed to be under the curses. We should wear that thing as a badge of honor, because without that we not have our identity.
 
 
-**[Amos 3:7](/bible/amos/3#v7)**  *[[2:13:01](https://www.youtube.com/watch?v=msICi3n6684&t=7981s)]*
+**[Amos 3:7](/bible/amos/3#v7)**  *[[2:13:05](https://www.youtube.com/watch?v=msICi3n6684&t=7985s)]*
 
 > <sup>[7](/bible/amos/3#v7)</sup> Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 
 - he revealeth his secret unto his servants the prophets: So that secret place is revealed unto his servants the prophets. If these people were the real Jews, they would know that according to the Bible.
 
 
-**[Deuteronomy 29:29](/bible/deuteronomy/29#v29)**  *[[2:13:01](https://www.youtube.com/watch?v=msICi3n6684&t=7981s)]*
+**[Deuteronomy 29:29](/bible/deuteronomy/29#v29)**  *[[2:13:25](https://www.youtube.com/watch?v=msICi3n6684&t=8005s)]*
 
 > <sup>[29](/bible/deuteronomy/29#v29)</sup> The secret things belong unto the Lord our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.
 
@@ -680,7 +680,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from Types of Zionism: religious Zionism  *[[2:15:08](https://www.youtube.com/watch?v=msICi3n6684&t=8108s)]*
+Reading from Types of Zionism: religious Zionism  *[[2:15:41](https://www.youtube.com/watch?v=msICi3n6684&t=8141s)]*
 
 > Religious Zionism maintained that Jewish nationality and the establishment of the state of Israel is a religious duty derived from the Torah, as opposed to some parts of the Jewish non-secular community that claimed that the redemption of the land of Israel will occur only after the coming of the Messiah
 
@@ -699,7 +699,7 @@ Reading from Types of Zionism: religious Zionism  *[[2:15:08](https://www.youtub
 
 <div class="reading">
 
-Reading from History Channel, “Zionism”  *[[2:18:01](https://www.youtube.com/watch?v=msICi3n6684&t=8281s)]*
+Reading from History Channel, “Zionism”  *[[2:18:33](https://www.youtube.com/watch?v=msICi3n6684&t=8313s)]*
 
 > Herzl believed that the Jewish population couldn't survive if it didn't have a nation of its own.
 
@@ -710,7 +710,7 @@ Reading from History Channel, “Zionism”  *[[2:18:01](https://www.youtube.com
 
 <div class="reading">
 
-Reading from Wikipedia, “Balfour Declaration”  *[[2:19:28](https://www.youtube.com/watch?v=msICi3n6684&t=8368s)]*
+Reading from Wikipedia, “Balfour Declaration”  *[[2:19:53](https://www.youtube.com/watch?v=msICi3n6684&t=8393s)]*
 
 > The Balfour Declaration was a public statement issued by the British government in 1917, during the First World War, announcing its support for the establishment of a national home for the Jewish people in Palestine
 
@@ -719,11 +719,11 @@ Reading from Wikipedia, “Balfour Declaration”  *[[2:19:28](https://www.youtu
 </div>
 
 
-*[[2:20:59](https://www.youtube.com/watch?v=msICi3n6684&t=8459s)]* The Balfour Declaration wasn't set until 1917, and the state of Israel wasn't established till 1948. This was a long process that took decades, and actually even more. As we showed in the scripture, it goes back thousands of years, based on what you read in Psalms and the confederacy that was there.
+*[[2:20:51](https://www.youtube.com/watch?v=msICi3n6684&t=8451s)]* The Balfour Declaration wasn't set until 1917, and the state of Israel wasn't established till 1948. This was a long process that took decades, and actually even more. As we showed in the scripture, it goes back thousands of years, based on what you read in Psalms and the confederacy that was there.
 
 <div class="reading">
 
-Reading from The definition of congress  *[[2:21:44](https://www.youtube.com/watch?v=msICi3n6684&t=8504s)]*
+Reading from The definition of congress  *[[2:22:21](https://www.youtube.com/watch?v=msICi3n6684&t=8541s)]*
 
 > Congress: a formal meeting or assembly of representatives for the discussion, arrangement, or promotion of some matter of common interest.
 
@@ -734,7 +734,7 @@ Reading from The definition of congress  *[[2:21:44](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from The four elements of a conspiracy  *[[2:22:29](https://www.youtube.com/watch?v=msICi3n6684&t=8549s)]*
+Reading from The four elements of a conspiracy  *[[2:23:28](https://www.youtube.com/watch?v=msICi3n6684&t=8608s)]*
 
 > An agreement between at least two parties.
 
@@ -757,7 +757,7 @@ Reading from The four elements of a conspiracy  *[[2:22:29](https://www.youtube.
 
 <div class="reading">
 
-Reading from Wikipedia, “World Zionist Organization”  *[[2:26:21](https://www.youtube.com/watch?v=msICi3n6684&t=8781s)]*
+Reading from Wikipedia, “World Zionist Organization”  *[[2:27:23](https://www.youtube.com/watch?v=msICi3n6684&t=8843s)]*
 
 > Operating under the aegis of the WZO are organizations that define themselves as Zionist, such as WIZO, Hadassah, B'nai B'rith, Maccabi, the International Sephardic Federation, the World Union of Jewish Students and more.
 
@@ -780,7 +780,7 @@ Reading from Wikipedia, “World Zionist Organization”  *[[2:26:21](https://ww
 
 ## In Closing
 
-*[[2:33:05](https://www.youtube.com/watch?v=msICi3n6684&t=9185s)]* This was always in their minds, this was always their goal, so it's nothing new. So when they come with this BS that now they're looking for us as the tribes, it's just another tactic. This thing runs deep, deep, deep. You don't take a country overnight. It don't work that way. I pray some stuff has been edifying for you. Let's get ready for Bishop Kani's class coming up in about 30 minutes. So with that we say shalom.
+*[[2:33:36](https://www.youtube.com/watch?v=msICi3n6684&t=9216s)]* This was always in their minds, this was always their goal, so it's nothing new. So when they come with this BS that now they're looking for us as the tribes, it's just another tactic. This thing runs deep, deep, deep. You don't take a country overnight. It don't work that way. I pray some stuff has been edifying for you. Let's get ready for Bishop Kani's class coming up in about 30 minutes. So with that we say shalom.
 
 ---
 

@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 
 ## Introduction
 
-*[[22:46](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=1366s)]* All praises to the Lord. A day of necessity. Let's open up Leviticus chapter 23. We're gonna do a lot of reading today.
+*[[22:58](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=1378s)]* All praises to the Lord. A day of necessity. Let's open up Leviticus chapter 23. We're gonna do a lot of reading today.
 
 ## Scriptures Opened
 
-**[Leviticus 23:24](/bible/leviticus/23#v24)**  *[[23:43](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=1423s)]*
+**[Leviticus 23:24](/bible/leviticus/23#v24)**  *[[23:59](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=1439s)]*
 
 > <sup>[24](/bible/leviticus/23#v24)</sup> Speak unto the children of Israel, saying, In the seventh month, in the first day of the month, shall ye have a sabbath, a memorial of blowing of trumpets, an holy convocation.
 
 - a memorial of blowing of trumpets: The memorial of blowing of trumpets is the seventh new moon. It is the new moon, that's what it's about. It memorializes all the new moon celebrations. Y'all write that down.
 
 
-**[Leviticus 23:27](/bible/leviticus/23#v27)**  *[[25:30](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=1530s)]*
+**[Leviticus 23:27](/bible/leviticus/23#v27)**  *[[25:33](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=1533s)]*
 
 > <sup>[27](/bible/leviticus/23#v27)</sup> Also on the tenth day of this seventh month there shall be a day of atonement: it shall be an holy convocation unto you; and ye shall afflict your souls, and offer an offering made by fire unto the Lord.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - Right now we are under the New Testament, the new covenant. This is this grace period. We're not under the strictness and bond of it yet, though. That comes in the wilderness. Y'all know what I'm talking about, Ezekiel 20, right? That's when rehearsal time and all this grace is over. Finished. Right now, we do our little man judging, put you out for a while, you ask Lord for mercy, come on back. But on that day when we in the wilderness, playtime is over.
 
 
-**[Ezekiel 20:33-34](/bible/ezekiel/20#v33)**  *[[36:41](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2201s)]*
+**[Ezekiel 20:33-34](/bible/ezekiel/20#v33)**  *[[37:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2244s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and will gather you out of the countries: That's plural. More than just America.
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[37:32](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2252s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[38:17](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2297s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and they shall gather together his elect from the four winds: That's going back to Ezekiel 20. This is what Ezekiel was talking about. This deliverance is, we going to be snatched up out of here with a quickness, with a boldness and fury.
 
 
-**[Ezekiel 20:34-35](/bible/ezekiel/20#v34)**  *[[38:57](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2337s)]*
+**[Ezekiel 20:34-35](/bible/ezekiel/20#v34)**  *[[39:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2364s)]*
 
 > <sup>[34](/bible/ezekiel/20#v34)</sup> And I will bring you out from the people, and will gather you out of the countries wherein ye are scattered, with a mighty hand, and with a stretched out arm, and with fury poured out.
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and there will I plead with you face to face: That means the Lord, he ain't gonna play with us either. It's do or die. Do or die, that's what it's talking about.
 
 
-**[Zechariah 13:1-3](/bible/zechariah/13#v1)**  *[[39:42](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2382s)]*
+**[Zechariah 13:1-3](/bible/zechariah/13#v1)**  *[[40:20](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2420s)]*
 
 > <sup>[1](/bible/zechariah/13#v1)</sup> In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness.
 
@@ -131,14 +131,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - his father and his mother that begat him shall thrust him through when he prophesieth: That's how you know it's going to be total severity, total dictatorship. Don't think this was written because Zechariah had nothing better to write. He saw something gonna happen in the spirit. The Bible says the mother and father gonna put that child to death. That's what it's talking about.
 
 
-**[Ezekiel 20:35](/bible/ezekiel/20#v35)**  *[[41:59](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2519s)]*
+**[Ezekiel 20:35](/bible/ezekiel/20#v35)**  *[[42:40](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2560s)]*
 
 > <sup>[35](/bible/ezekiel/20#v35)</sup> And I will bring you into the wilderness of the people, and there will I plead with you face to face.
 
 - and there will I plead with you face to face: So the Lord Christ is going to teach us the history from Genesis to Revelation all over. Just like he showed Moses, he gonna show us. So it ain't gonna be no question, you're gonna see it. You're going to see who you was at that time too.
 
 
-**[2 Esdras 14:4-5](/bible/2-esdras/14#v4)**  *[[42:49](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2569s)]*
+**[2 Esdras 14:4-5](/bible/2-esdras/14#v4)**  *[[43:52](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2632s)]*
 
 > <sup>[4](/bible/2-esdras/14#v4)</sup> And I sent him, and led my people out of Egypt, and brought him up to the mount of Sinai, where I held him by me a long season,
 >
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and shewed him the secrets of the times: Not told him: showed him. The same way he showed Moses, he gonna show us.
 
 
-**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[45:15](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2715s)]*
+**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[45:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=2724s)]*
 
 > <sup>[37](/bible/ezekiel/20#v37)</sup> And I will cause you to pass under the rod, and I will bring you into the bond of the covenant:
 
@@ -160,14 +160,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and they shall not enter into the land of Israel: So as the Lord pleads with us face to face, he's going to bring us under the bond of the covenant. He's going to show us from Genesis to Revelation, show us everything. There's still going to be people that say, I don't think we have to really do that. There's gonna be murmuring in somebody's tent, guaranteed, and this Zechariah 13 is gonna kick in.
 
 
-**[Revelation 14:1](/bible/revelation/14#v1)**  *[[51:16](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3076s)]*
+**[Revelation 14:1](/bible/revelation/14#v1)**  *[[51:53](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3113s)]*
 
 > <sup>[1](/bible/revelation/14#v1)</sup> And I looked, and, lo, a Lamb stood on the mount Sion, and with him an hundred forty and four thousand, having his Father’s name written in their foreheads.
 
 - having his Father's name written in their foreheads: Because Christ is going to give us the Father's true name on that day. Those who have made the 144,000, they're going to be given the true name. It ain't going to be no guesswork.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[52:56](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3176s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[53:08](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3188s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -180,14 +180,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - These are they which follow the Lamb whithersoever he goeth: Meaning this group of men, the 144 thousand, they're going to not make excuses for what is written. They're going to see a law and try their best and keep it.
 
 
-**[Romans 8:1](/bible/romans/8#v1)**  *[[54:22](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3262s)]*
+**[Romans 8:1](/bible/romans/8#v1)**  *[[54:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3264s)]*
 
 > <sup>[1](/bible/romans/8#v1)</sup> There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.
 
 - There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit: See that? That's why they're virgins. The Lord forgave David of all that wickedness he did. Brothers get back, they say, well, David did it, I could do it. God might not love you the way he loved David. God don't love everybody the same, understand that.
 
 
-**[Matthew 25:1](/bible/matthew/25#v1)**  *[[55:11](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3311s)]*
+**[Matthew 25:1](/bible/matthew/25#v1)**  *[[55:08](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3308s)]*
 
 > <sup>[1](/bible/matthew/25#v1)</sup> Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom.
 
@@ -212,14 +212,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
     See, there is a divine order, sister. I'm sorry, that's the way it is. There's a divine order; you're not going to go around it. Let's read the text and keep it in context.
 
 
-**[Matthew 25:2](/bible/matthew/25#v2)**  *[[58:44](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3524s)]*
+**[Matthew 25:2](/bible/matthew/25#v2)**  *[[59:01](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3541s)]*
 
 > <sup>[2](/bible/matthew/25#v2)</sup> And five of them were wise, and five were foolish.
 
 - And five of them were wise, and five were foolish: Some sisters picked from the wise pool, some sisters picked from the foolish pool. That's the ones that don't ever get no counsel in their marriage: no, I just do it myself, I'm a grown woman.
 
 
-**[Matthew 25:3](/bible/matthew/25#v3)**  *[[59:35](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3575s)]*
+**[Matthew 25:3](/bible/matthew/25#v3)**  *[[59:59](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3599s)]*
 
 > <sup>[3](/bible/matthew/25#v3)</sup> They that were foolish took their lamps, and took no oil with them:
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
     I'm not saying, sisters, you got to pick a ugly man. I'm not saying that, because there should be some attraction. You better pick from that group right there that got some wisdom, have some understanding.
 
 
-**[Matthew 25:4](/bible/matthew/25#v4)**  *[[1:05:09](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3909s)]*
+**[Matthew 25:4](/bible/matthew/25#v4)**  *[[1:05:14](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3914s)]*
 
 > <sup>[4](/bible/matthew/25#v4)</sup> But the wise took oil in their vessels with their lamps.
 
@@ -249,14 +249,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
     There's oil in the dwelling of the wise. He got some understanding. He know how to conduct himself, he know how to live a disciplined life.
 
 
-**[Matthew 25:5](/bible/matthew/25#v5)**  *[[1:06:04](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3964s)]*
+**[Matthew 25:5](/bible/matthew/25#v5)**  *[[1:06:12](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=3972s)]*
 
 > <sup>[5](/bible/matthew/25#v5)</sup> While the bridegroom tarried, they all slumbered and slept.
 
 - While the bridegroom tarried: Christ is the bridegroom. Write that down.
 
 
-**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:07:01](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4021s)]*
+**[2 Thessalonians 2:3](/bible/2-thessalonians/2#v3)**  *[[1:07:38](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4058s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and that man of sin be revealed: The man of sin must be revealed before Christ returns. That's what's happening now. Now we're revealing the man of sin is the so-called white man, his woman and his children. They are 666. They are the Antichrist. So now we're in this time period now.
 
 
-**[Matthew 25:5](/bible/matthew/25#v5)**  *[[1:08:29](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4109s)]*
+**[Matthew 25:5](/bible/matthew/25#v5)**  *[[1:08:51](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4131s)]*
 
 > <sup>[5](/bible/matthew/25#v5)</sup> While the bridegroom tarried, they all slumbered and slept.
 
@@ -280,14 +280,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
     And arise from the dead state you're in. Our people asleep. People be saying, yo, I'm woke, I'm woke. You're not awoke, you still sleep. You just sleep with your eyes wide open, that's all.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:09:25](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4165s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:10:07](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4207s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
 - And thou, even thyself, shalt discontinue from thine heritage that I gave thee: This is an example of us. When did the prophet Jeremiah discontinue from God's heritage? It's not in the Bible. It never happened. Then you know this is prophetic. It's prophetic for Jeremiah and it's prophetic for the Israelites. So when did Jeremiah discontinue from his heritage? When he went into captivity, in the regeneration. But guess what Jeremiah's going to do? He's going to wake up.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:12:02](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4322s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[1:12:03](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4323s)]*
 
 > <sup>[18](/bible/2-esdras/2#v18)</sup> For thy help will I send my servants Esay and Jeremy, after whose counsel I have sanctified and prepared for thee twelve trees laden with divers fruits,
 
@@ -296,14 +296,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - prepared for thee twelve trees laden with divers fruits: To help the 12 tribes of Israel. So let you know Jeremiah would wake up in these last days and help the 12 tribes of Israel. We don't know who Jeremiah is right now. We don't know who Isaiah is. Only the Lord knows those spirits, but they're here and they're helping this truth get out. He had to live like we lived out in the street, talk like we talked out in the street, and then one day he heard the gospel. Now they woke up. They're rising up in the ranks, no excuses.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:13:35](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4415s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[1:13:41](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4421s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
 - and bring all things to your remembrance: You're the Israelites, you're part of the 12 tribes of Israel, you went into slavery because you broke God's commandments. That's what the Holy Ghost would do. So all these daggone Christians talking about they got the Holy Ghost: how come they don't remember that? They ain't got no Holy Ghost.
 
 
-**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[1:14:16](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4456s)]*
+**[Isaiah 51:20](/bible/isaiah/51#v20)**  *[[1:14:48](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4488s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - they are full of the fury of the LORD: They are full of the curses of God. Deuteronomy 28 is on them and they don't understand why.
 
 
-**[Isaiah 51:22-23](/bible/isaiah/51#v22)**  *[[1:15:52](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4552s)]*
+**[Isaiah 51:22-23](/bible/isaiah/51#v22)**  *[[1:15:57](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4557s)]*
 
 > <sup>[22](/bible/isaiah/51#v22)</sup> Thus saith thy Lord the Lord, and thy God that pleadeth the cause of his people, Behold, I have taken out of thine hand the cup of trembling, even the dregs of the cup of my fury; thou shalt no more drink it again:
 
@@ -343,7 +343,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - which have said to thy soul, Bow down, that we may go over: See how they treated us, the Esau, Edom. Let us walk all over you, black man, black woman.
 
 
-**[Isaiah 52:1-2](/bible/isaiah/52#v1)**  *[[1:23:01](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=4981s)]*
+**[Isaiah 52:1-2](/bible/isaiah/52#v1)**  *[[1:23:34](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5014s)]*
 
 > <sup>[1](/bible/isaiah/52#v1)</sup> Awake, awake; put on thy strength, O Zion; put on thy beautiful garments, O Jerusalem, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean.
 
@@ -364,9 +364,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - Shake thyself from the dust; arise, and sit down: Because in chapter 51 verse 23 it says, and thou hast laid thy body as the ground. Then it says, and sit down. Meaning what? Study. Learn. Learn. That's what it's saying.
 
 
-*[[1:26:13](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5173s)]* Now, 2 Chronicles 33 deals with our forefather King Manasseh. His father was right, but he as a child, he was the devil the Bible speaks of. Sometimes you think because the parent is in the truth, the child naturally follows the commandments of God. That is not true all the time. His father Hezekiah had torn down all the idols, but Manasseh did just the opposite.
+*[[1:27:00](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5220s)]* Now, 2 Chronicles 33 deals with our forefather King Manasseh. His father was right, but he as a child, he was the devil the Bible speaks of. Sometimes you think because the parent is in the truth, the child naturally follows the commandments of God. That is not true all the time. His father Hezekiah had torn down all the idols, but Manasseh did just the opposite.
 
-**[2 Chronicles 33:6](/bible/2-chronicles/33#v6)**  *[[1:28:02](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5282s)]*
+**[2 Chronicles 33:6](/bible/2-chronicles/33#v6)**  *[[1:28:33](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5313s)]*
 
 > <sup>[6](/bible/2-chronicles/33#v6)</sup> And he caused his children to pass through the fire in the valley of the son of Hinnom: also he observed times, and used enchantments, and used witchcraft, and dealt with a familiar spirit, and with wizards: he wrought much evil in the sight of the Lord, to provoke him to anger.
 
@@ -377,7 +377,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and dealt with a familiar spirit: You know what a familiar spirit is? A spirit that's familiar to you. That's who King Saul went to go visit, a witch that dealt with familiar spirits.
 
 
-**[2 Chronicles 33:11-13](/bible/2-chronicles/33#v11)**  *[[1:31:13](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5473s)]*
+**[2 Chronicles 33:11-13](/bible/2-chronicles/33#v11)**  *[[1:31:08](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=5468s)]*
 
 > <sup>[11](/bible/2-chronicles/33#v11)</sup> Wherefore the Lord brought upon them the captains of the host of the king of Assyria, which took Manasseh among the thorns, and bound him with fetters, and carried him to Babylon.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - And prayed unto him, and he was intreated of him, and heard his supplication, and brought him again to Jerusalem into his kingdom: Manasseh prayed to the Lord while he was in the midst of his affliction. The life of Manasseh is an example for all of us. We want the Lord to bring us again to Jerusalem, don't we?
 
 
-**[Prayer of Manasseh 1:4-5](/bible/prayer-of-manasseh/1#v4)**  *[[1:42:36](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6156s)]*
+**[Prayer of Manasseh 1:4-5](/bible/prayer-of-manasseh/1#v4)**  *[[1:42:46](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6166s)]*
 
 > <sup>[4](/bible/prayer-of-manasseh/1#v4)</sup> whom all men fear, and tremble before thy power; for the majesty of thy glory cannot be borne, and thine angry threatening toward sinners is importable:
 
@@ -425,7 +425,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - but thy merciful promise is unmeasurable and unsearchable: All praises to the Lord for that thing.
 
 
-**[Luke 18:13-14](/bible/luke/18#v13)**  *[[1:46:54](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6414s)]*
+**[Luke 18:13-14](/bible/luke/18#v13)**  *[[1:47:36](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6456s)]*
 
 > <sup>[13](/bible/luke/18#v13)</sup> And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner.
 
@@ -436,7 +436,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - for every one that exalteth himself shall be abased; and he that humbleth himself shall be exalted: So the Pharisee exalted himself in his prayers to the Lord. We have to always humble ourself before the Lord.
 
 
-**[Prayer of Manasseh 1:9](/bible/prayer-of-manasseh/1#v9)**  *[[1:48:46](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6526s)]*
+**[Prayer of Manasseh 1:9](/bible/prayer-of-manasseh/1#v9)**  *[[1:49:35](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6575s)]*
 
 > <sup>[9](/bible/prayer-of-manasseh/1#v9)</sup> I am bowed down with many iron bands, that I cannot lift up mine head, neither have any release: for I have provoked thy wrath, and done evil before thee: I did not thy will, neither kept I thy commandments: I have set up abominations, and have multiplied offences.
 
@@ -445,7 +445,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - for I have provoked thy wrath, and done evil before thee: So Manasseh understood he got this judgment because of his sin. He didn't blame nobody else. And that's an example for all of us, because a lot of times we love to do what? Point the finger.
 
 
-**[Isaiah 58:9](/bible/isaiah/58#v9)**  *[[1:49:42](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6582s)]*
+**[Isaiah 58:9](/bible/isaiah/58#v9)**  *[[1:50:34](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6634s)]*
 
 > <sup>[9](/bible/isaiah/58#v9)</sup> Then shalt thou call, and the Lord shall answer; thou shalt cry, and he shall say, Here I am. If thou take away from the midst of thee the yoke, the putting forth of the finger, and speaking vanity;
 
@@ -454,28 +454,28 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and speaking vanity: You're taking all the blame off you and you're putting it on somebody else. That's the same thing Adam did with Eve, Eve did with the serpent.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[1:52:08](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6728s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[1:53:13](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6793s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
 - Confess your faults one to another: If I have a problem with you, I must confess my fault, because I have an issue with you. That's not saying things you did in your past, I'm just going to bring it out and tell everybody. Don't do that. That's between you and the Lord. The Catholic church had you go in the confessional booth so that they could hold something over your head. They would have you in bondage.
 
 
-**[Prayer of Manasseh 1:12](/bible/prayer-of-manasseh/1#v12)**  *[[1:55:28](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6928s)]*
+**[Prayer of Manasseh 1:12](/bible/prayer-of-manasseh/1#v12)**  *[[1:55:54](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6954s)]*
 
 > <sup>[12](/bible/prayer-of-manasseh/1#v12)</sup> wherefore, I humbly beseech thee, forgive me, O Lord, forgive me, and destroy me not with mine iniquities. Be not angry with me for ever, by reserving evil for me; neither condemn me into the lower parts of the earth. For thou art the God, even the God of them that repent;
 
 - wherefore, I humbly beseech thee, forgive me, O Lord, forgive me, and destroy me not with mine iniquities: I don't know about y'all, but that's the kind of prayer I'm praying.
 
 
-**[Revelation 12:11](/bible/revelation/12#v11)**  *[[1:56:29](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=6989s)]*
+**[Revelation 12:11](/bible/revelation/12#v11)**  *[[1:57:05](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7025s)]*
 
 > <sup>[11](/bible/revelation/12#v11)</sup> And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.
 
 - And they overcame him by the blood of the Lamb: See, we're not overcoming because of our righteousness. We're only going to overcome because of Christ's sacrifice, that's it. Not because, hey, I keep all the days of atonement, I kept every Passover. That's a sign of your faith, yeah, but that's not what's really gonna save you. It's the blood of the Lamb.
 
 
-**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[1:58:54](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7134s)]*
+**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[1:59:14](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7154s)]*
 
 > <sup>[47](/bible/1-kings/8#v47)</sup> Yet if they shall bethink themselves in the land whither they were carried captives, and repent, and make supplication unto thee in the land of them that carried them captives, saying, We have sinned, and have done perversely, we have committed wickedness;
 
@@ -490,14 +490,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and pray unto thee toward their land: This is why we face Jerusalem.
 
 
-**[Ezekiel 37:6](/bible/ezekiel/37#v6)**  *[[2:04:52](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7492s)]*
+**[Ezekiel 37:6](/bible/ezekiel/37#v6)**  *[[2:05:03](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7503s)]*
 
 > <sup>[6](/bible/ezekiel/37#v6)</sup> And I will lay sinews upon you, and will bring up flesh upon you, and cover you with skin, and put breath in you, and ye shall live; and ye shall know that I am the Lord.
 
 - and cover you with skin, and put breath in you: Meaning what? We will come back to our identity, our nationality.
 
 
-**[Ezekiel 37:8](/bible/ezekiel/37#v8)**  *[[2:04:52](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7492s)]*
+**[Ezekiel 37:8](/bible/ezekiel/37#v8)**  *[[2:05:32](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7532s)]*
 
 > <sup>[8](/bible/ezekiel/37#v8)</sup> And when I beheld, lo, the sinews and the flesh came up upon them, and the skin covered them above: but there was no breath in them.
 
@@ -510,7 +510,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
     Keep my commandments and live. That's where the life comes from: the commandments. If we're not keeping the commandments, guess what? We're still spiritually dead. The only time we were truly, totally successful was under David and Solomon. That's when we had the kingdom, when we were keeping the commandments. Let's go back to keeping the commandments.
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:08:20](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7700s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:08:50](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7730s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - And they ascended up to heaven in a cloud: That's the rapture that the church is always talking about, but it's only for the Israelites.
 
 
-**[Ezekiel 37:10-11](/bible/ezekiel/37#v10)**  *[[2:10:36](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7836s)]*
+**[Ezekiel 37:10-11](/bible/ezekiel/37#v10)**  *[[2:11:06](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7866s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -536,14 +536,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - these bones are the whole house of Israel: So if you ever had a question about who the valley of the dry bones was, verse 11 is answering right there.
 
 
-**[Matthew 25:6](/bible/matthew/25#v6)**  *[[2:12:47](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7967s)]*
+**[Matthew 25:6](/bible/matthew/25#v6)**  *[[2:12:56](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7976s)]*
 
 > <sup>[6](/bible/matthew/25#v6)</sup> And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him.
 
 - And at midnight there was a cry made: There was one main brother, one main prophet the Lord sent to wake up the ten virgins. That's the cry that was made.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[2:12:47](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=7967s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[2:13:20](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8000s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 >
@@ -554,14 +554,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - and the heart of the children to their fathers: We're the children. You're the Israelites the Bible speaks of. That's who you are.
 
 
-**[Matthew 25:7](/bible/matthew/25#v7)**  *[[2:14:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8064s)]*
+**[Matthew 25:7](/bible/matthew/25#v7)**  *[[2:14:46](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8086s)]*
 
 > <sup>[7](/bible/matthew/25#v7)</sup> Then all those virgins arose, and trimmed their lamps.
 
 - Then all those virgins arose, and trimmed their lamps: Now the ten virgins, they all wake up because they heard Elijah's cry. They heard him telling us in teaching that we're the Israelites, and each one taught one.
 
 
-**[Romans 13:12-14](/bible/romans/13#v12)**  *[[2:15:18](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8118s)]*
+**[Romans 13:12-14](/bible/romans/13#v12)**  *[[2:15:44](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8144s)]*
 
 > <sup>[12](/bible/romans/13#v12)</sup> The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light.
 
@@ -578,7 +578,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - But put ye on the Lord Jesus Christ: So when the Bible says the armor of the light, it's referring to Christ. How do you know you're walking in the footsteps of Christ except you're walking in the commandments? Christ walked in the commandments; we gotta walk in the commandments.
 
 
-**[Galatians 5:17-18](/bible/galatians/5#v17)**  *[[2:17:35](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8255s)]*
+**[Galatians 5:17-18](/bible/galatians/5#v17)**  *[[2:18:12](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8292s)]*
 
 > <sup>[17](/bible/galatians/5#v17)</sup> For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.
 
@@ -591,7 +591,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 - But if ye be led of the Spirit, ye are not under the law: You are not under the law of Moses, meaning a law of animal sacrifice. Christians will use that to say, see, you don't have to keep the commandments. That's not what that's talking about. The way you know that's not what it's talking about is the very next verse.
 
 
-**[Galatians 5:19](/bible/galatians/5#v19)**  *[[2:21:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8484s)]*
+**[Galatians 5:19](/bible/galatians/5#v19)**  *[[2:21:20](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8480s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -602,7 +602,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "mercy", "prayer", "the-law"]
 
 <div class="reading">
 
-Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8583s)]*
+Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:14](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8594s)]*
 
 > Feeling or revealing an overt and often offensive sexual desire.
 
@@ -611,14 +611,14 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 </div>
 
 
-**[Galatians 5:21](/bible/galatians/5#v21)**  *[[2:25:10](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8710s)]*
+**[Galatians 5:21](/bible/galatians/5#v21)**  *[[2:25:25](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8725s)]*
 
 > <sup>[21](/bible/galatians/5#v21)</sup> Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told you in time past, that they which do such things shall not inherit the kingdom of God.
 
 - that they which do such things shall not inherit the kingdom of God: So if you break the commandments, Paul is saying you will not inherit the kingdom of God. That's what he's saying.
 
 
-**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[2:26:00](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8760s)]*
+**[Galatians 5:22-23](/bible/galatians/5#v22)**  *[[2:26:12](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8772s)]*
 
 > <sup>[22](/bible/galatians/5#v22)</sup> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
 >
@@ -639,14 +639,14 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 - joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: The first word, love, means keeping the commandments. But you might not necessarily have joy. You might be keeping the commandments, but you don't have peace in your life. You might be keeping the commandments, but you're not longsuffering towards your neighbor. So these are attributes you got to strive to have in this truth as you are keeping the command.
 
 
-**[Galatians 5:24](/bible/galatians/5#v24)**  *[[2:29:27](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=8967s)]*
+**[Galatians 5:24](/bible/galatians/5#v24)**  *[[2:30:00](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=9000s)]*
 
 > <sup>[24](/bible/galatians/5#v24)</sup> And they that are Christ’s have crucified the flesh with the affections and lusts.
 
 - And they that are Christ's have crucified the flesh with the affections and lusts: So we that are Christ's, we have to crucify the flesh, our flesh, with the affections and lusts. That goes right back to verse 19 to 21, because those spirits are in us.
 
 
-**[Sirach 2:5-7](/bible/sirach/2#v5)**  *[[2:41:16](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=9676s)]*
+**[Sirach 2:5-7](/bible/sirach/2#v5)**  *[[2:41:28](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=9688s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -665,35 +665,35 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 - and go not aside, lest ye fall: Don't leave this truth; you're going to fall. It's just a matter of time.
 
 
-**[Sirach 2:9](/bible/sirach/2#v9)**  *[[2:52:24](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10344s)]*
+**[Sirach 2:9](/bible/sirach/2#v9)**  *[[2:53:06](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10386s)]*
 
 > <sup>[9](/bible/sirach/2#v9)</sup> Ye that fear the Lord, hope for good, and for everlasting joy and mercy.
 
 - Ye that fear the Lord, hope for good, and for everlasting joy and mercy: So while you're going through your trial, your struggle, your turmoil, the Bible says hope for good. Pray to the Lord for good, for mercy, just like Manasseh did. He prayed for mercy, and God gave him mercy. So the Lord did it for him, he can do it for us.
 
 
-**[Matthew 25:8](/bible/matthew/25#v8)**  *[[2:54:00](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10440s)]*
+**[Matthew 25:8](/bible/matthew/25#v8)**  *[[2:54:14](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10454s)]*
 
 > <sup>[8](/bible/matthew/25#v8)</sup> And the foolish said unto the wise, Give us of your oil; for our lamps are gone out.
 
 - And the foolish said unto the wise, Give us of your oil; for our lamps are gone out: Meaning what? Their understanding has gone out. You'll know that the oil has gone out when they tell you such things as: you don't have to keep God's commandments, number one. You don't have to keep the day of atonement.
 
 
-**[Proverbs 21:20](/bible/proverbs/21#v20)**  *[[2:54:51](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10491s)]*
+**[Proverbs 21:20](/bible/proverbs/21#v20)**  *[[2:55:22](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10522s)]*
 
 > <sup>[20](/bible/proverbs/21#v20)</sup> There is treasure to be desired and oil in the dwelling of the wise; but a foolish man spendeth it up.
 
 - but a foolish man spendeth it up: But a foolish man will spend up his oil, his understanding. There comes a point where you reach your lid of understanding. Some camps have reached their lid. That's as far as they can go. The oil has been spent.
 
 
-**[Matthew 25:9](/bible/matthew/25#v9)**  *[[2:57:16](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10636s)]*
+**[Matthew 25:9](/bible/matthew/25#v9)**  *[[2:57:34](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10654s)]*
 
 > <sup>[9](/bible/matthew/25#v9)</sup> But the wise answered, saying, Not so; lest there be not enough for us and you: but go ye rather to them that sell, and buy for yourselves.
 
 - but go ye rather to them that sell, and buy for yourselves: You have to get understanding from the Lord. Only God can put that spirit on you.
 
 
-**[Isaiah 55:1](/bible/isaiah/55#v1)**  *[[2:57:16](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10636s)]*
+**[Isaiah 55:1](/bible/isaiah/55#v1)**  *[[2:58:07](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10687s)]*
 
 > <sup>[1](/bible/isaiah/55#v1)</sup> Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.
 
@@ -702,7 +702,7 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 - buy wine and milk without money and without price: That's why the lessons are free online. Just learn, learn, and apply.
 
 
-**[Isaiah 26:20](/bible/isaiah/26#v20)**  *[[2:58:53](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10733s)]*
+**[Isaiah 26:20](/bible/isaiah/26#v20)**  *[[2:59:37](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10777s)]*
 
 > <sup>[20](/bible/isaiah/26#v20)</sup> Come, my people, enter thou into thy chambers, and shut thy doors about thee: hide thyself as it were for a little moment, until the indignation be overpast.
 
@@ -711,7 +711,7 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 - until the indignation be overpast: That's when the tenth part of the city is destroyed, and seven thousand men killed.
 
 
-**[Matthew 7:22-23](/bible/matthew/7#v22)**  *[[3:03:19](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=10999s)]*
+**[Matthew 7:22-23](/bible/matthew/7#v22)**  *[[3:03:27](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11007s)]*
 
 > <sup>[22](/bible/matthew/7#v22)</sup> Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works?
 
@@ -722,14 +722,14 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 - depart from me, ye that work iniquity: Ye that work, break the commandments.
 
 
-**[Matthew 25:13](/bible/matthew/25#v13)**  *[[3:04:09](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11049s)]*
+**[Matthew 25:13](/bible/matthew/25#v13)**  *[[3:05:07](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11107s)]*
 
 > <sup>[13](/bible/matthew/25#v13)</sup> Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.
 
 - Watch therefore, for ye know neither the day nor the hour: A long time ago there was a doctrine that came out that the Lord will return in the year 2000. That failed. Many brothers lost their faith, went back into the world. So don't let nobody fool you, talking about they know that day and the hour.
 
 
-**[Job 20:5-8](/bible/job/20#v5)**  *[[3:05:02](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11102s)]*
+**[Job 20:5-8](/bible/job/20#v5)**  *[[3:05:28](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11128s)]*
 
 > <sup>[5](/bible/job/20#v5)</sup> That the triumphing of the wicked is short, and the joy of the hypocrite but for a moment?
 
@@ -756,7 +756,7 @@ Reading from A dictionary entry for lasciviousness, shown on screen  *[[2:23:03]
 
 ## In Closing
 
-*[[3:07:26](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11246s)]* We ain't gonna behold him, because after a while he's gonna be ashes. Let's give the Lord amen for that thing. All praises.
+*[[3:07:52](https://www.youtube.com/watch?v=3EKy7S9C4FY&t=11272s)]* We ain't gonna behold him, because after a while he's gonna be ashes. Let's give the Lord amen for that thing. All praises.
 
 ---
 

@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom"]
 
 *[[7:55](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=475s)]* **In The News: A film scene in which a ruler says 'we shall change laws and times to match our glory' and make our gods the gods of the world.** — That is Daniel 7:25 spoken out loud.
 
-**[Exodus 12:2](/bible/exodus/12#v2)**  *[[9:15](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=555s)]*
+**[Exodus 12:2](/bible/exodus/12#v2)**  *[[9:24](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=564s)]*
 
 > <sup>[2](/bible/exodus/12#v2)</sup> This month shall be unto you the beginning of months: it shall be the first month of the year to you.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom"]
 - Rome's calendar makes September, October, November and December, named for seven through ten, the ninth through twelfth months.
 
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[14:52](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=892s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[15:25](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=925s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom"]
 - They were given into his hand until a time and times and the dividing of time, the years of Israel's darkness.
 
 
-**[Revelation 13:2](/bible/revelation/13#v2)**  *[[16:27](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=987s)]*
+**[Revelation 13:2](/bible/revelation/13#v2)**  *[[17:13](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=1033s)]*
 
 > <sup>[2](/bible/revelation/13#v2)</sup> And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority.
 
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom"]
 - The dragon gave him his power; his deadly wound was healed, and all the world wondered after the beast. Who is able to make war with him?
 
 
-**[Revelation 13:6](/bible/revelation/13#v6)**  *[[36:53](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=2213s)]*
+**[Revelation 13:6](/bible/revelation/13#v6)**  *[[37:09](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=2229s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom"]
 - There is no remembrance of former things, neither shall there be of things to come. History loops like a ring, and the same influences return.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[43:42](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=2622s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[44:08](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=2648s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom"]
 - Cursed shalt thou be in the city: the ghetto is Israel's inheritance from Spain and Portugal to America.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[47:23](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=2843s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[47:27](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=2847s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom"]
 - A nation which thou knowest not shall eat up the fruit of thy land. That is colonization, old and new, in Africa and the Caribbean.
 
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[51:58](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=3118s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[52:01](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=3121s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
@@ -295,7 +295,7 @@ Reading from *Lest We Forget*, pages 14 and 15  *[[1:05:09](https://www.youtube.
 
 ## In Closing
 
-*[[1:20:15](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=4815s)]* Racial anger at what was done is necessary, but it must be channelled through the word of God. Israel wants divine justice, not money, and Christ is coming back to take vengeance.
+*[[1:29:32](https://www.youtube.com/watch?v=R6Rhu7njQ-g&t=5372s)]* Racial anger at what was done is necessary, but it must be channelled through the word of God. Israel wants divine justice, not money, and Christ is coming back to take vengeance.
 
 ---
 

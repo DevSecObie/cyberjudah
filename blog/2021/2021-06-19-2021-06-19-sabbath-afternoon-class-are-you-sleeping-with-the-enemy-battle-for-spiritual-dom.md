@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 
 ## Introduction
 
-*[[10:25](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=625s)]* Today's class is entitled: Are You Sleeping with the Enemy: Battle for the Spiritual Domination in the Household. It marvels me the amount of content these women be giving us every week. Every week is another thing. And you know what you don't seem to understand, this for you sisters out there: we don't get tired. We will beat a dead horse. You keep on giving content, we're going to keep on dealing with the same thing over and over, and we're not playing to your emotions.
+*[[10:30](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=630s)]* Today's class is entitled: Are You Sleeping with the Enemy: Battle for the Spiritual Domination in the Household. It marvels me the amount of content these women be giving us every week. Every week is another thing. And you know what you don't seem to understand, this for you sisters out there: we don't get tired. We will beat a dead horse. You keep on giving content, we're going to keep on dealing with the same thing over and over, and we're not playing to your emotions.
 
 ## Scriptures Opened
 
-*[[11:28](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=688s)]* That ain't that kind of party. Go to the Potter's House, become a prayer warrior over there; over here you're gonna get this. There's an old statement: you can't win a war with roses. And men, I want you to understand something: we're at war. If we ever want to defeat our enemies, and I think about the other nations, we first got defeat the most formidable opponent, and that's that black woman. That black woman right there do not want to submit to the word of God. And all you black women out there who don't like this today, you're gonna be upset. You gonna be upset, but cry me a river, I could swim. You don't win a war by giving out roses. We're at war. We're at war for the souls of our people, and it means it's a fight.
+*[[11:30](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=690s)]* That ain't that kind of party. Go to the Potter's House, become a prayer warrior over there; over here you're gonna get this. There's an old statement: you can't win a war with roses. And men, I want you to understand something: we're at war. If we ever want to defeat our enemies, and I think about the other nations, we first got defeat the most formidable opponent, and that's that black woman. That black woman right there do not want to submit to the word of God. And all you black women out there who don't like this today, you're gonna be upset. You gonna be upset, but cry me a river, I could swim. You don't win a war by giving out roses. We're at war. We're at war for the souls of our people, and it means it's a fight.
 
 **[Jeremiah 17:1](/bible/jeremiah/17#v1)**  *[[13:36](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=816s)]*
 
@@ -34,16 +34,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 - It is graven upon the table of their heart: It's graven upon your heart, so our job is to do is rid that.
 
 
-*[[15:18](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=918s)]* Week in, week out I've heard people complain and sisters talk online about Bishop Nathanyel is always going over the woman, that's all he talks about. He's going over it because you keep on giving content, and he's doing that because he cares. If you're spiritual enough you'll be able to see that. I know you all want to believe Bishop don't care, but you don't realize how much that man really do care about your woman. I know y'all think you don't care. He care, he just ain't playing with y'all.
+*[[15:57](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=957s)]* Week in, week out I've heard people complain and sisters talk online about Bishop Nathanyel is always going over the woman, that's all he talks about. He's going over it because you keep on giving content, and he's doing that because he cares. If you're spiritual enough you'll be able to see that. I know you all want to believe Bishop don't care, but you don't realize how much that man really do care about your woman. I know y'all think you don't care. He care, he just ain't playing with y'all.
 
-**[Psalms 141:5](/bible/psalms/141#v5)**  *[[17:00](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1020s)]*
+**[Psalms 141:5](/bible/psalms/141#v5)**  *[[17:06](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1026s)]*
 
 > <sup>[5](/bible/psalms/141#v5)</sup> Let the righteous smite me; it shall be a kindness: and let him reprove me; it shall be an excellent oil, which shall not break my head: for yet my prayer also shall be in their calamities.
 
 - Let the righteous smite me; it shall be a kindness: You gotta process being smitten or being corrected as a kindness, because generally when you get beaten you don't process this kindness, you process it as an attack. You gotta change your mind. Why do you think sometimes you gotta smite somebody?
 
 
-**[Psalms 141:3](/bible/psalms/141#v3)**  *[[17:48](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1068s)]*
+**[Psalms 141:3](/bible/psalms/141#v3)**  *[[17:51](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1071s)]*
 
 > <sup>[3](/bible/psalms/141#v3)</sup> Set a watch, O Lord, before my mouth; keep the door of my lips.
 
@@ -63,9 +63,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 - Which shall not break my head: Take all this right now; it will not break you, but you got to process it as what? Kindness. Does it feel good when you're going through it? No, it don't, but it ain't meant to feel good. You sin because of feel good, but it feel good to that old man, not the new man in Christ. That means that old man is still alive, and that's also with that big trap of a mouth.
 
 
-*[[22:24](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1344s)]* Black women, Israelite woman: no, for surety we will defeat you. We will put in subjection those lips of yours, that tongue of yours, with the word of God.
+*[[22:59](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1379s)]* Black women, Israelite woman: no, for surety we will defeat you. We will put in subjection those lips of yours, that tongue of yours, with the word of God.
 
-**[James 3:8-9](/bible/james/3#v8)**  *[[22:24](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1344s)]*
+**[James 3:8-9](/bible/james/3#v8)**  *[[23:17](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1397s)]*
 
 > <sup>[8](/bible/james/3#v8)</sup> But the tongue can no man tame; it is an unruly evil, full of deadly poison.
 >
@@ -74,18 +74,18 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 - Therewith bless we God, even the Father: Listen, we will bless God with the tongue, and then we'll turn around and curse man with the tongue.
 
 
-**[Exodus 22:28](/bible/exodus/22#v28)**  *[[23:32](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1412s)]*
+**[Exodus 22:28](/bible/exodus/22#v28)**  *[[24:14](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1454s)]*
 
 > <sup>[28](/bible/exodus/22#v28)</sup> Thou shalt not revile the gods, nor curse the ruler of thy people.
 
 
-*[[24:33](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1473s)]* You married men, you listen to me: you better put them under subjection or drop them like a bad habit. The scripture says the tongue is full, it's unruly, it cannot be controlled.
+*[[25:34](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1534s)]* You married men, you listen to me: you better put them under subjection or drop them like a bad habit. The scripture says the tongue is full, it's unruly, it cannot be controlled.
 
-*[[26:48](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1608s)]* I'll make a claim to you, brothers, sisters: we love our sisters that are godly. You need us. We're called to raise 144,000. You ride our waves, we don't ride your way. And for you men who are, like Bishop says, simps, are scared to get your wife afraid or upset or mad or whatever, you ain't meant for this battle. This battle ain't for you. There's a Potter's House in Dallas; they'll be glad to take you in. Not here.
+*[[27:40](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1660s)]* I'll make a claim to you, brothers, sisters: we love our sisters that are godly. You need us. We're called to raise 144,000. You ride our waves, we don't ride your way. And for you men who are, like Bishop says, simps, are scared to get your wife afraid or upset or mad or whatever, you ain't meant for this battle. This battle ain't for you. There's a Potter's House in Dallas; they'll be glad to take you in. Not here.
 
-*[[32:12](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1932s)]* We may not appear like that to you women, but we are only option right now. You better shine us up, you better support us. When your man speak, that's the end of it. Should be calling no next man to ask for counsel, to the bishop or whatever. His word is law in his house. That's it.
+*[[32:51](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1971s)]* We may not appear like that to you women, but we are only option right now. You better shine us up, you better support us. When your man speak, that's the end of it. Should be calling no next man to ask for counsel, to the bishop or whatever. His word is law in his house. That's it.
 
-**[1 Esdras 4:13-26](/bible/1-esdras/4#v13)**  *[[33:16](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=1996s)]*
+**[1 Esdras 4:13-26](/bible/1-esdras/4#v13)**  *[[34:03](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2043s)]*
 
 > <sup>[13](/bible/1-esdras/4#v13)</sup> Then the third, who had spoken of women, and of the truth, (this was Zorobabel) began to speak.
 >
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 - Many there be that have run out of their wits for women: Many men have lost their mind for women, because some women can break you mentally by nagging and complaining. We come out from fighting the world, we come home, she's supposed to be a pillar of rest. Your home is your sanctuary. You come home and you decompress from this wicked world, and you come home to a woman that's causing you grief. Do you know how hard it is to build your name, to build your reputation, then you got a woman that's undermining it, that's online talking crap and go against everything that's being taught? That's why I tell you the fight is this woman. If you're offended by these words, if you offended what's being said, then this is exactly for you. You don't like God's words.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[38:51](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2331s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[39:24](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2364s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 - Which one you let your children run you? Do you think Christ's gonna let us run him? So why is the hiccup with the woman? And guess what, we all make mistakes, but when you show what they're doing wrong, they don't want to take accountability. So we'll keep on drilling these classes home. Some of you gonna fall away, that's right, but the ones that's good, you're gonna fall in line. You better ride his wave, because there's nothing else out there that's better.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[41:43](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2503s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[42:32](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2552s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -148,9 +148,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 - When judgments come, you're gonna be looking for us. You better take the man you got. Make sure you right and ride his wave, because when judgment come you're going to be looking for those men. You want to reap all the benefits of your husband's name for the work he's doing, and then he go home, he got a fight with you. Shame on y'all, man. You all should be ashamed of yourself.
 
 
-*[[44:22](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2662s)]* When a man is crowned king, it's because he went to war and took the land. Ain't nothing you did. You reap the benefits of that because of his work.
+*[[44:19](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2659s)]* When a man is crowned king, it's because he went to war and took the land. Ain't nothing you did. You reap the benefits of that because of his work.
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[44:22](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2662s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[45:10](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2710s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "war", "women"]
 
 <div class="reading">
 
-Reading from A dictionary, on screen: desire  *[[47:09](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2829s)]*
+Reading from A dictionary, on screen: desire  *[[47:15](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2835s)]*
 
 > A strong feeling or wanting to have something or wishing for something to happen.
 
@@ -183,7 +183,7 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 </div>
 
 
-**[Sirach 17:4](/bible/sirach/17#v4)**  *[[49:08](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=2948s)]*
+**[Sirach 17:4](/bible/sirach/17#v4)**  *[[50:11](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3011s)]*
 
 > <sup>[4](/bible/sirach/17#v4)</sup> And put the fear of man upon all flesh, and gave him dominion over beasts and fowls.
 
@@ -196,14 +196,14 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
     And he shall rule over thee, and he shall have dominion over you.
 
 
-*[[51:21](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3081s)]* Brothers, and this for all you married men out there: you are going to find out if your wife is a believer after I finish this. If you go home and they got anything slick to say about this class, if they deal with you any kind of way like that, you know what you're working with. If they have any smart time to say, well, I don't fully agree with that, you already know what you got.
+*[[51:38](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3098s)]* Brothers, and this for all you married men out there: you are going to find out if your wife is a believer after I finish this. If you go home and they got anything slick to say about this class, if they deal with you any kind of way like that, you know what you're working with. If they have any smart time to say, well, I don't fully agree with that, you already know what you got.
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[52:06](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3126s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[52:08](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3128s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[52:06](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3126s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[52:21](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3141s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 >
@@ -212,14 +212,14 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - Neither was the man created for the woman; but the woman for the man: That's plain and simple, straightforward. So I'm asking question: how do we read this week in, week out, and we still talk about the same thing? There's a fight for dominion over the household. We cannot present our bodies as living sacrifices, or houses as the first fruits in Christ, to bring to a body collective of Israelites, if we cannot get that woman under correction, under subjection.
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[53:00](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3180s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[54:01](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3241s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
 - I will make him an help meet for him: That's what the woman's brought here for, to be a help to us. The ultimate goal for us is that we replenish the earth and make the nation of Israelite the sand of the seas. Her job is to play a supporting role to us. Her job is to make us look good. Our job is to make Christ look good. That's why the scripture says, Christ said, they shall know that you are my disciples if you love one another. His wisdom is what makes us shine on the earth, to make them know that we have the only true God. So women, when your lord puts down a law in his house, you're supposed to follow.
 
 
-**[Sirach 36:24-25](/bible/sirach/36#v24)**  *[[55:06](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3306s)]*
+**[Sirach 36:24-25](/bible/sirach/36#v24)**  *[[55:46](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3346s)]*
 
 > <sup>[24](/bible/sirach/36#v24)</sup> He that getteth a wife beginneth a possession, a help like unto himself, and a pillar of rest.
 
@@ -236,7 +236,7 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - Where no hedge is, there the possession is spoiled: Listen, sisters, I'm gonna make it simple for you: if you just follow the example of the elder sisters, just follow that. It's when you get these independent thinking women. The American black woman is a creation made in a laboratory called United States of America. That's when they be spoiled; there's no hedge.
 
 
-**[Sirach 7:26](/bible/sirach/7#v26)**  *[[1:04:44](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3884s)]*
+**[Sirach 7:26](/bible/sirach/7#v26)**  *[[1:05:16](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3916s)]*
 
 > <sup>[26](/bible/sirach/7#v26)</sup> Hast thou a wife after thy mind? forsake her not: but give not thyself over to a light woman.
 
@@ -245,28 +245,28 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - But give not thyself over to a light woman: You know why you don't forsake a wife after your mind? Because she's so hard to find out there. When it says, and the two shall be one flesh, it ain't easy taking two people and making them one spirit. To make two people one, they're going to have to concede; one is going to have to concede to the other. When a husband and wife, the two shall be one flesh, one of those two are gonna have to concede, and the one to concede has to be the woman. If it's you men, you all are weak. You think Christ is conceding to us? We will bend the knee, or he will break the knee and then you'll bend the knee. Don't break your wife's knees, don't do that, but somebody has to concede.
 
 
-**[Sirach 6:37](/bible/sirach/6#v37)**  *[[1:06:36](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=3996s)]*
+**[Sirach 6:37](/bible/sirach/6#v37)**  *[[1:06:48](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4008s)]*
 
 > <sup>[37](/bible/sirach/6#v37)</sup> Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.
 
 - Let thy mind be upon the ordinances of the Lord: So let your mind be upon the ordinance of the Lord. Ain't no problem following him. The one component we need is to get the Israelite family back in order: God, Christ, man, woman, child. That's the building of the nation. That's how we come out of here. Our daughters will learn to be good wives, obedient wives; they'll learn how to choose a husband, and they'll be unstoppable. But once there's disarray, the kids will grow up dysfunctional, like many of us did. Them boys are being emasculated, the young girls have become masculine, and the dysfunction continues.
 
 
-**[Sirach 36:22](/bible/sirach/36#v22)**  *[[1:08:20](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4100s)]*
+**[Sirach 36:22](/bible/sirach/36#v22)**  *[[1:09:34](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4174s)]*
 
 > <sup>[22](/bible/sirach/36#v22)</sup> The beauty of a woman cheereth the countenance, and a man loveth nothing better.
 
 - The beauty of a woman cheereth the countenance: You could have a woman that's beautiful in the face, but she don't know how to act; it ain't going to cheer your countenance. You got some pretty face demons, fine but evil as hell. That beauty of a woman is far more than what her external beauty. So that beauty is what? Not just external, it's internal. It's a meek and quiet spirit. It's a spirit that's submissive, that's pliable. We want a woman that's pliable, that's agreeable, that listens, that's demure.
 
 
-**[Sirach 26:16](/bible/sirach/26#v16)**  *[[1:10:52](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4252s)]*
+**[Sirach 26:16](/bible/sirach/26#v16)**  *[[1:11:49](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4309s)]*
 
 > <sup>[16](/bible/sirach/26#v16)</sup> As the sun when it ariseth in the high heaven; so is the beauty of a good wife in the ordering of her house.
 
 - So is the beauty of a good wife in the ordering of her house: That's the beauty: one that could order her house. Listen, my lord, your father's coming home, make sure this place is cleared up. Do you know the Ten Commandments? Show your daddy you've learned it today. My lord, I cook a low sodium meal for you today, but it tastes good.
 
 
-**[Sirach 26:14-15](/bible/sirach/26#v14)**  *[[1:11:57](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4317s)]*
+**[Sirach 26:14-15](/bible/sirach/26#v14)**  *[[1:12:29](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4349s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
@@ -279,9 +279,9 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - A shamefaced and faithful woman is a double grace: A shamefaced woman, meaning she's so shamefaced she's not going to do anything that's going to bring dishonor to you or to her. She's going to humble down to you.
 
 
-*[[1:14:21](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4461s)]* Now mind you, I do want to say this before I go on: you got some men as wicked as hell. We ain't stupid. You got some men that are evil as hell, and somebody got some decent women, but they're evil as hell. God gonna deal with them. Remember Nabal and Abigail. Don't think you don't have an advocate with the Father, because some may be like, yeah, yeah, but they ain't right, they home playing video games, beating their wives, using drugs, whoring, whatever they doing. We ain't talking about those men. I'm telling men that are in this fight, that's doing the right thing.
+*[[1:15:02](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4502s)]* Now mind you, I do want to say this before I go on: you got some men as wicked as hell. We ain't stupid. You got some men that are evil as hell, and somebody got some decent women, but they're evil as hell. God gonna deal with them. Remember Nabal and Abigail. Don't think you don't have an advocate with the Father, because some may be like, yeah, yeah, but they ain't right, they home playing video games, beating their wives, using drugs, whoring, whatever they doing. We ain't talking about those men. I'm telling men that are in this fight, that's doing the right thing.
 
-**[Sirach 41:12-13](/bible/sirach/41#v12)**  *[[1:16:10](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4570s)]*
+**[Sirach 41:12-13](/bible/sirach/41#v12)**  *[[1:16:14](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4574s)]*
 
 > <sup>[12](/bible/sirach/41#v12)</sup> Have regard to thy name; for that shall continue with thee above a thousand great treasures of gold.
 
@@ -294,7 +294,7 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - But a good name endureth for ever: When you leave the earth, your name will endure forever. You're leaving a legacy so your children can carry your name.
 
 
-**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[1:17:58](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4678s)]*
+**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[1:18:59](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4739s)]*
 
 > <sup>[1](/bible/proverbs/14#v1)</sup> Every wise woman buildeth her house: but the foolish plucketh it down with her hands.
 
@@ -303,42 +303,42 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - But the foolish plucketh it down with her hands: With her actions, that's what it means, with her hands. Every wise woman is going to build her house, but who house is it really? How ungrateful can you be? A wise woman is going to help. Listen, you know what a wise woman would do? She see what her husband's doing and she's adding on to it. Listen, babe, I'm cooking this food so you can lose a little more weight, get yourself trimmed up. Babe, I know you're studying all these things you put into the class; I'm making sure that your garments is pressed. Babe, I know you're going to Africa next month, here, take these B3 and these bee pollen pills, to build your immune system so you could be strong. So you've got to do the work, and it benefits you women, because he come back to you, and then bill still paid, his roof over the head, his ride is working. You get the benefits of the stuff. You there plucking it down, arguing with him, freaking abating his courage.
 
 
-**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[1:20:40](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4840s)]*
+**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[1:21:14](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4874s)]*
 
 > <sup>[30](/bible/proverbs/31#v30)</sup> Favour is deceitful, and beauty is vain: but a woman that feareth the Lord, she shall be praised.
 
 - Favour is deceitful, and beauty is vain: Now favor is when somebody compliments you and say you're doing something good. How could favor be deceitful? Somebody complimenting you, oh, you look nice, are you doing good. How's that deceiving you? It's because they know you best. You know when you come out in front of everybody is when you put on your show. Then you go home and give this man hell. But it's deceitful to you women, because you get this false sense of you doing it right, because, oh sister, your head covering so nice, oh, you look so good, girl. Meanwhile at home you ain't that. It's deceiving you.
 
 
-**[Proverbs 31:28](/bible/proverbs/31#v28)**  *[[1:22:43](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4963s)]*
+**[Proverbs 31:28](/bible/proverbs/31#v28)**  *[[1:22:59](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=4979s)]*
 
 > <sup>[28](/bible/proverbs/31#v28)</sup> Her children arise up, and call her blessed; her husband also, and he praiseth her.
 
 - Her husband also, and he praiseth her: He praises her. Her children call her blessed. So if they're calling her blessed, and then later on it says favor is deceitful, it can't be from them, because it wouldn't be deceitful from them, because she's doing the work. Somebody on the outside giving that favor and the beauty, you look cute: it's vain because it's all exterior bull crap.
 
 
-**[Proverbs 31:23](/bible/proverbs/31#v23)**  *[[1:23:39](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5019s)]*
+**[Proverbs 31:23](/bible/proverbs/31#v23)**  *[[1:23:46](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5026s)]*
 
 > <sup>[23](/bible/proverbs/31#v23)</sup> Her husband is known in the gates, when he sitteth among the elders of the land.
 
 - Her husband is known in the gates: That's why he's going to call her blessed, because her husband is known in the gates. Why? Because her work has preceded her so much. When he get the praise, he gets the honor; when he gets the honor of respect, it trickles down to her. The men outside seeing says he has a wife that's different from many of the other women; she's invaluable. That's what you women want: you want that praise from your lord, from your husband, from your children. Out there don't really matter. It don't matter how many times to say your head cover is cute; if your husband ain't happy, stuff ain't good. Thy desire shall be unto your husband, and he shall rule over you: she got to please you.
 
 
-**[1 Esdras 4:17](/bible/1-esdras/4#v17)**  *[[1:24:42](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5082s)]*
+**[1 Esdras 4:17](/bible/1-esdras/4#v17)**  *[[1:25:40](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5140s)]*
 
 > <sup>[17](/bible/1-esdras/4#v17)</sup> These also make garments for men; these bring glory unto men; and without women cannot men be.
 
 - These bring glory unto men: What is the glory to men? We just read that: he shall be known in the gates by the elders. She's a virtuous woman, she's a good woman.
 
 
-**[Sirach 26:26](/bible/sirach/26#v26)**  *[[1:27:28](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5248s)]*
+**[Sirach 26:26](/bible/sirach/26#v26)**  *[[1:28:37](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5317s)]*
 
 > <sup>[26](/bible/sirach/26#v26)</sup> A woman that honoureth her husband shall be judged wise of all; but she that dishonoureth him in her pride shall be counted ungodly of all.
 
 - But she that dishonoureth him in her pride shall be counted ungodly of all: She dishonor him in her pride. That pride is: I cannot submit to him, I cannot give myself over to him to fully let him rule me. In your pride you will dishonor him, because you cannot submit to him and his wants and his words.
 
 
-**[Proverbs 9:13](/bible/proverbs/9#v13)**  *[[1:29:44](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5384s)]*
+**[Proverbs 9:13](/bible/proverbs/9#v13)**  *[[1:31:01](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5461s)]*
 
 > <sup>[13](/bible/proverbs/9#v13)</sup> A foolish woman is clamorous: she is simple, and knoweth nothing.
 
@@ -347,7 +347,7 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - She is simple, and knoweth nothing: She is simple and she don't know nothing.
 
 
-**[Proverbs 9:12](/bible/proverbs/9#v12)**  *[[1:31:01](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5461s)]*
+**[Proverbs 9:12](/bible/proverbs/9#v12)**  *[[1:31:49](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5509s)]*
 
 > <sup>[12](/bible/proverbs/9#v12)</sup> If thou be wise, thou shalt be wise for thyself: but if thou scornest, thou alone shalt bear it.
 
@@ -356,9 +356,9 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 - But if thou scornest, thou alone shalt bear it: You alone gonna bear your scorn. You're gonna pluck down your house, and you're gonna wake up one day, you're gonna be manless, you're going to be without your lord, without a hedge. There'll be another woman that'll take your place in a quick heartbeat.
 
 
-*[[1:33:48](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5628s)]* As you move up in rank, the road gets narrower. Do you understand what I mean? There's things that will turn a blind eye to younger brothers, okay, but as you go up, that air get thin and that road get narrow. There's little room for certain mistakes. The stakes are too high at this height.
+*[[1:34:01](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5641s)]* As you move up in rank, the road gets narrower. Do you understand what I mean? There's things that will turn a blind eye to younger brothers, okay, but as you go up, that air get thin and that road get narrow. There's little room for certain mistakes. The stakes are too high at this height.
 
-**[Luke 12:48](/bible/luke/12#v48)**  *[[1:34:45](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5685s)]*
+**[Luke 12:48](/bible/luke/12#v48)**  *[[1:34:42](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=5682s)]*
 
 > <sup>[48](/bible/luke/12#v48)</sup> But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.
 
@@ -367,7 +367,7 @@ Reading from A dictionary, on screen: rule  *[[48:12](https://www.youtube.com/wa
 
 ## In Closing
 
-*[[2:08:50](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=7730s)]* Do you understand that, brothers? You better understand it with your households. And for your sisters online, don't like it, so what. All right, we out.
+*[[2:08:54](https://www.youtube.com/watch?v=NiZLUxwhL-o&t=7734s)]* Do you understand that, brothers? You better understand it with your households. And for your sisters online, don't like it, so what. All right, we out.
 
 ---
 

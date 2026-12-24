@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "anger", "captivity", "war"]
 
 ## Introduction
 
-*[[3:18](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=198s)]* All praise to the Most High. We're going to get right into it. First of all, I want to give all praises and glory to the Most High for sending his Son Jesus Christ. It is the real deal, because we are in the hands of our enemies, and we are surrounded by hatred. And not only are the nations at odds with us because they don't want to see Israel arise, but also our people who have the mindset of our enemies don't want us to rise either. So we need blessings and guidance from the Lord to steer us through all of this evil, because we have a whole lot of it in front of us.
+*[[3:47](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=227s)]* All praise to the Most High. We're going to get right into it. First of all, I want to give all praises and glory to the Most High for sending his Son Jesus Christ. It is the real deal, because we are in the hands of our enemies, and we are surrounded by hatred. And not only are the nations at odds with us because they don't want to see Israel arise, but also our people who have the mindset of our enemies don't want us to rise either. So we need blessings and guidance from the Lord to steer us through all of this evil, because we have a whole lot of it in front of us.
 
 ## Scriptures Opened
 
-*[[6:41](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=401s)]* The name of my class today is The Declaration of War, Yet Not Declared. What kind of title is that? How could you say that there's a declaration of war, but yet this war is not declared? I'm talking about a war that's more important than that, because all of the wars that are taking place on this earth has everything to do with you. The biggest war that's going on on this planet earth is about keeping us dominated in sin and evil; that's what the war is really about. So although they have declared war on us, they haven't told us that they hate us. They haven't told us in straight plain language that they're trying to destroy us, yet we're thinking that these people are our friends, when their absolute agenda is to destroy every last one of us. So although they haven't said it, they are actually doing it, and doing it hard, and we're going to show you that.
+*[[7:00](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=420s)]* The name of my class today is The Declaration of War, Yet Not Declared. What kind of title is that? How could you say that there's a declaration of war, but yet this war is not declared? I'm talking about a war that's more important than that, because all of the wars that are taking place on this earth has everything to do with you. The biggest war that's going on on this planet earth is about keeping us dominated in sin and evil; that's what the war is really about. So although they have declared war on us, they haven't told us that they hate us. They haven't told us in straight plain language that they're trying to destroy us, yet we're thinking that these people are our friends, when their absolute agenda is to destroy every last one of us. So although they haven't said it, they are actually doing it, and doing it hard, and we're going to show you that.
 
 *[[8:24](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=504s)]* We must keep the reality alive in our minds and in our actions. When we go to church: church is basically, what was that drug, methadone, to ease you into suffering, just make you comfortable with it. That's basically what church is. But in reality everybody in the church is suffering in their spirit, when you can't even speak as a man to acknowledge what's written in the Bible. The Bible says Jesus Christ is a black man, and all of a sudden your lips are melted together. You can't speak it in spirit, you can't say it, because you're worrying about offending the oppressor. So that's what Christianity do: nullifies your senses, nullifies your ability to see reality the way it really is.
 
 <div class="reading">
 
-Reading from A CNN article: "A New York teacher made Black students act as slaves in mock auction"  *[[9:15](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=555s)]*
+Reading from A CNN article: "A New York teacher made Black students act as slaves in mock auction"  *[[9:30](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=570s)]*
 
 > A New York teacher made Black students act as slaves in a mock auction.
 
@@ -60,9 +60,9 @@ Reading from A CNN article: "A New York teacher made Black students act as slave
 </div>
 
 
-*[[22:13](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1333s)]* And you see all these campaigns trying to get rid of it with these bums, this so-called Vocab and the rest of these demons, apologetics, Christian Negroes, evil black women: all of that team is trying to destroy this Bible. That's the real war. I ain't worried about what's going on over there in Ukraine.
+*[[22:45](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1365s)]* And you see all these campaigns trying to get rid of it with these bums, this so-called Vocab and the rest of these demons, apologetics, Christian Negroes, evil black women: all of that team is trying to destroy this Bible. That's the real war. I ain't worried about what's going on over there in Ukraine.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[22:59](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1379s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[23:08](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1388s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -75,7 +75,7 @@ Reading from A CNN article: "A New York teacher made Black students act as slave
 
 <div class="reading">
 
-Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1437s)]*
+Reading from The CNN article, read on  *[[23:08](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1388s)]*
 
 > Those students were then instructed to walk back into the classroom and line up against the wall. The teacher then proceeded to conduct a simulated auction of the students in front of the rest of the class.
 
@@ -84,7 +84,7 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 </div>
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[25:34](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1534s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[23:08](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1388s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -97,7 +97,7 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 - until he have destroyed thee: That's how we are now: destroyed as a people, destroyed in our minds.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[27:13](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1633s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[27:47](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1667s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -108,7 +108,7 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 - and no man shall buy you: And no man shall redeem us. That's what that buy means: no man shall redeem us from this hell of all this terrible experience that we went through. No man was gonna redeem us from that, no man was gonna save us from that condition, and that's exactly the reason why we're in it now.
 
 
-**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[28:03](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1683s)]*
+**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[28:35](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1715s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -119,7 +119,7 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 - for the abundance of all things: Because I gave you everything. That's what I want to talk about. What are some of the abundance of all things? Our land: we had that, we lost that. Gold, we lost that. Diamonds, bauxite, precious stones, oil, our talents, even coffee and the fruits. Coffee, Brazil and all that: all of those things belong to us.
 
 
-**[Baruch 3:36](/bible/baruch/3#v36)**  *[[29:32](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1772s)]*
+**[Baruch 3:36](/bible/baruch/3#v36)**  *[[30:58](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1858s)]*
 
 > <sup>[36](/bible/baruch/3#v36)</sup> He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved.
 
@@ -130,7 +130,7 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 - and to Israel his beloved: He called us his beloved. God gave all that talent to us, and we disobeyed him. He said, what? I gave you the abundance of all things, and this is how you do me.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[32:14](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1934s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[32:17](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=1937s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -149,11 +149,11 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 
 *[[36:52](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2212s)]* **In The News: A clip from the film Trick Baby: "It's you liberals who have lifted them up, Howard."** — Oftentimes we watch this video, this clip, and we look at other things, but I want to pull something out perhaps that we haven't really paid attention to. Remember the key word is that: until he have destroyed thee.
 
-*[[37:45](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2265s)]* **In The News: The film, again: "You conservatives make a mistake. You can't afford to strangle hope in people. Without hope, people become dangerous."** — You cannot afford to strangle hope, because what's going to happen? We're going to start bucking up.
+*[[37:27](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2247s)]* **In The News: The film, again: "You conservatives make a mistake. You can't afford to strangle hope in people. Without hope, people become dangerous."** — You cannot afford to strangle hope, because what's going to happen? We're going to start bucking up.
 
-*[[38:41](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2321s)]* **In The News: The film: "If we leave a smart one in the ghetto, he might develop into a leader against us."** — If we leave the smart ones in the ghetto, he may become a leader. So the whole point is about why are you giving them certain props, why are you giving them gifts, why are you appeasing them. And he said you can't leave them down there, because they're gonna get agitated and they're gonna start organizing, and we're going to have a problem.
+*[[38:54](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2334s)]* **In The News: The film: "If we leave a smart one in the ghetto, he might develop into a leader against us."** — If we leave the smart ones in the ghetto, he may become a leader. So the whole point is about why are you giving them certain props, why are you giving them gifts, why are you appeasing them. And he said you can't leave them down there, because they're gonna get agitated and they're gonna start organizing, and we're going to have a problem.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[39:30](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2370s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[39:55](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2395s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -162,17 +162,17 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 - and a gift destroyeth the heart: So if we give them, we act like we care about them, we give them freedom, we grant them emancipation, they'll love us, but at the same time we tear their butts up everywhere else. And a gift, which is a lie, destroys the heart, because it deceives us into thinking that we have freedom.
 
 
-*[[40:36](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2436s)]* **In The News: The film, played again: "You liberals have let them invade our society. You give them jobs, political jobs."** — Political jobs, meaning your mayors, your presidents, all of them. We got a black president; the Negroes caught the worst hell.
+*[[41:11](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2471s)]* **In The News: The film, played again: "You liberals have let them invade our society. You give them jobs, political jobs."** — Political jobs, meaning your mayors, your presidents, all of them. We got a black president; the Negroes caught the worst hell.
 
-*[[45:48](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2748s)]* Hard times create strong men. When the strong men organize and set things up, then the good times come in, because now there's a benefit to what the strong men built. But if you forget that they are at war: the damn war ain't over, although they ain't telling you that they're killing you, because they didn't declare it. So you get too much good damn times and you fall asleep, you get comfortable, you become decadent. That's that word: decadence falls upon you. When you get lazy, you will get relaxed, and what happens? Your children come out weak. Good times create weak men. Then when the men are weak, we're back in the ghettos again, back to dope all over the place, back to prostitution, back to all kind of evil and filth and wickedness. And then in the middle of that, strong men are going to come along and say, we got to fix this. And it's a recycle all over, all the time. We just keep going into this damn cycle, because we don't remember that once we get ourselves up, don't get lazy: the fight is still on. I'm not rejoicing in nothing till we get the kingdom. I don't give a damn we got 400 schools in one state; I'm not happy until this damn kingdom is burnt up and we ruled.
+*[[45:58](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=2758s)]* Hard times create strong men. When the strong men organize and set things up, then the good times come in, because now there's a benefit to what the strong men built. But if you forget that they are at war: the damn war ain't over, although they ain't telling you that they're killing you, because they didn't declare it. So you get too much good damn times and you fall asleep, you get comfortable, you become decadent. That's that word: decadence falls upon you. When you get lazy, you will get relaxed, and what happens? Your children come out weak. Good times create weak men. Then when the men are weak, we're back in the ghettos again, back to dope all over the place, back to prostitution, back to all kind of evil and filth and wickedness. And then in the middle of that, strong men are going to come along and say, we got to fix this. And it's a recycle all over, all the time. We just keep going into this damn cycle, because we don't remember that once we get ourselves up, don't get lazy: the fight is still on. I'm not rejoicing in nothing till we get the kingdom. I don't give a damn we got 400 schools in one state; I'm not happy until this damn kingdom is burnt up and we ruled.
 
-*[[50:31](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3031s)]* **In The News: The film: "He becomes alien to his brothers. They realize he sold them out, and they grow to hate him."** — So they exploit that thing. They say he used to be a leader for us, and now he sold us out. So now he don't even have the backing of his own people that he once led. Oh, he looks like a smart one, let's bring him in, separate him. You don't want to be associated with your downtrodden people; come on up here with us.
+*[[50:38](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3038s)]* **In The News: The film: "He becomes alien to his brothers. They realize he sold them out, and they grow to hate him."** — So they exploit that thing. They say he used to be a leader for us, and now he sold us out. So now he don't even have the backing of his own people that he once led. Oh, he looks like a smart one, let's bring him in, separate him. You don't want to be associated with your downtrodden people; come on up here with us.
 
 *[[51:09](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3069s)]* **In The News: The film: "Worthless to them and safe for us. In fact, in his love for the creature comforts, except for his color, he's become one of us."** — For the creature comforts, meaning that's the gifts that they give you. He's become one of us. But is he really? Are we really one of them? No. But you have alienated yourselves from your history, you have alienated yourself from your roots and everything, and you're basically like one Negro among a whole church of white folks. That's scary to me.
 
-*[[54:04](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3244s)]* The prosperity of our enemies only began to expand into a worldwide exploitation economy. Let me say that again; I wrote this. The prosperity of our enemies, meaning the wealth that they have gained, only really began to expand into a worldwide economy of exploitation of our talents, of our resources, of everything. Like I said, they're not trying to put us back in no chains. No, they're gonna lose too much money doing that.
+*[[54:14](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3254s)]* The prosperity of our enemies only began to expand into a worldwide exploitation economy. Let me say that again; I wrote this. The prosperity of our enemies, meaning the wealth that they have gained, only really began to expand into a worldwide economy of exploitation of our talents, of our resources, of everything. Like I said, they're not trying to put us back in no chains. No, they're gonna lose too much money doing that.
 
-**[Baruch 3:36](/bible/baruch/3#v36)**  *[[54:41](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3281s)]*
+**[Baruch 3:36](/bible/baruch/3#v36)**  *[[54:58](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3298s)]*
 
 > <sup>[36](/bible/baruch/3#v36)</sup> He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved.
 
@@ -183,13 +183,13 @@ Reading from The CNN article, read on  *[[23:57](https://www.youtube.com/watch?v
 - and to Israel his beloved: That's who God gave it all to.
 
 
-*[[57:44](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3464s)]* **Our minds to invent** — I'm talking about engineering now, some of the great minds that we have, the mind to invent. The man that I'm speaking about, his name is Andrew Beard. He invented the automatic coupler. He was a black man. He invented that, and every railroad system on the planet uses it. I remember one of my old elders said in the old school, and I never forgot it, he said: don't you know that none of you black people in this country is supposed to be poor? Just look at that one invention, the automatic coupler. How many of you think of a black man when you see that? Nobody. So you really think they care about us, what they talk about, bias in the school? They never gave a damn about you. That's a war, war, war. Never forget it.
+*[[57:55](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3475s)]* **Our minds to invent** — I'm talking about engineering now, some of the great minds that we have, the mind to invent. The man that I'm speaking about, his name is Andrew Beard. He invented the automatic coupler. He was a black man. He invented that, and every railroad system on the planet uses it. I remember one of my old elders said in the old school, and I never forgot it, he said: don't you know that none of you black people in this country is supposed to be poor? Just look at that one invention, the automatic coupler. How many of you think of a black man when you see that? Nobody. So you really think they care about us, what they talk about, bias in the school? They never gave a damn about you. That's a war, war, war. Never forget it.
 
-*[[1:03:20](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3800s)]* **Our resources** — Our resources further includes our own physical bodies. Ain't nobody more beautiful than us. All the 12 tribes, we're the beautiful people. And all genres of music, from rock and roll on down to everything: we invented all the music, so they stole all of that. So it would be great for them to exploit all of these talents. Don't put them in slavery; exploit them. Make them work for me and let them put their talent on display, and I will make the money off of rap music, I will make the money off of jazz, I will make the money off of fashion, and I'll have them pay my prices. I'll have Michael Jordan to fly through the air with Air Jordans and make sneakers worth 500 damn dollars. Cost maybe two dollars to make it, with the rubber that they took out of Africa to make the soles on them. That's the exploitation that they get by having us colonialized in captivity, where we are giving all our resources to them. So they need us quote-unquote free, not in chains.
+*[[1:03:45](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=3825s)]* **Our resources** — Our resources further includes our own physical bodies. Ain't nobody more beautiful than us. All the 12 tribes, we're the beautiful people. And all genres of music, from rock and roll on down to everything: we invented all the music, so they stole all of that. So it would be great for them to exploit all of these talents. Don't put them in slavery; exploit them. Make them work for me and let them put their talent on display, and I will make the money off of rap music, I will make the money off of jazz, I will make the money off of fashion, and I'll have them pay my prices. I'll have Michael Jordan to fly through the air with Air Jordans and make sneakers worth 500 damn dollars. Cost maybe two dollars to make it, with the rubber that they took out of Africa to make the soles on them. That's the exploitation that they get by having us colonialized in captivity, where we are giving all our resources to them. So they need us quote-unquote free, not in chains.
 
 <div class="reading">
 
-Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=4047s)]*
+Reading from An article: "Ending Slavery Made America Richer"  *[[1:08:04](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=4084s)]*
 
 > Ending slavery made America richer.
 
@@ -210,19 +210,19 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 </div>
 
 
-*[[1:26:55](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5215s)]* **In The News: The documentary The End of Poverty, its subtitles read aloud: "...of their free labor."** — The problem here: if they were slaves and they got injured, the white man would have to take care of them. But he said, I'll give you health insurance that you have to pay for; I give you a job that you have to pay.
+*[[1:27:05](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5225s)]* **In The News: The documentary The End of Poverty, its subtitles read aloud: "...of their free labor."** — The problem here: if they were slaves and they got injured, the white man would have to take care of them. But he said, I'll give you health insurance that you have to pay for; I give you a job that you have to pay.
 
-*[[1:28:39](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5319s)]* **In The News: The documentary: "The grower sees the worker as a slave. They haven't rebelled."** — This is the boss man. He sees the worker as a slave. These workers have not rebelled because they are free. I want you to understand what he's saying: because I'm liberated, I'm a free worker.
+*[[1:29:00](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5340s)]* **In The News: The documentary: "The grower sees the worker as a slave. They haven't rebelled."** — This is the boss man. He sees the worker as a slave. These workers have not rebelled because they are free. I want you to understand what he's saying: because I'm liberated, I'm a free worker.
 
-*[[1:38:50](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5930s)]* **In The News: The documentary: "The truck loads up, he takes them back. No more worries."** — The subway, the iron horse, the subway took me back to the ghettos. Well, I gotta pay all kinds of rent, I gotta buy my own food, I gotta buy my own clothes, I got to take care of my own health care, everything. I got to do all of this. The man don't have to do none of that. He has no concerns of that anymore, because we're free.
+*[[1:39:29](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5969s)]* **In The News: The documentary: "The truck loads up, he takes them back. No more worries."** — The subway, the iron horse, the subway took me back to the ghettos. Well, I gotta pay all kinds of rent, I gotta buy my own food, I gotta buy my own clothes, I got to take care of my own health care, everything. I got to do all of this. The man don't have to do none of that. He has no concerns of that anymore, because we're free.
 
-*[[1:39:55](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=5995s)]* What am I pointing out? I'm not trying to disturb you. I'm not trying to make you feel like this is all a waste. What I'm letting you know is that the fight is not over. We cannot get comfortable and lazy. That's my point, sisters; that's my point, brothers. Our children are at stake, our nation is at stake, because if we don't stand up for ourselves, nobody will stand up for us. That's cult talk? That's hate speech? Yes, hate speech, because you're the enemy. You want me dead; of course it's hate speech.
+*[[1:40:05](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6005s)]* What am I pointing out? I'm not trying to disturb you. I'm not trying to make you feel like this is all a waste. What I'm letting you know is that the fight is not over. We cannot get comfortable and lazy. That's my point, sisters; that's my point, brothers. Our children are at stake, our nation is at stake, because if we don't stand up for ourselves, nobody will stand up for us. That's cult talk? That's hate speech? Yes, hate speech, because you're the enemy. You want me dead; of course it's hate speech.
 
-*[[1:45:49](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6349s)]* Don't lose hope, brothers and sisters. You just put your hope in the right thing. Don't put it in this system; put it in the Lord, because the Lord gonna destroy all of this. The Lord gonna set this whole place on fire, and it's gonna be a memorial to the place where we served our captivity. Thank God that I can read about the missiles that God put in this Bible. Those are the things that gave me faith: reading about how he gonna do it, and seeing who he's gonna bring out of this. That's the good stuff.
+*[[1:46:51](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6411s)]* Don't lose hope, brothers and sisters. You just put your hope in the right thing. Don't put it in this system; put it in the Lord, because the Lord gonna destroy all of this. The Lord gonna set this whole place on fire, and it's gonna be a memorial to the place where we served our captivity. Thank God that I can read about the missiles that God put in this Bible. Those are the things that gave me faith: reading about how he gonna do it, and seeing who he's gonna bring out of this. That's the good stuff.
 
-*[[1:48:11](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6491s)]* So when they said that we were quote-unquote free, we bought that, but in reality they love the destroyed state of our minds. White man is already doomed; ain't got to worry about him. There's nothing he can do; he's condemned from the beginning.
+*[[1:49:00](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6540s)]* So when they said that we were quote-unquote free, we bought that, but in reality they love the destroyed state of our minds. White man is already doomed; ain't got to worry about him. There's nothing he can do; he's condemned from the beginning.
 
-**[Psalms 109:7](/bible/psalms/109#v7)**  *[[1:50:16](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6616s)]*
+**[Psalms 109:7](/bible/psalms/109#v7)**  *[[1:50:46](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6646s)]*
 
 > <sup>[7](/bible/psalms/109#v7)</sup> When he shall be judged, let him be condemned: and let his prayer become sin.
 
@@ -231,7 +231,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - and let his prayer become sin: So we're talking about going into church: forget about it. His prayers are sin to God. What the hell are you praying for? I made you to be Satan, I made you to be the vessel of my wrath, I made you and fitted you to my destructive power.
 
 
-**[Romans 9:22](/bible/romans/9#v22)**  *[[1:51:10](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6670s)]*
+**[Romans 9:22](/bible/romans/9#v22)**  *[[1:51:47](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6707s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -240,7 +240,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - endured with much longsuffering: Here's the Almighty, the supreme power of everything. Why in the world is he enduring with much long-suffering? You want to know why? Because God cannot break his own word. Israel must serve their captivity. That's where we're at: we must serve out our punishment. But while we were serving our punishment, God had to refrain himself from saving us.
 
 
-**[Isaiah 42:13-14](/bible/isaiah/42#v13)**  *[[1:52:56](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6776s)]*
+**[Isaiah 42:13-14](/bible/isaiah/42#v13)**  *[[1:54:28](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=6868s)]*
 
 > <sup>[13](/bible/isaiah/42#v13)</sup> The Lord shall go forth as a mighty man, he shall stir up jealousy like a man of war: he shall cry, yea, roar; he shall prevail against his enemies.
 
@@ -259,7 +259,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - I will destroy and devour at once: That's the power of the destruction that he's coming with.
 
 
-**[Psalms 50:20-21](/bible/psalms/50#v20)**  *[[1:59:26](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7166s)]*
+**[Psalms 50:20-21](/bible/psalms/50#v20)**  *[[2:00:12](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7212s)]*
 
 > <sup>[20](/bible/psalms/50#v20)</sup> Thou sittest and speakest against thy brother; thou slanderest thine own mother’s son.
 
@@ -274,7 +274,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - but I will reprove thee, and set them in order before thine eyes: The Lord said, but I will correct your behind, and set up the nation of Israel in order right before his eyes. So that's why this vicious beast, he can't stop this. This is not by his, this is by God's power that IUIC is here. Like I said before, you can kill me, you can kill off some of the leaders, but I know enough about this Bible to know that I'm coming back to hang your ass.
 
 
-**[Romans 9:22-23](/bible/romans/9#v22)**  *[[2:02:50](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7370s)]*
+**[Romans 9:22-23](/bible/romans/9#v22)**  *[[2:03:30](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7410s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -289,7 +289,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - which he had afore prepared unto glory: You was prepared for glory from the very beginning. That's why God named you Israel. You're the princes and princesses of God. Forget about what they did to you when we came over here; you're the vessels of God's mercy. You better recognize that fast.
 
 
-**[Lamentations 4:17-22](/bible/lamentations/4#v17)**  *[[2:06:42](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7602s)]*
+**[Lamentations 4:17-22](/bible/lamentations/4#v17)**  *[[2:07:05](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7625s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -320,7 +320,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - The punishment of thine iniquity is accomplished, O daughter of Zion: Punishment of the Israelites' iniquity is coming to an end. The Lord is letting us know who he's talking about. Our captivity is over. When we come out of this, that's when you're gonna really be free. So the Lord got to kill our enemies in order for us to really be free. Our people really don't get it.
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[2:10:03](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7803s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[2:11:02](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7862s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -329,7 +329,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - and destruction of the enemies: We also have to accept that our enemies must be destroyed in order for us to be in salvation. Do you all understand that? So consequently, in order for them to be in their salvation, they must accept your destruction: until thou be destroyed. That's the war. In order for them to be in their salvation, you must be destroyed. So in order for them to be in a heavenly state, we must be in hell, and they have to keep it that way. And church is guaranteed to polish your brains to accept that, 110 with a leaf on top and a cherry.
 
 
-**[Lamentations 4:22](/bible/lamentations/4#v22)**  *[[2:11:41](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7901s)]*
+**[Lamentations 4:22](/bible/lamentations/4#v22)**  *[[2:12:47](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=7967s)]*
 
 > <sup>[22](/bible/lamentations/4#v22)</sup> The punishment of thine iniquity is accomplished, O daughter of Zion; he will no more carry thee away into captivity: he will visit thine iniquity, O daughter of Edom; he will discover thy sins.
 
@@ -344,7 +344,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - he will discover thy sins: He will discover the sins that you did to us. When they buck broke us, you black men, they bent you over and buck broke you: that sin, they got to pay for that. When they raped and castrated us, they got to pay for that. When they raped our women, they got to pay for that. When they cut our babies out of our women's stomachs, they got to pay for that. When they did medical apartheid on us, they got to pay for that. When they coaxed our women to aborting their children, they got to pay for that. Planned death; ain't no planned parenthood at all. That's what it used to be called: the Negro Project, which was a project of eugenics. That's what the name of Planned Parenthood was before they changed it to the much more soothing euphemism to absolute murder.
 
 
-**[Revelation 11:8-9](/bible/revelation/11#v8)**  *[[2:14:26](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8066s)]*
+**[Revelation 11:8-9](/bible/revelation/11#v8)**  *[[2:15:11](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8111s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -369,7 +369,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - three days and an half: Nobody watches a dead body for three and a half days. So the three and a half represents 350 years. Primarily this is talking about the years of 1619 to 1969; that's 350 there. So that was the time for us to begin the really waking up to this full gospel.
 
 
-**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[2:21:04](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8464s)]*
+**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[2:21:34](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8494s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
@@ -380,7 +380,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - and hearken unto Israel your father: So he spoke to each son and gave them information that would tell them where Ephraim would be, where Simeon would be, where Benjamin would be, where Gad would be, where Judah would be, where Levi would be, where Zebulun would be. Who's saying this? The Most High. So that's the love. The Most High said, I'm gonna make sure that their book followed them in their captivity. I'm gonna make sure that it's translated and everything.
 
 
-**[Genesis 49:8-9](/bible/genesis/49#v8)**  *[[2:24:24](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8664s)]*
+**[Genesis 49:8-9](/bible/genesis/49#v8)**  *[[2:25:04](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8704s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
@@ -397,7 +397,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - who shall rouse him up: That's what's going to happen with the three days and a half.
 
 
-**[Revelation 11:9-10](/bible/revelation/11#v9)**  *[[2:29:13](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8953s)]*
+**[Revelation 11:9-10](/bible/revelation/11#v9)**  *[[2:29:51](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=8991s)]*
 
 > <sup>[9](/bible/revelation/11#v9)</sup> And they of the people and kindreds and tongues and nations shall see their dead bodies three days and an half, and shall not suffer their dead bodies to be put in graves.
 
@@ -410,7 +410,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - And they that dwell upon the earth shall rejoice over them, and make merry: They're rejoicing over us; they're rejoicing over our destruction. The question is, who shall rise up and wake him up from his dead state? Who's going to wake up the sleeping giant? Who's going to wake up Israel? Who's going to wake up Judah from his dead state? That's what we was reading in Genesis.
 
 
-**[Genesis 49:9-10](/bible/genesis/49#v9)**  *[[2:30:51](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9051s)]*
+**[Genesis 49:9-10](/bible/genesis/49#v9)**  *[[2:31:17](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9077s)]*
 
 > <sup>[9](/bible/genesis/49#v9)</sup> Judah is a lion’s whelp: from the prey, my son, thou art gone up: he stooped down, he couched as a lion, and as an old lion; who shall rouse him up?
 
@@ -429,13 +429,13 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 - and unto him shall the gathering of the people be: And unto Christ, not some man on earth running around talking about he's second to Christ; that's a bunch of blasphemous stupidity. Unto Christ shall the gathering of the people be. That's who's going to gather the nation of Israel: Christ.
 
 
-*[[2:34:29](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9269s)]* You had a brother, a YouTube sensation, I'll say it that way: brother Kevin Samuels. A lot of people heard of him. A lot of black women hated him. They said the most evilest stuff about this man now that he's gone. But the black women hated him because he was telling black women something that they're not used to hearing, because our men have been made weak, weaklings; they're scared to tell the truth. A lot of the stuff that he was saying made perfect sense. And sisters don't want to be told anything; they call that bashing. A lot of them call themselves Christians, but they talk like this.
+*[[2:35:08](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9308s)]* You had a brother, a YouTube sensation, I'll say it that way: brother Kevin Samuels. A lot of people heard of him. A lot of black women hated him. They said the most evilest stuff about this man now that he's gone. But the black women hated him because he was telling black women something that they're not used to hearing, because our men have been made weak, weaklings; they're scared to tell the truth. A lot of the stuff that he was saying made perfect sense. And sisters don't want to be told anything; they call that bashing. A lot of them call themselves Christians, but they talk like this.
 
 *[[2:37:02](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9422s)]* **In The News: A woman's post, shown on screen: "If Kevin Samuels is dead for real, I hope a woman over 35 is responsible."** — You see the evil? That's the evil that we've been trained to do against our own will. All of the ugly history that we've experienced was by the hand of our so-called white oppressor. But here's a brother: because her mindset is set by the Willie Lynch doctrine, and he was challenging that, she hated it and wished death on the brother.
 
 *[[2:37:53](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9473s)]* **In The News: Another post, shown on screen: "Kevin Samuels is a terrorist, and when a terrorist dies you rejoice. You dance on his grave, you knock down their statues, you spit and piss on his grave. That man promoted violence against black women."** — They call him a terrorist for bringing righteousness to them. When did you hear that? That's a total lie.
 
-**[Isaiah 30:8-9](/bible/isaiah/30#v8)**  *[[2:38:55](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9535s)]*
+**[Isaiah 30:8-9](/bible/isaiah/30#v8)**  *[[2:39:40](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9580s)]*
 
 > <sup>[8](/bible/isaiah/30#v8)</sup> Now go, write it before them in a table, and note it in a book, that it may be for the time to come for ever and ever:
 
@@ -448,7 +448,7 @@ Reading from An article: "Ending Slavery Made America Richer"  *[[1:07:27](https
 
 ## In Closing
 
-*[[2:40:28](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9628s)]* So we gonna stop there, brothers and sisters. I hope y'all got something out of what I brought out today, and I hope that this was a help to you. Brothers that try to do something for the nation, whether it's him, brother Malcolm, brother Martin: when people try to do good for us, I'm not gonna speak evil about the men. So for our women to do that, because they got Esau on their mind, is really a test of Satan, and that's how Satan deals. So I'm gonna end it there, but Lord willing, I want to finish this lesson, because there's a whole lot in here about faith and trial and all that I didn't get to. So with that we say shalom.
+*[[2:40:46](https://www.youtube.com/watch?v=YfyRzpyPA-I&t=9646s)]* So we gonna stop there, brothers and sisters. I hope y'all got something out of what I brought out today, and I hope that this was a help to you. Brothers that try to do something for the nation, whether it's him, brother Malcolm, brother Martin: when people try to do good for us, I'm not gonna speak evil about the men. So for our women to do that, because they got Esau on their mind, is really a test of Satan, and that's how Satan deals. So I'm gonna end it there, but Lord willing, I want to finish this lesson, because there's a whole lot in here about faith and trial and all that I didn't get to. So with that we say shalom.
 
 ---
 

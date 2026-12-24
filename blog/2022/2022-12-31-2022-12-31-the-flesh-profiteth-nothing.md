@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 
 ## Introduction
 
-*[[10:25](https://www.youtube.com/watch?v=-c2W6uSWliU&t=625s)]* We're here in the Sabbath and to serve him. There's a lot of things going on, so I hope my class is gonna help you out. We got to work in ourselves man, we got to work in ourselves family.
+*[[10:39](https://www.youtube.com/watch?v=-c2W6uSWliU&t=639s)]* We're here in the Sabbath and to serve him. There's a lot of things going on, so I hope my class is gonna help you out. We got to work in ourselves man, we got to work in ourselves family.
 
 ## Scriptures Opened
 
-**[Matthew 26:41](/bible/matthew/26#v41)**  *[[10:25](https://www.youtube.com/watch?v=-c2W6uSWliU&t=625s)]*
+**[Matthew 26:41](/bible/matthew/26#v41)**  *[[11:22](https://www.youtube.com/watch?v=-c2W6uSWliU&t=682s)]*
 
 > <sup>[41](/bible/matthew/26#v41)</sup> Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - A lot of us we hardly fast once a month. A lot of us we hardly going through the spirit of fasting. A lot of us we hardly go into the spirit of praying. Sometimes you left your house with no prayer.
 
 
-**[Luke 22:40](/bible/luke/22#v40)**  *[[16:56](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1016s)]*
+**[Luke 22:40](/bible/luke/22#v40)**  *[[17:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1022s)]*
 
 > <sup>[40](/bible/luke/22#v40)</sup> And when he was at the place, he said unto them, Pray that ye enter not into temptation.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - Christ is helping us out how to overcome the temptation, how to overcome the weak flesh. We have to fast and pray, that's how we overcome.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[20:25](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1225s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[20:37](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1237s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - My son, if thou come to serve the Lord: Let's look at the words. How do we serve the Lord? Because many people say they serve the Lord. The scripture is telling us how we serve the Lord.
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[21:27](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1287s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[21:48](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1308s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - But think about it, if Christian Church was serving the Lord, would we not know about Passover? Would we not know about Leviticus 23, what Feast did the Lord give us, what days he ordained for us? What is the meaning of the moon, what is the meaning of the Sun? Should we bow down to it, or these elements create for reason? But now we know how to serve the Lord. We serve the Lord by doing what? In our mind.
 
 
-**[Romans 7:17](/bible/romans/7#v17)**  *[[23:13](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1393s)]*
+**[Romans 7:17](/bible/romans/7#v17)**  *[[23:28](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1408s)]*
 
 > <sup>[17](/bible/romans/7#v17)</sup> Now then it is no more I that do it, but sin that dwelleth in me.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - At the end for the Judgment, why are you being burned? You're going to remember everything you did. Every evil thing you did gonna be in your mind, that you cannot say God is unjust. You know exactly what you're doing. I'm trying to assure you what you're dealing with while you're in this flesh, but it's up to you if you want to change that.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[25:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1502s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[25:31](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1531s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - Because a lot of us we dealing with a lot of things inside our mind, how we've been brought up thinking is okay. We brought up thinking that adultery, there's nothing wrong with it. Fornication, I can do that, because that's the life everybody's in it. Homosexual, there's nothing wrong with that, that's a lifestyle. We watch on TV every day. We see these things on TV before the movie starts, how they're trying to promote these things. But if you know yourself, if you know what you're dealing with, some things you got to walk away from.
 
 
-**[Luke 22:28](/bible/luke/22#v28)**  *[[27:31](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1651s)]*
+**[Luke 22:28](/bible/luke/22#v28)**  *[[27:45](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1665s)]*
 
 > <sup>[28](/bible/luke/22#v28)</sup> Ye are they which have continued with me in my temptations.
 
@@ -102,7 +102,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - It's not changing family: this is a world of Temptation. We have to overcome it. We cannot justify ourselves while we're doing it. You have to really change the way you think, the way you move. That's what this truth is different than any religion on Earth, because these truth will give you the guidance, the light, how to fix you. A lot of us we come from our world where we say oh, I was decent. I didn't kill nobody. But you won't think, because Satan will tell you no, there's nothing wrong with that.
 
 
-**[Luke 4:12-14](/bible/luke/4#v12)**  *[[30:45](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1845s)]*
+**[Luke 4:12-14](/bible/luke/4#v12)**  *[[30:56](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1856s)]*
 
 > <sup>[12](/bible/luke/4#v12)</sup> And Jesus answering said unto him, It is said, Thou shalt not tempt the Lord thy God.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 > <sup>[14](/bible/luke/4#v14)</sup> And Jesus returned in the power of the Spirit into Galilee: and there went out a fame of him through all the region round about.
 
 
-**[Luke 4:2-3](/bible/luke/4#v2)**  *[[32:22](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1942s)]*
+**[Luke 4:2-3](/bible/luke/4#v2)**  *[[32:57](https://www.youtube.com/watch?v=-c2W6uSWliU&t=1977s)]*
 
 > <sup>[2](/bible/luke/4#v2)</sup> Being forty days tempted of the devil. And in those days he did eat nothing: and when they were ended, he afterward hungered.
 
@@ -128,14 +128,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - Satan will tempt you, especially when you're thinking that you can hold secret. You're like yo, I'm gonna fix that. But the little thing you gonna fix, now you get bigger, he gets stronger, that little thing overcome you. Now you come in the front and you're shame. The power of Satan, the power of sin.
 
 
-**[James 1:12](/bible/james/1#v12)**  *[[34:55](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2095s)]*
+**[James 1:12](/bible/james/1#v12)**  *[[35:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2102s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
 - Blessed is the man that endureth temptation: I'm gonna help you guys how to control this element they're called temptation. That's what this class is about. So what is the brother is doing that endure Temptation?
 
 
-**[Revelation 1:3](/bible/revelation/1#v3)**  *[[34:55](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2095s)]*
+**[Revelation 1:3](/bible/revelation/1#v3)**  *[[35:24](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2124s)]*
 
 > <sup>[3](/bible/revelation/1#v3)</sup> Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - for the time is at hand: All these times that we've been living in the world, we don't even know what was Temptation, why we do what we do. But knowing you an Israelites now, you need to watch and pray and pay attention to yourself, knowing that flesh you possess is very weak. There's things to do to strengthen that thing.
 
 
-**[Mark 4:17-19](/bible/mark/4#v17)**  *[[35:53](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2153s)]*
+**[Mark 4:17-19](/bible/mark/4#v17)**  *[[36:51](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2211s)]*
 
 > <sup>[17](/bible/mark/4#v17)</sup> And have no root in themselves, and so endure but for a time: afterward, when affliction or persecution ariseth for the word’s sake, immediately they are offended.
 
@@ -163,9 +163,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - If you were studying you will be fruitful, am I right? But if you unfruitful, think about it, when it's time the Temptation come, are you going to apply anything? You're not going to apply anything. The Temptations of wealth, the Temptations of big house, big things, big gold, big silver, big diamond enter in.
 
 
-*[[43:58](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2638s)]* Hold on to that, because we make a statement. We're going to show you how Satan is using us. We act like we don't know about it.
+*[[44:32](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2672s)]* Hold on to that, because we make a statement. We're going to show you how Satan is using us. We act like we don't know about it.
 
-**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[43:58](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2638s)]*
+**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[45:19](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2719s)]*
 
 > <sup>[5](/bible/1-corinthians/7#v5)</sup> Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
 
@@ -174,13 +174,13 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 
 *[[45:44](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2744s)]* **In The News: A wife's video on honouring your husband: "I want to talk about honoring, the importance of honoring your husband, basically respecting him, allowing him to be your head, to be your priest."** — Stop. Allowed him to be your head. If a person is your head, is always going to be in your mind, am I lying? So if we honor Christ, is always in our mind. So why when you get to marriage you're confused?
 
-*[[47:53](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2873s)]* **In The News: The same video: "The man of the house, without you belittling him or making him feel like he's not doing a great job."** — You're going to be surprised: a lot of brothers, they put a lot of works period in Israel, even though the other camps, they're not being respect by their wives. The brother will put a lot of works, very honored among brothers and sisters, but when you get home you have to deal with that big mouth. When you get home you have to deal with that sister that don't want to apply scripture. That's why we say wait. People can play like an actor. People can be a good actor when you get to relationship, but on this congregation, my Lord, my Lord, when you get home, please. I saw that with my own eyes.
+*[[47:52](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2872s)]* **In The News: The same video: "The man of the house, without you belittling him or making him feel like he's not doing a great job."** — You're going to be surprised: a lot of brothers, they put a lot of works period in Israel, even though the other camps, they're not being respect by their wives. The brother will put a lot of works, very honored among brothers and sisters, but when you get home you have to deal with that big mouth. When you get home you have to deal with that sister that don't want to apply scripture. That's why we say wait. People can play like an actor. People can be a good actor when you get to relationship, but on this congregation, my Lord, my Lord, when you get home, please. I saw that with my own eyes.
 
-*[[49:43](https://www.youtube.com/watch?v=-c2W6uSWliU&t=2983s)]* **In The News: The same video: "The Bible says that our husband is our Lord. Sarah called her husband Lord, not as in God but as in your head."** — Think about it Brothers, we destroy as a people man, we sick. But when class like this come out, either you're gonna have two type of thoughts: either that just aim at me, or you're just gonna have that thought to say, well, this is a class that will heal me up.
+*[[50:01](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3001s)]* **In The News: The same video: "The Bible says that our husband is our Lord. Sarah called her husband Lord, not as in God but as in your head."** — Think about it Brothers, we destroy as a people man, we sick. But when class like this come out, either you're gonna have two type of thoughts: either that just aim at me, or you're just gonna have that thought to say, well, this is a class that will heal me up.
 
-*[[51:33](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3093s)]* **In The News: The same video: "Just for him to live his position without you trying to perfect it."** — Stop right there. A lot of time what's going on in the marriage, like our sisters, the way they brought up, they brought up crazy in the first place. Now they have kids with no instructions how to have children. In her own mind she thinks she loved that man, but she don't know the meaning of love. What is the meaning of love? What is it to love a man? She don't have no counsel. She watched a lot of soap opera, a lot of music, emotional music. She watched all that, that's her mind.
+*[[51:25](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3085s)]* **In The News: The same video: "Just for him to live his position without you trying to perfect it."** — Stop right there. A lot of time what's going on in the marriage, like our sisters, the way they brought up, they brought up crazy in the first place. Now they have kids with no instructions how to have children. In her own mind she thinks she loved that man, but she don't know the meaning of love. What is the meaning of love? What is it to love a man? She don't have no counsel. She watched a lot of soap opera, a lot of music, emotional music. She watched all that, that's her mind.
 
-**[2 Samuel 6:20-23](/bible/2-samuel/6#v20)**  *[[53:14](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3194s)]*
+**[2 Samuel 6:20-23](/bible/2-samuel/6#v20)**  *[[53:18](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3198s)]*
 
 > <sup>[20](/bible/2-samuel/6#v20)</sup> Then David returned to bless his household. And Michal the daughter of Saul came out to meet David, and said, How glorious was the king of Israel to day, who uncovered himself to day in the eyes of the handmaids of his servants, as one of the vain fellows shamelessly uncovereth himself!
 
@@ -224,12 +224,12 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - Six seven eight month, a year, so what you expect from him? So now their sister at their job noticed their brother. Are you married? Is that your wife or something, or your kids? That's how the conversation always start. The next time you know, you're in the bed. But that same brother, that same sister will tell you that they got this. I don't need to come before leadership, I got this. But now look where you at, because we don't pay attention to these scriptures.
 
 
-**[1 Peter 1:6](/bible/1-peter/1#v6)**  *[[1:05:05](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3905s)]*
+**[1 Peter 1:6](/bible/1-peter/1#v6)**  *[[1:05:24](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3924s)]*
 
 > <sup>[6](/bible/1-peter/1#v6)</sup> Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:
 
 
-**[2 Peter 2:9](/bible/2-peter/2#v9)**  *[[1:05:05](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3905s)]*
+**[2 Peter 2:9](/bible/2-peter/2#v9)**  *[[1:05:55](https://www.youtube.com/watch?v=-c2W6uSWliU&t=3955s)]*
 
 > <sup>[9](/bible/2-peter/2#v9)</sup> The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished:
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - The Lord always gonna make a way when you study. The Lord always gonna make a way when you keep his commitment. It's always a way. Because you don't acknowledge the way, that don't mean the door was never there.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:11:01](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4261s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:11:37](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4297s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - The person you've been in the world know you, same way you know him. He know your weak points. You think you that strong, sis? You're not strong at all. You are open gate. I know a sister that's a third fornication in the body with fringes. Because they don't think about this scripture right here.
 
 
-**[Acts 14:23](/bible/acts/14#v23)**  *[[1:13:28](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4408s)]*
+**[Acts 14:23](/bible/acts/14#v23)**  *[[1:14:10](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4450s)]*
 
 > <sup>[23](/bible/acts/14#v23)</sup> And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - on whom they believed: So the spirit of God may come upon them, then they may do the works. Do you worship your own thought or your own imagination, what's popping up in here, or do you want to really serve God the proper way? There's a lot of tools given to us for us to follow.
 
 
-**[2 Corinthians 2:9-11](/bible/2-corinthians/2#v9)**  *[[1:15:21](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4521s)]*
+**[2 Corinthians 2:9-11](/bible/2-corinthians/2#v9)**  *[[1:16:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4562s)]*
 
 > <sup>[9](/bible/2-corinthians/2#v9)</sup> For to this end also did I write, that I might know the proof of you, whether ye be obedient in all things.
 >
@@ -275,16 +275,16 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 
 *[[1:17:51](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4671s)]* **In The News: A video on the devices set against us: "Since 1400: slavery, treaties, genocide, Manifest Destiny, Trail of Tears, Dred Scott."** — You would think the white men is being fair. You see all these devices is against us. Then they tell you to move on. Discrimination, you see that, these are devices. Poor schooling: how could you believe your enemy to give you good schooling? Underemployment, that's us. Standardized tests, school to prison pipeline. We're not ignorance of these devices. Nah, they've been work on you all your life. Racial profile: now you too black, that's it. We want you to just treat your hair and look just like white folks. Then the same white folks will come and tell you that move on, but he set so many devices against us. So now you have us believe in his democracy, now you need to vote to change things, but nothing changed.
 
-*[[1:21:12](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4872s)]* **In The News: Martin Luther King: "America freed the slaves in 1863 through the Emancipation Proclamation of Abraham Lincoln but gave the slaves no land."** — Then how the hell you free somebody with no money, no land? Do you really free that person? No sir. At least give some. But America tell us we free, but he didn't give us nothing. So is another word, is playing with words: come back and work for me but I'm gonna make you believe you are free. But you have not been free brothers and sisters. What gonna make you free is this.
+*[[1:22:45](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4965s)]* **In The News: Martin Luther King: "America freed the slaves in 1863 through the Emancipation Proclamation of Abraham Lincoln but gave the slaves no land."** — Then how the hell you free somebody with no money, no land? Do you really free that person? No sir. At least give some. But America tell us we free, but he didn't give us nothing. So is another word, is playing with words: come back and work for me but I'm gonna make you believe you are free. But you have not been free brothers and sisters. What gonna make you free is this.
 
-**[John 8:32](/bible/john/8#v32)**  *[[1:22:57](https://www.youtube.com/watch?v=-c2W6uSWliU&t=4977s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[1:23:46](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5026s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - And ye shall know the truth, and the truth shall make you free: The truth gonna make you free. Now let's look at what is the truth that's gonna make you free, because a lot of people tell you that Islam got truth in it, Christianity got truth in it, Buddha have truth in it.
 
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:23:52](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5032s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[1:25:35](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5135s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
@@ -295,9 +295,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 - Where is Christmas in the Bible? We learned it in Jeremiah: we're not supposed to keep this custom. A Christian man opened the Bible for years, never find Jeremiah 10.
 
 
-*[[1:26:12](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5172s)]* **In The News: Martin Luther King: "White Americans tell the Negro to lift himself by his own bootstraps."** — Let me think about it: if you have to do all you can, you have to have tools to do all you can. You want to do for yourself, but it's so many doors that's closed. There's so many trap they're set against us. Now our own children marry them, now they become Gods to us. The enemy that whip your people, that enemy that destroyed the mind of your people physically, mentally, and now you're gonna marry them? You thinking white folks change? White folks does not change.
+*[[1:27:17](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5237s)]* **In The News: Martin Luther King: "White Americans tell the Negro to lift himself by his own bootstraps."** — Let me think about it: if you have to do all you can, you have to have tools to do all you can. You want to do for yourself, but it's so many doors that's closed. There's so many trap they're set against us. Now our own children marry them, now they become Gods to us. The enemy that whip your people, that enemy that destroyed the mind of your people physically, mentally, and now you're gonna marry them? You thinking white folks change? White folks does not change.
 
-**[Genesis 4:3-11](/bible/genesis/4#v3)**  *[[1:28:48](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5328s)]*
+**[Genesis 4:3-11](/bible/genesis/4#v3)**  *[[1:29:20](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5360s)]*
 
 > <sup>[3](/bible/genesis/4#v3)</sup> And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the Lord.
 >
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "prayer", "satan"]
 
 <div class="reading">
 
-Reading from The definition of democracy  *[[1:36:58](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5818s)]*
+Reading from The definition of democracy  *[[1:37:17](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5837s)]*
 
 > Democracy: a system of government by the whole population or all the eligible members of a state, typically through elected representatives.
 
@@ -343,7 +343,7 @@ Reading from The definition of democracy  *[[1:36:58](https://www.youtube.com/wa
 </div>
 
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[1:39:23](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5963s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[1:39:24](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5964s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
@@ -352,7 +352,7 @@ Reading from The definition of democracy  *[[1:36:58](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from The 10 most influential spiritual leaders around the world  *[[1:39:23](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5963s)]*
+Reading from The 10 most influential spiritual leaders around the world  *[[1:39:42](https://www.youtube.com/watch?v=-c2W6uSWliU&t=5982s)]*
 
 > The 10 most influential spiritual leaders around the world. One, Deepak Chopra.
 
@@ -369,7 +369,7 @@ Reading from The 10 most influential spiritual leaders around the world  *[[1:39
 </div>
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:40:34](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6034s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:41:11](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6071s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -378,7 +378,7 @@ Reading from The 10 most influential spiritual leaders around the world  *[[1:39
 
 <div class="reading">
 
-Reading from The 10 most influential spiritual leaders around the world (continued)  *[[1:41:29](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6089s)]*
+Reading from The 10 most influential spiritual leaders around the world (continued)  *[[1:41:51](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6111s)]*
 
 > Number six, Eckhart Tolle.
 
@@ -399,7 +399,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 </div>
 
 
-**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[1:43:26](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6206s)]*
+**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[1:43:37](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6217s)]*
 
 > <sup>[11](/bible/2-corinthians/2#v11)</sup> Lest Satan should get an advantage of us: for we are not ignorant of his devices.
 
@@ -408,9 +408,9 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - for we are not ignorant of his devices: If you're not doing your job, Satan gonna send somebody else. If you talk evil of your lord, Satan gonna send a man in your way. Because you're thinking you by yourself: oh he's a, he's no good, this and that. Saying hey, I got you a good one. So you can play with your thought all you want.
 
 
-*[[1:47:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6422s)]* Remember what the title is, Brothers: the flesh profits you nothing. Is not going to profit you anything. This is what you have to fight with.
+*[[1:47:28](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6448s)]* Remember what the title is, Brothers: the flesh profits you nothing. Is not going to profit you anything. This is what you have to fight with.
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:47:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6422s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:47:52](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6472s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -423,7 +423,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - All these evil things come from within, and defile the man: I think they are 13 demon, right? Think about it.
 
 
-**[2 Esdras 6:31](/bible/2-esdras/6#v31)**  *[[1:48:07](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6487s)]*
+**[2 Esdras 6:31](/bible/2-esdras/6#v31)**  *[[1:48:48](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6528s)]*
 
 > <sup>[31](/bible/2-esdras/6#v31)</sup> If thou wilt pray yet more, and fast seven days again, I shall tell thee greater things by day than I have heard.
 
@@ -432,7 +432,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - If you're not doing that, you're watching TV. Now you wanna know why are you still watching porn? Because you don't realize the device of Satan.
 
 
-**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:49:00](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6540s)]*
+**[Joshua 1:8](/bible/joshua/1#v8)**  *[[1:49:42](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6582s)]*
 
 > <sup>[8](/bible/joshua/1#v8)</sup> This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.
 
@@ -443,21 +443,21 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - So we learn about Ezra: he's fast, and the angel said I'm gonna show you more. You read about Ezra, he did three set of seven, or four set of seven: he do seven days fast, another seven days, another seven days. Ask yourself, you already can do one day a month, you're complaining. So we got to use these custom Brothers to better our spirit. We have to be in the spirit at all time, but these are the tools to keep you there.
 
 
-**[Acts 10:30](/bible/acts/10#v30)**  *[[1:50:31](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6631s)]*
+**[Acts 10:30](/bible/acts/10#v30)**  *[[1:50:53](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6653s)]*
 
 > <sup>[30](/bible/acts/10#v30)</sup> And Cornelius said, Four days ago I was fasting until this hour; and at the ninth hour I prayed in my house, and, behold, a man stood before me in bright clothing,
 
 - Four days ago I was fasting until this hour: Cornelius from the northern kingdom. We learned something about Cornelius, what kind of brother he was. So when the Angels come to him, he was able to entertain.
 
 
-**[Acts 2:42](/bible/acts/2#v42)**  *[[1:51:20](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6680s)]*
+**[Acts 2:42](/bible/acts/2#v42)**  *[[1:51:35](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6695s)]*
 
 > <sup>[42](/bible/acts/2#v42)</sup> And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers.
 
 - and in prayers: Stay in this Doctrine and fast and pray Brothers. That's the only way you're able to overcome.
 
 
-**[Luke 5:33-35](/bible/luke/5#v33)**  *[[1:51:20](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6680s)]*
+**[Luke 5:33-35](/bible/luke/5#v33)**  *[[1:52:04](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6724s)]*
 
 > <sup>[33](/bible/luke/5#v33)</sup> And they said unto him, Why do the disciples of John fast often, and make prayers, and likewise the disciples of the Pharisees; but thine eat and drink?
 
@@ -472,7 +472,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - and then shall they fast in those days: Christ says so they may go to the routine after I'm lifting up. They have to do that.
 
 
-**[Sirach 34:26](/bible/sirach/34#v26)**  *[[1:53:05](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6785s)]*
+**[Sirach 34:26](/bible/sirach/34#v26)**  *[[1:53:42](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6822s)]*
 
 > <sup>[26](/bible/sirach/34#v26)</sup> So is it with a man that fasteth for his sins, and goeth again, and doeth the same: who will hear his prayer? or what doth his humbling profit him?
 
@@ -481,7 +481,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - or what doth his humbling profit him: Fast and praying is a form of humbling. You humble in your soul.
 
 
-**[Psalms 35:13](/bible/psalms/35#v13)**  *[[1:55:09](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6909s)]*
+**[Psalms 35:13](/bible/psalms/35#v13)**  *[[1:55:23](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6923s)]*
 
 > <sup>[13](/bible/psalms/35#v13)</sup> But as for me, when they were sick, my clothing was sackcloth: I humbled my soul with fasting; and my prayer returned into mine own bosom.
 
@@ -490,21 +490,21 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - and my prayer returned into mine own bosom: That mean that brother was not right, but we just want to use that part to showing you, in brothers and sisters sick, what we need to do. That's why we call out for prayer and fast for the brother.
 
 
-**[Tobit 12:8](/bible/tobit/12#v8)**  *[[1:56:00](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6960s)]*
+**[Tobit 12:8](/bible/tobit/12#v8)**  *[[1:56:32](https://www.youtube.com/watch?v=-c2W6uSWliU&t=6992s)]*
 
 > <sup>[8](/bible/tobit/12#v8)</sup> Prayer is good with fasting and alms and righteousness. A little with righteousness is better than much with unrighteousness. It is better to give alms than to lay up gold:
 
 - Prayer is good with fasting and alms and righteousness: Some of you are very stingy. He tell you what is good for you.
 
 
-**[Matthew 17:21](/bible/matthew/17#v21)**  *[[1:56:57](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7017s)]*
+**[Matthew 17:21](/bible/matthew/17#v21)**  *[[1:57:39](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7059s)]*
 
 > <sup>[21](/bible/matthew/17#v21)</sup> Howbeit this kind goeth not out but by prayer and fasting.
 
 - Howbeit this kind goeth not out but by prayer and fasting: That's for the brother or the sister that fast and pray, feel like I'm still fighting the demon. Christ is telling us some demon in us, if we want to get rid of it, how do we get rid of it? But if you don't keep the commandment, how good is you praying, fast?
 
 
-**[Luke 2:37](/bible/luke/2#v37)**  *[[1:58:00](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7080s)]*
+**[Luke 2:37](/bible/luke/2#v37)**  *[[1:58:32](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7112s)]*
 
 > <sup>[37](/bible/luke/2#v37)</sup> And she was a widow of about fourscore and four years, which departed not from the temple, but served God with fastings and prayers night and day.
 
@@ -513,21 +513,21 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - but served God with fastings and prayers night and day: We got to pray for that if we're not in that level, because what's coming in our ways brothers and sisters, we're going to have to tune to the spirit of fast and praying. I just share with you all quick: thought is just for the second, then already thought of evil. So it's showing you how do you control these things.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[1:59:52](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7192s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[2:00:28](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7228s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
 - as a roaring lion, walketh about, seeking whom he may devour: If you have a line of sheep walking by, which one is looking for? He's sitting there. You see them lining up, and he's thought, he said there's going to be a dumb one. That's how you guys are when you're not keeping brothers and sisters close to you, to help you.
 
 
-**[Mark 9:29](/bible/mark/9#v29)**  *[[2:01:30](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7290s)]*
+**[Mark 9:29](/bible/mark/9#v29)**  *[[2:02:06](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7326s)]*
 
 > <sup>[29](/bible/mark/9#v29)</sup> And he said unto them, This kind can come forth by nothing, but by prayer and fasting.
 
 - This kind can come forth by nothing, but by prayer and fasting: You see how clear it is. There's nothing you can do for this kind to come out but by fast and praying.
 
 
-**[Isaiah 3:9](/bible/isaiah/3#v9)**  *[[2:02:32](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7352s)]*
+**[Isaiah 3:9](/bible/isaiah/3#v9)**  *[[2:02:53](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7373s)]*
 
 > <sup>[9](/bible/isaiah/3#v9)</sup> The shew of their countenance doth witness against them; and they declare their sin as Sodom, they hide it not. Woe unto their soul! for they have rewarded evil unto themselves.
 
@@ -538,7 +538,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - Be very very very mindful Brothers. This truth is all about you being aware. You have to be aware of what's going on man, because if you're not aware what's going on, it's easy for Satan to grab you up.
 
 
-**[Deuteronomy 15:9](/bible/deuteronomy/15#v9)**  *[[2:04:10](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7450s)]*
+**[Deuteronomy 15:9](/bible/deuteronomy/15#v9)**  *[[2:04:34](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7474s)]*
 
 > <sup>[9](/bible/deuteronomy/15#v9)</sup> Beware that there be not a thought in thy wicked heart, saying, The seventh year, the year of release, is at hand; and thine eye be evil against thy poor brother, and thou givest him nought; and he cry unto the Lord against thee, and it be sin unto thee.
 
@@ -547,7 +547,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - and thine eye be evil against thy poor brother, and thou givest him nought: We just talked about that earlier: seven years, supposed to let your brother go free, then he like nah, you're gonna send him with nothing. That's evil thought. We have to be aware of these thoughts. If a brother worked for you, pay him. If a sister worked for you, pay him. Just don't let your thoughts have you deal evil with their sister, evil with their brother.
 
 
-**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[2:08:12](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7692s)]*
+**[Psalms 50:16-17](/bible/psalms/50#v16)**  *[[2:08:21](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7701s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 
@@ -560,7 +560,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 - At the end of the day we're gonna have to get our mind right. When we get our mind right, we're able to deal with one another man.
 
 
-**[Genesis 50:20](/bible/genesis/50#v20)**  *[[2:09:01](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7741s)]*
+**[Genesis 50:20](/bible/genesis/50#v20)**  *[[2:10:02](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7802s)]*
 
 > <sup>[20](/bible/genesis/50#v20)</sup> But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.
 
@@ -569,7 +569,7 @@ Reading from The 10 most influential spiritual leaders around the world (continu
 
 ## In Closing
 
-*[[2:10:38](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7838s)]* We're giving you the tools to control your thoughts, how to deal with your thoughts. Then in the morning Cap is telling how to deal in the spirit, and how the nation going to be paid for what they did, then who are the chosen people, who are the Saints. Then Bishop is coming right after me. Bishop Kani is gonna keep on feeding you with that knowledge to get you ready. You got to understand something in this truth: everything leadership is teaching, what we really trying to show you, we trying to warn you. Every class is warning. If you are in a mix of that, fix that quickly. But don't ignore this class talking about that's not for me. These whole things in the Sabbath, you got four different teaching, but it's really not different teaching: is to save our soul. Now we understand we got to be sober, we got to fast and pray for it. The Lord may reveal what kind of person I am. Lord, show it to me. But a lot of us, we deny who we are. We are what we are, evil being. You have to accept that, be able to be healing. When we're going to confess it? Yeah, I did lie to you, I apologize. We say shalom family.
+*[[2:11:06](https://www.youtube.com/watch?v=-c2W6uSWliU&t=7866s)]* We're giving you the tools to control your thoughts, how to deal with your thoughts. Then in the morning Cap is telling how to deal in the spirit, and how the nation going to be paid for what they did, then who are the chosen people, who are the Saints. Then Bishop is coming right after me. Bishop Kani is gonna keep on feeding you with that knowledge to get you ready. You got to understand something in this truth: everything leadership is teaching, what we really trying to show you, we trying to warn you. Every class is warning. If you are in a mix of that, fix that quickly. But don't ignore this class talking about that's not for me. These whole things in the Sabbath, you got four different teaching, but it's really not different teaching: is to save our soul. Now we understand we got to be sober, we got to fast and pray for it. The Lord may reveal what kind of person I am. Lord, show it to me. But a lot of us, we deny who we are. We are what we are, evil being. You have to accept that, be able to be healing. When we're going to confess it? Yeah, I did lie to you, I apologize. We say shalom family.
 
 ---
 

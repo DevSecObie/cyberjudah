@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "health", "leadership", "sexual-purity", "substa
 
 ## Introduction
 
-*[[15:06](https://www.youtube.com/watch?v=uPTibewTyqY&t=906s)]* Shalom brothers and sisters, Most High in Christ bless you all. It's great to be here in Raleigh, North Carolina, this town called Benson. This afternoon's class, the title is The Lust of Other Things: The Physicians' Treatment. Now Physicians, you see how it's spelled, it's spelled properly, but I wanted to make the point that I put the apostrophe after the S because I'm not talking about one. For your grammar folks, the Physicians, because there's multiples of us. Every school, every sanctuary has an elder or leader in it, and those leaders are physicians in a sense, and we're going to talk about that. If we don't understand how to keep the unity and keep the nation in order and keep it together in unity, everything else falls apart. Fatherhood is really the beginning of everything.
+*[[15:13](https://www.youtube.com/watch?v=uPTibewTyqY&t=913s)]* Shalom brothers and sisters, Most High in Christ bless you all. It's great to be here in Raleigh, North Carolina, this town called Benson. This afternoon's class, the title is The Lust of Other Things: The Physicians' Treatment. Now Physicians, you see how it's spelled, it's spelled properly, but I wanted to make the point that I put the apostrophe after the S because I'm not talking about one. For your grammar folks, the Physicians, because there's multiples of us. Every school, every sanctuary has an elder or leader in it, and those leaders are physicians in a sense, and we're going to talk about that. If we don't understand how to keep the unity and keep the nation in order and keep it together in unity, everything else falls apart. Fatherhood is really the beginning of everything.
 
 ## Scriptures Opened
 
-**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[24:17](https://www.youtube.com/watch?v=uPTibewTyqY&t=1457s)]*
+**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[25:24](https://www.youtube.com/watch?v=uPTibewTyqY&t=1524s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "health", "leadership", "sexual-purity", "substa
 
 <div class="reading">
 
-Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=uPTibewTyqY&t=2064s)]*
+Reading from Definition: *physician*  *[[34:41](https://www.youtube.com/watch?v=uPTibewTyqY&t=2081s)]*
 
 > Physician: a person qualified to practice medicine.
 
@@ -71,7 +71,7 @@ Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Matthew 9:9-12](/bible/matthew/9#v9)**  *[[35:18](https://www.youtube.com/watch?v=uPTibewTyqY&t=2118s)]*
+**[Matthew 9:9-12](/bible/matthew/9#v9)**  *[[36:09](https://www.youtube.com/watch?v=uPTibewTyqY&t=2169s)]*
 
 > <sup>[9](/bible/matthew/9#v9)</sup> And as Jesus passed forth from thence, he saw a man, named Matthew, sitting at the receipt of custom: and he saith unto him, Follow me. And he arose, and followed him.
 
@@ -96,7 +96,7 @@ Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=
 - But they that are sick: So Matthew was a publican, and Christ was basically saying he was sick. A tax collector is definitely more honorable than somebody that's selling drugs, but they both fall short of the glory of the Most High in terms of keeping God's commandments, so therefore we're still sick.
 
 
-**[Luke 3:12-14](/bible/luke/3#v12)**  *[[39:26](https://www.youtube.com/watch?v=uPTibewTyqY&t=2366s)]*
+**[Luke 3:12-14](/bible/luke/3#v12)**  *[[40:07](https://www.youtube.com/watch?v=uPTibewTyqY&t=2407s)]*
 
 > <sup>[12](/bible/luke/3#v12)</sup> Then came also publicans to be baptized, and said unto him, Master, what shall we do?
 
@@ -119,7 +119,7 @@ Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=
 - Be content with your wages: Because that's the law. So they were being taught these things. So that's what cleaned them up.
 
 
-**[Matthew 9:11-12](/bible/matthew/9#v11)**  *[[42:25](https://www.youtube.com/watch?v=uPTibewTyqY&t=2545s)]*
+**[Matthew 9:11-12](/bible/matthew/9#v11)**  *[[43:12](https://www.youtube.com/watch?v=uPTibewTyqY&t=2592s)]*
 
 > <sup>[11](/bible/matthew/9#v11)</sup> And when the Pharisees saw it, they said unto his disciples, Why eateth your Master with publicans and sinners?
 
@@ -134,7 +134,7 @@ Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=
 - They that be whole need not a physician: Every leader in Israel have done classes on this, the stuff that I'm talking about, but I recollect recently Captain Pallu, he did some subjects on Fix Your Face that dealt with these kinds of things, addictions and stuff. You got to go and walk with him, so to speak. Follow why he went there and have that discussion, open up those channels to find out. And most of the time they'll level with you. Then you can understand how to apply the medicine from that medicine cabinet, the Bible, and give them the proper dosage to turn Matthew into one of the disciples.
 
 
-**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[48:28](https://www.youtube.com/watch?v=uPTibewTyqY&t=2908s)]*
+**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[48:59](https://www.youtube.com/watch?v=uPTibewTyqY&t=2939s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 
@@ -147,21 +147,21 @@ Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=
     That's what Revelation 7:9 is talking about, and they made their robes white because they repented. They was cleansed of their sins. They were healed because the physicians understood how to apply the medicine to heal these people.
 
 
-*[[49:25](https://www.youtube.com/watch?v=uPTibewTyqY&t=2965s)]* We need to make sure that we keep our congregants from getting sick again. The physician's job is to do his best to make sure that our brothers and our sisters stay away from the things that got them in trouble in the first place, and that's what makes leadership difficult. They literally have to set up a team, a medical team, and confer with their teams often.
+*[[50:03](https://www.youtube.com/watch?v=uPTibewTyqY&t=3003s)]* We need to make sure that we keep our congregants from getting sick again. The physician's job is to do his best to make sure that our brothers and our sisters stay away from the things that got them in trouble in the first place, and that's what makes leadership difficult. They literally have to set up a team, a medical team, and confer with their teams often.
 
 *[[53:03](https://www.youtube.com/watch?v=uPTibewTyqY&t=3183s)]* **In The News: A video of a man he calls Gil: "Leadership really should be sculpted by them, those who create the leader. I don't think that the leader should ride into town like Clint Eastwood and rescue and solve the problem. I think the people have to organize and create a leader."** — Everything that he's saying is on point. If I'm in the ghetto struggling with drugs and so forth, you can't come from Beverly Hills and tell me anything. You can't tell me say no to drugs. I need somebody that's going to be before me that understands my situation. That's what Gil is saying. And we as physicians, we've been through it. If we've survived it, we better chances that we could tell you how to get out of it.
 
-*[[55:47](https://www.youtube.com/watch?v=uPTibewTyqY&t=3347s)]* When we do the youth violence conflict resolution seminars, excellent program, that again is another level of administering medicine. Within that program you're not only dealing with the scriptures at the back end, you're also dealing with the conditions that brought on the violence in the first place. So sometimes we have to broaden our thinking and understand that it ain't just, like as we say, read the scriptures. It's the scriptures and the application of the scriptures. Study, pray and apply.
+*[[55:54](https://www.youtube.com/watch?v=uPTibewTyqY&t=3354s)]* When we do the youth violence conflict resolution seminars, excellent program, that again is another level of administering medicine. Within that program you're not only dealing with the scriptures at the back end, you're also dealing with the conditions that brought on the violence in the first place. So sometimes we have to broaden our thinking and understand that it ain't just, like as we say, read the scriptures. It's the scriptures and the application of the scriptures. Study, pray and apply.
 
-*[[59:18](https://www.youtube.com/watch?v=uPTibewTyqY&t=3558s)]* **In The News: Gil, in the video: "That's what happened in Montgomery. Poor people got together and anointed the leadership. Too many people think that leadership is somebody who announces that they're going to run and lead and they get appointed to some job, but that is not really healthy leadership, I think, especially for an oppressed people."** — That's the reason why your vote don't mean nothing. These people that's sitting up there talking about ruling over you, they not even visiting your neighborhoods. In reality, they only come there when they want you to vote for them. That's our job, to resonate with you. That's the reason why you have to have your own come before you, that been through the stuff that you've been through, that could talk about the experiences that you're going through, that know how to get to the cure.
+*[[59:57](https://www.youtube.com/watch?v=uPTibewTyqY&t=3597s)]* **In The News: Gil, in the video: "That's what happened in Montgomery. Poor people got together and anointed the leadership. Too many people think that leadership is somebody who announces that they're going to run and lead and they get appointed to some job, but that is not really healthy leadership, I think, especially for an oppressed people."** — That's the reason why your vote don't mean nothing. These people that's sitting up there talking about ruling over you, they not even visiting your neighborhoods. In reality, they only come there when they want you to vote for them. That's our job, to resonate with you. That's the reason why you have to have your own come before you, that been through the stuff that you've been through, that could talk about the experiences that you're going through, that know how to get to the cure.
 
-*[[1:02:48](https://www.youtube.com/watch?v=uPTibewTyqY&t=3768s)]* Christ came from us, and it's important to know that too. They try to separate Christ from your condition. He didn't come from Beverly Hills.
+*[[1:02:57](https://www.youtube.com/watch?v=uPTibewTyqY&t=3777s)]* Christ came from us, and it's important to know that too. They try to separate Christ from your condition. He didn't come from Beverly Hills.
 
-*[[1:03:26](https://www.youtube.com/watch?v=uPTibewTyqY&t=3806s)]* **In The News: Gil, in the video: "What is the responsibility of a leader? It is to be faithful to the people who gave them the assignment of leadership. I think that it's very difficult because you have to be able to withstand a lot of temptation."** — Leadership have to be able to withstand a lot of temptation, because the enemy of you is the enemy to your leader. You have some people say that I want IUIC destroyed, to show you that these don't give a damn about the people. I said okay, if you destroy the leadership that's dealing with all of these people, what the hell is going to happen with the people? You ain't going to do nothing but use and abuse the hell out of them. We never wish to take down somebody else's congregation, never.
+*[[1:03:30](https://www.youtube.com/watch?v=uPTibewTyqY&t=3810s)]* **In The News: Gil, in the video: "What is the responsibility of a leader? It is to be faithful to the people who gave them the assignment of leadership. I think that it's very difficult because you have to be able to withstand a lot of temptation."** — Leadership have to be able to withstand a lot of temptation, because the enemy of you is the enemy to your leader. You have some people say that I want IUIC destroyed, to show you that these don't give a damn about the people. I said okay, if you destroy the leadership that's dealing with all of these people, what the hell is going to happen with the people? You ain't going to do nothing but use and abuse the hell out of them. We never wish to take down somebody else's congregation, never.
 
-*[[1:06:29](https://www.youtube.com/watch?v=uPTibewTyqY&t=3989s)]* **In The News: Gil, in the video: "All of us are mortal, and whatever our gender, the seduction, the temptation out here is awesome, and you have to be mindful of that going into the position."** — Leaders have to be mindful of the temptation before they even get in the seat. You have to understand what your role is and do not deviate from the assignment that you were given to be over God's people. So whenever the temptations come up, I let the fear of the Most High keep me in check. But it's very difficult. Some people don't last too long when it comes to these kinds of things.
+*[[1:07:17](https://www.youtube.com/watch?v=uPTibewTyqY&t=4037s)]* **In The News: Gil, in the video: "All of us are mortal, and whatever our gender, the seduction, the temptation out here is awesome, and you have to be mindful of that going into the position."** — Leaders have to be mindful of the temptation before they even get in the seat. You have to understand what your role is and do not deviate from the assignment that you were given to be over God's people. So whenever the temptations come up, I let the fear of the Most High keep me in check. But it's very difficult. Some people don't last too long when it comes to these kinds of things.
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:08:20](https://www.youtube.com/watch?v=uPTibewTyqY&t=4100s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:08:28](https://www.youtube.com/watch?v=uPTibewTyqY&t=4108s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -174,7 +174,7 @@ Reading from Definition: *physician*  *[[34:24](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from An article on overeating: *Is your binge eating out of control?*  *[[1:10:03](https://www.youtube.com/watch?v=uPTibewTyqY&t=4203s)]*
+Reading from An article on overeating: *Is your binge eating out of control?*  *[[1:10:49](https://www.youtube.com/watch?v=uPTibewTyqY&t=4249s)]*
 
 > Is your binge eating out of control?
 
@@ -195,9 +195,9 @@ Reading from An article on overeating: *Is your binge eating out of control?*  *
 </div>
 
 
-*[[1:16:54](https://www.youtube.com/watch?v=uPTibewTyqY&t=4614s)]* **In The News: Gil, in the video: "You have to be mindful of that going into the position, that leadership is also very painful."** — He said leadership is very painful. Here's why it's painful.
+*[[1:17:50](https://www.youtube.com/watch?v=uPTibewTyqY&t=4670s)]* **In The News: Gil, in the video: "You have to be mindful of that going into the position, that leadership is also very painful."** — He said leadership is very painful. Here's why it's painful.
 
-**[Hebrews 13:17-18](/bible/hebrews/13#v17)**  *[[1:17:57](https://www.youtube.com/watch?v=uPTibewTyqY&t=4677s)]*
+**[Hebrews 13:17-18](/bible/hebrews/13#v17)**  *[[1:18:49](https://www.youtube.com/watch?v=uPTibewTyqY&t=4729s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -220,7 +220,7 @@ Reading from An article on overeating: *Is your binge eating out of control?*  *
 - Willing to live honestly: And that's what it takes to be a leader. You have to be willing to live honestly. Integrity, that's a big thing with me. Have a record of integrity and stand up for the right things. Stand up for these commandments. Stand up and deal with your own self and deal with your people in righteousness.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:27:42](https://www.youtube.com/watch?v=uPTibewTyqY&t=5262s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:28:27](https://www.youtube.com/watch?v=uPTibewTyqY&t=5307s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 >
@@ -235,11 +235,11 @@ Reading from An article on overeating: *Is your binge eating out of control?*  *
 - But ye are justified in the name of the Lord Jesus: The Christ. This is us being able to give a good report, because you were cleaned up. We were able to give an account with joy because these brothers and sisters repented. That's the job of a physician.
 
 
-*[[1:31:18](https://www.youtube.com/watch?v=uPTibewTyqY&t=5478s)]* The problems that we encounter are complex. We are dealing with people who have deeply seated sins, and those sins lay dormant until they are triggered by either congregational trials. Remember, we had Bishop had a class, Three Trials of Faith. One of those trials is going to trigger something that's not right in you, and you won't even really see it until that particular thing comes up. The Most High is going to put us in situations that's going to test us so that it can reveal what we got in us, and once that's revealed, then you can get the help.
+*[[1:31:25](https://www.youtube.com/watch?v=uPTibewTyqY&t=5485s)]* The problems that we encounter are complex. We are dealing with people who have deeply seated sins, and those sins lay dormant until they are triggered by either congregational trials. Remember, we had Bishop had a class, Three Trials of Faith. One of those trials is going to trigger something that's not right in you, and you won't even really see it until that particular thing comes up. The Most High is going to put us in situations that's going to test us so that it can reveal what we got in us, and once that's revealed, then you can get the help.
 
-*[[1:35:01](https://www.youtube.com/watch?v=uPTibewTyqY&t=5701s)]* The sanctuary is not for you to sit here for years and years harboring them demons and secretly committing sin. Check out how you feel when certain subjects come up. Examine what goes on in your spirit when you're around certain situations, and then you ask yourself, is this something that I need to work on?
+*[[1:35:29](https://www.youtube.com/watch?v=uPTibewTyqY&t=5729s)]* The sanctuary is not for you to sit here for years and years harboring them demons and secretly committing sin. Check out how you feel when certain subjects come up. Examine what goes on in your spirit when you're around certain situations, and then you ask yourself, is this something that I need to work on?
 
-**[Mark 4:13-19](/bible/mark/4#v13)**  *[[1:37:11](https://www.youtube.com/watch?v=uPTibewTyqY&t=5831s)]*
+**[Mark 4:13-19](/bible/mark/4#v13)**  *[[1:37:43](https://www.youtube.com/watch?v=uPTibewTyqY&t=5863s)]*
 
 > <sup>[13](/bible/mark/4#v13)</sup> And he said unto them, Know ye not this parable? and how then will ye know all parables?
 
@@ -288,37 +288,37 @@ Reading from An article on overeating: *Is your binge eating out of control?*  *
 
 *[[1:51:38](https://www.youtube.com/watch?v=uPTibewTyqY&t=6698s)]* **In The News: A video on porn addiction: "People watch porn at some point in their lives, but when does watching porn cross the line and become an addiction? Our desire for connection and validation is human."** — I know that there's people that struggle with this, and very seldom do you get people that'll come right out and say it, but this particular habit is terrible. You won't even recognize how much destruction you bringing to not only yourself, you bring to your family, you bring to everything around you.
 
-*[[1:53:10](https://www.youtube.com/watch?v=uPTibewTyqY&t=6790s)]* **In The News: The video: "But consuming pornography, especially to the point of addiction, becomes a slippery slope."** — It's bad off the rip, because you ain't supposed to be looking at no naked bodies doing all that. That's just wicked as hell. I remember Bishop said something that should make you brothers, or perhaps anybody that's hooked on that thing, think about that and be like wait a minute, something's wrong with me. How in the world could you be sitting looking at, and you ain't even thinking about it, you watching another man's rod?
+*[[1:53:12](https://www.youtube.com/watch?v=uPTibewTyqY&t=6792s)]* **In The News: The video: "But consuming pornography, especially to the point of addiction, becomes a slippery slope."** — It's bad off the rip, because you ain't supposed to be looking at no naked bodies doing all that. That's just wicked as hell. I remember Bishop said something that should make you brothers, or perhaps anybody that's hooked on that thing, think about that and be like wait a minute, something's wrong with me. How in the world could you be sitting looking at, and you ain't even thinking about it, you watching another man's rod?
 
-*[[1:55:30](https://www.youtube.com/watch?v=uPTibewTyqY&t=6930s)]* **In The News: The video: "What starts as a seemingly harmless activity can have destructive long-term..."** — You thought it was harmless. The way the things sometimes work, you get somebody on your job, you get somebody at your school if you're in school, they'll show you, hey take a look at this, and get you to watch it, and that's rewiring your brain. Flee from sin as if from a serpent. Before the serpent even get in the room you better be running, cuz the moment it gets in and you talk about how pretty the snake is, you going to get bit.
+*[[1:56:00](https://www.youtube.com/watch?v=uPTibewTyqY&t=6960s)]* **In The News: The video: "What starts as a seemingly harmless activity can have destructive long-term..."** — You thought it was harmless. The way the things sometimes work, you get somebody on your job, you get somebody at your school if you're in school, they'll show you, hey take a look at this, and get you to watch it, and that's rewiring your brain. Flee from sin as if from a serpent. Before the serpent even get in the room you better be running, cuz the moment it gets in and you talk about how pretty the snake is, you going to get bit.
 
-*[[1:58:21](https://www.youtube.com/watch?v=uPTibewTyqY&t=7101s)]* **In The News: The video: "You might come across sexually explicit content through movies, social media, pop-up ads, friends and peer pressure as well."** — All of this is happening on your phones, and it ain't by accident. It's actually given to you to keep you in sin. The algorithms, all of those things are designed to keep you bottled up in sin, traps and vices. Pornography is Satan's device, and we're not supposed to be ignorant to those devices.
+*[[1:58:36](https://www.youtube.com/watch?v=uPTibewTyqY&t=7116s)]* **In The News: The video: "You might come across sexually explicit content through movies, social media, pop-up ads, friends and peer pressure as well."** — All of this is happening on your phones, and it ain't by accident. It's actually given to you to keep you in sin. The algorithms, all of those things are designed to keep you bottled up in sin, traps and vices. Pornography is Satan's device, and we're not supposed to be ignorant to those devices.
 
-*[[1:59:57](https://www.youtube.com/watch?v=uPTibewTyqY&t=7197s)]* **In The News: The video: "Stage two: regular consumption. In this stage what started as curiosity now becomes a regular habit. It either becomes part of your daily routine or a way to escape boredom, stress or difficult emotion."** — This stuff seeps in and it begins to replace regular activities. People say when they bored they go eat, when they bored they go watch porn. As physicians, we have to come up with things to keep people out of trouble. Occupy your time, organize your time in righteousness. That'll keep you out of trouble.
+*[[1:59:52](https://www.youtube.com/watch?v=uPTibewTyqY&t=7192s)]* **In The News: The video: "Stage two: regular consumption. In this stage what started as curiosity now becomes a regular habit. It either becomes part of your daily routine or a way to escape boredom, stress or difficult emotion."** — This stuff seeps in and it begins to replace regular activities. People say when they bored they go eat, when they bored they go watch porn. As physicians, we have to come up with things to keep people out of trouble. Occupy your time, organize your time in righteousness. That'll keep you out of trouble.
 
-*[[2:02:06](https://www.youtube.com/watch?v=uPTibewTyqY&t=7326s)]* **In The News: The video: "At this stage, the brain develops tolerance, much like substance abuse."** — In other words, when you first got it, the brain somewhat rejected it. The brain said you know what, this ain't right, but I'm intrigued because my dopamine is being stimulated. The physicians are supposed to pull you out of it, do their best to pull you out of it before you hurt yourself.
+*[[2:02:20](https://www.youtube.com/watch?v=uPTibewTyqY&t=7340s)]* **In The News: The video: "At this stage, the brain develops tolerance, much like substance abuse."** — In other words, when you first got it, the brain somewhat rejected it. The brain said you know what, this ain't right, but I'm intrigued because my dopamine is being stimulated. The physicians are supposed to pull you out of it, do their best to pull you out of it before you hurt yourself.
 
-*[[2:02:55](https://www.youtube.com/watch?v=uPTibewTyqY&t=7375s)]* **In The News: The video: "You may need to watch more or increasingly explicit content to feel the same level of excitement."** — That's how drugs work. At first you just see a man and a woman doing their thing. After a while that gets boring to you. Now you have to add more spice to it. That's exactly why Leviticus 18 is there. All of that stuff is in there for a reason, because people are doing these things, and you think it's okay, just like they thought abortion was okay.
+*[[2:03:34](https://www.youtube.com/watch?v=uPTibewTyqY&t=7414s)]* **In The News: The video: "You may need to watch more or increasingly explicit content to feel the same level of excitement."** — That's how drugs work. At first you just see a man and a woman doing their thing. After a while that gets boring to you. Now you have to add more spice to it. That's exactly why Leviticus 18 is there. All of that stuff is in there for a reason, because people are doing these things, and you think it's okay, just like they thought abortion was okay.
 
-*[[2:06:28](https://www.youtube.com/watch?v=uPTibewTyqY&t=7588s)]* **In The News: The video: "Stage three: problematic consumption. The effects begin to creep into other aspects of life. This is where porn starts to interfere with daily life."** — We actually had to bust a guy that was actually in his office. He done forgot to do the work. He's up there at the damn computer in the nastiness. We had to call the IT people. They went, hit the cookies, and found out that this dude been doing this dag on thing for damn near a year.
+*[[2:07:13](https://www.youtube.com/watch?v=uPTibewTyqY&t=7633s)]* **In The News: The video: "Stage three: problematic consumption. The effects begin to creep into other aspects of life. This is where porn starts to interfere with daily life."** — We actually had to bust a guy that was actually in his office. He done forgot to do the work. He's up there at the damn computer in the nastiness. We had to call the IT people. They went, hit the cookies, and found out that this dude been doing this dag on thing for damn near a year.
 
-*[[2:12:22](https://www.youtube.com/watch?v=uPTibewTyqY&t=7942s)]* **In The News: The video: "You spend an increasing amount of time thinking about it, seeking opportunities to watch and planning when you can get your next fix."** — Without calling any names, this was a recent situation that I had to deal with in Gastonia. This brother made a plan to leave a particular area where all of us was required to be and drive what, 200, 300 miles to get with this woman. So plans had to be made, lies had to be laid out. Had an accident on the way, risked his life, tore his car, and still made it. Lie to the cop. That's how bad this thing can go, and you don't even realize it until an event happened.
+*[[2:11:44](https://www.youtube.com/watch?v=uPTibewTyqY&t=7904s)]* **In The News: The video: "You spend an increasing amount of time thinking about it, seeking opportunities to watch and planning when you can get your next fix."** — Without calling any names, this was a recent situation that I had to deal with in Gastonia. This brother made a plan to leave a particular area where all of us was required to be and drive what, 200, 300 miles to get with this woman. So plans had to be made, lies had to be laid out. Had an accident on the way, risked his life, tore his car, and still made it. Lie to the cop. That's how bad this thing can go, and you don't even realize it until an event happened.
 
 *[[2:15:07](https://www.youtube.com/watch?v=uPTibewTyqY&t=8107s)]* **In The News: The video: "Stage five: desensitization. This leads to seeking out more extreme and potentially disturbing content to achieve the same level of satisfaction."** — Do y'all know what just happened there? Remember it started out just somebody showing you the phone. That's how every addiction works, whether it's porn, whether it's dope, all of these things that gateway into bigger situations. That's why you have to leave it alone from the very beginning.
 
-*[[2:18:16](https://www.youtube.com/watch?v=uPTibewTyqY&t=8296s)]* **In The News: The video: "Leading some to watch content that goes against your values or worse, seek illegal or morally condemnable content."** — Now you're raping children. That's what it's talking about. Now you're dealing with minors. It's going into those levels of deviance.
+*[[2:18:37](https://www.youtube.com/watch?v=uPTibewTyqY&t=8317s)]* **In The News: The video: "Leading some to watch content that goes against your values or worse, seek illegal or morally condemnable content."** — Now you're raping children. That's what it's talking about. Now you're dealing with minors. It's going into those levels of deviance.
 
-*[[2:19:03](https://www.youtube.com/watch?v=uPTibewTyqY&t=8343s)]* **In The News: Another video: "Did you know porn as an industry is bigger than the NBA, NFL and MLB combined just in America? And around $3,075 per second that the porn industry makes."** — Did y'all see them numbers? Every second the porn industry makes $3,000. That mean there's a lot of perversion all over the place that's been seriously being fed, and marriages are being destroyed. You're becoming complete pornography zombies and don't realize it. Now how do we as the physicians get into dealing with that? Find you a wife, but hopefully you ain't ruin your damn self. Brothers, lot of work.
+*[[2:19:52](https://www.youtube.com/watch?v=uPTibewTyqY&t=8392s)]* **In The News: Another video: "Did you know porn as an industry is bigger than the NBA, NFL and MLB combined just in America? And around $3,075 per second that the porn industry makes."** — Did y'all see them numbers? Every second the porn industry makes $3,000. That mean there's a lot of perversion all over the place that's been seriously being fed, and marriages are being destroyed. You're becoming complete pornography zombies and don't realize it. Now how do we as the physicians get into dealing with that? Find you a wife, but hopefully you ain't ruin your damn self. Brothers, lot of work.
 
-*[[2:21:29](https://www.youtube.com/watch?v=uPTibewTyqY&t=8489s)]* So that was pornography. Now I got another one. This one's going to make you sick in a different way: inordinate affections. To deal with somebody with pornography, that's going to take a whole lot of brainstorming. How do we get this brother or this sister off the porn, and then apply the scriptures?
+*[[2:21:49](https://www.youtube.com/watch?v=uPTibewTyqY&t=8509s)]* So that was pornography. Now I got another one. This one's going to make you sick in a different way: inordinate affections. To deal with somebody with pornography, that's going to take a whole lot of brainstorming. How do we get this brother or this sister off the porn, and then apply the scriptures?
 
-*[[2:23:08](https://www.youtube.com/watch?v=uPTibewTyqY&t=8588s)]* **In The News: Umar Johnson: "Emotionally damaged people are always sexually promiscuous. Emotionally traumatized people require constant validation from others."** — We got a lot of sisters that have been damaged this way, and the reason why I bring that up is because some brothers whose minds ain't right, they take advantage of sisters that got this kind of thing going on. The medical team have to find out and get behind what it is, and then you can bring the scriptures that forbids that. But just bringing the scriptures that forbid it does not deal with the causes that brought it on.
+*[[2:23:38](https://www.youtube.com/watch?v=uPTibewTyqY&t=8618s)]* **In The News: Umar Johnson: "Emotionally damaged people are always sexually promiscuous. Emotionally traumatized people require constant validation from others."** — We got a lot of sisters that have been damaged this way, and the reason why I bring that up is because some brothers whose minds ain't right, they take advantage of sisters that got this kind of thing going on. The medical team have to find out and get behind what it is, and then you can bring the scriptures that forbids that. But just bringing the scriptures that forbid it does not deal with the causes that brought it on.
 
 *[[2:26:37](https://www.youtube.com/watch?v=uPTibewTyqY&t=8797s)]* **In The News: A video of a mother and her daughter: "So you think it's okay for you to be pregnant by my husband?" "I didn't say it was okay. What I'm saying is he was there for me."** — That was obvious. He's sick as hell. What the hell you sleeping with this woman's daughter for? That's the obvious thing. But I'm drawing, again as a physician, dealing with the cause of it all.
 
 *[[2:31:43](https://www.youtube.com/watch?v=uPTibewTyqY&t=9103s)]* **In The News: The mother and daughter video, played again: "Tell them what you just told me."** — The fact that she's a child basically, and then you got the man that's dealing with her mother, and this is normal to her. There's something seriously wrong in her development, and that man took advantage of that thing. The difference is that we deal with it. We being physicians, we go after it and try to cure the people.
 
-**[Jeremiah 33:6](/bible/jeremiah/33#v6)**  *[[2:33:31](https://www.youtube.com/watch?v=uPTibewTyqY&t=9211s)]*
+**[Jeremiah 33:6](/bible/jeremiah/33#v6)**  *[[2:34:35](https://www.youtube.com/watch?v=uPTibewTyqY&t=9275s)]*
 
 > <sup>[6](/bible/jeremiah/33#v6)</sup> Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth.
 
@@ -327,17 +327,17 @@ Reading from An article on overeating: *Is your binge eating out of control?*  *
 - And will reveal unto them the abundance of peace and truth: Abundance of peace and truth is going to come when you understand the dangers of what you're doing, when you understand the evils of what you're doing, and then you repent and realize that there's a judgment for doing that, and that will cause you to walk right.
 
 
-*[[2:36:55](https://www.youtube.com/watch?v=uPTibewTyqY&t=9415s)]* Here's another spirit that we have. This one deals with anger. There's always an underlying cause as to why a certain level of anger comes out, and we have to examine those things. And I remember Bishop saying something like don't make long-term decisions based on short emotions, and Satan will be with you the whole trip until you do just that. So as physicians, let's get our people in, have those conversations, and find out what is the cause of these things that could really get my brother or my sister in some serious trouble.
+*[[2:37:00](https://www.youtube.com/watch?v=uPTibewTyqY&t=9420s)]* Here's another spirit that we have. This one deals with anger. There's always an underlying cause as to why a certain level of anger comes out, and we have to examine those things. And I remember Bishop saying something like don't make long-term decisions based on short emotions, and Satan will be with you the whole trip until you do just that. So as physicians, let's get our people in, have those conversations, and find out what is the cause of these things that could really get my brother or my sister in some serious trouble.
 
-*[[2:39:01](https://www.youtube.com/watch?v=uPTibewTyqY&t=9541s)]* **In The News: A video on anger: "Losing your temper is a weakness. When you lose your temper, you're showing everyone around you that you can't control yourself. Stay calm, take a step back, take a breath, get control of yourself and then proceed forward."** — That's heavy, but I'm going to say something to that. That particular thing is prevalent in damn near all of us, and I'm going to tell you why. There's a thing called misplaced aggression.
+*[[2:39:24](https://www.youtube.com/watch?v=uPTibewTyqY&t=9564s)]* **In The News: A video on anger: "Losing your temper is a weakness. When you lose your temper, you're showing everyone around you that you can't control yourself. Stay calm, take a step back, take a breath, get control of yourself and then proceed forward."** — That's heavy, but I'm going to say something to that. That particular thing is prevalent in damn near all of us, and I'm going to tell you why. There's a thing called misplaced aggression.
 
-*[[2:40:44](https://www.youtube.com/watch?v=uPTibewTyqY&t=9644s)]* **In The News: The next clip: "I really don't need you on my bumper right now, man." "Look, you angry, I get it."** — The Bible says be angry and sin not, but when something really pisses you off and you mad and you get that blind rage, trust me, I know about it. But there's an underlying cause to that. When you examine what goes on in our community, what they call black-on-black crime, that's an example. My brother just walked past me and he stepped on my shoes by accident. But because you made me look bad, you made me break my stride, I don't look cool anymore, you made me miss a step and people were looking at me, now I got to settle that with you. Well hell, watch your step,. Well don't worry, you ain't got to watch your step no more. Bam. Then Satan leaves. Now he's locked up.
+*[[2:40:37](https://www.youtube.com/watch?v=uPTibewTyqY&t=9637s)]* **In The News: The next clip: "I really don't need you on my bumper right now, man." "Look, you angry, I get it."** — The Bible says be angry and sin not, but when something really pisses you off and you mad and you get that blind rage, trust me, I know about it. But there's an underlying cause to that. When you examine what goes on in our community, what they call black-on-black crime, that's an example. My brother just walked past me and he stepped on my shoes by accident. But because you made me look bad, you made me break my stride, I don't look cool anymore, you made me miss a step and people were looking at me, now I got to settle that with you. Well hell, watch your step,. Well don't worry, you ain't got to watch your step no more. Bam. Then Satan leaves. Now he's locked up.
 
-*[[2:42:47](https://www.youtube.com/watch?v=uPTibewTyqY&t=9767s)]* Physicians have to be able to recognize. That's why I said this job in leadership is difficult, very difficult, because we got to deal with everybody. That's the reason why Moses had to get people to help him. What was this, uncle Jethro? He said listen, you can't do this alone. So every sanctuary has to think like this.
+*[[2:42:55](https://www.youtube.com/watch?v=uPTibewTyqY&t=9775s)]* Physicians have to be able to recognize. That's why I said this job in leadership is difficult, very difficult, because we got to deal with everybody. That's the reason why Moses had to get people to help him. What was this, uncle Jethro? He said listen, you can't do this alone. So every sanctuary has to think like this.
 
 <div class="reading">
 
-Reading from Definition: *misplaced aggression*  *[[2:43:38](https://www.youtube.com/watch?v=uPTibewTyqY&t=9818s)]*
+Reading from Definition: *misplaced aggression*  *[[2:44:04](https://www.youtube.com/watch?v=uPTibewTyqY&t=9844s)]*
 
 > Misplaced aggression is when someone has aggression that is not directed appropriately.
 
@@ -346,7 +346,7 @@ Reading from Definition: *misplaced aggression*  *[[2:43:38](https://www.youtube
 </div>
 
 
-**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[2:48:10](https://www.youtube.com/watch?v=uPTibewTyqY&t=10090s)]*
+**[2 Corinthians 2:11](/bible/2-corinthians/2#v11)**  *[[2:48:50](https://www.youtube.com/watch?v=uPTibewTyqY&t=10130s)]*
 
 > <sup>[11](/bible/2-corinthians/2#v11)</sup> Lest Satan should get an advantage of us: for we are not ignorant of his devices.
 
@@ -362,7 +362,7 @@ Reading from Definition: *misplaced aggression*  *[[2:43:38](https://www.youtube
 
 ## In Closing
 
-*[[2:50:05](https://www.youtube.com/watch?v=uPTibewTyqY&t=10205s)]* That's what our job is as physicians in this gospel, and our job further is about every sanctuary, we're going to have to mature. I just basically just gave a backdrop, because this subject is vast. I'm just giving the basic blueprint, the basic start of where we need to start focusing, how we deal when we come to our sanctuaries: really zero in and try to deal with the people's hidden sins, hidden things that nobody's really talking about, but yet we noticed that have come up out of nowhere. That's what the physicians do. So with that, brothers and sisters, I hope y'all got something out of today's lesson. Most High Christ bless you all. Shalom.
+*[[2:50:10](https://www.youtube.com/watch?v=uPTibewTyqY&t=10210s)]* That's what our job is as physicians in this gospel, and our job further is about every sanctuary, we're going to have to mature. I just basically just gave a backdrop, because this subject is vast. I'm just giving the basic blueprint, the basic start of where we need to start focusing, how we deal when we come to our sanctuaries: really zero in and try to deal with the people's hidden sins, hidden things that nobody's really talking about, but yet we noticed that have come up out of nowhere. That's what the physicians do. So with that, brothers and sisters, I hope y'all got something out of today's lesson. Most High Christ bless you all. Shalom.
 
 ---
 

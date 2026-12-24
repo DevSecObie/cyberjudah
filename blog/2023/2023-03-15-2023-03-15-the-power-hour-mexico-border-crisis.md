@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[18:13](https://www.youtube.com/watch?v=zinl-cyu998&t=1093s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[20:34](https://www.youtube.com/watch?v=zinl-cyu998&t=1234s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -31,9 +31,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 - We're still in the land of our captivity, so all we know are the lies of these American companies, run by Amalek.
 
 
-*[[22:04](https://www.youtube.com/watch?v=zinl-cyu998&t=1324s)]* **In The News: A TV interview with Sheriff Richard Jones of Butler County, Ohio: a thousand people rushed the border at El Paso, fentanyl is coming in "by the tons", 171 countries come through Mexico, "we're being invaded," and the military should go into Mexico after the cartels** — People walking with a backpack and a gallon of water aren't hauling tons of fentanyl: tons come by boats, planes and trains, through whoever controls commerce. He villainizes them so our people stop feeling for them.
+*[[22:59](https://www.youtube.com/watch?v=zinl-cyu998&t=1379s)]* **In The News: A TV interview with Sheriff Richard Jones of Butler County, Ohio: a thousand people rushed the border at El Paso, fentanyl is coming in "by the tons", 171 countries come through Mexico, "we're being invaded," and the military should go into Mexico after the cartels** — People walking with a backpack and a gallon of water aren't hauling tons of fentanyl: tons come by boats, planes and trains, through whoever controls commerce. He villainizes them so our people stop feeling for them.
 
-**[Revelation 18:6](/bible/revelation/18#v6)**  *[[29:19](https://www.youtube.com/watch?v=zinl-cyu998&t=1759s)]*
+**[Revelation 18:6](/bible/revelation/18#v6)**  *[[30:18](https://www.youtube.com/watch?v=zinl-cyu998&t=1818s)]*
 
 > <sup>[6](/bible/revelation/18#v6)</sup> Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 - The true invasion to worry about is when Christ comes, and it will be paid back on their heads.
 
 
-**[Wisdom of Solomon 2:10](/bible/wisdom-of-solomon/2#v10)**  *[[35:15](https://www.youtube.com/watch?v=zinl-cyu998&t=2115s)]*
+**[Wisdom of Solomon 2:10](/bible/wisdom-of-solomon/2#v10)**  *[[35:18](https://www.youtube.com/watch?v=zinl-cyu998&t=2118s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
     Let our strength be the law of justice: for that which is feeble is found to be nothing worth.
 
 
-**[Psalms 55:20](/bible/psalms/55#v20)**  *[[37:42](https://www.youtube.com/watch?v=zinl-cyu998&t=2262s)]*
+**[Psalms 55:20](/bible/psalms/55#v20)**  *[[38:25](https://www.youtube.com/watch?v=zinl-cyu998&t=2305s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
     The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords.
 
 
-**[Psalms 83:3](/bible/psalms/83#v3)**  *[[41:23](https://www.youtube.com/watch?v=zinl-cyu998&t=2483s)]*
+**[Psalms 83:3](/bible/psalms/83#v3)**  *[[41:58](https://www.youtube.com/watch?v=zinl-cyu998&t=2518s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
     They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
 
-**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[44:40](https://www.youtube.com/watch?v=zinl-cyu998&t=2680s)]*
+**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[45:38](https://www.youtube.com/watch?v=zinl-cyu998&t=2738s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 - The Lord hath founded Zion, and the poor of his people shall trust in it: we keep going to the other nations for help. Those crossing are walking into a nightmare, and many die physically on the way and spiritually once they get here.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[56:35](https://www.youtube.com/watch?v=zinl-cyu998&t=3395s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[57:30](https://www.youtube.com/watch?v=zinl-cyu998&t=3450s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -138,9 +138,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 
 *[[1:02:08](https://www.youtube.com/watch?v=zinl-cyu998&t=3728s)]* **In The News: Report on the attempted mass entry at El Paso from Juarez after the policy toward Venezuelans changed in October** — Asher, Levi and Zebulun are at that border too.
 
-*[[1:04:02](https://www.youtube.com/watch?v=zinl-cyu998&t=3842s)]* **In The News: U.S. extends legal status of Ukrainian refugees processed along the Mexican border: after Russia's February 2022 invasion more than 20,000 Ukrainians who flew to Mexico were let in within weeks, exempt from Title 42, and then Uniting for Ukraine let them fly directly to the U.S. with sponsors; more than 118,000 have arrived** — There's no Uniting for Venezuela, Haiti or Mexico, though Mexicans flee the cartels as Ukrainians flee Russia. They're the same people; they're Esau. Where's In God We Trust?
+*[[1:04:43](https://www.youtube.com/watch?v=zinl-cyu998&t=3883s)]* **In The News: U.S. extends legal status of Ukrainian refugees processed along the Mexican border: after Russia's February 2022 invasion more than 20,000 Ukrainians who flew to Mexico were let in within weeks, exempt from Title 42, and then Uniting for Ukraine let them fly directly to the U.S. with sponsors; more than 118,000 have arrived** — There's no Uniting for Venezuela, Haiti or Mexico, though Mexicans flee the cartels as Ukrainians flee Russia. They're the same people; they're Esau. Where's In God We Trust?
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:06:40](https://www.youtube.com/watch?v=zinl-cyu998&t=4000s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:07:23](https://www.youtube.com/watch?v=zinl-cyu998&t=4043s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 
 *[[1:24:43](https://www.youtube.com/watch?v=zinl-cyu998&t=5083s)]* **In The News: Explainer on Title 42: a CDC order from March 2020 under the Trump administration letting border agents expel people without documents over COVID, with Mexico agreeing to take back non-Mexicans; more than two million expulsions** — Get caught as a Cuban or Haitian and they drop you in Mexico. No crisis on the northern border with Canada.
 
-**[Malachi 1:1](/bible/malachi/1#v1)**  *[[1:30:46](https://www.youtube.com/watch?v=zinl-cyu998&t=5446s)]*
+**[Malachi 1:1](/bible/malachi/1#v1)**  *[[1:31:41](https://www.youtube.com/watch?v=zinl-cyu998&t=5501s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 
@@ -174,14 +174,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
     Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:35:34](https://www.youtube.com/watch?v=zinl-cyu998&t=5734s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:35:50](https://www.youtube.com/watch?v=zinl-cyu998&t=5750s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked: the Caucasians rule the borders and the earth. Bishop Nathanyel brought out their embassies; there are 750 known U.S. military bases in 80 nations, and they don't show their whole hand.
 
 
-**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[1:38:13](https://www.youtube.com/watch?v=zinl-cyu998&t=5893s)]*
+**[Lamentations 5:1](/bible/lamentations/5#v1)**  *[[1:39:18](https://www.youtube.com/watch?v=zinl-cyu998&t=5958s)]*
 
 > <sup>[1](/bible/lamentations/5#v1)</sup> Remember, O Lord, what is come upon us: consider, and behold our reproach.
 
@@ -202,14 +202,14 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
     We are orphans and fatherless, our mothers are as widows.
 
 
-**[Genesis 32:28](/bible/genesis/32#v28)**  *[[1:44:16](https://www.youtube.com/watch?v=zinl-cyu998&t=6256s)]*
+**[Genesis 32:28](/bible/genesis/32#v28)**  *[[1:45:02](https://www.youtube.com/watch?v=zinl-cyu998&t=6302s)]*
 
 > <sup>[28](/bible/genesis/32#v28)</sup> And he said, Thy name shall be called no more Jacob, but Israel: for as a prince hast thou power with God and with men, and hast prevailed.
 
 - We embrace white Jesus and say we're Aztecs, but our history is richer: a celestial nationality. Thy name shall be called Israel, for as a prince hast thou power with God and with men. Have you ever seen a princess sleeping on the ground with her hungry children?
 
 
-**[Deuteronomy 28:10](/bible/deuteronomy/28#v10)**  *[[1:46:09](https://www.youtube.com/watch?v=zinl-cyu998&t=6369s)]*
+**[Deuteronomy 28:10](/bible/deuteronomy/28#v10)**  *[[1:47:04](https://www.youtube.com/watch?v=zinl-cyu998&t=6424s)]*
 
 > <sup>[10](/bible/deuteronomy/28#v10)</sup> And all people of the earth shall see that thou art called by the name of the Lord; and they shall be afraid of thee.
 
@@ -218,9 +218,9 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 - They shall be afraid of thee: you have true knowledge of self. Puerto Rico, rich port, has no substance, and Taino, peaceable one, doesn't lead to your lineage. Canelo, Cesar Chavez and Pancho Villa can't save you; the black Messiah is Issachar's savior.
 
 
-*[[1:52:41](https://www.youtube.com/watch?v=zinl-cyu998&t=6761s)]* **In The News: U.S. border arrests rise to a 20-year high, with over one million migrants detained in six months, many after being expelled under Title 42** — They could sponsor 118,000 Ukrainians in a year, while Mexico has sought asylum for decades since the Mexican-American War.
+*[[1:53:34](https://www.youtube.com/watch?v=zinl-cyu998&t=6814s)]* **In The News: U.S. border arrests rise to a 20-year high, with over one million migrants detained in six months, many after being expelled under Title 42** — They could sponsor 118,000 Ukrainians in a year, while Mexico has sought asylum for decades since the Mexican-American War.
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:55:24](https://www.youtube.com/watch?v=zinl-cyu998&t=6924s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:56:10](https://www.youtube.com/watch?v=zinl-cyu998&t=6970s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
@@ -231,7 +231,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
 - For a prey, and none saith restore: nobody fights for the Mexicans, but they push the Ukrainians through. Hispanic means property of Spain; Latino is a language.
 
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[2:04:23](https://www.youtube.com/watch?v=zinl-cyu998&t=7463s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[2:04:58](https://www.youtube.com/watch?v=zinl-cyu998&t=7498s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "mercy", "prayer", "the-americas", "war"]
     Therefore this iniquity shall be to you as a breach ready to fall, swelling out in a high wall, whose breaking cometh suddenly at an instant.
 
 
-**[1 Kings 8:46](/bible/1-kings/8#v46)**  *[[2:07:06](https://www.youtube.com/watch?v=zinl-cyu998&t=7626s)]*
+**[1 Kings 8:46](/bible/1-kings/8#v46)**  *[[2:07:25](https://www.youtube.com/watch?v=zinl-cyu998&t=7645s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 
 ## Introduction
 
-*[[1:09](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=69s)]* Shalom brothers and sisters, how you all doing? We are here in Philly, the city of brotherly love. Today we're going to talk about race, faith and persecution. Race, faith and persecution. A lot of times people say race is not in the Bible. We're going to open up with race.
+*[[3:03](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=183s)]* Shalom brothers and sisters, how you all doing? We are here in Philly, the city of brotherly love. Today we're going to talk about race, faith and persecution. Race, faith and persecution. A lot of times people say race is not in the Bible. We're going to open up with race.
 
 ## Scriptures Opened
 
-**[Leviticus 26:45](/bible/leviticus/26#v45)**  *[[11:02](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=662s)]*
+**[Leviticus 26:45](/bible/leviticus/26#v45)**  *[[12:02](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=722s)]*
 
 > <sup>[45](/bible/leviticus/26#v45)</sup> But I will for their sakes remember the covenant of their ancestors, whom I brought forth out of the land of Egypt in the sight of the heathen, that I might be their God: I am the Lord.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - That I might be their God: That he might be our God.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[12:56](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=776s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[13:45](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=825s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - Until he have destroyed thee: So the yokes of iron is a real thing. It actually happened to the Israelites, because that is who Moses is prophesying to, preaching to, the Israelites. This is us.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[16:41](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1001s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[17:17](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1037s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - Which neither thou nor thy fathers have known: Our father never knew nothing about no daggone Allah or no white Jesus.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[21:00](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1260s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[20:53](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1253s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - And no man shall buy you: Meaning what? Redeem you from captivity. Malcolm X tried. Martin Luther King tried with his Christian white Jesus. He failed and was assassinated. No man can save us from this captivity.
 
 
-**[Luke 1:68-71](/bible/luke/1#v68)**  *[[25:20](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1520s)]*
+**[Luke 1:68-71](/bible/luke/1#v68)**  *[[26:23](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1583s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - That we should be saved from our enemies: All our forefathers prophesied about the coming Messiah. That's the black Messiah, Christ.
 
 
-**[Matthew 1:21](/bible/matthew/1#v21)**  *[[27:00](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1620s)]*
+**[Matthew 1:21](/bible/matthew/1#v21)**  *[[27:54](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1674s)]*
 
 > <sup>[21](/bible/matthew/1#v21)</sup> And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.
 
@@ -117,14 +117,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - For he shall save his people: Not all people. His people is possessive. He gonna save his race. His people translates to his race.
 
 
-**[Hebrews 7:14](/bible/hebrews/7#v14)**  *[[27:50](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1670s)]*
+**[Hebrews 7:14](/bible/hebrews/7#v14)**  *[[28:32](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1712s)]*
 
 > <sup>[14](/bible/hebrews/7#v14)</sup> For it is evident that our Lord sprang out of Juda; of which tribe Moses spake nothing concerning priesthood.
 
 - Our Lord sprang out of Juda: Our Lord sprang out of Judah, the tribe of Judah. Judah is one of the tribes of the 12 tribes of Israel. That's his race.
 
 
-**[Luke 2:4](/bible/luke/2#v4)**  *[[28:49](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1729s)]*
+**[Luke 2:4](/bible/luke/2#v4)**  *[[28:56](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1736s)]*
 
 > <sup>[4](/bible/luke/2#v4)</sup> And Joseph also went up from Galilee, out of the city of Nazareth, into Judea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:)
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - Because he was of the house and lineage of David: Joseph was of the house and lineage of David. What is that talking about? Race. He was of the race of King David, just like his son Christ is of the race of King David.
 
 
-**[Sirach 26:19-21](/bible/sirach/26#v19)**  *[[29:46](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1786s)]*
+**[Sirach 26:19-21](/bible/sirach/26#v19)**  *[[30:01](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1801s)]*
 
 > <sup>[19](/bible/sirach/26#v19)</sup> My son, keep the flower of thine age sound; and give not thy strength to strangers.
 
@@ -152,21 +152,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - Shall be magnified: And that's what we're doing, magnifying our race.
 
 
-**[James 1:1](/bible/james/1#v1)**  *[[31:22](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1882s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[31:24](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1884s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
 - To the twelve tribes which are scattered abroad, greeting: That's what we read in Deuteronomy. So the apostle James was writing to the 12 tribes which was scattered abroad.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[32:14](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1934s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[32:11](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1931s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
 - Of all nations, and kindreds, and people, and tongues: So a Christian reading that, remember what we read in James 1:1. That's a precept. Remember what we read in Deuteronomy 28:64, about us being scattered amongst all nations, amongst all people, and of course we're going to learn their tongues, their languages. That's what verse 9 is all about.
 
 
-**[Romans 3:22](/bible/romans/3#v22)**  *[[33:01](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1981s)]*
+**[Romans 3:22](/bible/romans/3#v22)**  *[[33:16](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=1996s)]*
 
 > <sup>[22](/bible/romans/3#v22)</sup> Even the righteousness of God which is by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:
 
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - And upon all them that believe: And upon all them which are the Israelites that believe.
 
 
-**[Galatians 3:23](/bible/galatians/3#v23)**  *[[34:01](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2041s)]*
+**[Galatians 3:23](/bible/galatians/3#v23)**  *[[34:11](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2051s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - Shut up unto the faith which should afterwards be revealed: We were shut up, meaning kept under the old covenant until Christ came.
 
 
-**[2 Thessalonians 1:1-4](/bible/2-thessalonians/1#v1)**  *[[35:51](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2151s)]*
+**[2 Thessalonians 1:1-4](/bible/2-thessalonians/1#v1)**  *[[36:30](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2190s)]*
 
 > <sup>[1](/bible/2-thessalonians/1#v1)</sup> Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ:
 
@@ -229,14 +229,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
 - In all your persecutions and tribulations that ye endure: A lot of times, listening to the Christian church, you're not aware that our people, the black Jews, and the Greeks, which were black, which were Israelites speaking Greek, we were persecuted for the gospel of Christ. Why? Because the gospel of Christ is the good news of our redemption. It is, for lack of better words, a nationalist idea, concept. Christ was a nationalist. He was for his race, his nation of people. That's why he was killed.
 
 
-**[1 Thessalonians 2:14](/bible/1-thessalonians/2#v14)**  *[[41:24](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2484s)]*
+**[1 Thessalonians 2:14](/bible/1-thessalonians/2#v14)**  *[[41:54](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2514s)]*
 
 > <sup>[14](/bible/1-thessalonians/2#v14)</sup> For ye, brethren, became followers of the churches of God which in Judea are in Christ Jesus: for ye also have suffered like things of your own countrymen, even as they have of the Jews:
 
 - For ye also have suffered like things of your own countrymen, even as they have of the Jews: So we got some wicked people amongst our race who worked for the government. And when I say work for the government, you may not have a literal job for the government, but you do the work of the devil.
 
 
-**[1 Thessalonians 3:3](/bible/1-thessalonians/3#v3)**  *[[42:17](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2537s)]*
+**[1 Thessalonians 3:3](/bible/1-thessalonians/3#v3)**  *[[42:35](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2555s)]*
 
 > <sup>[3](/bible/1-thessalonians/3#v3)</sup> That no man should be moved by these afflictions: for yourselves know that we are appointed thereunto.
 
@@ -255,11 +255,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "egypt", "faith", "persecution", "p
     So brothers, believe that thing. That's why we got to increase our faith. It says in all these things we are more than conquerors.
 
 
-*[[49:10](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2950s)]* **Osage Avenue** — So y'all don't think they did it before, that they'll never do it again. Y'all crazy. What world are you living in? They dropped a bomb on black men, black women and children and killed them.
+*[[49:28](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2968s)]* **Osage Avenue** — So y'all don't think they did it before, that they'll never do it again. Y'all crazy. What world are you living in? They dropped a bomb on black men, black women and children and killed them.
 
 <div class="reading">
 
-Reading from The sign on Osage Avenue  *[[49:52](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2992s)]*
+Reading from The sign on Osage Avenue  *[[49:57](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=2997s)]*
 
 > On May 13, 1985 at 6221 Osage Avenue an armed conflict occurred between the Philadelphia Police Department and the MOVE members
 
@@ -272,16 +272,16 @@ Reading from The sign on Osage Avenue  *[[49:52](https://www.youtube.com/watch?v
 </div>
 
 
-**[1 Thessalonians 3:4](/bible/1-thessalonians/3#v4)**  *[[51:30](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3090s)]*
+**[1 Thessalonians 3:4](/bible/1-thessalonians/3#v4)**  *[[52:11](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3131s)]*
 
 > <sup>[4](/bible/1-thessalonians/3#v4)</sup> For verily, when we were with you, we told you before that we should suffer tribulation; even as it came to pass, and ye know.
 
 - We told you before that we should suffer tribulation; even as it came to pass: So Paul didn't hide it from the brothers and sisters. He said you shall suffer persecution, and he said it's been coming to pass. And that's the same message we're giving you brothers and sisters. Persecution is coming. There's no escaping it.
 
 
-*[[53:00](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3180s)]* So one thing we got to remember, that our people which were under Roman dominion, we were persecuted by the Romans, and in 70 AD we were destroyed. Those of us that weren't killed or captured as slaves, we fled into Africa. That is a lot of the history that's not being taught in any church on earth, except amongst the Israelites.
+*[[53:11](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3191s)]* So one thing we got to remember, that our people which were under Roman dominion, we were persecuted by the Romans, and in 70 AD we were destroyed. Those of us that weren't killed or captured as slaves, we fled into Africa. That is a lot of the history that's not being taught in any church on earth, except amongst the Israelites.
 
-**[Luke 21:20-24](/bible/luke/21#v20)**  *[[53:00](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3180s)]*
+**[Luke 21:20-24](/bible/luke/21#v20)**  *[[53:48](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3228s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -322,7 +322,7 @@ Reading from The sign on Osage Avenue  *[[49:52](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Africa, Being an Accurate Description of the Regions of Egypt, Barbary and Libya* by John Ogilby, p. 31  *[[57:01](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3421s)]*
+Reading from *Africa, Being an Accurate Description of the Regions of Egypt, Barbary and Libya* by John Ogilby, p. 31  *[[57:40](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3460s)]*
 
 > Many Jews also are scattered over this region, some natives boasting themselves of Abraham's seed, inhabiting both sides of the river Niger or.
 
@@ -335,15 +335,15 @@ Reading from *Africa, Being an Accurate Description of the Regions of Egypt, Bar
 </div>
 
 
-*[[59:47](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3587s)]* **The map of Africa** — Now let's look at the map. This is in another book, one of the old books, with a map of Africa. This is what many of the scholars found as the white man was doing this scramble throughout Africa. They found that a lot of Africans, of what they call Africans, were Jews. Why were they Jews? Because many of us fled into Africa.
+*[[59:45](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=3585s)]* **The map of Africa** — Now let's look at the map. This is in another book, one of the old books, with a map of Africa. This is what many of the scholars found as the white man was doing this scramble throughout Africa. They found that a lot of Africans, of what they call Africans, were Jews. Why were they Jews? Because many of us fled into Africa.
 
-*[[1:08:01](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4081s)]* **The Spanish Inquisition** — So write this down: from the 1400s to the 1800s came the Spanish Inquisition, because a lot of us were in Spain. We discuss the history of our people that lived in Spain, even before that, from 711. I'm still dealing with persecution.
+*[[1:08:37](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4117s)]* **The Spanish Inquisition** — So write this down: from the 1400s to the 1800s came the Spanish Inquisition, because a lot of us were in Spain. We discuss the history of our people that lived in Spain, even before that, from 711. I'm still dealing with persecution.
 
-*[[1:09:36](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4176s)]* Just pay attention to the conical hats. The conical hats that were paper, they had the victims of the Inquisition. This is in honor of the Inquisition that was done in Spain, when they cast out the black Jews and took many of us to Saint Thomas and the west coast of Africa.
+*[[1:10:04](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4204s)]* Just pay attention to the conical hats. The conical hats that were paper, they had the victims of the Inquisition. This is in honor of the Inquisition that was done in Spain, when they cast out the black Jews and took many of us to Saint Thomas and the west coast of Africa.
 
 <div class="reading">
 
-Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4400s)]*
+Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:58](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4438s)]*
 
 > The Negroes' claim to be Jewish or Judean is legitimate. The land of Israel is located in western Asia and borders on North Africa.
 
@@ -358,13 +358,13 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 </div>
 
 
-*[[1:15:55](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4555s)]* **The Ku Klux Klan** — So here in America, most southern blacks didn't know about the Emancipation Proclamation, which was written in 1863. A lot of us didn't hear about it until 1865, and it was in 1865, allegedly, that the KKK was founded in Tennessee.
+*[[1:16:36](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4596s)]* **The Ku Klux Klan** — So here in America, most southern blacks didn't know about the Emancipation Proclamation, which was written in 1863. A lot of us didn't hear about it until 1865, and it was in 1865, allegedly, that the KKK was founded in Tennessee.
 
 *[[1:19:50](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4790s)]* **In The News: Democracy Now, reading the post of the man attacked: "A group of white men wearing masks and holding military weapons were marching on the sidewalk"** — Now why do y'all think they were wearing masks? Today they wear masks to protect their careers, their careers as police officers, firemen, school teachers, and guess what else? Church pastors. I'm letting y'all know, this is why they wear these masks.
 
 *[[1:22:09](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4929s)]* **In The News: Reverend Kevin Peterson, on Democracy Now: "He has a focus around racial healing in this city"** — See, that is the problem, always talking about racial healing. Always trying to charm him, to make him love black people. It has been centuries. This man has showed you his true colors, and you still trying to love him and hold hands with him. And that's why the churches don't go out and deal with this stuff.
 
-**[Psalms 58:3-6](/bible/psalms/58#v3)**  *[[1:22:56](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=4976s)]*
+**[Psalms 58:3-6](/bible/psalms/58#v3)**  *[[1:23:33](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=5013s)]*
 
 > <sup>[3](/bible/psalms/58#v3)</sup> The wicked are estranged from the womb: they go astray as soon as they be born, speaking lies.
 >
@@ -385,7 +385,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - Break out the great teeth of the young lions, O Lord: That's talking about this white man. Break the teeth out their mouth. Shut them up.
 
 
-**[Sirach 12:10-11](/bible/sirach/12#v10)**  *[[1:27:53](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=5273s)]*
+**[Sirach 12:10-11](/bible/sirach/12#v10)**  *[[1:28:20](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=5300s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -404,11 +404,11 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 
 *[[1:34:32](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=5672s)]* **In The News: A guest on Democracy Now: "which of course reminds me of the University of Virginia Unite the Right rally"** — If we ever get in a fight with these devils, make sure you snatch all the masks off the face. We're gonna get every face on video. We're gonna go to your jobs too. They see the Israelites rising. They gonna make their step to us, because we ain't running from none of you people.
 
-*[[1:38:41](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=5921s)]* **Dylann Roof** — Now this kid wasn't a police officer. This is your everyday average American citizen who hated Negroes, Christian too, who hated black people. He went into a church and said, I want to pray, in Jesus name. They said, praise Jesus, brother, praise Jesus. These reverends don't know the Bible. You see the white man, the Bible says, we just read in Sirach 12 and 10 what it said: never trust your enemy. Then the white boy said, I got something to say, I got a word of knowledge. They said, speak on, brother. And he took out his weapon and laid a waste to them. It is a sad thing.
+*[[1:38:46](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=5926s)]* **Dylann Roof** — Now this kid wasn't a police officer. This is your everyday average American citizen who hated Negroes, Christian too, who hated black people. He went into a church and said, I want to pray, in Jesus name. They said, praise Jesus, brother, praise Jesus. These reverends don't know the Bible. You see the white man, the Bible says, we just read in Sirach 12 and 10 what it said: never trust your enemy. Then the white boy said, I got something to say, I got a word of knowledge. They said, speak on, brother. And he took out his weapon and laid a waste to them. It is a sad thing.
 
-*[[1:41:18](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6078s)]* These devils here, these, because that's their biblical name, Esau, Edom. Payton Gendron, age 18, he killed 10 people in Buffalo. Nikolas Cruz, he killed 17 people. Ethan Crumbley, age 15, he killed four. Now these are not police officers, brothers and sisters. These are your everyday white folks. A total of 61 people these six dudes killed. These are the terrorists of the country. We're gonna make Dylann Roof a verb. You churches that get blasted and whacked off by these, you got Dylann Roofed.
+*[[1:41:40](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6100s)]* These devils here, these, because that's their biblical name, Esau, Edom. Payton Gendron, age 18, he killed 10 people in Buffalo. Nikolas Cruz, he killed 17 people. Ethan Crumbley, age 15, he killed four. Now these are not police officers, brothers and sisters. These are your everyday white folks. A total of 61 people these six dudes killed. These are the terrorists of the country. We're gonna make Dylann Roof a verb. You churches that get blasted and whacked off by these, you got Dylann Roofed.
 
-**[Ezekiel 35:2-5](/bible/ezekiel/35#v2)**  *[[1:47:29](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6449s)]*
+**[Ezekiel 35:2-5](/bible/ezekiel/35#v2)**  *[[1:48:39](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6519s)]*
 
   Precepts:
   - **[Genesis 36:8](/bible/genesis/36#v8)**
@@ -437,7 +437,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - In the time that their iniquity had an end: When we were so-called emancipated, they continued on with the Ku Klux Klan and things of that nature.
 
 
-**[Zechariah 1:15](/bible/zechariah/1#v15)**  *[[1:52:06](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6726s)]*
+**[Zechariah 1:15](/bible/zechariah/1#v15)**  *[[1:52:41](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6761s)]*
 
 > <sup>[15](/bible/zechariah/1#v15)</sup> And I am very sore displeased with the heathen that are at ease: for I was but a little displeased, and they helped forward the affliction.
 
@@ -446,7 +446,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - And they helped forward the affliction: The white man, the heathen, helped forward the affliction. God was displeased with us for a little bit. We got emancipated. White men said no, it ain't over, the party ain't over, and they went out and started slaughtering us and killing us up until this day today. They don't wear the hoods. They got badges, they got black robes, they got white collars. They're in schools now.
 
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:52:57](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6777s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[1:53:41](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=6821s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -459,7 +459,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - And ye shall flee when none pursueth you: That's why the churches don't go out and confront the Ku Klux Klan.
 
 
-**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[1:56:53](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7013s)]*
+**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[1:57:23](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7043s)]*
 
 > <sup>[4](/bible/zechariah/11#v4)</sup> Thus saith the Lord my God; Feed the flock of the slaughter;
 
@@ -476,7 +476,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - And their own shepherds pity them not: You know who our own shepherds are? These ministers, these reverends, these congressmen, these black senators, these black assemblymen. They don't pity us. White politicians, they offer you tangible things. Black politicians only offer hope. Have we even got reparations? Nothing. Prisoners of hope, that's exactly what we have become.
 
 
-**[2 Chronicles 19:2](/bible/2-chronicles/19#v2)**  *[[2:00:03](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7203s)]*
+**[2 Chronicles 19:2](/bible/2-chronicles/19#v2)**  *[[2:01:17](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7277s)]*
 
 > <sup>[2](/bible/2-chronicles/19#v2)</sup> And Jehu the son of Hanani the seer went out to meet him, and said to king Jehoshaphat, Shouldest thou help the ungodly, and love them that hate the Lord? therefore is wrath upon thee from before the Lord.
 
@@ -485,7 +485,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - Therefore is wrath upon thee from before the Lord: So we cannot stand for people that are against the Bible. The Bible says you will get wrath from God for doing that. Once you learn this truth, you can't go out and say I stand on the side of the LGBT community.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[2:01:46](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7306s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[2:02:39](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7359s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -496,7 +496,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 - That he may please him who hath chosen him to be a soldier: Our job is to please the one that called us, which is Christ, to be a soldier. All of us are soldiers in this truth, and we must do the bidding of the King of kings and Lord of lords.
 
 
-**[2 Thessalonians 1:5](/bible/2-thessalonians/1#v5)**  *[[2:04:12](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7452s)]*
+**[2 Thessalonians 1:5](/bible/2-thessalonians/1#v5)**  *[[2:04:53](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7493s)]*
 
 > <sup>[5](/bible/2-thessalonians/1#v5)</sup> Which is a manifest token of the righteous judgment of God, that ye may be counted worthy of the kingdom of God, for which ye also suffer:
 
@@ -523,7 +523,7 @@ Reading from *The Negroes and the Jews* by Lenora E. Berson  *[[1:13:20](https:/
 
 <div class="reading">
 
-Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7802s)]*
+Reading from Recompense, meaning or definition  *[[2:10:40](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7840s)]*
 
 > Recompense, verb: make amends to someone for loss or harm suffered; compensate. Offenders should recompense their victims.
 
@@ -532,7 +532,7 @@ Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.
 </div>
 
 
-**[2 Thessalonians 1:6](/bible/2-thessalonians/1#v6)**  *[[2:11:07](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7867s)]*
+**[2 Thessalonians 1:6](/bible/2-thessalonians/1#v6)**  *[[2:11:05](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=7865s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 
@@ -551,14 +551,14 @@ Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.
     If thou hadst not always slain my chosen: God's chosen are the Israelites. Therefore shalt thou receive recompence: The Bible says therefore shall you receive payback. So the churches, when they say vengeance is the Lord's, they don't know what the hell they talking about. When you say vengeance is the Lord's, which is scriptural, you're talking about death and destruction and captivity to the nations that destroyed and enslaved us.
 
 
-**[2 Thessalonians 1:7](/bible/2-thessalonians/1#v7)**  *[[2:14:31](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8071s)]*
+**[2 Thessalonians 1:7](/bible/2-thessalonians/1#v7)**  *[[2:14:38](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8078s)]*
 
 > <sup>[7](/bible/2-thessalonians/1#v7)</sup> And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,
 
 - And to you who are troubled rest with us: This is why, when brothers and sisters get killed, brothers go out there to teach and explain why these things are occurring, what is the solution for our people, our race. We are telling the victims of these crimes that America has perpetrated, rest with us, meaning come into this truth and learn with us. Come learn, because the big payback is on its way.
 
 
-**[Zephaniah 2:1-4](/bible/zephaniah/2#v1)**  *[[2:15:22](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8122s)]*
+**[Zephaniah 2:1-4](/bible/zephaniah/2#v1)**  *[[2:15:29](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8129s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -581,14 +581,14 @@ Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.
 - And Ekron shall be rooted up: This is what the Lord is prophesying about. This is why we gotta watch and pray every day, watch and pray.
 
 
-**[2 Thessalonians 1:8](/bible/2-thessalonians/1#v8)**  *[[2:18:41](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8321s)]*
+**[2 Thessalonians 1:8](/bible/2-thessalonians/1#v8)**  *[[2:19:34](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8374s)]*
 
 > <sup>[8](/bible/2-thessalonians/1#v8)</sup> In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:
 
 - In flaming fire taking vengeance on them that know not God: That's your Christian whites, that's your Christian blacks, that's all Christianity, that's the other nations. That's where vengeance is going to come.
 
 
-**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[2:19:27](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8367s)]*
+**[Isaiah 66:15-17](/bible/isaiah/66#v15)**  *[[2:19:56](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8396s)]*
 
 > <sup>[15](/bible/isaiah/66#v15)</sup> For, behold, the Lord will come with fire, and with his chariots like a whirlwind, to render his anger with fury, and his rebuke with flames of fire.
 
@@ -613,14 +613,14 @@ Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.
 - Shall be consumed together, saith the Lord: That's you're gonna get put to death.
 
 
-**[2 Thessalonians 1:9](/bible/2-thessalonians/1#v9)**  *[[2:27:35](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8855s)]*
+**[2 Thessalonians 1:9](/bible/2-thessalonians/1#v9)**  *[[2:28:04](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8884s)]*
 
 > <sup>[9](/bible/2-thessalonians/1#v9)</sup> Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;
 
 - Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power: It says you people that reject the true gospel of the Lord Jesus Christ, you shall be punished with everlasting destruction from the presence of the Lord and from the glory of his power.
 
 
-**[Isaiah 19:1-2](/bible/isaiah/19#v1)**  *[[2:28:18](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8898s)]*
+**[Isaiah 19:1-2](/bible/isaiah/19#v1)**  *[[2:28:33](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=8913s)]*
 
 > <sup>[1](/bible/isaiah/19#v1)</sup> The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.
 
@@ -662,14 +662,14 @@ Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.
 - By the law which is like unto fire: That's why it says by the law which is like unto fire. There ain't gonna be no question, why am I getting put to death? You're gonna see in an instant all the evils you've ever done and be destroyed with law behind it.
 
 
-**[Psalms 97:7](/bible/psalms/97#v7)**  *[[2:43:54](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=9834s)]*
+**[Psalms 97:7](/bible/psalms/97#v7)**  *[[2:45:48](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=9948s)]*
 
 > <sup>[7](/bible/psalms/97#v7)</sup> Confounded be all they that serve graven images, that boast themselves of idols: worship him, all ye gods.
 
 - Confounded be all they that serve graven images: This precepts back with 2 Thessalonians 1 verse 9, Isaiah 66:15 to 17, 2 Thessalonians 1 and 8. Everybody's gonna be confounded that served white Jesus, that serve the cross, that serve Allah, that serve Buddha, that serve any other god except the God of Abraham, Isaac and Jacob.
 
 
-**[2 Thessalonians 1:10-12](/bible/2-thessalonians/1#v10)**  *[[2:47:09](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=10029s)]*
+**[2 Thessalonians 1:10-12](/bible/2-thessalonians/1#v10)**  *[[2:47:32](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=10052s)]*
 
 > <sup>[10](/bible/2-thessalonians/1#v10)</sup> When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.
 
@@ -710,7 +710,7 @@ Reading from Recompense, meaning or definition  *[[2:10:02](https://www.youtube.
 
 ## In Closing
 
-*[[2:51:55](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=10315s)]* So brothers, never give up, never give in. Never give up. 12 tribes, 12 tribes. And with that we say shalom.
+*[[2:52:25](https://www.youtube.com/watch?v=wPYCWcMjc7o&t=10345s)]* So brothers, never give up, never give in. Never give up. 12 tribes, 12 tribes. And with that we say shalom.
 
 ---
 

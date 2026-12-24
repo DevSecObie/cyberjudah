@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 
 ## Introduction
 
-*[[5:06](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=306s)]* Shalom, shalom, shalom, shalom. Brothers and sisters, shalom. Brothers and sisters online, happy Sabbath. All praise to the Most High. I'm glad to be back. I'm going to be a little rusty, it's been a while, so be with me. Today we're going to get right to it. Today we're going to talk about leaders. The name of the class is God Choose Leaders For Men To Build Up. What I mean by that is God is the one who choose leaders for the leaders to build up. Every leader, God chose them, make no mistake about it. Don't think that back then God chose them, God don't choose them today. Is the same thing. We're going to talk about after God chose those leaders, was those leaders perfect? Because a lot of us have that mindset: God chose only perfect leaders. That's not in the scriptures. That's not in the Bible. Every leader God chose, they make mistake. The class today is about me. I just pray some of you can also use it for yourself, but I'm going to teach about me.
+*[[5:57](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=357s)]* Shalom, shalom, shalom, shalom. Brothers and sisters, shalom. Brothers and sisters online, happy Sabbath. All praise to the Most High. I'm glad to be back. I'm going to be a little rusty, it's been a while, so be with me. Today we're going to get right to it. Today we're going to talk about leaders. The name of the class is God Choose Leaders For Men To Build Up. What I mean by that is God is the one who choose leaders for the leaders to build up. Every leader, God chose them, make no mistake about it. Don't think that back then God chose them, God don't choose them today. Is the same thing. We're going to talk about after God chose those leaders, was those leaders perfect? Because a lot of us have that mindset: God chose only perfect leaders. That's not in the scriptures. That's not in the Bible. Every leader God chose, they make mistake. The class today is about me. I just pray some of you can also use it for yourself, but I'm going to teach about me.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[7:06](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=426s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[7:35](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=455s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - For whatsoever things were written aforetime were written for our learning: The scripture said whatever was written before time was written for our learning. The Bible is a history book. Whatever happened to our forefathers is going to happen to us too. We still men just like our forefathers, just like King David, just like King Solomon, just like Moses. All these men, God chose them as leaders, but none of them was perfect. They make mistake, but when these men fall, they rise up back again.
 
 
-**[Hebrews 5:12](/bible/hebrews/5#v12)**  *[[8:14](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=494s)]*
+**[Hebrews 5:12](/bible/hebrews/5#v12)**  *[[9:19](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=559s)]*
 
 > <sup>[12](/bible/hebrews/5#v12)</sup> For when for the time ye ought to be teachers, ye have need that one teach you again which be the first principles of the oracles of God; and are become such as have need of milk, and not of strong meat.
 
@@ -37,21 +37,21 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - When you come in, some of us come in with all type of baggage. That does not mean you're not going to make mistake. How you going to learn if you never make mistake? That make no sense. God telling you the righteous is going to make mistake. And brothers, one mistake do not define you as a leader. One mistake, that doesn't mean God did not choose you. That's not what that mean. Get back up and keep it moving. It is what it is. There is none of us here or online can say we perfect. You looking for perfection, but you're not perfect yourself.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[11:16](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=676s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[11:35](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=695s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
 - Examine yourselves, whether ye be in the faith; prove your own selves: So the Bible say to examine yourself, not one time, every single day. You got to examine yourself every day. Some of us, we only examine ourself when something happen. No, you got to examine yourself daily. We all fighting lust. The scripture say examine thyself. And brothers, sisters, when another man brought something to you, stop saying that's not me, I don't see it. Yes, it's you. You're in denial. You know why you keep saying that's not you? Because you did not look at that man as a man of God. The man that sitting next to you, he was chosen just like you. God chose them just like you.
 
 
-**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[12:23](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=743s)]*
+**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[13:06](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=786s)]*
 
 > <sup>[12](/bible/hebrews/4#v12)</sup> For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.
 
 - For the word of God is quick, and powerful, and sharper than any twoedged sword: So it said the word of God is quick and powerful. A sword is a cut. We not see the cut from the outside, but you bleeding in the inside. In other word, he saying the word of God will convict you.
 
 
-**[2 Samuel 11:1-4](/bible/2-samuel/11#v1)**  *[[13:29](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=809s)]*
+**[2 Samuel 11:1-4](/bible/2-samuel/11#v1)**  *[[14:14](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=854s)]*
 
 > <sup>[1](/bible/2-samuel/11#v1)</sup> And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbah. But David tarried still at Jerusalem.
 
@@ -74,7 +74,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - For she was purified from her uncleanness: and she returned unto her house: So David took that woman, he sleep with her. Is called adultery. He sleep with her, that's adultery, because why? Because she was married.
 
 
-**[2 Samuel 12:1-5](/bible/2-samuel/12#v1)**  *[[17:35](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1055s)]*
+**[2 Samuel 12:1-5](/bible/2-samuel/12#v1)**  *[[18:23](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1103s)]*
 
 > <sup>[1](/bible/2-samuel/12#v1)</sup> And the Lord sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - David didn't even remember what he did. David didn't remember I'm the one this guy is talking about. A lot of us do the same thing today. We in the same sin over and over and over. Every Saturday we come and say shalom, we pass judgment, we thinking God don't see me. No, God see you. God is giving you time to fix it before he embarrassing the hell out of you. God always give you time to fix that thing. God gave David time to fix it. David didn't fix it. What God did? God had to embarrass him.
 
 
-**[2 Samuel 11:5-7](/bible/2-samuel/11#v5)**  *[[22:17](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1337s)]*
+**[2 Samuel 11:5-7](/bible/2-samuel/11#v5)**  *[[22:55](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1375s)]*
 
 > <sup>[5](/bible/2-samuel/11#v5)</sup> And the woman conceived, and sent and told David, and said, I am with child.
 >
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 > <sup>[7](/bible/2-samuel/11#v7)</sup> And when Uriah was come unto him, David demanded of him how Joab did, and how the people did, and how the war prospered.
 
 
-**[2 Samuel 12:6-8](/bible/2-samuel/12#v6)**  *[[25:00](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1500s)]*
+**[2 Samuel 12:6-8](/bible/2-samuel/12#v6)**  *[[25:29](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1529s)]*
 
 > <sup>[6](/bible/2-samuel/12#v6)</sup> And he shall restore the lamb fourfold, because he did this thing, and because he had no pity.
 >
@@ -119,9 +119,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - How did Satan get to David, a mighty man, a king in Israel? What I'm showing you is there is no different between our forefathers and us today. The same mistake they make, we going to make that same mistake. The different is our forefathers always rise back up again. Are you going to rise back up again?
 
 
-*[[26:55](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1615s)]* Some of you, you read Sirach chapter 2, you said that never going to happen to me. Sirach chapter 2 will knock in your door one day. Because some of you think I got a perfect life, I'm perfect, I'm good. No you're not. You was that same before you come the truth, who was smoking weed. You was that same before come the truth, you have many woman, and you thinking oh, those spirit is gone. No they're not. It's a matter of time before something trigger those spirit. It's a matter of time before that trunk is open and those spirit find himself out.
+*[[27:38](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1658s)]* Some of you, you read Sirach chapter 2, you said that never going to happen to me. Sirach chapter 2 will knock in your door one day. Because some of you think I got a perfect life, I'm perfect, I'm good. No you're not. You was that same before you come the truth, who was smoking weed. You was that same before come the truth, you have many woman, and you thinking oh, those spirit is gone. No they're not. It's a matter of time before something trigger those spirit. It's a matter of time before that trunk is open and those spirit find himself out.
 
-**[Sirach 2:1-4](/bible/sirach/2#v1)**  *[[28:11](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1691s)]*
+**[Sirach 2:1-4](/bible/sirach/2#v1)**  *[[28:49](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=1729s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -144,14 +144,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - Whatsoever is brought upon thee take cheerfully: Do you guys understand? Whatsoever mean anything. You know why he say whatsoever? Because every one of us is not fighting the same spirit. We're not fighting the same demon. My demon might not be your demon. Every one of us is fighting something here. And if you here, I'm telling you right now, any one of you who's not fighting something, you are not an Israelite. You wasting your time. We wasn't born in this truth. So what do that mean? There was stuff in you.
 
 
-**[Psalms 51:5](/bible/psalms/51#v5)**  *[[35:19](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2119s)]*
+**[Psalms 51:5](/bible/psalms/51#v5)**  *[[35:58](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2158s)]*
 
 > <sup>[5](/bible/psalms/51#v5)</sup> Behold, I was shapen in iniquity; and in sin did my mother conceive me.
 
 - Behold, I was shapen in iniquity; and in sin did my mother conceive me: David said I was born into sin. Adam fall, we all born into what Adam fall. David said I was born into sin. This is for those of you who think I'm good, I'm perfect, I never sin.
 
 
-**[Romans 7:7](/bible/romans/7#v7)**  *[[36:25](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2185s)]*
+**[Romans 7:7](/bible/romans/7#v7)**  *[[37:07](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2227s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -162,12 +162,12 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - For I had not known lust, except the law had said, Thou shalt not covet: You know what that's saying? Only the law can show you who you are. It doesn't matter what I say. That's what the Lord did to David. The Lord convicted David. David didn't know that. You know why? Because Satan was so heavy on him. It's going to come to a point, brother, Satan's going to be so heavy to you, you're going to forget what the Lord said. You're going to forget the smallest law. But you know every precept. David know the law. How did David miss the law? David was a mighty man. David was a king. How did he miss that simple law?
 
 
-**[Sirach 37:19](/bible/sirach/37#v19)**  *[[42:16](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2536s)]*
+**[Sirach 37:19](/bible/sirach/37#v19)**  *[[43:04](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2584s)]*
 
 > <sup>[19](/bible/sirach/37#v19)</sup> There is one that is wise and teacheth many, and yet is unprofitable to himself.
 
 
-**[2 Samuel 12:12-13](/bible/2-samuel/12#v12)**  *[[44:59](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2699s)]*
+**[2 Samuel 12:12-13](/bible/2-samuel/12#v12)**  *[[45:10](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=2710s)]*
 
 > <sup>[12](/bible/2-samuel/12#v12)</sup> For thou didst it secretly: but I will do this thing before all Israel, and before the sun.
 
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - And Nathan said unto David, The Lord also hath put away thy sin; thou shalt not die: So God forgive David. Moses talked to God face to face. So you saying God didn't know Moses was going to make mistake? Brothers, when you read the scriptures, sisters, when you read the scriptures, put yourself in there like you was there. What would you do if you was at Moses' time and Moses make that mistake? Some of you would look at Moses like yeah, you a wicked nigga, that's why you think you better than us, that's why you're not going to see the promised land. Some of you would have cursed King David out: yeah, you a evil, you think you all that. Some of you would have sacrificed David. You would have sacrificed Moses.
 
 
-**[Luke 22:30-34](/bible/luke/22#v30)**  *[[52:28](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=3148s)]*
+**[Luke 22:30-34](/bible/luke/22#v30)**  *[[53:01](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=3181s)]*
 
 > <sup>[30](/bible/luke/22#v30)</sup> That ye may eat and drink at my table in my kingdom, and sit on thrones judging the twelve tribes of Israel.
 
@@ -221,9 +221,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - I tell thee, Peter: Peter, I'm telling you, shut the hell up. He said Peter, I'm telling you, Satan's about to play with you. Christ said listen, Peter, the shall not crow this day. You're going to deny me three times. Peter didn't get it. He didn't get what Christ is telling him.
 
 
-*[[1:09:08](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4148s)]* We're not talking about how God chose leaders. We talking about after God chose that leader, is that leader perfect? Now this is the problem a lot of you have in Israel, and I see this last week, I see it week before.
+*[[1:09:21](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4161s)]* We're not talking about how God chose leaders. We talking about after God chose that leader, is that leader perfect? Now this is the problem a lot of you have in Israel, and I see this last week, I see it week before.
 
-**[Matthew 7:24-26](/bible/matthew/7#v24)**  *[[1:09:08](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4148s)]*
+**[Matthew 7:24-26](/bible/matthew/7#v24)**  *[[1:10:58](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4258s)]*
 
 > <sup>[24](/bible/matthew/7#v24)</sup> Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock:
 
@@ -252,9 +252,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - You look at leaders, you thinking that man will never going to make mistake. Would you think the same way about King David if King David was on today? Would you treat Peter the same way when Peter deny Christ? Some of you look at Paul and said Paul, you cannot repent. Paul, you did too much evil, man, get out of here, you cannot repent. Would you deny King David entrance to that door because he make a mistake? If you would not, why are you doing it to your brothers today? If God can forgive that man, I can forgive that man, right? Who am I? Who are you? Who you think you are?
 
 
-*[[1:16:35](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4595s)]* Some brothers got a book too, and brother, if you have a book, that's a feminine spirit. You hold on to it, you hold on to it, and you know what that thing done to you? It build bitterness in your spirit, bitterness after bitterness. You walk in the house like this, you ready to defend yourself no matter what she said to you. But this is the person you married to. This is the person you got kids with. You don't know how to forgive. And your mindset: I'm better than him. Whatever mistake you make, I never going to make that mistake. I'm better than you. You nothing but a evil. But this is what the scripture said.
+*[[1:17:53](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4673s)]* Some brothers got a book too, and brother, if you have a book, that's a feminine spirit. You hold on to it, you hold on to it, and you know what that thing done to you? It build bitterness in your spirit, bitterness after bitterness. You walk in the house like this, you ready to defend yourself no matter what she said to you. But this is the person you married to. This is the person you got kids with. You don't know how to forgive. And your mindset: I'm better than him. Whatever mistake you make, I never going to make that mistake. I'm better than you. You nothing but a evil. But this is what the scripture said.
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:18:36](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4716s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:19:41](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4781s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - Lest thou also be tempted: Lest you also be tempted. He talking about Sirach chapter 2. Lest you also fall into it.
 
 
-**[James 1:2-4](/bible/james/1#v2)**  *[[1:21:36](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4896s)]*
+**[James 1:2-4](/bible/james/1#v2)**  *[[1:22:31](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=4951s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - But let patience have her perfect work, that ye may be perfect and entire, wanting nothing: So you did something stupid, they bring judgment against you. You know what, that also prove you are one of the chosen one, because if you was not in the chosen one, Most High would have let you go, let him destroy himself.
 
 
-**[Hebrews 12:6-7](/bible/hebrews/12#v6)**  *[[1:23:40](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5020s)]*
+**[Hebrews 12:6-7](/bible/hebrews/12#v6)**  *[[1:24:35](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5075s)]*
 
 > <sup>[6](/bible/hebrews/12#v6)</sup> For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth.
 
@@ -291,14 +291,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - If ye endure chastening, God dealeth with you: If you endure chastening, that's a big if. If you endure correction, whatever brought upon you, take it cheerfully. If you endure it, that mean Most High is dealing with you. That's a beautiful thing right there. I love that verse. I remember when I was out, bro, I used to read that scripture all the time. I'm serious. That scripture actually strengthen my spirit. You say wait a minute, that mean God is dealing with me. The Lord got me.
 
 
-*[[1:26:57](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5217s)]* Brothers, one mistake do not define who you are in this truth. King Solomon know all the wisdom of the world. King Solomon still fall into sin. Now the question is, when you fall into it, how you going to deal with it? When you make that mistake, what you going to do? Are you going to stay down, or are you going to get up and keep walking? Keep it moving.
+*[[1:27:12](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5232s)]* Brothers, one mistake do not define who you are in this truth. King Solomon know all the wisdom of the world. King Solomon still fall into sin. Now the question is, when you fall into it, how you going to deal with it? When you make that mistake, what you going to do? Are you going to stay down, or are you going to get up and keep walking? Keep it moving.
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[1:27:56](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5276s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[1:28:37](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5317s)]*
 
 > <sup>[16](/bible/proverbs/24#v16)</sup> For a just man falleth seven times, and riseth up again: but the wicked shall fall into mischief.
 
 
-**[Hebrews 12:7-8](/bible/hebrews/12#v7)**  *[[1:29:28](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5368s)]*
+**[Hebrews 12:7-8](/bible/hebrews/12#v7)**  *[[1:29:57](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5397s)]*
 
 > <sup>[7](/bible/hebrews/12#v7)</sup> If ye endure chastening, God dealeth with you as with sons; for what son is he whom the father chasteneth not?
 
@@ -309,21 +309,21 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 - But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons: Oh believe me, you don't want to be a bastard. You want to be a son, because God is using you for something. When God bring that thing over you, is something in you he trying to purge out. He's purging you out.
 
 
-**[Sirach 18:30](/bible/sirach/18#v30)**  *[[1:31:30](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5490s)]*
+**[Sirach 18:30](/bible/sirach/18#v30)**  *[[1:32:16](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5536s)]*
 
 > <sup>[30](/bible/sirach/18#v30)</sup> Go not after thy lusts, but refrain thyself from thine appetites.
 
 - Go not after thy lusts, but refrain thyself from thine appetites: So the scripture said don't go after your lust. We all fighting lust. Another word, discipline yourself. Oh, some of us have big appetite. Control your appetite. Control it, control it, control it.
 
 
-**[Matthew 17:21](/bible/matthew/17#v21)**  *[[1:32:36](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5556s)]*
+**[Matthew 17:21](/bible/matthew/17#v21)**  *[[1:33:15](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5595s)]*
 
 > <sup>[21](/bible/matthew/17#v21)</sup> Howbeit this kind goeth not out but by prayer and fasting.
 
 - Howbeit this kind goeth not out but by prayer and fasting: What kind he talking about? Certain sin, certain spirit. They only go by prayer and fasting. Fasting and praying is to prepare yourself for what's coming. Listen, I'm going to be honest with you. Some of you, you should fast at least once or twice a week, every week. Because some of you, you have to eat all the time. That's not a good thing. That's actually a bad thing. You have to build yourself where you can actually resist food. And I ain't going to lie to you, it's not easy.
 
 
-**[Sirach 18:31](/bible/sirach/18#v31)**  *[[1:34:40](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5680s)]*
+**[Sirach 18:31](/bible/sirach/18#v31)**  *[[1:35:20](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5720s)]*
 
 > <sup>[31](/bible/sirach/18#v31)</sup> If thou givest thy soul the desires that please her, she will make thee a laughingstock to thine enemies that malign thee.
 
@@ -334,7 +334,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "justice", "leadership", "prayer", 
 
 <div class="reading">
 
-Reading from *The Spirituality of Fasting* by H.H. Pope Shenouda III, 14: Fasting and Martyrdom  *[[1:36:38](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5798s)]*
+Reading from *The Spirituality of Fasting* by H.H. Pope Shenouda III, 14: Fasting and Martyrdom  *[[1:37:08](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5828s)]*
 
 > It is natural that he who cannot abstain from food would find it difficult to offer his life.
 
@@ -353,14 +353,14 @@ Reading from *The Spirituality of Fasting* by H.H. Pope Shenouda III, 14: Fastin
 </div>
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:39:30](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=5970s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:40:14](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6014s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
 - Mortify therefore your members which are upon the earth: So all these are part of your members. You know what that's saying? All of us have this on us. We have these on our members, on our bodies. We have these on us. Subdue them, control them through fasting and praying, keeping these laws, studying, keeping these laws. That's how you control them. We all have this. I know some of you sit right now, I don't have none of this thing. The devil is a liar.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:41:27](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6087s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[1:41:43](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6103s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -369,14 +369,14 @@ Reading from *The Spirituality of Fasting* by H.H. Pope Shenouda III, 14: Fastin
 - Which war against the soul: They're fighting against each other. That's what happened with us. The question is which one's going to win. The scriptures, when you study, when you apply, that's what build your spirit. I always say you eat three, four times a day, but you don't read not one scripture. When the fight come, who you think is going to win? So when you walking down the street, you see that big butt woman, you're going to run try to get her phone number. All of a sudden you forgot you're married, because the spirit is not getting fed nothing. You're not fasting, not praying. So you fall. You fall for the simple thing.
 
 
-**[1 Corinthians 16:13](/bible/1-corinthians/16#v13)**  *[[1:42:31](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6151s)]*
+**[1 Corinthians 16:13](/bible/1-corinthians/16#v13)**  *[[1:43:30](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6210s)]*
 
 > <sup>[13](/bible/1-corinthians/16#v13)</sup> Watch ye, stand fast in the faith, quit you like men, be strong.
 
 - Watch ye, stand fast in the faith: Stand strong in the faith. Brothers, your house should not be built out of man. Because the man made a mistake, now all of a sudden you discourage of reading. That man is a man just like you. You cannot believe he made a mistake? What, that mean that man is not chosen by God because he made mistake? Are you serious? That's not what that mean. He made a mistake. He's trying, he's trying to fix it.
 
 
-**[2 Corinthians 12:3-9](/bible/2-corinthians/12#v3)**  *[[1:46:50](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6410s)]*
+**[2 Corinthians 12:3-9](/bible/2-corinthians/12#v3)**  *[[1:47:04](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6424s)]*
 
 > <sup>[3](/bible/2-corinthians/12#v3)</sup> And I knew such a man, (whether in the body, or out of the body, I cannot tell: God knoweth;)
 
@@ -407,21 +407,21 @@ Reading from *The Spirituality of Fasting* by H.H. Pope Shenouda III, 14: Fastin
 - My grace is sufficient for thee: for my strength is made perfect in weakness: So God said Paul, my strength is made perfect in your weakness. You going to have to fight it. Brothers, sisters, before I close on this, understand something: whatever you going through, some of us, we going to fight it. It's either you pass away in this truth or Christ come back. That's what I say earlier, beginning of the class: if you say you an Israelite and you're not fighting nothing, you might not be an Israelite. Because every one of us fighting something. That's what the Bible said.
 
 
-**[Proverbs 22:1](/bible/proverbs/22#v1)**  *[[1:56:03](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6963s)]*
+**[Proverbs 22:1](/bible/proverbs/22#v1)**  *[[1:56:24](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=6984s)]*
 
 > <sup>[1](/bible/proverbs/22#v1)</sup> A good name is rather to be chosen than great riches, and loving favour rather than silver and gold.
 
 - A good name is rather to be chosen than great riches: Guess what, brothers: a lot of us, we got that good name in Israel. It's only take a second to destroy that good name. Guess what you got to do? You got to rebuild that name again. Like me, I got to rebuild my name again. Bishop Kani had to do it. I had to do it. You notice Satan is coming for the top guys one by one. So you think you're different? Okay. My prayer for you: when your time come, you can endure it, you can overcome it. You play a part of the body, whether you play the foot, whether you play the head. You are part of the body. You bring something to the table. So when a mighty man fall, our prayers, brothers, is not to rejoice. Our prayers is to pray for that man, that he catch himself, he repent and come back. Because when that man fall, guess what, we all fall. You guys understand that.
 
 
-**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[1:58:17](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=7097s)]*
+**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[1:58:48](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=7128s)]*
 
 > <sup>[1](/bible/ecclesiastes/7#v1)</sup> A good name is better than precious ointment; and the day of death than the day of one’s birth.
 
 - A good name is better than precious ointment: I always said the only thing you have in Israel is your name. A lot of us got good name in Israel, but don't ever think that you better than the next men that sit next to you, because the minute you think that, God is going to prove to you no you're not. God will show you, no, you not better than the next man that sit next to you.
 
 
-**[1 Corinthians 1:27-28](/bible/1-corinthians/1#v27)**  *[[2:00:41](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=7241s)]*
+**[1 Corinthians 1:27-28](/bible/1-corinthians/1#v27)**  *[[1:58:48](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=7128s)]*
 
 > <sup>[27](/bible/1-corinthians/1#v27)</sup> But God hath chosen the foolish things of the world to confound the wise; and God hath chosen the weak things of the world to confound the things which are mighty;
 >
@@ -430,7 +430,7 @@ Reading from *The Spirituality of Fasting* by H.H. Pope Shenouda III, 14: Fastin
 
 ## In Closing
 
-*[[1:59:26](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=7166s)]* I got a lot more scripture, but I got to close. Before I go, I want to thank Bishop Nathanyel, Bishop Kani, those fathers, the deacons, the captains, the officers. I overcome because of your support, the love. Sisters, thank you, thank you, thank you, for all of you, for the prayers. Brothers and sisters online, thank you, thank you for your prayers. I still got things I got to work on. I still got things I'm working on. Now I understand, now I know I'm one of the chosen one.
+*[[1:59:29](https://www.youtube.com/watch?v=yjMUPIzR2n4&t=7169s)]* I got a lot more scripture, but I got to close. Before I go, I want to thank Bishop Nathanyel, Bishop Kani, those fathers, the deacons, the captains, the officers. I overcome because of your support, the love. Sisters, thank you, thank you, thank you, for all of you, for the prayers. Brothers and sisters online, thank you, thank you for your prayers. I still got things I got to work on. I still got things I'm working on. Now I understand, now I know I'm one of the chosen one.
 
 ---
 

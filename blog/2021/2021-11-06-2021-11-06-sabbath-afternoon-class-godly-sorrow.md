@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 
 ## Introduction
 
-*[[18:36](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1116s)]* Happy Sabbath to all you brothers and sisters online, happy Sabbath to you brothers and sisters here. I hope you are doing fine. I hope you're enduring the trials and the tribulation. Those of you brothers and sisters are sick amongst us, may the Most High send that healing angel to heal you, brothers and sisters. But what I could tell you, whatever trials you are going through, just endure, Israel. Just endure. Don't give up. So the topic I want to touch on today is godly sorrow. Godly sorrow, that's what I want to touch on.
+*[[19:41](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1181s)]* Happy Sabbath to all you brothers and sisters online, happy Sabbath to you brothers and sisters here. I hope you are doing fine. I hope you're enduring the trials and the tribulation. Those of you brothers and sisters are sick amongst us, may the Most High send that healing angel to heal you, brothers and sisters. But what I could tell you, whatever trials you are going through, just endure, Israel. Just endure. Don't give up. So the topic I want to touch on today is godly sorrow. Godly sorrow, that's what I want to touch on.
 
 ## Scriptures Opened
 
-**[1 Timothy 1:8-10](/bible/1-timothy/1#v8)**  *[[20:04](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1204s)]*
+**[1 Timothy 1:8-10](/bible/1-timothy/1#v8)**  *[[20:51](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1251s)]*
 
 > <sup>[8](/bible/1-timothy/1#v8)</sup> But we know that the law is good, if a man use it lawfully;
 >
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - But what I've been seeing happening over these years as we grow is that a lot of you all ain't fixing that spirit. You was a whoremonger in the world, guess what, you come through the doors here in IUIC, guess what, you're still a whoremonger, you're just doing it secretly. Somebody asks you a simple question, you lying. So the thing is, is that once you come in this truth, you must change.
 
 
-**[Matthew 9:13](/bible/matthew/9#v13)**  *[[25:00](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1500s)]*
+**[Matthew 9:13](/bible/matthew/9#v13)**  *[[26:00](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1560s)]*
 
 > <sup>[13](/bible/matthew/9#v13)</sup> But go ye and learn what that meaneth, I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners to repentance.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - All we could do is give you all the scriptures. We can't force you all to do nothing. It's up to you to apply what the scriptures say. That's it. We ain't getting involved in your life. Listen, you still want to be evil, listen, you could go. Yes, the door is there.
 
 
-**[1 Corinthians 6:9](/bible/1-corinthians/6#v9)**  *[[28:32](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1712s)]*
+**[1 Corinthians 6:9](/bible/1-corinthians/6#v9)**  *[[28:55](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1735s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - nor adulterers: Are you in the midst of adultery? You out there committing adultery. Brother, you know you married, and you out there sneaking around. The scripture said you're not gonna get the kingdom of God. Our job is to teach you that: listen, brother, this is what the scriptures say. But it's up to you to apply it or not. But what I could tell you all is that judgment going come on those of you brothers and sisters that don't stop from doing them wicked things.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[30:35](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1835s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[31:18](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=1878s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -85,9 +85,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - whoremongers and adulterers God will judge: So if you are whoremonger or if you are adulterer, God is gonna judge you. He's gonna judge your behind.
 
 
-*[[33:24](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2004s)]* A lot of you brothers and sisters, some of you all said, oh, King David committed adultery and God didn't kill him. But I'm going to show you all some when the scripture says whoremongers and adulterers God go and judge. You fornicating, you going out there, you buying prostitutes, you're going out there sleeping with your ex on the low. You sisters going out having sex with dudes on the low and stuff like that, because you're like, yo, I've been three years, four years, I'm in the truth and I'm burning. You go out there and do these things. Let me show you all what does end up happening.
+*[[33:59](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2039s)]* A lot of you brothers and sisters, some of you all said, oh, King David committed adultery and God didn't kill him. But I'm going to show you all some when the scripture says whoremongers and adulterers God go and judge. You fornicating, you going out there, you buying prostitutes, you're going out there sleeping with your ex on the low. You sisters going out having sex with dudes on the low and stuff like that, because you're like, yo, I've been three years, four years, I'm in the truth and I'm burning. You go out there and do these things. Let me show you all what does end up happening.
 
-**[2 Samuel 12:9-10](/bible/2-samuel/12#v9)**  *[[34:21](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2061s)]*
+**[2 Samuel 12:9-10](/bible/2-samuel/12#v9)**  *[[34:55](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2095s)]*
 
 > <sup>[9](/bible/2-samuel/12#v9)</sup> Wherefore hast thou despised the commandment of the Lord, to do evil in his sight? thou hast killed Uriah the Hittite with the sword, and hast taken his wife to be thy wife, and hast slain him with the sword of the children of Ammon.
 >
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - So some of you all might say, okay, I'm committing adultery and nothing bad happened to me right now. Listen, you never know, man. The Most High will bring judgment, and that judgment ain't got to be death. You repent, you ask for forgiveness, the Lord said, okay, I'll forgive you, but I'm gonna make this happen to you. I will make you understand why you are going through what you're going through because of what you did. So don't matter if you repent of sins: you commit sins, judgment is still going to follow behind it.
 
 
-**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[35:58](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2158s)]*
+**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[36:37](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2197s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - nor drunkards: Drunkard meaning you get drunk. You're not going to inherit the kingdom of God if you are drunkard, because if you are drunkard, it leads to other things. You get drunk, then you start doing things that you don't supposed to be doing, and then you talk about, I can't remember what I did. That's what you hear: I just blacked out. What did I did when I blacked out? Yo, you tried to choke me out. That's the kind of stuff that happens when brothers is drunk. Drunkards, they do stuff, and then they get up, they can't remember what they did.
 
 
-**[1 Corinthians 6:11](/bible/1-corinthians/6#v11)**  *[[38:27](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2307s)]*
+**[1 Corinthians 6:11](/bible/1-corinthians/6#v11)**  *[[38:35](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2315s)]*
 
 > <sup>[11](/bible/1-corinthians/6#v11)</sup> And such were some of you: but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus, and by the Spirit of our God.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - It's the same thing in IUIC. We got a lot of problems. A lot of these same things we just read here, a lot of these things is here amongst us. Some of you all might be extortioners. Some of you all fighting with a homosexual spirit. All the things we just read here and even more is right here in IUIC. But the thing is, is that you brothers and sisters gotta change. You come in here with that spirit on you, we gonna help you. But you keep doing these things and you ain't trying to change, listen, we gotta apply what the scriptures say. You gotta go.
 
 
-**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[40:14](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2414s)]*
+**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[40:31](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2431s)]*
 
 > <sup>[11](/bible/1-corinthians/5#v11)</sup> But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - But them that are without God judgeth: That's not in the body, God judge it. Don't worry about them. They gonna get their judgment. Sometimes down the line they repent. But don't worry about them. This is talking about people that's amongst you that you breaking bread with, your brother, your sister. Believers, that's a more clear word to explain it. Believers of the truth. Those are the ones you don't keep company with if they are in the midst of fornication. So that's the judgment, how we supposed to deal with that.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[43:39](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2619s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[44:08](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2648s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 >
@@ -160,9 +160,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - But for every 10 of you all that change, there's also another 10 that ain't change. There's also another set of brothers and sisters that don't want to give it up. If you go on our no fellowship list every week, you've seen brothers and sisters being put out. It's usually fornication. That's what you've seen all week, because you brothers and sisters, you all have not changed.
 
 
-*[[49:18](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2958s)]* As I said, for every ten of you all that change, there's another group of you all that would not change, and you're going to bring a bad name on this gospel, on this truth. If you don't believe, you're gonna come back and you're gonna do the same thing again. And you repeat offenders, it's not gonna be dealt with the same way how another brother or sister might be dealt with. Why? Because you are a repeat offender. This is the second time you in the midst of fornication. Some of you all gonna literally gotta just stay online and learn online until your mind is right. That could be two years, that could be three years, that could be four years. We're gonna have a counselor call you to make sure you are right. But some of you all just need to stay online and watch and learn online. If you righteous and you really change, the Lord knows, but you don't need to come up in here with your confusion. You need to stay right where you at. Stay in your house and watch online and learn online until you're ready to change.
+*[[49:24](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=2964s)]* As I said, for every ten of you all that change, there's another group of you all that would not change, and you're going to bring a bad name on this gospel, on this truth. If you don't believe, you're gonna come back and you're gonna do the same thing again. And you repeat offenders, it's not gonna be dealt with the same way how another brother or sister might be dealt with. Why? Because you are a repeat offender. This is the second time you in the midst of fornication. Some of you all gonna literally gotta just stay online and learn online until your mind is right. That could be two years, that could be three years, that could be four years. We're gonna have a counselor call you to make sure you are right. But some of you all just need to stay online and watch and learn online. If you righteous and you really change, the Lord knows, but you don't need to come up in here with your confusion. You need to stay right where you at. Stay in your house and watch online and learn online until you're ready to change.
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[50:56](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3056s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[51:28](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3088s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -173,9 +173,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - And when you change the way how you used to think, who you supposed to be thinking like? You forget about all the things you learn in the world, all the wickedness. You forget all of that.
 
 
-*[[53:43](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3223s)]* A lot of you all like to say, I got a mind on my own, I don't like following men, I think for myself. The only reason you know what you know is because it was taught to you by some man. They go to high school and they learned how to do maths, English and all of that, but yet they like, nobody teach me, I think for myself. No, you don't think for yourself. You were programmed ever since you young, man and woman. We don't think for ourselves. The only way we overcome this world is by thinking the way how Christ think, conditioning our minds to think according to the scriptures and stop thinking for ourselves. Don't let nobody try to shame you to say, oh, you don't got a mind of your own. I ain't got a mind on my own. I'm not a zombie, but I do not have a mind on my own. My mind is conformed to Christ's mind.
+*[[53:53](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3233s)]* A lot of you all like to say, I got a mind on my own, I don't like following men, I think for myself. The only reason you know what you know is because it was taught to you by some man. They go to high school and they learned how to do maths, English and all of that, but yet they like, nobody teach me, I think for myself. No, you don't think for yourself. You were programmed ever since you young, man and woman. We don't think for ourselves. The only way we overcome this world is by thinking the way how Christ think, conditioning our minds to think according to the scriptures and stop thinking for ourselves. Don't let nobody try to shame you to say, oh, you don't got a mind of your own. I ain't got a mind on my own. I'm not a zombie, but I do not have a mind on my own. My mind is conformed to Christ's mind.
 
-**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[54:31](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3271s)]*
+**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[55:18](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3318s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 
 *[[56:24](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3384s)]* As I said, my opinion is according to the scriptures. My mind is what the scriptures say. Do I got my own personality? Yes, but when it comes to the scriptures, my mind is where the scripture is at. You all got different personalities and stuff like that.
 
-**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[57:13](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3433s)]*
+**[1 Corinthians 1:10](/bible/1-corinthians/1#v10)**  *[[57:14](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3434s)]*
 
 > <sup>[10](/bible/1-corinthians/1#v10)</sup> Now I beseech you, brethren, by the name of our Lord Jesus Christ, that ye all speak the same thing, and that there be no divisions among you; but that ye be perfectly joined together in the same mind and in the same judgment.
 
@@ -195,14 +195,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - but that ye be perfectly joined together in the same mind: So do we all supposed to have the same mind? Do we all supposed to think the same? So when the scripture said be of one mind, it's talking about we gotta be of one mind. None of us have our own personal opinion. I don't care about your damn opinion. What the Bible say?
 
 
-**[Philippians 2:5](/bible/philippians/2#v5)**  *[[1:00:23](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3623s)]*
+**[Philippians 2:5](/bible/philippians/2#v5)**  *[[1:01:01](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3661s)]*
 
 > <sup>[5](/bible/philippians/2#v5)</sup> Let this mind be in you, which was also in Christ Jesus:
 
 - Let this mind be in you, which was also in Christ Jesus: So the same mind that is in Jesus Christ, that's the same mind that's supposed to be in us. Our mind supposed to be after Christ's mind. From the bishops, the deacons, the captains, the officers, all of us have to have that one mind, that Christ mind. When we read the scriptures, we all see the same thing.
 
 
-**[Philippians 2:2-5](/bible/philippians/2#v2)**  *[[1:02:22](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3742s)]*
+**[Philippians 2:2-5](/bible/philippians/2#v2)**  *[[1:02:26](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=3746s)]*
 
 > <sup>[2](/bible/philippians/2#v2)</sup> Fulfil ye my joy, that ye be likeminded, having the same love, being of one accord, of one mind.
 >
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 
 *[[1:06:40](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4000s)]* Now what's happening is IUIC is growing, and as these elect come in, they get issues. But a lot of people is called, but not everybody is chosen. Everybody's not chosen. But when you look at the thousands of lives that is being changed, it outweighed those one, two little bitter brothers and sisters. You look around, you see thousands of brothers and sisters all over the world waking up to the truth that they are Israel, because of the work that we all put in. And then you see one, two brothers, they left over here bitter. It's irrelevant. One, two brothers is irrelevant that couldn't endure.
 
-**[Revelation 17:14](/bible/revelation/17#v14)**  *[[1:08:29](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4109s)]*
+**[Revelation 17:14](/bible/revelation/17#v14)**  *[[1:08:35](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4115s)]*
 
 > <sup>[14](/bible/revelation/17#v14)</sup> These shall make war with the Lamb, and the Lamb shall overcome them: for he is Lord of lords, and King of kings: and they that are with him are called, and chosen, and faithful.
 
@@ -228,21 +228,21 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - and faithful: And faithful, meaning they endured. Another word for faithful is loyalty. These brothers and sisters was faithful. Not everybody amongst us is faithful, and you could tell by their works. Some of you all been with us five years, six years, you just can't get right. What's going on with this brother? What's going on with this sister? You can't change, you can't get right. You that same person that we met five, six years ago. It's just a matter of time before you leave and start talking crap and put up videos.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:10:21](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4221s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:10:56](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4256s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
 - but be ye transformed by the renewing of your mind: You brothers and sisters, you come up in here, you must change. You must change the way you think. You must change the evil you used to do. You must change, and if you need help, you could come to us and talk to us and we gonna help you. But you have to change.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:12:06](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4326s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:12:12](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4332s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
 - The law of the Lord is perfect, converting the soul: That's what converts you. You want to change from being a homosexual, the laws of God is going to change you. A lesbian, a thief, a liar: the laws of God, that's what's going to change you all, man.
 
 
-**[1 Corinthians 5:1-5](/bible/1-corinthians/5#v1)**  *[[1:12:59](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4379s)]*
+**[1 Corinthians 5:1-5](/bible/1-corinthians/5#v1)**  *[[1:13:13](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4393s)]*
 
 > <sup>[1](/bible/1-corinthians/5#v1)</sup> It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.
 
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - As I tell you all, we give you all a second chance. Some of you are playing a dangerous game. The scripture says whoremongers and adulterers God will judge. So Satan could get the upper hand if I turn around and tell her, sister, you stay your behind home, what you did was wicked as hell, you could never repent, you're not coming back to the school ever again. That could destroy that sister. Because it's not our job to condemn anyone. That condemnation will come when Christ return.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:22:41](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=4961s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:23:48](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5028s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - Our job is not to condemn anyone. Our job is to restore brothers in the spirit of meekness, not to destroy brothers.
 
 
-**[1 Timothy 5:20](/bible/1-timothy/5#v20)**  *[[1:25:36](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5136s)]*
+**[1 Timothy 5:20](/bible/1-timothy/5#v20)**  *[[1:26:56](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5216s)]*
 
 > <sup>[20](/bible/1-timothy/5#v20)</sup> Them that sin rebuke before all, that others also may fear.
 
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - that others also may fear: What is it you are supposed to fear? That's what's supposed to be running through your mind: damn, if I do that dumb stuff, they blast me in front of everybody. Yes, you're supposed to be ashamed for what you did.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:27:55](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5275s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[1:28:33](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5313s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -317,7 +317,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - Because the scripture says all manner of sins could be forgiven except blaspheme against the Holy Spirit, meaning you learn the proper gospel, and you go on into some different stuff, you go on worshipping some different stuff, but you was taught right. Those of you brothers and sisters in IUIC, you're being taught right. It's up to you all if you are going to take what you all have been taught and apply it to your life, or you going to give us the finger and start doing videos online: oh wow, I left the cult.
 
 
-**[2 Corinthians 2:10-11](/bible/2-corinthians/2#v10)**  *[[1:30:39](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5439s)]*
+**[2 Corinthians 2:10-11](/bible/2-corinthians/2#v10)**  *[[1:30:50](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5450s)]*
 
 > <sup>[10](/bible/2-corinthians/2#v10)</sup> To whom ye forgive any thing, I forgive also: for if I forgave any thing, to whom I forgave it, for your sakes forgave I it in the person of Christ;
 
@@ -330,14 +330,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - for we are not ignorant of his devices: So Satan could use the device where you don't want to forgive that brother for what he did.
 
 
-**[James 2:13](/bible/james/2#v13)**  *[[1:32:16](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5536s)]*
+**[James 2:13](/bible/james/2#v13)**  *[[1:33:13](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5593s)]*
 
 > <sup>[13](/bible/james/2#v13)</sup> For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment.
 
 - For he shall have judgment without mercy, that hath shewed no mercy: So you don't show mercy to brothers. You a leader, and you are not showing mercy to the brothers and sisters amongst you that might have make mistakes, that have flaws. They come and they say, I'm sorry, I repent, you ain't showing mercy. Guess what, when you fall, the Lord is not going to show you no mercy. So you don't show no mercy, the Most High gonna bring judgment on you without mercy.
 
 
-**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:34:18](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5658s)]*
+**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:34:36](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5676s)]*
 
 > <sup>[23](/bible/matthew/23#v23)</sup> Woe unto you, scribes and Pharisees, hypocrites! for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - mercy: Now the mercy comes in if the person accept the judgment, if the person acknowledge what they did wrong and apologize. The mercy comes in if that brother or that sister accept the judgment and acknowledge what they did wrong. If that brother or that sister does not acknowledge what they did wrong, you can't forgive them.
 
 
-**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[1:37:02](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5822s)]*
+**[Matthew 5:23-24](/bible/matthew/5#v23)**  *[[1:37:53](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5873s)]*
 
 > <sup>[23](/bible/matthew/5#v23)</sup> Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;
 >
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - first be reconciled to thy brother, and then come and offer thy gift: So the Bible says first you got to reconcile with your brother, then you could come to God and bring a gift.
 
 
-**[Luke 17:3](/bible/luke/17#v3)**  *[[1:39:36](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5976s)]*
+**[Luke 17:3](/bible/luke/17#v3)**  *[[1:39:53](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=5993s)]*
 
 > <sup>[3](/bible/luke/17#v3)</sup> Take heed to yourselves: If thy brother trespass against thee, rebuke him; and if he repent, forgive him.
 
@@ -366,14 +366,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - You forgive the brother or you forgive the sister, but it's going to take time to build back that trust, because that trust was broken. But the thing is, is that once your brother come and he sincerely repent, I'm talking about somebody just say, man, I repented. No, you sincerely repent. Forgive that brother.
 
 
-**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:41:30](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6090s)]*
+**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:42:28](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6148s)]*
 
 > <sup>[23](/bible/matthew/23#v23)</sup> Woe unto you, scribes and Pharisees, hypocrites! for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.
 
 - judgment: Which is judgment. When judgment is passed, the person have to acknowledge what they did was wrong.
 
 
-**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[1:42:31](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6151s)]*
+**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[1:43:23](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6203s)]*
 
 > <sup>[13](/bible/proverbs/28#v13)</sup> He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.
 
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - but whoso confesseth and forsaketh them shall have mercy: So you see when that mercy is extended: when you confess and forsake, meaning you acknowledge. Acknowledgement gotta take place. Don't be idiots.
 
 
-**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:45:29](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6329s)]*
+**[Matthew 23:23](/bible/matthew/23#v23)**  *[[1:45:32](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6332s)]*
 
 - judgment: Which is judgments. You dealing with judgments, and you showing mercy to that person also, if that person repent.
 
@@ -397,9 +397,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - and faith: Do you believe what this Bible is talking about? Because if you believe what this Bible talking about, guess what, you're going to apply to mercy and you're going to apply the judgment.
 
 
-*[[1:46:18](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6378s)]* If the person apologize, just forgive them. Some of you say, oh, well, it wasn't sincere. How the hell do you know that? Once the person apologizes to you, just accept the apology, keep it moving. But some of you want to hold grudge: it wasn't sincere, well, he apologized but he wasn't sincere. And how do you know that?
+*[[1:47:03](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6423s)]* If the person apologize, just forgive them. Some of you say, oh, well, it wasn't sincere. How the hell do you know that? Once the person apologizes to you, just accept the apology, keep it moving. But some of you want to hold grudge: it wasn't sincere, well, he apologized but he wasn't sincere. And how do you know that?
 
-**[2 Corinthians 7:9-10](/bible/2-corinthians/7#v9)**  *[[1:48:17](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6497s)]*
+**[2 Corinthians 7:9-10](/bible/2-corinthians/7#v9)**  *[[1:49:09](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6549s)]*
 
 > <sup>[9](/bible/2-corinthians/7#v9)</sup> Now I rejoice, not that ye were made sorry, but that ye sorrowed to repentance: for ye were made sorry after a godly manner, that ye might receive damage by us in nothing.
 
@@ -418,11 +418,11 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - but the sorrow of the world worketh death: I want to explain the sorrow of the world.
 
 
-*[[1:51:12](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6672s)]* **In The News: A Biktarvy commercial: "When I found out I had HIV, it was difficult for me to accept."** — Now this is sorrow of the world right here. I want you all to see this. So this dude found out he's HIV positive.
+*[[1:52:46](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6766s)]* **In The News: A Biktarvy commercial: "When I found out I had HIV, it was difficult for me to accept."** — Now this is sorrow of the world right here. I want you all to see this. So this dude found out he's HIV positive.
 
 *[[1:53:31](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6811s)]* **In The News: The Biktarvy commercial, on keeping the virus undetectable with one pill** — So he's HIV positive, and you'll see what he doing. He's still in the midst of homosexuality. That's probably was the reason why he caught HIV, AIDS, because a lot of you all know AIDS was very rampant amongst homosexuals. Even in the 80s when that virus just came, it was most common amongst homosexuals before it starts spreading to heterosexuals and so forth. So this dude right here, he got AIDS. He said, you know what, I got a pill that I gonna take that you ain't gonna see the virus no more, and I could live an extra 20 years HIV positive, and I could still dip my stuff in doo-doo. I could still live that lifestyle. I could still have my inordinate affection. I just got to take this pill. That's sorrow of the world. That's not godly sorrow. So there's no godly sorrow there.
 
-**[2 Corinthians 7:10](/bible/2-corinthians/7#v10)**  *[[1:55:16](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6916s)]*
+**[2 Corinthians 7:10](/bible/2-corinthians/7#v10)**  *[[1:56:02](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=6962s)]*
 
 > <sup>[10](/bible/2-corinthians/7#v10)</sup> For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death.
 
@@ -439,9 +439,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - godly sorrow worketh repentance: It's for them to have that godly sorrow, for them to miss being around they people. It's for you to examine yourself and fix the problems you got in you. That's the reason we blast you. Not to destroy you, but you must have the godly sorrow. But some of you all don't got the godly sorrow, so you could stay the hell up out there, man. Every Day of Atonement they come: oh, it's Day of Atonement, can I come back to the school? No. We got to see godly sorrow. That's when repentance come in.
 
 
-*[[2:00:46](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7246s)]* You brothers that's violent, you're violent to your wife, you violent to other brothers, you gonna stay online. I'm telling you all straight, we are not playing with you type of brothers.
+*[[2:00:56](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7256s)]* You brothers that's violent, you're violent to your wife, you violent to other brothers, you gonna stay online. I'm telling you all straight, we are not playing with you type of brothers.
 
-**[2 Corinthians 6:3](/bible/2-corinthians/6#v3)**  *[[2:00:46](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7246s)]*
+**[2 Corinthians 6:3](/bible/2-corinthians/6#v3)**  *[[2:01:37](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7297s)]*
 
 > <sup>[3](/bible/2-corinthians/6#v3)</sup> Giving no offence in any thing, that the ministry be not blamed:
 
@@ -450,18 +450,18 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sabbath", "se
 - So we tell you, listen, you brothers that's abusive, you put your hands on your wife. It's a zero tolerance. You gotta go. Sisters, you put your hands on brothers, guess what, you gotta go too. Straight up. We're not playing with violent brothers, we are not playing with violent sisters. You're going to stay online and you're gonna watch online for years.
 
 
-**[2 Corinthians 6:3](/bible/2-corinthians/6#v3)**  *[[2:05:47](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7547s)]*
+**[2 Corinthians 6:3](/bible/2-corinthians/6#v3)**  *[[2:06:01](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7561s)]*
 
 > <sup>[3](/bible/2-corinthians/6#v3)</sup> Giving no offence in any thing, that the ministry be not blamed:
 
 - that the ministry be not blamed: Because when you all go out there and you do evil stuff, you go out there and do these evil things, they don't blame you, they blame the ministry. They blame IUIC. That's why I tell you we ain't playing with you violent brothers, you abusive brothers. You all know the policy that we got set up here in IUIC.
 
 
-*[[2:08:02](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7682s)]* I tell some of you sisters, you're stupid as hell, man. Some of you brothers and sisters, you're bringing that filth in Israel, man, and that gotta stop. We tell you all, listen, get to know each other, prove each other, find out about the brother. That's why from the time you all show them signs of violence and so forth, listen, the scripture already tell me how to deal with you all, man. None of us shouldn't be brawlers. None of you brothers should be putting your hands on your woman. That's why we tell you, men, you brothers you rolling in that spirit, you all gotta go, man. We ain't playing, we ain't playing no games.
+*[[2:08:11](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7691s)]* I tell some of you sisters, you're stupid as hell, man. Some of you brothers and sisters, you're bringing that filth in Israel, man, and that gotta stop. We tell you all, listen, get to know each other, prove each other, find out about the brother. That's why from the time you all show them signs of violence and so forth, listen, the scripture already tell me how to deal with you all, man. None of us shouldn't be brawlers. None of you brothers should be putting your hands on your woman. That's why we tell you, men, you brothers you rolling in that spirit, you all gotta go, man. We ain't playing, we ain't playing no games.
 
 <div class="reading">
 
-Reading from Israel United in Christ's disclaimer, on screen  *[[2:10:31](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7831s)]*
+Reading from Israel United in Christ's disclaimer, on screen  *[[2:10:50](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7850s)]*
 
 > Israel United in Christ: we are not a hate group. We are not affiliated with any other Israelite group. Israel United in Christ is a non-violent, Bible-based movement.
 
@@ -476,7 +476,7 @@ Reading from Israel United in Christ's disclaimer, on screen  *[[2:10:31](https:
 
 *[[2:12:04](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=7924s)]* **In The News: A former member's apology video: "I was following the wrong crowd."** — This guy used to be with us. I saw the video up there, and I see the brother made an apology. So I just want you all to see this. So this brother used to be amongst us. He said he was following the wrong crowd.
 
-**[2 Timothy 2:23-25](/bible/2-timothy/2#v23)**  *[[2:14:11](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=8051s)]*
+**[2 Timothy 2:23-25](/bible/2-timothy/2#v23)**  *[[2:14:49](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=8089s)]*
 
 > <sup>[23](/bible/2-timothy/2#v23)</sup> But foolish and unlearned questions avoid, knowing that they do gender strifes.
 >
@@ -491,7 +491,7 @@ Reading from Israel United in Christ's disclaimer, on screen  *[[2:10:31](https:
 - to the acknowledging of the truth: So sometimes the Lord might give brothers repentance, don't matter what type of evil they did. The brother right there, he said he's sorry. Do we forgive him?
 
 
-*[[2:19:50](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=8390s)]* I do respect what our brother did. It was very admirable. It took a lot to do that, because a lot of brothers and sisters, we tell them, listen, you want to come back in the congregation, the same way you went online and you speak evil about us, go up there and do the same thing to correct it. And a lot of them did not. But we got a lot of people that did go up there and they did speak and apologize for all the evil that they did and said a couple years back. You can't say, oh, I went to God, but I never went to the men that I speak evil of and did so much hurt to. That's what some of you all say: I went to God, I didn't have to go to you. No, the scripture said go to your brother first. You call us, we homosexuals, sharing dick pics and all of that. Listen, you never addressed that. That's why I respect the young man. If that young man sincere, you gonna have mercy.
+*[[2:20:32](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=8432s)]* I do respect what our brother did. It was very admirable. It took a lot to do that, because a lot of brothers and sisters, we tell them, listen, you want to come back in the congregation, the same way you went online and you speak evil about us, go up there and do the same thing to correct it. And a lot of them did not. But we got a lot of people that did go up there and they did speak and apologize for all the evil that they did and said a couple years back. You can't say, oh, I went to God, but I never went to the men that I speak evil of and did so much hurt to. That's what some of you all say: I went to God, I didn't have to go to you. No, the scripture said go to your brother first. You call us, we homosexuals, sharing dick pics and all of that. Listen, you never addressed that. That's why I respect the young man. If that young man sincere, you gonna have mercy.
 
 ## Class Questions
 
@@ -499,7 +499,7 @@ Reading from Israel United in Christ's disclaimer, on screen  *[[2:10:31](https:
 
 ## In Closing
 
-*[[2:22:04](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=8524s)]* I hope you brothers got some out of that class. You violent brothers, we are not playing games with you all. You hate your wife and you dealing evil with her, we ain't playing games with you, because what's happening with the ministry is being blamed, and we ain't playing that crap. You all stay safe, y'all stay strong.
+*[[2:22:20](https://www.youtube.com/watch?v=xOh7WE4ysjc&t=8540s)]* I hope you brothers got some out of that class. You violent brothers, we are not playing games with you all. You hate your wife and you dealing evil with her, we ain't playing games with you, because what's happening with the ministry is being blamed, and we ain't playing that crap. You all stay safe, y'all stay strong.
 
 ---
 

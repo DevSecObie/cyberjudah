@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 ## Scriptures Opened
 
-**[Matthew 13:44](/bible/matthew/13#v44)**  *[[0:07](https://www.youtube.com/watch?v=TNU71cral7M&t=7s)]*
+**[Matthew 13:44](/bible/matthew/13#v44)**  *[[1:02](https://www.youtube.com/watch?v=TNU71cral7M&t=62s)]*
 
 > <sup>[44](/bible/matthew/13#v44)</sup> Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.
 
@@ -31,14 +31,14 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - So the question is, what is the hidden treasure? The precept: go to Colossians 2 and 3.
 
 
-**[Colossians 2:3](/bible/colossians/2#v3)**  *[[1:31](https://www.youtube.com/watch?v=TNU71cral7M&t=91s)]*
+**[Colossians 2:3](/bible/colossians/2#v3)**  *[[2:01](https://www.youtube.com/watch?v=TNU71cral7M&t=121s)]*
 
 > <sup>[3](/bible/colossians/2#v3)</sup> In whom are hid all the treasures of wisdom and knowledge.
 
 - In whom are hid all the treasures of wisdom and knowledge: so the hidden treasure is wisdom and knowledge of scripture. That's what this parable is talking about.
 
 
-**[Proverbs 3:14-15](/bible/proverbs/3#v14)**  *[[2:59](https://www.youtube.com/watch?v=TNU71cral7M&t=179s)]*
+**[Proverbs 3:14-15](/bible/proverbs/3#v14)**  *[[2:55](https://www.youtube.com/watch?v=TNU71cral7M&t=175s)]*
 
 > <sup>[14](/bible/proverbs/3#v14)</sup> For the merchandise of it is better than the merchandise of silver, and the gain thereof than fine gold.
 >
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - They're talking about the wisdom of God.
 
 
-**[Proverbs 2:1-4](/bible/proverbs/2#v1)**  *[[2:59](https://www.youtube.com/watch?v=TNU71cral7M&t=179s)]*
+**[Proverbs 2:1-4](/bible/proverbs/2#v1)**  *[[3:39](https://www.youtube.com/watch?v=TNU71cral7M&t=219s)]*
 
 > <sup>[1](/bible/proverbs/2#v1)</sup> My son, if thou wilt receive my words, and hide my commandments with thee;
 >
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - So when we go back to the parable now, we can read it and understand better what Christ is talking about in Matthew 13:44.
 
 
-**[Matthew 13:44](/bible/matthew/13#v44)**  *[[4:09](https://www.youtube.com/watch?v=TNU71cral7M&t=249s)]*
+**[Matthew 13:44](/bible/matthew/13#v44)**  *[[4:34](https://www.youtube.com/watch?v=TNU71cral7M&t=274s)]*
 
 > <sup>[44](/bible/matthew/13#v44)</sup> Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 - **Host:** When you search for wisdom and understanding in the Bible, it goes also with a lot of books to substantiate the truth that we have found, because sometimes you say the truth and the people just want to disprove it. So sometimes you have to use your history books, you have to use your encyclopedia, you have to use whatever it takes to prove the wisdom that you have actually found in the testimony.
 
 
-**[John 14:17](/bible/john/14#v17)**  *[[6:01](https://www.youtube.com/watch?v=TNU71cral7M&t=361s)]*
+**[John 14:17](/bible/john/14#v17)**  *[[6:53](https://www.youtube.com/watch?v=TNU71cral7M&t=413s)]*
 
 > <sup>[17](/bible/john/14#v17)</sup> Even the Spirit of truth; whom the world cannot receive, because it seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you.
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "wisdom"]
 
 ## In Closing
 
-*[[10:41](https://www.youtube.com/watch?v=TNU71cral7M&t=641s)]* Every IUIC event is on YouTube. Our mission: we must gather the saints. The internet, the web, is reaching hundreds of thousands to millions of our people, and it's going to grow exponentially. This truth is going to grow. The 12 tribes of Israel are being gathered together; they're being sealed with the testimony and the law in their minds, like it says in Revelation 7:4: the 144,000 are being sealed by hearing. Brothers and sisters, please join us, tune in every week, Lord's will. This truth is going to grow and grow and grow, so my prayer is that the Most High opens up the understanding of the listeners and has them join us and help us in his great venture, preparing our people for the second coming of the black Messiah called Jesus the Christ.
+*[[11:16](https://www.youtube.com/watch?v=TNU71cral7M&t=676s)]* Every IUIC event is on YouTube. Our mission: we must gather the saints. The internet, the web, is reaching hundreds of thousands to millions of our people, and it's going to grow exponentially. This truth is going to grow. The 12 tribes of Israel are being gathered together; they're being sealed with the testimony and the law in their minds, like it says in Revelation 7:4: the 144,000 are being sealed by hearing. Brothers and sisters, please join us, tune in every week, Lord's will. This truth is going to grow and grow and grow, so my prayer is that the Most High opens up the understanding of the listeners and has them join us and help us in his great venture, preparing our people for the second coming of the black Messiah called Jesus the Christ.
 
 ## Announcements & References
 

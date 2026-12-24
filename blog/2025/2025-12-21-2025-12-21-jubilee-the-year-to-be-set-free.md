@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "passover-feasts", "sabbath"]
 
 *[[15:24](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=924s)]* **In The News: A pro-Israel organisation boasting that it documents critics online, pressures employers and gets people fired.** — Keep hard copies of the truth, for they change and erase the record.
 
-**[Exodus 23:10](/bible/exodus/23#v10)**  *[[20:05](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=1205s)]*
+**[Exodus 23:10](/bible/exodus/23#v10)**  *[[20:55](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=1255s)]*
 
 > <sup>[10](/bible/exodus/23#v10)</sup> And six years thou shalt sow thy land, and shalt gather in the fruits thereof:
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "passover-feasts", "sabbath"]
     When ye come into the land, the land shall keep a sabbath unto the Lord.
 
 
-**[Leviticus 25:20](/bible/leviticus/25#v20)**  *[[23:57](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=1437s)]*
+**[Leviticus 25:20](/bible/leviticus/25#v20)**  *[[24:12](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=1452s)]*
 
 > <sup>[20](/bible/leviticus/25#v20)</sup> And if ye shall say, What shall we eat the seventh year? behold, we shall not sow, nor gather in our increase:
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "passover-feasts", "sabbath"]
 - Working on the Sabbath because it is 'money day' shows unbelief in this promise.
 
 
-**[Deuteronomy 15:1](/bible/deuteronomy/15#v1)**  *[[25:27](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=1527s)]*
+**[Deuteronomy 15:1](/bible/deuteronomy/15#v1)**  *[[25:39](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=1539s)]*
 
 > <sup>[1](/bible/deuteronomy/15#v1)</sup> At the end of every seven years thou shalt make a release.
 
@@ -116,7 +116,7 @@ Reading from *Bible Study Tools*, on the year of Jubilee · read by Cap  *[[32:3
 
 </div>
 
-**[Leviticus 25:8](/bible/leviticus/25#v8)**  *[[40:32](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=2432s)]*
+**[Leviticus 25:8](/bible/leviticus/25#v8)**  *[[40:46](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=2446s)]*
 
 > <sup>[8](/bible/leviticus/25#v8)</sup> And thou shalt number seven sabbaths of years unto thee, seven times seven years; and the space of the seven sabbaths of years shall be unto thee forty and nine years.
 
@@ -133,7 +133,7 @@ Reading from *Bible Study Tools*, on the year of Jubilee · read by Cap  *[[32:3
     The land shall not be sold for ever, for the land is mine.
 
 
-**[Leviticus 25:39](/bible/leviticus/25#v39)**  *[[50:23](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=3023s)]*
+**[Leviticus 25:39](/bible/leviticus/25#v39)**  *[[50:27](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=3027s)]*
 
 > <sup>[39](/bible/leviticus/25#v39)</sup> And if thy brother that dwelleth by thee be waxen poor, and be sold unto thee; thou shalt not compel him to serve as a bondservant:
 
@@ -162,7 +162,7 @@ Reading from an on-screen note on Leviticus 27:19 · read by Cap  *[[56:47](http
 
 </div>
 
-**[Leviticus 27:17](/bible/leviticus/27#v17)**  *[[56:54](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=3414s)]*
+**[Leviticus 27:17](/bible/leviticus/27#v17)**  *[[57:04](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=3424s)]*
 
 > <sup>[17](/bible/leviticus/27#v17)</sup> If he sanctify his field from the year of jubile, according to thy estimation it shall stand.
 
@@ -266,7 +266,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
 
 </div>
 
-**[Exodus 21:1](/bible/exodus/21#v1)**  *[[1:13:37](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=4417s)]*
+**[Exodus 21:1](/bible/exodus/21#v1)**  *[[1:13:48](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=4428s)]*
 
 > <sup>[1](/bible/exodus/21#v1)</sup> Now these are the judgments which thou shalt set before them.
 
@@ -277,7 +277,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
 - A daughter sold as a maidservant must be married or redeemed, not sold to a strange nation.
 
 
-**[Exodus 22:1](/bible/exodus/22#v1)**  *[[1:17:25](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=4645s)]*
+**[Exodus 22:1](/bible/exodus/22#v1)**  *[[1:17:29](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=4649s)]*
 
 > <sup>[1](/bible/exodus/22#v1)</sup> If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep.
 
@@ -286,7 +286,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
 - Israel had courts of law for restitution, fire, trespass and goods held in trust.
 
 
-**[Deuteronomy 11:24](/bible/deuteronomy/11#v24)**  *[[1:24:46](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=5086s)]*
+**[Deuteronomy 11:24](/bible/deuteronomy/11#v24)**  *[[1:25:44](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=5144s)]*
 
 > <sup>[24](/bible/deuteronomy/11#v24)</sup> Every place whereon the soles of your feet shall tread shall be yours: from the wilderness and Lebanon, from the river, the river Euphrates, even unto the uttermost sea shall your coast be.
 
@@ -301,7 +301,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
     Unto thy seed have I given this land, from the river of Egypt unto the great river Euphrates.
 
 
-**[Isaiah 14:1](/bible/isaiah/14#v1)**  *[[1:31:13](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=5473s)]*
+**[Isaiah 14:1](/bible/isaiah/14#v1)**  *[[1:31:06](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=5466s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -324,7 +324,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
     In that day will I raise up the tabernacle of David that is fallen.
 
 
-**[Obadiah 1:19](/bible/obadiah/1#v19)**  *[[1:46:23](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=6383s)]*
+**[Obadiah 1:19](/bible/obadiah/1#v19)**  *[[1:46:21](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=6381s)]*
 
 > <sup>[19](/bible/obadiah/1#v19)</sup> And they of the south shall possess the mount of Esau; and they of the plain the Philistines: and they shall possess the fields of Ephraim, and the fields of Samaria: and Benjamin shall possess Gilead.
 
@@ -351,7 +351,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
     Two parts shall be cut off and die, but the third shall be left.
 
 
-**[Genesis 9:25](/bible/genesis/9#v25)**  *[[1:51:46](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=6706s)]*
+**[Genesis 9:25](/bible/genesis/9#v25)**  *[[1:51:44](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=6704s)]*
 
 > <sup>[25](/bible/genesis/9#v25)</sup> And he said, Cursed be Canaan; a servant of servants shall he be unto his brethren.
 
@@ -370,7 +370,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
     The kingdom shall be given to the people of the saints of the most High.
 
 
-**[Jeremiah 34:8](/bible/jeremiah/34#v8)**  *[[1:57:03](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=7023s)]*
+**[Jeremiah 34:8](/bible/jeremiah/34#v8)**  *[[1:57:26](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=7046s)]*
 
 > <sup>[8](/bible/jeremiah/34#v8)</sup> This is the word that came unto Jeremiah from the Lord, after that the king Zedekiah had made a covenant with all the people which were at Jerusalem, to proclaim liberty unto them;
 
@@ -385,7 +385,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
     Thou shalt beget sons and daughters, but they shall go into captivity.
 
 
-**[Nehemiah 5:3](/bible/nehemiah/5#v3)**  *[[2:02:43](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=7363s)]*
+**[Nehemiah 5:3](/bible/nehemiah/5#v3)**  *[[2:02:39](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=7359s)]*
 
 > <sup>[3](/bible/nehemiah/5#v3)</sup> Some also there were that said, We have mortgaged our lands, vineyards, and houses, that we might buy corn, because of the dearth.
 
@@ -415,7 +415,7 @@ Reading from an on-screen text on the seventh year of release and the year of Ju
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, page 84  *[[2:18:30](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=8310s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, page 84  *[[2:18:29](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=8309s)]*
 
 > In the year 65 BC, the Roman armies under General Pompey captured Jerusalem. 70 AD, General Vespasian and his son Titus put an end to the Jewish state with great slaughter. During the period of the military governors of Palestine, many outrages and atrocities were committed against the residue of the people. During the period from Pompey to Julius, it has been estimated that over 1 million Jews fled into Africa. Fleeing from Roman persecution and slavery. The slave markets were full of black Jewish slaves.
 
@@ -471,7 +471,7 @@ Reading from an on-screen text on Pompey's conquest of Judea  *[[2:19:33](https:
 
 </div>
 
-**[Ephesians 6:5](/bible/ephesians/6#v5)**  *[[2:27:54](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=8874s)]*
+**[Ephesians 6:5](/bible/ephesians/6#v5)**  *[[2:28:07](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=8887s)]*
 
 > <sup>[5](/bible/ephesians/6#v5)</sup> Servants, be obedient to them that are your masters according to the flesh, with fear and trembling, in singleness of your heart, as unto Christ;
 
@@ -538,7 +538,7 @@ Reading from an on-screen list headed "Dark Ages 193 AD to 1453"  *[[2:40:38](ht
 
 </div>
 
-**[Isaiah 43:1](/bible/isaiah/43#v1)**  *[[2:41:48](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=9708s)]*
+**[Isaiah 43:1](/bible/isaiah/43#v1)**  *[[2:42:06](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=9726s)]*
 
 > <sup>[1](/bible/isaiah/43#v1)</sup> But now thus saith the Lord that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.
 
@@ -565,7 +565,7 @@ Reading from an on-screen list headed "Dark Ages 193 AD to 1453"  *[[2:40:38](ht
     Creation shall be delivered into the glorious liberty of the children of God.
 
 
-**[Isaiah 34:1](/bible/isaiah/34#v1)**  *[[2:49:08](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=10148s)]*
+**[Isaiah 34:1](/bible/isaiah/34#v1)**  *[[2:49:58](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=10198s)]*
 
 > <sup>[1](/bible/isaiah/34#v1)</sup> Come near, ye nations, to hear; and hearken, ye people: let the earth hear, and all that is therein; the world, and all things that come forth of it.
 
@@ -584,7 +584,7 @@ Reading from an on-screen definition of *Idumea*  *[[2:52:05](https://www.youtub
 
 </div>
 
-**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[2:52:59](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=10379s)]*
+**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[2:52:40](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=10360s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -613,7 +613,7 @@ Reading from an on-screen definition of *Idumea*  *[[2:52:05](https://www.youtub
     The year of my redeemed is come.
 
 
-**[2 Peter 3:3](/bible/2-peter/3#v3)**  *[[3:03:25](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=11005s)]*
+**[2 Peter 3:3](/bible/2-peter/3#v3)**  *[[3:03:26](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=11006s)]*
 
 > <sup>[3](/bible/2-peter/3#v3)</sup> Knowing this first, that there shall come in the last days scoffers, walking after their own lusts,
 
@@ -640,7 +640,7 @@ Reading from an on-screen definition of *Idumea*  *[[2:52:05](https://www.youtub
 
 <div class="reading">
 
-Reading from a White House fact sheet  *[[3:17:05](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=11825s)]*
+Reading from a White House fact sheet  *[[3:03:26](https://www.youtube.com/watch?v=-QJZ04vGiMw&t=11006s)]*
 
 > Fact sheet. President Donald J. Trump eradicates anti-Christian bias.
 

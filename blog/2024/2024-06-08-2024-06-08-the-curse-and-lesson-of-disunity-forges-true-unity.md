@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 
 ## Introduction
 
-*[[3:02](https://www.youtube.com/watch?v=5wudoOLhu3k&t=182s)]* Shalom brothers, happy Sabbath to you all. Shalom my sisters, happy Sabbath. All praise to the Most High, glad to be here with you today. We're going to get right into our lesson because it is long. There's a lot of videos, a lot of scriptures and a lot of talking points. So I advise everyone to take good notes, have your minds open, because we're going to delve into some history as well. And that's what this class is really about: it's about the acknowledging of our history, which is going to force us into the proper unity. That's why I use the word forge in the title. So basically the curse and the judgments and the punishments, which are the lessons that we were to learn, of disunity, and getting our behinds torn up, is what's going to forge us. It's like forcing us to get right. So when you get enough fire on your backside, you're going to start asking some questions: what the hell do we do wrong?
+*[[4:07](https://www.youtube.com/watch?v=5wudoOLhu3k&t=247s)]* Shalom brothers, happy Sabbath to you all. Shalom my sisters, happy Sabbath. All praise to the Most High, glad to be here with you today. We're going to get right into our lesson because it is long. There's a lot of videos, a lot of scriptures and a lot of talking points. So I advise everyone to take good notes, have your minds open, because we're going to delve into some history as well. And that's what this class is really about: it's about the acknowledging of our history, which is going to force us into the proper unity. That's why I use the word forge in the title. So basically the curse and the judgments and the punishments, which are the lessons that we were to learn, of disunity, and getting our behinds torn up, is what's going to forge us. It's like forcing us to get right. So when you get enough fire on your backside, you're going to start asking some questions: what the hell do we do wrong?
 
 ## Scriptures Opened
 
-**[Jeremiah 16:10-11](/bible/jeremiah/16#v10)**  *[[6:08](https://www.youtube.com/watch?v=5wudoOLhu3k&t=368s)]*
+**[Jeremiah 16:10-11](/bible/jeremiah/16#v10)**  *[[6:50](https://www.youtube.com/watch?v=5wudoOLhu3k&t=410s)]*
 
 > <sup>[10](/bible/jeremiah/16#v10)</sup> And it shall come to pass, when thou shalt shew this people all these words, and they shall say unto thee, Wherefore hath the Lord pronounced all this great evil against us? or what is our iniquity? or what is our sin that we have committed against the Lord our God?
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 - and have not kept my law: That's what our fathers did. But the actions of our fathers was passed down, the evils and the sins, all that was passed down from our mothers and fathers all the way down to now.
 
 
-**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[12:43](https://www.youtube.com/watch?v=5wudoOLhu3k&t=763s)]*
+**[Ezekiel 16:44-45](/bible/ezekiel/16#v44)**  *[[13:02](https://www.youtube.com/watch?v=5wudoOLhu3k&t=782s)]*
 
 > <sup>[44](/bible/ezekiel/16#v44)</sup> Behold, every one that useth proverbs shall use this proverb against thee, saying, As is the mother, so is her daughter.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 - your mother was an Hittite: The Most High is having the prophets tell us that, listen, you're acting like the nations. So it's getting the men too, cuz the men was doing the same BS.
 
 
-**[Jeremiah 16:12](/bible/jeremiah/16#v12)**  *[[14:07](https://www.youtube.com/watch?v=5wudoOLhu3k&t=847s)]*
+**[Jeremiah 16:12](/bible/jeremiah/16#v12)**  *[[14:26](https://www.youtube.com/watch?v=5wudoOLhu3k&t=866s)]*
 
 > <sup>[12](/bible/jeremiah/16#v12)</sup> And ye have done worse than your fathers; for, behold, ye walk every one after the imagination of his evil heart, that they may not hearken unto me:
 
@@ -62,13 +62,13 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 - that they may not hearken unto me: That's the reason why all this hell is catching upon us.
 
 
-*[[14:51](https://www.youtube.com/watch?v=5wudoOLhu3k&t=891s)]* **The psychological torture and effects of Christianity** — So the point is, what do we do with this knowledge? When are the men going to stand up and say, okay, enough is enough? The Most High gives us a mind, give us a brain, give us the power of speech, give us the ability to organize, give us the ability to set things in order. Why in the world are we handing a manhood badge to somebody else and still want to be called men? It's time for you to stand up within yourself and say, you know what, that's enough. These curses have led to a level of disunity where everything is out of whack now. So again, where men going to stand up in God's truth and set this earth back in order, starting with his own family, starting with his own congregation, starting with his own life? When is she going to say, let me be a helpmate to my husband? That's the unity that we're talking about.
+*[[16:30](https://www.youtube.com/watch?v=5wudoOLhu3k&t=990s)]* **The psychological torture and effects of Christianity** — So the point is, what do we do with this knowledge? When are the men going to stand up and say, okay, enough is enough? The Most High gives us a mind, give us a brain, give us the power of speech, give us the ability to organize, give us the ability to set things in order. Why in the world are we handing a manhood badge to somebody else and still want to be called men? It's time for you to stand up within yourself and say, you know what, that's enough. These curses have led to a level of disunity where everything is out of whack now. So again, where men going to stand up in God's truth and set this earth back in order, starting with his own family, starting with his own congregation, starting with his own life? When is she going to say, let me be a helpmate to my husband? That's the unity that we're talking about.
 
-*[[20:24](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1224s)]* **In The News: Deacon Asaph's class on Friday Night Raw, reading sister Valerie's comment: "But wasn't those strangers accepted with the Israelites, the strangers that came out of Egypt with Moses and the Israelites? I am not worried about other nations, but do want understanding."** — It is a grave concern that's typical of nearly all black Christians. All black Christians always worry about the other nations rather than their own salvation. We value everybody else, but we don't value ourselves. That's why I call it a psychological torture. You gladly accept being a second class citizen, you gladly accept being at the bottom. How do you sleep at night? It doesn't work, and the fact that it doesn't work is the reason why you're on drugs, the reason why you drink. That's a real sickness, but Christianity is the bedrock of all of that. Deacon Asaph picked up on the spirit. He picked up on where this was really coming from.
+*[[18:01](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1081s)]* **In The News: Deacon Asaph's class on Friday Night Raw, reading sister Valerie's comment: "But wasn't those strangers accepted with the Israelites, the strangers that came out of Egypt with Moses and the Israelites? I am not worried about other nations, but do want understanding."** — It is a grave concern that's typical of nearly all black Christians. All black Christians always worry about the other nations rather than their own salvation. We value everybody else, but we don't value ourselves. That's why I call it a psychological torture. You gladly accept being a second class citizen, you gladly accept being at the bottom. How do you sleep at night? It doesn't work, and the fact that it doesn't work is the reason why you're on drugs, the reason why you drink. That's a real sickness, but Christianity is the bedrock of all of that. Deacon Asaph picked up on the spirit. He picked up on where this was really coming from.
 
-*[[26:04](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1564s)]* I sent a comment in response to that: it's crazy how we love the prominent position and status that the other nations have over us, all the while totally ignoring and dismissing the broken skulls, and I meant that literally, broken skulls and broken minds, psychologically damaged, as their criminalized victims, as they ascended above us into this prominence. Christianity don't even speak to this. The reason why they above you is because they smashed your damn head. Meanwhile your brothers and sisters are in abject pain and destruction and poverty, and you're happy with that, talking about some saving them. We have laid our bodies as the ground for them to walk upon.
+*[[26:11](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1571s)]* I sent a comment in response to that: it's crazy how we love the prominent position and status that the other nations have over us, all the while totally ignoring and dismissing the broken skulls, and I meant that literally, broken skulls and broken minds, psychologically damaged, as their criminalized victims, as they ascended above us into this prominence. Christianity don't even speak to this. The reason why they above you is because they smashed your damn head. Meanwhile your brothers and sisters are in abject pain and destruction and poverty, and you're happy with that, talking about some saving them. We have laid our bodies as the ground for them to walk upon.
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[27:41](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1661s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[28:20](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1700s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 - and a gift destroyeth the heart: Christianity gave us a false gift of thinking that we going to be high in the sky, and it put us to sleep. Christianity to me is a sleeping pill that just nullifies your senses. That's the gift, and it ain't even a real gift. Our homes are destroyed, torn up, messed up.
 
 
-**[Isaiah 51:20-23](/bible/isaiah/51#v20)**  *[[30:08](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1808s)]*
+**[Isaiah 51:20-23](/bible/isaiah/51#v20)**  *[[30:43](https://www.youtube.com/watch?v=5wudoOLhu3k&t=1843s)]*
 
 > <sup>[20](/bible/isaiah/51#v20)</sup> Thy sons have fainted, they lie at the head of all the streets, as a wild bull in a net: they are full of the fury of the Lord, the rebuke of thy God.
 
@@ -106,11 +106,11 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 - and thou hast laid thy body as the ground: What does that do for you as a man? What does that do for you as a father in your house, with your children and your wife, that you have to bow down and you have to explain to them about bowing down?
 
 
-*[[39:20](https://www.youtube.com/watch?v=5wudoOLhu3k&t=2360s)]* I was listening to a program about slavery, and it talked about when the so-called white man would come into the slave quarters and he would rape the black women, and she'd be in the bed with her husband. Take her out of his bed, go have fun with her, bring her back to his bed. Talking about some psychological torture: she has to come back in there knowing that she was defiled, and she still has to make the man feel like he's a man, because he knew that he couldn't protect her. These bastards got to pay for that. And I ain't never going to be up under no dog on dumb stupid Christian doctrine that's going to make me forget that.
+*[[40:07](https://www.youtube.com/watch?v=5wudoOLhu3k&t=2407s)]* I was listening to a program about slavery, and it talked about when the so-called white man would come into the slave quarters and he would rape the black women, and she'd be in the bed with her husband. Take her out of his bed, go have fun with her, bring her back to his bed. Talking about some psychological torture: she has to come back in there knowing that she was defiled, and she still has to make the man feel like he's a man, because he knew that he couldn't protect her. These bastards got to pay for that. And I ain't never going to be up under no dog on dumb stupid Christian doctrine that's going to make me forget that.
 
-*[[49:22](https://www.youtube.com/watch?v=5wudoOLhu3k&t=2962s)]* The typical black family suffers from the dysfunction of Christianity and the keeping of no commandments. If the truth was actually being taught in there, your people in the church will be going out in the community and dealing with it. So what are you going to church for, if your lives are not being made better through the scriptures? So the unity that I'm speaking on is the unity that brings its own autonomy and ecology, or ecosystem, because we are a gifted people. Our enemies saw the greatness in us, and waited till we broke the laws of the Most High, and then they said that's our time to go after them and put them on the bottom.
+*[[49:38](https://www.youtube.com/watch?v=5wudoOLhu3k&t=2978s)]* The typical black family suffers from the dysfunction of Christianity and the keeping of no commandments. If the truth was actually being taught in there, your people in the church will be going out in the community and dealing with it. So what are you going to church for, if your lives are not being made better through the scriptures? So the unity that I'm speaking on is the unity that brings its own autonomy and ecology, or ecosystem, because we are a gifted people. Our enemies saw the greatness in us, and waited till we broke the laws of the Most High, and then they said that's our time to go after them and put them on the bottom.
 
-**[Lamentations 2:16-17](/bible/lamentations/2#v16)**  *[[53:18](https://www.youtube.com/watch?v=5wudoOLhu3k&t=3198s)]*
+**[Lamentations 2:16-17](/bible/lamentations/2#v16)**  *[[53:27](https://www.youtube.com/watch?v=5wudoOLhu3k&t=3207s)]*
 
 > <sup>[16](/bible/lamentations/2#v16)</sup> All thine enemies have opened their mouth against thee: they hiss and gnash the teeth: they say, We have swallowed her up: certainly this is the day that we looked for; we have found, we have seen it.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "unity"]
 
 <div class="reading">
 
-Reading from Definition of forge  *[[1:04:32](https://www.youtube.com/watch?v=5wudoOLhu3k&t=3872s)]*
+Reading from Definition of forge  *[[1:04:40](https://www.youtube.com/watch?v=5wudoOLhu3k&t=3880s)]*
 
 > Forge: make or shape a metal object by heating it in a fire or furnace and beating or hammering it.
 
@@ -138,7 +138,7 @@ Reading from Definition of forge  *[[1:04:32](https://www.youtube.com/watch?v=5w
 </div>
 
 
-**[Ezekiel 22:20](/bible/ezekiel/22#v20)**  *[[1:05:29](https://www.youtube.com/watch?v=5wudoOLhu3k&t=3929s)]*
+**[Ezekiel 22:20](/bible/ezekiel/22#v20)**  *[[1:06:06](https://www.youtube.com/watch?v=5wudoOLhu3k&t=3966s)]*
 
 > <sup>[20](/bible/ezekiel/22#v20)</sup> As they gather silver, and brass, and iron, and lead, and tin, into the midst of the furnace, to blow the fire upon it, to melt it; so will I gather you in mine anger and in my fury, and I will leave you there, and melt you.
 
@@ -149,7 +149,7 @@ Reading from Definition of forge  *[[1:04:32](https://www.youtube.com/watch?v=5w
 
 <div class="reading">
 
-Reading from Definition of autonomy  *[[1:08:04](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4084s)]*
+Reading from Definition of autonomy  *[[1:08:12](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4092s)]*
 
 > Autonomy: independence or freedom, as of the will or one's actions.
 
@@ -162,7 +162,7 @@ Reading from Definition of autonomy  *[[1:08:04](https://www.youtube.com/watch?v
 </div>
 
 
-**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:11:17](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4277s)]*
+**[Isaiah 9:6-7](/bible/isaiah/9#v6)**  *[[1:11:58](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4318s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
@@ -187,7 +187,7 @@ Reading from Definition of autonomy  *[[1:08:04](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from Definitions of ecology and ecosystem  *[[1:13:45](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4425s)]*
+Reading from Definitions of ecology and ecosystem  *[[1:13:59](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4439s)]*
 
 > Ecology is the study of relationships between living organism.
 
@@ -200,11 +200,11 @@ Reading from Definitions of ecology and ecosystem  *[[1:13:45](https://www.youtu
 </div>
 
 
-*[[1:22:11](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4931s)]* This kind of unity takes struggle and hard work and discipline to break the spirit of complacency and the comforts of being slothful, by which we were behaviorally modified during slavery. That's not what men do.
+*[[1:22:49](https://www.youtube.com/watch?v=5wudoOLhu3k&t=4969s)]* This kind of unity takes struggle and hard work and discipline to break the spirit of complacency and the comforts of being slothful, by which we were behaviorally modified during slavery. That's not what men do.
 
 <div class="reading">
 
-Reading from Definition of indolent  *[[1:24:09](https://www.youtube.com/watch?v=5wudoOLhu3k&t=5049s)]*
+Reading from Definition of indolent  *[[1:24:29](https://www.youtube.com/watch?v=5wudoOLhu3k&t=5069s)]*
 
 > Indolent suggests a love of ease and a dislike of movement or activity.
 
@@ -215,7 +215,7 @@ Reading from Definition of indolent  *[[1:24:09](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from *Lest We Forget*: the passage from Africa to slavery and emancipation  *[[1:28:22](https://www.youtube.com/watch?v=5wudoOLhu3k&t=5302s)]*
+Reading from *Lest We Forget*: the passage from Africa to slavery and emancipation  *[[1:30:00](https://www.youtube.com/watch?v=5wudoOLhu3k&t=5400s)]*
 
 > To make a slave: how does one become a slave? What is the process that turns a human being into a creature of self-hatred and self-doubt,
 
@@ -265,21 +265,21 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[1:52:49](https://www.youtube.com/watch?v=5wudoOLhu3k&t=6769s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[1:53:43](https://www.youtube.com/watch?v=5wudoOLhu3k&t=6823s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
 - Who will rise up for me against the evildoers: If we're going to call ourselves men, then where is the manhood in us that's going to stand up and correct the disunity that we are all suffering from? It didn't say who will step down. It said who will rise up, from being on the ground that you allowed people to walk on top of you. If we see evil anywhere, we supposed to be that voice and that action to stop it, to organize to put an end to it. If you can't do that, then what is the purpose of being a man?
 
 
-**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[1:56:44](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7004s)]*
+**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[1:57:29](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7049s)]*
 
 > <sup>[1](/bible/leviticus/5#v1)</sup> And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity.
 
 - then he shall bear his iniquity: Then you bring the iniquity not only on yourself but everybody around you. We cannot be afraid to check each other, we cannot be afraid to correct each other. That's the love of neighbors that the Bible's talking about. The love of neighbors ain't talking about hugging and kissing. Brother, you breaking the laws of the Most High; sister, you breaking the laws of the Most High; get your behind in order or get out. If you don't warn the wicked of his way, and they die because of that wickedness, the blood of their death is going to be on my hands.
 
 
-**[Judith 5:1-3](/bible/judith/5#v1)**  *[[1:58:51](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7131s)]*
+**[Judith 5:1-3](/bible/judith/5#v1)**  *[[1:59:20](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7160s)]*
 
 > <sup>[1](/bible/judith/5#v1)</sup> Then was it declared to Holofernes, the chief captain of the army of Assur, that the children of Israel had prepared for war, and had shut up the passages of the hill country, and had fortified all the tops of the high hills, and had laid impediments in the champaign countries:
 
@@ -296,14 +296,14 @@ Strong's Hebrew dictionary
 - and wherein is their power and strength: He's counting the cost. If I got them in sin, if I got them in nastiness and filthiness, then I'm going to win, because that's the day that I'm looking for. That's how he's dealing with us: keep us in sin.
 
 
-**[Matthew 12:29](/bible/matthew/12#v29)**  *[[2:03:49](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7429s)]*
+**[Matthew 12:29](/bible/matthew/12#v29)**  *[[2:03:59](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7439s)]*
 
 > <sup>[29](/bible/matthew/12#v29)</sup> Or else how can one enter into a strong man’s house, and spoil his goods, except he first bind the strong man? and then he will spoil his house.
 
 - except he first bind the strong man: He has to find out what made the strong man strong so that he can bind him. That's what the nations did with us. They took our cords from us.
 
 
-**[Psalms 2:3](/bible/psalms/2#v3)**  *[[2:04:46](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7486s)]*
+**[Psalms 2:3](/bible/psalms/2#v3)**  *[[2:04:48](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7488s)]*
 
 > <sup>[3](/bible/psalms/2#v3)</sup> Let us break their bands asunder, and cast away their cords from us.
 
@@ -312,14 +312,14 @@ Strong's Hebrew dictionary
 - and cast away their cords from us: What's our cords? The Bible.
 
 
-**[Matthew 12:29](/bible/matthew/12#v29)**  *[[2:05:48](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7548s)]*
+**[Matthew 12:29](/bible/matthew/12#v29)**  *[[2:06:21](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7581s)]*
 
 > <sup>[29](/bible/matthew/12#v29)</sup> Or else how can one enter into a strong man’s house, and spoil his goods, except he first bind the strong man? and then he will spoil his house.
 
 - and then he will spoil his house: They bound us by taking away our Bible and made it this Christianity stupidity. Christianity has nothing to do with the Bible. The Bible mentions Christians, which are the anointed people of God, which are the Israelites.
 
 
-**[Judith 5:4-6](/bible/judith/5#v4)**  *[[2:09:53](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7793s)]*
+**[Judith 5:4-6](/bible/judith/5#v4)**  *[[2:09:49](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7789s)]*
 
 > <sup>[4](/bible/judith/5#v4)</sup> And why have they determined not to come and meet me, more than all the inhabitants of the west?
 
@@ -334,7 +334,7 @@ Strong's Hebrew dictionary
 - This people are descended of the Chaldeans: These are the Israelites, just to make it simple. So this servant runs the whole history down to the time of Ezra and Nehemiah.
 
 
-**[Ezra 1:2-4](/bible/ezra/1#v2)**  *[[2:12:51](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7971s)]*
+**[Ezra 1:2-4](/bible/ezra/1#v2)**  *[[2:12:53](https://www.youtube.com/watch?v=5wudoOLhu3k&t=7973s)]*
 
 > <sup>[2](/bible/ezra/1#v2)</sup> Thus saith Cyrus king of Persia, The Lord God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which is in Judah.
 
@@ -355,7 +355,7 @@ Strong's Hebrew dictionary
 - let the men of his place help him with silver: Because they stole our silver when they plundered our temple. King Cyrus did not tax the Israelites during this decree.
 
 
-**[1 Esdras 8:21-22](/bible/1-esdras/8#v21)**  *[[2:16:38](https://www.youtube.com/watch?v=5wudoOLhu3k&t=8198s)]*
+**[1 Esdras 8:21-22](/bible/1-esdras/8#v21)**  *[[2:17:03](https://www.youtube.com/watch?v=5wudoOLhu3k&t=8223s)]*
 
 > <sup>[21](/bible/1-esdras/8#v21)</sup> Let all things be performed after the law of God diligently unto the most high God, that wrath come not upon the kingdom of the king and his sons.
 
@@ -366,7 +366,7 @@ Strong's Hebrew dictionary
 - I command you also, that ye require no tax: Did y'all hear that? So I guess they sold out. Don't get mad at me; be mad at the Most High.
 
 
-**[2 Esdras 13:40-45](/bible/2-esdras/13#v40)**  *[[2:19:34](https://www.youtube.com/watch?v=5wudoOLhu3k&t=8374s)]*
+**[2 Esdras 13:40-45](/bible/2-esdras/13#v40)**  *[[2:20:17](https://www.youtube.com/watch?v=5wudoOLhu3k&t=8417s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 
@@ -405,7 +405,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from Definition of Arsareth  *[[2:31:52](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9112s)]*
+Reading from Definition of Arsareth  *[[2:32:17](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9137s)]*
 
 > Arsareth: the name of the land beyond the Great River, far away from the habitation of man, in which the ten tribes of Israel will dwell, observing the laws of Moses, until the time of the restoration, according to Fourth Esdras 13:45. Columbus identified America with this land.
 
@@ -414,11 +414,11 @@ Reading from Definition of Arsareth  *[[2:31:52](https://www.youtube.com/watch?v
 </div>
 
 
-*[[2:37:10](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9430s)]* **In The News: The movie 1492: Conquest of Paradise: "There is a third way, by sailing west across the ocean sea." "The distance is unknown."** — He said the distance is unknown. The Bible says, for there was a great way to go. I want y'all to see the connection. It's talking about the same thing.
+*[[2:35:58](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9358s)]* **In The News: The movie 1492: Conquest of Paradise: "There is a third way, by sailing west across the ocean sea." "The distance is unknown."** — He said the distance is unknown. The Bible says, for there was a great way to go. I want y'all to see the connection. It's talking about the same thing.
 
-*[[2:39:52](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9592s)]* **In The News: In the film: "How can you be so certain?" and "Esdras is a Jew."** — 2 Esdras 13:40 to 45, that's what he's quoting. So did you hear, he said Esdras is a Jew. So he read the records of the Jews and he found out where the Israelites are, and that's the exact reason why they came over here.
+*[[2:40:07](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9607s)]* **In The News: In the film: "How can you be so certain?" and "Esdras is a Jew."** — 2 Esdras 13:40 to 45, that's what he's quoting. So did you hear, he said Esdras is a Jew. So he read the records of the Jews and he found out where the Israelites are, and that's the exact reason why they came over here.
 
-**[2 Esdras 13:46](/bible/2-esdras/13#v46)**  *[[2:40:48](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9648s)]*
+**[2 Esdras 13:46](/bible/2-esdras/13#v46)**  *[[2:41:30](https://www.youtube.com/watch?v=5wudoOLhu3k&t=9690s)]*
 
 > <sup>[46](/bible/2-esdras/13#v46)</sup> Then dwelt they there until the latter time; and now when they shall begin to come,
 
@@ -448,7 +448,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:42:34](htt
 </div>
 
 
-**[Mark 12:29](/bible/mark/12#v29)**  *[[2:50:13](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10213s)]*
+**[Mark 12:29](/bible/mark/12#v29)**  *[[2:51:05](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10265s)]*
 
 > <sup>[29](/bible/mark/12#v29)</sup> And Jesus answered him, The first of all the commandments is, Hear, O Israel; The Lord our God is one Lord:
 
@@ -457,7 +457,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:42:34](htt
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:52:33](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10353s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:53:28](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10408s)]*
 
 > They told him that they were themselves of the tribe of Reuben, and that the tribe of Joseph lived on an island nearby.
 
@@ -474,7 +474,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:52:33](htt
 </div>
 
 
-**[Daniel 7:18](/bible/daniel/7#v18)**  *[[2:58:28](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10708s)]*
+**[Daniel 7:18](/bible/daniel/7#v18)**  *[[2:59:01](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10741s)]*
 
 > <sup>[18](/bible/daniel/7#v18)</sup> But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
@@ -483,7 +483,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:52:33](htt
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:59:25](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10765s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[3:00:05](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10805s)]*
 
 > One nation will come bringing many things to this land,
 
@@ -492,7 +492,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:59:25](htt
 </div>
 
 
-**[Ezekiel 37:16-19](/bible/ezekiel/37#v16)**  *[[3:00:13](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10813s)]*
+**[Ezekiel 37:16-19](/bible/ezekiel/37#v16)**  *[[3:00:47](https://www.youtube.com/watch?v=5wudoOLhu3k&t=10847s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 
@@ -511,28 +511,28 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:59:25](htt
 - even with the stick of Judah, and make them one stick: Look at that: Judah, Benjamin, Levi, Ephraim, Manasseh, Simeon, Zebulun, Gad, Reuben, Asher, Issachar, Naphtali. This is what Ezekiel is explaining.
 
 
-**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[3:04:29](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11069s)]*
+**[Ezekiel 37:22](/bible/ezekiel/37#v22)**  *[[3:05:18](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11118s)]*
 
 > <sup>[22](/bible/ezekiel/37#v22)</sup> And I will make them one nation in the land upon the mountains of Israel; and one king shall be king to them all: and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all:
 
 - and they shall be no more two nations: One nation is already over there, the northern kingdom, and the one nation will come bringing many things: that's Judah being brought over here on the slave ships.
 
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[3:06:48](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11208s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[3:06:59](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11219s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
 - and be thou an help to him from his enemies: That's what Judah is doing right now. We're the ones that brought this truth out and bringing up the nation of Israel.
 
 
-**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[3:07:35](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11255s)]*
+**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[3:07:49](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11269s)]*
 
 > <sup>[7](/bible/zechariah/12#v7)</sup> The Lord also shall save the tents of Judah first, that the glory of the house of David and the glory of the inhabitants of Jerusalem do not magnify themselves against Judah.
 
 - The Lord also shall save the tents of Judah first: So Judah was going to restore this information.
 
 
-**[Genesis 49:8](/bible/genesis/49#v8)**  *[[3:07:35](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11255s)]*
+**[Genesis 49:8](/bible/genesis/49#v8)**  *[[3:08:19](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11299s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
@@ -541,7 +541,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[2:59:25](htt
 
 <div class="reading">
 
-Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[3:09:15](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11355s)]*
+Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[3:09:36](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11376s)]*
 
 > These children of Israel will go forth from where they now are and reign over the whole earth as they once did.
 
@@ -550,7 +550,7 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[3:09:15](htt
 </div>
 
 
-**[Daniel 7:27](/bible/daniel/7#v27)**  *[[3:10:21](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11421s)]*
+**[Daniel 7:27](/bible/daniel/7#v27)**  *[[3:10:16](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11416s)]*
 
 > <sup>[27](/bible/daniel/7#v27)</sup> And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the most High, whose kingdom is an everlasting kingdom, and all dominions shall serve and obey him.
 
@@ -568,11 +568,11 @@ Reading from *Lost Tribes and Promised Lands* by Ronald Sanders  *[[3:09:15](htt
 - but it shall break in pieces and consume all these kingdoms: That's what Christ meant when he said you shall rule the nations with a rod of iron.
 
 
-*[[3:17:37](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11857s)]* **Ghana** — We was over in Ghana. We wanted to go and see the journey of what happened to our brothers and our sisters. This is known as the last bath: the last place where they made us wash off before they put us in the dungeons to be sold over here on the ships. When they raided us, they made us walk with this log for miles and miles and miles. How the hell you going to bathe with chains on? This was the process that broke us. The arrangement of slaves in the ship: so we went from warriors to this.
+*[[3:17:52](https://www.youtube.com/watch?v=5wudoOLhu3k&t=11872s)]* **Ghana** — We was over in Ghana. We wanted to go and see the journey of what happened to our brothers and our sisters. This is known as the last bath: the last place where they made us wash off before they put us in the dungeons to be sold over here on the ships. When they raided us, they made us walk with this log for miles and miles and miles. How the hell you going to bathe with chains on? This was the process that broke us. The arrangement of slaves in the ship: so we went from warriors to this.
 
 <div class="reading">
 
-Reading from *They Stole It But You Must Return It* by Dr. Richard Williams  *[[3:22:36](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12156s)]*
+Reading from *They Stole It But You Must Return It* by Dr. Richard Williams  *[[3:23:19](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12199s)]*
 
 > These black warriors and black family heads, however, offered a threat to White America's economic plans.
 
@@ -587,7 +587,7 @@ Reading from *They Stole It But You Must Return It* by Dr. Richard Williams  *[[
 
 *[[3:26:26](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12386s)]* **In The News: The guide at the Assin Manso slave river site: "If the ancestors in their chains and shackles who were forced out of this land across the oceans hadn't survived the journey, where would we be?"** — They widen it for tourists, but in the real life none of that was there. You had to walk on sticks and twigs and all types of stuff with your bare feet. Had our fathers died, we wouldn't even be here. They made it through all of this. It's emotional. I'm doing this for my own therapy, while at the same time still trying to make sure that we capture enough to bring back for us here.
 
-*[[3:33:03](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12783s)]* **In The News: The guide: "When they decided to move our ancestors out of this land, they never had to change their ships or all the things that they came here with."** — These demonic so-called apologists will try to make you think that Deuteronomy the 28th chapter verse 68, that speaks about the ships, they say there was no such thing as slave ships. You're right, they were not called slave ships, dummy. They were cargo ships. They never altered the ships, because they knew exactly what they were going to do with them.
+*[[3:33:26](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12806s)]* **In The News: The guide: "When they decided to move our ancestors out of this land, they never had to change their ships or all the things that they came here with."** — These demonic so-called apologists will try to make you think that Deuteronomy the 28th chapter verse 68, that speaks about the ships, they say there was no such thing as slave ships. You're right, they were not called slave ships, dummy. They were cargo ships. They never altered the ships, because they knew exactly what they were going to do with them.
 
 **[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[3:34:33](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12873s)]*
 
@@ -596,9 +596,9 @@ Reading from *They Stole It But You Must Return It* by Dr. Richard Williams  *[[
 - with ships: That's why it was dubbed slave ships. That's a cargo ship we were put on there.
 
 
-*[[3:35:29](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12929s)]* **In The News: The guide: "Nearly 700 years before the arrival of the Europeans onto this continent, the Arabs were here."** — That was the subsaharan slave trade. That's how we ended up in Mauritania, Mali, Senegal and all them areas, because we were slaves there serving the Arabs. Talking about some damn Islam and Allah and all that, you out of your damn mind.
+*[[3:36:01](https://www.youtube.com/watch?v=5wudoOLhu3k&t=12961s)]* **In The News: The guide: "Nearly 700 years before the arrival of the Europeans onto this continent, the Arabs were here."** — That was the subsaharan slave trade. That's how we ended up in Mauritania, Mali, Senegal and all them areas, because we were slaves there serving the Arabs. Talking about some damn Islam and Allah and all that, you out of your damn mind.
 
-**[Isaiah 3:16-17](/bible/isaiah/3#v16)**  *[[3:39:56](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13196s)]*
+**[Isaiah 3:16-17](/bible/isaiah/3#v16)**  *[[3:40:39](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13239s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -609,26 +609,26 @@ Reading from *They Stole It But You Must Return It* by Dr. Richard Williams  *[[
 - and the Lord will discover their secret parts: Our women were naked going into Babylon, but they were also naked when they were going from different places.
 
 
-**[Isaiah 3:24](/bible/isaiah/3#v24)**  *[[3:42:53](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13373s)]*
+**[Isaiah 3:24](/bible/isaiah/3#v24)**  *[[3:42:45](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13365s)]*
 
 > <sup>[24](/bible/isaiah/3#v24)</sup> And it shall come to pass, that instead of sweet smell there shall be stink; and instead of a girdle a rent; and instead of well set hair baldness; and instead of a stomacher a girding of sackcloth; and burning instead of beauty.
 
 - instead of sweet smell there shall be stink: Just think about walking for weeks. Some had the menstrual bleedings. The white man did not give a damn: with your bare feet, keep walking.
 
 
-*[[3:43:35](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13415s)]* **In The News: The guide: "They went through the Mole National Park there. So many of the animals were attacking their ancestors."** — This is not no flat lands. This is in forest, dense. You walking, your feet are bleeding, you leaving blood trails, which is attracting animals. For weeks they had to walk 80 kilometers, it's like 50 damn miles, from that bath to the castle.
+*[[3:43:41](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13421s)]* **In The News: The guide: "They went through the Mole National Park there. So many of the animals were attacking their ancestors."** — This is not no flat lands. This is in forest, dense. You walking, your feet are bleeding, you leaving blood trails, which is attracting animals. For weeks they had to walk 80 kilometers, it's like 50 damn miles, from that bath to the castle.
 
-*[[3:45:13](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13513s)]* **In The News: The guide: "The way to protect them was to sacrifice the same commodities."** — They took the weaker ones out of the pack, whipped them, let the blood drip down to draw the animals to eat them, while he escaped with the more valuable slaves. That happened for 50 damn miles. Could you imagine how many our people were lost?
+*[[3:45:17](https://www.youtube.com/watch?v=5wudoOLhu3k&t=13517s)]* **In The News: The guide: "The way to protect them was to sacrifice the same commodities."** — They took the weaker ones out of the pack, whipped them, let the blood drip down to draw the animals to eat them, while he escaped with the more valuable slaves. That happened for 50 damn miles. Could you imagine how many our people were lost?
 
-*[[3:53:21](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14001s)]* On those floors is our DNA. We were made to wait inside those dungeons for nearly three months, waiting for the next ship to come in. Some of the women were taken out and raped, and if the woman got pregnant, they took the baby from her and then put her back into the dungeon, to be sold.
+*[[3:54:44](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14084s)]* On those floors is our DNA. We were made to wait inside those dungeons for nearly three months, waiting for the next ship to come in. Some of the women were taken out and raped, and if the woman got pregnant, they took the baby from her and then put her back into the dungeon, to be sold.
 
-*[[3:56:38](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14198s)]* **In The News: The guide: "We have a condemned cell, where people were suffocated to death."** — This is what happened when women did not want to have sex with the white man: they put the women in here. The condemned cell is what is known as a suffocation cell. So all of this was before we even got on the ships.
+*[[3:56:54](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14214s)]* **In The News: The guide: "We have a condemned cell, where people were suffocated to death."** — This is what happened when women did not want to have sex with the white man: they put the women in here. The condemned cell is what is known as a suffocation cell. So all of this was before we even got on the ships.
 
-*[[3:59:16](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14356s)]* **In The News: The guide: "It is estimated about 2 million captives passed to this castle. The Europeans, in total about 60 million enslaved Africans, and out of that 60, only about 12 million successfully made the journey across the Atlantic. About 48 million died."** — 48 million of our bodies are laying in the bottom of the Atlantic Ocean right now. So it's no mystery why we so damn crazy. Out of the 12 million that made it here, we are the survivors of those. So when I say that we have to be forged to operate as a real united people under Christ, I'm saying that because it absolutely has to be done, with this kind of reality, with this kind of history. We don't have time to play.
+*[[3:59:27](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14367s)]* **In The News: The guide: "It is estimated about 2 million captives passed to this castle. The Europeans, in total about 60 million enslaved Africans, and out of that 60, only about 12 million successfully made the journey across the Atlantic. About 48 million died."** — 48 million of our bodies are laying in the bottom of the Atlantic Ocean right now. So it's no mystery why we so damn crazy. Out of the 12 million that made it here, we are the survivors of those. So when I say that we have to be forged to operate as a real united people under Christ, I'm saying that because it absolutely has to be done, with this kind of reality, with this kind of history. We don't have time to play.
 
 ## In Closing
 
-*[[4:01:28](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14488s)]* I skipped a whole lot, but I'm going give it to you, Lord will, next week. I'm going to stop the lesson at this point, and then next week I'll continue. I still got much more to explain concerning the title of this class. It's a lot of information here; can't cram it down your throats. We got to give it to you in pieces. So all praise to the Most High.
+*[[4:01:47](https://www.youtube.com/watch?v=5wudoOLhu3k&t=14507s)]* I skipped a whole lot, but I'm going give it to you, Lord will, next week. I'm going to stop the lesson at this point, and then next week I'll continue. I still got much more to explain concerning the title of this class. It's a lot of information here; can't cram it down your throats. We got to give it to you in pieces. So all praise to the Most High.
 
 ---
 

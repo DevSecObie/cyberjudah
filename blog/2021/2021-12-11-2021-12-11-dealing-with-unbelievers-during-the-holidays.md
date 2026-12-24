@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "faith"]
 
 ## Introduction
 
-*[[6:27](https://www.youtube.com/watch?v=PVfq5foMmi0&t=387s)]* Happy Sabbath and shalom to you. All praises to the Most High, and thank you for coming. I always tell the new people this class may be too much for you. If you don't know me, you're going to get offended. So let's jump right into it. You know, we sent men over to Puerto Rico, and over there they caught some killing on camera that I can't even show here. But y'all know how we are. IUIC's all over worldwide. We trying to wake our people.
+*[[6:44](https://www.youtube.com/watch?v=PVfq5foMmi0&t=404s)]* Happy Sabbath and shalom to you. All praises to the Most High, and thank you for coming. I always tell the new people this class may be too much for you. If you don't know me, you're going to get offended. So let's jump right into it. You know, we sent men over to Puerto Rico, and over there they caught some killing on camera that I can't even show here. But y'all know how we are. IUIC's all over worldwide. We trying to wake our people.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from an article on the shooting in Puerto Rico, on screen  *[[14:50](https://www.youtube.com/watch?v=PVfq5foMmi0&t=890s)]*
+Reading from an article on the shooting in Puerto Rico, on screen  *[[16:09](https://www.youtube.com/watch?v=PVfq5foMmi0&t=969s)]*
 
 > It is the 11th multiple murder recorded on the island this year according to authorities.
 >
@@ -36,7 +36,7 @@ Reading from an article on the shooting in Puerto Rico, on screen  *[[14:50](htt
 
 *[[17:59](https://www.youtube.com/watch?v=PVfq5foMmi0&t=1079s)]* **In The News: Captain Zephaniah and the brothers in Puerto Rico, at the spot where the men were shot** — They already did construction work on the side of the building, covered all the gunshots. This is just to show you, no matter where we are, anywhere in the world, this is what's going on, and there's no need for us to be in the street. So IUIC is out there trying to wake the people up.
 
-**[Jeremiah 7:2-20](/bible/jeremiah/7#v2)**  *[[25:13](https://www.youtube.com/watch?v=PVfq5foMmi0&t=1513s)]*
+**[Jeremiah 7:2-20](/bible/jeremiah/7#v2)**  *[[26:25](https://www.youtube.com/watch?v=PVfq5foMmi0&t=1585s)]*
 
 > <sup>[2](/bible/jeremiah/7#v2)</sup> Stand in the gate of the Lord’s house, and proclaim there this word, and say, Hear the word of the Lord, all ye of Judah, that enter in at these gates to worship the Lord.
 
@@ -125,7 +125,7 @@ Reading from an article on the shooting in Puerto Rico, on screen  *[[14:50](htt
 
 *[[57:52](https://www.youtube.com/watch?v=PVfq5foMmi0&t=3472s)]* **In The News: The commentator in the report, on her staff passing around an Onion story mocking her** — Her staff is clowning her in the White House. The presidency is falling apart at the hands of the black woman, the fake black woman. I just had to play that for you people who think government is going to save you.
 
-**[1 Corinthians 1:19-29](/bible/1-corinthians/1#v19)**  *[[1:00:00](https://www.youtube.com/watch?v=PVfq5foMmi0&t=3600s)]*
+**[1 Corinthians 1:19-29](/bible/1-corinthians/1#v19)**  *[[1:00:27](https://www.youtube.com/watch?v=PVfq5foMmi0&t=3627s)]*
 
 > <sup>[19](/bible/1-corinthians/1#v19)</sup> For it is written, I will destroy the wisdom of the wise, and will bring to nothing the understanding of the prudent.
 
@@ -182,7 +182,7 @@ Reading from an article on the shooting in Puerto Rico, on screen  *[[14:50](htt
 - That no flesh should glory in his presence: None of y'all are going to be able to glory in our presence, cuz we going to air you out, then clear you out.
 
 
-**[2 Thessalonians 2:8-11](/bible/2-thessalonians/2#v8)**  *[[1:17:47](https://www.youtube.com/watch?v=PVfq5foMmi0&t=4667s)]*
+**[2 Thessalonians 2:8-11](/bible/2-thessalonians/2#v8)**  *[[1:18:38](https://www.youtube.com/watch?v=PVfq5foMmi0&t=4718s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -207,7 +207,7 @@ Reading from an article on the shooting in Puerto Rico, on screen  *[[14:50](htt
 
 <div class="reading">
 
-Reading from an article on the earthquakes in the Northwest, on screen  *[[1:21:21](https://www.youtube.com/watch?v=PVfq5foMmi0&t=4881s)]*
+Reading from an article on the earthquakes in the Northwest, on screen  *[[1:22:49](https://www.youtube.com/watch?v=PVfq5foMmi0&t=4969s)]*
 
 > A swarm of more than 40 earthquakes in 24 hours is causing a buzz in the Northwest US.
 
@@ -216,7 +216,7 @@ Reading from an article on the earthquakes in the Northwest, on screen  *[[1:21:
 </div>
 
 
-**[Mark 13:1-6](/bible/mark/13#v1)**  *[[1:29:41](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5381s)]*
+**[Mark 13:1-6](/bible/mark/13#v1)**  *[[1:29:48](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5388s)]*
 
 > <sup>[1](/bible/mark/13#v1)</sup> And as he went out of the temple, one of his disciples saith unto him, Master, see what manner of stones and what buildings are here!
 
@@ -239,7 +239,7 @@ Reading from an article on the earthquakes in the Northwest, on screen  *[[1:21:
 - many shall come in my name: When did a lot of people come in his name? After he died. When he walked the earth he was not popular. They gave us white man Jesus, they gave us Christianity, and they told us you was and you was no good, and the white man can save you, which is a damn lie.
 
 
-**[Hebrews 12:1-2](/bible/hebrews/12#v1)**  *[[1:32:18](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5538s)]*
+**[Hebrews 12:1-2](/bible/hebrews/12#v1)**  *[[1:32:55](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5575s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
@@ -252,7 +252,7 @@ Reading from an article on the earthquakes in the Northwest, on screen  *[[1:21:
 - the author and finisher of our faith: He wrote how our faith should be, and he left an example of how we should finish our faith.
 
 
-**[Mark 13:7-8](/bible/mark/13#v7)**  *[[1:35:17](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5717s)]*
+**[Mark 13:7-8](/bible/mark/13#v7)**  *[[1:35:56](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5756s)]*
 
 > <sup>[7](/bible/mark/13#v7)</sup> And when ye shall hear of wars and rumours of wars, be ye not troubled: for such things must needs be; but the end shall not be yet.
 
@@ -263,7 +263,7 @@ Reading from an article on the earthquakes in the Northwest, on screen  *[[1:21:
 - earthquakes in divers places: That's why you saw 40 of them in 24 hours. That's a part of prophecy, so don't sleep on them earthquakes. When you feel this earth shaken, understand that it's the wrath of God and the power of Christ to come.
 
 
-**[Isaiah 29:1-4](/bible/isaiah/29#v1)**  *[[1:36:57](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5817s)]*
+**[Isaiah 29:1-4](/bible/isaiah/29#v1)**  *[[1:37:51](https://www.youtube.com/watch?v=PVfq5foMmi0&t=5871s)]*
 
 > <sup>[1](/bible/isaiah/29#v1)</sup> Woe to Ariel, to Ariel, the city where David dwelt! add ye year to year; let them kill sacrifices.
 
@@ -288,7 +288,7 @@ Reading from an article on the earthquakes in the Northwest, on screen  *[[1:21:
 
 <div class="reading">
 
-Reading from an article on US cities breaking homicide records, on screen  *[[1:42:09](https://www.youtube.com/watch?v=PVfq5foMmi0&t=6129s)]*
+Reading from an article on US cities breaking homicide records, on screen  *[[1:43:10](https://www.youtube.com/watch?v=PVfq5foMmi0&t=6190s)]*
 
 > Police officials said at least 12 major US cities have broken annual homicide records in 2021.
 
@@ -297,7 +297,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 </div>
 
 
-**[Isaiah 29:6-8](/bible/isaiah/29#v6)**  *[[1:45:17](https://www.youtube.com/watch?v=PVfq5foMmi0&t=6317s)]*
+**[Isaiah 29:6-8](/bible/isaiah/29#v6)**  *[[1:46:06](https://www.youtube.com/watch?v=PVfq5foMmi0&t=6366s)]*
 
 > <sup>[6](/bible/isaiah/29#v6)</sup> Thou shalt be visited of the Lord of hosts with thunder, and with earthquake, and great noise, with storm and tempest, and the flame of devouring fire.
 
@@ -316,7 +316,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - that fight against mount Zion: All you nations that's fighting against us, you're going to be a bad dream. All of you are going to pay if you don't repent before the time comes.
 
 
-*[[1:53:08](https://www.youtube.com/watch?v=PVfq5foMmi0&t=6788s)]* **The holiday season** — So it's the holiday season, and a lot of you are new, and we haven't went over this for a while. And sometimes we get so used to dealing with this stuff that we don't realize that new people are coming in that don't know how to handle this stuff.
+*[[1:54:20](https://www.youtube.com/watch?v=PVfq5foMmi0&t=6860s)]* **The holiday season** — So it's the holiday season, and a lot of you are new, and we haven't went over this for a while. And sometimes we get so used to dealing with this stuff that we don't realize that new people are coming in that don't know how to handle this stuff.
 
 **[Matthew 10:16](/bible/matthew/10#v16)**  *[[1:57:51](https://www.youtube.com/watch?v=PVfq5foMmi0&t=7071s)]*
 
@@ -333,7 +333,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - I don't walk around my job with my fringes sticking out. I got my fringes on a t-shirt under my suit. I don't pull my fringes out and start speaking scriptures against the Christmas tree in the break room.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:08:00](https://www.youtube.com/watch?v=PVfq5foMmi0&t=7680s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:08:36](https://www.youtube.com/watch?v=PVfq5foMmi0&t=7716s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -346,7 +346,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 
 *[[2:11:39](https://www.youtube.com/watch?v=PVfq5foMmi0&t=7899s)]* **The Christmas bonus** — Whenever they giving y'all bonuses, it's not enough, because we should not be working for them. You already at a low paying job, they offer you extra money, and because they say Christmas you say I'm not going to take it? You stupid as hell. Take the bonus and give it to the booster club.
 
-**[Isaiah 60:9-12](/bible/isaiah/60#v9)**  *[[2:14:46](https://www.youtube.com/watch?v=PVfq5foMmi0&t=8086s)]*
+**[Isaiah 60:9-12](/bible/isaiah/60#v9)**  *[[2:14:56](https://www.youtube.com/watch?v=PVfq5foMmi0&t=8096s)]*
 
 > <sup>[9](/bible/isaiah/60#v9)</sup> Surely the isles shall wait for me, and the ships of Tarshish first, to bring thy sons from far, their silver and their gold with them, unto the name of the Lord thy God, and to the Holy One of Israel, because he hath glorified thee.
 
@@ -373,7 +373,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 
 *[[2:29:53](https://www.youtube.com/watch?v=PVfq5foMmi0&t=8993s)]* **In The News: A Fox News report on a man setting the Christmas tree on fire in Manhattan** — I know how you feel, brother, but God got a better fire coming. Don't burn the people's Christmas tree. There was burning crosses on our lawns, now Christmas trees are being burned in front of their buildings. The decorations at work ain't sending you to hell. They worried about that fire, and they don't understand there's a fire in Revelation that no fire truck is going to come and put out.
 
-**[Romans 14:1-2](/bible/romans/14#v1)**  *[[2:33:45](https://www.youtube.com/watch?v=PVfq5foMmi0&t=9225s)]*
+**[Romans 14:1-2](/bible/romans/14#v1)**  *[[2:34:48](https://www.youtube.com/watch?v=PVfq5foMmi0&t=9288s)]*
 
 > <sup>[1](/bible/romans/14#v1)</sup> Him that is weak in the faith receive ye, but not to doubtful disputations.
 
@@ -386,7 +386,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - another, who is weak, eateth herbs: During the time of the Maccabees, when the Greeks took over, they were forcing us to eat swine's flesh, so the Israelites decided to only eat herbs.
 
 
-**[1 Corinthians 10:23-27](/bible/1-corinthians/10#v23)**  *[[2:36:56](https://www.youtube.com/watch?v=PVfq5foMmi0&t=9416s)]*
+**[1 Corinthians 10:23-27](/bible/1-corinthians/10#v23)**  *[[2:37:20](https://www.youtube.com/watch?v=PVfq5foMmi0&t=9440s)]*
 
 > <sup>[23](/bible/1-corinthians/10#v23)</sup> All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.
 
@@ -413,9 +413,9 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - whatsoever is set before you, eat: Some of us may be in corporate, or in a position where, because of the way the world is structured, it's hard for us to get out of that. So all I could tell you is what Christ says. You use wisdom for your situation.
 
 
-*[[2:49:26](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10166s)]* Let them decorate their office. It ain't got nothing to do with you. Bring a box of cookies. You don't have to eat nothing. Tell them you already ate. This is not what it means to be an Israelite. Stop making things up.
+*[[2:49:52](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10192s)]* Let them decorate their office. It ain't got nothing to do with you. Bring a box of cookies. You don't have to eat nothing. Tell them you already ate. This is not what it means to be an Israelite. Stop making things up.
 
-**[Romans 14:3-5](/bible/romans/14#v3)**  *[[2:51:47](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10307s)]*
+**[Romans 14:3-5](/bible/romans/14#v3)**  *[[2:52:06](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10326s)]*
 
 > <sup>[3](/bible/romans/14#v3)</sup> Let not him that eateth despise him that eateth not; and let not him which eateth not judge him that eateth: for God hath received him.
 
@@ -434,7 +434,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - Let every man be fully persuaded: So I can't force you to do things. Your faith may not be where mine is. You can't change everybody everywhere you go, is the point that I'm trying to make. You have to be fully persuaded in your own mind.
 
 
-**[Psalms 94:16-20](/bible/psalms/94#v16)**  *[[2:56:06](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10566s)]*
+**[Psalms 94:16-20](/bible/psalms/94#v16)**  *[[2:56:28](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10588s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
@@ -461,7 +461,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - Shall the throne of iniquity: The wickedness that goes on here is not going to have fellowship with God. I'm not telling you you can change things at your job. You might get fired, so watch how you move there. So you got to know how to choose your battles.
 
 
-**[2 Corinthians 6:14-18](/bible/2-corinthians/6#v14)**  *[[3:02:35](https://www.youtube.com/watch?v=PVfq5foMmi0&t=10955s)]*
+**[2 Corinthians 6:14-18](/bible/2-corinthians/6#v14)**  *[[3:03:31](https://www.youtube.com/watch?v=PVfq5foMmi0&t=11011s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
@@ -500,7 +500,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - ye shall be my sons: I want to be accepted in God's eyes as his son. Anybody that won't respect what I stand for, they get cut off. That's the stand I had to take.
 
 
-**[Jeremiah 2:31-32](/bible/jeremiah/2#v31)**  *[[3:14:34](https://www.youtube.com/watch?v=PVfq5foMmi0&t=11674s)]*
+**[Jeremiah 2:31-32](/bible/jeremiah/2#v31)**  *[[3:15:40](https://www.youtube.com/watch?v=PVfq5foMmi0&t=11740s)]*
 
 > <sup>[31](/bible/jeremiah/2#v31)</sup> O generation, see ye the word of the Lord. Have I been a wilderness unto Israel? a land of darkness? wherefore say my people, We are lords; we will come no more unto thee?
 
@@ -515,7 +515,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - a bride her attire: There's a certain way that a bride is supposed to be, to show this woman is in the spirit of being married.
 
 
-**[Deuteronomy 28:56](/bible/deuteronomy/28#v56)**  *[[3:19:44](https://www.youtube.com/watch?v=PVfq5foMmi0&t=11984s)]*
+**[Deuteronomy 28:56](/bible/deuteronomy/28#v56)**  *[[3:19:51](https://www.youtube.com/watch?v=PVfq5foMmi0&t=11991s)]*
 
 > <sup>[56](/bible/deuteronomy/28#v56)</sup> The tender and delicate woman among you, which would not adventure to set the sole of her foot upon the ground for delicateness and tenderness, her eye shall be evil toward the husband of her bosom, and toward her son, and toward her daughter,
 
@@ -526,7 +526,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 
 *[[3:20:37](https://www.youtube.com/watch?v=PVfq5foMmi0&t=12037s)]* **In The News: A picture of a woman wearing a custom ephod** — This is not for no woman. This is what the high priest wore. Any of you woman wearing this, you're out of order. This is designed for the Israelite priests, the men. That's why we don't align ourself with the other camps.
 
-**[Jeremiah 2:33-37](/bible/jeremiah/2#v33)**  *[[3:25:21](https://www.youtube.com/watch?v=PVfq5foMmi0&t=12321s)]*
+**[Jeremiah 2:33-37](/bible/jeremiah/2#v33)**  *[[3:25:56](https://www.youtube.com/watch?v=PVfq5foMmi0&t=12356s)]*
 
 > <sup>[33](/bible/jeremiah/2#v33)</sup> Why trimmest thou thy way to seek love? therefore hast thou also taught the wicked ones thy ways.
 
@@ -555,7 +555,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - thou shalt not prosper in them: God is going to reject you and whatever you hold confidence with. You just read it here: you will not prosper in the evil that you're doing.
 
 
-**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[3:33:22](https://www.youtube.com/watch?v=PVfq5foMmi0&t=12802s)]*
+**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[3:33:52](https://www.youtube.com/watch?v=PVfq5foMmi0&t=12832s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -593,16 +593,16 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - written in their hearts: Which show that it's in their heart to do certain things.
 
 
-**[Ezekiel 17:23](/bible/ezekiel/17#v23)**  *[[3:39:39](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13179s)]*
+**[Ezekiel 17:23](/bible/ezekiel/17#v23)**  *[[3:40:11](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13211s)]*
 
 > <sup>[23](/bible/ezekiel/17#v23)</sup> In the mountain of the height of Israel will I plant it: and it shall bring forth boughs, and bear fruit, and be a goodly cedar: and under it shall dwell all fowl of every wing; in the shadow of the branches thereof shall they dwell.
 
 - all fowl of every wing: The Most High always refers to us as plants. He refers to us as the first fruits. So it's just speaking in allegory, or in similitude, of prophecy, of the rebuilding of Israel.
 
 
-*[[3:45:56](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13556s)]* **Following Christ, not the past** — Christ, our King, our Savior and our Lord, gave us the instructions. So what a lot of men like to do is go back to the past, when Israel were unstructured and they did not know Christ yet. I can show you a lot of wicked things that our forefathers did back then that Black Hebrew Israelites look at and say, do it now, and you got to ask yourself, would Christ do those things?
+*[[3:46:04](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13564s)]* **Following Christ, not the past** — Christ, our King, our Savior and our Lord, gave us the instructions. So what a lot of men like to do is go back to the past, when Israel were unstructured and they did not know Christ yet. I can show you a lot of wicked things that our forefathers did back then that Black Hebrew Israelites look at and say, do it now, and you got to ask yourself, would Christ do those things?
 
-**[1 Corinthians 11:1-2](/bible/1-corinthians/11#v1)**  *[[3:47:44](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13664s)]*
+**[1 Corinthians 11:1-2](/bible/1-corinthians/11#v1)**  *[[3:47:41](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13661s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
@@ -613,7 +613,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 - keep the ordinances: Paul gave new ordinances that he got from Christ. That's what we going by. I teach for the people, not for my penis.
 
 
-**[1 Corinthians 7:28-29](/bible/1-corinthians/7#v28)**  *[[3:49:14](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13754s)]*
+**[1 Corinthians 7:28-29](/bible/1-corinthians/7#v28)**  *[[3:49:36](https://www.youtube.com/watch?v=PVfq5foMmi0&t=13776s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
@@ -628,7 +628,7 @@ Reading from an article on US cities breaking homicide records, on screen  *[[1:
 
 <div class="reading">
 
-Reading from an article on burning sage to cleanse your home's aura, on screen  *[[3:56:24](https://www.youtube.com/watch?v=PVfq5foMmi0&t=14184s)]*
+Reading from an article on burning sage to cleanse your home's aura, on screen  *[[3:56:43](https://www.youtube.com/watch?v=PVfq5foMmi0&t=14203s)]*
 
 > With the chaotic nature of today's modern world
 
@@ -641,7 +641,7 @@ Reading from an article on burning sage to cleanse your home's aura, on screen  
 </div>
 
 
-**[Isaiah 24:22-23](/bible/isaiah/24#v22)**  *[[4:00:24](https://www.youtube.com/watch?v=PVfq5foMmi0&t=14424s)]*
+**[Isaiah 24:22-23](/bible/isaiah/24#v22)**  *[[4:01:27](https://www.youtube.com/watch?v=PVfq5foMmi0&t=14487s)]*
 
 > <sup>[22](/bible/isaiah/24#v22)</sup> And they shall be gathered together, as prisoners are gathered in the pit, and shall be shut up in the prison, and after many days shall they be visited.
 
@@ -656,7 +656,7 @@ Reading from an article on burning sage to cleanse your home's aura, on screen  
 - reign in mount Zion: When the Most High set up the Israelites.
 
 
-**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[4:08:16](https://www.youtube.com/watch?v=PVfq5foMmi0&t=14896s)]*
+**[Hebrews 13:4](/bible/hebrews/13#v4)**  *[[4:08:58](https://www.youtube.com/watch?v=PVfq5foMmi0&t=14938s)]*
 
 > <sup>[4](/bible/hebrews/13#v4)</sup> Marriage is honourable in all, and the bed undefiled: but whoremongers and adulterers God will judge.
 
@@ -665,7 +665,7 @@ Reading from an article on burning sage to cleanse your home's aura, on screen  
 - God will judge: Judgment is going to come to you. So that's why we say do things in writing.
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[4:10:40](https://www.youtube.com/watch?v=PVfq5foMmi0&t=15040s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[4:10:34](https://www.youtube.com/watch?v=PVfq5foMmi0&t=15034s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -674,7 +674,7 @@ Reading from an article on burning sage to cleanse your home's aura, on screen  
 - the grace of life: What are we going to inherit? The kingdom.
 
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[4:17:21](https://www.youtube.com/watch?v=PVfq5foMmi0&t=15441s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[4:18:11](https://www.youtube.com/watch?v=PVfq5foMmi0&t=15491s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -700,7 +700,7 @@ Reading from an article on burning sage to cleanse your home's aura, on screen  
 
 ## In Closing
 
-*[[4:19:18](https://www.youtube.com/watch?v=PVfq5foMmi0&t=15558s)]* So brothers and sisters, it was a pleasure. I love y'all. The Feast of Dedication is Tuesday. If you don't know what it is, just go to the website, israelunite.org, and we explain it there. The Maccabees family fought valiantly for the nation of Israel. They chased the heathen out, they cleansed the temple, and they rededicated it to the Lord. It's also called Hanukkah. We don't light no candle every day. That's a lying story that white people made up. Most High in Christ bless. I love y'all. Shalom, and see y'all next week.
+*[[4:19:48](https://www.youtube.com/watch?v=PVfq5foMmi0&t=15588s)]* So brothers and sisters, it was a pleasure. I love y'all. The Feast of Dedication is Tuesday. If you don't know what it is, just go to the website, israelunite.org, and we explain it there. The Maccabees family fought valiantly for the nation of Israel. They chased the heathen out, they cleansed the temple, and they rededicated it to the Lord. It's also called Hanukkah. We don't light no candle every day. That's a lying story that white people made up. Most High in Christ bless. I love y'all. Shalom, and see y'all next week.
 
 ---
 

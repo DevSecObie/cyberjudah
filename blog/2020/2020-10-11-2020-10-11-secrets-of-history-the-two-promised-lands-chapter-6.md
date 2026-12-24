@@ -18,13 +18,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "nations", "the-americas", "unity"]
 
 ## Introduction
 
-*[[7:42](https://www.youtube.com/watch?v=HQwNyXObaeM&t=462s)]* The Two Promised Lands, chapter 6, on the Our Hidden History radio show, with Captain Joel, Officer Don and Officer Jezreel: the North American Indians and the slave trade. Before the Europeans, Indian servitude was temporary, like the law's hired servant; the white man changed it into slavery forever, shipped Indians to the sugar islands, and turned the tribes against each other. The so-called civilized tribes, led by mixed bloods, held black slaves, as Israel once enslaved Judah in 2 Chronicles 28, and Judah and Gad walked the Trail of Tears together. Then Kingsborough: the Mexicans knew Isaiah, the brazen serpent and the coming Messiah, and their very name, Mexi, is the Hebrew for anointed.
+*[[9:19](https://www.youtube.com/watch?v=HQwNyXObaeM&t=559s)]* The Two Promised Lands, chapter 6, on the Our Hidden History radio show, with Captain Joel, Officer Don and Officer Jezreel: the North American Indians and the slave trade. Before the Europeans, Indian servitude was temporary, like the law's hired servant; the white man changed it into slavery forever, shipped Indians to the sugar islands, and turned the tribes against each other. The so-called civilized tribes, led by mixed bloods, held black slaves, as Israel once enslaved Judah in 2 Chronicles 28, and Judah and Gad walked the Trail of Tears together. Then Kingsborough: the Mexicans knew Isaiah, the brazen serpent and the coming Messiah, and their very name, Mexi, is the Hebrew for anointed.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Slavery and Native Americans in British North America and the United States, 1600 to 1865, page 1  *[[11:13](https://www.youtube.com/watch?v=HQwNyXObaeM&t=673s)]*
+Reading from Slavery and Native Americans in British North America and the United States, 1600 to 1865, page 1  *[[12:22](https://www.youtube.com/watch?v=HQwNyXObaeM&t=742s)]*
 
 > Most Native American tribal groups practiced some form of slavery before the European introduction of African slavery into North America, but none exploited slave labor on a large scale. Indian groups frequently enslaved war captives, whom they used for small-scale labor and in ritual sacrifice. Most of these so-called Indian slaves tended to live, however, on the fringes of Indian society. Although not much is known about them, there is little evidence that they were considered racially inferior to the Indians who held power over them, nor did Indians buy and sell captives in the pre-colonial era, although they sometimes exchanged enslaved Indians with other tribes in peace gestures or in exchange for their own members. In fact, the word slave may not even accurately apply to these captive people.
 
@@ -37,7 +37,7 @@ Reading from Slavery and Native Americans in British North America and the Unite
 </div>
 
 
-**[Leviticus 25:35](/bible/leviticus/25#v35)**  *[[14:47](https://www.youtube.com/watch?v=HQwNyXObaeM&t=887s)]*
+**[Leviticus 25:35](/bible/leviticus/25#v35)**  *[[15:31](https://www.youtube.com/watch?v=HQwNyXObaeM&t=931s)]*
 
 > <sup>[35](/bible/leviticus/25#v35)</sup> And if thy brother be waxen poor, and fallen in decay with thee; then thou shalt relieve him: yea, though he be a stranger, or a sojourner; that he may live with thee.
 
@@ -58,7 +58,7 @@ Reading from Slavery and Native Americans in British North America and the Unite
 
 <div class="reading">
 
-Reading from Slavery and Native Americans in British North America and the United States, continued  *[[17:42](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1062s)]*
+Reading from Slavery and Native Americans in British North America and the United States, continued  *[[18:28](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1108s)]*
 
 > Once Europeans arrived as colonists in North America, the nature of Indian slavery changed abruptly and dramatically. Indians found that British settlers, especially those in the southern colonies, eagerly purchased or captured Indians to use as forced labor in cultivating tobacco, rice and indigo. More and more Indians began selling war captives to whites rather than integrating them into their own societies, and as the demand for labor in the West Indies became insatiable, whites began to actively enslave Indians for export to the so-called sugar islands.
 
@@ -75,7 +75,7 @@ Reading from Slavery and Native Americans in British North America and the Unite
 </div>
 
 
-**[Deuteronomy 28:30](/bible/deuteronomy/28#v30)**  *[[23:03](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1383s)]*
+**[Deuteronomy 28:30](/bible/deuteronomy/28#v30)**  *[[23:41](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1421s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
@@ -88,7 +88,7 @@ Reading from Slavery and Native Americans in British North America and the Unite
     Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
 
-**[Nehemiah 5:5](/bible/nehemiah/5#v5)**  *[[25:24](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1524s)]*
+**[Nehemiah 5:5](/bible/nehemiah/5#v5)**  *[[26:07](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1567s)]*
 
 > <sup>[5](/bible/nehemiah/5#v5)</sup> Yet now our flesh is as the flesh of our brethren, our children as their children: and, lo, we bring into bondage our sons and our daughters to be servants, and some of our daughters are brought unto bondage already: neither is it in our power to redeem them; for other men have our lands and vineyards.
 
@@ -103,7 +103,7 @@ Reading from Slavery and Native Americans in British North America and the Unite
     And I said unto them, We after our ability have redeemed our brethren the Jews, which were sold unto the heathen; and will ye even sell your brethren? or shall they be sold unto us? Then held they their peace, and found nothing to answer.
 
 
-**[2 Chronicles 28:5](/bible/2-chronicles/28#v5)**  *[[27:30](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1650s)]*
+**[2 Chronicles 28:5](/bible/2-chronicles/28#v5)**  *[[28:35](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1715s)]*
 
 > <sup>[5](/bible/2-chronicles/28#v5)</sup> Wherefore the Lord his God delivered him into the hand of the king of Syria; and they smote him, and carried away a great multitude of them captives, and brought them to Damascus. And he was also delivered into the hand of the king of Israel, who smote him with a great slaughter.
 
@@ -122,7 +122,7 @@ Reading from Slavery and Native Americans in British North America and the Unite
 
 <div class="reading">
 
-Reading from Slavery and Native Americans, pages 2 and 3  *[[33:18](https://www.youtube.com/watch?v=HQwNyXObaeM&t=1998s)]*
+Reading from Slavery and Native Americans, pages 2 and 3  *[[33:24](https://www.youtube.com/watch?v=HQwNyXObaeM&t=2004s)]*
 
 > The usual exchange rate of captive Indians for enslaved Africans was two or three Indians to one African. Until late in the 18th century, Indian slaves worked on English plantations alongside African slaves and even occasionally white indentured servants.
 
@@ -153,7 +153,7 @@ Reading from Slavery and Native Americans, pages 2 and 3  *[[33:18](https://www.
 
 <div class="reading">
 
-Reading from Slavery and Native Americans: the so-called civilized tribes  *[[44:16](https://www.youtube.com/watch?v=HQwNyXObaeM&t=2656s)]*
+Reading from Slavery and Native Americans: the so-called civilized tribes  *[[44:30](https://www.youtube.com/watch?v=HQwNyXObaeM&t=2670s)]*
 
 > Native Americans resisted as best they could Anglo-American encroachment on their lands after 1800, as illustrated by the Creek Wars of 1813 and 1836 and a series of wars with the Seminoles that lasted into the 1850s. At the same time, the leaders of the major tribes of the southeastern states, the Cherokee, Chickasaw, Choctaw, Creeks and Seminoles, responded to the overwhelming power of the Anglo-Americans by attempting to imitate their lifestyle. This adjustment process included accepting the white practice of private land ownership, working and living on family farms and plantations, and acquiring slaves as workers, much as was the case with white slaveholders. These southeastern Indians came to be known among whites as the civilized tribes because of their willingness to embrace the ways of life and labor identified with Anglo-Americans.
 
@@ -174,7 +174,7 @@ Reading from Slavery and Native Americans: the so-called civilized tribes  *[[44
 </div>
 
 
-**[Deuteronomy 28:43](/bible/deuteronomy/28#v43)**  *[[49:00](https://www.youtube.com/watch?v=HQwNyXObaeM&t=2940s)]*
+**[Deuteronomy 28:43](/bible/deuteronomy/28#v43)**  *[[49:52](https://www.youtube.com/watch?v=HQwNyXObaeM&t=2992s)]*
 
 > <sup>[43](/bible/deuteronomy/28#v43)</sup> The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.
 
@@ -191,7 +191,7 @@ Reading from Slavery and Native Americans: the so-called civilized tribes  *[[44
 
 <div class="reading">
 
-Reading from Slavery and Native Americans: mixed bloods and full bloods  *[[57:11](https://www.youtube.com/watch?v=HQwNyXObaeM&t=3431s)]*
+Reading from Slavery and Native Americans: mixed bloods and full bloods  *[[57:26](https://www.youtube.com/watch?v=HQwNyXObaeM&t=3446s)]*
 
 > By the 1820s and 1830s many Indians lived in European-American-style brick houses, sent their children to mission schools, and lived in villages virtually identical to the towns of white Americans, and in 1828 Elias Boudinot published the Cherokee Phoenix, the first newspaper printed by Native Americans. Indians also operated a number of successful businesses, including cotton plantations worked by slaves not much different from those owned by whites.
 
@@ -208,7 +208,7 @@ Reading from Slavery and Native Americans: mixed bloods and full bloods  *[[57:1
 </div>
 
 
-**[Deuteronomy 28:44](/bible/deuteronomy/28#v44)**  *[[1:05:30](https://www.youtube.com/watch?v=HQwNyXObaeM&t=3930s)]*
+**[Deuteronomy 28:44](/bible/deuteronomy/28#v44)**  *[[1:06:30](https://www.youtube.com/watch?v=HQwNyXObaeM&t=3990s)]*
 
 > <sup>[44](/bible/deuteronomy/28#v44)</sup> He shall lend to thee, and thou shalt not lend to him: he shall be the head, and thou shalt be the tail.
 
@@ -219,7 +219,7 @@ Reading from Slavery and Native Americans: mixed bloods and full bloods  *[[57:1
 
 <div class="reading">
 
-Reading from Slavery and Native Americans: the Trail of Tears and slavery  *[[1:25:46](https://www.youtube.com/watch?v=HQwNyXObaeM&t=5146s)]*
+Reading from Slavery and Native Americans: the Trail of Tears and slavery  *[[1:26:08](https://www.youtube.com/watch?v=HQwNyXObaeM&t=5168s)]*
 
 > Despite the willingness of many mixed-blood Indian leaders to imitate Anglo-American culture, the 1830s witnessed the wholesale removal of the civilized tribes from their lands east of the Mississippi. Although some Native Americans had already moved to lands west of Louisiana, the issue came to a head with the Indian Removal Act, which forcibly deported thousands of Indians to an arid area west of the Mississippi River, present-day Oklahoma. The forced removals started in the early 1830s with the migration of the Choctaw, and each tribe made the arduous journey in waves, until the Chickasaw, the last group to make the journey, arrived in Indian Territory in the late 1830s. Few Indians went willingly, and thousands died on the trek from hunger, disease and suffering at the hands of the whites.
 
@@ -253,7 +253,7 @@ Reading from Slavery and Native Americans: the Trail of Tears and slavery  *[[1:
     Doubtless thou art our father, though Abraham be ignorant of us, and Israel acknowledge us not: thou, O Lord, art our father, our redeemer; thy name is from everlasting.
 
 
-**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[1:36:07](https://www.youtube.com/watch?v=HQwNyXObaeM&t=5767s)]*
+**[Jeremiah 50:33](/bible/jeremiah/50#v33)**  *[[1:36:36](https://www.youtube.com/watch?v=HQwNyXObaeM&t=5796s)]*
 
 > <sup>[33](/bible/jeremiah/50#v33)</sup> Thus saith the Lord of hosts; The children of Israel and the children of Judah were oppressed together: and all that took them captives held them fast; they refused to let them go.
 
@@ -264,7 +264,7 @@ Reading from Slavery and Native Americans: the Trail of Tears and slavery  *[[1:
 
 <div class="reading">
 
-Reading from Lord Kingsborough, volume 8, page 176 on  *[[1:42:25](https://www.youtube.com/watch?v=HQwNyXObaeM&t=6145s)]*
+Reading from Lord Kingsborough, volume 8, page 176 on  *[[1:43:01](https://www.youtube.com/watch?v=HQwNyXObaeM&t=6181s)]*
 
 > That the native traditions of the people of Guatemala, who claimed as being descended from the Toltecas, consanguinity with the Mexicans, recorded that their ancestors were Jews, who had quitted Palestine, or that part of Arabia which is contiguous to the Red Sea, and had crossed the Atlantic to America.
 
@@ -289,7 +289,7 @@ Reading from Lord Kingsborough, volume 8, page 176 on  *[[1:42:25](https://www.y
 </div>
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[1:50:54](https://www.youtube.com/watch?v=HQwNyXObaeM&t=6654s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[1:50:57](https://www.youtube.com/watch?v=HQwNyXObaeM&t=6657s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -310,14 +310,14 @@ Reading from Lord Kingsborough, volume 8, page 176 on  *[[1:42:25](https://www.y
     Blame not before thou hast examined the truth: understand first, and then rebuke.
 
 
-**[Jeremiah 12:9](/bible/jeremiah/12#v9)**  *[[1:55:14](https://www.youtube.com/watch?v=HQwNyXObaeM&t=6914s)]*
+**[Jeremiah 12:9](/bible/jeremiah/12#v9)**  *[[1:56:03](https://www.youtube.com/watch?v=HQwNyXObaeM&t=6963s)]*
 
 > <sup>[9](/bible/jeremiah/12#v9)</sup> Mine heritage is unto me as a speckled bird, the birds round about are against her; come ye, assemble all the beasts of the field, come to devour.
 
 - The captain read it as Jeremiah 13:9: mine heritage is unto me as a speckled bird, different colors. Some of you even argue that's not what it means.
 
 
-**[John 4:25](/bible/john/4#v25)**  *[[2:00:03](https://www.youtube.com/watch?v=HQwNyXObaeM&t=7203s)]*
+**[John 4:25](/bible/john/4#v25)**  *[[2:00:51](https://www.youtube.com/watch?v=HQwNyXObaeM&t=7251s)]*
 
 > <sup>[25](/bible/john/4#v25)</sup> The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.
 
@@ -338,7 +338,7 @@ Reading from Lord Kingsborough, volume 8, page 176 on  *[[1:42:25](https://www.y
 
 <div class="reading">
 
-Reading from Lord Kingsborough, volume 8: Mexi, the anointed  *[[2:07:37](https://www.youtube.com/watch?v=HQwNyXObaeM&t=7657s)]*
+Reading from Lord Kingsborough, volume 8: Mexi, the anointed  *[[2:07:53](https://www.youtube.com/watch?v=HQwNyXObaeM&t=7673s)]*
 
 > From the writings of Acosta himself, as well as from the works of Sahagun, notwithstanding, and Torquemada, and the commentary of the anonymous interpreter of the Vatican MS, that the Indians of New Spain did expect a Messiah, whom they even named Mexi.
 
@@ -363,7 +363,7 @@ Reading from Lord Kingsborough, volume 8: Mexi, the anointed  *[[2:07:37](https:
 
 <div class="reading">
 
-Reading from A book from the 1870s on Quetzalcoatl, page 79  *[[2:18:27](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8307s)]*
+Reading from A book from the 1870s on Quetzalcoatl, page 79  *[[2:20:00](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8400s)]*
 
 > They called the morning star after Quetzalcoatl; they say he took this name on occasion of his disappearance.
 
@@ -384,14 +384,14 @@ Reading from A book from the 1870s on Quetzalcoatl, page 79  *[[2:18:27](https:/
 </div>
 
 
-**[Revelation 22:16](/bible/revelation/22#v16)**  *[[2:20:16](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8416s)]*
+**[Revelation 22:16](/bible/revelation/22#v16)**  *[[2:20:30](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8430s)]*
 
 > <sup>[16](/bible/revelation/22#v16)</sup> I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star.
 
 - I am the root and the offspring of David, and the bright and morning star: he told the brothers on this side of the world who he was, and they claimed descent from him, the same race.
 
 
-**[Revelation 1:13](/bible/revelation/1#v13)**  *[[2:23:41](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8621s)]*
+**[Revelation 1:13](/bible/revelation/1#v13)**  *[[2:24:05](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8645s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
@@ -404,14 +404,14 @@ Reading from A book from the 1870s on Quetzalcoatl, page 79  *[[2:18:27](https:/
     And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
 
-**[Isaiah 53:2](/bible/isaiah/53#v2)**  *[[2:25:20](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8720s)]*
+**[Isaiah 53:2](/bible/isaiah/53#v2)**  *[[2:26:01](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8761s)]*
 
 > <sup>[2](/bible/isaiah/53#v2)</sup> For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him.
 
 - Officer Don read it: he hath no form nor comeliness; there is no beauty that we should desire him. He wasn't an attractive man, so people would follow what he said rather than how he looked: his image had a very ugly face.
 
 
-**[Revelation 1:14](/bible/revelation/1#v14)**  *[[2:29:13](https://www.youtube.com/watch?v=HQwNyXObaeM&t=8953s)]*
+**[Revelation 1:14](/bible/revelation/1#v14)**  *[[2:31:27](https://www.youtube.com/watch?v=HQwNyXObaeM&t=9087s)]*
 
 > <sup>[14](/bible/revelation/1#v14)</sup> His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
@@ -426,7 +426,7 @@ Reading from A book from the 1870s on Quetzalcoatl, page 79  *[[2:18:27](https:/
     His head and his hairs were white like wool, as white as snow; and his eyes were as a flame of fire;
 
 
-**[Genesis 10:21](/bible/genesis/10#v21)**  *[[2:34:01](https://www.youtube.com/watch?v=HQwNyXObaeM&t=9241s)]*
+**[Genesis 10:21](/bible/genesis/10#v21)**  *[[2:36:18](https://www.youtube.com/watch?v=HQwNyXObaeM&t=9378s)]*
 
 > <sup>[21](/bible/genesis/10#v21)</sup> Unto Shem also, the father of all the children of Eber, the brother of Japheth the elder, even to him were children born.
 

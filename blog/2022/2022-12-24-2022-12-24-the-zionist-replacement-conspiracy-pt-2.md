@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "so-called-jews"]
 
 ## Introduction
 
-*[[4:06](https://www.youtube.com/watch?v=V6SFe9XtS78&t=246s)]* Shalom, shalom. Happy Sabbath congregation. All praise to the Most High. So all praises, we have the opportunity for me to do the part two of this topic, did a couple weeks ago, the Zionist replacement conspiracy, and give a little recap. We spoke about this term and these trigger words that they're pulling out now, and they keep saying things like we are preaching replacement theology. So I want to put this back in your head, to show you what the real replacement theology is, and how the energy is out there that it's always been about replacing the Israelites, the true Israelites of the book.
+*[[4:43](https://www.youtube.com/watch?v=V6SFe9XtS78&t=283s)]* Shalom, shalom. Happy Sabbath congregation. All praise to the Most High. So all praises, we have the opportunity for me to do the part two of this topic, did a couple weeks ago, the Zionist replacement conspiracy, and give a little recap. We spoke about this term and these trigger words that they're pulling out now, and they keep saying things like we are preaching replacement theology. So I want to put this back in your head, to show you what the real replacement theology is, and how the energy is out there that it's always been about replacing the Israelites, the true Israelites of the book.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Supersessionism  *[[7:48](https://www.youtube.com/watch?v=V6SFe9XtS78&t=468s)]*
+Reading from Supersessionism  *[[7:45](https://www.youtube.com/watch?v=V6SFe9XtS78&t=465s)]*
 
 > Supersessionism, also called replacement theology or fulfillment theology, is a Christian theology which asserts that the New Covenant through Jesus Christ has superseded or replaced the Mosaic Covenant
 
@@ -36,11 +36,11 @@ Reading from Supersessionism  *[[7:48](https://www.youtube.com/watch?v=V6SFe9XtS
 </div>
 
 
-*[[9:27](https://www.youtube.com/watch?v=V6SFe9XtS78&t=567s)]* What's the ultimate way to replace a people? You colonize their land and say you were those people, much like they did here in the United States. And how do they do that? They use terms like founding fathers. You look at Adams and Washington and Jefferson and Ben Franklin and John Hancock and the like, and you say, oh, those are the founding fathers, and you almost deify it. But what happened to the people that were there before, in order for these people to now become founding fathers of what? But yeah, here they are saying, because we want to explore our identity, we want to reclaim our identity, they say that we are preaching replacement theology. That couldn't be further from the truth.
+*[[9:50](https://www.youtube.com/watch?v=V6SFe9XtS78&t=590s)]* What's the ultimate way to replace a people? You colonize their land and say you were those people, much like they did here in the United States. And how do they do that? They use terms like founding fathers. You look at Adams and Washington and Jefferson and Ben Franklin and John Hancock and the like, and you say, oh, those are the founding fathers, and you almost deify it. But what happened to the people that were there before, in order for these people to now become founding fathers of what? But yeah, here they are saying, because we want to explore our identity, we want to reclaim our identity, they say that we are preaching replacement theology. That couldn't be further from the truth.
 
 <div class="reading">
 
-Reading from Definition of Zionism  *[[11:04](https://www.youtube.com/watch?v=V6SFe9XtS78&t=664s)]*
+Reading from Definition of Zionism  *[[11:18](https://www.youtube.com/watch?v=V6SFe9XtS78&t=678s)]*
 
 > Zionism: a movement for originally the re-establishment and now the development and protection of a Jewish nation in what is now Israel.
 
@@ -55,11 +55,11 @@ Reading from Definition of Zionism  *[[11:04](https://www.youtube.com/watch?v=V6
 
 *[[13:34](https://www.youtube.com/watch?v=V6SFe9XtS78&t=814s)]* **In The News: The Hasidic man in the video, "a Jew, not a Zionist": "In truth what you want is the speedy peaceful dismantlement of the state of Israel, because it's contradictory. Judaism is subservience to the almighty."** — Let's listen to the fake Jew, the imposter, the supersessionist. But that's pretty anti-Semitic what he's saying, right? But they won't say that he's anti-Semitic, because he's Semitic. You see the semantics that they play with these things. But we make a statement as such and you're anti-Semitic.
 
-*[[15:18](https://www.youtube.com/watch?v=V6SFe9XtS78&t=918s)]* **In The News: The Hasidic man: "Zionism is a new movement, the relatively new movement of transformation from the religion into a base materialistic nationalistic movement to have a piece of land, which is forbidden for the Jewish."** — So he called it a nationalistic movement. People will say that it's a harmless movement, they just want to be in their land.
+*[[15:33](https://www.youtube.com/watch?v=V6SFe9XtS78&t=933s)]* **In The News: The Hasidic man: "Zionism is a new movement, the relatively new movement of transformation from the religion into a base materialistic nationalistic movement to have a piece of land, which is forbidden for the Jewish."** — So he called it a nationalistic movement. People will say that it's a harmless movement, they just want to be in their land.
 
 <div class="reading">
 
-Reading from Definition of nationalism  *[[16:01](https://www.youtube.com/watch?v=V6SFe9XtS78&t=961s)]*
+Reading from Definition of nationalism  *[[16:11](https://www.youtube.com/watch?v=V6SFe9XtS78&t=971s)]*
 
 > Nationalism, noun: identification with one's own nation and support for its interests, especially to the exclusion or detriment of the interests of other nations.
 
@@ -68,18 +68,18 @@ Reading from Definition of nationalism  *[[16:01](https://www.youtube.com/watch?
 </div>
 
 
-*[[17:37](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1057s)]* **In The News: The Hasidic man: "Even one inch of Jewish sovereignty, even in an uninhabited land, is expressly forbidden, and what we Jews wait for the day when God will make a miracle where all humanity will serve him in harmony."** — Now that's clever talk, because we've seen excerpts from their Talmud, and what they say about the rest of humanity, and what position they would hold in their version of the kingdom. That's slick talk.
+*[[18:29](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1109s)]* **In The News: The Hasidic man: "Even one inch of Jewish sovereignty, even in an uninhabited land, is expressly forbidden, and what we Jews wait for the day when God will make a miracle where all humanity will serve him in harmony."** — Now that's clever talk, because we've seen excerpts from their Talmud, and what they say about the rest of humanity, and what position they would hold in their version of the kingdom. That's slick talk.
 
-*[[19:13](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1153s)]* He says it's against God's will that we basically go and seek a land for ourself. That in and of itself, if you look at it spiritually, lets you know that those people aren't them.
+*[[20:09](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1209s)]* He says it's against God's will that we basically go and seek a land for ourself. That in and of itself, if you look at it spiritually, lets you know that those people aren't them.
 
-**[Acts 1:6](/bible/acts/1#v6)**  *[[19:57](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1197s)]*
+**[Acts 1:6](/bible/acts/1#v6)**  *[[21:01](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1261s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
 - Lord, wilt thou at this time restore again the kingdom to Israel: The restoration of the kingdom of Israel was not to come by declarations, by proclamations or decrees. Is God, through his son, the black Messiah, that's going to deliver us back into that land. That's how the Bible says it will go down.
 
 
-**[Acts 1:9-11](/bible/acts/1#v9)**  *[[21:30](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1290s)]*
+**[Acts 1:9-11](/bible/acts/1#v9)**  *[[21:52](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1312s)]*
 
 > <sup>[9](/bible/acts/1#v9)</sup> And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.
 >
@@ -90,13 +90,13 @@ Reading from Definition of nationalism  *[[16:01](https://www.youtube.com/watch?
 - shall so come in like manner as ye have seen him go into heaven: That has not happened yet. That is the sign of the times of the kingdom about to be restored to Israel again. The other fallacy that they have there is that all 12 tribes are supposed to be in the land, if they were them, but all they ever talk about is Jews. They don't talk about Levi, Benjamin, Ephraim, Manasseh, Simeon, Gad, Naphtali, and the Bible says in that day and that deliverance all the tribes will be together in that land. Christ has not come in a cloud again like was promised, and that's when the kingdom would be restored again. So the whole thing, even spiritually, is a lie.
 
 
-*[[25:35](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1535s)]* **In The News: The Hasidic man: "When they created the state, the concept of stealing from people, killing, stealing is all forbidden according to the Torah. So in every facet Zionism is a rebellion against the command of God."** — He just acknowledged that the whole Zionist state was set up by blood and by theft, and he's not just talking about theft of the land; he's talking about theft of an identity as well. He knows it.
+*[[26:04](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1564s)]* **In The News: The Hasidic man: "When they created the state, the concept of stealing from people, killing, stealing is all forbidden according to the Torah. So in every facet Zionism is a rebellion against the command of God."** — He just acknowledged that the whole Zionist state was set up by blood and by theft, and he's not just talking about theft of the land; he's talking about theft of an identity as well. He knows it.
 
-*[[27:09](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1629s)]* **In The News: The Hasidic man: "In his own diary Theodor Herzl wrote that Jews who convert to Christianity, that would be the solution to the Jewish problem."** — Everybody talks about that Balfour Declaration, but this was in motion before the Balfour Declaration. It was in motion from way back when in biblical times, and then in the modern era he says the 1890s is when they started to basically coalesce together, to form these organizations and to lobby and politic to get the support that was needed to fulfill this lie of, we're going to self-determine and say this is us. We understand that only Christ returning is how we're going to be delivered the land back.
+*[[27:37](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1657s)]* **In The News: The Hasidic man: "In his own diary Theodor Herzl wrote that Jews who convert to Christianity, that would be the solution to the Jewish problem."** — Everybody talks about that Balfour Declaration, but this was in motion before the Balfour Declaration. It was in motion from way back when in biblical times, and then in the modern era he says the 1890s is when they started to basically coalesce together, to form these organizations and to lobby and politic to get the support that was needed to fulfill this lie of, we're going to self-determine and say this is us. We understand that only Christ returning is how we're going to be delivered the land back.
 
-*[[28:39](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1719s)]* The whole land is garbage. Why? Because God's people are not in there. We're tied to the land. The first man, we come from the dust of the ground. You read that in Genesis 4; that's part of the curse on Cain. When the real sons of God are in that land, the whole earth is supposed to be at peace. These people who profess the Bible, they don't believe in the Bible, because the Bible is contradictory to the world.
+*[[29:19](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1759s)]* The whole land is garbage. Why? Because God's people are not in there. We're tied to the land. The first man, we come from the dust of the ground. You read that in Genesis 4; that's part of the curse on Cain. When the real sons of God are in that land, the whole earth is supposed to be at peace. These people who profess the Bible, they don't believe in the Bible, because the Bible is contradictory to the world.
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[30:07](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1807s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[30:39](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1839s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -111,7 +111,7 @@ Reading from Definition of nationalism  *[[16:01](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from Israeli, in the etymology dictionary  *[[32:20](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1940s)]*
+Reading from Israeli, in the etymology dictionary  *[[32:39](https://www.youtube.com/watch?v=V6SFe9XtS78&t=1959s)]*
 
 > It distinguishes the citizens of the modern state from the ancient people who had been known in English since 14th century as Israelites.
 
@@ -120,7 +120,7 @@ Reading from Israeli, in the etymology dictionary  *[[32:20](https://www.youtube
 </div>
 
 
-**[2 Thessalonians 2:4](/bible/2-thessalonians/2#v4)**  *[[36:22](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2182s)]*
+**[2 Thessalonians 2:4](/bible/2-thessalonians/2#v4)**  *[[36:59](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2219s)]*
 
 > <sup>[4](/bible/2-thessalonians/2#v4)</sup> Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.
 
@@ -129,9 +129,9 @@ Reading from Israeli, in the etymology dictionary  *[[32:20](https://www.youtube
 - so that he as God sitteth in the temple of God, shewing himself that he is God: That starts with the false image of Cesare Borgia. That starts with them painting the likeness of themselves. But it also goes into them changing their names, so that they can say that they are the ones that are named after God, and not us.
 
 
-*[[37:50](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2270s)]* **In The News: The Hasidic man: "They realized that practically speaking you need a massive backing as far as money goes."** — He says they would not have been able to do it any other way.
+*[[38:36](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2316s)]* **In The News: The Hasidic man: "They realized that practically speaking you need a massive backing as far as money goes."** — He says they would not have been able to do it any other way.
 
-**[Psalms 83:5-8](/bible/psalms/83#v5)**  *[[38:35](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2315s)]*
+**[Psalms 83:5-8](/bible/psalms/83#v5)**  *[[39:38](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2378s)]*
 
 > <sup>[5](/bible/psalms/83#v5)</sup> For they have consulted together with one consent: they are confederate against thee:
 
@@ -154,7 +154,7 @@ Reading from Israeli, in the etymology dictionary  *[[32:20](https://www.youtube
 
 <div class="reading">
 
-Reading from Zionism, on Wikipedia  *[[41:30](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2490s)]*
+Reading from Zionism, on Wikipedia  *[[42:06](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2526s)]*
 
 > Zionism is a nationalist movement
 
@@ -179,9 +179,9 @@ Reading from Zionism, on Wikipedia  *[[41:30](https://www.youtube.com/watch?v=V6
 </div>
 
 
-*[[48:27](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2907s)]* They focus on this spiritual center, saying that they need a spiritual center in order to be able to survive the diaspora, but our spiritual center is clear in what the scriptures say to us.
+*[[48:47](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2927s)]* They focus on this spiritual center, saying that they need a spiritual center in order to be able to survive the diaspora, but our spiritual center is clear in what the scriptures say to us.
 
-**[Psalms 91:1-2](/bible/psalms/91#v1)**  *[[48:27](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2907s)]*
+**[Psalms 91:1-2](/bible/psalms/91#v1)**  *[[49:05](https://www.youtube.com/watch?v=V6SFe9XtS78&t=2945s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
@@ -206,7 +206,7 @@ Reading from Zionism, on Wikipedia  *[[41:30](https://www.youtube.com/watch?v=V6
 
 <div class="reading">
 
-Reading from World Zionist Organization  *[[51:47](https://www.youtube.com/watch?v=V6SFe9XtS78&t=3107s)]*
+Reading from World Zionist Organization  *[[52:14](https://www.youtube.com/watch?v=V6SFe9XtS78&t=3134s)]*
 
 > It was founded as the Zionist Organization at the initiative of Theodor Herzl at the first Zionist Congress, which took place in August 1897 in Basel, Switzerland.
 
@@ -235,11 +235,11 @@ Reading from World Zionist Organization  *[[51:47](https://www.youtube.com/watch
 </div>
 
 
-*[[1:01:25](https://www.youtube.com/watch?v=V6SFe9XtS78&t=3685s)]* **The Zionist shekel** — They made their own currency, and they wanted to name it after what you would read in the scripture, a shekel. For authenticity they said we're going to call it the shekel. They were trying to create this aura. This was all part of the conspiracy that they rolled with.
+*[[1:01:29](https://www.youtube.com/watch?v=V6SFe9XtS78&t=3689s)]* **The Zionist shekel** — They made their own currency, and they wanted to name it after what you would read in the scripture, a shekel. For authenticity they said we're going to call it the shekel. They were trying to create this aura. This was all part of the conspiracy that they rolled with.
 
 <div class="reading">
 
-Reading from The Balfour Declaration  *[[1:03:56](https://www.youtube.com/watch?v=V6SFe9XtS78&t=3836s)]*
+Reading from The Balfour Declaration  *[[1:04:00](https://www.youtube.com/watch?v=V6SFe9XtS78&t=3840s)]*
 
 > The Balfour Declaration was a public statement issued by the British government in 1917 during the First World War
 
@@ -256,7 +256,7 @@ Reading from The Balfour Declaration  *[[1:03:56](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The four elements of a conspiracy (from the U.S. penal code, as he gives it)  *[[1:07:05](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4025s)]*
+Reading from The four elements of a conspiracy (from the U.S. penal code, as he gives it)  *[[1:07:52](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4072s)]*
 
 > Number one: an agreement between at least two parties.
 
@@ -281,11 +281,11 @@ Reading from The four elements of a conspiracy (from the U.S. penal code, as he 
 
 *[[1:14:28](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4468s)]* **In The News: A guest in the second clip, on the Zionist leaders who changed their names: "Of course it's part of the process of colonization to present themselves as being somehow indigenous to the area."** — This is why they'll say anti-Semitic when they talk about the Holocaust, because it's a tactic, because they know what they've put forth does not hold water. Even down to the cuisine they try to claim it.
 
-*[[1:20:51](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4851s)]* So he says this is part of a Judaization, or Hebrewization, of themselves, because they're not them. So they changed their names. Even that doesn't really help be a case according to the Bible.
+*[[1:21:18](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4878s)]* So he says this is part of a Judaization, or Hebrewization, of themselves, because they're not them. So they changed their names. Even that doesn't really help be a case according to the Bible.
 
-*[[1:23:03](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4983s)]* Part of the crafty council was, to cut us off from being a nation, they had to then take our identity as well. It couldn't just be try to erase us from history, because that would be impossible. So they said, no, we have to actually replace them. That replacement theology comes from them.
+*[[1:23:18](https://www.youtube.com/watch?v=V6SFe9XtS78&t=4998s)]* Part of the crafty council was, to cut us off from being a nation, they had to then take our identity as well. It couldn't just be try to erase us from history, because that would be impossible. So they said, no, we have to actually replace them. That replacement theology comes from them.
 
-**[Amos 9:11-12](/bible/amos/9#v11)**  *[[1:23:47](https://www.youtube.com/watch?v=V6SFe9XtS78&t=5027s)]*
+**[Amos 9:11-12](/bible/amos/9#v11)**  *[[1:24:06](https://www.youtube.com/watch?v=V6SFe9XtS78&t=5046s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
@@ -300,7 +300,7 @@ Reading from The four elements of a conspiracy (from the U.S. penal code, as he 
 - which are called by my name: God gave them biblical names. He called them Edom, he called them Amalek, he called them Ham, like you read in Psalms 83. But then, like you read in Revelation 2:9, them that say they are Jews and are not, but they do blaspheme: they have chosen to call themselves by the name of Israel, and God says no.
 
 
-**[Revelation 13:6](/bible/revelation/13#v6)**  *[[1:29:36](https://www.youtube.com/watch?v=V6SFe9XtS78&t=5376s)]*
+**[Revelation 13:6](/bible/revelation/13#v6)**  *[[1:30:15](https://www.youtube.com/watch?v=V6SFe9XtS78&t=5415s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -309,7 +309,7 @@ Reading from The four elements of a conspiracy (from the U.S. penal code, as he 
 
 <div class="reading">
 
-Reading from New York Times, archived article of April 13, 1993  *[[1:31:51](https://www.youtube.com/watch?v=V6SFe9XtS78&t=5511s)]*
+Reading from New York Times, archived article of April 13, 1993  *[[1:32:06](https://www.youtube.com/watch?v=V6SFe9XtS78&t=5526s)]*
 
 > New details of extensive ADL spy operation emerge
 
@@ -336,7 +336,7 @@ Reading from New York Times, archived article of April 13, 1993  *[[1:31:51](htt
 
 <div class="reading">
 
-Reading from Zionist attacks on the black community (excerpt of the article)  *[[1:45:02](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6302s)]*
+Reading from Zionist attacks on the black community (excerpt of the article)  *[[1:46:26](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6386s)]*
 
 > One organization key to all of these attacks, but by no means the only one, is the Anti-Defamation League, created in 1913.
 
@@ -349,9 +349,9 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 </div>
 
 
-*[[1:52:38](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6758s)]* Biblically the Bible tells us how we would be redeemed from this place, from the places of drawing waters, from where we're at in these last days. Because nothing wrong with Zionism; the term is a dirty word because of the way it was done by these imposters.
+*[[1:53:17](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6797s)]* Biblically the Bible tells us how we would be redeemed from this place, from the places of drawing waters, from where we're at in these last days. Because nothing wrong with Zionism; the term is a dirty word because of the way it was done by these imposters.
 
-**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[1:53:24](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6804s)]*
+**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[1:53:47](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6827s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -362,7 +362,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 > <sup>[17](/bible/isaiah/34#v17)</sup> And he hath cast the lot for them, and his hand hath divided it unto them by line: they shall possess it for ever, from generation to generation shall they dwell therein.
 
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[1:54:51](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6891s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[1:55:40](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6940s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -373,7 +373,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - then shall the people of the Lord go down to the gates: So it says you don't need a land to do this prophecy. It says that we would do it in the land of our captivity.
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:56:18](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6978s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:56:39](https://www.youtube.com/watch?v=V6SFe9XtS78&t=6999s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -384,7 +384,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - before the day of the Lord's anger come upon you: But not in one land, but wherever we were scattered.
 
 
-**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[1:57:03](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7023s)]*
+**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[1:57:36](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7056s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 
@@ -393,7 +393,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - in the countries where they shall come: In those countries, not having to go back to a land, showing you biblically that none of these prophecies have been fulfilled for them to make claim to that land.
 
 
-**[1 Kings 8:46-48](/bible/1-kings/8#v46)**  *[[1:57:50](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7070s)]*
+**[1 Kings 8:46-48](/bible/1-kings/8#v46)**  *[[1:58:31](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7111s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 
@@ -438,14 +438,14 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - and I will bring them again into their land that I gave unto their fathers: It would be him that would do it, not some declarations, not some World Zionist Organization.
 
 
-**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[2:07:34](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7654s)]*
+**[Jeremiah 3:14](/bible/jeremiah/3#v14)**  *[[2:08:16](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7696s)]*
 
 > <sup>[14](/bible/jeremiah/3#v14)</sup> Turn, O backsliding children, saith the Lord; for I am married unto you: and I will take you one of a city, and two of a family, and I will bring you to Zion:
 
 - and I will bring you to Zion: That's real Zionism, what you read right there. That's Zionism according to the Bible. He says I will bring you there; you won't have to self-determine and go there. We're not gonna need no great financial backing.
 
 
-**[Jeremiah 3:17-18](/bible/jeremiah/3#v17)**  *[[2:09:10](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7750s)]*
+**[Jeremiah 3:17-18](/bible/jeremiah/3#v17)**  *[[2:09:39](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7779s)]*
 
 > <sup>[17](/bible/jeremiah/3#v17)</sup> At that time they shall call Jerusalem the throne of the Lord; and all the nations shall be gathered unto it, to the name of the Lord, to Jerusalem: neither shall they walk any more after the imagination of their evil heart.
 
@@ -460,7 +460,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - out of the land of the north: That we will come out of the land of the north, out of North America.
 
 
-**[Jeremiah 23:5-8](/bible/jeremiah/23#v5)**  *[[2:12:07](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7927s)]*
+**[Jeremiah 23:5-8](/bible/jeremiah/23#v5)**  *[[2:12:33](https://www.youtube.com/watch?v=V6SFe9XtS78&t=7953s)]*
 
 > <sup>[5](/bible/jeremiah/23#v5)</sup> Behold, the days come, saith the Lord, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.
 
@@ -477,7 +477,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - and from all countries whither I had driven them: Because this place is spiritually Egypt. So it means it's going to be with signs and wonders, and that's how we will return to the land.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:14:24](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8064s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:14:39](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8079s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -501,7 +501,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - Then will I sprinkle clean water upon you, and ye shall be clean: The picture of Tel Aviv. Does that look like clean water's been sprinkled upon him? They not clean, and that's supposed to be Judah.
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[2:23:06](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8586s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[2:23:29](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8609s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 >
@@ -510,7 +510,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - Deliver thyself, O Zion, that dwellest with the daughter of Babylon: So is there some confusion? What does it mean, deliver thyself?
 
 
-**[Psalms 91:7-9](/bible/psalms/91#v7)**  *[[2:24:34](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8674s)]*
+**[Psalms 91:7-9](/bible/psalms/91#v7)**  *[[2:24:44](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8684s)]*
 
 > <sup>[7](/bible/psalms/91#v7)</sup> A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee.
 
@@ -523,7 +523,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - Because thou hast made the Lord, which is my refuge, even the most High, thy habitation: That's what it means when it says flee the land of the north and deliver thyself. It don't mean that we would establish a land on our own. It says that you would hide in the secret place of the Lord, that he is our refuge, that he is our habitation, until he delivers us back to that land in these last times.
 
 
-**[1 Peter 5:6](/bible/1-peter/5#v6)**  *[[2:25:17](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8717s)]*
+**[1 Peter 5:6](/bible/1-peter/5#v6)**  *[[2:25:31](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8731s)]*
 
 > <sup>[6](/bible/1-peter/5#v6)</sup> Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:
 
@@ -532,7 +532,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - that he may exalt you in due time: A lot of times we go to that scripture and we make it smaller. No, it's talking about when we would be revealed as that holy seed. Then we would rule all nations. That's exaltation to the max. Exalted as God's people in his time, not exalt ourselves in our time by trying to take over a land.
 
 
-**[Wisdom of Solomon 5:1-3](/bible/wisdom-of-solomon/5#v1)**  *[[2:26:48](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8808s)]*
+**[Wisdom of Solomon 5:1-3](/bible/wisdom-of-solomon/5#v1)**  *[[2:26:52](https://www.youtube.com/watch?v=V6SFe9XtS78&t=8812s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -556,7 +556,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 > <sup>[11](/bible/psalms/91#v11)</sup> For he shall give his angels charge over thee, to keep thee in all thy ways.
 
 
-**[Zechariah 9:9-10](/bible/zechariah/9#v9)**  *[[2:32:04](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9124s)]*
+**[Zechariah 9:9-10](/bible/zechariah/9#v9)**  *[[2:32:19](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9139s)]*
 
 > <sup>[9](/bible/zechariah/9#v9)</sup> Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.
 
@@ -567,7 +567,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - and he shall speak peace unto the heathen: That peace unto the heathen is not some brokered peace. It's peace upon pain of death. You ain't gonna be rising up rebellious anymore once the king is here. It's like what we read in Amos, that we will possess them. That's how the peace is going to be kept.
 
 
-**[Jeremiah 29:13-14](/bible/jeremiah/29#v13)**  *[[2:35:04](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9304s)]*
+**[Jeremiah 29:13-14](/bible/jeremiah/29#v13)**  *[[2:35:44](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9344s)]*
 
 > <sup>[13](/bible/jeremiah/29#v13)</sup> And ye shall seek me, and find me, when ye shall search for me with all your heart.
 >
@@ -578,7 +578,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 - and I will gather you from all the nations: Again, he's saying I will do it. You don't have to make league with other nations to try to do that for yourself.
 
 
-**[Isaiah 34:3-8](/bible/isaiah/34#v3)**  *[[2:36:38](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9398s)]*
+**[Isaiah 34:3-8](/bible/isaiah/34#v3)**  *[[2:37:14](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9434s)]*
 
 > <sup>[3](/bible/isaiah/34#v3)</sup> Their slain also shall be cast out, and their stink shall come up out of their carcases, and the mountains shall be melted with their blood.
 
@@ -611,7 +611,7 @@ Reading from Zionist attacks on the black community (excerpt of the article)  *[
 
 ## In Closing
 
-*[[2:40:20](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9620s)]* I'm gonna end it there. I pray y'all got some understanding off of this. Nobody should be able to come to you with some Zionist BS, with all the information that was put out in that regard.
+*[[2:40:44](https://www.youtube.com/watch?v=V6SFe9XtS78&t=9644s)]* I'm gonna end it there. I pray y'all got some understanding off of this. Nobody should be able to come to you with some Zionist BS, with all the information that was put out in that regard.
 
 ---
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 
 ## Scriptures Opened
 
-**[Revelation 21:1-2](/bible/revelation/21#v1)**  *[[15:33](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=933s)]*
+**[Revelation 21:1-2](/bible/revelation/21#v1)**  *[[15:22](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=922s)]*
 
 > <sup>[1](/bible/revelation/21#v1)</sup> And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - And I John saw the holy city, new Jerusalem: So new Jerusalem is the holy city. New Jerusalem is that new heaven and our new earth.
 
 
-**[Isaiah 66:22-24](/bible/isaiah/66#v22)**  *[[16:32](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=992s)]*
+**[Isaiah 66:22-24](/bible/isaiah/66#v22)**  *[[16:46](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=1006s)]*
 
 > <sup>[22](/bible/isaiah/66#v22)</sup> For as the new heavens and the new earth, which I will make, shall remain before me, saith the Lord, so shall your seed and your name remain.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - for their worm shall not die, neither shall their fire be quenched: That's what's going to happen to all them that don't want to keep God laws.
 
 
-**[Colossians 2:16](/bible/colossians/2#v16)**  *[[22:45](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=1365s)]*
+**[Colossians 2:16](/bible/colossians/2#v16)**  *[[22:55](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=1375s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - in meat, or in drink, or in respect of an holyday: Is this talking about eating pork? Is this talking about eating raccoons? Is this talking about eating alligator and shrimp and all of that? It's not talking about that.
 
 
-**[Ezekiel 45:17](/bible/ezekiel/45#v17)**  *[[29:18](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=1758s)]*
+**[Ezekiel 45:17](/bible/ezekiel/45#v17)**  *[[30:03](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=1803s)]*
 
 > <sup>[17](/bible/ezekiel/45#v17)</sup> And it shall be the prince’s part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, in all solemnities of the house of Israel: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel.
 
@@ -83,7 +83,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - and in the new moons, and in the sabbaths: In the new moon, what we did also, brothers? We did meat offerings and drink offerings in the new moons. And in the sabbath days, what did we did, brothers? Meat offerings and drink offerings.
 
 
-**[Hebrews 10:1-6](/bible/hebrews/10#v1)**  *[[32:50](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=1970s)]*
+**[Hebrews 10:1-6](/bible/hebrews/10#v1)**  *[[33:23](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2003s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - In burnt offerings and sacrifices for sin thou hast had no pleasure: So God have no pleasure in meat offering and drink offering. He have no pleasure in that.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[35:43](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2143s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[36:00](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2160s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - but the body is of Christ: That body, us, the body of Israel, we are of Christ. That's why Paul was saying let no man judge you. Let no man judge you, to say, listen, you got to go up to the temple and do sacrifice and do meat offering and drink offerings on this day and on that day. Let no man judge you and say you wicked because you are not going up to the temple and doing animal sacrifice. So that's one dumb doctrine that Christianity teach.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[37:29](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2249s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[38:14](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2294s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -132,9 +132,9 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - I am not come to destroy, but to fulfil: We are under grace, my brother, we are under grace. That dumb doctrine that you all learn from your slave master, and you'll keep repeating it over and over till a lot of you all fully believe that stuff, and you're gonna come and fight us and push that doctrine that you learn from your slave master: you ain't got to keep God laws no more.
 
 
-*[[40:40](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2440s)]* You got prostitution, you got brother selling drugs, you got murder. All of these things is taking place in our community because of sin. You know who's to be blamed for these stuff? You got to blame Dollar, T.D. Jakes, Gino Jennings, all of these Christian pastors. Because what does they teach? They teach that God laws is done away with. And you teaching that you ain't got to keep God laws no more, you understand what's going to happen? You see crime rising in our community. That's why we tell these pastors we need to sit down with you all. We coming for you. You got to sit down with us, and we got to come up with solutions to change the minds of our people. The laws of God have to start to be taught in these churches, man.
+*[[41:08](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2468s)]* You got prostitution, you got brother selling drugs, you got murder. All of these things is taking place in our community because of sin. You know who's to be blamed for these stuff? You got to blame Dollar, T.D. Jakes, Gino Jennings, all of these Christian pastors. Because what does they teach? They teach that God laws is done away with. And you teaching that you ain't got to keep God laws no more, you understand what's going to happen? You see crime rising in our community. That's why we tell these pastors we need to sit down with you all. We coming for you. You got to sit down with us, and we got to come up with solutions to change the minds of our people. The laws of God have to start to be taught in these churches, man.
 
-**[Acts 3:18](/bible/acts/3#v18)**  *[[43:42](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2622s)]*
+**[Acts 3:18](/bible/acts/3#v18)**  *[[44:30](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2670s)]*
 
 > <sup>[18](/bible/acts/3#v18)</sup> But those things, which God before had shewed by the mouth of all his prophets, that Christ should suffer, he hath so fulfilled.
 
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - he hath so fulfilled: So you see the things that Christ fulfill, that he might suffer. The things that was written by the prophets that gonna take place: he gonna come and he's gonna be crucified and he gonna be put to death. He gonna become an offering for our sins. Those are the things that he fulfill, meaning it came to pass. But he didn't change nothing the prophet said. He didn't change nothing Moses said. Moses said that a man should not make baldness on his head nor destroy his beard. That have not changed. Did Peter have a beard? Did Paul have a beard? So all the apostles had beards. Did they wear fringes?
 
 
-**[Romans 11:7-8](/bible/romans/11#v7)**  *[[45:35](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2735s)]*
+**[Romans 11:7-8](/bible/romans/11#v7)**  *[[46:38](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2798s)]*
 
 > <sup>[7](/bible/romans/11#v7)</sup> What then? Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded
 
@@ -154,9 +154,9 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - God hath given them the spirit of slumber: Meaning our people is asleep. You hear, teaching the people to break God laws: you don't got to keep the sabbath, my brother. You could eat pork, my brother. You don't gotta grow no facial hair, my brother. Sister, you could wear pants. The Bible call them things abomination. So do you want the kingdom of heaven? Do you want salvation? Or do you want a man to stand up on a pulpit and tell you things for you to feel good and stroke your ego? Because that's what these Christian pastors does, and they got to stop doing that, because I'm telling you, the day of the Lord is drawing near, and the day of the Lord is destruction. Destruction coming on this earth.
 
 
-*[[49:18](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=2958s)]* So my question is this: if Creflo Dollar was wrong about that, what else is he wrong about? Tithes were set up for the Levites. So now all of a sudden Creflo Dollar, he changed his doctrine. Why you think is that? You think it's because God gave him a revelation? It's because the teachings that we've been teaching on this earth, brothers. So that's what we do when we come over here and we teach truth.
+*[[51:08](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3068s)]* So my question is this: if Creflo Dollar was wrong about that, what else is he wrong about? Tithes were set up for the Levites. So now all of a sudden Creflo Dollar, he changed his doctrine. Why you think is that? You think it's because God gave him a revelation? It's because the teachings that we've been teaching on this earth, brothers. So that's what we do when we come over here and we teach truth.
 
-**[Isaiah 30:8-10](/bible/isaiah/30#v8)**  *[[53:49](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3229s)]*
+**[Isaiah 30:8-10](/bible/isaiah/30#v8)**  *[[54:42](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3282s)]*
 
 > <sup>[8](/bible/isaiah/30#v8)</sup> Now go, write it before them in a table, and note it in a book, that it may be for the time to come for ever and ever:
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - speak unto us smooth things: You all want to hear Jesus love you, don't matter if you were sinner, my brother, you committed adultery, God still love you. The pastor is not going to tell you repent, otherwise you're going to die. He ain't going to tell you the wages of sin is dead, because he wants you to stay in the church and pay that tithes. It's so ironic: these Christians say that the laws of God is done away with, but yet they ask for tithes. Tithe is the law that God gave unto the Levites. That's why I say Dollar is slick. We see what you're doing.
 
 
-**[Romans 11:9-10](/bible/romans/11#v9)**  *[[58:22](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3502s)]*
+**[Romans 11:9-10](/bible/romans/11#v9)**  *[[58:57](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3537s)]*
 
 > <sup>[9](/bible/romans/11#v9)</sup> And David saith, Let their table be made a snare, and a trap, and a stumblingblock, and a recompence unto them:
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - and bow down their back alway: In that time, when Christ said that, let their eyes be darkened, let the book be a trap unto them, he was talking about the Tanakh. That book, when the Pharisees and the scribes and the leaders of our people, they read that book, they couldn't see Christ. So the Old Testament, what Christians call the Old Testament, it was set up as a trap. It was a snare onto our people, where they read it and they cannot understand it. Now I'm going to show you all is the same thing with the New Testament.
 
 
-**[Matthew 13:10-15](/bible/matthew/13#v10)**  *[[1:03:01](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3781s)]*
+**[Matthew 13:10-15](/bible/matthew/13#v10)**  *[[1:03:39](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=3819s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 
@@ -219,9 +219,9 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - and should be converted, and I should heal them: That should be the ultimate thing for you brothers and sisters in the Christian church. You want to be healed, you got to hear what the word of God is saying. You all are not following after Christ. Every last one of you all that is in Christianity, you all are not following after Christ.
 
 
-*[[1:08:59](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4139s)]* Christianity is considered the false prophets. When you read Daniel, they talk about them four beasts that are going to rise up, and it mentioned the last beast, and we are living in that last beast. It says that the false prophet is going to deceive the whole world. Is that us, the Israelites? No. It's billions of people that's following after Christianity. That's what it's talking about: you brothers and sisters that's in Christianity, eating pork, breaking God laws, committing adultery and not repenting, not keeping no sabbath days. That's y'all. And the men that teach you all to break God's laws, they are the false prophets. So the New Testament is also written as a trap and a snare. We got Matthew, Mark, Luke, John, and then you had the Acts of the Apostles, but then the rest of it was written by who? It was written by Paul. Was Paul a prophet of God? Paul was a prophet of God. Paul was on another level.
+*[[1:08:57](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4137s)]* Christianity is considered the false prophets. When you read Daniel, they talk about them four beasts that are going to rise up, and it mentioned the last beast, and we are living in that last beast. It says that the false prophet is going to deceive the whole world. Is that us, the Israelites? No. It's billions of people that's following after Christianity. That's what it's talking about: you brothers and sisters that's in Christianity, eating pork, breaking God laws, committing adultery and not repenting, not keeping no sabbath days. That's y'all. And the men that teach you all to break God's laws, they are the false prophets. So the New Testament is also written as a trap and a snare. We got Matthew, Mark, Luke, John, and then you had the Acts of the Apostles, but then the rest of it was written by who? It was written by Paul. Was Paul a prophet of God? Paul was a prophet of God. Paul was on another level.
 
-**[2 Peter 3:13](/bible/2-peter/3#v13)**  *[[1:12:56](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4376s)]*
+**[2 Peter 3:13](/bible/2-peter/3#v13)**  *[[1:12:59](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4379s)]*
 
 > <sup>[13](/bible/2-peter/3#v13)</sup> Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.
 
@@ -230,7 +230,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - wherein dwelleth righteousness: What is righteousness, brothers? What is righteousness?
 
 
-**[Luke 1:6](/bible/luke/1#v6)**  *[[1:12:56](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4376s)]*
+**[Luke 1:6](/bible/luke/1#v6)**  *[[1:13:46](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4426s)]*
 
 > <sup>[6](/bible/luke/1#v6)</sup> And they were both righteous before God, walking in all the commandments and ordinances of the Lord blameless.
 
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - and ordinances of the Lord blameless: That's how you are righteous. Don't be listening to these dumb pastors out there and they dumb doctrines. Their dumb doctrines gonna get you killed.
 
 
-**[2 Peter 3:13-16](/bible/2-peter/3#v13)**  *[[1:15:42](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4542s)]*
+**[2 Peter 3:13-16](/bible/2-peter/3#v13)**  *[[1:15:46](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4546s)]*
 
 > <sup>[13](/bible/2-peter/3#v13)</sup> Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.
 >
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - in which are some things hard to be understood: So first thing you all got to understand in reading the letters of Paul is that the things that Paul wrote is hard to be understood. It is the same way the teachings of Christ was hard to be understood. Why? Because Christ spoke in parables.
 
 
-**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[1:21:30](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4890s)]*
+**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[1:21:37](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=4897s)]*
 
 > <sup>[16](/bible/2-peter/3#v16)</sup> As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.
 
@@ -273,7 +273,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - as they do also the other scriptures: The same way you fight with the other scriptures, the Old Testament, the same way you fighting with the letters of Paul. And this does not just go for these Christian pastors. A lot of Israelites do that, that say that they're following after Christ. You got brothers that following after Christ and they reject the letters of Paul. When you read the scripture, they tell you Paul went to paradise, he saw things that no man never saw, and he came back on this earth. Paul was a prophet. But yet you don't want to listen to Paul. You greater than Paul?
 
 
-**[1 Corinthians 14:37](/bible/1-corinthians/14#v37)**  *[[1:27:12](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=5232s)]*
+**[1 Corinthians 14:37](/bible/1-corinthians/14#v37)**  *[[1:27:25](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=5245s)]*
 
 > <sup>[37](/bible/1-corinthians/14#v37)</sup> If any man think himself to be a prophet, or spiritual, let him acknowledge that the things that I write unto you are the commandments of the Lord.
 
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 - are the commandments of the Lord: Is the commandments of the Lord. That's what you brothers got to understand. That's what you dumb Christians gotta understand too. The things Paul was writing was the commandments of the Lord. But you gonna read it, and because it is hard to be understood, you read it and you come up with some dumb doctrine.
 
 
-**[Acts 21:18-21](/bible/acts/21#v18)**  *[[1:30:43](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=5443s)]*
+**[Acts 21:18-21](/bible/acts/21#v18)**  *[[1:31:08](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=5468s)]*
 
 > <sup>[18](/bible/acts/21#v18)</sup> And the day following Paul went in with us unto James; and all the elders were present.
 
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "idolatry", "sabbath
 
 <div class="reading">
 
-Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[1:41:15](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6075s)]*
+Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[1:41:12](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6072s)]*
 
 > The results of Paul's teachings. It is not what happened to Paul personally that is important, but rather what happened to Paul's teachings. Even while he lived, ample evidence proves that the people to whom he preached had misunderstood him.
 
@@ -333,7 +333,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 </div>
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[1:42:56](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6176s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[1:43:30](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6210s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -342,18 +342,18 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 - which shall feed you with knowledge and understanding: That pastor or that preacher or that prophet going to teach you with knowledge and understanding: knowledge of the word of God and understanding of the word of God. That pastor or that preacher going to teach you the commandments of God and how to apply to your life, in the faith of Christ.
 
 
-*[[1:43:57](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6237s)]* Now let me tell you all: Dollar, T.D. Jakes, Gino Jennings, they all fall under false prophet. Anybody that come under the Christianity envelope, they all fall under that envelope of false prophets. Christianity was set up by the so-called white man. The teachings of legalism, if you all could look that up: legalism is going into where you teach that you ain't got to keep God laws no more. That started in Spain. You can't keep no sabbath no more, they change it to Sunday. You don't got to keep the laws no more, which is legalism. That start being taught in Spain, during the Inquisition, when they were killing our people that was living in Spain, because at that point of time the Jews was living in Spain. That's when they start pushing that, and those of us that was keeping God laws, they burned us alive and they killed us.
+*[[1:44:07](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6247s)]* Now let me tell you all: Dollar, T.D. Jakes, Gino Jennings, they all fall under false prophet. Anybody that come under the Christianity envelope, they all fall under that envelope of false prophets. Christianity was set up by the so-called white man. The teachings of legalism, if you all could look that up: legalism is going into where you teach that you ain't got to keep God laws no more. That started in Spain. You can't keep no sabbath no more, they change it to Sunday. You don't got to keep the laws no more, which is legalism. That start being taught in Spain, during the Inquisition, when they were killing our people that was living in Spain, because at that point of time the Jews was living in Spain. That's when they start pushing that, and those of us that was keeping God laws, they burned us alive and they killed us.
 
-*[[1:45:46](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6346s)]* So I said a statement: I said Jennings is a false prophet, he's a false preacher, and I'm going to show you all why, out of his own mouth. That dude Jennings, over the years he see how the Israelites teach. I know he watched the way we teach, the styling we teach, and he tried to copy it. But he's teaching the same Christianity garbage that Creflo Dollar teach, that T.D. Jakes teach, and we got to call him out on it. But hey, man, Jennings, you got to defend your doctrine, though, because we coming for you with these scriptures, man. I want to hear scriptures.
+*[[1:46:07](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6367s)]* So I said a statement: I said Jennings is a false prophet, he's a false preacher, and I'm going to show you all why, out of his own mouth. That dude Jennings, over the years he see how the Israelites teach. I know he watched the way we teach, the styling we teach, and he tried to copy it. But he's teaching the same Christianity garbage that Creflo Dollar teach, that T.D. Jakes teach, and we got to call him out on it. But hey, man, Jennings, you got to defend your doctrine, though, because we coming for you with these scriptures, man. I want to hear scriptures.
 
-**[Ezekiel 22:27](/bible/ezekiel/22#v27)**  *[[1:47:26](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6446s)]*
+**[Ezekiel 22:27](/bible/ezekiel/22#v27)**  *[[1:48:25](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6505s)]*
 
 > <sup>[27](/bible/ezekiel/22#v27)</sup> Her princes in the midst thereof are like wolves ravening the prey, to shed blood, and to destroy souls, to get dishonest gain.
 
 - Her princes in the midst thereof are like wolves ravening the prey, to shed blood, and to destroy souls: How does these pastors destroy souls today? By teaching our people that Roman Catholic doctrines. When you teach Christianity, you are teaching Roman Catholic doctrine. Even if you say you don't believe in the white Jesus, you're still teaching another gospel, another doctrines, because guess what, you're teaching you could break God's sabbaths. That's how you go and tell who a false prophet is.
 
 
-**[Ezekiel 22:26](/bible/ezekiel/22#v26)**  *[[1:48:29](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6509s)]*
+**[Ezekiel 22:26](/bible/ezekiel/22#v26)**  *[[1:49:14](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6554s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -372,7 +372,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 
 *[[1:54:53](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=6893s)]* **In The News: Gino Jennings, in the clip: "Shambles mean market, but you've got to pray over it."** — He said you could pray over it and it's cleansed. It's cleansed by the word of God. Damn. We got the doctrine slayer ready to deal with you, for real, on your dumb doctrine. God have cleansed pork for you to eat it? There's a bunch of scriptures I got where all the forefathers die rather than to eat pork. When you read the book of the Maccabees, our forefathers was forced to eat pork, and they rather die than to do that, man. Come on, man.
 
-**[Isaiah 66:16-17](/bible/isaiah/66#v16)**  *[[1:57:27](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7047s)]*
+**[Isaiah 66:16-17](/bible/isaiah/66#v16)**  *[[1:57:44](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7064s)]*
 
 > <sup>[16](/bible/isaiah/66#v16)</sup> For by fire and by his sword will the Lord plead with all flesh: and the slain of the Lord shall be many.
 
@@ -387,7 +387,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 - shall be consumed together, saith the Lord: So everybody gonna be consumed and burnt up, everybody that take part in abomination. Guess what, eating swine flesh, God says, abomination.
 
 
-**[Revelation 21:27](/bible/revelation/21#v27)**  *[[1:59:06](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7146s)]*
+**[Revelation 21:27](/bible/revelation/21#v27)**  *[[1:59:46](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7186s)]*
 
 > <sup>[27](/bible/revelation/21#v27)</sup> And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life.
 
@@ -400,7 +400,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 
 *[[2:01:01](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7261s)]* **In The News: Gino Jennings, in a second clip: "Well, that's the reason why you won't eat hog? You better stop drinking water, because after the devil got in the pig, the devil and the pig went in the water and drowned."** — Let's go to the scripture. I'm gonna deal with him another time. There's a bunch of stuff that man said we gotta dissect. We gonna send the doctrine slayer to deal with you. We want that debate. The doctrine slayer is waiting. We want to sit down with you and discuss these dumb doctrines that you have been teaching to our people.
 
-**[1 Corinthians 10:25-28](/bible/1-corinthians/10#v25)**  *[[2:03:26](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7406s)]*
+**[1 Corinthians 10:25-28](/bible/1-corinthians/10#v25)**  *[[2:03:32](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7412s)]*
 
 > <sup>[25](/bible/1-corinthians/10#v25)</sup> Whatsoever is sold in the shambles, that eat, asking no question for conscience sake:
 
@@ -419,14 +419,14 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 - But if any man say unto you, This is offered in sacrifice unto idols: So what is it talking about? It's talking about food that was sacrificed onto idols.
 
 
-**[1 Corinthians 8:1](/bible/1-corinthians/8#v1)**  *[[2:06:16](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7576s)]*
+**[1 Corinthians 8:1](/bible/1-corinthians/8#v1)**  *[[2:06:35](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7595s)]*
 
 > <sup>[1](/bible/1-corinthians/8#v1)</sup> Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.
 
 - Now as touching things offered unto idols: Chapter eight is a continuation of what he's going over in chapter ten. It's talking about food that is offered to idols. When they kill the goat, the cow, to give thanks to their gods, when they kill it for the harvest and so forth, they offer it to idols, and they used to sell the meats in the markets.
 
 
-**[1 Corinthians 8:4-7](/bible/1-corinthians/8#v4)**  *[[2:07:59](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7679s)]*
+**[1 Corinthians 8:4-7](/bible/1-corinthians/8#v4)**  *[[2:07:56](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7676s)]*
 
 > <sup>[4](/bible/1-corinthians/8#v4)</sup> As concerning therefore the eating of those things that are offered in sacrifice unto idols, we know that an idol is nothing in the world, and that there is none other God but one.
 
@@ -447,7 +447,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 - for some with conscience of the idol unto this hour eat it as a thing offered unto an idol: So some people eat the meat at that time, and they thinking like, yo, this meat is sacrificed onto idols.
 
 
-**[Acts 15:28-29](/bible/acts/15#v28)**  *[[2:10:44](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7844s)]*
+**[Acts 15:28-29](/bible/acts/15#v28)**  *[[2:11:18](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7878s)]*
 
 > <sup>[28](/bible/acts/15#v28)</sup> For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things;
 
@@ -462,7 +462,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 - and from things strangled: That's what we read about, the apostles telling Paul and them to let the Gentiles know. But then you got dumb Christians talking about you could eat anything once you pray over it. These pastors, they don't understand the Bible. They read it and they stumble unto their own destruction, man.
 
 
-**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:13:19](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=7999s)]*
+**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:13:52](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=8032s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -471,7 +471,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 - because they received not the love of the truth: What is the truth? Keeping the commandments in the faith of Christ. You did not want to keep the commandments in the faith of Christ.
 
 
-*[[2:15:09](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=8109s)]* This weekend was crazy, man. We was all day in Philly. We went out there to speak to Gino Jennings, because I'm telling you, this man is leading our people straight to hell, just like Creflo, just like T.D. Jakes. Debate us. Debate IUIC. Call us. You want a battle, call us. We them guys, we them guys in purple. Reach out to us. You want to debate scriptures, come reach out to us, man.
+*[[2:16:05](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=8165s)]* This weekend was crazy, man. We was all day in Philly. We went out there to speak to Gino Jennings, because I'm telling you, this man is leading our people straight to hell, just like Creflo, just like T.D. Jakes. Debate us. Debate IUIC. Call us. You want a battle, call us. We them guys, we them guys in purple. Reach out to us. You want to debate scriptures, come reach out to us, man.
 
 *[[2:16:17](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=8177s)]* **In The News: A video from the weekend in Philly: "We want to debate who we are as a race."** — We want the smoke, man. We want the smoke. We are not disrespectful. As I said, we're going to set it up. We're going to go into a neutral place. We are not coming up in your church. We're going to get a neutral place, and we want the smoke.
 
@@ -482,7 +482,7 @@ Reading from An article he sent, on Paul: "The results of Paul's teachings"  *[[
 
 ## In Closing
 
-*[[2:20:19](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=8419s)]* So brothers and sisters, hope you all got some out of that class.
+*[[2:20:52](https://www.youtube.com/watch?v=vSkLsAuq2CU&t=8452s)]* So brothers and sisters, hope you all got some out of that class.
 
 ---
 

@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
 
 ## Scriptures Opened
 
-**[Luke 12:48](/bible/luke/12#v48)**  *[[20:34](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=1234s)]*
+**[Luke 12:48](/bible/luke/12#v48)**  *[[20:50](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=1250s)]*
 
 > <sup>[48](/bible/luke/12#v48)</sup> But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
 - Unto whomsoever much is given, of him shall be much required: that goes for every man, from soldier all the way up. People want rank and don't realize what the cost of that more is.
 
 
-**[Luke 17:10](/bible/luke/17#v10)**  *[[22:50](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=1370s)]*
+**[Luke 17:10](/bible/luke/17#v10)**  *[[23:00](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=1380s)]*
 
 > <sup>[10](/bible/luke/17#v10)</sup> So likewise ye, when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
 
 *[[31:29](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=1889s)]* **In The News: A video from the haters: a dream of the bishop sick and near death, said to be judged by the Most High, read against Job 33 and the Psalms** — The hate this man gets solidifies what he stands for: it magnifies where they lack.
 
-**[Hosea 1:11](/bible/hosea/1#v11)**  *[[37:09](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2229s)]*
+**[Hosea 1:11](/bible/hosea/1#v11)**  *[[37:12](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2232s)]*
 
 > <sup>[11](/bible/hosea/1#v11)</sup> Then shall the children of Judah and the children of Israel be gathered together, and appoint themselves one head, and they shall come up out of the land: for great shall be the day of Jezreel.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
 - Blacks and Latinos uniting and marching in the hoods of Chicago and Memphis, no twerking, no drugs, no killings, families raised right. The Young Lords lasted five or ten years; next year IUIC is 20 years on paper and stronger than ever, because we keep teaching and applying the commandments.
 
 
-**[Malachi 4:5](/bible/malachi/4#v5)**  *[[42:32](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2552s)]*
+**[Malachi 4:5](/bible/malachi/4#v5)**  *[[42:38](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2558s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.
 
 
-**[Titus 3:9](/bible/titus/3#v9)**  *[[43:14](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2594s)]*
+**[Titus 3:9](/bible/titus/3#v9)**  *[[43:38](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2618s)]*
 
 > <sup>[9](/bible/titus/3#v9)</sup> But avoid foolish questions, and genealogies, and contentions, and strivings about the law; for they are unprofitable and vain.
 
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     This is a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.
 
 
-**[Sirach 44:1](/bible/sirach/44#v1)**  *[[48:01](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2881s)]*
+**[Sirach 44:1](/bible/sirach/44#v1)**  *[[48:11](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=2891s)]*
 
 > <sup>[1](/bible/sirach/44#v1)</sup> Let us now praise famous men, and our fathers that begat us.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     The Lord hath wrought great glory by them through his great power from the beginning.
 
 
-**[Numbers 27:16](/bible/numbers/27#v16)**  *[[52:45](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3165s)]*
+**[Numbers 27:16](/bible/numbers/27#v16)**  *[[53:26](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3206s)]*
 
 > <sup>[16](/bible/numbers/27#v16)</sup> Let the Lord, the God of the spirits of all flesh, set a man over the congregation,
 
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     And thou shalt put some of thine honour upon him, that all the congregation of the children of Israel may be obedient.
 
 
-**[Acts 8:30](/bible/acts/8#v30)**  *[[57:25](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3445s)]*
+**[Acts 8:30](/bible/acts/8#v30)**  *[[57:52](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3472s)]*
 
 > <sup>[30](/bible/acts/8#v30)</sup> And Philip ran thither to him, and heard him read the prophet Esaias, and said, Understandest thou what thou readest?
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     And he said, How can I, except some man should guide me? And he desired Philip that he would come up and sit with him.
 
 
-**[Hebrews 12:14](/bible/hebrews/12#v14)**  *[[1:00:17](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3617s)]*
+**[Hebrews 12:14](/bible/hebrews/12#v14)**  *[[1:00:38](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3638s)]*
 
 > <sup>[14](/bible/hebrews/12#v14)</sup> Follow peace with all men, and holiness, without which no man shall see the Lord:
 
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
 
 *[[1:05:21](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=3921s)]* **In The News: Clips from The Matrix: Morpheus tells Neo the system is our enemy, and the businessmen, teachers, lawyers and carpenters are the very minds we're trying to save; until we do, they are part of that system, and many are so hopelessly dependent on it that they will fight to protect it** — When you look around, that's this present world, whose foundations are out of course. Our own people, plugged in, will defend the white supremacist system without knowing it; you can't help an addict who won't admit he has a problem. Most aren't ready to be unplugged.
 
-**[Matthew 12:30](/bible/matthew/12#v30)**  *[[1:13:22](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=4402s)]*
+**[Matthew 12:30](/bible/matthew/12#v30)**  *[[1:13:25](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=4405s)]*
 
 > <sup>[30](/bible/matthew/12#v30)</sup> He that is not with me is against me; and he that gathereth not with me scattereth abroad.
 
@@ -174,7 +174,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
 - Anyone not unplugged is potentially an agent; they're in the congregation of the dead. But the agents' strength is still based in a world built on rules, so they will never be as strong as you can be: if God be for us, who can be against us?
 
 
-**[Joshua 1:16](/bible/joshua/1#v16)**  *[[1:23:04](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=4984s)]*
+**[Joshua 1:16](/bible/joshua/1#v16)**  *[[1:23:50](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5030s)]*
 
 > <sup>[16](/bible/joshua/1#v16)</sup> And they answered Joshua, saying, All that thou commandest us we will do, and whithersoever thou sendest us, we will go.
 
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     According as we hearkened unto Moses in all things, so will we hearken unto thee: only the Lord thy God be with thee, as he was with Moses.
 
 
-**[1 Thessalonians 5:12](/bible/1-thessalonians/5#v12)**  *[[1:28:58](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5338s)]*
+**[1 Thessalonians 5:12](/bible/1-thessalonians/5#v12)**  *[[1:29:39](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5379s)]*
 
 > <sup>[12](/bible/1-thessalonians/5#v12)</sup> And we beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you;
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     I charge you by the Lord that this epistle be read unto all the holy brethren.
 
 
-**[Numbers 14:26](/bible/numbers/14#v26)**  *[[1:33:53](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5633s)]*
+**[Numbers 14:26](/bible/numbers/14#v26)**  *[[1:34:22](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5662s)]*
 
 > <sup>[26](/bible/numbers/14#v26)</sup> And the Lord spake unto Moses and unto Aaron, saying,
 
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     But Joshua the son of Nun, and Caleb the son of Jephunneh, which were of the men that went to search the land, lived still.
 
 
-**[2 Kings 2:1](/bible/2-kings/2#v1)**  *[[1:39:18](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5958s)]*
+**[2 Kings 2:1](/bible/2-kings/2#v1)**  *[[1:39:55](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=5995s)]*
 
 > <sup>[1](/bible/2-kings/2#v1)</sup> And it came to pass, when the Lord would take up Elijah into heaven by a whirlwind, that Elijah went with Elisha from Gilgal.
 
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     And Elisha saw it, and he cried, My father, my father, the chariot of Israel, and the horsemen thereof. And he saw him no more: and he took hold of his own clothes, and rent them in two pieces.
 
 
-**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[1:49:17](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=6557s)]*
+**[Hebrews 13:7](/bible/hebrews/13#v7)**  *[[1:49:29](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=6569s)]*
 
 > <sup>[7](/bible/hebrews/13#v7)</sup> Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of their conversation.
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
 
-**[Philippians 2:25](/bible/philippians/2#v25)**  *[[1:56:49](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=7009s)]*
+**[Philippians 2:25](/bible/philippians/2#v25)**  *[[1:56:52](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=7012s)]*
 
 > <sup>[25](/bible/philippians/2#v25)</sup> Yet I supposed it necessary to send to you Epaphroditus, my brother, and companion in labour, and fellowsoldier, but your messenger, and he that ministered to my wants.
 
@@ -340,7 +340,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "health", "leadership", "passover-
     Because for the work of Christ he was nigh unto death, not regarding his life, to supply your lack of service toward me.
 
 
-*[[2:01:46](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=7306s)]* **In The News: Clips from the West Coast Passover 2022: Captain Hananiah on more rank meaning more responsibility and work; brothers from NorCal, Seattle, Portland, Bakersfield, L.A., San Diego and Phoenix at the meet and greet** — The same themes from men about this work: responsibility, accountability. Those who could have come and chose not to need to check their spirit.
+*[[1:56:52](https://www.youtube.com/watch?v=0r5Y6KuDf9w&t=7012s)]* **In The News: Clips from the West Coast Passover 2022: Captain Hananiah on more rank meaning more responsibility and work; brothers from NorCal, Seattle, Portland, Bakersfield, L.A., San Diego and Phoenix at the meet and greet** — The same themes from men about this work: responsibility, accountability. Those who could have come and chose not to need to check their spirit.
 
 ## Class Questions
 

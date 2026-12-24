@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "the-americas"]
 
 <div class="reading">
 
-Reading from a quote by Lyndon B. Johnson · read by Captain Uri  *[[25:18](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1518s)]*
+Reading from a quote by Lyndon B. Johnson · read by Captain Uri  *[[25:17](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1517s)]*
 
 > If you can convince the lowest white man he's better than the best colored man, he won't notice you're picking his pocket. Hell, give him somebody to look down on and he'll empty his pockets for you.
 
@@ -39,7 +39,7 @@ Reading from a quote by Lyndon B. Johnson · read by Captain Uri  *[[25:18](http
 
 <div class="reading">
 
-Reading from a page on the word gospel · read by Captain Uri  *[[26:43](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1603s)]*
+Reading from a page on the word gospel · read by Captain Uri  *[[26:46](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1606s)]*
 
 > Godspell is an Old English word, godspell meaning good story or good news, derived from God and spell, meaning message, story,
 
@@ -61,7 +61,7 @@ Reading from a page on the word gospel · read by Captain Uri  *[[26:43](https:/
 
 </div>
 
-**[Luke 4:16-21](/bible/luke/4#v16)**  *[[27:25](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1645s)]*
+**[Luke 4:16-21](/bible/luke/4#v16)**  *[[28:09](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1689s)]*
 
 > <sup>[16](/bible/luke/4#v16)</sup> And he came to Nazareth, where he had been brought up: and, as his custom was, he went into the synagogue on the sabbath day, and stood up for to read.
 >
@@ -82,7 +82,7 @@ Reading from a page on the word gospel · read by Captain Uri  *[[26:43](https:/
 - Read verses 18 and 19 and not see our people in them, and that is church: you are under a spell and cannot see yourself.
 
 
-**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[29:11](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1751s)]*
+**[Isaiah 61:1](/bible/isaiah/61#v1)**  *[[28:40](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1720s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -94,7 +94,7 @@ Reading from a page on the word gospel · read by Captain Uri  *[[26:43](https:/
 
 <div class="reading">
 
-Reading from a page on the word meek · read by Captain Uri  *[[30:19](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1819s)]*
+Reading from a page on the word meek · read by Captain Uri  *[[30:23](https://www.youtube.com/watch?v=JDW1q70sbhI&t=1823s)]*
 
 > Meek: definition and characteristics. The term meek in the biblical context refers to an attitude of humility, gentleness, and submission to God's will.
 
@@ -126,7 +126,7 @@ Reading from a page on the word meek · read by Captain Uri  *[[30:19](https://w
 
 <div class="reading">
 
-Reading from a page on the word brokenhearted  *[[33:28](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2008s)]*
+Reading from a page on the word brokenhearted  *[[33:25](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2005s)]*
 
 > Brokenhearted. In the Bible, being brokenhearted means a state of deep grief, spiritual bankruptcy, and crushed spirit,
 
@@ -166,7 +166,7 @@ Reading from a page on the meaning of captive · read by Captain Uri  *[[37:02](
 
 </div>
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[39:22](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2362s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[39:41](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2381s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -175,7 +175,7 @@ Reading from a page on the meaning of captive · read by Captain Uri  *[[37:02](
 - That curse did not stop at 70 AD. After Rome came Spain, France, Britain and America.
 
 
-**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[40:16](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2416s)]*
+**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[40:55](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2455s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 >
@@ -188,7 +188,7 @@ Reading from a page on the meaning of captive · read by Captain Uri  *[[37:02](
 - Then repent and confess with your mouth that we have sinned. We are in that process now, every one of us.
 
 
-**[Isaiah 49:25-26](/bible/isaiah/49#v25)**  *[[42:58](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2578s)]*
+**[Isaiah 49:25-26](/bible/isaiah/49#v25)**  *[[43:06](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2586s)]*
 
 > <sup>[25](/bible/isaiah/49#v25)</sup> But thus saith the Lord, Even the captives of the mighty shall be taken away, and the prey of the terrible shall be delivered: for I will contend with him that contendeth with thee, and I will save thy children.
 >
@@ -201,7 +201,7 @@ Reading from a page on the meaning of captive · read by Captain Uri  *[[37:02](
 - All flesh shall know I am thy Saviour. He is not everybody's saviour; he is the mighty One of Jacob.
 
 
-**[Jeremiah 29:13-14](/bible/jeremiah/29#v13)**  *[[44:27](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2667s)]*
+**[Jeremiah 29:13-14](/bible/jeremiah/29#v13)**  *[[45:11](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2711s)]*
 
 > <sup>[13](/bible/jeremiah/29#v13)</sup> And ye shall seek me, and find me, when ye shall search for me with all your heart.
 >
@@ -216,7 +216,7 @@ Reading from a page on the meaning of captive · read by Captain Uri  *[[37:02](
 
 <div class="reading">
 
-Reading from a page on prison in the Bible · read by Captain Uri  *[[46:46](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2806s)]*
+Reading from a page on prison in the Bible · read by Captain Uri  *[[46:51](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2811s)]*
 
 > Prison. In biblical times, the concept of prison and imprisonment appears in various contexts reflecting both physical and spiritual dimension.
 
@@ -238,7 +238,7 @@ Reading from a page on prison in the Bible · read by Captain Uri  *[[46:46](htt
 
 </div>
 
-**[Psalms 146:5-7](/bible/psalms/146#v5)**  *[[48:28](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2908s)]*
+**[Psalms 146:5-7](/bible/psalms/146#v5)**  *[[49:02](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2942s)]*
 
 > <sup>[5](/bible/psalms/146#v5)</sup> Happy is he that hath the God of Jacob for his help, whose hope is in the Lord his God:
 >
@@ -253,7 +253,7 @@ Reading from a page on prison in the Bible · read by Captain Uri  *[[46:46](htt
 - Food to the hungry, physical and spiritual, and the Lord looseth the prisoners, because Jacob's children would be prisoners.
 
 
-**[Isaiah 14:16-17](/bible/isaiah/14#v16)**  *[[49:18](https://www.youtube.com/watch?v=JDW1q70sbhI&t=2958s)]*
+**[Isaiah 14:16-17](/bible/isaiah/14#v16)**  *[[50:00](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3000s)]*
 
 > <sup>[16](/bible/isaiah/14#v16)</sup> They that see thee shall narrowly look upon thee, and consider thee, saying, Is this the man that made the earth to tremble, that did shake kingdoms;
 >
@@ -266,7 +266,7 @@ Reading from a page on prison in the Bible · read by Captain Uri  *[[46:46](htt
 - That openeth not the house of his prisoners: America is a prison house.
 
 
-**[Isaiah 42:7](/bible/isaiah/42#v7)**  *[[53:31](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3211s)]*
+**[Isaiah 42:7](/bible/isaiah/42#v7)**  *[[54:13](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3253s)]*
 
 > <sup>[7](/bible/isaiah/42#v7)</sup> To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house.
 
@@ -277,7 +277,7 @@ Reading from a page on prison in the Bible · read by Captain Uri  *[[46:46](htt
 - They took the chains off and we said free at last. You are in someone else's land under their laws. This is not freedom.
 
 
-**[Zechariah 9:11-13](/bible/zechariah/9#v11)**  *[[55:56](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3356s)]*
+**[Zechariah 9:11-13](/bible/zechariah/9#v11)**  *[[56:24](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3384s)]*
 
 > <sup>[11](/bible/zechariah/9#v11)</sup> As for thee also, by the blood of thy covenant I have sent forth thy prisoners out of the pit wherein is no water.
 >
@@ -294,7 +294,7 @@ Reading from a page on prison in the Bible · read by Captain Uri  *[[46:46](htt
 
 <div class="reading">
 
-Reading from a page on the word bound in the Bible  *[[58:05](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3485s)]*
+Reading from a page on the word bound in the Bible  *[[58:04](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3484s)]*
 
 > Bound. The concept of being bound in the Bible carries both literal and metaphorical meanings,
 
@@ -320,7 +320,7 @@ Reading from a page on the word bound in the Bible  *[[58:05](https://www.youtub
 
 </div>
 
-**[John 8:32-36](/bible/john/8#v32)**  *[[59:12](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3552s)]*
+**[John 8:32-36](/bible/john/8#v32)**  *[[1:00:03](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3603s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 >
@@ -339,7 +339,7 @@ Reading from a page on the word bound in the Bible  *[[58:05](https://www.youtub
 - If the Son make you free, ye shall be free indeed: free from sin and from bondage, both.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:01:02](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3662s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:01:33](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3693s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -377,7 +377,7 @@ Reading from a page on the word bound in the Bible  *[[58:05](https://www.youtub
 
 <div class="reading">
 
-Reading from a page on vengeance in the Bible  *[[1:04:42](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3882s)]*
+Reading from a page on vengeance in the Bible  *[[1:04:50](https://www.youtube.com/watch?v=JDW1q70sbhI&t=3890s)]*
 
 > Vengeance. Vengeance in the biblical context refers to the act of retribution or punishment inflicted in response to wrongdoing. It is a theme that appears throughout the scriptures, reflecting both divine justice and human response to injustice.
 
@@ -391,7 +391,7 @@ Reading from a page on vengeance in the Bible  *[[1:04:42](https://www.youtube.c
 
 </div>
 
-**[Deuteronomy 32:41-43](/bible/deuteronomy/32#v41)**  *[[1:07:06](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4026s)]*
+**[Deuteronomy 32:41-43](/bible/deuteronomy/32#v41)**  *[[1:07:33](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4053s)]*
 
 > <sup>[41](/bible/deuteronomy/32#v41)</sup> If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me.
 >
@@ -406,7 +406,7 @@ Reading from a page on vengeance in the Bible  *[[1:04:42](https://www.youtube.c
 - He avenges the blood of his servants and renders vengeance to his adversaries.
 
 
-**[Isaiah 35:3-4](/bible/isaiah/35#v3)**  *[[1:09:35](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4175s)]*
+**[Isaiah 35:3-4](/bible/isaiah/35#v3)**  *[[1:10:16](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4216s)]*
 
 > <sup>[3](/bible/isaiah/35#v3)</sup> Strengthen ye the weak hands, and confirm the feeble knees.
 >
@@ -425,7 +425,7 @@ Reading from a page on vengeance in the Bible  *[[1:04:42](https://www.youtube.c
     The ransomed return to Zion with songs and everlasting joy. There is no song of joy over there today, only bullets flying and bombs dropping.
 
 
-**[Isaiah 63:1-4](/bible/isaiah/63#v1)**  *[[1:14:29](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4469s)]*
+**[Isaiah 63:1-4](/bible/isaiah/63#v1)**  *[[1:14:51](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4491s)]*
 
 > <sup>[1](/bible/isaiah/63#v1)</sup> Who is this that cometh from Edom, with dyed garments from Bozrah? this that is glorious in his apparel, travelling in the greatness of his strength? I that speak in righteousness, mighty to save.
 >
@@ -442,7 +442,7 @@ Reading from a page on vengeance in the Bible  *[[1:04:42](https://www.youtube.c
 - The day of vengeance is in mine heart, and the year of my redeemed is our deliverance.
 
 
-**[2 Thessalonians 1:6-10](/bible/2-thessalonians/1#v6)**  *[[1:16:41](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4601s)]*
+**[2 Thessalonians 1:6-10](/bible/2-thessalonians/1#v6)**  *[[1:17:25](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4645s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 >
@@ -465,7 +465,7 @@ Reading from a page on vengeance in the Bible  *[[1:04:42](https://www.youtube.c
 
 <div class="reading">
 
-Reading from a page on mourning in the Bible  *[[1:21:19](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4879s)]*
+Reading from a page on mourning in the Bible  *[[1:21:22](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4882s)]*
 
 > Mourn: definition and context. Mourning in the biblical context refers to the expression of deep sorrow or grief, often associated with death, loss or repentance. It is a significant theme throughout the scriptures, reflecting both personal and communal experiences of lamentation.
 
@@ -473,7 +473,7 @@ Reading from a page on mourning in the Bible  *[[1:21:19](https://www.youtube.co
 
 </div>
 
-**[Lamentations 3:46-50](/bible/lamentations/3#v46)**  *[[1:21:22](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4882s)]*
+**[Lamentations 3:46-50](/bible/lamentations/3#v46)**  *[[1:21:57](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4917s)]*
 
 > <sup>[46](/bible/lamentations/3#v46)</sup> All our enemies have opened their mouths against us.
 >
@@ -492,7 +492,7 @@ Reading from a page on mourning in the Bible  *[[1:21:19](https://www.youtube.co
 - Till the Lord look down is what he had to wait for, and that is what we do. We cannot jump up and do something.
 
 
-**[Isaiah 30:19-21](/bible/isaiah/30#v19)**  *[[1:22:18](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4938s)]*
+**[Isaiah 30:19-21](/bible/isaiah/30#v19)**  *[[1:23:07](https://www.youtube.com/watch?v=JDW1q70sbhI&t=4987s)]*
 
 - Thou shalt weep no more is said of Zion, which tells you that until then we are a weeping people.
 
@@ -507,7 +507,7 @@ Reading from a page on mourning in the Bible  *[[1:21:19](https://www.youtube.co
 > <sup>[21](/bible/isaiah/30#v21)</sup> And thine ears shall hear a word behind thee, saying, This is the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.
 
 
-**[Isaiah 61:3](/bible/isaiah/61#v3)**  *[[1:24:31](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5071s)]*
+**[Isaiah 61:3](/bible/isaiah/61#v3)**  *[[1:25:16](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5116s)]*
 
 > <sup>[3](/bible/isaiah/61#v3)</sup> To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the Lord, that he might be glorified.
 
@@ -522,7 +522,7 @@ Reading from a page on mourning in the Bible  *[[1:21:19](https://www.youtube.co
 
 <div class="reading">
 
-Reading from a page on black political prisoners · read by Captain Uri  *[[1:28:42](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5322s)]*
+Reading from a page on black political prisoners · read by Captain Uri  *[[1:30:14](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5414s)]*
 
 > Black political prisoners are individuals, often black activists from movements like the Black Panther Party or Black Liberation Army, who advocates argue are unjustly incarcerated for their political beliefs, activities, or race rather than purely criminal acts, with prominent historical and contemporary examples including Mumia Abu-Jamal, Assata Shakur, Sundiata Acoli and Jalil Muntaqim. Many serving decades for actions tied to black liberation struggles.
 
@@ -536,7 +536,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 
 </div>
 
-**[Luke 19:11](/bible/luke/19#v11)**  *[[1:30:21](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5421s)]*
+**[Luke 19:11](/bible/luke/19#v11)**  *[[1:31:08](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5468s)]*
 
 > <sup>[11](/bible/luke/19#v11)</sup> And as they heard these things, he added and spake a parable, because he was nigh to Jerusalem, and because they thought that the kingdom of God should immediately appear.
 
@@ -551,7 +551,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
     Lord, wilt thou at this time restore again the kingdom to Israel? How come the churches do not read that and say they made a mistake?
 
 
-**[Matthew 11:2-6](/bible/matthew/11#v2)**  *[[1:32:17](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5537s)]*
+**[Matthew 11:2-6](/bible/matthew/11#v2)**  *[[1:32:53](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5573s)]*
 
 > <sup>[2](/bible/matthew/11#v2)</sup> Now when John had heard in the prison the works of Christ, he sent two of his disciples,
 >
@@ -570,7 +570,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 - Blessed is he that shall not be offended in me. This was the time for the sacrifice, and nobody wanted to hear that part.
 
 
-**[Matthew 11:11-14](/bible/matthew/11#v11)**  *[[1:34:54](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5694s)]*
+**[Matthew 11:11-14](/bible/matthew/11#v11)**  *[[1:35:33](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5733s)]*
 
 - Christ said nobody is greater than John the Baptist, and anybody who thinks John was a wicked negro is on crack.
 
@@ -589,7 +589,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 - And if ye will receive it, this is Elias: John was Elijah.
 
 
-**[Matthew 17:1-3](/bible/matthew/17#v1)**  *[[1:37:27](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5847s)]*
+**[Matthew 17:1-3](/bible/matthew/17#v1)**  *[[1:37:41](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5861s)]*
 
 > <sup>[1](/bible/matthew/17#v1)</sup> And after six days Jesus taketh Peter, James, and John his brother, and bringeth them up into an high mountain apart,
 >
@@ -602,7 +602,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 - Moses and Elias appeared talking with him, so the disciples saw Christ speaking with John the Baptist.
 
 
-**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[1:39:02](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5942s)]*
+**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[1:39:26](https://www.youtube.com/watch?v=JDW1q70sbhI&t=5966s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 >
@@ -617,7 +617,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 - And that man of sin be revealed: the white man has to be revealed as the devil the Bible speaks of.
 
 
-**[Luke 19:12-13](/bible/luke/19#v12)**  *[[1:41:27](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6087s)]*
+**[Luke 19:12-13](/bible/luke/19#v12)**  *[[1:41:37](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6097s)]*
 
 > <sup>[12](/bible/luke/19#v12)</sup> He said therefore, A certain nobleman went into a far country to receive for himself a kingdom, and to return.
 >
@@ -649,7 +649,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 - Christians say he came unto his own and his own received him not, as though that were all the Israelites. It is not.
 
 
-**[Luke 19:15](/bible/luke/19#v15)**  *[[1:45:22](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6322s)]*
+**[Luke 19:15](/bible/luke/19#v15)**  *[[1:45:15](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6315s)]*
 
 > <sup>[15](/bible/luke/19#v15)</sup> And it came to pass, that when he was returned, having received the kingdom, then he commanded these servants to be called unto him, to whom he had given the money, that he might know how much every man had gained by trading.
 
@@ -678,7 +678,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
     The dragon has America, Europe, China and Russia with him and prevails not. Now is come salvation and the kingdom of our God.
 
 
-**[Luke 19:16-18](/bible/luke/19#v16)**  *[[1:48:29](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6509s)]*
+**[Luke 19:16-18](/bible/luke/19#v16)**  *[[1:48:43](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6523s)]*
 
 > <sup>[16](/bible/luke/19#v16)</sup> Then came the first, saying, Lord, thy pound hath gained ten pounds.
 
@@ -707,7 +707,7 @@ Reading from a page on black political prisoners · read by Captain Uri  *[[1:28
 > <sup>[18](/bible/luke/19#v18)</sup> And the second came, saying, Lord, thy pound hath gained five pounds.
 
 
-**[Luke 19:20-22](/bible/luke/19#v20)**  *[[1:53:19](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6799s)]*
+**[Luke 19:20-22](/bible/luke/19#v20)**  *[[1:53:49](https://www.youtube.com/watch?v=JDW1q70sbhI&t=6829s)]*
 
 > <sup>[20](/bible/luke/19#v20)</sup> And another came, saying, Lord, behold, here is thy pound, which I have kept laid up in a napkin:
 >
@@ -744,7 +744,7 @@ Reading from a definition of austere  *[[1:56:06](https://www.youtube.com/watch?
 
 </div>
 
-**[Luke 19:23-26](/bible/luke/19#v23)**  *[[1:58:26](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7106s)]*
+**[Luke 19:23-26](/bible/luke/19#v23)**  *[[1:58:18](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7098s)]*
 
 > <sup>[23](/bible/luke/19#v23)</sup> Wherefore then gavest not thou my money into the bank, that at my coming I might have required mine own with usury?
 >
@@ -783,7 +783,7 @@ Reading from a definition of austere  *[[1:56:06](https://www.youtube.com/watch?
     Distribution was made as every man had need, and the need is the need in this work, not the brother who asks while he does nothing.
 
 
-**[Luke 19:27](/bible/luke/19#v27)**  *[[2:07:15](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7635s)]*
+**[Luke 19:27](/bible/luke/19#v27)**  *[[2:07:12](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7632s)]*
 
 > <sup>[27](/bible/luke/19#v27)</sup> But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me.
 
@@ -792,7 +792,7 @@ Reading from a definition of austere  *[[1:56:06](https://www.youtube.com/watch?
 - So there is going to be some killing, and this is the New Testament. I do not know what Christians are looking at.
 
 
-**[Romans 11:26-29](/bible/romans/11#v26)**  *[[2:07:15](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7635s)]*
+**[Romans 11:26-29](/bible/romans/11#v26)**  *[[2:07:57](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7677s)]*
 
 - All Israel shall be saved, and the deliverer comes out of Zion and turns ungodliness from Jacob. That is Christ.
 
@@ -811,7 +811,7 @@ Reading from a definition of austere  *[[1:56:06](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from a list of black faith leaders · read by Captain Uri  *[[2:11:06](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7866s)]*
+Reading from a list of black faith leaders · read by Captain Uri  *[[2:11:07](https://www.youtube.com/watch?v=JDW1q70sbhI&t=7867s)]*
 
 > 25 black faith leaders leading the charge that you should be following.
 
@@ -844,7 +844,7 @@ Reading from a list of black faith leaders · read by Captain Uri  *[[2:11:06](h
 
 <div class="reading">
 
-Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when it was looked up · read by Captain Uri  *[[2:16:24](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8184s)]*
+Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when it was looked up · read by Captain Uri  *[[2:16:28](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8188s)]*
 
 > Marks of a Lost Race. … By Abba Bibbons, edited and prefaced by Chief Prince Zebulon bin Louie Hakia.
 
@@ -882,7 +882,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
 
 </div>
 
-**[Psalms 2:1-5](/bible/psalms/2#v1)**  *[[2:21:25](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8485s)]*
+**[Psalms 2:1-5](/bible/psalms/2#v1)**  *[[2:21:57](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8517s)]*
 
 > <sup>[1](/bible/psalms/2#v1)</sup> Why do the heathen rage, and the people imagine a vain thing?
 >
@@ -901,7 +901,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
 - Break their bands asunder is break up their schools and their tribes; cast away their cords is cast away their teachings.
 
 
-**[Ezekiel 20:33-38](/bible/ezekiel/20#v33)**  *[[2:23:58](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8638s)]*
+**[Ezekiel 20:33-38](/bible/ezekiel/20#v33)**  *[[2:24:22](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8662s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 >
@@ -924,7 +924,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
 - He sets the order the way he set up Moses, Aaron, Joshua and the seventy elders, and there is always that one who will not listen.
 
 
-**[1 Corinthians 10:1-11](/bible/1-corinthians/10#v1)**  *[[2:26:07](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8767s)]*
+**[1 Corinthians 10:1-11](/bible/1-corinthians/10#v1)**  *[[2:26:50](https://www.youtube.com/watch?v=JDW1q70sbhI&t=8810s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 >
@@ -955,7 +955,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
 - Written for our admonition, upon whom the ends of the world are come. That generation is this generation. We are going back.
 
 
-**[Zechariah 13:1-3](/bible/zechariah/13#v1)**  *[[2:33:47](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9227s)]*
+**[Zechariah 13:1-3](/bible/zechariah/13#v1)**  *[[2:34:34](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9274s)]*
 
 > <sup>[1](/bible/zechariah/13#v1)</sup> In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness.
 >
@@ -972,7 +972,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
 
 *[[2:36:22](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9382s)]* **In The News: A clip rebuking Jamal Bryant for mentioning black people four times in a sermon, calling it ethnic idolatry** — Every image on the television is white and nobody calls that idolatry. This is sorcery, to stop you talking about your race
 
-**[Acts 7:32](/bible/acts/7#v32)**  *[[2:38:32](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9512s)]*
+**[Acts 7:32](/bible/acts/7#v32)**  *[[2:39:15](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9555s)]*
 
 > <sup>[32](/bible/acts/7#v32)</sup> Saying, I am the God of thy fathers, the God of Abraham, and the God of Isaac, and the God of Jacob. Then Moses trembled, and durst not behold.
 
@@ -987,7 +987,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
     The church in the wilderness was the twelve tribes, not the Baptists, Pentecostals and Catholics your enemies made up.
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[2:41:12](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9672s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[2:41:28](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9688s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 >
@@ -1002,7 +1002,7 @@ Reading from the 2023 reprint of *Marks of a Lost Race*, and what was found when
 
 <div class="reading">
 
-Reading from *Pillory: The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bond, 1920  *[[2:42:30](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9750s)]*
+Reading from *Pillory: The Tale of the Borgia Pope, in Nine Crowded Chapters* by John Bond, 1920  *[[2:42:45](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9765s)]*
 
 > It is an open secret that Caesar Borgia, the son of Pope Alexander, had posed for it.
 
@@ -1020,7 +1020,7 @@ Reading from *Pillory: The Tale of the Borgia Pope, in Nine Crowded Chapters* by
 
 *[[2:43:52](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9832s)]* **In The News: An interview with a Christian theologian on the tyranny of imaginary guilt over the slave trade** — He takes pride in Britain defeating the Nazis, which he did not do, and refuses guilt for three million taken out of Africa
 
-**[Sirach 41:6-7](/bible/sirach/41#v6)**  *[[2:46:00](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9960s)]*
+**[Sirach 41:6-7](/bible/sirach/41#v6)**  *[[2:46:24](https://www.youtube.com/watch?v=JDW1q70sbhI&t=9984s)]*
 
 > <sup>[6](/bible/sirach/41#v6)</sup> The inheritance of sinners’ children shall perish, and their posterity shall have a perpetual reproach.
 >
@@ -1043,7 +1043,7 @@ Reading from *Pillory: The Tale of the Borgia Pope, in Nine Crowded Chapters* by
 
 <div class="reading">
 
-Reading from a page on the key details of the mission · read by Captain Uri  *[[2:54:52](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10492s)]*
+Reading from a page on the key details of the mission · read by Captain Uri  *[[2:54:53](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10493s)]*
 
 > Key details of the mission. Purpose: to counter antisemitism, provide truth about Israel's security situation, and strengthen the pro-Israel stance among American Christians, notes this YouTube video and The Media Line. Organizers: Friends of Zion (FOZ) Ambassador Institute, with support from the Israeli Foreign Ministry. Participants: over 1,000 US pastors, youth leaders, and social media influencers representing millions of followers, according to Fox News in this Facebook post. Activities: security briefings, visiting the Gaza border, meeting with officials, praying at significant sites like the Western Wall, and receiving training to fight Jewish derangement syndrome.
 
@@ -1057,7 +1057,7 @@ Reading from a page on the key details of the mission · read by Captain Uri  *[
 
 <div class="reading">
 
-Reading from a breaking news post  *[[2:56:27](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10587s)]*
+Reading from a breaking news post  *[[2:56:28](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10588s)]*
 
 > Breaking news. Israel has approved a 725 million propaganda budget for 2026 to boost its global image and make the world more favorable toward Israel.
 
@@ -1065,7 +1065,7 @@ Reading from a breaking news post  *[[2:56:27](https://www.youtube.com/watch?v=J
 
 </div>
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[2:56:45](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10605s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[2:56:57](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10617s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -1076,7 +1076,7 @@ Reading from a breaking news post  *[[2:56:27](https://www.youtube.com/watch?v=J
 
 <div class="reading">
 
-Reading from a page on drapetomania  *[[2:57:40](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10660s)]*
+Reading from a page on drapetomania  *[[2:57:49](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10669s)]*
 
 > Drapetomania was a proposed mental illness that in 1851 American physician Samuel A. Cartwright hypothesized as the cause of enslaved Americans fleeing captivity.
 
@@ -1094,7 +1094,7 @@ Reading from a page on drapetomania  *[[2:57:40](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from a post on a noose pendant  *[[2:59:18](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10758s)]*
+Reading from a post on a noose pendant  *[[2:59:25](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10765s)]*
 
 > They cry victim every day, yet walk around wearing a literal noose, the symbol of killing and terrorizing others. The mask has officially fallen off. You can't play the victim while advertising the crime.
 
@@ -1104,7 +1104,7 @@ Reading from a post on a noose pendant  *[[2:59:18](https://www.youtube.com/watc
 
 </div>
 
-**[Isaiah 8:9-11](/bible/isaiah/8#v9)**  *[[2:59:54](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10794s)]*
+**[Isaiah 8:9-11](/bible/isaiah/8#v9)**  *[[3:00:15](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10815s)]*
 
 - Associate yourselves, O ye people, and ye shall be broken in pieces. It does not matter what these pastors do if they join with Amalek.
 
@@ -1119,7 +1119,7 @@ Reading from a post on a noose pendant  *[[2:59:18](https://www.youtube.com/watc
 > <sup>[11](/bible/isaiah/8#v11)</sup> For the Lord spake thus to me with a strong hand, and instructed me that I should not walk in the way of this people, saying,
 
 
-**[Isaiah 28:14-22](/bible/isaiah/28#v14)**  *[[3:02:00](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10920s)]*
+**[Isaiah 28:14-22](/bible/isaiah/28#v14)**  *[[3:02:26](https://www.youtube.com/watch?v=JDW1q70sbhI&t=10946s)]*
 
 - The scornful men that rule this people are the pastors, because they have the ear of our community.
 
@@ -1219,7 +1219,7 @@ Reading from a post on a noose pendant  *[[2:59:18](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[3:16:18](https://www.youtube.com/watch?v=JDW1q70sbhI&t=11778s)]* This is liberation. This is the gospel. This is glad tidings. This is good news for black people. The Lord hath a controversy with the nations and he will give them that are wicked to the sword, and they shall be dung upon the ground. That is what the Bible says. So with that, twelve tribes, twelve tribes, twelve tribes, and with that we say shalom. All the gospel is black liberation.
+*[[3:15:43](https://www.youtube.com/watch?v=JDW1q70sbhI&t=11743s)]* This is liberation. This is the gospel. This is glad tidings. This is good news for black people. The Lord hath a controversy with the nations and he will give them that are wicked to the sword, and they shall be dung upon the ground. That is what the Bible says. So with that, twelve tribes, twelve tribes, twelve tribes, and with that we say shalom. All the gospel is black liberation.
 
 ## Announcements & References
 

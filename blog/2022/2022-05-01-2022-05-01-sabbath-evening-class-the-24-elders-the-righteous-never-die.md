@@ -21,14 +21,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 
 ## Scriptures Opened
 
-**[Job 11:6](/bible/job/11#v6)**  *[[23:14](https://www.youtube.com/watch?v=RIVMJcWrosM&t=1394s)]*
+**[Job 11:6](/bible/job/11#v6)**  *[[23:32](https://www.youtube.com/watch?v=RIVMJcWrosM&t=1412s)]*
 
 > <sup>[6](/bible/job/11#v6)</sup> And that he would shew thee the secrets of wisdom, that they are double to that which is! Know therefore that God exacteth of thee less than thine iniquity deserveth.
 
 - that they are double to that which is: I looked up a commentary on that and the commentator said this makes absolutely no sense. I had to laugh when I read that, not understanding that the words of God have a duality and meaning.
 
 
-**[Genesis 3:22-24](/bible/genesis/3#v22)**  *[[49:06](https://www.youtube.com/watch?v=RIVMJcWrosM&t=2946s)]*
+**[Genesis 3:22-24](/bible/genesis/3#v22)**  *[[49:31](https://www.youtube.com/watch?v=RIVMJcWrosM&t=2971s)]*
 
 > <sup>[22](/bible/genesis/3#v22)</sup> And the Lord God said, Behold, the man is become as one of us, to know good and evil: and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever:
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - So he drove out the man: Adam and Eve was driven out the garden. Do people still live in these areas today? So Adam was driven out, but people still live there today. Something's going on. How was Adam driven out, but people still live in these areas today? People live in Egypt, people live in Sudan, people live up by Syria, Iraq, Iran, so people live down there about Jordan, Israel. So what's going on?
 
 
-**[2 Esdras 3:5-6](/bible/2-esdras/3#v5)**  *[[52:03](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3123s)]*
+**[2 Esdras 3:5-6](/bible/2-esdras/3#v5)**  *[[52:43](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3163s)]*
 
 > <sup>[5](/bible/2-esdras/3#v5)</sup> And gavest a body unto Adam without soul, which was the workmanship of thine hands, and didst breathe into him the breath of life, and he was made living before thee.
 >
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - before ever the earth came forward: It said this was planted before ever the earth came forward.
 
 
-**[2 Esdras 3:9-10](/bible/2-esdras/3#v9)**  *[[53:15](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3195s)]*
+**[2 Esdras 3:9-10](/bible/2-esdras/3#v9)**  *[[53:49](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3229s)]*
 
 > <sup>[9](/bible/2-esdras/3#v9)</sup> And again in process of time thou broughtest the flood upon those that dwelt in the world, and destroyedst them.
 >
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - as death was to Adam, so was the flood to these: Now we can all imagine a flood. Knowing his family's on the ark, people are screaming 'cause they're dying outside, getting jacked up. But what we can't process is how is he comparing this to Adam? Because in our minds, Christianity, we got the angel going, go, and Adam goes, come on Eve, you stupid b, and just walk out. No, it wasn't like that. It was worse than that. They were on a God level. Remember what the scripture said about paradise: eye had not seen nor ear heard. We can't imagine it. This Adam was a god on earth; he wasn't sleeping in a tree. So it said that when he was cast out it was like the flood. We can't even imagine the screams and the horror of what he went through to be put out. And the list of people that came from Adam and Eve are not listed until they got out; you don't read about them.
 
 
-**[2 Esdras 7:6-9](/bible/2-esdras/7#v6)**  *[[56:38](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3398s)]*
+**[2 Esdras 7:6-9](/bible/2-esdras/7#v6)**  *[[57:29](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3449s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - how shall he receive this inheritance: How are you gonna get the kingdom? Some of y'all think you're gonna pop a pill, kill yourself, and get the kingdom. That's not in the Bible. That's not in there. You are living the American nightmare.
 
 
-**[2 Esdras 7:10-14](/bible/2-esdras/7#v10)**  *[[1:04:48](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3888s)]*
+**[2 Esdras 7:10-14](/bible/2-esdras/7#v10)**  *[[1:04:51](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3891s)]*
 
 > <sup>[10](/bible/2-esdras/7#v10)</sup> And I said, It is so, Lord. Then said he unto me, Even so also is Israel’s portion.
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - If then they that live labour not to enter these strait and vain things: Meaning narrow. You can never enter the coming kingdom.
 
 
-**[2 Esdras 7:17-18](/bible/2-esdras/7#v17)**  *[[1:06:21](https://www.youtube.com/watch?v=RIVMJcWrosM&t=3981s)]*
+**[2 Esdras 7:17-18](/bible/2-esdras/7#v17)**  *[[1:06:54](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4014s)]*
 
 > <sup>[17](/bible/2-esdras/7#v17)</sup> Then answered I and said, O Lord that bearest rule, thou hast ordained in thy law, that the righteous should inherit these things, but that the ungodly should perish.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - for they that have done wickedly have suffered the strait things, and yet shall not see the wide: But they ain't gonna see the kingdom. I want you to understand: let's look at this room right here. All of us in here right now, everybody listening, some of us are suffering straight things, but we're hoping for the wide. Some of us are suffering those same things, but you're not going to get the kingdom. That is a terrible fate. You sat in it all this time playing games, making believe you believe, but the Lord said no, not that one, not that one.
 
 
-**[2 Esdras 7:53-56](/bible/2-esdras/7#v53)**  *[[1:08:40](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4120s)]*
+**[2 Esdras 7:53-56](/bible/2-esdras/7#v53)**  *[[1:09:28](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4168s)]*
 
 > <sup>[53](/bible/2-esdras/7#v53)</sup> And that there should be shewed a paradise, whose fruit endureth for ever, wherein is security and medicine, since we shall not enter into it?
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - we considered not that we should begin to suffer for it after death: There's a suffering after death, so don't play yourselves. Do not play yourselves.
 
 
-**[2 Esdras 8:52](/bible/2-esdras/8#v52)**  *[[1:19:06](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4746s)]*
+**[2 Esdras 8:52](/bible/2-esdras/8#v52)**  *[[1:19:12](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4752s)]*
 
 > <sup>[52](/bible/2-esdras/8#v52)</sup> For unto you is paradise opened, the tree of life is planted, the time to come is prepared, plenteousness is made ready, a city is builded, and rest is allowed, yea, perfect goodness and wisdom.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - a city is builded: He said the city's already built. It's already done. From the time of Adam it was done already. This is some heavy stuff here. That's why I said when Adam got kicked out the garden, it was a horrible scene. It was a change of worlds, change of realms.
 
 
-**[2 Corinthians 12:2-4](/bible/2-corinthians/12#v2)**  *[[1:20:02](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4802s)]*
+**[2 Corinthians 12:2-4](/bible/2-corinthians/12#v2)**  *[[1:20:54](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4854s)]*
 
 > <sup>[2](/bible/2-corinthians/12#v2)</sup> I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - which it is not lawful for a man to utter: So the things he heard, he was instructed: don't write that down, don't say that, don't teach, leave it alone, it's not for this time. So it's calling the third heaven here paradise. This is what the angel told Ezra. He said the city's already built; it's open to you now.
 
 
-**[Luke 23:41-43](/bible/luke/23#v41)**  *[[1:22:59](https://www.youtube.com/watch?v=RIVMJcWrosM&t=4979s)]*
+**[Luke 23:41-43](/bible/luke/23#v41)**  *[[1:23:45](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5025s)]*
 
 > <sup>[41](/bible/luke/23#v41)</sup> And we indeed justly; for we receive the due reward of our deeds: but this man hath done nothing amiss.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - To day shalt thou be with me in paradise: Wait a minute: today thou shalt be with me in paradise. That's what Paul saw in Corinthians; that's what the angel told Ezra. He said it's already built, it's already done. That's the place Adam got kicked out from. There's another realm that we, our physical eyes, cannot see, but it's here. That's what this is saying.
 
 
-**[Revelation 22:1-5](/bible/revelation/22#v1)**  *[[1:25:24](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5124s)]*
+**[Revelation 22:1-5](/bible/revelation/22#v1)**  *[[1:25:41](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5141s)]*
 
 > <sup>[1](/bible/revelation/22#v1)</sup> And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - for the Lord God giveth them light: So there's gonna be a celestial light in this coming kingdom that has no need of the literal sun or any of that.
 
 
-**[Revelation 22:9](/bible/revelation/22#v9)**  *[[1:29:57](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5397s)]*
+**[Revelation 22:9](/bible/revelation/22#v9)**  *[[1:30:39](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5439s)]*
 
 > <sup>[9](/bible/revelation/22#v9)</sup> Then saith he unto me, See thou do it not: for I am thy fellowservant, and of thy brethren the prophets, and of them which keep the sayings of this book: worship God.
 
@@ -232,21 +232,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - worship God: You better worship the Most High God.
 
 
-**[Tobit 5:4](/bible/tobit/5#v4)**  *[[1:36:00](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5760s)]*
+**[Tobit 5:4](/bible/tobit/5#v4)**  *[[1:36:16](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5776s)]*
 
 > <sup>[4](/bible/tobit/5#v4)</sup> Therefore when he went to seek a man, he found Raphael that was an angel.
 
 - he found Raphael that was an angel: Now I'm going to Tobit 5 because of Revelation 22:9. So Tobit went to seek a man to go with his son Tobias. He found Raphael, the angel.
 
 
-**[Tobit 12:15](/bible/tobit/12#v15)**  *[[1:38:33](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5913s)]*
+**[Tobit 12:15](/bible/tobit/12#v15)**  *[[1:39:05](https://www.youtube.com/watch?v=RIVMJcWrosM&t=5945s)]*
 
 > <sup>[15](/bible/tobit/12#v15)</sup> I am Raphael, one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One.
 
 - I am Raphael, one of the seven holy angels: But the reason I brought this out, which goes with Revelation 22: Bishop Kani, remember there was a huge argument about the angel lying. How in the hell is he allowed to say he's of the stock and brethren of Tobit? The angel ain't lying. We read it earlier in Revelation 22.
 
 
-**[John 21:22-23](/bible/john/21#v22)**  *[[1:44:52](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6292s)]*
+**[John 21:22-23](/bible/john/21#v22)**  *[[1:45:04](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6304s)]*
 
 > <sup>[22](/bible/john/21#v22)</sup> Jesus saith unto him, If I will that he tarry till I come, what is that to thee? follow thou me.
 
@@ -263,14 +263,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - yet Jesus said not unto him, He shall not die: He said I didn't say he's not going to die now, but in the time to come, if I want him to be alive, what business is that of yours?
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[1:45:44](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6344s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[1:46:13](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6373s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
 - Thou must prophesy again: Talking about John. This is what the Lord said to John. Remember he was on the island of Patmos, where he ultimately met his death. That's what we just read in John 21, meaning what? John the apostle was going to come back. Everybody understand that?
 
 
-**[John 8:51](/bible/john/8#v51)**  *[[1:46:40](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6400s)]*
+**[John 8:51](/bible/john/8#v51)**  *[[1:47:01](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6421s)]*
 
 > <sup>[51](/bible/john/8#v51)</sup> Verily, verily, I say unto you, If a man keep my saying, he shall never see death.
 
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
     Fear not them that kill the body: that's what most of our fear is, the killing of the body. But Christ said they cannot kill your soul. Destroy both soul and body in hell: that's what we read in Revelation 14:9 earlier.
 
 
-**[Matthew 10:37-39](/bible/matthew/10#v37)**  *[[1:48:40](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6520s)]*
+**[Matthew 10:37-39](/bible/matthew/10#v37)**  *[[1:49:44](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6584s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - he that loseth his life for my sake shall find it: That's the part. A lot of times we like to keep things spiritual, but there's a literal meaning behind every spiritual meaning. Death means death; that's what it means. But he ain't talking about the ultimate death; he's talking about the death of your body. That's all he's talking about. We gotta start looking at things different.
 
 
-**[Job 19:25-27](/bible/job/19#v25)**  *[[1:52:25](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6745s)]*
+**[Job 19:25-27](/bible/job/19#v25)**  *[[1:52:46](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6766s)]*
 
 > <sup>[25](/bible/job/19#v25)</sup> For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:
 
@@ -317,7 +317,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - and mine eyes shall behold, and not another: You see, I ain't gonna be using nobody else's eyes. I'm gonna be seeing it with my own eyes, my own flesh. I'm gonna see the Lord on earth.
 
 
-**[Matthew 17:11-13](/bible/matthew/17#v11)**  *[[1:53:31](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6811s)]*
+**[Matthew 17:11-13](/bible/matthew/17#v11)**  *[[1:54:20](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6860s)]*
 
 > <sup>[11](/bible/matthew/17#v11)</sup> And Jesus answered and said unto them, Elias truly shall first come, and restore all things.
 
@@ -342,7 +342,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - Then the disciples understood that he spake unto them of John the Baptist: So they understood: they said Elijah was John the Baptist. They already knew the prophecy in Malachi 4. Christ said he's going to come and restore things, but let me help you with something: he already came and y'all didn't recognize him. That's what he's saying.
 
 
-**[John 1:21](/bible/john/1#v21)**  *[[1:56:04](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6964s)]*
+**[John 1:21](/bible/john/1#v21)**  *[[1:56:31](https://www.youtube.com/watch?v=RIVMJcWrosM&t=6991s)]*
 
 > <sup>[21](/bible/john/1#v21)</sup> And they asked him, What then? Art thou Elias? And he saith, I am not. Art thou that prophet? And he answered, No.
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
     That's why John said no, I'm not Elijah, but Christ already told us he is Elijah. Neither shall there be any remembrance of things that are to come with those that shall come after: meaning we're not going to remember who we are. That's what Solomon was telling us, teaching us.
 
 
-**[Matthew 16:13-14](/bible/matthew/16#v13)**  *[[1:58:36](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7116s)]*
+**[Matthew 16:13-14](/bible/matthew/16#v13)**  *[[1:58:57](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7137s)]*
 
 > <sup>[13](/bible/matthew/16#v13)</sup> When Jesus came into the coasts of Cesarea Philippi, he asked his disciples, saying, Whom do men say that I the Son of man am?
 
@@ -368,7 +368,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - and others, Jeremias: Some people said they think you're Jeremiah the prophet.
 
 
-**[1 Corinthians 2:14](/bible/1-corinthians/2#v14)**  *[[2:01:05](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7265s)]*
+**[1 Corinthians 2:14](/bible/1-corinthians/2#v14)**  *[[2:02:08](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7328s)]*
 
 > <sup>[14](/bible/1-corinthians/2#v14)</sup> But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned.
 
@@ -383,7 +383,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
     The law is spiritual. So comparing spiritual things with spiritual: you got to be in God's law.
 
 
-**[Nehemiah 9:27](/bible/nehemiah/9#v27)**  *[[2:07:12](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7632s)]*
+**[Nehemiah 9:27](/bible/nehemiah/9#v27)**  *[[2:07:46](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7666s)]*
 
 > <sup>[27](/bible/nehemiah/9#v27)</sup> Therefore thou deliveredst them into the hand of their enemies, who vexed them: and in the time of their trouble, when they cried unto thee, thou heardest them from heaven; and according to thy manifold mercies thou gavest them saviours, who saved them out of the hand of their enemies.
 
@@ -392,7 +392,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - thou gavest them saviours: Some of y'all realize it, but some of you don't: these men that you think is no good, rotten and all that, these are the saviors the Lord is raising up on the earth. You brothers, you got to see yourselves like that. Some, you see yourselves is nothing; you act like nothing. But the Lord said he's going to give saviors. He's always done that, from the time of Genesis all the way up. He never forsook us, never.
 
 
-**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[2:08:47](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7727s)]*
+**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[2:09:10](https://www.youtube.com/watch?v=RIVMJcWrosM&t=7750s)]*
 
 > <sup>[21](/bible/obadiah/1#v21)</sup> And saviours shall come up on mount Zion to judge the mount of Esau; and the kingdom shall be the Lord’s.
 
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - which is called also an angel of the Lord: Now we always read by that thing right there: and Malachi, which is called also an angel of the Lord. Why does it always say that when it mentions his name? So there's things in heaven and earth. So it named three, plus 12: that's total of 15.
 
 
-**[Micah 5:5](/bible/micah/5#v5)**  *[[2:17:56](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8276s)]*
+**[Micah 5:5](/bible/micah/5#v5)**  *[[2:18:19](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8299s)]*
 
 > <sup>[5](/bible/micah/5#v5)</sup> And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men.
 
@@ -423,7 +423,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - then shall we raise against him seven shepherds, and eight principal men: That's the fifteen that we read about in 2 Esdras chapter 1. Those fifteen principal men, they come back.
 
 
-**[2 Esdras 2:10-13](/bible/2-esdras/2#v10)**  *[[2:21:38](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8498s)]*
+**[2 Esdras 2:10-13](/bible/2-esdras/2#v10)**  *[[2:22:29](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8549s)]*
 
 > <sup>[10](/bible/2-esdras/2#v10)</sup> Thus saith the Lord unto Esdras, Tell my people that I will give them the kingdom of Jerusalem, which I would have given unto Israel.
 >
@@ -438,7 +438,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - the kingdom is already prepared for you: See that? He said it's already done. This is during the Persian captivity. That's why Christ said the kingdom of heaven comes not with observation. It's already here, it's already done.
 
 
-**[2 Esdras 2:16-19](/bible/2-esdras/2#v16)**  *[[2:24:17](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8657s)]*
+**[2 Esdras 2:16-19](/bible/2-esdras/2#v16)**  *[[2:25:00](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8700s)]*
 
 > <sup>[16](/bible/2-esdras/2#v16)</sup> And those that be dead will I raise up again from their places, and bring them out of the graves: for I have known my name in Israel.
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - and seven mighty mountains: Why do you use the word mighty? Because these mighty mountains are mighty men. For example, you had Joshua, Samuel, Ezra, Nehemiah, Job, Ezekiel, Daniel; there's others. Another mighty mount would be Zerubbabel; Joseph, when he saved us, not out of Egypt, but while we were there. So this is a total of how many, brothers? 24.
 
 
-**[Revelation 4:2-4](/bible/revelation/4#v2)**  *[[2:29:39](https://www.youtube.com/watch?v=RIVMJcWrosM&t=8979s)]*
+**[Revelation 4:2-4](/bible/revelation/4#v2)**  *[[2:30:22](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9022s)]*
 
 > <sup>[2](/bible/revelation/4#v2)</sup> And immediately I was in the spirit: and, behold, a throne was set in heaven, and one sat on the throne.
 
@@ -484,7 +484,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - clothed in white raiment: You all got Christianity on your brain. The Lord ain't boring. Even when he sits on the throne, he got style; he's intimidating.
 
 
-**[Revelation 5:8-10](/bible/revelation/5#v8)**  *[[2:36:23](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9383s)]*
+**[Revelation 5:8-10](/bible/revelation/5#v8)**  *[[2:36:44](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9404s)]*
 
 > <sup>[8](/bible/revelation/5#v8)</sup> And when he had taken the book, the four beasts and four and twenty elders fell down before the Lamb, having every one of them harps, and golden vials full of odours, which are the prayers of saints.
 
@@ -505,7 +505,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
     Here's the precept for you Christians that say don't read the Old Testament. I don't like Christians; you make me sick. I know, I used to be a Christian, so I'll make myself sick too. So how are you going to read the prophecy in Exodus, then get to Revelation and go everybody on the planet? No, it ain't everybody on the planet; it's the Israelites.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:39:50](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9590s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:40:31](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9631s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -518,14 +518,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
     There's many places you can go. And it shall come to pass that in the place where it was said unto them, you're not my people: you're a Gentile, you're a Puerto Rican, you're a Negro, you're a Mexican. There it shall be said unto them, you are the sons of the living God. You see that?
 
 
-**[2 Esdras 2:42](/bible/2-esdras/2#v42)**  *[[2:44:27](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9867s)]*
+**[2 Esdras 2:42](/bible/2-esdras/2#v42)**  *[[2:44:54](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9894s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 
 - I Esdras saw upon the mount Sion a great people, whom I could not number: In case you didn't know what it's talking about, Zion is another name for Israel. Didn't we just read that in 7:9? Whom I could not number.
 
 
-**[Revelation 7:13-14](/bible/revelation/7#v13)**  *[[2:45:28](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9928s)]*
+**[Revelation 7:13-14](/bible/revelation/7#v13)**  *[[2:46:35](https://www.youtube.com/watch?v=RIVMJcWrosM&t=9995s)]*
 
 > <sup>[13](/bible/revelation/7#v13)</sup> And one of the elders answered, saying unto me, What are these which are arrayed in white robes? and whence came they?
 
@@ -536,7 +536,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - These are they which came out of great tribulation: That's some heavy stuff right there. That's why I said none of us are going to get the kingdom just because we have fringes and a border of blue. We got to go through some stuff. So committing suicide ain't the gateway, you idiots. You got to go through tribulation; this is what it's saying. This is why, when we read earlier today in Matthew 10, if you don't take up your, you know I can't quote, you're not worthy, or something like that: meaning what? You got to take your death. Be willing to take your death, because that's what this is.
 
 
-**[Revelation 11:16-18](/bible/revelation/11#v16)**  *[[2:48:53](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10133s)]*
+**[Revelation 11:16-18](/bible/revelation/11#v16)**  *[[2:49:42](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10182s)]*
 
 > <sup>[16](/bible/revelation/11#v16)</sup> And the four and twenty elders, which sat before God on their seats, fell upon their faces, and worshipped God,
 
@@ -553,7 +553,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - and shouldest destroy them which destroy the earth: What they call that? Climate change, global warming, all that garbage.
 
 
-**[2 Esdras 2:43-47](/bible/2-esdras/2#v43)**  *[[2:50:40](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10240s)]*
+**[2 Esdras 2:43-47](/bible/2-esdras/2#v43)**  *[[2:51:14](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10274s)]*
 
 > <sup>[43](/bible/2-esdras/2#v43)</sup> And in the midst of them there was a young man of a high stature, taller than all the rest, and upon every one of their heads he set crowns, and was more exalted; which I marvelled at greatly.
 
@@ -580,7 +580,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - them that stood so stiffly for the name of the Lord: So standing stiffly for the name of the Lord means standing stiffly for everything this Bible stands for. That's what that's talking about.
 
 
-**[Wisdom of Solomon 5:1-5](/bible/wisdom-of-solomon/5#v1)**  *[[2:53:06](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10386s)]*
+**[Wisdom of Solomon 5:1-5](/bible/wisdom-of-solomon/5#v1)**  *[[2:53:57](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10437s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -603,7 +603,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - How is he numbered among the children of God, and his lot is among the saints: Do you see that part right there? We thought this guy was a We thought there's a bunch of doing nothing, but our lot is among the children of God. Everybody understand that?
 
 
-**[Wisdom of Solomon 5:15-16](/bible/wisdom-of-solomon/5#v15)**  *[[2:55:34](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10534s)]*
+**[Wisdom of Solomon 5:15-16](/bible/wisdom-of-solomon/5#v15)**  *[[2:55:45](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10545s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/5#v15)</sup> But the righteous live for evermore; their reward also is with the Lord, and the care of them is with the most High.
 
@@ -626,14 +626,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - and a beautiful crown from the Lord's hand: That's what we just read in 2 Esdras 2.
 
 
-**[Daniel 12:13](/bible/daniel/12#v13)**  *[[3:03:17](https://www.youtube.com/watch?v=RIVMJcWrosM&t=10997s)]*
+**[Daniel 12:13](/bible/daniel/12#v13)**  *[[3:03:39](https://www.youtube.com/watch?v=RIVMJcWrosM&t=11019s)]*
 
 > <sup>[13](/bible/daniel/12#v13)</sup> But go thou thy way till the end be: for thou shalt rest, and stand in thy lot at the end of the days.
 
 - and stand in thy lot at the end of the days: So the Lord told Daniel you're going to die. But then you're going to stand in your lot at the end of the day. Daniel's back. Understand this thing: Daniel's back, for you haters out there.
 
 
-**[Wisdom of Solomon 2:16-20](/bible/wisdom-of-solomon/2#v16)**  *[[3:09:03](https://www.youtube.com/watch?v=RIVMJcWrosM&t=11343s)]*
+**[Wisdom of Solomon 2:16-20](/bible/wisdom-of-solomon/2#v16)**  *[[3:09:24](https://www.youtube.com/watch?v=RIVMJcWrosM&t=11364s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/2#v16)</sup> We are esteemed of him as counterfeits: he abstaineth from our ways as from filthiness: he pronounceth the end of the just to be blessed, and maketh his boast that God is his father.
 
@@ -662,7 +662,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - Let us condemn him with a shameful death: Do y'all see that? That's why Christ said take up your cross and follow me. If you lose your life, you shall gain it. It's about death. These are the ones that stood stiffly for the name of God.
 
 
-**[Isaiah 57:1-2](/bible/isaiah/57#v1)**  *[[3:29:57](https://www.youtube.com/watch?v=RIVMJcWrosM&t=12597s)]*
+**[Isaiah 57:1-2](/bible/isaiah/57#v1)**  *[[3:30:49](https://www.youtube.com/watch?v=RIVMJcWrosM&t=12649s)]*
 
 > <sup>[1](/bible/isaiah/57#v1)</sup> The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come.
 
@@ -677,7 +677,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 - each one walking in his uprightness: Do y'all see the word there? Walking in his uprightness. But I thought he said it was dead? Walking in their uprightness: they're not dead. Understand that thing.
 
 
-**[Wisdom of Solomon 3:1-8](/bible/wisdom-of-solomon/3#v1)**  *[[3:31:38](https://www.youtube.com/watch?v=RIVMJcWrosM&t=12698s)]*
+**[Wisdom of Solomon 3:1-8](/bible/wisdom-of-solomon/3#v1)**  *[[3:31:39](https://www.youtube.com/watch?v=RIVMJcWrosM&t=12699s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/3#v1)</sup> But the souls of the righteous are in the hand of God, and there shall no torment touch them.
 
@@ -722,7 +722,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "angels", "heaven-hell"]
 
 ## In Closing
 
-*[[3:36:34](https://www.youtube.com/watch?v=RIVMJcWrosM&t=12994s)]* And with that, brothers and sisters, we say shalom.
+*[[3:36:44](https://www.youtube.com/watch?v=RIVMJcWrosM&t=13004s)]* And with that, brothers and sisters, we say shalom.
 
 ---
 

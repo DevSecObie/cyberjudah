@@ -17,37 +17,37 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## Introduction
 
-*[[15:18](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=918s)]* Happy Sabbath. Sorry for the delay tonight, it was me, I can't blame nobody else. I want to thank all you guys, you patient, you come here, I know we start late, you show a lot of love. So this week the bishop put a post of a statement concerning the Elder, because I don't know how many of you saw it.
+*[[15:22](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=922s)]* Happy Sabbath. Sorry for the delay tonight, it was me, I can't blame nobody else. I want to thank all you guys, you patient, you come here, I know we start late, you show a lot of love. So this week the bishop put a post of a statement concerning the Elder, because I don't know how many of you saw it.
 
 ## Scriptures Opened
 
 *[[23:42](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1422s)]* **In The News: Bishop Nathanyel's video on the passing of his Elder Arya** — You could take the bishop off for now, because I want to address something. Now this video is being circulated, and as of yesterday I had one of his family members contact us and tell us he has not passed. I'm not gonna go into any more of the details, but as far as the person that contacted us, they told us he has not passed.
 
-*[[29:51](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1791s)]* Number one, someone started the rumor. And this is why I tell a lot of you I don't deal with social media, and that's where the stuff was being spread, on social media. But his family called us direct after this video and said that he has not passed.
+*[[30:05](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1805s)]* Number one, someone started the rumor. And this is why I tell a lot of you I don't deal with social media, and that's where the stuff was being spread, on social media. But his family called us direct after this video and said that he has not passed.
 
-*[[30:46](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1846s)]* Because it was spreading like wildfire. The day that the bishop did the video, all camps were coming and speaking and doing videos. So the bishop, out of knowing him personally, spoke on his encounter with him, and there were people disrespecting the bishop for speaking on his encounter with him. It's a good thing, because now we know where we stand with these people. As soon as they feel they got something they could grab on, they show their true colors. So as of this week things are going to operate very, very differently concerning how we interact with the men that show their colors and they show their disrespect. Things, like as Biggie Smalls says, done changed.
+*[[31:05](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1865s)]* Because it was spreading like wildfire. The day that the bishop did the video, all camps were coming and speaking and doing videos. So the bishop, out of knowing him personally, spoke on his encounter with him, and there were people disrespecting the bishop for speaking on his encounter with him. It's a good thing, because now we know where we stand with these people. As soon as they feel they got something they could grab on, they show their true colors. So as of this week things are going to operate very, very differently concerning how we interact with the men that show their colors and they show their disrespect. Things, like as Biggie Smalls says, done changed.
 
-*[[32:40](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1960s)]* We've tried numerous times to be cordial, to be patient, to keep peace, but you got some people that's not in this for the brotherhood, for the community, for the nation. They're about themselves, so they use every opportunity as an opportunity to slander, attack and disrespect. And when you're dealing with men like that, you just gotta avoid them. You cannot have no interaction with them. The best thing to do now is everybody stay in their lane. We have more to lose than to engage and go back and forth.
+*[[33:02](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=1982s)]* We've tried numerous times to be cordial, to be patient, to keep peace, but you got some people that's not in this for the brotherhood, for the community, for the nation. They're about themselves, so they use every opportunity as an opportunity to slander, attack and disrespect. And when you're dealing with men like that, you just gotta avoid them. You cannot have no interaction with them. The best thing to do now is everybody stay in their lane. We have more to lose than to engage and go back and forth.
 
-*[[36:14](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2174s)]* Y'all know I go hard body on GMS here. I don't like that. Those men are my elders. The bishop always teach us to respect these men, because they were here and they paved the way. We wouldn't have known the stuff we know if these men wasn't in front of us. A lot of young men coming in, you don't realize that you're gonna be up in age soon, and then there's gonna be a bunch of trying to disrespect you, and it's gonna be well deserved of you when they come for you and they disrespect you, because you don't know how to honor the men before you. This ain't the rap world, this ain't the rap game.
+*[[36:48](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2208s)]* Y'all know I go hard body on GMS here. I don't like that. Those men are my elders. The bishop always teach us to respect these men, because they were here and they paved the way. We wouldn't have known the stuff we know if these men wasn't in front of us. A lot of young men coming in, you don't realize that you're gonna be up in age soon, and then there's gonna be a bunch of trying to disrespect you, and it's gonna be well deserved of you when they come for you and they disrespect you, because you don't know how to honor the men before you. This ain't the rap world, this ain't the rap game.
 
-*[[38:43](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2323s)]* At that time there was a war going on in One West, and I didn't know what I was walking into. I remember when IUIC, we sitting back watching videos of that same school on 125th Street, ICGJC, saying they're gonna move everybody off the street. They even gave a date, and they were rolling up on camps. They were saying at a certain date there will be no other camp teaching on the street, only them. So we was ready for war.
+*[[39:15](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2355s)]* At that time there was a war going on in One West, and I didn't know what I was walking into. I remember when IUIC, we sitting back watching videos of that same school on 125th Street, ICGJC, saying they're gonna move everybody off the street. They even gave a date, and they were rolling up on camps. They were saying at a certain date there will be no other camp teaching on the street, only them. So we was ready for war.
 
-*[[43:47](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2627s)]* Who's at the center of it? Vocab Malone. This wicked devil is at the center of everything, eating this up with a spoon, watching y'all go back and forth with each other, and people are befriending this man while he's in the middle.
+*[[44:32](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2672s)]* Who's at the center of it? Vocab Malone. This wicked devil is at the center of everything, eating this up with a spoon, watching y'all go back and forth with each other, and people are befriending this man while he's in the middle.
 
 *[[44:59](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2699s)]* **In The News: The video Vocab Malone put together, Arya on stage: "I'm glad to be alive in this time because the comforter that Christ speaks about in the Bible is definitely here."** — They call him the comforter. We call him comfy, and he was over the church.
 
-*[[47:00](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2820s)]* I want to explain something to you. He was the most horrible teacher of almost any Israelite teacher. And this is the point that I'm trying to make. That guy is pushing 90 now, and when he came out and did that video acknowledging him as a comforter of the scriptures, you never saw him again. So the point that I'm making to y'all is this, and I want you to use your head: if this dude is pulling up trying to strong-arm us young men, what you think he was doing with Arya? So we, the men who know him, the bishop who know him, the other Bishop, the other leaders around here, and a lot of leaders from the other Israelite camps that had experience with him, know that he was under some type of duress to be acknowledging this guy as a comforter. We understand the scriptures, that the comfort is the spirit of Christ.
+*[[47:39](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2859s)]* I want to explain something to you. He was the most horrible teacher of almost any Israelite teacher. And this is the point that I'm trying to make. That guy is pushing 90 now, and when he came out and did that video acknowledging him as a comforter of the scriptures, you never saw him again. So the point that I'm making to y'all is this, and I want you to use your head: if this dude is pulling up trying to strong-arm us young men, what you think he was doing with Arya? So we, the men who know him, the bishop who know him, the other Bishop, the other leaders around here, and a lot of leaders from the other Israelite camps that had experience with him, know that he was under some type of duress to be acknowledging this guy as a comforter. We understand the scriptures, that the comfort is the spirit of Christ.
 
-*[[49:30](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2970s)]* You're talking about a man that been in the street all his life, almost 50 years of his life, without working, just devoting to this truth. So we're not going to throw his reputation out of the window because he comes out on stage and acknowledge that fool as a comforter. The men that know him vouch for him. These men that's coming up now that don't know him, they're using this as an opportunity to disrespect themselves, so that they can exalt themselves over everybody else. So that's what changed. Now we're not rocking with none of y'all camps like that. We don't want nothing to do with y'all. We see y'all, we cross the street.
+*[[49:29](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=2969s)]* You're talking about a man that been in the street all his life, almost 50 years of his life, without working, just devoting to this truth. So we're not going to throw his reputation out of the window because he comes out on stage and acknowledge that fool as a comforter. The men that know him vouch for him. These men that's coming up now that don't know him, they're using this as an opportunity to disrespect themselves, so that they can exalt themselves over everybody else. So that's what changed. Now we're not rocking with none of y'all camps like that. We don't want nothing to do with y'all. We see y'all, we cross the street.
 
 *[[52:09](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=3129s)]* **In The News: Another video Vocab Malone put together from old footage of Arya: "One West has been anti-semitic."** — Vocab is digging through all the old footage of him. This is 1980 something. Y'all was a teenager when this video was shot. How Vocab know about this? I'm older than Vocab. How all of a sudden the people are calling us anti-semitic, now Vocab got footage like this to come up now to come and attack this man. That's how long this man been preaching, and a lot of y'all are repeating the same thing he's saying right now. So while Vocab is trying to break us down and make us look bad, he's digging into anything that you other camps put out for him.
 
 *[[55:10](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=3310s)]* Y'all see me interrupt the class to take a phone call? That was the family of Arya. You never know who's watching. So I have the confirmation that I need. The Most High got judgment for him. None of this is going to turn out good for anybody who thinks they could capitalize on this. They're gonna take a L. Who started the rumor, who think is going to benefit them, in the end it's gonna turn out bad. I've been doing this a long time.
 
-*[[1:07:54](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4074s)]* The next time we do a fast, y'all gotta fast against these demons, these people that's trying to undermine us and trying to bring our downfall, and putting videos together, searching through our videos, looking for us, and waiting for things to go wrong. Your prayers help. Next week is a fast.
+*[[1:08:57](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4137s)]* The next time we do a fast, y'all gotta fast against these demons, these people that's trying to undermine us and trying to bring our downfall, and putting videos together, searching through our videos, looking for us, and waiting for things to go wrong. Your prayers help. Next week is a fast.
 
-**[2 Timothy 2:1-7](/bible/2-timothy/2#v1)**  *[[1:09:08](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4148s)]*
+**[2 Timothy 2:1-7](/bible/2-timothy/2#v1)**  *[[1:09:35](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4175s)]*
 
 > <sup>[1](/bible/2-timothy/2#v1)</sup> Thou therefore, my son, be strong in the grace that is in Christ Jesus.
 
@@ -86,9 +86,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Consider what I say; and the Lord give thee understanding in all things: The way your understanding will grow is if you consider what he says.
 
 
-*[[1:17:09](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4629s)]* If I get put in that position, it's only to defend my people, to defend my nation, to hold the line, for the men that have paved the way. Anything else is a sucker move. I've never seen nobody successful retain whatever they gain through not striving lawfully. There's rules and levels to this.
+*[[1:18:01](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4681s)]* If I get put in that position, it's only to defend my people, to defend my nation, to hold the line, for the men that have paved the way. Anything else is a sucker move. I've never seen nobody successful retain whatever they gain through not striving lawfully. There's rules and levels to this.
 
-**[Proverbs 16:4](/bible/proverbs/16#v4)**  *[[1:18:48](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4728s)]*
+**[Proverbs 16:4](/bible/proverbs/16#v4)**  *[[1:19:40](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4780s)]*
 
 > <sup>[4](/bible/proverbs/16#v4)</sup> The Lord hath made all things for himself: yea, even the wicked for the day of evil.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - for the day of evil: Because eventually a day of evil is going to come. But the Most High is the master showman. He set the stage. He created Vocab to do the stuff that he's doing now, and Vocab is pulling other people out the woodwork. Some people were made by God who are wicked for the day of evil. That's what Vocab is for. We only talking about him because he stay in our business. Eventually you're gonna realize that entertaining this guy, he's gonna bite you. He's a snake.
 
 
-**[Isaiah 26:10-11](/bible/isaiah/26#v10)**  *[[1:21:44](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4904s)]*
+**[Isaiah 26:10-11](/bible/isaiah/26#v10)**  *[[1:21:58](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=4918s)]*
 
 > <sup>[10](/bible/isaiah/26#v10)</sup> Let favour be shewed to the wicked, yet will he not learn righteousness: in the land of uprightness will he deal unjustly, and will not behold the majesty of the Lord.
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - for their envy at the people: Because there's people that are envious in the Israelite community, and you can't have no interaction with them. You just got to keep your distance from them. Ain't no sitting down, ain't no shalom. Because they're not here for the same things we're here for.
 
 
-**[Psalms 50:16-23](/bible/psalms/50#v16)**  *[[1:32:59](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=5579s)]*
+**[Psalms 50:16-23](/bible/psalms/50#v16)**  *[[1:33:21](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=5601s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 
@@ -157,9 +157,9 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - will I shew the salvation of God: I want the salvation of God, so I watch how I speak, and I don't want to be judged by God for disrespecting another man that I don't know nothing about.
 
 
-*[[1:48:49](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=6529s)]* And happy that we're not jumping in to disrespect this man that's alive. There's people saying F him, and he never did nothing to them. They don't even know him. I watch my mouth when it comes to stuff like that. That's not manly, that's childish.
+*[[1:49:20](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=6560s)]* And happy that we're not jumping in to disrespect this man that's alive. There's people saying F him, and he never did nothing to them. They don't even know him. I watch my mouth when it comes to stuff like that. That's not manly, that's childish.
 
-**[Proverbs 28:4-7](/bible/proverbs/28#v4)**  *[[1:49:58](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=6598s)]*
+**[Proverbs 28:4-7](/bible/proverbs/28#v4)**  *[[1:50:20](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=6620s)]*
 
 > <sup>[4](/bible/proverbs/28#v4)</sup> They that forsake the law praise the wicked: but such as keep the law contend with them.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - but he that is a companion of riotous men shameth his father: Some of y'all are companions with this guy. I don't understand what's the fascination. You shame your father. That's why we stay away from Vocab. We don't want nothing to do with him. When we see him we ignore him like the plague, because we know he's the devil.
 
 
-**[Proverbs 15:28-30](/bible/proverbs/15#v28)**  *[[1:59:28](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=7168s)]*
+**[Proverbs 15:28-30](/bible/proverbs/15#v28)**  *[[2:00:22](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=7222s)]*
 
 > <sup>[28](/bible/proverbs/15#v28)</sup> The heart of the righteous studieth to answer: but the mouth of the wicked poureth out evil things.
 
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and a good report maketh the bones fat: And that's what I want, a good report to make my bones fat. It's a sign of being spiritually healthy in God's eyes.
 
 
-**[Proverbs 17:1-6](/bible/proverbs/17#v1)**  *[[2:03:23](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=7403s)]*
+**[Proverbs 17:1-6](/bible/proverbs/17#v1)**  *[[2:03:53](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=7433s)]*
 
 > <sup>[1](/bible/proverbs/17#v1)</sup> Better is a dry morsel, and quietness therewith, than an house full of sacrifices with strife.
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Children's children are the crown of old men: He was known. You knew about his voice, you knew about his energy. You don't talk about that man in his old age. That's not of God, that's disrespect. He's the best teacher ever. I don't care what none of y'all think. Before y'all was born he was on the streets laying it down, the foundation for the people that are carrying this truth to where it is. That's greatness, where it began, not where you took it. The scriptures say one man planteth, another one watereth, God give the increase.
 
 
-**[1 Corinthians 3:6-7](/bible/1-corinthians/3#v6)**  *[[2:11:12](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=7872s)]*
+**[1 Corinthians 3:6-7](/bible/1-corinthians/3#v6)**  *[[2:12:46](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=7966s)]*
 
 > <sup>[6](/bible/1-corinthians/3#v6)</sup> I have planted, Apollos watered; but God gave the increase.
 
@@ -249,21 +249,21 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase: That's the only person that matters, the Most High God.
 
 
-**[Proverbs 17:7](/bible/proverbs/17#v7)**  *[[2:14:14](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8054s)]*
+**[Proverbs 17:7](/bible/proverbs/17#v7)**  *[[2:15:45](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8145s)]*
 
 > <sup>[7](/bible/proverbs/17#v7)</sup> Excellent speech becometh not a fool: much less do lying lips a prince.
 
 - much less do lying lips a prince: A prince is a position, a person in power. A person that's in power by lying lips is not an honor by God. They're going to be reduced to nothing. I'm never wrong with these things.
 
 
-**[Sirach 42:8](/bible/sirach/42#v8)**  *[[2:16:43](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8203s)]*
+**[Sirach 42:8](/bible/sirach/42#v8)**  *[[2:18:22](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8302s)]*
 
 > <sup>[8](/bible/sirach/42#v8)</sup> Be not ashamed to inform the unwise and foolish, and the extreme aged that contendeth with those that are young: thus shalt thou be truly learned, and approved of all men living.
 
 - and the extreme aged that contendeth with those that are young: So we're not saying to give somebody a pass as an elder. If you need to contend with them, you do that. If they're going off, you do that. But learn what the reason is and what the circumstances are before you attack somebody.
 
 
-**[Sirach 3:12-13](/bible/sirach/3#v12)**  *[[2:18:22](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8302s)]*
+**[Sirach 3:12-13](/bible/sirach/3#v12)**  *[[2:19:00](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8340s)]*
 
 > <sup>[12](/bible/sirach/3#v12)</sup> My son, help thy father in his age, and grieve him not as long as he liveth.
 
@@ -280,14 +280,14 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and despise him not when thou art in thy full strength: That's what you're seeing now. All of a sudden you're showing how much y'all despise, the hatred you have. You should be ashamed of yourself. We know that when he was teaching, at the time he was doing it, he didn't have nobody to instruct him to the level where he was. He created a lane and a path all by himself. There was nobody you could compare him to. He made his name and his reputation for himself, as far as what he was teaching in the Bible. His personal life, I don't know him.
 
 
-**[Sirach 3:12](/bible/sirach/3#v12)**  *[[2:24:56](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8696s)]*
+**[Sirach 3:12](/bible/sirach/3#v12)**  *[[2:25:01](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8701s)]*
 
 > <sup>[12](/bible/sirach/3#v12)</sup> My son, help thy father in his age, and grieve him not as long as he liveth.
 
 - My son, help thy father in his age: When you see us getting up in age, I hope that y'all will have respect. I hope nobody's gonna say F Asaph, I'm glad he died, which I know there's going to be brothers doing that, even though I didn't do nothing to them.
 
 
-**[Sirach 3:14-18](/bible/sirach/3#v14)**  *[[2:25:53](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8753s)]*
+**[Sirach 3:14-18](/bible/sirach/3#v14)**  *[[2:26:19](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=8779s)]*
 
 > <sup>[14](/bible/sirach/3#v14)</sup> For the relieving of thy father shall not be forgotten: and instead of sins it shall be added to build thee up.
 
@@ -327,16 +327,16 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - and an evil suspicion hath overthrown their judgment: That's what's going to happen to all you people with your evil suspicion. That never ever work. Just give us some time.
 
 
-*[[2:34:57](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=9297s)]* I got this news late, I got the topic late. We decided to go over these things, and I just want to let y'all know, for the people who's aware of what's been happening in social media concerning him: because if there was no Arya there would be no Bishop Nathanyel, and if there was no Bishop Nathanyel there would be no Deacon Asaph. All the leadership that you see and the men that you admire, that was our first great teacher.
+*[[2:35:41](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=9341s)]* I got this news late, I got the topic late. We decided to go over these things, and I just want to let y'all know, for the people who's aware of what's been happening in social media concerning him: because if there was no Arya there would be no Bishop Nathanyel, and if there was no Bishop Nathanyel there would be no Deacon Asaph. All the leadership that you see and the men that you admire, that was our first great teacher.
 
-**[Jonah 4:11](/bible/jonah/4#v11)**  *[[2:49:06](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=10146s)]*
+**[Jonah 4:11](/bible/jonah/4#v11)**  *[[2:49:52](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=10192s)]*
 
 > <sup>[11](/bible/jonah/4#v11)</sup> And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?
 
 - And should not I spare Nineveh, that great city: Because Jonah wanted destruction to come because of their evil, but God had mercy. So Jonah got mad because he wanted God to destroy them.
 
 
-**[Galatians 2:9-13](/bible/galatians/2#v9)**  *[[2:56:36](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=10596s)]*
+**[Galatians 2:9-13](/bible/galatians/2#v9)**  *[[2:56:39](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=10599s)]*
 
 > <sup>[9](/bible/galatians/2#v9)</sup> And when James, Cephas, and John, who seemed to be pillars, perceived the grace that was given unto me, they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision.
 >
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - insomuch that Barnabas also was carried away with their dissimulation: Almost fell out the truth, because the way he was acting with the Israelites in a gentile state of mind.
 
 
-**[Matthew 5:22](/bible/matthew/5#v22)**  *[[2:59:27](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=10767s)]*
+**[Matthew 5:22](/bible/matthew/5#v22)**  *[[2:59:51](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=10791s)]*
 
 > <sup>[22](/bible/matthew/5#v22)</sup> But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.
 
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - whosoever shall say to his brother, Raca, shall be in danger of the council: You're disrespecting him. You have no respect for your brother. That was a terminology that was said back then, is to disrespect, to regard him as a fool, of no value. So he's going into watch how you treat your brother, like people try to do to us. You got Israelite camps with just no cause to come after us and calling us fools.
 
 
-**[Acts 13:43-44](/bible/acts/13#v43)**  *[[3:04:51](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=11091s)]*
+**[Acts 13:43-44](/bible/acts/13#v43)**  *[[3:05:04](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=11104s)]*
 
 > <sup>[43](/bible/acts/13#v43)</sup> Now when the congregation was broken up, many of the Jews and religious proselytes followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God.
 
@@ -381,7 +381,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And the next sabbath day came almost the whole city together to hear the word of God: So that was the power that they had: the whole city came on the Sabbath to hear the word of God. Some of you, because of technology, you have the luxury to watch online, but you should be in the presence of people congregating, unless you're sick or there's no place close enough. Then you have an excuse.
 
 
-**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[3:12:30](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=11550s)]*
+**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[3:12:27](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=11547s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -402,7 +402,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - And a man's foes shall be they of his own household: Foes means enemies. Your little grandkids, they will be your foes. There is no nice way, sorry.
 
 
-**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[3:13:20](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=11600s)]*
+**[1 Peter 3:1](/bible/1-peter/3#v1)**  *[[3:14:17](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=11657s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 
@@ -413,7 +413,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - be won by the conversation of the wives: You can win them over with your conversation. So the way that you speak to him, the way that you learn, you can win him over.
 
 
-**[Wisdom of Solomon 10:5-7](/bible/wisdom-of-solomon/10#v5)**  *[[3:20:08](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12008s)]*
+**[Wisdom of Solomon 10:5-7](/bible/wisdom-of-solomon/10#v5)**  *[[3:20:24](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12024s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/10#v5)</sup> Moreover, the nations in their wicked conspiracy being confounded, she found out the righteous, and preserved him blameless unto God, and kept him strong against his tender compassion toward his son.
 
@@ -432,7 +432,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - Of whose wickedness even to this day the waste land that smoketh is a testimony: Is still destroyed as a testimony.
 
 
-**[Ecclesiastes 9:4-5](/bible/ecclesiastes/9#v4)**  *[[3:22:37](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12157s)]*
+**[Ecclesiastes 9:4-5](/bible/ecclesiastes/9#v4)**  *[[3:23:24](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12204s)]*
 
 > <sup>[4](/bible/ecclesiastes/9#v4)</sup> For to him that is joined to all the living there is hope: for a living dog is better than a dead lion.
 >
@@ -441,7 +441,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 - for the memory of them is forgotten: So I don't know how they're dead, they're going to be communicating here, unless they get a necromancer or soothsayer to bring up their spirit, like with Saul when he brought up Samuel. But as far as a regular occurrence, that's not biblical.
 
 
-**[John 6:44-45](/bible/john/6#v44)**  *[[3:24:43](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12283s)]*
+**[John 6:44-45](/bible/john/6#v44)**  *[[3:25:30](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12330s)]*
 
 > <sup>[44](/bible/john/6#v44)</sup> No man can come to me, except the Father which hath sent me draw him: and I will raise him up at the last day.
 
@@ -450,7 +450,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 > <sup>[45](/bible/john/6#v45)</sup> It is written in the prophets, And they shall be all taught of God. Every man therefore that hath heard, and hath learned of the Father, cometh unto me.
 
 
-**[Deuteronomy 23:7](/bible/deuteronomy/23#v7)**  *[[3:27:21](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12441s)]*
+**[Deuteronomy 23:7](/bible/deuteronomy/23#v7)**  *[[3:27:34](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12454s)]*
 
 > <sup>[7](/bible/deuteronomy/23#v7)</sup> Thou shalt not abhor an Edomite; for he is thy brother: thou shalt not abhor an Egyptian; because thou wast a stranger in his land.
 
@@ -477,7 +477,7 @@ tags: ["IUIC in the ClassRoom", "sabbath"]
 
 ## In Closing
 
-*[[3:30:14](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12614s)]* So brothers and sisters, it is 5 A.M. I'm tired. I'm happy I was able to be with you guys.
+*[[3:31:30](https://www.youtube.com/watch?v=n5cCPBRIMJE&t=12690s)]* So brothers and sisters, it is 5 A.M. I'm tired. I'm happy I was able to be with you guys.
 
 ---
 

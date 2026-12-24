@@ -26,7 +26,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "spain-inquisition", "the-ame
 
 <div class="reading">
 
-Reading from A book from 1836, on the Mexican calendar  *[[29:23](https://www.youtube.com/watch?v=4vadD-QENH4&t=1763s)]*
+Reading from A book from 1836, on the Mexican calendar  *[[31:28](https://www.youtube.com/watch?v=4vadD-QENH4&t=1888s)]*
 
 > The Indians of Chiapa reckon the number of the planets to be seven, corresponding with the signs of the days of the year, the number following that of 13, so celebrated in the Holy Scriptures on account of the blessed Creator having rested on the seventh day of the creation of the world.
 
@@ -47,7 +47,7 @@ Reading from A book from 1836, on the Mexican calendar  *[[29:23](https://www.yo
 
 <div class="reading">
 
-Reading from The same book, pages 184 to 186  *[[39:15](https://www.youtube.com/watch?v=4vadD-QENH4&t=2355s)]*
+Reading from The same book, pages 184 to 186  *[[39:17](https://www.youtube.com/watch?v=4vadD-QENH4&t=2357s)]*
 
 > The following account in Gomara's Conquest of Mexico, of a certain Chichimeca prevailing over Quetzalcoatl, and binding him and detaining him amongst men, bears some analogy to what is said of Jacob's wrestling and prevailing with God in the 32nd chapter of Genesis.
 
@@ -70,14 +70,14 @@ Reading from The same book, pages 184 to 186  *[[39:15](https://www.youtube.com/
 </div>
 
 
-**[Amos 3:7](/bible/amos/3#v7)**  *[[50:11](https://www.youtube.com/watch?v=4vadD-QENH4&t=3011s)]*
+**[Amos 3:7](/bible/amos/3#v7)**  *[[50:33](https://www.youtube.com/watch?v=4vadD-QENH4&t=3033s)]*
 
 > <sup>[7](/bible/amos/3#v7)</sup> Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets.
 
 - An officer brought it out: surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets. We're revealing it to our people.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[50:11](https://www.youtube.com/watch?v=4vadD-QENH4&t=3011s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[51:20](https://www.youtube.com/watch?v=4vadD-QENH4&t=3080s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -94,7 +94,7 @@ Reading from The same book, pages 184 to 186  *[[39:15](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from Origins of the American Indians, 1492 to 1729: the introduction  *[[56:33](https://www.youtube.com/watch?v=4vadD-QENH4&t=3393s)]*
+Reading from Origins of the American Indians, 1492 to 1729: the introduction  *[[58:01](https://www.youtube.com/watch?v=4vadD-QENH4&t=3481s)]*
 
 > When Columbus returned to Europe in 1492 he wrote a letter to his patrons, Ferdinand and Isabella, informing them of his discoveries in the western sea. He told them of the islands, the plants, the animals and the people he had encountered there: the people of this island, Espanola, and all the other islands which I have found and of which I have information, all go naked, although some of the women cover a single place with a leaf of a plant, or with a net of cotton.
 >
@@ -109,7 +109,7 @@ Reading from Origins of the American Indians, 1492 to 1729: the introduction  *[
 </div>
 
 
-**[Judith 5:3](/bible/judith/5#v3)**  *[[59:36](https://www.youtube.com/watch?v=4vadD-QENH4&t=3576s)]*
+**[Judith 5:3](/bible/judith/5#v3)**  *[[1:00:39](https://www.youtube.com/watch?v=4vadD-QENH4&t=3639s)]*
 
 > <sup>[3](/bible/judith/5#v3)</sup> And he said unto them, Tell me now, ye sons of Chanaan, who this people is, that dwelleth in the hill country, and what are the cities that they inhabit, and what is the multitude of their army, and wherein is their power and strength, and what king is set over them, or captain of their army;
 
@@ -130,7 +130,7 @@ Reading from Origins of the American Indians, 1492 to 1729: the introduction  *[
 
 <div class="reading">
 
-Reading from Origins of the American Indians: a new world  *[[1:05:09](https://www.youtube.com/watch?v=4vadD-QENH4&t=3909s)]*
+Reading from Origins of the American Indians: a new world  *[[1:05:41](https://www.youtube.com/watch?v=4vadD-QENH4&t=3941s)]*
 
 > Columbus did not question the existence of men in the New World because he did not know it was a new world. The realization of this fact was a gradual one, not fully made until the reports of the Magellan expedition of 1519 to 1521 became available.
 >
@@ -161,7 +161,7 @@ Reading from Origins of the American Indians: a new world  *[[1:05:09](https://w
 
 <div class="reading">
 
-Reading from Origins of the American Indians: the Acostan and Garcian traditions  *[[1:26:13](https://www.youtube.com/watch?v=4vadD-QENH4&t=5173s)]*
+Reading from Origins of the American Indians: the Acostan and Garcian traditions  *[[1:26:34](https://www.youtube.com/watch?v=4vadD-QENH4&t=5194s)]*
 
 > As in most cases of controversy in this period, the question of Indian origins was limited by the necessity to conform to Christian theology. Some writers spent much of their time analyzing the various passages of the Scriptures which could conceivably be related to the matter. Many writers freely mixed ancient and scriptural references. At no time in the period before 1729 did anyone offer an origin theory which could not be made consistent with the Bible.
 
@@ -184,7 +184,7 @@ Reading from Origins of the American Indians: the Acostan and Garcian traditions
 
 <div class="reading">
 
-Reading from Origins of the American Indians: Oviedo and the Carthaginians  *[[1:47:34](https://www.youtube.com/watch?v=4vadD-QENH4&t=6454s)]*
+Reading from Origins of the American Indians: Oviedo and the Carthaginians  *[[1:47:50](https://www.youtube.com/watch?v=4vadD-QENH4&t=6470s)]*
 
 > The literary debate on the problems raised by the presence of men in the New World began in 1535 with the publication at Seville of the first part of Gonzalo Fernandez de Oviedo's Historia general y natural de las Indias. Other men, such as Pedro Sancho, Francisco de Xerez, Cortes and Miguel de Estete, had already written firsthand accounts of America. Their comments on the Indians were of little ethnological value. The reports of most of the conquistadores were similarly uninformative.
 
@@ -205,7 +205,7 @@ Reading from Origins of the American Indians: Oviedo and the Carthaginians  *[[1
 
 <div class="reading">
 
-Reading from A book on Columbus, page 68  *[[1:59:53](https://www.youtube.com/watch?v=4vadD-QENH4&t=7193s)]*
+Reading from A book on Columbus, page 68  *[[2:01:01](https://www.youtube.com/watch?v=4vadD-QENH4&t=7261s)]*
 
 > However, Columbus was not alone in believing the voyage was manageable. Through his connections he heard of a letter received by the Portuguese court from the Florentine cosmographer Paolo Toscanelli, convinced of the feasibility of the Atlantic route, who had even enclosed a map of it. In 1481 or 1482 Columbus corresponded with him directly, and Toscanelli's reply was encouraging: I esteem your noble and grand desire to navigate from the east to the west; the said voyage is not only possible, but it is sure and certain, and will bring honor.
 >
@@ -239,7 +239,7 @@ Reading from Meyer Kayserling, Christopher Columbus and the Participation of the
 
 <div class="reading">
 
-Reading from A book, page 29: an Israeli newspaper, December 1974  *[[2:15:11](https://www.youtube.com/watch?v=4vadD-QENH4&t=8111s)]*
+Reading from A book, page 29: an Israeli newspaper, December 1974  *[[2:15:27](https://www.youtube.com/watch?v=4vadD-QENH4&t=8127s)]*
 
 > As regards the South American Indians and their possible relationship to the lost tribes of Israel, an article was published in an Israeli newspaper in December 1974 with the following content. In 1587 a Jesuit went to convert the Indians to Christianity. In Argentina he discovered a people who bore Jewish names, namely Abraham, Moses and so forth. To the question whether they were circumcised, these people answered: yes, just like our ancestors.
 >
@@ -254,7 +254,7 @@ Reading from A book, page 29: an Israeli newspaper, December 1974  *[[2:15:11](h
 
 <div class="reading">
 
-Reading from The Jewish Encyclopedia: Arsareth  *[[2:21:00](https://www.youtube.com/watch?v=4vadD-QENH4&t=8460s)]*
+Reading from The Jewish Encyclopedia: Arsareth  *[[2:19:48](https://www.youtube.com/watch?v=4vadD-QENH4&t=8388s)]*
 
 > Arsareth: the name of the land beyond the great river, far away from the habitation of man, in which the ten tribes of Israel will dwell, observing the laws of Moses, until the time of the restoration, according to 4 Ezra 13:45. Columbus identified America with this land.
 
@@ -278,7 +278,7 @@ Reading from The Jewish Encyclopedia: Arsareth  *[[2:21:00](https://www.youtube.
 
 <div class="reading">
 
-Reading from Origins of the American Indians: Venegas, Las Casas and Landa  *[[2:24:48](https://www.youtube.com/watch?v=4vadD-QENH4&t=8688s)]*
+Reading from Origins of the American Indians: Venegas, Las Casas and Landa  *[[2:26:00](https://www.youtube.com/watch?v=4vadD-QENH4&t=8760s)]*
 
 > Oviedo's argument for Spanish origins received little support and was rarely mentioned. Alejo Venegas clearly argued that the first inhabitants of America descended from Carthaginian settlers. He stated merely that it is obvious that the islands which Don Cristobal Colon and Vespucci discovered had already been found more than 2,000 years ago, and that the Carthaginian settlers in the islands spread to the mainland and populated it.
 
@@ -301,7 +301,7 @@ Reading from Origins of the American Indians: Venegas, Las Casas and Landa  *[[2
 
 <div class="reading">
 
-Reading from Origins of the American Indians: Lumnius, Genebrard and the friars of Mexico  *[[2:33:43](https://www.youtube.com/watch?v=4vadD-QENH4&t=9223s)]*
+Reading from Origins of the American Indians: Lumnius, Genebrard and the friars of Mexico  *[[2:33:49](https://www.youtube.com/watch?v=4vadD-QENH4&t=9229s)]*
 
 > The basis for Lumnius's story of how the Jews got to America was the fourth book of Esdras, whose authority Lumnius accepted despite its apocryphal standing. The authority of Fourth Kings and the prophet Isaiah supported the Esdras account. Briefly, Lumnius's argument was that the ten tribes of Hebrews exiled to various parts of the Assyrian Empire by Shalmaneser had escaped to Arsareth, which Lumnius identified as America.
 
@@ -326,7 +326,7 @@ Reading from Origins of the American Indians: Lumnius, Genebrard and the friars 
 
 <div class="reading">
 
-Reading from Origins of the American Indians: Acosta changes the pattern  *[[2:51:22](https://www.youtube.com/watch?v=4vadD-QENH4&t=10282s)]*
+Reading from Origins of the American Indians: Acosta changes the pattern  *[[2:52:03](https://www.youtube.com/watch?v=4vadD-QENH4&t=10323s)]*
 
 > Europeans made surprisingly little headway before 1589 in their attempts to discover the origins of the Indians. Their attempts consisted of noting certain cultural affinities, dress, speech, manners, religion, between the Americans and some Old World people of antiquity, and then inventing a mode of transporting that people to America. Joseph de Acosta changed that pattern.
 >
@@ -347,7 +347,7 @@ Reading from Origins of the American Indians: Acosta changes the pattern  *[[2:5
 
 <div class="reading">
 
-Reading from View of the Hebrews, pages 203 to 206, 149, 99 and 121  *[[3:04:33](https://www.youtube.com/watch?v=4vadD-QENH4&t=11073s)]*
+Reading from View of the Hebrews, pages 203 to 206, 149, 99 and 121  *[[3:06:47](https://www.youtube.com/watch?v=4vadD-QENH4&t=11207s)]*
 
 > He disappeared after he had declared to the Cholulans that he would return and govern them again and renew their happiness.
 >

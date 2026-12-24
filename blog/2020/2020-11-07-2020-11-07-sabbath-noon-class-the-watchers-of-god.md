@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "repentance", "sabbath"]
 
 ## Introduction
 
-*[[23:22](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1402s)]* Shalom brothers and sisters, shalom. Hope you all had a blessed week. Hey, who heard the news, man? You all heard the news? The news just came out. Pull up that article right there for me, man. Some news just drop, the news that a lot of people been waiting for.
+*[[23:40](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1420s)]* Shalom brothers and sisters, shalom. Hope you all had a blessed week. Hey, who heard the news, man? You all heard the news? The news just came out. Pull up that article right there for me, man. Some news just drop, the news that a lot of people been waiting for.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from An article on screen  *[[24:17](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1457s)]*
+Reading from An article on screen  *[[24:20](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1460s)]*
 
 > Joe Biden wins historic 2020 president election vanquishing Donald Trump.
 
@@ -34,7 +34,7 @@ Reading from An article on screen  *[[24:17](https://www.youtube.com/watch?v=UaH
 </div>
 
 
-**[Isaiah 32:5-8](/bible/isaiah/32#v5)**  *[[25:12](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1512s)]*
+**[Isaiah 32:5-8](/bible/isaiah/32#v5)**  *[[26:05](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1565s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
@@ -53,18 +53,18 @@ Reading from An article on screen  *[[24:17](https://www.youtube.com/watch?v=UaH
 - But the liberal deviseth liberal things: The scripture says the liberal, they go and devise liberal things. The liberal things like homosexuality, the liberal things like abortion, the liberal things like a woman could rule over a man, a woman is equal to her man, 50 50, women rights, feminism. That's liberal things.
 
 
-*[[28:44](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1724s)]* Well guess what, guess who was Joe Biden running partner? Who is his vice president? Isn't it a woman? So Kamala Harris, that's the new vice president. Let me tell you something: that's something new that never took place in the United States of America, the first woman vice president.
+*[[29:02](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1742s)]* Well guess what, guess who was Joe Biden running partner? Who is his vice president? Isn't it a woman? So Kamala Harris, that's the new vice president. Let me tell you something: that's something new that never took place in the United States of America, the first woman vice president.
 
-**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[30:10](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1810s)]*
+**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[30:41](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1841s)]*
 
 > <sup>[22](/bible/jeremiah/31#v22)</sup> How long wilt thou go about, O thou backsliding daughter? for the Lord hath created a new thing in the earth, A woman shall compass a man.
 
 - for the LORD hath created a new thing in the earth, A woman shall compass a man: You got woman in society running things, surpassing the man in society running things. God said that's a new thing on the earth. So this is the first woman vice president.
 
 
-*[[31:55](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1915s)]* This is what they do: the democrats act like they care about you and they love you and so forth, but they do a bunch of evil stuff underhanded to destroy you. The republicans like Trump, Trump tell you straight: I don't like black people, I make America great again. And he speak plain. He ain't fork tongue, he ain't saying one thing and doing something else. The democrats, that's how they roll, that's how them liberals roll.
+*[[32:31](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=1951s)]* This is what they do: the democrats act like they care about you and they love you and so forth, but they do a bunch of evil stuff underhanded to destroy you. The republicans like Trump, Trump tell you straight: I don't like black people, I make America great again. And he speak plain. He ain't fork tongue, he ain't saying one thing and doing something else. The democrats, that's how they roll, that's how them liberals roll.
 
-**[1 Maccabees 8:14-15](/bible/1-maccabees/8#v14)**  *[[34:44](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2084s)]*
+**[1 Maccabees 8:14-15](/bible/1-maccabees/8#v14)**  *[[34:57](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2097s)]*
 
 > <sup>[14](/bible/1-maccabees/8#v14)</sup> Yet for all this none of them wore a crown, or was clothed in purple, to be magnified thereby:
 
@@ -77,7 +77,7 @@ Reading from An article on screen  *[[24:17](https://www.youtube.com/watch?v=UaH
 
 *[[36:46](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2206s)]* **The dollar bill** — When you read Revelation 13, he talked about the dragon that was wounded by the sword and did live: that's talking about Rome. So I want you all to see the dollar bill. I'm not a conspiracy dude, but they are putting stuff on the dollar bill, all type of crazy symbols and so forth. You see that down below there? That means 1776. That's when America gained the independence from Britain. So they put the year of their independence in Roman numerals. That's why I'm telling you all America is an extension of Rome. So that's Latin, that's the Roman language. So letting you know that America is setting up a new world order. They are the head of the new world order, America.
 
-**[1 Maccabees 8:16](/bible/1-maccabees/8#v16)**  *[[41:37](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2497s)]*
+**[1 Maccabees 8:16](/bible/1-maccabees/8#v16)**  *[[42:06](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2526s)]*
 
 > <sup>[16](/bible/1-maccabees/8#v16)</sup> And that they committed their government to one man every year, who ruled over all their country, and that all were obedient to that one, and that there was neither envy nor emulation among them.
 
@@ -86,7 +86,7 @@ Reading from An article on screen  *[[24:17](https://www.youtube.com/watch?v=UaH
 - there was neither envy nor emulation among them: So we know that's a lie. They was always murdering each other and striving and killing each other, the Romans.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[46:11](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2771s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[48:11](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=2891s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -95,7 +95,7 @@ Reading from An article on screen  *[[24:17](https://www.youtube.com/watch?v=UaH
 - that he may please him who hath chosen him to be a soldier: So are you brothers soldiers? Okay, so you all at war. What kind of war you all fighting?
 
 
-*[[52:37](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=3157s)]* We are war with all these lies that have been pushed out here. We are at war with Christianity. And what kind of war we are fighting? We are fighting a spiritual warfare. Believe it or not, we are fighting against spiritual wickedness in high places. When it says high places, is talking about in governments, the rulers of this world, meaning these rulers that is set up, these politicians, these governors, these kings and queens on the earth. They are against us and against the gospel that we are teaching.
+*[[52:49](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=3169s)]* We are war with all these lies that have been pushed out here. We are at war with Christianity. And what kind of war we are fighting? We are fighting a spiritual warfare. Believe it or not, we are fighting against spiritual wickedness in high places. When it says high places, is talking about in governments, the rulers of this world, meaning these rulers that is set up, these politicians, these governors, these kings and queens on the earth. They are against us and against the gospel that we are teaching.
 
 <div class="reading">
 
@@ -110,7 +110,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 </div>
 
 
-**[Isaiah 32:5-6](/bible/isaiah/32#v5)**  *[[1:02:54](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=3774s)]*
+**[Isaiah 32:5-6](/bible/isaiah/32#v5)**  *[[1:03:36](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=3816s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 >
@@ -119,7 +119,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - for the vile person will speak villany: That's why I tell you the vile person is those same democrats, those same politicians. Because they are the villains. They are the villains of the earth. They are the one that will come and take your land from you, and they're mad at you when you complain for what they are doing to you. They are the villains on this earth. The white man is the villain of this earth. They are the wicked that the Bible speaks of.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[1:04:59](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=3899s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[1:05:04](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=3904s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -128,7 +128,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - Let me show you all what is our job, and this is how we war: we war by casting these things down. How does we cast these things down? By going in the scriptures. They say it's okay to be a homosexual: we gonna go into the Bible and show them how that's wrong. They say it's okay for a woman to be equal to a man: we gonna go into the Bible and show them, listen, that's wrong. They gonna say Jesus Christ is white: we gonna go into the Bible and show them that's wrong. That's the war that we fighting, man.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:07:43](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4063s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:07:55](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4075s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -147,9 +147,9 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - Our teachings, it is changing the minds of the people on this earth. The teachings of this Bible is changing this earth. The wicked is being revealed; that's what's happening. We are not fighting flesh and blood; we are fighting spiritual wickedness in high places. Soon they gonna take down our YouTube, our social media presence. All these things is war, brethren. This walk is not going to be easy.
 
 
-*[[1:17:03](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4623s)]* **In The News: An article on screen: "Trump threatens to investigate and pull funding, federal funding from schools that teach New York Times 1619 Project on the consequences of slavery."** — So you can't teach about slavery in school no more. You don't understand the war that we fighting. The dude said, listen, you cannot teach about slavery in school. I know Joe Biden think the same way, but guess what, he's not going to say it up front. So that's the war that we fighting, brothers. We are against spiritual wickedness in high places, passing laws and executive orders to destroy our people.
+*[[1:17:23](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4643s)]* **In The News: An article on screen: "Trump threatens to investigate and pull funding, federal funding from schools that teach New York Times 1619 Project on the consequences of slavery."** — So you can't teach about slavery in school no more. You don't understand the war that we fighting. The dude said, listen, you cannot teach about slavery in school. I know Joe Biden think the same way, but guess what, he's not going to say it up front. So that's the war that we fighting, brothers. We are against spiritual wickedness in high places, passing laws and executive orders to destroy our people.
 
-**[Revelation 18:4-5](/bible/revelation/18#v4)**  *[[1:18:53](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4733s)]*
+**[Revelation 18:4-5](/bible/revelation/18#v4)**  *[[1:19:39](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4779s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -162,9 +162,9 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 > <sup>[5](/bible/revelation/18#v5)</sup> For her sins have reached unto heaven, and God hath remembered her iniquities.
 
 
-*[[1:22:32](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4952s)]* **The topic** — So let me get into the topic. The topic I'm touching on today is call the watchers, the watchmen.
+*[[1:22:34](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4954s)]* **The topic** — So let me get into the topic. The topic I'm touching on today is call the watchers, the watchmen.
 
-**[Ezekiel 3:17-21](/bible/ezekiel/3#v17)**  *[[1:22:32](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4952s)]*
+**[Ezekiel 3:17-21](/bible/ezekiel/3#v17)**  *[[1:22:58](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=4978s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -201,14 +201,14 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - if thou warn the righteous man, that the righteous sin not: Because you warned that brother. As a watchman you tell the brother, listen, don't do this, you're going to die.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[1:35:39](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5739s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[1:36:11](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5771s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
 - And I will give you pastors according to mine heart: So this is who the watchman is. As I said, the watchmen is leaders, the watchmen is pastors, the watchman is the prophets.
 
 
-**[Malachi 2:7](/bible/malachi/2#v7)**  *[[1:36:37](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5797s)]*
+**[Malachi 2:7](/bible/malachi/2#v7)**  *[[1:36:54](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5814s)]*
 
 > <sup>[7](/bible/malachi/2#v7)</sup> For the priest’s lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the Lord of hosts.
 
@@ -217,7 +217,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - and they should seek the law at his mouth: We should seek the law at the priest's mouth. That's what you're supposed to be learning from the priests, from the watchmen, from the pastors: you're supposed to be learning God laws. That's what they tell you in Christianity. They say, yo, what God has cleansed let no man call unclean, bring the pork and the shrimp and all of that and eat. It's okay to fornicate and all of that. That's what goes on in this Christian church, man.
 
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[1:38:23](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5903s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[1:38:38](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5918s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -226,7 +226,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - Them pastors is here today, because you brothers and sisters, y'all are getting the knowledge and the understanding. When you hear this truth you're like, yo, that, that's what I've been missing. The pastors is here, brothers and sisters. The watchmen is here, the leaders is here. They're going to feed you with knowledge and understanding.
 
 
-**[Ezekiel 33:2-11](/bible/ezekiel/33#v2)**  *[[1:39:58](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=5998s)]*
+**[Ezekiel 33:2-11](/bible/ezekiel/33#v2)**  *[[1:40:24](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=6024s)]*
 
 > <sup>[2](/bible/ezekiel/33#v2)</sup> Son of man, speak to the children of thy people, and say unto them, When I bring the sword upon a land, if the people of the land take a man of their coasts, and set him for their watchman:
 
@@ -265,7 +265,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - for why will ye die, O house of Israel: So why would you want to die, O house of Israel? The watchman is warning you. I'm telling you to turn from your evil ways. Why you wanna die? Why you don't wanna listen to the watchmen?
 
 
-**[Ezekiel 33:16](/bible/ezekiel/33#v16)**  *[[1:47:41](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=6461s)]*
+**[Ezekiel 33:16](/bible/ezekiel/33#v16)**  *[[1:47:39](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=6459s)]*
 
 > <sup>[16](/bible/ezekiel/33#v16)</sup> None of his sins that he hath committed shall be mentioned unto him: he hath done that which is lawful and right; he shall surely live.
 
@@ -274,7 +274,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - Some of you all might look at me like, damn, Deacon, you tell him not to turn himself in, like, isn't that wrong? But let me show you all this.
 
 
-**[Philippians 3:13-14](/bible/philippians/3#v13)**  *[[1:48:39](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=6519s)]*
+**[Philippians 3:13-14](/bible/philippians/3#v13)**  *[[1:49:36](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=6576s)]*
 
 > <sup>[13](/bible/philippians/3#v13)</sup> Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before,
 
@@ -289,9 +289,9 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 > <sup>[14](/bible/philippians/3#v14)</sup> I press toward the mark for the prize of the high calling of God in Christ Jesus.
 
 
-*[[1:59:35](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7175s)]* Do you remember Lot was rich? Let me tell you sisters some: if you all are not willing to give up everything for the kingdom of heaven's sake, you ain't get in the kingdom. Lot was rich. She had everything she wanted, and she loved Sodom and Gomorrah. She loved that world. When she see the evil, it wasn't upsetting her, like you see homosexual all over and all of that, it wasn't really bothering her, but it bothered her husband. Why? Because she was comfortable. She have everything she wanted.
+*[[1:59:50](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7190s)]* Do you remember Lot was rich? Let me tell you sisters some: if you all are not willing to give up everything for the kingdom of heaven's sake, you ain't get in the kingdom. Lot was rich. She had everything she wanted, and she loved Sodom and Gomorrah. She loved that world. When she see the evil, it wasn't upsetting her, like you see homosexual all over and all of that, it wasn't really bothering her, but it bothered her husband. Why? Because she was comfortable. She have everything she wanted.
 
-**[1 John 2:15](/bible/1-john/2#v15)**  *[[2:00:31](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7231s)]*
+**[1 John 2:15](/bible/1-john/2#v15)**  *[[1:59:58](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7198s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 
@@ -302,7 +302,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - If any man love the world, the love of the Father is not in him: If you got that love for this world, the scripture says the love of the Father is not in you, meaning you don't really love the Lord. Why? Because you love this world. You got to train yourself to look at it as evil. When you see the woman walking on the street in the pants, you got to watch at that as, yo, that's evil, that's wicked. A woman don't supposed to dress like that. Hate evil and love good.
 
 
-**[Isaiah 62:6](/bible/isaiah/62#v6)**  *[[2:07:13](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7633s)]*
+**[Isaiah 62:6](/bible/isaiah/62#v6)**  *[[2:07:59](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7679s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -313,7 +313,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - ye that make mention of the LORD, keep not silence: We can't keep silence, man, when we see these evil that's going on in society. Our job as watchmen is to warn the people for the evil to come. This world as we know it today is coming to an end, man.
 
 
-**[Jeremiah 6:16-19](/bible/jeremiah/6#v16)**  *[[2:09:17](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7757s)]*
+**[Jeremiah 6:16-19](/bible/jeremiah/6#v16)**  *[[2:09:47](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=7787s)]*
 
 > <sup>[16](/bible/jeremiah/6#v16)</sup> Thus saith the Lord, Stand ye in the ways, and see, and ask for the old paths, where is the good way, and walk therein, and ye shall find rest for your souls. But they said, We will not walk therein.
 
@@ -346,7 +346,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - behold, I will bring evil upon this people, even the fruit of their thoughts: So the Lord says he's going to bring evil upon us. Why? Because we don't want to listen to the watchmen, we don't want to listen to the teachers, the leaders. Believe the Lord could read our thoughts. He know the evil that we got going on in our mind.
 
 
-**[Isaiah 56:10](/bible/isaiah/56#v10)**  *[[2:13:45](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8025s)]*
+**[Isaiah 56:10](/bible/isaiah/56#v10)**  *[[2:13:55](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8035s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -363,7 +363,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - Let me tell you some: sin separate you from God. Sin separate you from the understanding of the Bible. You don't know when the sabbath come along no more. This is when you becomes reprobate.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:20:40](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8440s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[2:20:56](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8456s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -376,7 +376,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - except ye be reprobates: And if Christ ain't dwelling in you, you reprobate, meaning what? You become void of judgment, void of understanding. And I see that happen to a lot of brothers. You all start dealing with sins and all of a sudden you become reprobate. You don't understand the Bible no more. You crazy, you cuckoo for Cocoa Puffs, sitting all up in the Kool-Aid. You bringing out all type of crazy doctrine. And guess what you say? You say, I'm still in the truth.
 
 
-**[Isaiah 56:11](/bible/isaiah/56#v11)**  *[[2:22:24](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8544s)]*
+**[Isaiah 56:11](/bible/isaiah/56#v11)**  *[[2:23:00](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8580s)]*
 
 > <sup>[11](/bible/isaiah/56#v11)</sup> Yea, they are greedy dogs which can never have enough, and they are shepherds that cannot understand: they all look to their own way, every one for his gain, from his quarter.
 
@@ -387,7 +387,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - they are shepherds that cannot understand: Remember I tell you all the watchmen are leaders. So these men is leaders that cannot understand the Bible. Believe it or not, there is some people out there that cannot understand the Bible. If you're a watchman and you are telling me that Mary was raped by Joseph, guess what, you don't understand. You cannot understand. You that dumb dog, if you can't understand something simple like that.
 
 
-**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:24:08](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8648s)]*
+**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:24:49](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=8689s)]*
 
 > <sup>[8](/bible/isaiah/52#v8)</sup> Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the Lord shall bring again Zion.
 
@@ -396,7 +396,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - This is what I've been seeing happen in these last couple years: you're gonna have brothers gonna come to us. They're gonna say, listen, we teach the sabbath is on a Tuesday, we teach you could have multiple hoes, we teach you could eat pork, we teach that the white man is Arabs, we teach that you ain't got to keep God's laws no more. But you know what, Isaiah 52 and 8 says the watchmen shall see eye to eye in that day. Let's come together and build a nation. Is that what this is talking about?
 
 
-**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:32:20](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9140s)]*
+**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:33:50](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9230s)]*
 
 > <sup>[8](/bible/isaiah/52#v8)</sup> Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the Lord shall bring again Zion.
 
@@ -405,14 +405,14 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - for they shall see eye to eye: First and foremost, we understand the watchman here is not talking about the watchmen that's the dumb dog. The watchman that is speaking about here is the 144 thousand. The watchman is talking about those leaders that is doing right, those leaders, even though they get it wrong, guess what, they gonna fix it and keep it moving. Those leaders, they out there and they really care about their people. Those leaders, they not on YouTube just speaking evil about other men. When it says the watchmen go and see eye to eye in that day, it does not mean you come together with heretics. That's not what it means.
 
 
-**[1 Corinthians 14:32](/bible/1-corinthians/14#v32)**  *[[2:36:03](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9363s)]*
+**[1 Corinthians 14:32](/bible/1-corinthians/14#v32)**  *[[2:36:09](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9369s)]*
 
 > <sup>[32](/bible/1-corinthians/14#v32)</sup> And the spirits of the prophets are subject to the prophets.
 
 - And the spirits of the prophets are subject to the prophets: It mean that the watchmen, guess what, the prophets, they gonna respect each other. The prophets gonna deal right with each other. The prophets is not gonna carry hatred towards each other. They gonna make mistakes, but they gonna get it right. They're gonna be right with each other, man. Meaning the brothers gonna respect each other. If you're a prophet of God, you're gonna respect another man that is the prophet of God. You're not gonna call that man out his name, you're not gonna disrespect that man, you're not gonna lie on that man.
 
 
-**[Matthew 7:21](/bible/matthew/7#v21)**  *[[2:38:41](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9521s)]*
+**[Matthew 7:21](/bible/matthew/7#v21)**  *[[2:38:50](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9530s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -421,21 +421,21 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - but he that doeth the will of my Father which is in heaven: Which is what? The commandments. Those of you all that do that, those of you all is the one that's going to get the kingdom. Not those of y'all gonna come and say, Lord, I did this in your name, I did that in your name. That's my job as a watchman: to watch and warn you. That's my job, to warn you.
 
 
-**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:40:08](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9608s)]*
+**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:40:58](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9658s)]*
 
 > <sup>[8](/bible/isaiah/52#v8)</sup> Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the Lord shall bring again Zion.
 
 - for they shall see eye to eye: Does this mean that these watchmen, would they not see eye to eye when it comes to God's commandments? It's not going to be variance when it comes to the commandments. It's not going to be like, oh, on the sabbath you could cook, you could do this, you could do that. Some watchmen teach that. Some watchmen say you could barbecue, you could smoke fish and all of that, you could cook on the sabbath. The watchman that is talking about here is not talking about brothers that's confused about God commandments or breaking God's commandments. The scripture tell you, if you break the commandments, what gonna happen? You're gonna die.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[2:44:52](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9892s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[2:44:53](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9893s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
 - I am not come to destroy, but to fulfil: All the watchmen is gonna understand that. So why we don't come together with these other dudes? Because they gonna get us killed. If we come together with these guys with the different doctrines, brother, we gonna be killed, because we know better. Some of these dudes is young and they don't understand us yet. In the future they might get it, but if we go there right now, we gonna die. So you all stop emailing us and sending us them emails, why we all don't come together. That is not happening, man. That's not happening until these different doctrines gotta go.
 
 
-**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[2:45:32](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=9932s)]*
+**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[2:46:51](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=10011s)]*
 
 > <sup>[12](/bible/1-corinthians/13#v12)</sup> For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
 
@@ -448,7 +448,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 - now I know in part; but then shall I know even as also I am known: So Paul said now he know in part, meaning some understanding he have that is in part. It's not talking about keeping the commandments. But he said when Christ come, everything will be made plain. The commandments is plain. There's no confusion on when the sabbath comes in, what we should do on the sabbath. Is only confusion by brothers and sisters that don't want to do what it says. It's only confusion by heretics.
 
 
-**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:52:17](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=10337s)]*
+**[Isaiah 52:8](/bible/isaiah/52#v8)**  *[[2:52:22](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=10342s)]*
 
 > <sup>[8](/bible/isaiah/52#v8)</sup> Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the Lord shall bring again Zion.
 
@@ -459,7 +459,7 @@ Reading from Executive Order on Establishing the President's Advisory 1776 Commi
 
 ## In Closing
 
-*[[2:53:08](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=10388s)]* This scripture is not talking about brothers teaching heresies and we coming together with you and we going to see eye to eye in that day. No. In that day you're going to die, and if we join with you right now, we gonna die too.
+*[[2:53:13](https://www.youtube.com/watch?v=UaHX_Hv9-x4&t=10393s)]* This scripture is not talking about brothers teaching heresies and we coming together with you and we going to see eye to eye in that day. No. In that day you're going to die, and if we join with you right now, we gonna die too.
 
 ---
 

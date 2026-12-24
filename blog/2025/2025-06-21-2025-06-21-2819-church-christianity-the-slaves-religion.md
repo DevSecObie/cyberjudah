@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "persec
 
 ## Introduction
 
-*[[12:01](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=721s)]* Well, we got a lot to cover today. Shalom sisters, how y'all doing? Brothers, how are y'all doing? Send this video to all your Christian friends that attend 2819, cuz we're going to do a deep dive today.
+*[[12:35](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=755s)]* Well, we got a lot to cover today. Shalom sisters, how y'all doing? Brothers, how are y'all doing? Send this video to all your Christian friends that attend 2819, cuz we're going to do a deep dive today.
 
 ## Scriptures Opened
 
-*[[13:13](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=793s)]* As y'all know last week the captains, Captain Amaziah, Captain Jerham, Captain Uri, Captain Ari, blitz 2819, all praises, and rightfully so. Blitz 2819, that blasphemous abomination of a church.
+*[[13:48](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=828s)]* As y'all know last week the captains, Captain Amaziah, Captain Jerham, Captain Uri, Captain Ari, blitz 2819, all praises, and rightfully so. Blitz 2819, that blasphemous abomination of a church.
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[15:23](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=923s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[16:06](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=966s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -36,9 +36,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "persec
 
 *[[17:14](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1034s)]* **In The News: A white woman, in a clip: "White churches have not just been supported by white supremacy, they have served as its headquarters."** — Since the white woman tells you that white Christian church is headquarters for white supremacy, that should be the end of stupid black Christians getting mad when we say it.
 
-*[[21:07](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1267s)]* **In The News: Pastor Philip Anthony Mitchell ("Pastor Pam"), in a clip: "Jesus was not a black man... we know from history and we know from the word of God that Jesus was an ethnic Jew."** — If you notice, Pastor Philip Anthony Mitchell uses no Bible verses to substantiate his cause. None.
+*[[23:00](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1380s)]* **In The News: Pastor Philip Anthony Mitchell ("Pastor Pam"), in a clip: "Jesus was not a black man... we know from history and we know from the word of God that Jesus was an ethnic Jew."** — If you notice, Pastor Philip Anthony Mitchell uses no Bible verses to substantiate his cause. None.
 
-**[Daniel 10:6](/bible/daniel/10#v6)**  *[[24:41](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1481s)]*
+**[Daniel 10:6](/bible/daniel/10#v6)**  *[[24:58](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1498s)]*
 
 > <sup>[6](/bible/daniel/10#v6)</sup> His body also was like the beryl, and his face as the appearance of lightning, and his eyes as lamps of fire, and his arms and his feet like in colour to polished brass, and the voice of his words like the voice of a multitude.
 
@@ -47,16 +47,16 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "persec
 - His arms and his feet like in colour to polished brass: Now if that ain't a black man I don't know what is. White folks ain't like polished brass. Polished brass means brass burned in the furnace.
 
 
-**[Revelation 1:15](/bible/revelation/1#v15)**  *[[25:35](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1535s)]*
+**[Revelation 1:15](/bible/revelation/1#v15)**  *[[25:18](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1518s)]*
 
 > <sup>[15](/bible/revelation/1#v15)</sup> And his feet like unto fine brass, as if they burned in a furnace; and his voice as the sound of many waters.
 
 - And his feet like unto fine brass, as if they burned in a furnace: Christ's feet, like unto fine brass. That's brass right there. Do you see what happens when you burn brass? Do y'all see what color it get? Black.
 
 
-*[[26:52](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1612s)]* **In The News: A member of 2819, coming out of the church, in a clip: "He didn't show me, but it does say in the Bible he's white."** — Ask him what Bible book, chapter and verse says Christ is white. It ain't in there. And the danger behind that: this is why black men often have a low self-esteem.
+*[[26:42](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1602s)]* **In The News: A member of 2819, coming out of the church, in a clip: "He didn't show me, but it does say in the Bible he's white."** — Ask him what Bible book, chapter and verse says Christ is white. It ain't in there. And the danger behind that: this is why black men often have a low self-esteem.
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[31:37](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1897s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[32:03](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=1923s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -65,9 +65,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "persec
 - Their fear toward me is taught by the precept of men: Their fear toward God is taught by the precept of men. Now who taught them? The white man. The white man taught them how to fear God. The white man taught us this foolishness.
 
 
-*[[34:19](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2059s)]* This dude Pastor Pam, Philip Anthony Mitchell, popped up after TD Jakes was made to step down. So the elites in Christianity, white folks, called someone unheard of, someone nobody ever heard of, to fit into the equation. He was not a part of the equation at all.
+*[[34:51](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2091s)]* This dude Pastor Pam, Philip Anthony Mitchell, popped up after TD Jakes was made to step down. So the elites in Christianity, white folks, called someone unheard of, someone nobody ever heard of, to fit into the equation. He was not a part of the equation at all.
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[36:15](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2175s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[37:01](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2221s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "false-religion", "persec
 
 <div class="reading">
 
-Reading from What the president of Guinea said  *[[38:06](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2286s)]*
+Reading from What the president of Guinea said  *[[38:52](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2332s)]*
 
 > When you are praised by the colonist
 
@@ -97,23 +97,23 @@ Reading from What the president of Guinea said  *[[38:06](https://www.youtube.co
 </div>
 
 
-**[Luke 16:15](/bible/luke/16#v15)**  *[[39:04](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2344s)]*
+**[Luke 16:15](/bible/luke/16#v15)**  *[[39:34](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2374s)]*
 
 > <sup>[15](/bible/luke/16#v15)</sup> And he said unto them, Ye are they which justify yourselves before men; but God knoweth your hearts: for that which is highly esteemed among men is abomination in the sight of God.
 
 - For that which is highly esteemed among men is abomination in the sight of God: That which is highly esteemed among men, like President of Guinea said, is abomination in the sight of God.
 
 
-**[Luke 6:26](/bible/luke/6#v26)**  *[[39:59](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2399s)]*
+**[Luke 6:26](/bible/luke/6#v26)**  *[[40:46](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2446s)]*
 
 > <sup>[26](/bible/luke/6#v26)</sup> Woe unto you, when all men shall speak well of you! for so did their fathers to the false prophets.
 
 - Woe unto you, when all men shall speak well of you! for so did their fathers to the false prophets: When white folks uplift them and say this is who black people need to listen to, that means these people are bad for our people, meaning that they will suck the dirt from between the crack of a white man's toes.
 
 
-*[[43:36](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2616s)]* **The church blitz** — So now y'all know we have something called the church blitz. Let me explain a church blitz. First, we don't just run up on people. We send out emails first, followed up by phone calls to have a sitdown discussion. Here's our objective.
+*[[44:28](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2668s)]* **The church blitz** — So now y'all know we have something called the church blitz. Let me explain a church blitz. First, we don't just run up on people. We send out emails first, followed up by phone calls to have a sitdown discussion. Here's our objective.
 
-**[Micah 5:3](/bible/micah/5#v3)**  *[[44:34](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2674s)]*
+**[Micah 5:3](/bible/micah/5#v3)**  *[[44:56](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2696s)]*
 
 > <sup>[3](/bible/micah/5#v3)</sup> Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel.
 
@@ -122,7 +122,7 @@ Reading from What the president of Guinea said  *[[38:06](https://www.youtube.co
 - Then the remnant of his brethren shall return unto the children of Israel: Then the remnant of God's brethren shall return unto the children of Israel, meaning repent as the Israelites. We must return as the children of Israel.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[45:38](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2738s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[46:24](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2784s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -137,7 +137,7 @@ Reading from What the president of Guinea said  *[[38:06](https://www.youtube.co
 
 <div class="reading">
 
-Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2844s)]*
+Reading from The letter IUIC sent to 2819 church, January 10th  *[[48:07](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=2887s)]*
 
 > I would like to propose an opportunity for Israel United in Christ and the leaders of 2819 church to engage in an open dialogue regarding biblical beliefs. In a recent viral video Pastor Mitchell mentioned Hebrew Israelites. Please let me know if this opportunity interests you and we can discuss how to arrange a productive and respectful meeting. Best regards, Joseph, outreach coordinator.
 
@@ -148,14 +148,14 @@ Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https:
 
 *[[51:57](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3117s)]* **In The News: A pastor in a UPS shirt, in a clip: "Y'all are parasites... Hebrew Israelism does not exist without Christians. You need us, you need our scholarship... the original languages was Hebrew, Aramaic and Koine Greek and you would not know how to read those or even read the English without Christian scholarship."** — This is Pastor UPS. Come serve the white man, come back and serve: that's his whole message. He said we need Aramaic, we need Greek. What scripture says we need Aramaic and Greek and Latin?
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[58:01](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3481s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[58:14](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3494s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
 - Of all the tribes of the children of Israel: Let's see Christian scholarship. He said "We need them to understand the Bible." We know who the 12 tribes are. There's no Christian that can teach who the 12 tribes are. None.
 
 
-**[Psalms 83:4-6](/bible/psalms/83#v4)**  *[[58:53](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3533s)]*
+**[Psalms 83:4-6](/bible/psalms/83#v4)**  *[[59:48](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3588s)]*
 
 > <sup>[4](/bible/psalms/83#v4)</sup> They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
@@ -168,28 +168,28 @@ Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https:
 - The tabernacles of Edom, and the Ishmaelites; of Moab, and the Hagarenes: Now these nations, they can't even identify these nations. But we can. We need their scholarship to understand what this Bible is talking about?
 
 
-**[Matthew 28:19](/bible/matthew/28#v19)**  *[[1:00:43](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3643s)]*
+**[Matthew 28:19](/bible/matthew/28#v19)**  *[[1:01:43](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3703s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
 - Go ye therefore, and teach all nations: This is why he calls his church that. So Christ said "Go into all nations and teach the gospel, teach what I've commanded you." Now why did he say that?
 
 
-**[Deuteronomy 30:3](/bible/deuteronomy/30#v3)**  *[[1:01:51](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3711s)]*
+**[Deuteronomy 30:3](/bible/deuteronomy/30#v3)**  *[[1:02:23](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3743s)]*
 
 > <sup>[3](/bible/deuteronomy/30#v3)</sup> That then the Lord thy God will turn thy captivity, and have compassion upon thee, and will return and gather thee from all the nations, whither the Lord thy God hath scattered thee.
 
 - And will return and gather thee from all the nations: That's why Christ said "Go ye into all nations," cuz our people were scattered in all nations.
 
 
-**[Nehemiah 1:8](/bible/nehemiah/1#v8)**  *[[1:02:42](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3762s)]*
+**[Nehemiah 1:8](/bible/nehemiah/1#v8)**  *[[1:02:53](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3773s)]*
 
 > <sup>[8](/bible/nehemiah/1#v8)</sup> Remember, I beseech thee, the word that thou commandedst thy servant Moses, saying, If ye transgress, I will scatter you abroad among the nations:
 
 - I will scatter you abroad among the nations: That's why Christ said "Go and teach all nations," cuz we were scattered in all nations.
 
 
-**[Jeremiah 23:1-2](/bible/jeremiah/23#v1)**  *[[1:02:42](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3762s)]*
+**[Jeremiah 23:1-2](/bible/jeremiah/23#v1)**  *[[1:03:18](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3798s)]*
 
 > <sup>[1](/bible/jeremiah/23#v1)</sup> Woe be unto the pastors that destroy and scatter the sheep of my pasture! saith the Lord.
 
@@ -210,16 +210,16 @@ Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https:
 
 *[[1:05:23](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=3923s)]* **In The News: Pastor Pam, in a clip: "Stop blaming white cops for the killing of black kids. Instead teach your black children to be obedient towards authority, and I don't care if most y'all are black... not every killing of a black man was because of a bad cop."** — He used Romans 13; I'm going to put it in proper context. You will not find one sermon of Philip Anthony Mitchell condemning white people for the evil they do to black people.
 
-*[[1:07:56](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4076s)]* Tamir Rice was 12 years old when he got blasted to hell and back by a white cop. Sandra Bland. So the point is there's no rebuke for the white cops that kill young black men, but there's all this rebuke for us. But there's rebuke for young black men.
+*[[1:08:04](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4084s)]* Tamir Rice was 12 years old when he got blasted to hell and back by a white cop. Sandra Bland. So the point is there's no rebuke for the white cops that kill young black men, but there's all this rebuke for us. But there's rebuke for young black men.
 
-**[Titus 3:1](/bible/titus/3#v1)**  *[[1:09:48](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4188s)]*
+**[Titus 3:1](/bible/titus/3#v1)**  *[[1:10:25](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4225s)]*
 
 > <sup>[1](/bible/titus/3#v1)</sup> Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,
 
 - Put them in mind to be subject to principalities and powers: So we teach the young men to be subject to the powers that be. We teach the young men not to disobey lawful orders. Only disobey, listen what I'm about to say, only disobey unlawful orders that force you or me to break God's laws.
 
 
-**[Lamentations 2:13-14](/bible/lamentations/2#v13)**  *[[1:10:44](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4244s)]*
+**[Lamentations 2:13-14](/bible/lamentations/2#v13)**  *[[1:11:43](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4303s)]*
 
 > <sup>[13](/bible/lamentations/2#v13)</sup> What thing shall I take to witness for thee? what thing shall I liken to thee, O daughter of Jerusalem? what shall I equal to thee, that I may comfort thee, O virgin daughter of Zion? for thy breach is great like the sea: who can heal thee?
 
@@ -236,7 +236,7 @@ Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https:
 - And causes of banishment: By us celebrating these false burdens it causes us to be banished from the kingdom of heaven on earth. The Lord ain't playing with us.
 
 
-**[Isaiah 59:10-15](/bible/isaiah/59#v10)**  *[[1:15:08](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4508s)]*
+**[Isaiah 59:10-15](/bible/isaiah/59#v10)**  *[[1:16:50](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4610s)]*
 
 > <sup>[10](/bible/isaiah/59#v10)</sup> We grope for the wall like the blind, and we grope as if we had no eyes: we stumble at noonday as in the night; we are in desolate places as dead men.
 
@@ -268,7 +268,7 @@ Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https:
 - Thou shalt not abhor an Edomite: See, Christian, one thing you don't know about us: we obey what the Bible says. We don't hate white folks. But that don't mean we don't teach them the truth. We going to teach everybody the truth of who the are and what they have done. But the question you should ask, Christian brother, is how does God feel about them?
 
 
-**[Romans 9:13](/bible/romans/9#v13)**  *[[1:22:41](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4961s)]*
+**[Romans 9:13](/bible/romans/9#v13)**  *[[1:23:11](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=4991s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 
@@ -277,7 +277,7 @@ Reading from The letter IUIC sent to 2819 church, January 10th  *[[47:24](https:
 
 <div class="reading">
 
-Reading from Philip Anthony Mitchell's own website  *[[1:32:32](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=5552s)]*
+Reading from Philip Anthony Mitchell's own website  *[[1:33:30](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=5610s)]*
 
 > Philip Anthony Mitchell is a native of Queens, New York. Pastor Philip also holds a degree in pastoral and church leadership from Valor Christian College.
 
@@ -290,7 +290,7 @@ Reading from Philip Anthony Mitchell's own website  *[[1:32:32](https://www.yout
 </div>
 
 
-**[Ezekiel 7:21-24](/bible/ezekiel/7#v21)**  *[[1:38:26](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=5906s)]*
+**[Ezekiel 7:21-24](/bible/ezekiel/7#v21)**  *[[1:39:15](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=5955s)]*
 
 > <sup>[21](/bible/ezekiel/7#v21)</sup> And I will give it into the hands of the strangers for a prey, and to the wicked of the earth for a spoil; and they shall pollute it.
 
@@ -318,7 +318,7 @@ Reading from Philip Anthony Mitchell's own website  *[[1:32:32](https://www.yout
 - And thou shalt die in a polluted land: That's America and these other lands that we grow up in. These are the polluted lands we die in.
 
 
-**[Isaiah 44:1](/bible/isaiah/44#v1)**  *[[1:54:56](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=6896s)]*
+**[Isaiah 44:1](/bible/isaiah/44#v1)**  *[[1:56:15](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=6975s)]*
 
 > <sup>[1](/bible/isaiah/44#v1)</sup> Yet now hear, O Jacob my servant; and Israel, whom I have chosen:
 
@@ -327,7 +327,7 @@ Reading from Philip Anthony Mitchell's own website  *[[1:32:32](https://www.yout
 
 <div class="reading">
 
-Reading from *Chosen People from the Caucasus* by Michael Bradley, pp. 197, 230, 232  *[[1:55:56](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=6956s)]*
+Reading from *Chosen People from the Caucasus* by Michael Bradley, pp. 197, 230, 232  *[[1:57:39](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=7059s)]*
 
 > The essential point is that these Ashkenazim, the Jewry of Eastern Europe and the prime victims of Hitler's Holocaust, were descendants of Khazar tribespeople. They were converts to Judaism. They have no historical or genetic connection with the biblical Jews of Palestine at all.
 
@@ -340,7 +340,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, pp. 197, 230,
 </div>
 
 
-**[Jeremiah 6:13](/bible/jeremiah/6#v13)**  *[[2:01:55](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=7315s)]*
+**[Jeremiah 6:13](/bible/jeremiah/6#v13)**  *[[2:02:25](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=7345s)]*
 
 > <sup>[13](/bible/jeremiah/6#v13)</sup> For from the least of them even unto the greatest of them every one is given to covetousness; and from the prophet even unto the priest every one dealeth falsely.
 
@@ -399,7 +399,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, pp. 197, 230,
 - And them that dwell in heaven: That's the angels. So what did Rome do? They said that God and Christ are Caucasians. They said that the Israelites are Caucasians. They said the angels in heaven above are Caucasians.
 
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[2:12:58](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=7978s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[2:13:18](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=7998s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -418,7 +418,7 @@ Reading from *Chosen People from the Caucasus* by Michael Bradley, pp. 197, 230,
 
 <div class="reading">
 
-Reading from Bust of the Savior, posed for by Cesare Borgia  *[[2:14:56](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8096s)]*
+Reading from Bust of the Savior, posed for by Cesare Borgia  *[[2:15:34](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8134s)]*
 
 > Bust of the Savior, posed for by Cesare Borgia.
 
@@ -448,7 +448,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:16:05](https://www.yo
 
 <div class="reading">
 
-Reading from *The Image of the Black in Western Art*  *[[2:20:55](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8455s)]*
+Reading from *The Image of the Black in Western Art*  *[[2:22:06](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8526s)]*
 
 > 145, altarpiece of the high altar, wings closed. 146, St. Maurice, statue from niche in the central panel of the altarpiece of the high altar.
 
@@ -461,7 +461,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:20:55](https://www.yo
 </div>
 
 
-**[Genesis 25:25](/bible/genesis/25#v25)**  *[[2:23:07](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8587s)]*
+**[Genesis 25:25](/bible/genesis/25#v25)**  *[[2:23:36](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8616s)]*
 
 > <sup>[25](/bible/genesis/25#v25)</sup> And the first came out red, all over like an hairy garment; and they called his name Esau.
 
@@ -470,7 +470,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:20:55](https://www.yo
 
 <div class="reading">
 
-Reading from *The Image of the Black in Western Art*, part two  *[[2:24:05](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8645s)]*
+Reading from *The Image of the Black in Western Art*, part two  *[[2:24:12](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=8652s)]*
 
 > 48, fabulous figures and black men marching toward the Antichrist.
 
@@ -483,7 +483,7 @@ Reading from *The Image of the Black in Western Art*, part two  *[[2:24:05](http
 </div>
 
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[2:32:27](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9147s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[2:33:09](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9189s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -501,40 +501,40 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
 </div>
 
 
-**[Revelation 13:7](/bible/revelation/13#v7)**  *[[2:34:24](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9264s)]*
+**[Revelation 13:7](/bible/revelation/13#v7)**  *[[2:35:04](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9304s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
 - And it was given unto him to make war with the saints, and to overcome them: This is how they overcame us. They chased us out of Spain and Portugal. Some of us they captured, some of us fled to Africa and they caught us. They used some Nilotic Hamite chiefs to capture us.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[2:36:31](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9391s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[2:36:38](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9398s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - That all these curses shall come upon thee, and overtake thee: A precept with Revelation 13:7 is Deuteronomy 28:15. So for breaking God's commandments, curses will come upon us.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[2:36:31](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9391s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[2:36:58](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9418s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[2:36:31](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9391s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[2:37:12](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9432s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - And thou shalt become an astonishment, a proverb, and a byword, among all nations: Meaning we would lose our identity. We would be renamed, relabeled. That's how we got these funky names: African-American, Jamaican, Haitian, Puerto Rican, Mexican. The white man put those names on us.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:37:25](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9445s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:37:43](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9463s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - And he shall put a yoke of iron upon thy neck: Now in order for any Christian pastor to say that did not happen to our people, they'd have to prove slavery never existed. Hey Pastor Pam, Philip Anthony Mitchell, since Christ and his people ain't black, who fits these curses we're reading about?
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:38:15](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9495s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:38:49](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9529s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -543,7 +543,7 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
 - And no man shall buy you: Meaning no man shall redeem us. No man shall save us from the condition God put us in. And if that didn't happen to us, show us who it happened to.
 
 
-**[Revelation 13:7-10](/bible/revelation/13#v7)**  *[[2:39:09](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9549s)]*
+**[Revelation 13:7-10](/bible/revelation/13#v7)**  *[[2:40:07](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9607s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -560,7 +560,7 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
 - He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword: Verse 10 is the judgment for verse 7. This is how they overcame us: they led us into captivity. Shall go into captivity: that's the judgment. He that killeth with the sword: that's how they overcame us. Must be killed with the sword: that is the judgment.
 
 
-**[Psalms 149:7-9](/bible/psalms/149#v7)**  *[[2:42:58](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9778s)]*
+**[Psalms 149:7-9](/bible/psalms/149#v7)**  *[[2:43:10](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9790s)]*
 
 > <sup>[7](/bible/psalms/149#v7)</sup> To execute vengeance upon the heathen, and punishments upon the people;
 
@@ -579,7 +579,7 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
 - This honour have all his saints: God says that's an honor. To conquer and enslave your enemies is an honor.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:43:45](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9825s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:44:23](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9863s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -594,7 +594,7 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
 - And they shall take them captives, whose captives they were; and they shall rule over their oppressors: These verses, these chapters, Christians don't want to deal with, and if they attempt it they will twist it around: oh, it already happened.
 
 
-**[1 Timothy 4:1-5](/bible/1-timothy/4#v1)**  *[[2:45:24](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9924s)]*
+**[1 Timothy 4:1-5](/bible/1-timothy/4#v1)**  *[[2:46:00](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=9960s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -627,7 +627,7 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
     So this is how we sanctify ourselves: to make a difference between the unclean and the clean, and between the beasts that may be eaten and the beasts that may not be eaten.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:49:50](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10190s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:50:37](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10237s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -636,7 +636,7 @@ Reading from Slavery in Spain (Wikipedia)  *[[2:34:24](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10243s)]*
+Reading from Man-made religions  *[[2:50:55](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10255s)]*
 
 > Father of the transatlantic slave trade, Pope Nicholas V.
 
@@ -653,7 +653,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 </div>
 
 
-**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[3:01:21](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10881s)]*
+**[2 Peter 2:1-2](/bible/2-peter/2#v1)**  *[[3:01:52](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10912s)]*
 
 > <sup>[1](/bible/2-peter/2#v1)</sup> But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.
 
@@ -666,7 +666,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - By reason of whom the way of truth shall be evil spoken of: They speak against the truth that we teach. Black Christ? Nope, that's wrong. Keep the commandments? Nope, that's wrong. That's what they say.
 
 
-**[Matthew 7:15](/bible/matthew/7#v15)**  *[[3:02:55](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=10975s)]*
+**[Matthew 7:15](/bible/matthew/7#v15)**  *[[3:03:23](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11003s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
@@ -675,7 +675,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - But inwardly they are ravening wolves: Their goal, their objective is to get you not to keep the commandments. Their objective is to teach that you're not the Israelites, that you're just a black guy or black woman in America, and you must follow the white man. Ezekiel is going to break it down for us.
 
 
-**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[3:03:49](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11029s)]*
+**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[3:04:17](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11057s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -688,7 +688,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - Her princes in the midst thereof are like wolves ravening the prey: Oh, so that's explaining what Christ said: they are like wolves.
 
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[3:05:23](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11123s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[3:05:50](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11150s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -697,7 +697,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - But Israel doth not know, my people doth not consider: Meaning the real Israelites would lose their identity. They would forget who they are, who their God is, what their homeland is.
 
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[3:07:00](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11220s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[3:07:36](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11256s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
@@ -706,14 +706,14 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - The love of many shall wax cold: Many going to hate the Bible.
 
 
-**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[3:07:43](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11263s)]*
+**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[3:08:19](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11299s)]*
 
 > <sup>[2](/bible/2-esdras/5#v2)</sup> But iniquity shall be increased above that which now thou seest, or that thou hast heard long ago.
 
 - But iniquity shall be increased above that which now thou seest, or that thou hast heard long ago: That's what Christ said: iniquity shall be increased. So the angel's telling Ezra it's going to get so bad on the planet earth, more than you've ever heard of. You're going to see men transform into women, women transforming into men.
 
 
-**[2 Esdras 14:15-16](/bible/2-esdras/14#v15)**  *[[3:08:38](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11318s)]*
+**[2 Esdras 14:15-16](/bible/2-esdras/14#v15)**  *[[3:09:17](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11357s)]*
 
 > <sup>[15](/bible/2-esdras/14#v15)</sup> And set aside the thoughts that are most heavy unto thee, and haste thee to flee from these times.
 
@@ -724,7 +724,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - For yet greater evils than those which thou hast seen happen shall be done hereafter: So again the angel's reminding Ezra there's going to be worse things that happen on this earth.
 
 
-**[Matthew 5:17-19](/bible/matthew/5#v17)**  *[[3:09:35](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11375s)]*
+**[Matthew 5:17-19](/bible/matthew/5#v17)**  *[[3:10:09](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11409s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -741,7 +741,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - But whosoever shall do and teach them, the same shall be called great in the kingdom of heaven: Do and teach the commandments.
 
 
-**[Matthew 19:17-19](/bible/matthew/19#v17)**  *[[3:10:29](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11429s)]*
+**[Matthew 19:17-19](/bible/matthew/19#v17)**  *[[3:11:27](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11487s)]*
 
 > <sup>[17](/bible/matthew/19#v17)</sup> And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
 
@@ -756,14 +756,14 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - Honour thy father and thy mother: and, Thou shalt love thy neighbour as thyself: I remember a brother said "Well look, Christ didn't mention remember the Sabbath day to keep it holy, so that means we don't have to keep it." Really? But he didn't mention the first three either: thou shall have no other gods before me, don't worship any idols or images, and don't take the name of your God in vain. He gave an abbreviated list.
 
 
-**[Ephesians 2:20](/bible/ephesians/2#v20)**  *[[3:12:58](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11578s)]*
+**[Ephesians 2:20](/bible/ephesians/2#v20)**  *[[3:13:21](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11601s)]*
 
 > <sup>[20](/bible/ephesians/2#v20)</sup> And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;
 
 - And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone: So our teachings, brothers and sisters, must be built upon the foundation of the apostles and prophets.
 
 
-**[Acts 24:14](/bible/acts/24#v14)**  *[[3:12:58](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11578s)]*
+**[Acts 24:14](/bible/acts/24#v14)**  *[[3:13:52](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11632s)]*
 
 > <sup>[14](/bible/acts/24#v14)</sup> But this I confess unto thee, that after the way which they call heresy, so worship I the God of my fathers, believing all things which are written in the law and in the prophets:
 
@@ -772,7 +772,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - Believing all things which are written in the law and in the prophets: What are Christians going to do with that? Because Christians don't believe no law and they don't believe what the prophets say.
 
 
-**[Acts 24:5](/bible/acts/24#v5)**  *[[3:14:10](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11650s)]*
+**[Acts 24:5](/bible/acts/24#v5)**  *[[3:14:39](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11679s)]*
 
 > <sup>[5](/bible/acts/24#v5)</sup> For we have found this man a pestilent fellow, and a mover of sedition among all the Jews throughout the world, and a ringleader of the sect of the Nazarenes:
 
@@ -781,7 +781,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 - And a ringleader of the sect of the Nazarenes: Talking about Paul.
 
 
-**[Acts 28:23](/bible/acts/28#v23)**  *[[3:17:09](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11829s)]*
+**[Acts 28:23](/bible/acts/28#v23)**  *[[3:17:17](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=11837s)]*
 
 > <sup>[23](/bible/acts/28#v23)</sup> And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening.
 
@@ -792,7 +792,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 
 *[[3:20:27](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=12027s)]* **In The News: Senator Ted Cruz, in a clip with Tucker Carlson: "Growing up in Sunday school I was taught from the Bible, those who bless Israel will be blessed and those who curse Israel will be cursed... we are commanded as Christians to support the government of Israel."** — He embarrassed the hell out of Senator Ted Cruz. I'm going to show you that when the Bible talks about blessing Israel, it's talking about the 12 tribes of Israel, and the 12 tribes ain't over there in the land.
 
-**[Numbers 24:8-9](/bible/numbers/24#v8)**  *[[3:21:37](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=12097s)]*
+**[Numbers 24:8-9](/bible/numbers/24#v8)**  *[[3:22:29](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=12149s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
@@ -807,7 +807,7 @@ Reading from Man-made religions  *[[2:50:43](https://www.youtube.com/watch?v=4p4
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 22-23  *[[3:29:21](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=12561s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 22-23  *[[3:29:59](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=12599s)]*
 
 > People against whom the Lord has indignation forever, Malachi 1:4. This hatred by God towards Esau is an attribute that the human heart cannot accept or embrace, and therefore many will try to explain it away.
 
@@ -820,7 +820,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 22-23  *[[3:29:21](h
 </div>
 
 
-**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[3:36:10](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=12970s)]*
+**[Matthew 24:29-31](/bible/matthew/24#v29)**  *[[3:37:01](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=13021s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -839,7 +839,7 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 22-23  *[[3:29:21](h
 
 ## In Closing
 
-*[[3:38:11](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=13091s)]* 12 tribes, 12 tribes, 12 tribes. And with that we say shalom.
+*[[3:38:42](https://www.youtube.com/watch?v=4p4bPtnvnFc&t=13122s)]* 12 tribes, 12 tribes, 12 tribes. And with that we say shalom.
 
 ---
 

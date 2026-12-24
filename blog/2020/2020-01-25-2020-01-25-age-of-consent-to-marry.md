@@ -21,17 +21,17 @@ tags: ["IUIC in the ClassRoom", "marriage-family"]
 
 ## Scriptures Opened
 
-*[[15:54](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=954s)]* So that being said, let's stick to the issue of how old should we consent to. What does the Bible say about the age of consent and what is the right thing to do? Let's get out of the way right away: the Bible does not give any age where someone can marry. Let's get that out of the way right away.
+*[[16:34](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=994s)]* So that being said, let's stick to the issue of how old should we consent to. What does the Bible say about the age of consent and what is the right thing to do? Let's get out of the way right away: the Bible does not give any age where someone can marry. Let's get that out of the way right away.
 
-*[[21:42](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1302s)]* I heard words that the age of consent for marriage is ten years old. How many of you agree with that, yes or no? A ten years old, a young girl, to have sexual relations? I'll wait for your answers.
+*[[22:08](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1328s)]* I heard words that the age of consent for marriage is ten years old. How many of you agree with that, yes or no? A ten years old, a young girl, to have sexual relations? I'll wait for your answers.
 
-*[[23:32](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1412s)]* There's no biblical writings that say what age Mary was when she was having sexual relations, cuz a lot of people are using that. And where did they get that from? Esau. There's nothing in the Bible that says that Mary was 10, 12, 14, 15, 16, 17.
+*[[23:39](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1419s)]* There's no biblical writings that say what age Mary was when she was having sexual relations, cuz a lot of people are using that. And where did they get that from? Esau. There's nothing in the Bible that says that Mary was 10, 12, 14, 15, 16, 17.
 
 *[[25:20](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1520s)]* I'm here to teach the believers in this truth and to straighten their minds out. There's a lot of lies going on. So as I said before, if any of you could present anything biblically that shows me that teenagers were engaged in sexual relations, bring your proof, I'll bring it up here, we'll go over it and we'll examine it. It's all speculation.
 
 <div class="reading">
 
-Reading from *Book of Jasher*  *[[26:24](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1584s)]*
+Reading from *Book of Jasher*  *[[27:22](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1642s)]*
 
 > she was a virgin and Rebecca was 10 years old in those days
 
@@ -40,11 +40,11 @@ Reading from *Book of Jasher*  *[[26:24](https://www.youtube.com/watch?v=z-k6aXe
 </div>
 
 
-*[[29:43](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1783s)]* **The King James 1611** — Now let's rip something apart right now. Could you go online and bring up the oldest translation of the King James Bible from 1611? We gotta put this to bed right now. I want to see the contents.
+*[[30:39](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1839s)]* **The King James 1611** — Now let's rip something apart right now. Could you go online and bring up the oldest translation of the King James Bible from 1611? We gotta put this to bed right now. I want to see the contents.
 
-*[[32:02](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1922s)]* This is an old one from 400 years ago. No Jubilee, none of that stuff. And it got the Apocrypha there. We could trace the Apocrypha back all the way to the 1600s.
+*[[32:35](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=1955s)]* This is an old one from 400 years ago. No Jubilee, none of that stuff. And it got the Apocrypha there. We could trace the Apocrypha back all the way to the 1600s.
 
-**[Joshua 10:13](/bible/joshua/10#v13)**  *[[38:30](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2310s)]*
+**[Joshua 10:13](/bible/joshua/10#v13)**  *[[39:10](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2350s)]*
 
 > <sup>[13](/bible/joshua/10#v13)</sup> And the sun stood still, and the moon stayed, until the people had avenged themselves upon their enemies. Is not this written in the book of Jasher? So the sun stood still in the midst of heaven, and hasted not to go down about a whole day.
 
@@ -53,7 +53,7 @@ Reading from *Book of Jasher*  *[[26:24](https://www.youtube.com/watch?v=z-k6aXe
 - Is not this written in the book of Jasher: Reading the Bible for 23 years, I didn't know that.
 
 
-**[2 Samuel 1:18](/bible/2-samuel/1#v18)**  *[[39:27](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2367s)]*
+**[2 Samuel 1:18](/bible/2-samuel/1#v18)**  *[[40:27](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2427s)]*
 
 > <sup>[18](/bible/2-samuel/1#v18)</sup> (Also he bade them teach the children of Judah the use of the bow: behold, it is written in the book of Jasher.)
 
@@ -62,9 +62,9 @@ Reading from *Book of Jasher*  *[[26:24](https://www.youtube.com/watch?v=z-k6aXe
 - behold, it is written in the book of Jasher: So I guess there must be a book of Jasher, right? So what did they do after that? They went on Google, since there's no record of one, and whatever the white man put together they read it and brought it back to the people, and I'm gonna prove to you that's what you did.
 
 
-*[[41:00](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2460s)]* You have to understand: I don't come from Google. I didn't learn on the internet. When I first was learning there was no internet. Black people didn't have computers in their house.
+*[[41:09](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2469s)]* You have to understand: I don't come from Google. I didn't learn on the internet. When I first was learning there was no internet. Black people didn't have computers in their house.
 
-**[2 Chronicles 9:29](/bible/2-chronicles/9#v29)**  *[[41:44](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2504s)]*
+**[2 Chronicles 9:29](/bible/2-chronicles/9#v29)**  *[[42:33](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2553s)]*
 
 > <sup>[29](/bible/2-chronicles/9#v29)</sup> Now the rest of the acts of Solomon, first and last, are they not written in the book of Nathan the prophet, and in the prophecy of Ahijah the Shilonite, and in the visions of Iddo the seer against Jeroboam the son of Nebat?
 
@@ -75,7 +75,7 @@ Reading from *Book of Jasher*  *[[26:24](https://www.youtube.com/watch?v=z-k6aXe
 
 <div class="reading">
 
-Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2612s)]*
+Reading from Wikipedia, on the book of Nathan the prophet  *[[43:30](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2610s)]*
 
 > The book of Nathan the Prophet and the history of Nathan the Prophet are among the lost books of the Tanakh
 
@@ -92,9 +92,9 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 </div>
 
 
-*[[44:27](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2667s)]* So let me explain to you some history that a lot of you don't know, that you're gonna learn tonight. Y'all need to challenge any Israelite teacher that's using these lying books. Yes, it speaks about a book of Nathan and it speaks about a book of Jasher, but do the Israelites have these books, is the question. So this history is gonna clear up why books are written about in the Bible but we don't have them in our hands physically today.
+*[[45:05](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2705s)]* So let me explain to you some history that a lot of you don't know, that you're gonna learn tonight. Y'all need to challenge any Israelite teacher that's using these lying books. Yes, it speaks about a book of Nathan and it speaks about a book of Jasher, but do the Israelites have these books, is the question. So this history is gonna clear up why books are written about in the Bible but we don't have them in our hands physically today.
 
-**[Jeremiah 36:1-4](/bible/jeremiah/36#v1)**  *[[47:30](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2850s)]*
+**[Jeremiah 36:1-4](/bible/jeremiah/36#v1)**  *[[47:53](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=2873s)]*
 
 > <sup>[1](/bible/jeremiah/36#v1)</sup> And it came to pass in the fourth year of Jehoiakim the son of Josiah king of Judah, that this word came unto Jeremiah from the Lord, saying,
 
@@ -117,7 +117,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - Then Jeremiah called Baruch the son of Neriah: God put the spirit on Jeremiah to speak and Baruch documented it.
 
 
-**[Jeremiah 36:23-26](/bible/jeremiah/36#v23)**  *[[53:53](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=3233s)]*
+**[Jeremiah 36:23-26](/bible/jeremiah/36#v23)**  *[[56:16](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=3376s)]*
 
 > <sup>[23](/bible/jeremiah/36#v23)</sup> And it came to pass, that when Jehudi had read three or four leaves, he cut it with the penknife, and cast it into the fire that was on the hearth, until all the roll was consumed in the fire that was on the hearth.
 
@@ -165,7 +165,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - and his dead body shall be cast out in the day: You're gonna die.
 
 
-**[Lamentations 2:9](/bible/lamentations/2#v9)**  *[[1:08:48](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=4128s)]*
+**[Lamentations 2:9](/bible/lamentations/2#v9)**  *[[1:09:06](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=4146s)]*
 
 > <sup>[9](/bible/lamentations/2#v9)</sup> Her gates are sunk into the ground; he hath destroyed and broken her bars: her king and her princes are among the Gentiles: the law is no more; her prophets also find no vision from the Lord.
 
@@ -201,7 +201,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - But if I have found grace before thee: The people who are teaching you the laws, because they found grace in the sight of the Most High. The Most High saw something in them, then he said I could work with this brother, so he send the Holy Ghost in to them.
 
 
-**[1 Maccabees 1:56-57](/bible/1-maccabees/1#v56)**  *[[1:23:33](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=5013s)]*
+**[1 Maccabees 1:56-57](/bible/1-maccabees/1#v56)**  *[[1:25:45](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=5145s)]*
 
 > <sup>[56](/bible/1-maccabees/1#v56)</sup> And when they had rent in pieces the books of the law which they found, they burnt them with fire.
 
@@ -216,14 +216,14 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - the king's commandment was, that they should put him to death: Kill him. So that's why the books became scarce. That's why the books became rare. They didn't have Wikipedia like you, didn't have mass ways to store this information.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:29:03](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=5343s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:29:36](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=5376s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images: So that's proof that they were altering the writings. That's where you get iconoclasm. That's why they sat down hard and said we're gonna change Jesus from a black man and let them have white skin, blond hair and blue eyes. Whatever they did keep of the Bible, they put their images in there.
 
 
-**[Ezekiel 28:2-5](/bible/ezekiel/28#v2)**  *[[1:31:39](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=5499s)]*
+**[Ezekiel 28:2-5](/bible/ezekiel/28#v2)**  *[[1:33:00](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=5580s)]*
 
 > <sup>[2](/bible/ezekiel/28#v2)</sup> Son of man, say unto the prince of Tyrus, Thus saith the Lord God; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God:
 
@@ -248,7 +248,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - By thy great wisdom and by thy traffick hast thou increased thy riches: What were they trafficking? Black people. Slaves. They weren't trafficking Israelites, because you people were reduced to nothing, and they said no, we ain't calling you Israelites, we calling you black people.
 
 
-**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[1:40:08](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6008s)]*
+**[Jeremiah 10:1-2](/bible/jeremiah/10#v1)**  *[[1:40:19](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6019s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -261,9 +261,9 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - for the heathen are dismayed at them: So they're gonna put laws in each state. The Bible says don't copy what the heathen is doing. You can't find no age in the Bible. Don't be confused.
 
 
-*[[1:42:33](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6153s)]* Ain't nothing that I see in a child, other than the beauty or an attraction to them, to say that I want to be with them, because their mind is not developed. They don't know nothing yet.
+*[[1:42:40](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6160s)]* Ain't nothing that I see in a child, other than the beauty or an attraction to them, to say that I want to be with them, because their mind is not developed. They don't know nothing yet.
 
-**[Psalms 94:20-23](/bible/psalms/94#v20)**  *[[1:45:25](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6325s)]*
+**[Psalms 94:20-23](/bible/psalms/94#v20)**  *[[1:46:11](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6371s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -290,7 +290,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - and shall cut them off in their own wickedness: He's gonna cut you off in your wickedness. Just because there's laws that say you could do it, that don't mean it's right.
 
 
-**[Judges 11:36-39](/bible/judges/11#v36)**  *[[1:52:20](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6740s)]*
+**[Judges 11:36-39](/bible/judges/11#v36)**  *[[1:53:49](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=6829s)]*
 
 > <sup>[36](/bible/judges/11#v36)</sup> And she said unto him, My father, if thou hast opened thy mouth unto the Lord, do to me according to that which hath proceeded out of thy mouth; forasmuch as the Lord hath taken vengeance for thee of thine enemies, even of the children of Ammon.
 
@@ -309,7 +309,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - and she knew no man: Respect to her father and to God was so great, she left for two months crying, and knowing that she'll never be held by a man. I'm only bringing this out to show you the mindset of how far our daughters' minds are gone now. You don't value yourself. You don't understand how important it is for you to do things thus saith the Lord, because you so disconnected from this Bible and from God.
 
 
-**[Sirach 42:9-10](/bible/sirach/42#v9)**  *[[1:57:48](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=7068s)]*
+**[Sirach 42:9-10](/bible/sirach/42#v9)**  *[[1:58:48](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=7128s)]*
 
 > <sup>[9](/bible/sirach/42#v9)</sup> The father waketh for the daughter, when no man knoweth; and the care for her taketh away sleep: when she is young, lest she pass away the flower of her age; and being married, lest she should be hated:
 
@@ -328,9 +328,9 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - In her virginity, lest she should be defiled and gotten with child in her father's house: So you go back to your father with that kid, which a lot of you woman went through, and that's not normal. And I'm not blaming none of you, because we all suffer from the curse of slavery. The first thing he did was attack husband and wife, the most dangerous force known to mankind. He attacked the marriage.
 
 
-*[[2:15:05](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8105s)]* Marriages were arranged. They were arranged. It's nothing like what you see right now. So we didn't have to give no age.
+*[[2:15:50](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8150s)]* Marriages were arranged. They were arranged. It's nothing like what you see right now. So we didn't have to give no age.
 
-**[Deuteronomy 22:13-15](/bible/deuteronomy/22#v13)**  *[[2:16:55](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8215s)]*
+**[Deuteronomy 22:13-15](/bible/deuteronomy/22#v13)**  *[[2:17:43](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8263s)]*
 
 > <sup>[13](/bible/deuteronomy/22#v13)</sup> If any man take a wife, and go in unto her, and hate her,
 
@@ -345,7 +345,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - unto the elders of the city in the gate: And everybody got to be in her business.
 
 
-**[Genesis 34:1-4](/bible/genesis/34#v1)**  *[[2:22:48](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8568s)]*
+**[Genesis 34:1-4](/bible/genesis/34#v1)**  *[[2:23:43](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8623s)]*
 
 > <sup>[1](/bible/genesis/34#v1)</sup> And Dinah the daughter of Leah, which she bare unto Jacob, went out to see the daughters of the land.
 
@@ -366,7 +366,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - Get me this damsel to wife: Now he tells his father to go talk to her father, to show you that you couldn't just take a woman.
 
 
-**[Genesis 34:7-8](/bible/genesis/34#v7)**  *[[2:27:38](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8858s)]*
+**[Genesis 34:7-8](/bible/genesis/34#v7)**  *[[2:27:33](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=8853s)]*
 
 > <sup>[7](/bible/genesis/34#v7)</sup> And the sons of Jacob came out of the field when they heard it: and the men were grieved, and they were very wroth, because he had wrought folly in Israel in lying with Jacob’s daughter; which thing ought not to be done.
 
@@ -381,7 +381,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - The soul of my son Shechem longeth for your daughter: I pray you give her him to wife: So the father had to come and ask permission, and we're not doing that now.
 
 
-*[[2:30:16](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9016s)]* I'm not talking to you black people. I'm talking to you repenting Israelites. You're not just some part of somebody that people could just use you and cast you to the side. You're precious in God's sight, in his eyes.
+*[[2:30:26](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9026s)]* I'm not talking to you black people. I'm talking to you repenting Israelites. You're not just some part of somebody that people could just use you and cast you to the side. You're precious in God's sight, in his eyes.
 
 **[Genesis 34:25](/bible/genesis/34#v25)**  *[[2:34:59](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9299s)]*
 
@@ -390,7 +390,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - Simeon and Levi, Dinah's brethren, took each man his sword, and came upon the city boldly, and slew all the males: Simeon and Levi was in the spirit. They say, y'all gotta pay. My sister is more valuable than your cattle, your cows and everything. You didn't follow the proper protocol, and you must pay with your life.
 
 
-**[Judges 14:2-3](/bible/judges/14#v2)**  *[[2:37:45](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9465s)]*
+**[Judges 14:2-3](/bible/judges/14#v2)**  *[[2:38:27](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9507s)]*
 
 > <sup>[2](/bible/judges/14#v2)</sup> And he came up, and told his father and his mother, and said, I have seen a woman in Timnath of the daughters of the Philistines: now therefore get her for me to wife.
 
@@ -403,7 +403,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - for she pleaseth me well: He just was lusting after her.
 
 
-**[Numbers 1:3](/bible/numbers/1#v3)**  *[[2:41:32](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9692s)]*
+**[Numbers 1:3](/bible/numbers/1#v3)**  *[[2:41:58](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=9718s)]*
 
 > <sup>[3](/bible/numbers/1#v3)</sup> From twenty years old and upward, all that are able to go forth to war in Israel: thou and Aaron shall number them by their armies.
 
@@ -419,7 +419,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - he is of age; ask him: he shall speak for himself: So there is a age that you could tell where your child is mature enough where they can speak for themselves. So they did have in Israel where a child was mature enough to answer for himself. The same thing was in war: if you could go and put your life on the line and die, you should be old enough. They said in the Bible, he's of age, go ask him.
 
 
-**[2 Esdras 5:52-54](/bible/2-esdras/5#v52)**  *[[2:49:20](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=10160s)]*
+**[2 Esdras 5:52-54](/bible/2-esdras/5#v52)**  *[[2:50:51](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=10251s)]*
 
 > <sup>[52](/bible/2-esdras/5#v52)</sup> Say unto her, Wherefore are not they whom thou hast now brought forth like those that were before, but less of stature?
 
@@ -434,7 +434,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - how that ye are less of stature than those that were before you: The human beings before us were better. They may have had harsh conditions, but these are the worst men that we have now. These are the worst human beings on the earth now, and we're the dregs. So don't get it twisted.
 
 
-**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[2:52:42](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=10362s)]*
+**[Exodus 22:16-17](/bible/exodus/22#v16)**  *[[2:53:44](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=10424s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 
@@ -451,7 +451,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - he shall pay money according to the dowry of virgins: You got to pay money because it was valued. You can't just take my daughter like that. And the father can look at you and say, you a lowlife and I don't like you.
 
 
-**[2 Timothy 3:1-6](/bible/2-timothy/3#v1)**  *[[2:55:00](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=10500s)]*
+**[2 Timothy 3:1-6](/bible/2-timothy/3#v1)**  *[[2:55:51](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=10551s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
@@ -488,7 +488,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - led away with divers lusts: They're gonna use you and manipulate you, and they don't care how old you are.
 
 
-**[Exodus 22:22-23](/bible/exodus/22#v22)**  *[[3:06:26](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=11186s)]*
+**[Exodus 22:22-23](/bible/exodus/22#v22)**  *[[3:07:19](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=11239s)]*
 
 > <sup>[22](/bible/exodus/22#v22)</sup> Ye shall not afflict any widow, or fatherless child.
 
@@ -501,7 +501,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - I will surely hear their cry: God says he'll hear you.
 
 
-**[Isaiah 1:23-26](/bible/isaiah/1#v23)**  *[[3:09:50](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=11390s)]*
+**[Isaiah 1:23-26](/bible/isaiah/1#v23)**  *[[3:10:34](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=11434s)]*
 
 > <sup>[23](/bible/isaiah/1#v23)</sup> Thy princes are rebellious, and companions of thieves: every one loveth gifts, and followeth after rewards: they judge not the fatherless, neither doth the cause of the widow come unto them.
 
@@ -536,14 +536,14 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 
 *[[3:21:37](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12097s)]* Like I said, I'm not getting into that man's personal business. I don't know him. I don't know his situation. I'm not making no attacks against him.
 
-**[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[3:23:28](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12208s)]*
+**[Isaiah 34:8](/bible/isaiah/34#v8)**  *[[3:23:58](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12238s)]*
 
 > <sup>[8](/bible/isaiah/34#v8)</sup> For it is the day of the Lord’s vengeance, and the year of recompences for the controversy of Zion.
 
 - for the controversy of Zion: They're fighting now over Mount Zion. So it's when the Lord decides the controversy now is who are the Israelites, as the day that's coming when the Lord is gonna make it clear who the Israelites are. And no media, no television, no radio, no lying news report, no black Hebrew Israelites are gonna stop that declaration from the Lord.
 
 
-**[1 Corinthians 7:9](/bible/1-corinthians/7#v9)**  *[[3:25:38](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12338s)]*
+**[1 Corinthians 7:9](/bible/1-corinthians/7#v9)**  *[[3:26:31](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12391s)]*
 
 > <sup>[9](/bible/1-corinthians/7#v9)</sup> But if they cannot contain, let them marry: for it is better to marry than to burn.
 
@@ -552,7 +552,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 - for it is better to marry than to burn: You lie. It's not what it said there. He just was telling you the ones that's battling with the lusts. He says, look, if you can't, and you decide that you want to get married, you can do it.
 
 
-**[Ruth 3:4](/bible/ruth/3#v4)**  *[[3:30:48](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12648s)]*
+**[Ruth 3:4](/bible/ruth/3#v4)**  *[[3:32:18](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12738s)]*
 
 > <sup>[4](/bible/ruth/3#v4)</sup> And it shall be, when he lieth down, that thou shalt mark the place where he shall lie, and thou shalt go in, and uncover his feet, and lay thee down; and he will tell thee what thou shalt do.
 
@@ -570,7 +570,7 @@ Reading from Wikipedia, on the book of Nathan the prophet  *[[43:32](https://www
 
 ## In Closing
 
-*[[3:18:11](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=11891s)]* I had a lot more, but I got the heat off my chest I wanted to get off. I'm gonna save some more in case I see another demon. I think I made my point. If you don't have an argument from the Bible, you wasting your time. Show me the book of Nathan and the writings that Jeremiah had. So I'll give you a lot to think on. I'm gonna let you go.
+*[[3:32:18](https://www.youtube.com/watch?v=z-k6aXeZDEs&t=12738s)]* I had a lot more, but I got the heat off my chest I wanted to get off. I'm gonna save some more in case I see another demon. I think I made my point. If you don't have an argument from the Bible, you wasting your time. Show me the book of Nathan and the writings that Jeremiah had. So I'll give you a lot to think on. I'm gonna let you go.
 
 ---
 

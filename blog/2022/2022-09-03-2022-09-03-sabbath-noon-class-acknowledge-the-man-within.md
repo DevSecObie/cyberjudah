@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "faith", "sabbath"]
 
 ## Introduction
 
-*[[8:01](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=481s)]* Shalom, family. Christ bless you all out there, somewhere in a good spirit. This is the Sabbath day. Everybody should be in a good spirit today, as every day, if you understand scripture. This class is all about going deep within. Unless you confess, unless you confess to yourself, you are destroyed. You will never heal from whatever sickness that's inside you, you understand. You have to confess. None of us want to stand up and say we was the chief. That's only you can bring you to the shame. Always remember that, family. I hope this class helped you out in this movement, you know, keeping the commandment in the faith of Christ.
+*[[8:39](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=519s)]* Shalom, family. Christ bless you all out there, somewhere in a good spirit. This is the Sabbath day. Everybody should be in a good spirit today, as every day, if you understand scripture. This class is all about going deep within. Unless you confess, unless you confess to yourself, you are destroyed. You will never heal from whatever sickness that's inside you, you understand. You have to confess. None of us want to stand up and say we was the chief. That's only you can bring you to the shame. Always remember that, family. I hope this class helped you out in this movement, you know, keeping the commandment in the faith of Christ.
 
 ## Scriptures Opened
 
-**[Jude 1:17-18](/bible/jude/1#v17)**  *[[9:56](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=596s)]*
+**[Jude 1:17-18](/bible/jude/1#v17)**  *[[10:16](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=616s)]*
 
 > <sup>[17](/bible/jude/1#v17)</sup> But, beloved, remember ye the words which were spoken before of the apostles of our Lord Jesus Christ;
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "faith", "sabbath"]
 
 <div class="reading">
 
-Reading from The definition of mockery (on screen)  *[[10:53](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=653s)]*
+Reading from The definition of mockery (on screen)  *[[11:32](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=692s)]*
 
 > mockery: teasing and contemptuous language or behavior directed at a particular person or thing
 
@@ -43,7 +43,7 @@ Reading from The definition of mockery (on screen)  *[[10:53](https://www.youtub
 </div>
 
 
-**[Jude 1:18](/bible/jude/1#v18)**  *[[11:43](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=703s)]*
+**[Jude 1:18](/bible/jude/1#v18)**  *[[11:49](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=709s)]*
 
 > <sup>[18](/bible/jude/1#v18)</sup> How that they told you there should be mockers in the last time, who should walk after their own ungodly lusts.
 
@@ -52,7 +52,7 @@ Reading from The definition of mockery (on screen)  *[[10:53](https://www.youtub
 
 <div class="reading">
 
-Reading from The definition of lust (on screen)  *[[12:30](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=750s)]*
+Reading from The definition of lust (on screen)  *[[12:32](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=752s)]*
 
 > lust: very strong sexual desire
 
@@ -78,7 +78,7 @@ Reading from The definition of ungodly (on screen)  *[[14:26](https://www.youtub
 </div>
 
 
-**[Jude 1:19](/bible/jude/1#v19)**  *[[15:15](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=915s)]*
+**[Jude 1:19](/bible/jude/1#v19)**  *[[15:22](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=922s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -91,7 +91,7 @@ Reading from The definition of ungodly (on screen)  *[[14:26](https://www.youtub
 
 <div class="reading">
 
-Reading from The definition of separate (on screen)  *[[17:29](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1049s)]*
+Reading from The definition of separate (on screen)  *[[17:52](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1072s)]*
 
 > separate: forming or viewed as a unit apart or by itself
 
@@ -118,7 +118,7 @@ Reading from The definition of separate (on screen)  *[[17:29](https://www.youtu
 </div>
 
 
-**[Jude 1:19-20](/bible/jude/1#v19)**  *[[21:28](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1288s)]*
+**[Jude 1:19-20](/bible/jude/1#v19)**  *[[21:56](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1316s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -129,7 +129,7 @@ Reading from The definition of separate (on screen)  *[[17:29](https://www.youtu
 - But ye, beloved, building up yourselves on your most holy faith: That's what I want you guys to focus, you know, right after he described what kind of spirit these dudes have. They don't have the spirit. Which one of you are here, they were born in this truth? Put your hands up. None of us here, right?
 
 
-**[2 Timothy 3:15](/bible/2-timothy/3#v15)**  *[[23:03](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1383s)]*
+**[2 Timothy 3:15](/bible/2-timothy/3#v15)**  *[[23:48](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1428s)]*
 
 > <sup>[15](/bible/2-timothy/3#v15)</sup> And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.
 
@@ -144,7 +144,7 @@ Reading from The definition of separate (on screen)  *[[17:29](https://www.youtu
     The reason he told Joshua that: Joshua is a leader. He have to meditate in these laws days and night, because guess what, he might think that he set himself up. That's what the Lord wants you to meditate on this thing. This is God program; it's not our program, you understand. But a lot of us, sometimes we self-will, we just want to do our own thing. That's what he wants Joshua to constantly meditate on it.
 
 
-**[2 Timothy 3:15](/bible/2-timothy/3#v15)**  *[[28:30](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1710s)]*
+**[2 Timothy 3:15](/bible/2-timothy/3#v15)**  *[[28:28](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=1708s)]*
 
 > <sup>[15](/bible/2-timothy/3#v15)</sup> And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.
 
@@ -157,7 +157,7 @@ Reading from The definition of separate (on screen)  *[[17:29](https://www.youtu
 
 <div class="reading">
 
-Reading from The definition of conscience (on screen)  *[[33:22](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2002s)]*
+Reading from The definition of conscience (on screen)  *[[33:34](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2014s)]*
 
 > conscience: an inner feeling or voice viewed as acting as a guide to the rightness or wrongness of one's behavior
 
@@ -182,7 +182,7 @@ Reading from The definition of conscience (on screen)  *[[33:22](https://www.you
 </div>
 
 
-**[1 Corinthians 11:1-3](/bible/1-corinthians/11#v1)**  *[[38:44](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2324s)]*
+**[1 Corinthians 11:1-3](/bible/1-corinthians/11#v1)**  *[[39:15](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2355s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
@@ -203,7 +203,7 @@ Reading from The definition of conscience (on screen)  *[[33:22](https://www.you
 
 <div class="reading">
 
-Reading from The definition of conscience, similar words (on screen)  *[[44:40](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2680s)]*
+Reading from The definition of conscience, similar words (on screen)  *[[44:58](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2698s)]*
 
 > inner voice, voice within, morals, standards
 
@@ -214,7 +214,7 @@ Reading from The definition of conscience, similar words (on screen)  *[[44:40](
 </div>
 
 
-**[Sirach 14:2](/bible/sirach/14#v2)**  *[[44:40](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2680s)]*
+**[Sirach 14:2](/bible/sirach/14#v2)**  *[[45:34](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2734s)]*
 
 > <sup>[2](/bible/sirach/14#v2)</sup> Blessed is he whose conscience hath not condemned him, and who is not fallen from his hope in the Lord.
 
@@ -223,7 +223,7 @@ Reading from The definition of conscience, similar words (on screen)  *[[44:40](
 - And who is not fallen from his hope in the Lord: You see that? Your conscience do not condemn you, you didn't fall from your hope in the Lord.
 
 
-**[Deuteronomy 4:10](/bible/deuteronomy/4#v10)**  *[[48:15](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2895s)]*
+**[Deuteronomy 4:10](/bible/deuteronomy/4#v10)**  *[[48:45](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=2925s)]*
 
 > <sup>[10](/bible/deuteronomy/4#v10)</sup> Specially the day that thou stoodest before the Lord thy God in Horeb, when the Lord said unto me, Gather me the people together, and I will make them hear my words, that they may learn to fear me all the days that they shall live upon the earth, and that they may teach their children.
 
@@ -234,7 +234,7 @@ Reading from The definition of conscience, similar words (on screen)  *[[44:40](
 - You have to build that voice. You want to build that voice, say, yo, don't do it. But man, how do you build that voice? By you meditate on this thing days and night, you understand.
 
 
-**[2 Timothy 3:15](/bible/2-timothy/3#v15)**  *[[53:09](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=3189s)]*
+**[2 Timothy 3:15](/bible/2-timothy/3#v15)**  *[[53:30](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=3210s)]*
 
 > <sup>[15](/bible/2-timothy/3#v15)</sup> And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.
 
@@ -243,7 +243,7 @@ Reading from The definition of conscience, similar words (on screen)  *[[44:40](
 
 <div class="reading">
 
-Reading from The definition of resistance (on screen)  *[[54:00](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=3240s)]*
+Reading from The definition of resistance (on screen)  *[[54:21](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=3261s)]*
 
 > resistance: the refusal to accept or comply with something
 
@@ -270,7 +270,7 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 </div>
 
 
-**[Romans 8:6-10](/bible/romans/8#v6)**  *[[56:36](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=3396s)]*
+**[Romans 8:6-10](/bible/romans/8#v6)**  *[[57:39](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=3459s)]*
 
 > <sup>[6](/bible/romans/8#v6)</sup> For to be carnally minded is death; but to be spiritually minded is life and peace.
 
@@ -303,7 +303,7 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 - But the Spirit is life because of righteousness: Now you live in a life that is right, your conscience is right, your way of life is right, the way you think is different than the people in the world. Now you start thinking that everything you do in this truth, there is a action, there's also a reaction to it. So you be mindful what you entertain. That's what the truth will teach you.
 
 
-**[Romans 7:12-15](/bible/romans/7#v12)**  *[[1:14:03](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=4443s)]*
+**[Romans 7:12-15](/bible/romans/7#v12)**  *[[1:14:52](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=4492s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
@@ -330,7 +330,7 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 - But what I hate, that do I: We was a product of sin. A lot of us cannot face that. Why are you here, brother? Your job is to fear God, to put the fear of God in you. By what? By challenge yourself. You must challenge yourself.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:22:59](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=4979s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:23:20](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5000s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -339,7 +339,7 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 - Prove your own selves: My question to you brothers: how do you prove your own self?
 
 
-**[1 Corinthians 2:15](/bible/1-corinthians/2#v15)**  *[[1:24:56](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5096s)]*
+**[1 Corinthians 2:15](/bible/1-corinthians/2#v15)**  *[[1:25:50](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5150s)]*
 
 > <sup>[15](/bible/1-corinthians/2#v15)</sup> But he that is spiritual judgeth all things, yet he himself is judged of no man.
 
@@ -348,14 +348,14 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 - Yet he himself is judged of no man: Give me your precept. I just give it to you: examine yourself. You see what I'm trying to say? The mind so easy to forget. You see that? When you examine yourself, when you prove yourself, guess what, because you know yourself, you're doing what's right, so you may not be judged by no man, you understand. So us as a people, we have to focus. So you may not be judged by any man, because he's gonna examine himself. So that's the level we're gonna have to come with, by us prove ourselves. We got to get to a level where we understand ourselves.
 
 
-**[1 Corinthians 11:31](/bible/1-corinthians/11#v31)**  *[[1:27:17](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5237s)]*
+**[1 Corinthians 11:31](/bible/1-corinthians/11#v31)**  *[[1:27:53](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5273s)]*
 
 > <sup>[31](/bible/1-corinthians/11#v31)</sup> For if we would judge ourselves, we should not be judged.
 
 - For if we would judge ourselves, we should not be judged: This is another scripture for examining yourself.
 
 
-**[Romans 2:16](/bible/romans/2#v16)**  *[[1:28:08](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5288s)]*
+**[Romans 2:16](/bible/romans/2#v16)**  *[[1:28:41](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5321s)]*
 
 > <sup>[16](/bible/romans/2#v16)</sup> In the day when God shall judge the secrets of men by Jesus Christ according to my gospel.
 
@@ -364,7 +364,7 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 - By Jesus Christ according to my gospel: You see that? God gonna judge the secret of men. Many other sister, you're keeping secret sin thinking he's normal. Get rid of these sins. Let me tell you something about secret sin: with secret sin you're not growing. You're not gonna go in this truth with secret sin. That's impossible. Why would you want a high position when you're dealing with a sin you know you ain't right?
 
 
-**[Matthew 7:3-4](/bible/matthew/7#v3)**  *[[1:33:45](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5625s)]*
+**[Matthew 7:3-4](/bible/matthew/7#v3)**  *[[1:34:18](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5658s)]*
 
 > <sup>[3](/bible/matthew/7#v3)</sup> And why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye?
 
@@ -377,7 +377,7 @@ Reading from The definition of resistance (on screen)  *[[54:00](https://www.you
 
 <div class="reading">
 
-Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5769s)]*
+Reading from The definition of hypocrisy (on screen)  *[[1:36:46](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5806s)]*
 
 > hypocrisy: the practice of claiming to have moral standards or beliefs to which one's own behavior does not conform
 
@@ -412,7 +412,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 </div>
 
 
-**[Matthew 7:5](/bible/matthew/7#v5)**  *[[1:39:42](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=5982s)]*
+**[Matthew 7:5](/bible/matthew/7#v5)**  *[[1:40:27](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6027s)]*
 
 > <sup>[5](/bible/matthew/7#v5)</sup> Thou hypocrite, first cast out the beam out of thine own eye; and then shalt thou see clearly to cast out the mote out of thy brother’s eye.
 
@@ -421,7 +421,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - And then shalt thou see clearly to cast out the mote out of thy brother's eye: Why are you worried about brother, you worry about sister? You should be worried about yourself. Fix yourself first, you understand, and make sure yourself is not a stumbling block for brothers or sisters in this truth.
 
 
-**[Romans 2:17-22](/bible/romans/2#v17)**  *[[1:43:21](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6201s)]*
+**[Romans 2:17-22](/bible/romans/2#v17)**  *[[1:43:23](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6203s)]*
 
 > <sup>[17](/bible/romans/2#v17)</sup> Behold, thou art called a Jew, and restest in the law, and makest thy boast of God,
 
@@ -454,7 +454,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - Thou that sayest a man should not commit adultery, dost thou commit adultery: You set out here to be a judge to your people, right, tell them don't do this, do that, right, but you yourself, you cannot control your sin. That's why you have to constantly, like Cap said, prove yourself. You have to constantly prove yourself, because you're supposed to know yourself. You might just like addicted to smoke weed, then you out here and can't tell people don't smoke weed. Get rid of that demon, man.
 
 
-**[1 Corinthians 3:10-11](/bible/1-corinthians/3#v10)**  *[[1:50:40](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6640s)]*
+**[1 Corinthians 3:10-11](/bible/1-corinthians/3#v10)**  *[[1:51:14](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6674s)]*
 
 > <sup>[10](/bible/1-corinthians/3#v10)</sup> According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.
 
@@ -477,7 +477,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
     That's how you know Christ is your foundation: when you build upon the commandment of God, when you build up yourself in this holy faith in Christ. Now in Christ we no longer burn an animal sacrifice, because the blood of Christ cleanses us from that. You can see it as a strong foundation and build yourself up, prove yourself, examine yourself. At the end of the day it's all up to you. Their faith is in Christ. That's what the foundation is: Christ.
 
 
-**[Sirach 28:2-5](/bible/sirach/28#v2)**  *[[1:55:35](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6935s)]*
+**[Sirach 28:2-5](/bible/sirach/28#v2)**  *[[1:55:54](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=6954s)]*
 
 > <sup>[2](/bible/sirach/28#v2)</sup> Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest.
 
@@ -504,7 +504,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
     This is the spirit, brothers: we got to constantly looking out for one another. Our job is to rebuke one another, because we want to see the perfection in Christ in each one of you. But guess what, brother, if you're not studying, you're never going to come to your perfection. That's what sin does, bruh. Our job is to pay attention to one another, not suffer sin upon each other, because when we have hatred in our heart, guess what, we're not going to care about one another. Matthew 18: you talked to the brother already? No? So what the hell you come talk to me for? That's constantly checking yourself to see if you're in that faith.
 
 
-**[1 Corinthians 7:7](/bible/1-corinthians/7#v7)**  *[[2:09:27](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=7767s)]*
+**[1 Corinthians 7:7](/bible/1-corinthians/7#v7)**  *[[2:09:40](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=7780s)]*
 
 > <sup>[7](/bible/1-corinthians/7#v7)</sup> For I would that all men were even as I myself. But every man hath his proper gift of God, one after this manner, and another after that.
 
@@ -515,7 +515,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - One after this manner, and another after that: God give different gifts. Every brothers got their role of playing. Bishop Nathanyel cannot do all by themselves. That's why deacons, captains, officers, soldiers. You have to respect each other position, you understand. In the nation you need lawyers, you need doctors, you need engineer, you need all that thing, but you cannot jump in somebody else's office.
 
 
-**[1 Corinthians 10:24](/bible/1-corinthians/10#v24)**  *[[2:12:41](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=7961s)]*
+**[1 Corinthians 10:24](/bible/1-corinthians/10#v24)**  *[[2:13:04](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=7984s)]*
 
 > <sup>[24](/bible/1-corinthians/10#v24)</sup> Let no man seek his own, but every man another’s wealth.
 
@@ -537,7 +537,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - For every man shall bear his own burden: Every man must do what? Shall bear his own burden. I want all your brothers to understand that, because you focus on things you're not supposed to be focused on.
 
 
-**[1 Peter 3:16](/bible/1-peter/3#v16)**  *[[2:21:29](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=8489s)]*
+**[1 Peter 3:16](/bible/1-peter/3#v16)**  *[[2:22:14](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=8534s)]*
 
 > <sup>[16](/bible/1-peter/3#v16)</sup> Having a good conscience; that, whereas they speak evil of you, as of evildoers, they may be ashamed that falsely accuse your good conversation in Christ.
 
@@ -555,7 +555,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - For this is thankworthy, if a man for conscience toward God endure grief: You must endure grief. I know it's hard for some of y'all, but guess what, you're gonna go through it. Make sure you have a good conscience towards God when you're going through these things.
 
 
-**[Titus 1:15](/bible/titus/1#v15)**  *[[2:24:55](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=8695s)]*
+**[Titus 1:15](/bible/titus/1#v15)**  *[[2:25:19](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=8719s)]*
 
 > <sup>[15](/bible/titus/1#v15)</sup> Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.
 
@@ -566,11 +566,11 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - But even their mind and conscience is defiled: You see that? Their mind and their conscience is defiled, because their mind is not pure, man. Sister, why you don't have the garment? I don't know. You don't know? Then you never find out why your spirit reject the garment. Then I see people who just come in a year, the joy of wearing the garment. That's why you remember, constantly you got to prove yourself. Because we fighting within us, the spirit don't want to get right, the woman don't want to get right.
 
 
-*[[2:30:32](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9032s)]* God knew what he was doing when he put that dress code in the Bible, that Deuteronomy 22 and 5. You put a man in the dress too long, what's gonna happen? You put a woman in pants so long, this is the reason why you got what you got out here.
+*[[2:30:48](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9048s)]* God knew what he was doing when he put that dress code in the Bible, that Deuteronomy 22 and 5. You put a man in the dress too long, what's gonna happen? You put a woman in pants so long, this is the reason why you got what you got out here.
 
-*[[2:31:26](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9086s)]* Remember, we're dealing with self-conscience, and we're dealing within the inside. A lot of my class, I'm gonna dedicate it to the inside, the mind, what we must do to overcome all things.
+*[[2:31:20](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9080s)]* Remember, we're dealing with self-conscience, and we're dealing within the inside. A lot of my class, I'm gonna dedicate it to the inside, the mind, what we must do to overcome all things.
 
-**[2 Timothy 1:3](/bible/2-timothy/1#v3)**  *[[2:31:26](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9086s)]*
+**[2 Timothy 1:3](/bible/2-timothy/1#v3)**  *[[2:31:33](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9093s)]*
 
 > <sup>[3](/bible/2-timothy/1#v3)</sup> I thank God, whom I serve from my forefathers with pure conscience, that without ceasing I have remembrance of thee in my prayers night and day;
 
@@ -579,14 +579,14 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - That without ceasing I have remembrance of thee in my prayers night and day: That's why we pray for you guys night and days. Your mind must be pure, your conscience must be good, the way you live must be good. But guess what, a lot of times you guys is not taking this class seriously. We've given you the tools to overcome all things: that's the spirit of Christ, that's the laws of God. That's how you overcome all things.
 
 
-**[1 Timothy 3:9](/bible/1-timothy/3#v9)**  *[[2:33:08](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9188s)]*
+**[1 Timothy 3:9](/bible/1-timothy/3#v9)**  *[[2:33:44](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9224s)]*
 
 > <sup>[9](/bible/1-timothy/3#v9)</sup> Holding the mystery of the faith in a pure conscience.
 
 - Holding the mystery of the faith in a pure conscience: We have to have a pure conscience to hold the mystery of faith, because a lot of people ain't going to believe you. A lot of people ain't going to believe you Christ is black. Because of you hold the mystery of faith in a pure conscience, you're able to move differently than the wicked people in the world.
 
 
-**[1 Timothy 1:19](/bible/1-timothy/1#v19)**  *[[2:34:46](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9286s)]*
+**[1 Timothy 1:19](/bible/1-timothy/1#v19)**  *[[2:35:04](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9304s)]*
 
 > <sup>[19](/bible/1-timothy/1#v19)</sup> Holding faith, and a good conscience; which some having put away concerning faith have made shipwreck:
 
@@ -601,7 +601,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - Which some having put away concerning faith have made shipwreck: You see that? Some of them put that thing away, they're gone. Nobody tell you is an easy walk. In the world you never control your thoughts. That thing just pop up, you do. But in Christ you can slow that thing down. You're able to choose. You're able to think: damn, is this thought right for me? Is this thought gonna affect me? Is this thought worth of me manifested in this earth? Is this worth it? You should be happy, that should be a joy, while you're up in here learning the commandments, applying it into your life daily.
 
 
-**[2 Corinthians 5:11](/bible/2-corinthians/5#v11)**  *[[2:37:29](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9449s)]*
+**[2 Corinthians 5:11](/bible/2-corinthians/5#v11)**  *[[2:37:31](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9451s)]*
 
 > <sup>[11](/bible/2-corinthians/5#v11)</sup> Knowing therefore the terror of the Lord, we persuade men; but we are made manifest unto God; and I trust also are made manifest in your consciences.
 
@@ -610,21 +610,21 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 - But we are made manifest unto God; and I trust also are made manifest in your consciences: Because we're not telling you something that outside the scriptures. We're trying to bring the kingdom of God into this world.
 
 
-**[Acts 24:16](/bible/acts/24#v16)**  *[[2:39:14](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9554s)]*
+**[Acts 24:16](/bible/acts/24#v16)**  *[[2:39:55](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9595s)]*
 
 > <sup>[16](/bible/acts/24#v16)</sup> And herein do I exercise myself, to have always a conscience void of offence toward God, and toward men.
 
 - And herein do I exercise myself: What is it to exercise yourself? That's not like something overnight, brothers. Is constantly. You have to pay attention not to offend God in your conscience. That's what Paul said: exercise yourself daily. You have to exercise yourself, you have to constantly prove yourself, you have to constantly examine yourself not to offend God.
 
 
-**[Sirach 14:2](/bible/sirach/14#v2)**  *[[2:41:04](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9664s)]*
+**[Sirach 14:2](/bible/sirach/14#v2)**  *[[2:41:47](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9707s)]*
 
 > <sup>[2](/bible/sirach/14#v2)</sup> Blessed is he whose conscience hath not condemned him, and who is not fallen from his hope in the Lord.
 
 - Blessed is he whose conscience hath not condemned him: You see that? Blessed is the brother, blessed is the sister: your conscience don't condemn you. Why? Your conscience is not going to condemn you because you constantly exercise your mind. That's why your conscience will not condemn you. It's not something you learn overnight, brothers. You want to be the brother or the sister that blessed, because your conscience did not condemn you.
 
 
-**[Acts 24:16](/bible/acts/24#v16)**  *[[2:42:47](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9767s)]*
+**[Acts 24:16](/bible/acts/24#v16)**  *[[2:43:03](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9783s)]*
 
 > <sup>[16](/bible/acts/24#v16)</sup> And herein do I exercise myself, to have always a conscience void of offence toward God, and toward men.
 
@@ -635,7 +635,7 @@ Reading from The definition of hypocrisy (on screen)  *[[1:36:09](https://www.yo
 
 ## In Closing
 
-*[[2:43:45](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9825s)]* You have to come to the perfection, you understand. You got to stop living your life as a. You got to stop living your life as a deceiver. You got to stop living your life as a liar. You got to stop living your life as a hypocrite. You have to constantly remind yourself of that: you're not that. You are godly men. You got to live as a godly man, you have to breathe as a godly man, you got to eat as a godly man, you have to walk as a godly man. It's not given to you naturally, brothers. Those are exercise. You have to constantly exercise your mind for that. With that, we say shalom.
+*[[2:43:53](https://www.youtube.com/watch?v=MaRNPfXDSOM&t=9833s)]* You have to come to the perfection, you understand. You got to stop living your life as a. You got to stop living your life as a deceiver. You got to stop living your life as a liar. You got to stop living your life as a hypocrite. You have to constantly remind yourself of that: you're not that. You are godly men. You got to live as a godly man, you have to breathe as a godly man, you got to eat as a godly man, you have to walk as a godly man. It's not given to you naturally, brothers. Those are exercise. You have to constantly exercise your mind for that. With that, we say shalom.
 
 ---
 

@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "angels", "faith", "heaven-hell", "prophecy"]
 
 ## Introduction
 
-*[[11:48](https://www.youtube.com/watch?v=HaCZzNJLayg&t=708s)]* I'll take the questions later, because I want to hit this topic. And the reason why I brought this topic up was because, not last week, week before last, we were speaking about you being delivered from the destruction, and someone sent me a video of someone against what I described, how the Deliverance would take place. The video had half a million views. I want to show y'all something before I tear into the foolishness that was sent to me.
+*[[12:33](https://www.youtube.com/watch?v=HaCZzNJLayg&t=753s)]* I'll take the questions later, because I want to hit this topic. And the reason why I brought this topic up was because, not last week, week before last, we were speaking about you being delivered from the destruction, and someone sent me a video of someone against what I described, how the Deliverance would take place. The video had half a million views. I want to show y'all something before I tear into the foolishness that was sent to me.
 
 ## Scriptures Opened
 
-*[[13:14](https://www.youtube.com/watch?v=HaCZzNJLayg&t=794s)]* When you hear the word rapture, the Christian Church says it a lot. The word rapture is not in the Bible. I'm only using that for layman's terms because that's what the people are familiar with, and a lot of you don't believe it, as I seen with the person who sent the video. You got a lot of people here listening to us but they don't believe the stuff that we say.
+*[[13:47](https://www.youtube.com/watch?v=HaCZzNJLayg&t=827s)]* When you hear the word rapture, the Christian Church says it a lot. The word rapture is not in the Bible. I'm only using that for layman's terms because that's what the people are familiar with, and a lot of you don't believe it, as I seen with the person who sent the video. You got a lot of people here listening to us but they don't believe the stuff that we say.
 
 <div class="reading">
 
-Reading from Rapture belief, definition and predictions (online, from a Google search)  *[[16:18](https://www.youtube.com/watch?v=HaCZzNJLayg&t=978s)]*
+Reading from Rapture belief, definition and predictions (online, from a Google search)  *[[17:21](https://www.youtube.com/watch?v=HaCZzNJLayg&t=1041s)]*
 
 > The belief in the Rapture emerged from the anticipation that Jesus would return to redeem all members of the church. The term Rapture however appears nowhere in the New Testament.
 
@@ -36,7 +36,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 
 *[[24:41](https://www.youtube.com/watch?v=HaCZzNJLayg&t=1481s)]* Something bad is going to happen on this Earth where God is going to have to literally take you up off this Earth. That's what I mean when I say Rapture. According to the Bible something bad is going to happen that you're going to have to be taken up off the earth into the clouds.
 
-**[2 Esdras 14:9](/bible/2-esdras/14#v9)**  *[[25:39](https://www.youtube.com/watch?v=HaCZzNJLayg&t=1539s)]*
+**[2 Esdras 14:9](/bible/2-esdras/14#v9)**  *[[26:55](https://www.youtube.com/watch?v=HaCZzNJLayg&t=1615s)]*
 
 > <sup>[9](/bible/2-esdras/14#v9)</sup> For thou shalt be taken away from all, and from henceforth thou shalt remain with my Son, and with such as be like thee, until the times be ended.
 
@@ -47,7 +47,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - until the times be ended: Until the times on Earth that God has in place before he sets up his kingdom comes. When Ezra says he's going to be taken, it's because he's going to be with the Lord.
 
 
-**[Ezekiel 33:31-33](/bible/ezekiel/33#v31)**  *[[32:08](https://www.youtube.com/watch?v=HaCZzNJLayg&t=1928s)]*
+**[Ezekiel 33:31-33](/bible/ezekiel/33#v31)**  *[[32:39](https://www.youtube.com/watch?v=HaCZzNJLayg&t=1959s)]*
 
 > <sup>[31](/bible/ezekiel/33#v31)</sup> And they come unto thee as the people cometh, and they sit before thee as my people, and they hear thy words, but they will not do them: for with their mouth they shew much love, but their heart goeth after their covetousness.
 
@@ -66,7 +66,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - then shall they know that a prophet hath been among them: Something is going to happen that they're going to say these were the actual prophets of God. I should have listened, I should have paid attention. Most of you are not going to believe what we're saying. This is just entertainment for you. You're not going to realize that we were right until it's too late.
 
 
-**[Matthew 16:28](/bible/matthew/16#v28)**  *[[41:34](https://www.youtube.com/watch?v=HaCZzNJLayg&t=2494s)]*
+**[Matthew 16:28](/bible/matthew/16#v28)**  *[[42:16](https://www.youtube.com/watch?v=HaCZzNJLayg&t=2536s)]*
 
 > <sup>[28](/bible/matthew/16#v28)</sup> Verily I say unto you, There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom.
 
@@ -75,7 +75,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - till they see the Son of man coming in his kingdom: Cuz he's coming back to deliver the righteous on the earth. It's going to be in your mouth literally, like a biscuit, like chicken, like rice, like cookies, like a hamburger. Those tasteful things will be removed and death is going to be on your tongue. That's why Christ said there will be weeping and gnashing of teeth. So if there is no Rapture, if you don't believe that there's a Rapture coming, death is reserved for you.
 
 
-**[1 Thessalonians 5:1-3](/bible/1-thessalonians/5#v1)**  *[[44:00](https://www.youtube.com/watch?v=HaCZzNJLayg&t=2640s)]*
+**[1 Thessalonians 5:1-3](/bible/1-thessalonians/5#v1)**  *[[44:53](https://www.youtube.com/watch?v=HaCZzNJLayg&t=2693s)]*
 
 > <sup>[1](/bible/1-thessalonians/5#v1)</sup> But of the times and the seasons, brethren, ye have no need that I write unto you.
 
@@ -90,7 +90,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - For when they shall say, Peace and safety: When you get relaxed. That's why never let any of you relax. I always come with information to keep you on your toes.
 
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[47:18](https://www.youtube.com/watch?v=HaCZzNJLayg&t=2838s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[48:22](https://www.youtube.com/watch?v=HaCZzNJLayg&t=2902s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
@@ -99,14 +99,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - the love of many shall wax cold: People are coldhearted and cold towards God. They don't want to keep the Commandments of God. You're seeing more and more wickedness on levels that you never seen them before, and a lot of you, even with this wickedness in your face, you still think that everything is going to be all right. Everything is not going to be all right.
 
 
-**[Genesis 6:3](/bible/genesis/6#v3)**  *[[51:02](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3062s)]*
+**[Genesis 6:3](/bible/genesis/6#v3)**  *[[51:36](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3096s)]*
 
 > <sup>[3](/bible/genesis/6#v3)</sup> And the Lord said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years.
 
 - yet his days shall be an hundred and twenty years: So the first thing he did was cut our time span short on the earth, so that no human being could go past 120 years old. When you read in the beginning of the Bible, we're living 800, 700, 900 years old. He said look, I'm not letting no human being go past 120 years old because it's wickedness in their heart and they won't conform to my ways.
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[52:05](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3125s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[52:39](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3159s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -115,7 +115,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - every imagination of the thoughts of his heart was only evil continually: It's the same thing now. All you hear coming out of the mouths of men is evil that they devise in their hearts, in their mind.
 
 
-**[Genesis 6:7-8](/bible/genesis/6#v7)**  *[[53:50](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3230s)]*
+**[Genesis 6:7-8](/bible/genesis/6#v7)**  *[[53:44](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3224s)]*
 
 > <sup>[7](/bible/genesis/6#v7)</sup> And the Lord said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping thing, and the fowls of the air; for it repenteth me that I have made them.
 
@@ -126,7 +126,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - But Noah found grace in the eyes of the Lord: I want to know that I got that Spirit of Noah. God looks at every single human being on the face of the planet and says I'm going to kill everybody but you. The only person who decides who is special and who is great is God.
 
 
-**[1 Thessalonians 5:8-9](/bible/1-thessalonians/5#v8)**  *[[1:05:24](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3924s)]*
+**[1 Thessalonians 5:8-9](/bible/1-thessalonians/5#v8)**  *[[1:04:55](https://www.youtube.com/watch?v=HaCZzNJLayg&t=3895s)]*
 
 > <sup>[8](/bible/1-thessalonians/5#v8)</sup> But let us, who are of the day, be sober, putting on the breastplate of faith and love; and for an helmet, the hope of salvation.
 
@@ -139,7 +139,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - but to obtain salvation by our Lord Jesus Christ: Any teacher who's coming into the Bible should be teaching you how to obtain salvation from our Lord Jesus Christ. If you're listening to a Israelite group that all they talk about all day is how bad the white man is and how much they hate the white man, you ain't getting no salvation from that. Even if you find out with definitive proof who the 12 tribes are, how you going to make them obtain salvation?
 
 
-**[1 Thessalonians 5:11-14](/bible/1-thessalonians/5#v11)**  *[[1:10:24](https://www.youtube.com/watch?v=HaCZzNJLayg&t=4224s)]*
+**[1 Thessalonians 5:11-14](/bible/1-thessalonians/5#v11)**  *[[1:10:31](https://www.youtube.com/watch?v=HaCZzNJLayg&t=4231s)]*
 
 > <sup>[11](/bible/1-thessalonians/5#v11)</sup> Wherefore comfort yourselves together, and edify one another, even as also ye do.
 
@@ -167,7 +167,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - Despise not prophesyings: A lot of the people that are telling you there's no Rapture making things up is because they don't believe in prophecy. If there's prophecy that the Earth is going to be burned and we need a way to escape, should I be here teaching you how to speak Hebrew? Some people hate prophecy and they thrive on gossip.
 
 
-**[Isaiah 28:15-16](/bible/isaiah/28#v15)**  *[[1:30:47](https://www.youtube.com/watch?v=HaCZzNJLayg&t=5447s)]*
+**[Isaiah 28:15-16](/bible/isaiah/28#v15)**  *[[1:30:52](https://www.youtube.com/watch?v=HaCZzNJLayg&t=5452s)]*
 
 > <sup>[15](/bible/isaiah/28#v15)</sup> Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:
 
@@ -180,7 +180,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - he that believeth shall not make haste: So the precious cornerstone is our Messiah. We're not going to be worried like everybody else if we believe in a deliverer, if we would believe in our King, if we believe that he is going to be the one to right the wrongs on this Earth.
 
 
-**[Isaiah 28:19-21](/bible/isaiah/28#v19)**  *[[1:33:28](https://www.youtube.com/watch?v=HaCZzNJLayg&t=5608s)]*
+**[Isaiah 28:19-21](/bible/isaiah/28#v19)**  *[[1:33:32](https://www.youtube.com/watch?v=HaCZzNJLayg&t=5612s)]*
 
 > <sup>[19](/bible/isaiah/28#v19)</sup> From the time that it goeth forth it shall take you: for morning by morning shall it pass over, by day and by night: and it shall be a vexation only to understand the report.
 
@@ -197,7 +197,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - his strange work: That's why when I'm talking about the Rapture is strange to a lot of you. When I'm talking about the Earth being on fire is strange to a lot of you. His strange act is strange to believe that while you're on this Earth one day, no matter where you are, destruction is going to approach the Earth and God is going to take you up off the Earth.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:41:20](https://www.youtube.com/watch?v=HaCZzNJLayg&t=6080s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:41:33](https://www.youtube.com/watch?v=HaCZzNJLayg&t=6093s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -223,7 +223,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - there shall be two men in one bed; the one shall be taken, and the other shall be left: The one who was following God in righteousness is going to be taken up when the destruction comes. The one who is not listening is going to stay behind.
 
 
-**[Revelation 19:17-18](/bible/revelation/19#v17)**  *[[1:59:42](https://www.youtube.com/watch?v=HaCZzNJLayg&t=7182s)]*
+**[Revelation 19:17-18](/bible/revelation/19#v17)**  *[[2:00:04](https://www.youtube.com/watch?v=HaCZzNJLayg&t=7204s)]*
 
 > <sup>[17](/bible/revelation/19#v17)</sup> And I saw an angel standing in the sun; and he cried with a loud voice, saying to all the fowls that fly in the midst of heaven, Come and gather yourselves together unto the supper of the great God;
 
@@ -234,7 +234,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - That ye may eat the flesh of kings: The world leaders, they're going to be like garbage on the earth. So he went to the leaders of the earth, then he went to the animals, then he went to the men, free and bond. People are going to die all over.
 
 
-**[Revelation 19:20](/bible/revelation/19#v20)**  *[[2:02:26](https://www.youtube.com/watch?v=HaCZzNJLayg&t=7346s)]*
+**[Revelation 19:20](/bible/revelation/19#v20)**  *[[2:03:22](https://www.youtube.com/watch?v=HaCZzNJLayg&t=7402s)]*
 
 > <sup>[20](/bible/revelation/19#v20)</sup> And the beast was taken, and with him the false prophet that wrought miracles before him, with which he deceived them that had received the mark of the beast, and them that worshipped his image. These both were cast alive into a lake of fire burning with brimstone.
 
@@ -245,7 +245,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - These both were cast alive into a lake of fire: Fire and destruction is coming to this earth. My burn on my hand took like six months for the pain to go away, and that was just my hand. Imagine your whole body on fire. Alive, screaming, yelling, I should have listen, I should have done what the Bible says.
 
 
-**[Jeremiah 51:1](/bible/jeremiah/51#v1)**  *[[2:11:49](https://www.youtube.com/watch?v=HaCZzNJLayg&t=7909s)]*
+**[Jeremiah 51:1](/bible/jeremiah/51#v1)**  *[[2:12:26](https://www.youtube.com/watch?v=HaCZzNJLayg&t=7946s)]*
 
 > <sup>[1](/bible/jeremiah/51#v1)</sup> Thus saith the Lord; Behold, I will raise up against Babylon, and against them that dwell in the midst of them that rise up against me, a destroying wind;
 
@@ -254,7 +254,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - a destroying wind: Because when those bombs hit, the wind pushes the fire. That's how it's going to make turns and go through blocks and go through holes and go underground and go through cracks. You ever open your oven when it's at that high heat and you got to back away?
 
 
-**[Jeremiah 51:5-6](/bible/jeremiah/51#v5)**  *[[2:14:09](https://www.youtube.com/watch?v=HaCZzNJLayg&t=8049s)]*
+**[Jeremiah 51:5-6](/bible/jeremiah/51#v5)**  *[[2:14:16](https://www.youtube.com/watch?v=HaCZzNJLayg&t=8056s)]*
 
 > <sup>[5](/bible/jeremiah/51#v5)</sup> For Israel hath not been forsaken, nor Judah of his God, of the Lord of hosts; though their land was filled with sin against the Holy One of Israel.
 
@@ -273,7 +273,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - The way that you get cut off is to continue a sinful lifestyle, and that's what America's pushing on you right now, to stay in sin.
 
 
-**[Jeremiah 51:9](/bible/jeremiah/51#v9)**  *[[2:28:24](https://www.youtube.com/watch?v=HaCZzNJLayg&t=8904s)]*
+**[Jeremiah 51:9](/bible/jeremiah/51#v9)**  *[[2:28:31](https://www.youtube.com/watch?v=HaCZzNJLayg&t=8911s)]*
 
 > <sup>[9](/bible/jeremiah/51#v9)</sup> We would have healed Babylon, but she is not healed: forsake her, and let us go every one into his own country: for her judgment reacheth unto heaven, and is lifted up even to the skies.
 
@@ -282,7 +282,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - forsake her: That's what I'm telling you all now, to forsake her. Focus on being delivered from this place. There will be no politician, no election, no voter, no man that's going to come up and fix the economy and fix everything. Ain't nobody coming to fix this. It cannot be healed.
 
 
-**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:34:03](https://www.youtube.com/watch?v=HaCZzNJLayg&t=9243s)]*
+**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[2:34:20](https://www.youtube.com/watch?v=HaCZzNJLayg&t=9260s)]*
 
 > <sup>[25](/bible/jeremiah/51#v25)</sup> Behold, I am against thee, O destroying mountain, saith the Lord, which destroyest all the earth: and I will stretch out mine hand upon thee, and roll thee down from the rocks, and will make thee a burnt mountain.
 
@@ -291,7 +291,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and will make thee a burnt mountain: He going to burn this place up.
 
 
-**[Matthew 24:2-3](/bible/matthew/24#v2)**  *[[2:35:00](https://www.youtube.com/watch?v=HaCZzNJLayg&t=9300s)]*
+**[Matthew 24:2-3](/bible/matthew/24#v2)**  *[[2:36:00](https://www.youtube.com/watch?v=HaCZzNJLayg&t=9360s)]*
 
 > <sup>[2](/bible/matthew/24#v2)</sup> And Jesus said unto them, See ye not all these things? verily I say unto you, There shall not be left here one stone upon another, that shall not be thrown down.
 
@@ -304,14 +304,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - the disciples came unto him privately: They got him in private. Now they're not listening to scoffers. They didn't want nobody to interrupt them. They wanted to be focused on information to preserve their lives.
 
 
-**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:40:27](https://www.youtube.com/watch?v=HaCZzNJLayg&t=9627s)]*
+**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:41:04](https://www.youtube.com/watch?v=HaCZzNJLayg&t=9664s)]*
 
 > <sup>[5](/bible/matthew/24#v5)</sup> For many shall come in my name, saying, I am Christ; and shall deceive many.
 
 - For many shall come in my name, saying, I am Christ; and shall deceive many: That's when Christianity hit the world. They gave us a new image of a white man with blonde hair and blue eyes and labeled y'all Christians, and in Christianity you don't follow prophecy.
 
 
-**[Matthew 24:14](/bible/matthew/24#v14)**  *[[2:48:15](https://www.youtube.com/watch?v=HaCZzNJLayg&t=10095s)]*
+**[Matthew 24:14](/bible/matthew/24#v14)**  *[[2:49:00](https://www.youtube.com/watch?v=HaCZzNJLayg&t=10140s)]*
 
 > <sup>[14](/bible/matthew/24#v14)</sup> And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.
 
@@ -320,7 +320,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and then shall the end come: We're on a countdown for the end of the world, but the gospel has to spread everywhere. That's why you got scoffers coming, that's to hinder the gospel from going out.
 
 
-**[Matthew 24:15](/bible/matthew/24#v15)**  *[[2:49:50](https://www.youtube.com/watch?v=HaCZzNJLayg&t=10190s)]*
+**[Matthew 24:15](/bible/matthew/24#v15)**  *[[2:50:12](https://www.youtube.com/watch?v=HaCZzNJLayg&t=10212s)]*
 
 > <sup>[15](/bible/matthew/24#v15)</sup> When ye therefore shall see the abomination of desolation, spoken of by Daniel the prophet, stand in the holy place, (whoso readeth, let him understand:)
 
@@ -341,7 +341,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - Lo, here is Christ, or there; believe it not: You're going to have people misleading you into where Christ is and what he stands for. Our King, our Messiah, with skin so dark it looked like he was burning a furnace and hair of wool. That's why when the powers that be took control of us, the first thing they did was they erased our image of Christ. They erased our connection to him.
 
 
-**[Matthew 24:31](/bible/matthew/24#v31)**  *[[2:59:14](https://www.youtube.com/watch?v=HaCZzNJLayg&t=10754s)]*
+**[Matthew 24:31](/bible/matthew/24#v31)**  *[[2:59:41](https://www.youtube.com/watch?v=HaCZzNJLayg&t=10781s)]*
 
 > <sup>[31](/bible/matthew/24#v31)</sup> And he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds, from one end of heaven to the other.
 
@@ -350,14 +350,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and they shall gather together his elect: The elect ones are the ones that kept the Commandments and walked in righteousness, and they were not deceived, and they didn't receive a mark from this wicked system, this wicked Beast.
 
 
-**[Matthew 24:36](/bible/matthew/24#v36)**  *[[3:04:11](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11051s)]*
+**[Matthew 24:36](/bible/matthew/24#v36)**  *[[3:04:15](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11055s)]*
 
 > <sup>[36](/bible/matthew/24#v36)</sup> But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.
 
 - But of that day and hour knoweth no man, no, not the angels of heaven: He didn't even tell the angels that work for him. It's so serious he didn't even reveal the information to the angels. All you could do is look for the signs written in the Bible.
 
 
-**[Matthew 24:40-41](/bible/matthew/24#v40)**  *[[3:09:31](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11371s)]*
+**[Matthew 24:40-41](/bible/matthew/24#v40)**  *[[3:10:13](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11413s)]*
 
 > <sup>[40](/bible/matthew/24#v40)</sup> Then shall two be in the field; the one shall be taken, and the other left.
 
@@ -368,7 +368,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - Two women shall be grinding at the mill: They're going to be at their workplace. They're going to take the woman up that came to her job with her skirt, with her fringes, her head covered.
 
 
-**[Matthew 24:43](/bible/matthew/24#v43)**  *[[3:11:19](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11479s)]*
+**[Matthew 24:43](/bible/matthew/24#v43)**  *[[3:12:51](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11571s)]*
 
 > <sup>[43](/bible/matthew/24#v43)</sup> But know this, that if the goodman of the house had known in what watch the thief would come, he would have watched, and would not have suffered his house to be broken up.
 
@@ -377,7 +377,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and would not have suffered his house to be broken up: Because God ain't taking the ones from your family that's not walking in righteousness. He ain't taking up nobody that didn't walk in righteousness.
 
 
-**[Malachi 4:1-2](/bible/malachi/4#v1)**  *[[3:14:46](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11686s)]*
+**[Malachi 4:1-2](/bible/malachi/4#v1)**  *[[3:15:04](https://www.youtube.com/watch?v=HaCZzNJLayg&t=11704s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
@@ -398,7 +398,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - arise with healing in his wings: What's the healing in his wings? He's coming with the angels to deliver you.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[3:20:15](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12015s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[3:20:12](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12012s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -411,14 +411,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - lest I come and smite the earth with a curse: So before God smites the Earth with this curse, these plagues of fire, our heart has to be turned back to the ways of our forefathers in righteousness.
 
 
-**[Zechariah 14:9](/bible/zechariah/14#v9)**  *[[3:22:08](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12128s)]*
+**[Zechariah 14:9](/bible/zechariah/14#v9)**  *[[3:22:46](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12166s)]*
 
 > <sup>[9](/bible/zechariah/14#v9)</sup> And the Lord shall be king over all the earth: in that day shall there be one Lord, and his name one.
 
 - in that day shall there be one Lord, and his name one: We're not going to be arguing about what name to call God. We're not going to be arguing about what's Christ's name. It's going to be clear what his name is in that day. So to hell with you who want to keep arguing about what God name is, what Christ's name is.
 
 
-**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[3:23:45](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12225s)]*
+**[Zechariah 14:12](/bible/zechariah/14#v12)**  *[[3:24:10](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12250s)]*
 
 > <sup>[12](/bible/zechariah/14#v12)</sup> And this shall be the plague wherewith the Lord will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
 
@@ -429,14 +429,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and their eyes shall consume away in their holes: Could you imagine your eyeballs just melting?
 
 
-**[Genesis 5:24](/bible/genesis/5#v24)**  *[[3:27:46](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12466s)]*
+**[Genesis 5:24](/bible/genesis/5#v24)**  *[[3:28:34](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12514s)]*
 
 > <sup>[24](/bible/genesis/5#v24)</sup> And Enoch walked with God: and he was not; for God took him.
 
 - and he was not; for God took him: That don't mean he died. When it said God took him, the same way he took Enoch is the same way he's going to take y'all when that fire come.
 
 
-**[Hebrews 11:5](/bible/hebrews/11#v5)**  *[[3:28:57](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12537s)]*
+**[Hebrews 11:5](/bible/hebrews/11#v5)**  *[[3:29:29](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12569s)]*
 
 > <sup>[5](/bible/hebrews/11#v5)</sup> By faith Enoch was translated that he should not see death; and was not found, because God had translated him: for before his translation he had this testimony, that he pleased God.
 
@@ -447,7 +447,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - that he pleased God: So what we have to do so we get translated and taken up is we have to do things that are pleasing to God. We have to walk in righteousness and have faith that yes will be taken up when this destruction comes.
 
 
-**[2 Kings 2:9-11](/bible/2-kings/2#v9)**  *[[3:31:54](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12714s)]*
+**[2 Kings 2:9-11](/bible/2-kings/2#v9)**  *[[3:32:39](https://www.youtube.com/watch?v=HaCZzNJLayg&t=12759s)]*
 
 > <sup>[9](/bible/2-kings/2#v9)</sup> And it came to pass, when they were gone over, that Elijah said unto Elisha, Ask what I shall do for thee, before I be taken away from thee. And Elisha said, I pray thee, let a double portion of thy spirit be upon me.
 
@@ -468,7 +468,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and horses of fire: The craft that the Lord comes in, it looks like they're on fire, the light that's illuminating from it. When you have a car and they refer to the power of the engine as horse power, there's not horses inside of the engine. A lot of you, because you're not spiritual, you're thinking about horses on fire in the sky.
 
 
-**[2 Kings 2:12](/bible/2-kings/2#v12)**  *[[3:39:45](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13185s)]*
+**[2 Kings 2:12](/bible/2-kings/2#v12)**  *[[3:39:39](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13179s)]*
 
 > <sup>[12](/bible/2-kings/2#v12)</sup> And Elisha saw it, and he cried, My father, my father, the chariot of Israel, and the horsemen thereof. And he saw him no more: and he took hold of his own clothes, and rent them in two pieces.
 
@@ -477,14 +477,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and he took hold of his own clothes: All that was left behind was his clothes, because you're going to be translated when you go up. That's why the scriptures tell you you're going to get white robes. He was taken up and translated, because we'll die if we go up without us going through a transitioning process from the Lord.
 
 
-**[2 Kings 2:15](/bible/2-kings/2#v15)**  *[[3:42:44](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13364s)]*
+**[2 Kings 2:15](/bible/2-kings/2#v15)**  *[[3:42:41](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13361s)]*
 
 > <sup>[15](/bible/2-kings/2#v15)</sup> And when the sons of the prophets which were to view at Jericho saw him, they said, The spirit of Elijah doth rest on Elisha. And they came to meet him, and bowed themselves to the ground before him.
 
 - The spirit of Elijah doth rest on Elisha: That's why it's important for you to be in the presence of Godly men. When a prophet saw him they said this is not the same Elisha. Some of you are devils with demonic hearts and you can't see a real man of God, because you don't know the voice of a man of God, but real men and woman of God, they'll see when the spirit of the Most High God is on a man or a woman.
 
 
-**[Revelation 1:7](/bible/revelation/1#v7)**  *[[3:49:20](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13760s)]*
+**[Revelation 1:7](/bible/revelation/1#v7)**  *[[3:50:06](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13806s)]*
 
 > <sup>[7](/bible/revelation/1#v7)</sup> Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen.
 
@@ -493,7 +493,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and they also which pierced him: When he was on the cross a Roman soldier came with a sword and stabbed him. God is going to resurrect that spirit and make sure that it's on Earth to see the man who they stabbed when he comes in his glory.
 
 
-**[Daniel 12:1-2](/bible/daniel/12#v1)**  *[[3:51:11](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13871s)]*
+**[Daniel 12:1-2](/bible/daniel/12#v1)**  *[[3:52:00](https://www.youtube.com/watch?v=HaCZzNJLayg&t=13920s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
@@ -506,7 +506,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and some to shame and everlasting contempt: That's that man that pierced him that you read about in Revelations 1:7. He's going to be ashamed when he realize who he stabbed. Your deliverance is going to be based on your faith and your righteousness.
 
 
-**[Acts 1:3](/bible/acts/1#v3)**  *[[3:55:27](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14127s)]*
+**[Acts 1:3](/bible/acts/1#v3)**  *[[3:55:45](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14145s)]*
 
 > <sup>[3](/bible/acts/1#v3)</sup> To whom also he shewed himself alive after his passion by many infallible proofs, being seen of them forty days, and speaking of the things pertaining to the kingdom of God:
 
@@ -515,7 +515,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - speaking of the things pertaining to the kingdom of God: He wasn't telling them y'all need to learn the Hebrew. He wasn't telling them y'all need to figure out what my father's name is. He was telling them things pertaining to delivering themselves and getting the kingdom.
 
 
-**[Acts 1:5](/bible/acts/1#v5)**  *[[3:57:24](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14244s)]*
+**[Acts 1:5](/bible/acts/1#v5)**  *[[3:57:33](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14253s)]*
 
 > <sup>[5](/bible/acts/1#v5)</sup> For John truly baptized with water; but ye shall be baptized with the Holy Ghost not many days hence.
 
@@ -524,7 +524,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - but ye shall be baptized with the Holy Ghost not many days hence: That's why he told him stay in Jerusalem. A change is going to happen to you. You are going to get a different Spirit after Christ was translated, the same way Elijah gave Elisha a different Spirit after he was translated.
 
 
-**[Acts 1:9](/bible/acts/1#v9)**  *[[4:00:55](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14455s)]*
+**[Acts 1:9](/bible/acts/1#v9)**  *[[4:01:22](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14482s)]*
 
 > <sup>[9](/bible/acts/1#v9)</sup> And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.
 
@@ -533,7 +533,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and a cloud received him out of their sight: Same thing that Elijah, Elisha saw. If there's no Rapture, if there's no Deliverance, if there's no translation, you're going to die, plain and simple.
 
 
-**[1 Thessalonians 4:13](/bible/1-thessalonians/4#v13)**  *[[4:05:40](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14740s)]*
+**[1 Thessalonians 4:13](/bible/1-thessalonians/4#v13)**  *[[4:06:00](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14760s)]*
 
 > <sup>[13](/bible/1-thessalonians/4#v13)</sup> But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.
 
@@ -542,7 +542,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - that ye sorrow not, even as others which have no hope: Don't be like the rest of people in the world that have no hope. Why keep the Commandments, why follow what God says, if I don't believe that there's a way I'm going to be delivered?
 
 
-**[1 Thessalonians 4:17](/bible/1-thessalonians/4#v17)**  *[[4:07:37](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14857s)]*
+**[1 Thessalonians 4:17](/bible/1-thessalonians/4#v17)**  *[[4:07:54](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14874s)]*
 
 > <sup>[17](/bible/1-thessalonians/4#v17)</sup> Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord.
 
@@ -551,7 +551,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - to meet the Lord in the air: I don't know about you, but I want to meet the Lord in the air. I didn't go through all this and suffering here to not go and meet the Lord, My Savior, My Redeemer, my King.
 
 
-**[1 Corinthians 15:52-53](/bible/1-corinthians/15#v52)**  *[[4:09:22](https://www.youtube.com/watch?v=HaCZzNJLayg&t=14962s)]*
+**[1 Corinthians 15:52-53](/bible/1-corinthians/15#v52)**  *[[4:10:11](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15011s)]*
 
 > <sup>[52](/bible/1-corinthians/15#v52)</sup> In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.
 
@@ -564,14 +564,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - and this mortal must put on immortality: That's what he promised us. We going to live forever. We won't be worried about no damn covid-19.
 
 
-**[Psalms 91:1](/bible/psalms/91#v1)**  *[[4:10:30](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15030s)]*
+**[Psalms 91:1](/bible/psalms/91#v1)**  *[[4:11:29](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15089s)]*
 
 > <sup>[1](/bible/psalms/91#v1)</sup> He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.
 
 - He that dwelleth in the secret place of the most High: Because what I'm teaching you is a secret. That's why you're not going to find a whole bunch of YouTube videos on this.
 
 
-**[Psalms 91:7-8](/bible/psalms/91#v7)**  *[[4:14:34](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15274s)]*
+**[Psalms 91:7-8](/bible/psalms/91#v7)**  *[[4:14:59](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15299s)]*
 
 > <sup>[7](/bible/psalms/91#v7)</sup> A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee.
 
@@ -582,7 +582,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - Only with thine eyes shalt thou behold and see the reward of the wicked: The Most High is going to make you witness it, but it's not going to affect you.
 
 
-**[Psalms 91:11-12](/bible/psalms/91#v11)**  *[[4:15:27](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15327s)]*
+**[Psalms 91:11-12](/bible/psalms/91#v11)**  *[[4:16:06](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15366s)]*
 
 > <sup>[11](/bible/psalms/91#v11)</sup> For he shall give his angels charge over thee, to keep thee in all thy ways.
 
@@ -593,14 +593,14 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - They shall bear thee up in their hands: In their hands, in their wings. The angels are going to take us up.
 
 
-**[Psalms 68:17](/bible/psalms/68#v17)**  *[[4:19:13](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15553s)]*
+**[Psalms 68:17](/bible/psalms/68#v17)**  *[[4:19:38](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15578s)]*
 
 > <sup>[17](/bible/psalms/68#v17)</sup> The chariots of God are twenty thousand, even thousands of angels: the Lord is among them, as in Sinai, in the holy place.
 
 - The chariots of God are twenty thousand, even thousands of angels: So God got a lot of Chariots, and they are huge. They can take thousands of people inside of one Chariot, and the reason why he has so many is because he's going to deliver the righteous from off the Earth.
 
 
-**[Matthew 13:19](/bible/matthew/13#v19)**  *[[4:20:12](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15612s)]*
+**[Matthew 13:19](/bible/matthew/13#v19)**  *[[4:21:09](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15669s)]*
 
 > <sup>[19](/bible/matthew/13#v19)</sup> When any one heareth the word of the kingdom, and understandeth it not, then cometh the wicked one, and catcheth away that which was sown in his heart. This is he which received seed by the way side.
 
@@ -609,7 +609,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 - then cometh the wicked one, and catcheth away that which was sown in his heart: So that's their job. He pops up to come and take you simple-minded people who are not here to learn the word of God. He takes your heart someplace else.
 
 
-**[Mark 4:15](/bible/mark/4#v15)**  *[[4:22:03](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15723s)]*
+**[Mark 4:15](/bible/mark/4#v15)**  *[[4:22:35](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15755s)]*
 
 > <sup>[15](/bible/mark/4#v15)</sup> And these are they by the way side, where the word is sown; but when they have heard, Satan cometh immediately, and taketh away the word that was sown in their hearts.
 
@@ -620,7 +620,7 @@ Reading from Rapture belief, definition and predictions (online, from a Google s
 
 ## In Closing
 
-*[[4:22:59](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15779s)]* Y'all don't believe it, that's on you. Let Satan have you. I'm waiting for the Lord to be taken up into the clouds, into the Chariots. You understand that a day is coming that no matter what you're doing, you could be walking on the street, you could be in your bed, you could be in the shower, you going to get snatched up. You're not going to have time to call anybody. You're not going to have time to reach anybody. You're just going to be taken up. That's how God wants it. That's why he said he's coming like a thief. He wants to catch you off guard.
+*[[4:23:47](https://www.youtube.com/watch?v=HaCZzNJLayg&t=15827s)]* Y'all don't believe it, that's on you. Let Satan have you. I'm waiting for the Lord to be taken up into the clouds, into the Chariots. You understand that a day is coming that no matter what you're doing, you could be walking on the street, you could be in your bed, you could be in the shower, you going to get snatched up. You're not going to have time to call anybody. You're not going to have time to reach anybody. You're just going to be taken up. That's how God wants it. That's why he said he's coming like a thief. He wants to catch you off guard.
 
 ---
 

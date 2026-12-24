@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 
 ## Introduction
 
-*[[1:00](https://www.youtube.com/watch?v=xuioC34W37Y&t=60s)]* Today's topic: are God's laws destroyed? We've got many letters, many emails, many calls asking it. Are God's laws destroyed as your Christian churches teach? From the curses for breaking the commandments, the prophecy that we must come back and keep them, and the words of Christ, the answer is no: the law perisheth not, but remaineth in force.
+*[[1:08](https://www.youtube.com/watch?v=xuioC34W37Y&t=68s)]* Today's topic: are God's laws destroyed? We've got many letters, many emails, many calls asking it. Are God's laws destroyed as your Christian churches teach? From the curses for breaking the commandments, the prophecy that we must come back and keep them, and the words of Christ, the answer is no: the law perisheth not, but remaineth in force.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[1:00](https://www.youtube.com/watch?v=xuioC34W37Y&t=60s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[1:18](https://www.youtube.com/watch?v=xuioC34W37Y&t=78s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - What does this have to do with the question, are God's laws destroyed? You must remember why we as a people went into slavery: because we broke God's laws. We broke his commandments.
 
 
-**[Deuteronomy 30:1-8](/bible/deuteronomy/30#v1)**  *[[6:58](https://www.youtube.com/watch?v=xuioC34W37Y&t=418s)]*
+**[Deuteronomy 30:1-8](/bible/deuteronomy/30#v1)**  *[[7:29](https://www.youtube.com/watch?v=xuioC34W37Y&t=449s)]*
 
 > <sup>[1](/bible/deuteronomy/30#v1)</sup> And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 >
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Verse eight is letting you know we must come back and keep the commandments. That's the prophecy that has not happened yet. For all you churchgoers talking about God's laws is destroyed, you are some foolish Negroes and Latinos.
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[11:20](https://www.youtube.com/watch?v=xuioC34W37Y&t=680s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[11:45](https://www.youtube.com/watch?v=xuioC34W37Y&t=705s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - You dumb church ministers go, 'We could be adulterers now. We could be thieves and liars now because Christ fulfilled the law.' You don't get no dumber than a church minister. Just dumb as hell.
 
 
-**[Psalms 22:16-18](/bible/psalms/22#v16)**  *[[13:37](https://www.youtube.com/watch?v=xuioC34W37Y&t=817s)]*
+**[Psalms 22:16-18](/bible/psalms/22#v16)**  *[[14:04](https://www.youtube.com/watch?v=xuioC34W37Y&t=844s)]*
 
 - I'm giving you some basic examples of what was written in the law of Moses and in the Psalms concerning Christ that he came to fulfill.
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 > <sup>[18](/bible/psalms/22#v18)</sup> They part my garments among them, and cast lots upon my vesture.
 
 
-**[Matthew 27:35](/bible/matthew/27#v35)**  *[[14:28](https://www.youtube.com/watch?v=xuioC34W37Y&t=868s)]*
+**[Matthew 27:35](/bible/matthew/27#v35)**  *[[14:42](https://www.youtube.com/watch?v=xuioC34W37Y&t=882s)]*
 
 > <sup>[35](/bible/matthew/27#v35)</sup> And they crucified him, and parted his garments, casting lots: that it might be fulfilled which was spoken by the prophet, They parted my garments among them, and upon my vesture did they cast lots.
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Christ came to make sure the fulfillment was accomplished of what was written in Psalms 22.
 
 
-**[Leviticus 9:3](/bible/leviticus/9#v3)**  *[[15:19](https://www.youtube.com/watch?v=xuioC34W37Y&t=919s)]*
+**[Leviticus 9:3](/bible/leviticus/9#v3)**  *[[15:36](https://www.youtube.com/watch?v=xuioC34W37Y&t=936s)]*
 
 > <sup>[3](/bible/leviticus/9#v3)</sup> And unto the children of Israel thou shalt speak, saying, Take ye a kid of the goats for a sin offering; and a calf and a lamb, both of the first year, without blemish, for a burnt offering;
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - This burnt offering was a sin offering, that you would take a calf and a lamb.
 
 
-**[John 1:29](/bible/john/1#v29)**  *[[16:03](https://www.youtube.com/watch?v=xuioC34W37Y&t=963s)]*
+**[John 1:29](/bible/john/1#v29)**  *[[16:35](https://www.youtube.com/watch?v=xuioC34W37Y&t=995s)]*
 
 > <sup>[29](/bible/john/1#v29)</sup> The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Why did they call Christ the Lamb of God? Because he was fulfilling the law that was written in Leviticus about a sin offering. You had to get a lamb.
 
 
-**[Isaiah 53:10-11](/bible/isaiah/53#v10)**  *[[16:56](https://www.youtube.com/watch?v=xuioC34W37Y&t=1016s)]*
+**[Isaiah 53:10-11](/bible/isaiah/53#v10)**  *[[17:40](https://www.youtube.com/watch?v=xuioC34W37Y&t=1060s)]*
 
 - You got these dumb Israelites that reject Christ talking about a man can't sacrifice himself. You simple as hell.
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - How can a man bear the iniquities of a nation? When you read in the history about the sin offering, you had to lay your hands upon the animal and then slay the animal, confessing your sin.
 
 
-**[John 19:30](/bible/john/19#v30)**  *[[18:33](https://www.youtube.com/watch?v=xuioC34W37Y&t=1113s)]*
+**[John 19:30](/bible/john/19#v30)**  *[[18:55](https://www.youtube.com/watch?v=xuioC34W37Y&t=1135s)]*
 
 > <sup>[30](/bible/john/19#v30)</sup> When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - What was finished? Him fulfilling what was written about him concerning his coming upon earth and dying for the 12 tribes of Israel as a sacrifice.
 
 
-**[Matthew 5:17-19](/bible/matthew/5#v17)**  *[[19:23](https://www.youtube.com/watch?v=xuioC34W37Y&t=1163s)]*
+**[Matthew 5:17-19](/bible/matthew/5#v17)**  *[[19:39](https://www.youtube.com/watch?v=xuioC34W37Y&t=1179s)]*
 
 - Christ didn't come to destroy nothing in the law and nothing in the prophets. But he did come to fulfill what was written about him sacrificing himself for the nation of Israel, and the law pertaining to sacrifice.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 > <sup>[19](/bible/matthew/5#v19)</sup> Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven.
 
 
-**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[21:00](https://www.youtube.com/watch?v=xuioC34W37Y&t=1260s)]*
+**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[21:34](https://www.youtube.com/watch?v=xuioC34W37Y&t=1294s)]*
 
 > <sup>[27](/bible/leviticus/19#v27)</sup> Ye shall not round the corners of your heads, neither shalt thou mar the corners of thy beard.
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - That least law is the one a lot of you black men run around and teach others to break.
 
 
-**[2 Esdras 9:37](/bible/2-esdras/9#v37)**  *[[23:54](https://www.youtube.com/watch?v=xuioC34W37Y&t=1434s)]*
+**[2 Esdras 9:37](/bible/2-esdras/9#v37)**  *[[24:41](https://www.youtube.com/watch?v=xuioC34W37Y&t=1481s)]*
 
 > <sup>[37](/bible/2-esdras/9#v37)</sup> Notwithstanding the law perisheth not, but remaineth in his force.
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - You ask the question, are God's laws destroyed? Christ said, 'No, don't even think it.' Ezra said the law perisheth not. The law does not perish, but remaineth in force.
 
 
-**[John 1:17](/bible/john/1#v17)**  *[[24:43](https://www.youtube.com/watch?v=xuioC34W37Y&t=1483s)]*
+**[John 1:17](/bible/john/1#v17)**  *[[25:22](https://www.youtube.com/watch?v=xuioC34W37Y&t=1522s)]*
 
 > <sup>[17](/bible/john/1#v17)</sup> For the law was given by Moses, but grace and truth came by Jesus Christ.
 
@@ -237,7 +237,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
     A lot of you say Jesus is the truth, like it says in John. Yes, but in that truth it's mentioned something else. Here's the precept; write it down: thy law is the truth.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[27:24](https://www.youtube.com/watch?v=xuioC34W37Y&t=1644s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[27:43](https://www.youtube.com/watch?v=xuioC34W37Y&t=1663s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
     What does it mean, you are the light of the world, to every black man, Latin man, black woman, and Latin woman? The law is light.
 
 
-**[Isaiah 2:1-4](/bible/isaiah/2#v1)**  *[[29:04](https://www.youtube.com/watch?v=xuioC34W37Y&t=1744s)]*
+**[Isaiah 2:1-4](/bible/isaiah/2#v1)**  *[[29:12](https://www.youtube.com/watch?v=xuioC34W37Y&t=1752s)]*
 
 - The mountain of the Lord's house shall be established in the top of the mountains, meaning the nation of Israel shall be exalted above all governments on the earth.
 
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
     The children of Israel and the children of Judah together shall say, 'Come, let us join ourselves unto the Lord in a perpetual covenant.'
 
 
-**[John 14:15-16,21,26](/bible/john/14#v15)**  *[[31:54](https://www.youtube.com/watch?v=xuioC34W37Y&t=1914s)]*
+**[John 14:15-16,21,26](/bible/john/14#v15)**  *[[32:54](https://www.youtube.com/watch?v=xuioC34W37Y&t=1974s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 >
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Black woman, black minister in the church: 'I'm a child of God. I'm a Baptist.' You don't know who you are. The comforter, which is the Holy Ghost, has revealed nothing to you, brought nothing to your remembrance.
 
 
-**[1 John 5:3](/bible/1-john/5#v3)**  *[[36:11](https://www.youtube.com/watch?v=xuioC34W37Y&t=2171s)]*
+**[1 John 5:3](/bible/1-john/5#v3)**  *[[36:20](https://www.youtube.com/watch?v=xuioC34W37Y&t=2180s)]*
 
 > <sup>[3](/bible/1-john/5#v3)</sup> For this is the love of God, that we keep his commandments: and his commandments are not grievous.
 
@@ -317,14 +317,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - This is the love of God: let's see if it says sex, hugs, and kisses. That we keep his commandments. So you don't know the love of God.
 
 
-**[2 John 1:6](/bible/2-john/1#v6)**  *[[36:11](https://www.youtube.com/watch?v=xuioC34W37Y&t=2171s)]*
+**[2 John 1:6](/bible/2-john/1#v6)**  *[[36:46](https://www.youtube.com/watch?v=xuioC34W37Y&t=2206s)]*
 
 > <sup>[6](/bible/2-john/1#v6)</sup> And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
 - And this is love, that we walk after his commandments. So you have never learned about love: you and all those churches, you sitting in your mega churches. But today is your day.
 
 
-**[Sirach 1:26](/bible/sirach/1#v26)**  *[[37:41](https://www.youtube.com/watch?v=xuioC34W37Y&t=2261s)]*
+**[Sirach 1:26](/bible/sirach/1#v26)**  *[[37:53](https://www.youtube.com/watch?v=xuioC34W37Y&t=2273s)]*
 
 > <sup>[26](/bible/sirach/1#v26)</sup> If thou desire wisdom, keep the commandments, and the Lord shall give her unto thee.
 
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Do you hear the stipulation? If you desire wisdom, keep the commandments, and the Lord shall give her unto thee.
 
 
-**[Psalms 111:10](/bible/psalms/111#v10)**  *[[38:25](https://www.youtube.com/watch?v=xuioC34W37Y&t=2305s)]*
+**[Psalms 111:10](/bible/psalms/111#v10)**  *[[39:08](https://www.youtube.com/watch?v=xuioC34W37Y&t=2348s)]*
 
 > <sup>[10](/bible/psalms/111#v10)</sup> The fear of the Lord is the beginning of wisdom: a good understanding have all they that do his commandments: his praise endureth for ever.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - It's high time for us to wake up out of sleep. It's high time for us to come out of that low-base ignorant state.
 
 
-**[Sirach 21:11](/bible/sirach/21#v11)**  *[[39:57](https://www.youtube.com/watch?v=xuioC34W37Y&t=2397s)]*
+**[Sirach 21:11](/bible/sirach/21#v11)**  *[[40:05](https://www.youtube.com/watch?v=xuioC34W37Y&t=2405s)]*
 
 > <sup>[11](/bible/sirach/21#v11)</sup> He that keepeth the law of the Lord getteth the understanding thereof: and the perfection of the fear of the Lord is wisdom.
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - He that keepeth the law getteth the understanding. You brothers and sisters need to understand that.
 
 
-**[Romans 1:20](/bible/romans/1#v20)**  *[[40:42](https://www.youtube.com/watch?v=xuioC34W37Y&t=2442s)]*
+**[Romans 1:20](/bible/romans/1#v20)**  *[[41:06](https://www.youtube.com/watch?v=xuioC34W37Y&t=2466s)]*
 
 > <sup>[20](/bible/romans/1#v20)</sup> For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Our people are without excuse. 'Well, brother, you know.'
 
 
-**[John 15:22](/bible/john/15#v22)**  *[[42:07](https://www.youtube.com/watch?v=xuioC34W37Y&t=2527s)]*
+**[John 15:22](/bible/john/15#v22)**  *[[42:19](https://www.youtube.com/watch?v=xuioC34W37Y&t=2539s)]*
 
 > <sup>[22](/bible/john/15#v22)</sup> If I had not come and spoken unto them, they had not had sin: but now they have no cloke for their sin.
 
@@ -377,7 +377,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - Prior to Christ you could have had an excuse, because you had the lying Pharisees and scribes and Sadducees with their doctrines, the Stoics, the Epicureans. But Christ came on the scene and he taught our people right from wrong, the laws on how to live, so we have no cloak for our sin.
 
 
-**[Sirach 32:17](/bible/sirach/32#v17)**  *[[42:56](https://www.youtube.com/watch?v=xuioC34W37Y&t=2576s)]*
+**[Sirach 32:17](/bible/sirach/32#v17)**  *[[43:31](https://www.youtube.com/watch?v=xuioC34W37Y&t=2611s)]*
 
 > <sup>[17](/bible/sirach/32#v17)</sup> A sinful man will not be reproved, but findeth an excuse according to his will.
 
@@ -390,7 +390,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - A Negro is good for making an excuse of why he's in the midst of sin, why he hates God, why he won't do nothing. The Bible says he's filled with excuses.
 
 
-**[Proverbs 28:4,9,13](/bible/proverbs/28#v4)**  *[[43:49](https://www.youtube.com/watch?v=xuioC34W37Y&t=2629s)]*
+**[Proverbs 28:4,9,13](/bible/proverbs/28#v4)**  *[[44:38](https://www.youtube.com/watch?v=xuioC34W37Y&t=2678s)]*
 
 > <sup>[4](/bible/proverbs/28#v4)</sup> They that forsake the law praise the wicked: but such as keep the law contend with them.
 >
@@ -419,7 +419,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
     'Brother, I'm eating my pork chop and I got a new Maserati.' You ever hear of Satan? He told Christ, if you bow down and worship me, all these things will I give unto you. You got two powerful beings in the earth: Satan saying, 'If you do what I say, I'll bless you,' and Christ saying, 'If you do what I say, I'll bless you.' Whatever you've got, it's not been because you've kept the commandments.
 
 
-**[Matthew 19:16-20](/bible/matthew/19#v16)**  *[[48:11](https://www.youtube.com/watch?v=xuioC34W37Y&t=2891s)]*
+**[Matthew 19:16-20](/bible/matthew/19#v16)**  *[[48:48](https://www.youtube.com/watch?v=xuioC34W37Y&t=2928s)]*
 
 - We're still dealing with the topic: are God's laws destroyed? A lot of you should know the answer now. No, they're not destroyed. But how do you get eternal life? How do you get salvation? Let's find out what Christ said.
 
@@ -444,7 +444,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 > <sup>[20](/bible/matthew/19#v20)</sup> The young man saith unto him, All these things have I kept from my youth up: what lack I yet?
 
 
-**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[51:02](https://www.youtube.com/watch?v=xuioC34W37Y&t=3062s)]*
+**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[51:28](https://www.youtube.com/watch?v=xuioC34W37Y&t=3088s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 >
@@ -471,7 +471,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
     What righteousness is: if we observe to do all these commandments. That's what makes you righteous in the eyesight of the Lord in Christ.
 
 
-**[John 9:39-41](/bible/john/9#v39)**  *[[55:20](https://www.youtube.com/watch?v=xuioC34W37Y&t=3320s)]*
+**[John 9:39-41](/bible/john/9#v39)**  *[[56:15](https://www.youtube.com/watch?v=xuioC34W37Y&t=3375s)]*
 
 > <sup>[39](/bible/john/9#v39)</sup> And Jesus said, For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.
 >
@@ -486,14 +486,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 - If you acknowledged you were blind, you would have no sin. Like a lot of you in the churches: 'I'm good. I don't need that, brother. I see Jesus.' It says your sin remaineth.
 
 
-**[Romans 2:13](/bible/romans/2#v13)**  *[[56:52](https://www.youtube.com/watch?v=xuioC34W37Y&t=3412s)]*
+**[Romans 2:13](/bible/romans/2#v13)**  *[[57:25](https://www.youtube.com/watch?v=xuioC34W37Y&t=3445s)]*
 
 > <sup>[13](/bible/romans/2#v13)</sup> (For not the hearers of the law are just before God, but the doers of the law shall be justified.
 
 - Not hearers of the law are just before God, but the doers of the law shall be justified.
 
 
-**[Romans 3:31](/bible/romans/3#v31)**  *[[57:35](https://www.youtube.com/watch?v=xuioC34W37Y&t=3455s)]*
+**[Romans 3:31](/bible/romans/3#v31)**  *[[57:45](https://www.youtube.com/watch?v=xuioC34W37Y&t=3465s)]*
 
 > <sup>[31](/bible/romans/3#v31)</sup> Do we then make void the law through faith? God forbid: yea, we establish the law.
 
@@ -509,7 +509,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "christ", "heaven-hell", "prophecy"
 
 ## In Closing
 
-*[[57:35](https://www.youtube.com/watch?v=xuioC34W37Y&t=3455s)]* Do we then make void the law through faith? God forbid. The faith is Christ. Do you make void the law through faith in Christ? The answer is no. We establish the law, meaning we do the law. You understand that, brothers and sisters? I pray you all do.
+*[[57:45](https://www.youtube.com/watch?v=xuioC34W37Y&t=3465s)]* Do we then make void the law through faith? God forbid. The faith is Christ. Do you make void the law through faith in Christ? The answer is no. We establish the law, meaning we do the law. You understand that, brothers and sisters? I pray you all do.
 
 ## Announcements & References
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 
 ## Introduction
 
-*[[0:49](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=49s)]* Sons of God, patient saints, sons of God, to the honorable daughters of Sarah we say shalom. Shalom Israel, Most High in Christ bless you all. Today's class is entitled Forgiveness and Reconciliation. All right, I want to begin in the book of Matthews, chapter 12.
+*[[1:04](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=64s)]* Sons of God, patient saints, sons of God, to the honorable daughters of Sarah we say shalom. Shalom Israel, Most High in Christ bless you all. Today's class is entitled Forgiveness and Reconciliation. All right, I want to begin in the book of Matthews, chapter 12.
 
 ## Scriptures Opened
 
-**[Matthew 12:31-32](/bible/matthew/12#v31)**  *[[2:09](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=129s)]*
+**[Matthew 12:31-32](/bible/matthew/12#v31)**  *[[2:12](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=132s)]*
 
 > <sup>[31](/bible/matthew/12#v31)</sup> Wherefore I say unto you, All manner of sin and blasphemy shall be forgiven unto men: but the blasphemy against the Holy Ghost shall not be forgiven unto men.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - neither in this world, neither in the world to come: So we have to identify the difference between blasphemy and blasphemy against the Holy Ghost.
 
 
-**[1 Timothy 1:12-13](/bible/1-timothy/1#v12)**  *[[2:59](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=179s)]*
+**[1 Timothy 1:12-13](/bible/1-timothy/1#v12)**  *[[3:33](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=213s)]*
 
 > <sup>[12](/bible/1-timothy/1#v12)</sup> And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;
 
@@ -43,14 +43,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - but I obtained mercy, because I did it ignorantly: But he obtained mercy, or forgiveness, because he did it ignorantly. His unbelief was he didn't believe on Christ. Now Paul knew the scriptures, but he still... Christ wasn't revealed to him while he was doing this.
 
 
-**[Acts 8:1](/bible/acts/8#v1)**  *[[4:48](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=288s)]*
+**[Acts 8:1](/bible/acts/8#v1)**  *[[4:51](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=291s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
 - And Saul was consenting unto his death: So Paul was consented to the death of Stephen, when you read the chapter before, and they killed Stephen.
 
 
-**[Acts 9:1-2](/bible/acts/9#v1)**  *[[4:48](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=288s)]*
+**[Acts 9:1-2](/bible/acts/9#v1)**  *[[5:21](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=321s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 > <sup>[2](/bible/acts/9#v2)</sup> And desired of him letters to Damascus to the synagogues, that if he found any of this way, whether they were men or women, he might bring them bound unto Jerusalem.
 
 
-**[Acts 9:13-16](/bible/acts/9#v13)**  *[[5:40](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=340s)]*
+**[Acts 9:13-16](/bible/acts/9#v13)**  *[[6:16](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=376s)]*
 
 > <sup>[13](/bible/acts/9#v13)</sup> Then Ananias answered, Lord, I have heard by many of this man, how much evil he hath done to thy saints at Jerusalem:
 
@@ -80,9 +80,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - how great things he must suffer for my name's sake: Look what he said. He said, listen up Ananias, Paul is going to suffer great things for my name's sake. So Paul was forgiven, because we read in Timothy, I thank Christ Jesus our Lord, who hath enabled me, for he counted me faithful, putting me into this ministry. All right, you're forgiven, but you're gonna suffer great things for this gospel, for my name's sake.
 
 
-*[[7:34](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=454s)]* A lot of times what happens, we think forgiveness means you absolved of judgment. No, you could be forgiven, but there's still going to be a judgment for your actions. Everything has a repercussion, good or bad. You all understand that? Paul had to suffer many things.
+*[[7:41](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=461s)]* A lot of times what happens, we think forgiveness means you absolved of judgment. No, you could be forgiven, but there's still going to be a judgment for your actions. Everything has a repercussion, good or bad. You all understand that? Paul had to suffer many things.
 
-**[John 14:15-17](/bible/john/14#v15)**  *[[8:39](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=519s)]*
+**[John 14:15-17](/bible/john/14#v15)**  *[[9:01](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=541s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
@@ -105,14 +105,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
     All right, that spirit is what? Him. That spirit is the laws, that spirit is the Holy Ghost. It's all the same thing. It's synonymous.
 
 
-**[John 14:18](/bible/john/14#v18)**  *[[10:20](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=620s)]*
+**[John 14:18](/bible/john/14#v18)**  *[[11:15](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=675s)]*
 
 > <sup>[18](/bible/john/14#v18)</sup> I will not leave you comfortless: I will come to you.
 
 - I will not leave you comfortless: I will come to you: So look what he says. Christ said, I'm not going to leave you comfortless, I'm going to come to you. How do you come to us? Lo, I come in the volume of the book, it is written of me. What you're holding your hand right now is Jesus Christ in the word form. That's why this book has a spirit on it. It's not like a regular book, and none of you men are regular men, or you women, you're not regular people, because you understand. People mind shut off to that. You understand what I'm saying? This book is alive. These words come to play in our lives.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[11:20](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=680s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[12:02](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=722s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -129,9 +129,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
     I always say, hands down has to be my favorite scripture, Revelations 13 and 10. When I hear that I get warm, I feel good. Oh gosh, I can never quote that scripture enough. It makes me feel good. It make me say, okay, I'm comforted. I know if I just endure, like I said last week, I'll put my foot in my enemy's neck. Praise you God.
 
 
-*[[13:08](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=788s)]* The Holy Ghost is who? Is the word, is Christ, right? So then riddle me this.
+*[[14:00](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=840s)]* The Holy Ghost is who? Is the word, is Christ, right? So then riddle me this.
 
-**[Luke 22:57-60](/bible/luke/22#v57)**  *[[14:00](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=840s)]*
+**[Luke 22:57-60](/bible/luke/22#v57)**  *[[14:44](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=884s)]*
 
 > <sup>[57](/bible/luke/22#v57)</sup> And he denied him, saying, Woman, I know him not.
 
@@ -148,21 +148,21 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - And immediately, while he yet spake, the cock crew: So now he was put to the test, and he said, I don't know him, no I don't know him. Three times, I don't know him.
 
 
-**[Luke 22:61](/bible/luke/22#v61)**  *[[15:01](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=901s)]*
+**[Luke 22:61](/bible/luke/22#v61)**  *[[15:43](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=943s)]*
 
 > <sup>[61](/bible/luke/22#v61)</sup> And the Lord turned, and looked upon Peter. And Peter remembered the word of the Lord, how he had said unto him, Before the cock crow, thou shalt deny me thrice.
 
 - And Peter remembered the word of the Lord: He told him, I told you Peter, you're going to deny me.
 
 
-**[Matthew 26:35](/bible/matthew/26#v35)**  *[[15:58](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=958s)]*
+**[Matthew 26:35](/bible/matthew/26#v35)**  *[[16:29](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=989s)]*
 
 > <sup>[35](/bible/matthew/26#v35)</sup> Peter said unto him, Though I should die with thee, yet will I not deny thee. Likewise also said all the disciples.
 
 - Though I should die with thee, yet will I not deny thee: So Peter said, listen Christ, he says, though I should die with thee, yet I will not deny thee. He said, I would never deny you. What did he do? He denied Christ.
 
 
-**[Matthew 26:72-74](/bible/matthew/26#v72)**  *[[15:58](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=958s)]*
+**[Matthew 26:72-74](/bible/matthew/26#v72)**  *[[17:38](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1058s)]*
 
 > <sup>[72](/bible/matthew/26#v72)</sup> And again he denied with an oath, I do not know the man.
 
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - Then began he to curse and to swear, saying, I know not the man: So Peter began to curse them out and say, I don't know him, God, I don't know him. He told Christ, I'm ready to die with you. We say, yeah, sure Peter. So what did Christ say about denying him? What does Christ say about denying?
 
 
-**[Matthew 10:32-33](/bible/matthew/10#v32)**  *[[18:21](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1101s)]*
+**[Matthew 10:32-33](/bible/matthew/10#v32)**  *[[19:11](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1151s)]*
 
 > <sup>[32](/bible/matthew/10#v32)</sup> Whosoever therefore shall confess me before men, him will I confess also before my Father which is in heaven.
 >
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - But whosoever shall deny me before men, him will I also deny before my Father which is in heaven: So did not Peter deny Christ? So wouldn't Peter now be denied before the Father, based on what Christ said here? Was Peter denied before the Father, yes or no? Why?
 
 
-**[Luke 22:61-62](/bible/luke/22#v61)**  *[[19:19](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1159s)]*
+**[Luke 22:61-62](/bible/luke/22#v61)**  *[[20:08](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1208s)]*
 
 > <sup>[61](/bible/luke/22#v61)</sup> And the Lord turned, and looked upon Peter. And Peter remembered the word of the Lord, how he had said unto him, Before the cock crow, thou shalt deny me thrice.
 >
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
     That's what the Lord is looking for: a broken and contrite heart. Was he forgiven? Of course. He said, upon this rock, Peter, I'm going to build my church. Peter was apostle left back to do the work.
 
 
-**[2 Peter 1:14-15](/bible/2-peter/1#v14)**  *[[21:40](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1300s)]*
+**[2 Peter 1:14-15](/bible/2-peter/1#v14)**  *[[22:34](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1354s)]*
 
 > <sup>[14](/bible/2-peter/1#v14)</sup> Knowing that shortly I must put off this my tabernacle, even as our Lord Jesus Christ hath shewed me.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance: So Peter knew what death he was going to take on. He understood that. Paul understood too. Paul understood that he was going to his death. That's why Ananias, when God told him, he's going to suffer great things for my name's sake. But it doesn't change that judgment must pass. There's mercy, there's forgiveness, there's reconciliation, but there's also judgment, and we can never forget that.
 
 
-**[John 13:36-38](/bible/john/13#v36)**  *[[23:30](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1410s)]*
+**[John 13:36-38](/bible/john/13#v36)**  *[[24:28](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1468s)]*
 
 > <sup>[36](/bible/john/13#v36)</sup> Simon Peter said unto him, Lord, whither goest thou? Jesus answered him, Whither I go, thou canst not follow me now; but thou shalt follow me afterwards.
 >
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - The cock shall not crow, till thou hast denied me thrice: So as much as Peter thought he was there, he's like, listen Peter, you sure you know what you're asking for? You see, I know, Peter, you're not at that point yet.
 
 
-**[Luke 22:31-32](/bible/luke/22#v31)**  *[[24:31](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1471s)]*
+**[Luke 22:31-32](/bible/luke/22#v31)**  *[[25:31](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1531s)]*
 
 > <sup>[31](/bible/luke/22#v31)</sup> And the Lord said, Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat:
 
@@ -234,14 +234,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - and when thou art converted, strengthen thy brethren: Look what he told them. He says, and when you are converted. Peter, when you converted: what is he telling Peter? You ain't right yet, Peter. You speaking at the side of your head. Yeah, you ready to lay down your life for me, Peter? You're gonna deny me thrice. Peter said, I swear I don't know him, f you, I don't know the man. In my mind I'm playing out when he said that, and Christ looked him like, I told you. No words had to be said. The conviction he had in his heart, that he knew he denied Christ, and that's why he weep bitterly.
 
 
-**[Matthew 12:36](/bible/matthew/12#v36)**  *[[26:15](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1575s)]*
+**[Matthew 12:36](/bible/matthew/12#v36)**  *[[26:43](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1603s)]*
 
 > <sup>[36](/bible/matthew/12#v36)</sup> But I say unto you, That every idle word that men shall speak, they shall give account thereof in the day of judgment.
 
 - every idle word that men shall speak, they shall give account thereof in the day of judgment: This is every idle word that you speak we are going to give account of. So be mindful what comes out of your mouth, what you say, because there's forgiveness and reconciliation, but there is judgment also.
 
 
-**[Matthew 23:23](/bible/matthew/23#v23)**  *[[27:13](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1633s)]*
+**[Matthew 23:23](/bible/matthew/23#v23)**  *[[28:32](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1712s)]*
 
 > <sup>[23](/bible/matthew/23#v23)</sup> Woe unto you, scribes and Pharisees, hypocrites! for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - these ought ye to have done, and not to leave the other undone: He said, these you ought to have done, and don't leave the others undone. God is a God of judgment. Again, there's reconciliation, there's forgiveness, but let's don't forget there is judgment. Don't forget that point of it. A lot of times you want to get past the judgment: no, just forgive me, your brother, just forgive me, okay man, can we cool? No, no, no, that's that Christian mind.
 
 
-**[Matthew 12:28-29](/bible/matthew/12#v28)**  *[[29:14](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1754s)]*
+**[Matthew 12:28-29](/bible/matthew/12#v28)**  *[[30:19](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=1819s)]*
 
 > <sup>[28](/bible/matthew/12#v28)</sup> But if I cast out devils by the Spirit of God, then the kingdom of God is come unto you.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
     That's how you bind a strong man. He got to be taken in his sins. You got to get him caught up in his sins, bind him in that, that strong man.
 
 
-**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[34:14](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2054s)]*
+**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[34:43](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2083s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - against spiritual wickedness in high places: This battle is spiritual wickedness in high places. This whole place, this whole vibration is evil, and we have to have the spiritual eye to see all these pitfalls that's here to bind us. Because some of us, may not be drugs, like, I'm good, I'm past that, I don't need that in my life, but it might be women. Distraction. Might be what? Hatred, wrath, unforgiving. You understand? So spiritually you've got to be able to discern and have a spiritual eye to see all those things out there. Politics, religions, pick one, whatever, and make sure you avoid that. Because many of our people get bound to their sins, and you wonder why they bug out, because they plagued right here.
 
 
-**[Matthew 12:29-30](/bible/matthew/12#v29)**  *[[35:59](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2159s)]*
+**[Matthew 12:29-30](/bible/matthew/12#v29)**  *[[36:31](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2191s)]*
 
 > <sup>[29](/bible/matthew/12#v29)</sup> Or else how can one enter into a strong man’s house, and spoil his goods, except he first bind the strong man? and then he will spoil his house.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - He that is not with me is against me; and he that gathereth not with me scattereth abroad: So God, Christ made it clear: if you not with this mission to gather 12 tribes of Israel, you're against him. That was Paul. He was trying to stop the 12 tribes of Israel rising up again, and that's why on the road to Damascus he said, Saul, Saul. What was he telling him? Hey Paul, you're going to hurt yourself. I'm sorry God. Oh no, you're forgiven, but you got to suffer many things for my name's sake. Now it's cool, but you don't go unscathed. Everybody understand that?
 
 
-**[Matthew 12:31-32](/bible/matthew/12#v31)**  *[[36:50](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2210s)]*
+**[Matthew 12:31-32](/bible/matthew/12#v31)**  *[[37:47](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2267s)]*
 
 > <sup>[31](/bible/matthew/12#v31)</sup> Wherefore I say unto you, All manner of sin and blasphemy shall be forgiven unto men: but the blasphemy against the Holy Ghost shall not be forgiven unto men.
 >
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - but whosoever speaketh against the Holy Ghost, it shall not be forgiven him: Now it says if you speak against the Holy Ghost, it will not be forgiven you in this world or the world to come. This is where you can't repent. This is where you can't be saved.
 
 
-**[Revelation 16:9](/bible/revelation/16#v9)**  *[[37:58](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2278s)]*
+**[Revelation 16:9](/bible/revelation/16#v9)**  *[[39:03](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2343s)]*
 
 > <sup>[9](/bible/revelation/16#v9)</sup> And men were scorched with great heat, and blasphemed the name of God, which hath power over these plagues: and they repented not to give him glory.
 
@@ -315,14 +315,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - which hath power over these plagues: and they repented not to give him glory: He had power over the plagues and they still would not repent. That's the only time you can't be forgiven. It's the only time you can't be forgiven. So do you understand that blasphemy, what it means? And they repented not: that's where you can't be forgiven, because you refuse to repent even in judgment.
 
 
-**[1 Peter 2:8](/bible/1-peter/2#v8)**  *[[40:38](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2438s)]*
+**[1 Peter 2:8](/bible/1-peter/2#v8)**  *[[41:17](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2477s)]*
 
 > <sup>[8](/bible/1-peter/2#v8)</sup> And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed.
 
 - even to them which stumble at the word, being disobedient: whereunto also they were appointed: They were appointed to death. They stumble at the word. How are you stumbling? Could it be that you're bound? You're stumbling because you're bound in your sin, and you are appointed to death.
 
 
-**[Matthew 12:32-33](/bible/matthew/12#v32)**  *[[41:30](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2490s)]*
+**[Matthew 12:32-33](/bible/matthew/12#v32)**  *[[41:52](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2512s)]*
 
 > <sup>[32](/bible/matthew/12#v32)</sup> And whosoever speaketh a word against the Son of man, it shall be forgiven him: but whosoever speaketh against the Holy Ghost, it shall not be forgiven him, neither in this world, neither in the world to come.
 
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - for the tree is known by his fruit: So plain and simple, the tree is known by his fruits. What happened? Peter wept bitterly. He repented, and he went out to do the work. His fruits was indicative of who he is.
 
 
-**[1 John 3:7-9](/bible/1-john/3#v7)**  *[[42:24](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2544s)]*
+**[1 John 3:7-9](/bible/1-john/3#v7)**  *[[43:09](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2589s)]*
 
 > <sup>[7](/bible/1-john/3#v7)</sup> Little children, let no man deceive you: he that doeth righteousness is righteous, even as he is righteous.
 
@@ -348,7 +348,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - and he cannot sin, because he is born of God: He cannot sin, or will not willfully sin, because he's born of God. That's what Paul said. He said, and I did it ignorantly. We can't have a mind where we just give ourself over to sin without any regard, without thinking there's not a punishment behind it. We can't speak any word we want out of mouth without thinking there's not a punishment behind it. So yeah, you might get forgiven, but don't take that and think it means that there won't be a judgment. We're gonna answer for all our actions.
 
 
-**[Genesis 3:17-22](/bible/genesis/3#v17)**  *[[44:09](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2649s)]*
+**[Genesis 3:17-22](/bible/genesis/3#v17)**  *[[45:00](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2700s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 >
@@ -377,7 +377,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever: What does that mean? We know good and evil, and he says, lest he take hold of the tree of life and eat and live forever. What did he say the judgment was for Adam? We just read it earlier. He's gonna work, right, until he died. Now he said, lest he take hold of the tree of life and eat of it and live forever. What is he saying?
 
 
-**[Genesis 3:22-23](/bible/genesis/3#v22)**  *[[49:27](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2967s)]*
+**[Genesis 3:22-23](/bible/genesis/3#v22)**  *[[48:08](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=2888s)]*
 
 > <sup>[22](/bible/genesis/3#v22)</sup> And the Lord God said, Behold, the man is become as one of us, to know good and evil: and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever:
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - Therefore the Lord God sent him forth from the garden of Eden: No, you don't eat that tree of life. You got to come out of here.
 
 
-**[2 Esdras 2:12-13](/bible/2-esdras/2#v12)**  *[[51:24](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3084s)]*
+**[2 Esdras 2:12-13](/bible/2-esdras/2#v12)**  *[[51:53](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3113s)]*
 
 > <sup>[12](/bible/2-esdras/2#v12)</sup> They shall have the tree of life for an ointment of sweet savour; they shall neither labour, nor be weary.
 >
@@ -397,14 +397,14 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - the kingdom is already prepared for you: watch: Right, that kingdom's already prepared for you. That tree of life is the access to that kingdom that's prepared for us, is these laws.
 
 
-**[2 Esdras 8:54](/bible/2-esdras/8#v54)**  *[[52:19](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3139s)]*
+**[2 Esdras 8:54](/bible/2-esdras/8#v54)**  *[[53:24](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3204s)]*
 
 > <sup>[54](/bible/2-esdras/8#v54)</sup> Sorrows are passed, and in the end is shewed the treasure of immortality.
 
 - Sorrows are passed, and in the end is shewed the treasure of immortality: And that tree of life at the end is going to show the treasure of immortality. So he told Adam, now you have to die. You're going to work and die for your sins. When you hear that, everybody want to get right.
 
 
-**[Genesis 3:23-24](/bible/genesis/3#v23)**  *[[53:11](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3191s)]*
+**[Genesis 3:23-24](/bible/genesis/3#v23)**  *[[53:58](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3238s)]*
 
 > <sup>[23](/bible/genesis/3#v23)</sup> Therefore the Lord God sent him forth from the garden of Eden, to till the ground from whence he was taken.
 >
@@ -415,7 +415,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - to keep the way of the tree of life: So anyway, because of that, Adam, God said, you're going to work and you're going to die for it, and now you have to earn your place back. I'm going to judge your people, I'm going to judge this nation, I'm going to forgive them, it could be reconciliation, but guess what: from that sin, we're here now. You understand that? From that, we're here now. But we could be forgiven, but judgment had to pass.
 
 
-**[Isaiah 6:8-9](/bible/isaiah/6#v8)**  *[[54:47](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3287s)]*
+**[Isaiah 6:8-9](/bible/isaiah/6#v8)**  *[[55:57](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3357s)]*
 
 > <sup>[8](/bible/isaiah/6#v8)</sup> Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.
 
@@ -426,12 +426,12 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - Hear ye indeed, but understand not; and see ye indeed, but perceive not: That's what I want you to tell them. Go and tell these people, hear indeed but don't understand, see indeed but don't perceive. Like, go tell them, but I don't want them to understand what I'm saying. It's like today, you talking people on the street and you're like, do you know eating pork is a sin, and they can't perceive and understand that. You know, Christ is black: they can't perceive and understand it.
 
 
-**[Isaiah 5:13](/bible/isaiah/5#v13)**  *[[59:06](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3546s)]*
+**[Isaiah 5:13](/bible/isaiah/5#v13)**  *[[1:00:02](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3602s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 
 
-**[Isaiah 5:20-23](/bible/isaiah/5#v20)**  *[[1:00:07](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3607s)]*
+**[Isaiah 5:20-23](/bible/isaiah/5#v20)**  *[[1:00:15](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3615s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 >
@@ -442,7 +442,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 > <sup>[23](/bible/isaiah/5#v23)</sup> Which justify the wicked for reward, and take away the righteousness of the righteous from him!
 
 
-**[Isaiah 6:8-10](/bible/isaiah/6#v8)**  *[[1:00:07](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3607s)]*
+**[Isaiah 6:8-10](/bible/isaiah/6#v8)**  *[[1:00:47](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3647s)]*
 
 > <sup>[8](/bible/isaiah/6#v8)</sup> Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.
 >
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - lest they see with their eyes, and hear with their ears, and understand with their heart, and convert, and be healed: God said, listen, I don't want them to understand, lest they convert and be healed. This ain't the healing season right now. This ain't the healing season. This is judgment right now. So I want you to go tell them, but you all ain't gonna understand nothing, because I got a different plan. I'm about to work you, I'm about to kill you, I'm about to destroy you, because you know why? You didn't listen. You call evil good. You was wise in your own eyes. You justified the wicked. But I'm gonna send the prophets to you, and some of you are just appointed to die. That's the harsh reality of this Bible.
 
 
-*[[1:01:45](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3705s)]* That's why sometimes you hear the Bishop talking to people who don't understand and don't allow themselves to just put aside the emotion they're feeling. They'd be thinking that he'd be coming off the side of his head and he's mean or whatever. He's really trying. It's called shock trauma, trying to make you understand how grave this is. Don't get caught on how he says it, but understand what he's saying. And if you don't get it, maybe it's because God just don't want you to get it. That's why you just gotta, you know what, fold hands, move on, next, because you must not be part of this number. And if you are, you repent. But no time to sit here with you, cause you're brain dead.
+*[[1:02:01](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3721s)]* That's why sometimes you hear the Bishop talking to people who don't understand and don't allow themselves to just put aside the emotion they're feeling. They'd be thinking that he'd be coming off the side of his head and he's mean or whatever. He's really trying. It's called shock trauma, trying to make you understand how grave this is. Don't get caught on how he says it, but understand what he's saying. And if you don't get it, maybe it's because God just don't want you to get it. That's why you just gotta, you know what, fold hands, move on, next, because you must not be part of this number. And if you are, you repent. But no time to sit here with you, cause you're brain dead.
 
 **[2 Esdras 7:21-22](/bible/2-esdras/7#v21)**  *[[1:05:37](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=3937s)]*
 
@@ -468,7 +468,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - but spake against him, and imagined vain things: Every idle word.
 
 
-**[Sirach 22:21-22](/bible/sirach/22#v21)**  *[[1:07:40](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4060s)]*
+**[Sirach 22:21-22](/bible/sirach/22#v21)**  *[[1:07:49](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4069s)]*
 
 > <sup>[21](/bible/sirach/22#v21)</sup> Though thou drewest a sword at thy friend, yet despair not: for there may be a returning to favour.
 
@@ -483,7 +483,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - for these things every friend will depart: Now if you repent, should a brother forgive you? Right, he should forgive you, but don't think the friendship gonna be the same. Just got to put you in the box over here. Right there, that's your box right here. Cool. People think forgiveness means if you go back to... No, that's not what it's talking about. You just came in my house and stole from me, and I caught you: I forgive you, but you're not coming back over. I'm definitely not gonna give my ATM card. You understand I'm trying to say? There's certain things you just can't fix.
 
 
-**[Sirach 28:2-7](/bible/sirach/28#v2)**  *[[1:09:31](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4171s)]*
+**[Sirach 28:2-7](/bible/sirach/28#v2)**  *[[1:10:23](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4223s)]*
 
 > <sup>[2](/bible/sirach/28#v2)</sup> Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest.
 
@@ -506,7 +506,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - Remember the commandments, and bear no malice to thy neighbour: It says, and bear no malice towards your neighbor, but it doesn't mean that things are going to be the same. That doesn't mean that you just don't deal with him unjustly, ungodly, against the scripture. You don't try to render evil for evil, bring harm to him, but that friendship ended. You understand that? And that's what you just got to live with.
 
 
-**[Romans 7:1-3](/bible/romans/7#v1)**  *[[1:17:23](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4643s)]*
+**[Romans 7:1-3](/bible/romans/7#v1)**  *[[1:17:59](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4679s)]*
 
 > <sup>[1](/bible/romans/7#v1)</sup> Know ye not, brethren, (for I speak to them that know the law,) how that the law hath dominion over a man as long as he liveth?
 
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - so that she is no adulteress, though she be married to another man: Though she now gets remarried to another man. So there's no getting around it. You could be forgiven, but judgment still stands. It don't change. And the reconciliation in this case is back to God, not to him, based on Deuteronomy 24.
 
 
-**[1 Corinthians 7:2-5](/bible/1-corinthians/7#v2)**  *[[1:20:43](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4843s)]*
+**[1 Corinthians 7:2-5](/bible/1-corinthians/7#v2)**  *[[1:20:56](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4856s)]*
 
 > <sup>[2](/bible/1-corinthians/7#v2)</sup> Nevertheless, to avoid fornication, let every man have his own wife, and let every woman have her own husband.
 
@@ -546,7 +546,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
     That's why in chapter 6, verse 18, it says flee fornication. Every sin that a man doeth is without the body, but he that commits fornication sinneth against his own body. Because his sin is against yourself, judgment is going to hit you.
 
 
-**[1 Corinthians 7:9-12](/bible/1-corinthians/7#v9)**  *[[1:22:12](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4932s)]*
+**[1 Corinthians 7:9-12](/bible/1-corinthians/7#v9)**  *[[1:22:20](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=4940s)]*
 
 > <sup>[9](/bible/1-corinthians/7#v9)</sup> But if they cannot contain, let them marry: for it is better to marry than to burn.
 
@@ -565,9 +565,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - and she be pleased to dwell with him, let him not put her away: So now wait a second. It says you have a husband or wife that don't believe, it says do not leave them if they be pleased to dwell with. Pleased to dwell with is what? When you was with them in the world, they were taking care of you, paying the bills, you two was having sex. Now that you came to this truth, he don't believe or she don't believe, and say, don't get rid of them. We know that you want to win them over to Christ. He was pleased to dwell with, then you all had a good relationship, whatever it was. Now if you apply these commandments and he's not, sisters, you still owe him due benevolence, and hopefully you could win him over. And if his spirit is repulsed by the words of God, he's eventually going to leave. But don't use it as the way to get out of a relationship, because we read in Romans, it says you're bound to him as long as he liveth. Now you could go ahead and leave if you want to, but there is a judgment. Now who want to gamble with that? You could be forgiven, there could be reconciliation with God, but don't think the judgment is not going to pass.
 
 
-*[[1:24:34](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5074s)]* Do not confuse yourself and think there won't be a judgment, and in that day they'd be weeping and gnashing of teeth. I hope you all understand that.
+*[[1:25:49](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5149s)]* Do not confuse yourself and think there won't be a judgment, and in that day they'd be weeping and gnashing of teeth. I hope you all understand that.
 
-**[Matthew 19:9-11](/bible/matthew/19#v9)**  *[[1:25:38](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5138s)]*
+**[Matthew 19:9-11](/bible/matthew/19#v9)**  *[[1:26:19](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5179s)]*
 
 > <sup>[9](/bible/matthew/19#v9)</sup> And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.
 
@@ -582,9 +582,9 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 - All men cannot receive this saying: They was contemplating, saying, yo, I don't think the sex is worth getting trapped up from these women. Christ said, listen, all men don't have that spirit to avoid fornication. You're gonna take a wife, and you have troubles in the flesh, but don't try to get rid of her.
 
 
-*[[1:28:11](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5291s)]* Sidebar: who you choose as a spouse is a direct reflection of who you are. So sisters, before you open your knees, you better make sure what you're doing, because oh, you do not want to wake up and look up that and say, I can't stand his guts.
+*[[1:28:26](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5306s)]* Sidebar: who you choose as a spouse is a direct reflection of who you are. So sisters, before you open your knees, you better make sure what you're doing, because oh, you do not want to wake up and look up that and say, I can't stand his guts.
 
-**[2 Esdras 1:25-26](/bible/2-esdras/1#v25)**  *[[1:28:11](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5291s)]*
+**[2 Esdras 1:25-26](/bible/2-esdras/1#v25)**  *[[1:29:10](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5350s)]*
 
 > <sup>[25](/bible/2-esdras/1#v25)</sup> Seeing ye have forsaken me, I will forsake you also; when ye desire me to be gracious unto you, I shall have no mercy upon you.
 
@@ -605,7 +605,7 @@ tags: ["IUIC in the ClassRoom", "justice", "mercy", "repentance", "sexual-purity
 
 ## In Closing
 
-*[[1:30:01](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5401s)]* All right, so I pray you all receive something with that, and that your meditating scriptures and applying your life. May the Most High in Christ bless you abundantly.
+*[[1:30:16](https://www.youtube.com/watch?v=ilsQlR-42Ps&t=5416s)]* All right, so I pray you all receive something with that, and that your meditating scriptures and applying your life. May the Most High in Christ bless you abundantly.
 
 ---
 

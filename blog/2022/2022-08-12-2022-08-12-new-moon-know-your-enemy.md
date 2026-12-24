@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 
 ## Introduction
 
-*[[1:35](https://www.youtube.com/watch?v=bS7FVK_dweI&t=95s)]* Happy new moon, brothers over here, brother there, sister there. Happy new moon. Today is a good day. I don't know about you, but I'm having a joyful day already. All right then, you already know the title, all right: knowing your enemy, because a lot of times people cannot face them. This work is more than what you think, because we're in a battlefield. You understand, your soul need to be delivered out of here, but it's up to you what you're going to do. Either you're going to give it to Satan to be destroyed or you're going to get your mind right, you're going to get yourself together. You understand that you have to know your enemy: your enemy is you. The enemy is you. Because you're looking for the enemy, but you got to be able to fix yourself in the mirror and say, it's me, I'm my own enemy. When you can say that, when you can recognize that, when you can acknowledge that, you're going to see yourself growing in this truth. That's what happened to some of us: we started just thinking this thing is a joke, it's just a hangout spot, and we forgot Satan not playing with none of us.
+*[[2:40](https://www.youtube.com/watch?v=bS7FVK_dweI&t=160s)]* Happy new moon, brothers over here, brother there, sister there. Happy new moon. Today is a good day. I don't know about you, but I'm having a joyful day already. All right then, you already know the title, all right: knowing your enemy, because a lot of times people cannot face them. This work is more than what you think, because we're in a battlefield. You understand, your soul need to be delivered out of here, but it's up to you what you're going to do. Either you're going to give it to Satan to be destroyed or you're going to get your mind right, you're going to get yourself together. You understand that you have to know your enemy: your enemy is you. The enemy is you. Because you're looking for the enemy, but you got to be able to fix yourself in the mirror and say, it's me, I'm my own enemy. When you can say that, when you can recognize that, when you can acknowledge that, you're going to see yourself growing in this truth. That's what happened to some of us: we started just thinking this thing is a joke, it's just a hangout spot, and we forgot Satan not playing with none of us.
 
 ## Scriptures Opened
 
-**[Genesis 2:15-17](/bible/genesis/2#v15)**  *[[4:24](https://www.youtube.com/watch?v=bS7FVK_dweI&t=264s)]*
+**[Genesis 2:15-17](/bible/genesis/2#v15)**  *[[4:59](https://www.youtube.com/watch?v=bS7FVK_dweI&t=299s)]*
 
 > <sup>[15](/bible/genesis/2#v15)</sup> And the Lord God took the man, and put him into the garden of Eden to dress it and to keep it.
 >
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - The tree of the knowledge of good and evil: Why you think all these classes all about is to have you in a cage? What is the cage? Is to protect you, because guess what, Satan is in the move, guess what, to destroy each one of us. In our world we had a family, the wicked family, right, but in Christ we have a spiritual family. How do we do that? By God command. God command, anything else doesn't matter, any other thought doesn't matter, any other person doesn't matter. If they're not guiding you to the laws of God, cut them off. You understand, cut them off, because a lot of time we caught up in the family stuff. You got to be able to look at things spiritually. Your mother and your father was only a vessel the Lord used to get you in this earth.
 
 
-**[Psalms 81:3-4](/bible/psalms/81#v3)**  *[[11:20](https://www.youtube.com/watch?v=bS7FVK_dweI&t=680s)]*
+**[Psalms 81:3-4](/bible/psalms/81#v3)**  *[[11:47](https://www.youtube.com/watch?v=bS7FVK_dweI&t=707s)]*
 
 > <sup>[3](/bible/psalms/81#v3)</sup> Blow up the trumpet in the new moon, in the time appointed, on our solemn feast day.
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - For this was a statute for Israel, and a law of the God of Jacob: You see that, this is a statute for our people Israel. These things are laws, brothers, these things are laws. They've been in Christian church: what law they're learning? Nothing. We've been blind in this world. It's time for us to wake up, start to pay attention to what God's saying, not man, what God's saying. A lot of us, we've been brainwashed to this society. But now we can rejoice in the day of the Lord. This is a new moon, bro. None of us should come up in here with a sad face. Leave that sad face outside.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[12:57](https://www.youtube.com/watch?v=bS7FVK_dweI&t=777s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[13:50](https://www.youtube.com/watch?v=bS7FVK_dweI&t=830s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -68,7 +68,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - Therefore shalt thou serve thine enemies: Think about it: the Lord said, I want to give you everything, but we made the decision to say, you know what, I would prefer to serve men instead of serving you, Lord. But God is over everything. Why would you prefer to serve men rather than God? Because you know what's wrong with us? Because we don't think how dangerous is sin. We have to think sin is a dangerous thing. Now we're going through a process, learning the new moon, learning the sabbath day, learning to feast it all over again. That's just like a little baby: we learn how to walk all over again. So you got to look at these days, days of joy, days of gladness. But a lot of us don't think like that. Why? Because we still have the white men mind.
 
 
-**[Malachi 4:4](/bible/malachi/4#v4)**  *[[16:53](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1013s)]*
+**[Malachi 4:4](/bible/malachi/4#v4)**  *[[18:16](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1096s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - With the statutes and judgments: We are lost people, you understand. So when we're looking at the new moon today, supposed to smile, joy supposed to come. So why come with a sad face? You just sit there like a dead soul. Come on, man, this is the day of joy, man. Supposed to be moving, you're supposed to feel happy. So what's wrong with us as a people?
 
 
-**[Sirach 43:6](/bible/sirach/43#v6)**  *[[19:29](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1169s)]*
+**[Sirach 43:6](/bible/sirach/43#v6)**  *[[20:02](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1202s)]*
 
 > <sup>[6](/bible/sirach/43#v6)</sup> He made the moon also to serve in her season for a declaration of times, and a sign of the world.
 
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - And a sign of the world: You see that, is a sign of the world. Come on, brothers, y'all might not look at yourself as special. You were denied just for the nine to five. We sick as a people.
 
 
-**[Amos 8:5](/bible/amos/8#v5)**  *[[21:14](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1274s)]*
+**[Amos 8:5](/bible/amos/8#v5)**  *[[21:59](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1319s)]*
 
 > <sup>[5](/bible/amos/8#v5)</sup> Saying, When will the new moon be gone, that we may sell corn? and the sabbath, that we may set forth wheat, making the ephah small, and the shekel great, and falsifying the balances by deceit?
 
@@ -97,23 +97,23 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - Falsifying the balances by deceit: A lot of us will have evil thoughts when these days come, or we will justify ourself when these days come: I'm so tired, I ain't gonna show up in class, I'm so tired. But if there was a party, if there was somebody invite you in the world, you tired or not, you show up. But when you get to the Lord, say, oh, I'm just so tired, I'm confused. You better bring the joy to your spirit. This is a joy day. Bring it to your spirit, man, and be happy about today. We got to reprogram ourselves all over again, man.
 
 
-**[Isaiah 66:23](/bible/isaiah/66#v23)**  *[[24:34](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1474s)]*
+**[Isaiah 66:23](/bible/isaiah/66#v23)**  *[[25:18](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1518s)]*
 
 > <sup>[23](/bible/isaiah/66#v23)</sup> And it shall come to pass, that from one new moon to another, and from one sabbath to another, shall all flesh come to worship before me, saith the Lord.
 
 - From one new moon to another, and from one sabbath to another, shall all flesh come to worship before me: This scripture show you even in the kingdom all these things gonna happening. The angels is rejoicing, keeping the new moon right now, you understand. So we're not alone, family. It's joy in heaven right now because it's a new moon, which we're going to keep in the kingdom. Y'all thinking it's only you, you here alone. No, you understand, the invisible world is doing the same thing you doing: they're keeping the commandments as well.
 
 
-**[Numbers 10:10](/bible/numbers/10#v10)**  *[[26:00](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1560s)]*
+**[Numbers 10:10](/bible/numbers/10#v10)**  *[[26:26](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1586s)]*
 
 > <sup>[10](/bible/numbers/10#v10)</sup> Also in the day of your gladness, and in your solemn days, and in the beginnings of your months, ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; that they may be to you for a memorial before your God: I am the Lord your God.
 
 - In the beginnings of your months, ye shall blow with the trumpets: Every month we have a new moon. God want us to be joyful. God want us to gathering in one mind, one spirit. That's just the beginning of the feast. We have to always remind ourselves that we got to be among each other. Anything that's going on, we got to be there, because guess what, if you're not there, where you at? Where your mind at? You have to constantly tell yourself that I need to be on my brethren, I need to be on my sisters. Anything that's going on, unless I'm at work, I'm going to show up in there. I'm not going to let my tiredness just have me sitting at home.
 
 
-*[[28:25](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1705s)]* It's a short class. I just want to make sure that I make you think a little bit, man. All right, you have to think. Let's look at our father Abraham right quick.
+*[[28:31](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1711s)]* It's a short class. I just want to make sure that I make you think a little bit, man. All right, you have to think. Let's look at our father Abraham right quick.
 
-**[Genesis 26:5](/bible/genesis/26#v5)**  *[[28:25](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1705s)]*
+**[Genesis 26:5](/bible/genesis/26#v5)**  *[[28:52](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1732s)]*
 
 > <sup>[5](/bible/genesis/26#v5)</sup> Because that Abraham obeyed my voice, and kept my charge, my commandments, my statutes, and my laws.
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - And kept my charge: God set leaders over us for us to follow these leaders. You down the line, you might be a better leader than Bishop Nathanyel, better leader than the deacons, better leader than the captains, because that's our job, to build better leader than us. But if you weak, guess what, you don't have no reason to weak, because we're not weak as leaders. Why are you being weak? Why are you afraid? Why you have fear? Why you have doubt, when you see your leaders, we fearless? So you should not hold back when you do have the example right there. The elder sisters right there, they have husband, they've been with their husband for many years. Those are the sisters you go to.
 
 
-**[Genesis 3:17](/bible/genesis/3#v17)**  *[[32:23](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1943s)]*
+**[Genesis 3:17](/bible/genesis/3#v17)**  *[[33:01](https://www.youtube.com/watch?v=bS7FVK_dweI&t=1981s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
@@ -141,7 +141,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - Hast eaten of the tree: The voice of Satan gonna tell you that you better than your leaders, you can build your own, you don't have to listen to them. Those are a voice of Satan, man. No, the way they break the scripture, that was wrong, I know how to break it better. Somebody got to talk to yourself: yo, how long you been in the truth? you only been there two years, shut the hell up. But you guys are afraid to face yourself, because you are your own enemy. But Abraham obeyed the voice, Abraham followed the Lord.
 
 
-**[Genesis 3:1-4](/bible/genesis/3#v1)**  *[[37:09](https://www.youtube.com/watch?v=bS7FVK_dweI&t=2229s)]*
+**[Genesis 3:1-4](/bible/genesis/3#v1)**  *[[37:28](https://www.youtube.com/watch?v=bS7FVK_dweI&t=2248s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 - Ye shall not surely die: We just read about the serpent in the garden: he thought that you don't have to listen to your husband, everything gonna be good. It's the same thing, it's the same spirit: you don't have to listen to your leadership. Be mindful of these things, because guess what, Adam, Eve caught up in the stupidity. So us likewise, brother, you got to know you, you your own enemy. Anybody can come from outside and inside attack you. These classes that coming out, build your character, build your spirit up.
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[47:48](https://www.youtube.com/watch?v=bS7FVK_dweI&t=2868s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[48:24](https://www.youtube.com/watch?v=bS7FVK_dweI&t=2904s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
@@ -175,7 +175,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "media", "obedience", "sabbath", "
 
 <div class="reading">
 
-Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7FVK_dweI&t=2980s)]*
+Reading from The word tribulation  *[[50:08](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3008s)]*
 
 > A cause of great trouble or suffering.
 
@@ -192,14 +192,14 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 </div>
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[51:45](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3105s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[51:59](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3119s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
 - That we must through much tribulation enter into the kingdom of God: If you want their kingdom, brother, you got to bear their pains. You might lose your wife, you might lose your friend, you might lose somebody. Those are the trials, those are the things we're going to face in this tribulation. Satan want their soul, they want to destroy that soul. So God set up guidance, God set up leaders for you, to keep you going, to keep you going to the straight line. Abraham was a perfect man: he obeyed the voice, he kept their charge, he kept their commandment. Us likewise, we cannot fall into the same trends.
 
 
-**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[53:21](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3201s)]*
+**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[53:49](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3229s)]*
 
 > <sup>[30](/bible/2-esdras/4#v30)</sup> For the grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time? and how much shall it yet bring forth until the time of threshing come?
 
@@ -214,7 +214,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - The grain of evil seed: You're gonna have brothers and sister call you the same way: watch this, just text you, watch this. You have to ask yourself why. Why they're sending you that video to watch? What's the reason behind it? Pay attention what people send you, man, in this media. Pay attention to them, because all these things have stamped of Satan in him. That same voice is in the world today, brothers and sisters. It's the same voice your mother and your father worship God on Sunday. It's the same voice: you don't have to keep the sabbath day, you don't have to keep that feast day. That's the same voice that was in the garden, man, is the same voice that going to destroy you. So pay attention.
 
 
-**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[58:48](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3528s)]*
+**[Jeremiah 17:9](/bible/jeremiah/17#v9)**  *[[59:39](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3579s)]*
 
 > <sup>[9](/bible/jeremiah/17#v9)</sup> The heart is deceitful above all things, and desperately wicked: who can know it?
 
@@ -223,7 +223,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Who can know it?: Who can know it? You got to know it.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:00:20](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3620s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:00:43](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3643s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -236,7 +236,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - That ye may prove what is that good, and acceptable, and perfect, will of God: None of us know what it was good, but with our mind being changed we must know what is good to put inside that mind. What is acceptable? What is supposed to be acceptable to this mind? It's the laws of God, the will of God. The world does not know that.
 
 
-**[Psalms 40:8](/bible/psalms/40#v8)**  *[[1:05:13](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3913s)]*
+**[Psalms 40:8](/bible/psalms/40#v8)**  *[[1:05:53](https://www.youtube.com/watch?v=bS7FVK_dweI&t=3953s)]*
 
 > <sup>[8](/bible/psalms/40#v8)</sup> I delight to do thy will, O my God: yea, thy law is within my heart.
 
@@ -245,14 +245,14 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Thy law is within my heart: That's okay, brother, Solomon have many wives, but that's not a sin. But the Lord said one wife: either you're gonna flow with the Lord or you're gonna flow with Solomon. You need one wife, that's what God said. The Bible said one wife, as a deacon, as an elder, one wife.
 
 
-**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[1:08:30](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4110s)]*
+**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[1:08:35](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4115s)]*
 
 > <sup>[30](/bible/2-esdras/4#v30)</sup> For the grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time? and how much shall it yet bring forth until the time of threshing come?
 
 - And how much ungodliness hath it brought up unto this time?: You remember Ezra was in a generation himself, right? He said that look at your generation, see our evil multiply in your generation, then the generation to come, you're going to be more evil. You're going to get more evil, because of men.
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:09:18](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4158s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:11:08](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4268s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
@@ -263,7 +263,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - And that every imagination of the thoughts of his heart was only evil continually: That's what we all have to understand, man. Each one of us, you understand, we have an enemy. The enemy is yourself. You got to learn how to control that thing. But how do you control it? We trying to give you tools, and we're trying to assure you what you possess first of all. Because guess what, thoughts come from within.
 
 
-**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[1:11:41](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4301s)]*
+**[2 Esdras 4:30](/bible/2-esdras/4#v30)**  *[[1:12:15](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4335s)]*
 
 > <sup>[30](/bible/2-esdras/4#v30)</sup> For the grain of evil seed hath been sown in the heart of Adam from the beginning, and how much ungodliness hath it brought up unto this time? and how much shall it yet bring forth until the time of threshing come?
 
@@ -274,7 +274,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Until the time of threshing come: America going to be just like Sodom Gomorrah, spiritual Sodom Gomorrah. If you never believe the Bible, look at Sodom. You thought that was only homosexual? No, man, many other evil. Many evil is going in America today, man.
 
 
-**[Psalms 141:10](/bible/psalms/141#v10)**  *[[1:16:56](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4616s)]*
+**[Psalms 141:10](/bible/psalms/141#v10)**  *[[1:17:30](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4650s)]*
 
 > <sup>[10](/bible/psalms/141#v10)</sup> Let the wicked fall into their own nets, whilst that I withal escape.
 
@@ -283,9 +283,9 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Whilst that I withal escape: He want to be escaped from the net of the wicked.
 
 
-*[[1:17:54](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4674s)]* You're looking at the word net here: it's snare. Those things you see, those are trap, those are nets for our people. You see all these media things, all these stations, all these things, those are trap, because guess what, Satan know that by these trap, guess what, one of us gonna fall into this thing. You thinking that these things that is not affecting you any way, guess what, your children, it's going to affect your children, man. If the earth is given to the hands of the wicked, guess what, the wicked set up trap for us, set up net for us, snare for us. The media taking over the world. Guess what, our children have to go through this. We got a lot of work to do, family. Satan got you in the net, but you don't even know about it. Just like your thoughts don't stop, guess what, the media don't stop. That's why the Lord wants you to understand: we have to come together.
+*[[1:18:07](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4687s)]* You're looking at the word net here: it's snare. Those things you see, those are trap, those are nets for our people. You see all these media things, all these stations, all these things, those are trap, because guess what, Satan know that by these trap, guess what, one of us gonna fall into this thing. You thinking that these things that is not affecting you any way, guess what, your children, it's going to affect your children, man. If the earth is given to the hands of the wicked, guess what, the wicked set up trap for us, set up net for us, snare for us. The media taking over the world. Guess what, our children have to go through this. We got a lot of work to do, family. Satan got you in the net, but you don't even know about it. Just like your thoughts don't stop, guess what, the media don't stop. That's why the Lord wants you to understand: we have to come together.
 
-**[Psalms 119:110](/bible/psalms/119#v110)**  *[[1:22:33](https://www.youtube.com/watch?v=bS7FVK_dweI&t=4953s)]*
+**[Psalms 119:110](/bible/psalms/119#v110)**  *[[1:23:20](https://www.youtube.com/watch?v=bS7FVK_dweI&t=5000s)]*
 
 > <sup>[110](/bible/psalms/119#v110)</sup> The wicked have laid a snare for me: yet I erred not from thy precepts.
 
@@ -294,7 +294,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Yet I erred not from thy precepts: That's what I want each one of you to understand: is snare set up for each one of us. That's what David let us know: we must occupy ourselves upon this precept. We have to stay focused in this precept.
 
 
-**[Psalms 143:10](/bible/psalms/143#v10)**  *[[1:23:41](https://www.youtube.com/watch?v=bS7FVK_dweI&t=5021s)]*
+**[Psalms 143:10](/bible/psalms/143#v10)**  *[[1:24:42](https://www.youtube.com/watch?v=bS7FVK_dweI&t=5082s)]*
 
 > <sup>[10](/bible/psalms/143#v10)</sup> Teach me to do thy will; for thou art my God: thy spirit is good; lead me into the land of uprightness.
 
@@ -305,7 +305,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 
 *[[1:30:15](https://www.youtube.com/watch?v=bS7FVK_dweI&t=5415s)]* These are snare, these are trapped, man. The things that offer our children is not good for their soul, man. So us as parents that working nine hours, ten hours a day, by the time we get home we're so tired, man. It's by the grace of the Lord, man.
 
-**[Exodus 20:1-17](/bible/exodus/20#v1)**  *[[1:31:13](https://www.youtube.com/watch?v=bS7FVK_dweI&t=5473s)]*
+**[Exodus 20:1-17](/bible/exodus/20#v1)**  *[[1:31:54](https://www.youtube.com/watch?v=bS7FVK_dweI&t=5514s)]*
 
 > <sup>[1](/bible/exodus/20#v1)</sup> And God spake all these words, saying,
 >
@@ -362,7 +362,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Thou shalt not covet thy neighbour's house: We want the big house but we don't want to work for. We will sell drugs, we will do illegal things for it. I don't want you to caught up with something new: there's nothing new under the sun, man. It's the same set of laws.
 
 
-**[Mark 4:18-19](/bible/mark/4#v18)**  *[[1:43:13](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6193s)]*
+**[Mark 4:18-19](/bible/mark/4#v18)**  *[[1:44:24](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6264s)]*
 
 > <sup>[18](/bible/mark/4#v18)</sup> And these are they which are sown among thorns; such as hear the word,
 >
@@ -375,9 +375,9 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - And the deceitfulness of riches: What we just watch about the media: you see all these things they're pushing. Stock market, you can get rich; real estate, you can get rich. All these things the media pushing, they all come with price, brothers and sisters.
 
 
-*[[1:49:33](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6573s)]* The high holy days, people look at it as a burden, man. It's not a burden, man, is something for us to rejoice over.
+*[[1:50:08](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6608s)]* The high holy days, people look at it as a burden, man. It's not a burden, man, is something for us to rejoice over.
 
-**[Romans 8:35-37](/bible/romans/8#v35)**  *[[1:50:18](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6618s)]*
+**[Romans 8:35-37](/bible/romans/8#v35)**  *[[1:50:38](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6638s)]*
 
 > <sup>[35](/bible/romans/8#v35)</sup> Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?
 
@@ -390,7 +390,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 - Nay, in all these things we are more than conquerors through him that loved us: We conquer death even though we put to death; we conquer death because we still alive. Both ways you conquer it: alive you conquer it, dead you conquer it, because you're still alive. Death gonna come to this gospel. We conquered death through Christ; that's how we conquer death.
 
 
-**[Revelation 14:13](/bible/revelation/14#v13)**  *[[1:53:52](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6832s)]*
+**[Revelation 14:13](/bible/revelation/14#v13)**  *[[1:54:49](https://www.youtube.com/watch?v=bS7FVK_dweI&t=6889s)]*
 
 > <sup>[13](/bible/revelation/14#v13)</sup> And I heard a voice from heaven saying unto me, Write, Blessed are the dead which die in the Lord from henceforth: Yea, saith the Spirit, that they may rest from their labours; and their works do follow them.
 
@@ -407,7 +407,7 @@ Reading from The word tribulation  *[[49:40](https://www.youtube.com/watch?v=bS7
 
 ## In Closing
 
-*[[1:59:21](https://www.youtube.com/watch?v=bS7FVK_dweI&t=7161s)]* This trap, these net, they're set for me. Guess what, I have to able to keep your precept so I can see those net that's set up for me and my brothers and my sister. With that we say shalom. All right, all praise to the Most High.
+*[[1:59:46](https://www.youtube.com/watch?v=bS7FVK_dweI&t=7186s)]* This trap, these net, they're set for me. Guess what, I have to able to keep your precept so I can see those net that's set up for me and my brothers and my sister. With that we say shalom. All right, all praise to the Most High.
 
 ---
 

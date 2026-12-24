@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 
 ## Introduction
 
-*[[5:07](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=307s)]* Shalom, shalom. Happy Sabbath, Israel. How you all doing? Hope everybody having a blessed Sabbath, man. The class I'm going to touch on today's is I'm looking into the mirror. Looking into the mirror. You know, we're going to do some soul searching. You understand, that's what we're going to deal with today, some soul searching. But we just finished celebrating the Passover. Okay, getting rid of all that malice, all that sin. So we're going to deal with some soul-searching. We got to get right. If we want the kingdom, we got to get right.
+*[[6:35](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=395s)]* Shalom, shalom. Happy Sabbath, Israel. How you all doing? Hope everybody having a blessed Sabbath, man. The class I'm going to touch on today's is I'm looking into the mirror. Looking into the mirror. You know, we're going to do some soul searching. You understand, that's what we're going to deal with today, some soul searching. But we just finished celebrating the Passover. Okay, getting rid of all that malice, all that sin. So we're going to deal with some soul-searching. We got to get right. If we want the kingdom, we got to get right.
 
 ## Scriptures Opened
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[7:44](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=464s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[7:46](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=466s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -44,9 +44,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - Some of you all think that, I'm gonna fast and pray and that sin is gonna leave me. But let me tell you, some of these sins you're dealing with, it's gonna stay with you till Christ's return. It's not gonna leave you. Something's gonna leave you, but some things is not. And you got to fight that demon, that sin, until Christ returned.
 
 
-*[[15:37](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=937s)]* Now you all knew the apostle Paul. The apostle Paul, he wrote a lot of the books in the Bible. You see his teachings and you see how the spirit of Christ was moving with him and dealing with him, you're like, yo, this dude is powerful. But what you don't know is that Paul had something inside that he was fighting and he was dealing with, the same way a lot of you brothers and sisters, you got things inside that you fighting or you dealing with. And the Most High put the spirit up on Paul to explain his battle and the things he dealing with mentally inside, for example for us today, for we to know how to deal with these things when it's happening to us.
+*[[15:51](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=951s)]* Now you all knew the apostle Paul. The apostle Paul, he wrote a lot of the books in the Bible. You see his teachings and you see how the spirit of Christ was moving with him and dealing with him, you're like, yo, this dude is powerful. But what you don't know is that Paul had something inside that he was fighting and he was dealing with, the same way a lot of you brothers and sisters, you got things inside that you fighting or you dealing with. And the Most High put the spirit up on Paul to explain his battle and the things he dealing with mentally inside, for example for us today, for we to know how to deal with these things when it's happening to us.
 
-**[2 Corinthians 12:7-9](/bible/2-corinthians/12#v7)**  *[[16:28](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=988s)]*
+**[2 Corinthians 12:7-9](/bible/2-corinthians/12#v7)**  *[[17:33](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=1053s)]*
 
 > <sup>[7](/bible/2-corinthians/12#v7)</sup> And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the messenger of Satan to buffet me, lest I should be exalted above measure.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - for my strength is made perfect in weakness: Christ's strength is made perfect in weakness. So some of you are going fast and pray and you will ask God to take away certain demons from you, and he will not. Why? Because the Lord wants you to fight to overcome that spirit.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[26:53](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=1613s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[27:08](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=1628s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - except ye be reprobates: So you understand that Christ is in you, and you gotta prove yourself. Reprobate mean void of understanding, void of judgment.
 
 
-**[Sirach 18:20](/bible/sirach/18#v20)**  *[[29:55](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=1795s)]*
+**[Sirach 18:20](/bible/sirach/18#v20)**  *[[30:12](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=1812s)]*
 
 > <sup>[20](/bible/sirach/18#v20)</sup> Before judgment examine thyself, and in the day of visitation thou shalt find mercy.
 
@@ -93,9 +93,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - What I could tell you all, that this is not the Christian church, and once you're doing things that's wrong, the Lord will bring it out. You can't hide it. Judgment will come to you. As I said, the reason why you are here is because God called you here. The spirit of Christ is dwelling in you. So eventually, you don't fix these things that you all are dealing with, judgment is gonna come. It's gonna come on you all, not from us, but from the Most High.
 
 
-*[[35:47](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2147s)]* You got to examine yourself. Are you in this because you're trying to get the kingdom? Is that why you here? Or some of you sisters, are you all here just for some penis? You gotta ask yourself. Examine yourself, man. Same thing with you brothers. Why am I here in IUIC? Do I really believe that Christ is black, that Christ is going to return and destroy all the nations of the earth? Do I really believe this? Examine yourself, brothers. Examine yourself, sisters.
+*[[35:49](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2149s)]* You got to examine yourself. Are you in this because you're trying to get the kingdom? Is that why you here? Or some of you sisters, are you all here just for some penis? You gotta ask yourself. Examine yourself, man. Same thing with you brothers. Why am I here in IUIC? Do I really believe that Christ is black, that Christ is going to return and destroy all the nations of the earth? Do I really believe this? Examine yourself, brothers. Examine yourself, sisters.
 
-**[Ezekiel 33:30-33](/bible/ezekiel/33#v30)**  *[[36:40](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2200s)]*
+**[Ezekiel 33:30-33](/bible/ezekiel/33#v30)**  *[[36:37](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2197s)]*
 
 > <sup>[30](/bible/ezekiel/33#v30)</sup> Also, thou son of man, the children of thy people still are talking against thee by the walls and in the doors of the houses, and speak one to another, every one to his brother, saying, Come, I pray you, and hear what is the word that cometh forth from the Lord.
 
@@ -124,9 +124,9 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - then shall they know that a prophet hath been among them: So a lot of them don't understand what's going on right now, but the day will come. The same way back then they didn't realize who Jeremiah was, the day will come when you are going to realize. You see these officers, you see these captains and deacons that's the Bishops set up to teach you all. You all gonna realize these dudes was prophets. But some of you gonna be too late for you all, man. And you're gonna be burnt up here in America, because you could have never stopped fornicating. You could have never stopped lying. You could have never stopped stealing.
 
 
-*[[45:37](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2737s)]* As I said, this class itself, self-examination class. That's what I'm touching on, self-examination. We just coming out of the Passover, and trust me, I know a lot of you brothers and sisters, you all ain't right. Sometimes we need them self-examination classes. Examine yourself. Fix yourself.
+*[[45:42](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2742s)]* As I said, this class itself, self-examination class. That's what I'm touching on, self-examination. We just coming out of the Passover, and trust me, I know a lot of you brothers and sisters, you all ain't right. Sometimes we need them self-examination classes. Examine yourself. Fix yourself.
 
-**[James 1:22-23](/bible/james/1#v22)**  *[[45:37](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2737s)]*
+**[James 1:22-23](/bible/james/1#v22)**  *[[46:15](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=2775s)]*
 
 > <sup>[22](/bible/james/1#v22)</sup> But be ye doers of the word, and not hearers only, deceiving your own selves.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - His natural face is meaning that wicked man. You're looking at all the evil things that you got inside of you. You're adulterous, you're a murderer, you're a liar. You are beholding your natural self, that sinful wicked self, all the inner demons. You are seeing it in a glass. What is that glass?
 
 
-**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[51:15](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3075s)]*
+**[1 Corinthians 13:12](/bible/1-corinthians/13#v12)**  *[[52:42](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3162s)]*
 
 > <sup>[12](/bible/1-corinthians/13#v12)</sup> For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
 
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - but then face to face: Meaning Christ gonna teach us face to face. The time is gonna come when we gonna be taught by Christ face to face. The level of wisdom keep rising. And the glass is the Bible.
 
 
-**[2 Corinthians 3:18](/bible/2-corinthians/3#v18)**  *[[53:18](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3198s)]*
+**[2 Corinthians 3:18](/bible/2-corinthians/3#v18)**  *[[53:52](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3232s)]*
 
 > <sup>[18](/bible/2-corinthians/3#v18)</sup> But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.
 
@@ -167,14 +167,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - even as by the Spirit of the Lord: Because the spirit of the Lord is dwelling in us, and the spirit of the Lord that dwelling in us is helping us to transform into his image. And the way we do that is by looking into that glass.
 
 
-**[Wisdom of Solomon 7:26](/bible/wisdom-of-solomon/7#v26)**  *[[56:03](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3363s)]*
+**[Wisdom of Solomon 7:26](/bible/wisdom-of-solomon/7#v26)**  *[[57:06](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3426s)]*
 
 > <sup>[26](/bible/wisdom-of-solomon/7#v26)</sup> For she is the brightness of the everlasting light, the unspotted mirror of the power of God, and the image of his goodness.
 
 - the unspotted mirror of the power of God: So what is the unspotted mirror? That mirror is talking about wisdom. It's going into Christ, but it's all coming from the Bible. The Bible is that mirror that you look into to show whether you are right or you are wrong. That mirror that you get to see the real you, who you really are. The way you are able to tell who you really is, by looking into that mirror, into that glass, which is the Bible. When you look into that mirror, you like, damn, yo, damn, I'm a liar, I'm a thief, I'm a murderer, I'm an adulterer. You see yourself.
 
 
-**[James 1:23-24](/bible/james/1#v23)**  *[[58:07](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3487s)]*
+**[James 1:23-24](/bible/james/1#v23)**  *[[58:14](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3494s)]*
 
 > <sup>[23](/bible/james/1#v23)</sup> For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - and straightway forgetteth what manner of man he was: You're supposed to be an upright brother, keeping the laws, keeping the laws and setting that example on the earth, but you forgot. You look at yourself in the mirror and you forgot.
 
 
-**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:02:34](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3754s)]*
+**[Romans 7:7-8](/bible/romans/7#v7)**  *[[1:02:45](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3765s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - But sin, taking occasion by the commandment, wrought in me all manner of concupiscence: That's you looking yourself, looking in that glass. That's you seeing the natural man in that glass. All manner of wickedness is being wrought, and you know why? Because the law's that glass, that mirror you looking into, all them lusts and all them things, and you start seeing all that thing that's evil that you don't supposed to be doing.
 
 
-**[James 1:25](/bible/james/1#v25)**  *[[1:03:34](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3814s)]*
+**[James 1:25](/bible/james/1#v25)**  *[[1:04:16](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3856s)]*
 
 > <sup>[25](/bible/james/1#v25)</sup> But whoso looketh into the perfect law of liberty, and continueth therein, he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - this man shall be blessed in his deed: So you want to be blessed, brothers? You want to be blessed? Stop fornicating, stop stealing, stop coveting. Stop looking at your natural face in the mirror and going on doing what that natural man wants you to do. It's not easy, but you gotta fight. And you need help, you talk to other brothers that's been here a little longer that's fighting, and they gonna help you. But don't be to yourself and thinking that you could fight it on your own.
 
 
-**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[1:05:18](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3918s)]*
+**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[1:05:40](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=3940s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -224,21 +224,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 > <sup>[10](/bible/1-corinthians/6#v10)</sup> Nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God.
 
 
-**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[1:17:20](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=4640s)]*
+**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[1:17:22](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=4642s)]*
 
 > <sup>[1](/bible/1-corinthians/5#v1)</sup> It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.
 
 - It is reported commonly that there is fornication among you: The reason I pull this scripture is to show you all it's a common thing for fornication to be taking place in the congregation. The same thing that they were dealing in Paul time, it's the same thing we're dealing with today. A lot of you brothers and sisters, you're dealing with the spirit of fornication. You got to examine yourself, man. Only you could do that. You got to examine yourself. Am I in the midst of fornication? Am I doing this? Me and this sister sneaking around and nobody knows. What you gonna do? You're gonna keep on doing that, or you're gonna get married and do things the right way? We read early on that if you're a fornicator, you are not going to inherit the kingdom of God.
 
 
-**[1 Corinthians 6:18](/bible/1-corinthians/6#v18)**  *[[1:18:08](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=4688s)]*
+**[1 Corinthians 6:18](/bible/1-corinthians/6#v18)**  *[[1:18:50](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=4730s)]*
 
 > <sup>[18](/bible/1-corinthians/6#v18)</sup> Flee fornication. Every sin that a man doeth is without the body; but he that committeth fornication sinneth against his own body.
 
 - Flee fornication: It says to flee. Flee fornication, meaning you gotta run from that thing, man. You gotta run. You gotta run, brothers and sisters. He said, yo, FaceTime me, I want to see your face, and he start talking sexual stuff with you: run. Brother, sister do the same thing to you, brother, run. Your ex want to meet up with you and stuff like that: run. She's like, yo, can I come over? It's two in the morning. What do you think she coming for, man?
 
 
-**[1 Corinthians 10:12](/bible/1-corinthians/10#v12)**  *[[1:24:16](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=5056s)]*
+**[1 Corinthians 10:12](/bible/1-corinthians/10#v12)**  *[[1:24:48](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=5088s)]*
 
 > <sup>[12](/bible/1-corinthians/10#v12)</sup> Wherefore let him that thinketh he standeth take heed lest he fall.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - take heed lest he fall: You brothers better always examine yourself. Always examine yourself. You're gonna run into your exes, and you just gotta keep it moving. You can't entertain or reminisce and stuff like that. You gotta keep it short and keep it moving. Hey, how are you doing? Okay. Hey, bye. If any one of us entertain these things, we gonna fall. Don't matter I'm a deacon or whatever, I'm gonna fall if I sit down with my ex, talking about reminiscing about back in the days. Because I ain't no superhero. That's why the scriptures give us guidelines how we should operate. The Most High gave us guidelines as how we all of us should operate, and we have to follow these guidelines that was given to us.
 
 
-**[Sirach 21:2](/bible/sirach/21#v2)**  *[[1:29:20](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=5360s)]*
+**[Sirach 21:2](/bible/sirach/21#v2)**  *[[1:31:22](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=5482s)]*
 
 > <sup>[2](/bible/sirach/21#v2)</sup> Flee from sin as from the face of a serpent: for if thou comest too near it, it will bite thee: the teeth thereof are as the teeth of a lion, slaying the souls of men.
 
@@ -256,16 +256,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - for if thou comest too near it, it will bite thee: Because if you play with it, me as a leader, I'm consulting with this sister and that sister and I'm playing with that sin, I'm gonna get bite. And that's just what it is. If you brothers, you are playing with that sin, you and that sister on the phone and you're talking certain things, it gonna lead to certain things. That's why you cannot give no way for that lust to rise up. If you come too near that sin, you're gonna get bitten by that serpent.
 
 
-**[Sirach 12:13](/bible/sirach/12#v13)**  *[[1:32:52](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=5572s)]*
+**[Sirach 12:13](/bible/sirach/12#v13)**  *[[1:32:50](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=5570s)]*
 
 > <sup>[13](/bible/sirach/12#v13)</sup> Who will pity a charmer that is bitten with a serpent, or any such as come nigh wild beasts?
 
 - Who will pity a charmer that is bitten with a serpent: If I go and I get caught up in some things, this judgment, ain't no pity on me. For any one of you brothers, you go there and you get caught up in some foolishness, you get caught up in some fornication, I ain't showing you all no pity. Why? Because the same way I fight, you supposed to fight. You get caught up in some fornication or some adultery or something like that, I ain't gonna show you no pity. Why? Because the scripture has been coming out for years and you've been sitting in here, but you went against the rules that we had set up. The rules are set up in the scriptures.
 
 
-*[[1:43:02](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6182s)]* Who fall by that? Somebody in the scriptures: King David. King David fall that way. Was King David a prophet? He was a prophet of God. But guess what, he fell for the woman, man. She was bathing and he saw her naked, and he said, yo, go bring her to me, and he sit down and talk to her and stuff. And to tell you the truth, as I said, she could have said no, man. She could have said no. But let me tell you something: when it comes to power, brothers, you brothers as leaders, your captains and officers, women like that, they desire that. A lot of them attracted to that. The same way Bathsheba, even though she was married, she was attracted to David and she gave it up to David. Then she call up David and say, I'm pregnant.
+*[[1:43:12](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6192s)]* Who fall by that? Somebody in the scriptures: King David. King David fall that way. Was King David a prophet? He was a prophet of God. But guess what, he fell for the woman, man. She was bathing and he saw her naked, and he said, yo, go bring her to me, and he sit down and talk to her and stuff. And to tell you the truth, as I said, she could have said no, man. She could have said no. But let me tell you something: when it comes to power, brothers, you brothers as leaders, your captains and officers, women like that, they desire that. A lot of them attracted to that. The same way Bathsheba, even though she was married, she was attracted to David and she gave it up to David. Then she call up David and say, I'm pregnant.
 
-**[Sirach 9:8](/bible/sirach/9#v8)**  *[[1:43:57](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6237s)]*
+**[Sirach 9:8](/bible/sirach/9#v8)**  *[[1:45:18](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6318s)]*
 
 > <sup>[8](/bible/sirach/9#v8)</sup> Turn away thine eye from a beautiful woman, and look not upon another’s beauty; for many have been deceived by the beauty of a woman; for herewith love is kindled as a fire.
 
@@ -276,21 +276,21 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - for many have been deceived by the beauty of a woman: Don't be deceived by the beauty of a woman.
 
 
-**[Sirach 9:5](/bible/sirach/9#v5)**  *[[1:44:59](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6299s)]*
+**[Sirach 9:5](/bible/sirach/9#v5)**  *[[1:45:40](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6340s)]*
 
 > <sup>[5](/bible/sirach/9#v5)</sup> Gaze not on a maid, that thou fall not by those things that are precious in her.
 
 - Gaze not on a maid, that thou fall not by those things that are precious in her: It says don't gaze. You see the body. The Bible said don't gaze. You're gazing at the breasts, you're seeing the booty and all of that. The Bible said don't gaze. Don't do that. When you do that, you could defile yourself. You're like, yo, man, let me talk to you real quick. Let me get the number. You acting like the old in the world.
 
 
-**[Sirach 9:9](/bible/sirach/9#v9)**  *[[1:46:39](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6399s)]*
+**[Sirach 9:9](/bible/sirach/9#v9)**  *[[1:46:57](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6417s)]*
 
 > <sup>[9](/bible/sirach/9#v9)</sup> Sit not at all with another man’s wife, nor sit down with her in thine arms, and spend not thy money with her at the wine; lest thine heart incline unto her, and so through thy desire thou fall into destruction.
 
 - Sit not at all with another man's wife: So the reason why we went to this, brothers, is you, especially you leaders, you do not supposed to be sitting down with nobody wife, counseling them, period. Don't even the single sisters, don't sit down with them. You're a leader, let them go to the senior sisters and talk to the senior sisters. You're really hunters. I tell you brothers, we got hunters in IUIC. I let you all know straight, we got some hunters in IUIC.
 
 
-**[Proverbs 6:23-27](/bible/proverbs/6#v23)**  *[[1:47:34](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6454s)]*
+**[Proverbs 6:23-27](/bible/proverbs/6#v23)**  *[[1:48:30](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=6510s)]*
 
 > <sup>[23](/bible/proverbs/6#v23)</sup> For the commandment is a lamp; and the law is light; and reproofs of instruction are the way of life:
 
@@ -323,16 +323,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - Today in this captivity is one wife, man. It's one wife today. You got dudes be saying that IUIC is weak, the man there is weak because they teach one wife. The hard part is staying with that one woman and fixing her and building her up and building your family. That's the hard part. Let nobody tell you you weak because you're only dealing with one wife today. Christ understand what would take place in the future. That's why he said, listen, one wife. Because guess what, having one wife, it also teach you men to control your spirit, control yourself, discipline yourself.
 
 
-**[Proverbs 6:26](/bible/proverbs/6#v26)**  *[[2:04:41](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=7481s)]*
+**[Proverbs 6:26](/bible/proverbs/6#v26)**  *[[2:05:08](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=7508s)]*
 
 > <sup>[26](/bible/proverbs/6#v26)</sup> For by means of a whorish woman a man is brought to a piece of bread: and the adulteress will hunt for the precious life.
 
 - and the adulteress will hunt for the precious life: The precious life is that brother that doing right, that's serving God, that changed his life. They're gonna try to destroy a lot of you brothers. We don't play with hoes, we don't play with evil ass neither.
 
 
-*[[2:09:01](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=7741s)]* So none of us should be following the bad examples in the Bible. So these things was examples for us, for what not to do. We have to be stronger, brothers. The Most High give us the guidelines. Even with David, we see what happened to David. God forgive him, right? But he got judged. His daughters was raped. The Lord said, David, you're gonna catch hell because of the evil you did. So if you think you could do evil, and that okay, I just go and fast and pray: God might forgive you, but he's gonna also bring judgment. Did he forgive Adam and Eve? Yes, he did. So even though God forgive us, he does bring judgment.
+*[[2:09:14](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=7754s)]* So none of us should be following the bad examples in the Bible. So these things was examples for us, for what not to do. We have to be stronger, brothers. The Most High give us the guidelines. Even with David, we see what happened to David. God forgive him, right? But he got judged. His daughters was raped. The Lord said, David, you're gonna catch hell because of the evil you did. So if you think you could do evil, and that okay, I just go and fast and pray: God might forgive you, but he's gonna also bring judgment. Did he forgive Adam and Eve? Yes, he did. So even though God forgive us, he does bring judgment.
 
-**[Genesis 39:7-12](/bible/genesis/39#v7)**  *[[2:12:32](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=7952s)]*
+**[Genesis 39:7-12](/bible/genesis/39#v7)**  *[[2:12:45](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=7965s)]*
 
 > <sup>[7](/bible/genesis/39#v7)</sup> And it came to pass after these things, that his master’s wife cast her eyes upon Joseph; and she said, Lie with me.
 
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - and he left his garment in her hand, and fled: So this is literally when it says flee from sin, he literally ran. He said, to hell with that, man. Joseph was out. This right here is our example for you brothers that's the leaders, because Joseph was a leader. All you brothers, you have got to follow after that example of Joseph. That's the example we got to follow after. We got to flee from sin like in the face of a serpent.
 
 
-**[1 Corinthians 10:1-7](/bible/1-corinthians/10#v1)**  *[[2:16:57](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=8217s)]*
+**[1 Corinthians 10:1-7](/bible/1-corinthians/10#v1)**  *[[2:17:45](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=8265s)]*
 
 > <sup>[1](/bible/1-corinthians/10#v1)</sup> Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea;
 
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 > <sup>[7](/bible/1-corinthians/10#v7)</sup> Neither be ye idolaters, as were some of them; as it is written, The people sat down to eat and drink, and rose up to play.
 
 
-**[Exodus 32:6-9](/bible/exodus/32#v6)**  *[[2:19:29](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=8369s)]*
+**[Exodus 32:6-9](/bible/exodus/32#v6)**  *[[2:20:08](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=8408s)]*
 
 > <sup>[6](/bible/exodus/32#v6)</sup> And they rose up early on the morrow, and offered burnt offerings, and brought peace offerings; and the people sat down to eat and to drink, and rose up to play.
 
@@ -405,7 +405,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "leadership", "sabbath", "sexual-purit
 - it is a stiffnecked people: So who is it talking about? Talking about us. That's us. So that's why we can't play with you all. They rose up, they set up idols, and they start partying and having orgies, man. That's what was going on in the wilderness.
 
 
-**[Ezekiel 20:33-37](/bible/ezekiel/20#v33)**  *[[2:25:52](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=8752s)]*
+**[Ezekiel 20:33-37](/bible/ezekiel/20#v33)**  *[[2:26:42](https://www.youtube.com/watch?v=mwl-eiS7iO8&t=8802s)]*
 
 > <sup>[33](/bible/ezekiel/20#v33)</sup> As I live, saith the Lord God, surely with a mighty hand, and with a stretched out arm, and with fury poured out, will I rule over you:
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 
 ## Introduction
 
-*[[18:21](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=1101s)]* I had somebody email me and ask me, did I miss the Feast of Tabernacles. I don't take people like that serious. Not only did they miss it, we did it live outside for the first time. You missed groundbreaking history, the families that were there, the festivities that were there. You're not a part of building a nation. It's like it says in Sirach: nobody seeks, nobody looks for you where the building of the nation is. This is the category you fall down. This is you.
+*[[18:44](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=1124s)]* I had somebody email me and ask me, did I miss the Feast of Tabernacles. I don't take people like that serious. Not only did they miss it, we did it live outside for the first time. You missed groundbreaking history, the families that were there, the festivities that were there. You're not a part of building a nation. It's like it says in Sirach: nobody seeks, nobody looks for you where the building of the nation is. This is the category you fall down. This is you.
 
 ## Scriptures Opened
 
-**[Sirach 38:24-25](/bible/sirach/38#v24)**  *[[19:12](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=1152s)]*
+**[Sirach 38:24-25](/bible/sirach/38#v24)**  *[[20:22](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=1222s)]*
 
 > <sup>[24](/bible/sirach/38#v24)</sup> The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - that driveth oxen, and is occupied in their labours, and whose talk is of bullocks: All you talk about is your job. I don't give a damn about your job. The only job I care about is the job of rebuilding the nation. You're driving a truck making white people rich, and you're happy with what you are as a slave.
 
 
-**[Sirach 38:33](/bible/sirach/38#v33)**  *[[30:25](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=1825s)]*
+**[Sirach 38:33](/bible/sirach/38#v33)**  *[[30:55](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=1855s)]*
 
 > <sup>[33](/bible/sirach/38#v33)</sup> They shall not be sought for in publick counsel, nor sit high in the congregation: they shall not sit on the judges’ seat, nor understand the sentence of judgment: they cannot declare justice and judgment; and they shall not be found where parables are spoken.
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - they cannot declare justice and judgment: They're clueless concerning where do I get fringes from, how do I put fringes on my clothes, what do I do about the beard. You don't know right from wrong, you don't know when the high holy days is.
 
 
-**[James 5:14](/bible/james/5#v14)**  *[[36:44](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=2204s)]*
+**[James 5:14](/bible/james/5#v14)**  *[[38:03](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=2283s)]*
 
 - Is that a good reason for you to be out of the loop concerning what's going on with God, the Bible and your people, to say I've been so busy, my mom been sick, I've been caring for? Now I'm going to tell you why that's a horrible answer. For five months you've been by your mother's bedside, and you ain't no damn doctor.
 
@@ -78,15 +78,15 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 
 *[[48:53](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=2933s)]* **In The News: A news report on the journalist in the Ahmaud Arbery case: "Over the past few years journalists have increasingly been forced to question official police accounts."** — He said the journalists got to go back and review the accounts that the police documented of whatever incident, and you're going to see who needs to be thanked in this case.
 
-*[[51:23](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=3083s)]* **In The News: The same report: "Was there a conflict of interest since one of the suspects previously worked for the district attorney?"** — This white man had to go and start asking questions that black folk don't ask, because you're black and you have no power, and that's why justice prevailed in this case. There was nobody competent in Georgia, nobody black in Georgia with enough power to go and spark the investigation.
+*[[51:27](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=3087s)]* **In The News: The same report: "Was there a conflict of interest since one of the suspects previously worked for the district attorney?"** — This white man had to go and start asking questions that black folk don't ask, because you're black and you have no power, and that's why justice prevailed in this case. There was nobody competent in Georgia, nobody black in Georgia with enough power to go and spark the investigation.
 
 *[[54:55](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=3295s)]* **In The News: The same report, closing: "The world needs trustworthy reporting, but good journalism isn't free."** — So Al Sharpton, why are you holding your hands up like y'all did something? Y'all didn't do nothing. This ashy white man is the one who gets the credit, because you Negroes have failed us. If this white man didn't come with his journalism and his white power and ask questions that only white people can get the answers to, those three white men would have walked scot free.
 
 *[[59:38](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=3578s)]* **In The News: The news on the Waukesha Christmas parade: Darrell Brooks "was actually fleeing a domestic stabbing incident when he was driving through the parade."** — We're talking about this black monster that a week before trying to run over his woman with a car, and went before a judge, and they let him out with a thousand dollar bond. Then he got in his SUV fleeing from another domestic violence and ran over 48 people and killed five.
 
-*[[1:04:49](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=3889s)]* **In The News: The same report: "This doesn't happen in places like Waukesha."** — Now that he goes out and he kills five white people and sends 48 more to the hospital, now look at all this. The Most High wanted to mess up they holiday celebration, so he said, I'm gonna take an evil black monster and send him to go run you all over.
+*[[1:05:13](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=3913s)]* **In The News: The same report: "This doesn't happen in places like Waukesha."** — Now that he goes out and he kills five white people and sends 48 more to the hospital, now look at all this. The Most High wanted to mess up they holiday celebration, so he said, I'm gonna take an evil black monster and send him to go run you all over.
 
-**[Amos 3:6](/bible/amos/3#v6)**  *[[1:07:55](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=4075s)]*
+**[Amos 3:6](/bible/amos/3#v6)**  *[[1:08:12](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=4092s)]*
 
 > <sup>[6](/bible/amos/3#v6)</sup> Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the Lord hath not done it?
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - The scoffers on social media are saying the man who drove through the parade is a BHI, a Black Hebrew Israelite, because he had rap lyrics about America being Babylon. So I'm preparing y'all, because I know some of y'all are clueless: you're going to have black monsters in your community like that, and all of a sudden, if they said anything about the Israelites, they're going to blame us.
 
 
-**[Sirach 16:20-26](/bible/sirach/16#v20)**  *[[1:19:18](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=4758s)]*
+**[Sirach 16:20-26](/bible/sirach/16#v20)**  *[[1:19:58](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=4798s)]*
 
 > <sup>[20](/bible/sirach/16#v20)</sup> No heart can think upon these things worthily: and who is able to conceive his ways?
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - From the beginning of creation God put everything together with judgment, and that's what you Negroes lack: proper judgment. So the Most High is saying, I jacked up you dumb Negroes enough, I'ma start jacking up you white people also. This is no longer a black and white problem; this is a right or wrong problem. That's why them white people got killed at the holiday celebration, because the Lord is not pleased in your holiday season.
 
 
-**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:35:05](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=5705s)]*
+**[1 Peter 4:17](/bible/1-peter/4#v17)**  *[[1:35:56](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=5756s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - Before God kills the amount of people he's going to kill, he has to reveal the spirits. So we got to see stuff like a man plowing into a crowd of white people and sending 48 to the hospital and killing five. We gotta see the police covering up to let these three white men walk.
 
 
-**[Job 8:3-7](/bible/job/8#v3)**  *[[1:38:45](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=5925s)]*
+**[Job 8:3-7](/bible/job/8#v3)**  *[[1:39:51](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=5991s)]*
 
 > <sup>[3](/bible/job/8#v3)</sup> Doth God pervert judgment? or doth the Almighty pervert justice?
 
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - Though thy beginning was small, yet thy latter end should greatly increase: Now, we started off small, but you watching what our end is going to be. We're going to greatly increase.
 
 
-**[Isaiah 59:1-3](/bible/isaiah/59#v1)**  *[[1:44:05](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=6245s)]*
+**[Isaiah 59:1-3](/bible/isaiah/59#v1)**  *[[1:45:00](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=6300s)]*
 
 > <sup>[1](/bible/isaiah/59#v1)</sup> Behold, the Lord’s hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear:
 
@@ -191,9 +191,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - For your hands are defiled with blood: Even if you didn't spill blood, if you condone, if you turn your face away from the blood being spilled in a community, you're a part of it. Before he mowed those people down, he ran over his girlfriend, while there was no inquiry, because black lives don't matter.
 
 
-*[[1:47:46](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=6466s)]* What y'all should be doing, because we're on the fast, the voluntary fast: praying that the Most High judge that ass, the person that's on here that's trying to disrupt the class. On your fast, there's nothing wrong with you asking the Most High to bring judgment to him, or to her; it could be a woman. Let me show you that in the scriptures.
+*[[1:48:02](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=6482s)]* What y'all should be doing, because we're on the fast, the voluntary fast: praying that the Most High judge that ass, the person that's on here that's trying to disrupt the class. On your fast, there's nothing wrong with you asking the Most High to bring judgment to him, or to her; it could be a woman. Let me show you that in the scriptures.
 
-**[2 Thessalonians 1:6-8](/bible/2-thessalonians/1#v6)**  *[[1:49:06](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=6546s)]*
+**[2 Thessalonians 1:6-8](/bible/2-thessalonians/1#v6)**  *[[1:49:50](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=6590s)]*
 
 > <sup>[6](/bible/2-thessalonians/1#v6)</sup> Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - In flaming fire taking vengeance on them that know not God: He don't know God. So you're supposed to be praying, Lord, if you don't get him now, can we watch him burn from the chariots. This is where your mind needs to be; step your game up.
 
 
-**[Isaiah 59:3-9](/bible/isaiah/59#v3)**  *[[1:57:43](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7063s)]*
+**[Isaiah 59:3-9](/bible/isaiah/59#v3)**  *[[1:58:18](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7098s)]*
 
 > <sup>[3](/bible/isaiah/59#v3)</sup> For your hands are defiled with blood, and your fingers with iniquity; your lips have spoken lies, your tongue hath muttered perverseness.
 
@@ -247,9 +247,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - Therefore is judgment far from us: So why would you hold your hands up saying thank God that these white people got convicted, and the problem started with you? The Lord is allowing these things to happen to show us how low we've fallen as a people.
 
 
-*[[2:07:34](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7654s)]* So we got to start looking at these conditions exist because of our sins; God is allowing them to happen. I was listening to this apologist, and the discussion was, if there's a God, why does he let babies get killed, and why did he let 9/11 happen? Why should he stop it? It's a waste of time for him to stop it, because people have to be eradicated off this earth for things to get fixed, and that's what he's telling us in the Bible.
+*[[2:07:57](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7677s)]* So we got to start looking at these conditions exist because of our sins; God is allowing them to happen. I was listening to this apologist, and the discussion was, if there's a God, why does he let babies get killed, and why did he let 9/11 happen? Why should he stop it? It's a waste of time for him to stop it, because people have to be eradicated off this earth for things to get fixed, and that's what he's telling us in the Bible.
 
-**[Isaiah 59:12-13](/bible/isaiah/59#v12)**  *[[2:10:06](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7806s)]*
+**[Isaiah 59:12-13](/bible/isaiah/59#v12)**  *[[2:10:35](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7835s)]*
 
 > <sup>[12](/bible/isaiah/59#v12)</sup> For our transgressions are multiplied before thee, and our sins testify against us: for our transgressions are with us; and as for our iniquities, we know them;
 
@@ -260,11 +260,11 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - In transgressing and lying against the Lord: That's why I said don't listen to no black people talk, man. All they're gonna tell you is falsehood. All men have failed us, from our parents, from our forefathers, from us deviating from the Bible. We have no might, we have no power. Ain't nothing to be jolly about; ain't nothing to be in no Christmas spirit about.
 
 
-*[[2:12:54](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7974s)]* **At work on the holiday** — They sent a memo at my job saying nobody better not call out, because we're so short-staffed. So this other person says, look, when my birthday comes I'm taking off. So that's why title the class God is not pleasing with the holiday season. What about you, what do you do on your birthday? You know what my answer was? It blew everybody away. I said, today is my birthday. They looked at me speechless.
+*[[2:12:56](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=7976s)]* **At work on the holiday** — They sent a memo at my job saying nobody better not call out, because we're so short-staffed. So this other person says, look, when my birthday comes I'm taking off. So that's why title the class God is not pleasing with the holiday season. What about you, what do you do on your birthday? You know what my answer was? It blew everybody away. I said, today is my birthday. They looked at me speechless.
 
-*[[2:15:52](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8152s)]* People email me and they were like, yo, what do we say when people say happy holidays or merry Christmas or whatever? You're not in sin if you tell them happy holidays. I was a Black Hebrew Israelite before the Bishop cleaned me up. So when they would say to me merry Christmas, I would tell them I don't believe in that white fat man that come down the chimney. It never worked at work. That's not the place to be discussing that stuff, and I'm going to prove to you Christ warned us.
+*[[2:16:22](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8182s)]* People email me and they were like, yo, what do we say when people say happy holidays or merry Christmas or whatever? You're not in sin if you tell them happy holidays. I was a Black Hebrew Israelite before the Bishop cleaned me up. So when they would say to me merry Christmas, I would tell them I don't believe in that white fat man that come down the chimney. It never worked at work. That's not the place to be discussing that stuff, and I'm going to prove to you Christ warned us.
 
-**[Matthew 10:4-6](/bible/matthew/10#v4)**  *[[2:18:38](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8318s)]*
+**[Matthew 10:4-6](/bible/matthew/10#v4)**  *[[2:19:18](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8358s)]*
 
 > <sup>[4](/bible/matthew/10#v4)</sup> Simon the Canaanite, and Judas Iscariot, who also betrayed him.
 
@@ -277,14 +277,14 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - But go rather to the lost sheep of the house of Israel: Even Judas Iscariot was sent to go and speak to the lost sheep of the house of Israel. The devil got spiritual power from Christ, because he was the ultimate betrayer. So yes, we're gonna have traitors who seem to have some relevance.
 
 
-**[Matthew 10:10](/bible/matthew/10#v10)**  *[[2:23:28](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8608s)]*
+**[Matthew 10:10](/bible/matthew/10#v10)**  *[[2:23:53](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8633s)]*
 
 > <sup>[10](/bible/matthew/10#v10)</sup> Nor scrip for your journey, neither two coats, neither shoes, nor yet staves: for the workman is worthy of his meat.
 
 - for the workman is worthy of his meat: Meaning with the work that we're doing for the Most High, the people are supposed to take care of us. That's why I always tell you, I don't beg nobody to do nothing. As long as we're educating you and bringing you to repentance and bringing you closer to God, you are supposed to make sure that we don't lack.
 
 
-**[Matthew 10:11-15](/bible/matthew/10#v11)**  *[[2:25:50](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8750s)]*
+**[Matthew 10:11-15](/bible/matthew/10#v11)**  *[[2:26:10](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=8770s)]*
 
 > <sup>[11](/bible/matthew/10#v11)</sup> And into whatsoever city or town ye shall enter, enquire who in it is worthy; and there abide till ye go thence.
 
@@ -307,7 +307,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - It shall be more tolerable for the land of Sodom and Gomorrha in the day of judgment: What happened to Sodom and Gomorrah? God let fire rain down and burn the place up.
 
 
-**[Matthew 10:16-19](/bible/matthew/10#v16)**  *[[2:31:35](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=9095s)]*
+**[Matthew 10:16-19](/bible/matthew/10#v16)**  *[[2:32:17](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=9137s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -330,9 +330,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - for it shall be given you in that same hour what ye shall speak: If the Most High is working with you, you're going to say the right words. So what I'm telling you is, first thing you gotta learn to do is keep quiet, shut your mouth. Sometimes, your scriptures tell you, agree with thine adversary when thou are in the way with them; that's what Christ said.
 
 
-*[[2:42:54](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=9774s)]* **In The News: A commentator on the history of the South: "Your ancestors were the biggest savages the world has ever seen."** — So that's why Christ said, behold, I send you forth as sheep in the midst of wolves; be ye therefore wise as serpents and harmless as doves. They're trying to make us out to be the bad guys. We are not the bad guys. Stop thinking just because a white person says the truth that he got to be an Israelite.
+*[[2:42:56](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=9776s)]* **In The News: A commentator on the history of the South: "Your ancestors were the biggest savages the world has ever seen."** — So that's why Christ said, behold, I send you forth as sheep in the midst of wolves; be ye therefore wise as serpents and harmless as doves. They're trying to make us out to be the bad guys. We are not the bad guys. Stop thinking just because a white person says the truth that he got to be an Israelite.
 
-**[Psalms 64:5-8](/bible/psalms/64#v5)**  *[[2:47:22](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10042s)]*
+**[Psalms 64:5-8](/bible/psalms/64#v5)**  *[[2:47:57](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10077s)]*
 
 > <sup>[5](/bible/psalms/64#v5)</sup> They encourage themselves in an evil matter: they commune of laying snares privily; they say, Who shall see them?
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - So they shall make their own tongue to fall upon themselves: To tell on themselves. So stop saying every time one of them speak truth, oh, they got to be Israelites. No, the prophecy says that they're going to make their own tongue tell on themselves, the same way that white man in the case with Ahmaud Arbery: he told on them, he said, this is wrong. Stop giving credit to them and give credit to the Most High God.
 
 
-**[Amos 5:14-17](/bible/amos/5#v14)**  *[[2:50:20](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10220s)]*
+**[Amos 5:14-17](/bible/amos/5#v14)**  *[[2:51:36](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10296s)]*
 
 > <sup>[14](/bible/amos/5#v14)</sup> Seek good, and not evil, that ye may live: and so the Lord, the God of hosts, shall be with you, as ye have spoken.
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - for I will pass through thee, saith the Lord: God says, I'm gonna pass through you, and you're gonna cry, you're gonna feel it, because right now you're proud.
 
 
-**[Amos 5:18-20](/bible/amos/5#v18)**  *[[2:57:40](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10660s)]*
+**[Amos 5:18-20](/bible/amos/5#v18)**  *[[2:57:49](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10669s)]*
 
 > <sup>[18](/bible/amos/5#v18)</sup> Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light.
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - even very dark, and no brightness in it?: There's gonna be no light at the end of the tunnel for you.
 
 
-**[Amos 5:21-24](/bible/amos/5#v21)**  *[[2:59:20](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10760s)]*
+**[Amos 5:21-24](/bible/amos/5#v21)**  *[[2:59:40](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=10780s)]*
 
 > <sup>[21](/bible/amos/5#v21)</sup> I hate, I despise your feast days, and I will not smell in your solemn assemblies.
 
@@ -426,7 +426,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - and righteousness as a mighty stream: Y'all got to go ahead on the fast, cry out to the Lord for judgment. You want people that are righteous around you. You should be sick of these wicked black around you, and these evil corrupt politicians, and these dumb wicked white people. God wants judgment to run down as a mighty stream.
 
 
-**[Jeremiah 18:11-12](/bible/jeremiah/18#v11)**  *[[3:08:12](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11292s)]*
+**[Jeremiah 18:11-12](/bible/jeremiah/18#v11)**  *[[3:08:14](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11294s)]*
 
 > <sup>[11](/bible/jeremiah/18#v11)</sup> Now therefore go to, speak to the men of Judah, and to the inhabitants of Jerusalem, saying, Thus saith the Lord; Behold, I frame evil against you, and devise a device against you: return ye now every one from his evil way, and make your ways and your doings good.
 
@@ -443,16 +443,16 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - and we will every one do the imagination of his evil heart: We want to do what's in our heart; you ain't telling us nothing.
 
 
-**[Amos 5:27](/bible/amos/5#v27)**  *[[3:10:45](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11445s)]*
+**[Amos 5:27](/bible/amos/5#v27)**  *[[3:11:20](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11480s)]*
 
 > <sup>[27](/bible/amos/5#v27)</sup> Therefore will I cause you to go into captivity beyond Damascus, saith the Lord, whose name is The God of hosts.
 
 - Therefore will I cause you to go into captivity: Usually we just read, I hate, I despise your feast days. Y'all are in captivity for keeping these pagan holidays. You're in slavery because you're honoring Thanksgiving and Christmas and New Year's; that's the bottom line. All of you that are partaking in these wicked holidays of the world, God is not pleasing the holiday season, and he says, I'm going to make you go into slavery for them. God hates this, and that's how your mind is supposed to be.
 
 
-*[[3:12:48](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11568s)]* So that's why we open the school on Thanksgiving day, for people to come together. The school was packed yesterday for Thanksgiving. The school will be packed on Christmas day, the school will be packed on New Year's, the school will be packed on Fourth of July. We're going to learn about God. Some of you are hypocrites; some of you will disappear this Sabbath day because your family is in town.
+*[[3:12:50](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11570s)]* So that's why we open the school on Thanksgiving day, for people to come together. The school was packed yesterday for Thanksgiving. The school will be packed on Christmas day, the school will be packed on New Year's, the school will be packed on Fourth of July. We're going to learn about God. Some of you are hypocrites; some of you will disappear this Sabbath day because your family is in town.
 
-**[Matthew 10:34-37](/bible/matthew/10#v34)**  *[[3:13:31](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11611s)]*
+**[Matthew 10:34-37](/bible/matthew/10#v34)**  *[[3:14:10](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11650s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -479,9 +479,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - and he that loveth son or daughter more than me is not worthy of me: Don't let the pressure from the kids come: Johnny got a PlayStation, Jennifer got a Barbie Dream House. You ain't getting none, because we don't follow Christmas, we don't follow New Year's, we don't follow Thanksgiving, and we don't care what the world is doing. You people that's giving your kids their way, they're gonna die, and it's gonna be your fault.
 
 
-*[[3:18:56](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11936s)]* So I'll take some questions. I didn't go into a lot of the scriptures that we normally go for the holiday, because y'all heard them all. I wanted to take y'all down a different approach, a different way.
+*[[3:19:17](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=11957s)]* So I'll take some questions. I didn't go into a lot of the scriptures that we normally go for the holiday, because y'all heard them all. I wanted to take y'all down a different approach, a different way.
 
-**[2 Corinthians 6:14-16](/bible/2-corinthians/6#v14)**  *[[3:32:47](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=12767s)]*
+**[2 Corinthians 6:14-16](/bible/2-corinthians/6#v14)**  *[[3:32:56](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=12776s)]*
 
 - You're young, so it's a little bit harder for you. I am not on social media; I don't have no Facebook, I don't have no Instagram, I don't have no TikTok.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - And what agreement hath the temple of God with idols?: You are the temple of God. To deal with your birthday is idolatry. The Israelites never dealt with birthdays. The only reason why people are celebrating their birthday now is because they know they're gonna die. We know that we're gonna have everlasting life. If you believe in everlasting life, birthday is a joke to you.
 
 
-**[Acts 4:11-12](/bible/acts/4#v11)**  *[[3:37:52](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=13072s)]*
+**[Acts 4:11-12](/bible/acts/4#v11)**  *[[3:38:02](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=13082s)]*
 
 > <sup>[11](/bible/acts/4#v11)</sup> This is the stone which was set at nought of you builders, which is become the head of the corner.
 
@@ -517,7 +517,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - for there is none other name under heaven given among men: That doesn't mean that because his name was Jesus Christ, that that's the only name that you could use. There's nowhere in the Bible when Christ walked the earth that they had a problem with his name. You cannot show me anywhere in the Bible where there was a controversy over how to say his name or what his name was. The controversy when Christ walked was, we get salvation through believing that Christ is the ultimate sacrifice, so that we can make it to the Father. So when they say stuff like there's no other name, meaning there's no other person to believe on.
 
 
-**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[3:44:11](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=13451s)]*
+**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[3:44:40](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=13480s)]*
 
 - Let's say I'm confused; I don't know what name to say, because I don't know the English breakdowns, I don't know the Greek, I didn't study Hebrew.
 
@@ -538,7 +538,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - depart from me, ye that work iniquity: Because you're still a sinner. You cannot believe on me and my works and still commit sin. There's nowhere in the Bible where it says God is going to dismiss you because you're saying the wrong name. That's a Black Hebrew Israelite teaching. They never teach you about keeping the commandments, but they're arguing the name.
 
 
-**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[3:49:02](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=13742s)]*
+**[Proverbs 24:16](/bible/proverbs/24#v16)**  *[[3:50:40](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=13840s)]*
 
 - No, that's not true; that's Satan in your head trying to stop you.
 
@@ -551,7 +551,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 - but the wicked shall fall into mischief: If you condemn yourself from your fall and say, oh, I'm wicked and God is not dealing with me, you're gonna fall into mischief. So pull yourself together and come and serve the Lord.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[4:03:24](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=14604s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[4:03:21](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=14601s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -573,7 +573,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "justice", "prayer"]
 
 ## In Closing
 
-*[[4:34:18](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=16458s)]* So I gave y'all a little extra time, because y'all didn't see me last week. It was a pleasure speaking to y'all. Now I'm gonna keep all of y'all in prayer. A lot of you are new; this may have been a shock to your system. You're like, who's this crazy guy, I've never seen him before. Don't be afraid of me. I know I look bad; I'm just speaking from a place of passion. I love you, I love all of you. I want you to get salvation. Most High Christ bless and shalom. Happy Sabbath.
+*[[4:35:00](https://www.youtube.com/watch?v=HTSfwzyy5SQ&t=16500s)]* So I gave y'all a little extra time, because y'all didn't see me last week. It was a pleasure speaking to y'all. Now I'm gonna keep all of y'all in prayer. A lot of you are new; this may have been a shock to your system. You're like, who's this crazy guy, I've never seen him before. Don't be afraid of me. I know I look bad; I'm just speaking from a place of passion. I love you, I love all of you. I want you to get salvation. Most High Christ bless and shalom. Happy Sabbath.
 
 ---
 

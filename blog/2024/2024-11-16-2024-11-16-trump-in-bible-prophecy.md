@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 
 ## Introduction
 
-*[[4:57](https://www.youtube.com/watch?v=wfofBJvTFp0&t=297s)]* All praise to the Most High. Man, we here on the Sabbath. The new moon happened to fall on the Sabbath this month. Before I go into the topic, I want two scriptures concerning why we are here tonight. It's the Sabbath, yes, I understand that it's the seventh day Sabbath, but it's also what? Meaning the moon in the sky is bright and shining. The light is out there.
+*[[5:11](https://www.youtube.com/watch?v=wfofBJvTFp0&t=311s)]* All praise to the Most High. Man, we here on the Sabbath. The new moon happened to fall on the Sabbath this month. Before I go into the topic, I want two scriptures concerning why we are here tonight. It's the Sabbath, yes, I understand that it's the seventh day Sabbath, but it's also what? Meaning the moon in the sky is bright and shining. The light is out there.
 
 ## Scriptures Opened
 
-**[Sirach 43:6-8](/bible/sirach/43#v6)**  *[[6:40](https://www.youtube.com/watch?v=wfofBJvTFp0&t=400s)]*
+**[Sirach 43:6-8](/bible/sirach/43#v6)**  *[[7:25](https://www.youtube.com/watch?v=wfofBJvTFp0&t=445s)]*
 
 > <sup>[6](/bible/sirach/43#v6)</sup> He made the moon also to serve in her season for a declaration of times, and a sign of the world.
 
@@ -46,9 +46,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - increasing wonderfully in her changing: So first it's a light and it decrease, then it what? Increase back to that light. That's the cycle of the moon, and is the sign of the world. Remember the scripture said gross darkness going to be on the people. That represent that darkness of the Moon.
 
 
-*[[11:53](https://www.youtube.com/watch?v=wfofBJvTFp0&t=713s)]* So tonight I'm going to touch on Trump in Bible prophecy. We know now Trump have won the election. Remember when he didn't want to leave office last time, they had to drag him out of the White House, and he did the Terminator. He said I'll be back. Well, guess what, Trump is back. Donald Trump is back. But let me tell you all something: God chose Trump to be the president of the United States of America. Yes, God chose Trump. Trump is a chosen. Some of you all be like, what is Deacon talking about? Trump is one of the chosen ones.
+*[[12:01](https://www.youtube.com/watch?v=wfofBJvTFp0&t=721s)]* So tonight I'm going to touch on Trump in Bible prophecy. We know now Trump have won the election. Remember when he didn't want to leave office last time, they had to drag him out of the White House, and he did the Terminator. He said I'll be back. Well, guess what, Trump is back. Donald Trump is back. But let me tell you all something: God chose Trump to be the president of the United States of America. Yes, God chose Trump. Trump is a chosen. Some of you all be like, what is Deacon talking about? Trump is one of the chosen ones.
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[14:51](https://www.youtube.com/watch?v=wfofBJvTFp0&t=891s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[15:37](https://www.youtube.com/watch?v=wfofBJvTFp0&t=937s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -59,9 +59,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - My counsel shall stand: Meaning what God want to happen, it's going to happen. His counsel going to stand. Nobody could change it. Not Kamala Harris, not Donald Trump, no one.
 
 
-*[[17:04](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1024s)]* Now question: should we be voting? None of us as Israelites, as repenting Israelites, should be voting.
+*[[17:19](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1039s)]* Now question: should we be voting? None of us as Israelites, as repenting Israelites, should be voting.
 
-**[Deuteronomy 17:15](/bible/deuteronomy/17#v15)**  *[[17:04](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1024s)]*
+**[Deuteronomy 17:15](/bible/deuteronomy/17#v15)**  *[[17:47](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1067s)]*
 
 > <sup>[15](/bible/deuteronomy/17#v15)</sup> Thou shalt in any wise set him king over thee, whom the Lord thy God shall choose: one from among thy brethren shalt thou set king over thee: thou mayest not set a stranger over thee, which is not thy brother.
 
@@ -81,12 +81,12 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - Now some of you sisters probably in the corner there, you all probably got the Kamala Harris syndrome. So sisters, you are not going to be part of the government. The government is all men. There will be no woman in our government. Why would we set our woman to rule the nation?
 
 
-**[Judges 5:9](/bible/judges/5#v9)**  *[[21:29](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1289s)]*
+**[Judges 5:9](/bible/judges/5#v9)**  *[[22:16](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1336s)]*
 
 > <sup>[9](/bible/judges/5#v9)</sup> My heart is toward the governors of Israel, that offered themselves willingly among the people. Bless ye the Lord.
 
 
-**[Isaiah 9:7](/bible/isaiah/9#v7)**  *[[23:26](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1406s)]*
+**[Isaiah 9:7](/bible/isaiah/9#v7)**  *[[24:05](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1445s)]*
 
 > <sup>[7](/bible/isaiah/9#v7)</sup> Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the Lord of hosts will perform this.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - there shall be no end: There will be no end to that government, and there will be no end to the peace that's going to be set up on this earth when Christ return.
 
 
-**[Revelation 14:3-4](/bible/revelation/14#v3)**  *[[24:27](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1467s)]*
+**[Revelation 14:3-4](/bible/revelation/14#v3)**  *[[25:13](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1513s)]*
 
 > <sup>[3](/bible/revelation/14#v3)</sup> And they sung as it were a new song before the throne, and before the four beasts, and the elders: and no man could learn that song but the hundred and forty and four thousand, which were redeemed from the earth.
 
@@ -114,7 +114,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - These are they which follow the Lamb whithersoever he goeth: So this is the government. The 144, that's the top leaders in that government.
 
 
-**[Matthew 19:28](/bible/matthew/19#v28)**  *[[27:25](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1645s)]*
+**[Matthew 19:28](/bible/matthew/19#v28)**  *[[28:16](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1696s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - ye also shall sit upon twelve thrones, judging the twelve tribes of Israel: So the 12 disciples is the top 12 amongst the 144,000. The 12 is the top. So they would be on 12 thrones, each judging the 12 tribes of Israel. Each one of the apostles going to be judging each tribe.
 
 
-**[Luke 19:17-20](/bible/luke/19#v17)**  *[[29:37](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1777s)]*
+**[Luke 19:17-20](/bible/luke/19#v17)**  *[[30:28](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1828s)]*
 
 > <sup>[17](/bible/luke/19#v17)</sup> And he said unto him, Well, thou good servant: because thou hast been faithful in a very little, have thou authority over ten cities.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - here is thy pound, which I have kept laid up in a napkin: So this brother hide the talents that God gave him. He wasn't doing no work in the truth. When it keep on reading, it going to tell you the Lord going destroy that wicked servant.
 
 
-**[Revelation 2:26](/bible/revelation/2#v26)**  *[[32:46](https://www.youtube.com/watch?v=wfofBJvTFp0&t=1966s)]*
+**[Revelation 2:26](/bible/revelation/2#v26)**  *[[33:35](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2015s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -153,9 +153,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - to him will I give power over the nations: Meaning you going to rule over the nations. That's what Christ promised us, brothers. You want to live forever and you want to rule this Earth. He promised you he going to make you part of his government, and to his government and peace there will be no end.
 
 
-*[[39:10](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2350s)]* Now God allow Trump to be elected as president. God chose Trump. I said that early on. Now I'm going to prove it in the scripture.
+*[[39:47](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2387s)]* Now God allow Trump to be elected as president. God chose Trump. I said that early on. Now I'm going to prove it in the scripture.
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[39:10](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2350s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[40:09](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2409s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -176,9 +176,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - and setteth up over it the basest of men: He set over it, meaning over the Earth, to rule the Earth. What does the word base mean? The lowest of men. He also was sued for sexual assault or rape or something like that. That's who God set up to rule this Earth.
 
 
-*[[43:31](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2611s)]* So God chose Trump. All Trump going to do is fulfill God counsel. Trump going to fulfill the counsel of God. So what is the counsel of God that is written in the Bible for Trump to fulfill? That's what we going to look at. I will say the last election, God allowed the Democrats to steal that from Trump. I really think that Trump won the last election and it was stolen from him.
+*[[44:21](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2661s)]* So God chose Trump. All Trump going to do is fulfill God counsel. Trump going to fulfill the counsel of God. So what is the counsel of God that is written in the Bible for Trump to fulfill? That's what we going to look at. I will say the last election, God allowed the Democrats to steal that from Trump. I really think that Trump won the last election and it was stolen from him.
 
-**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[46:40](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2800s)]*
+**[Proverbs 21:1](/bible/proverbs/21#v1)**  *[[47:25](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2845s)]*
 
 > <sup>[1](/bible/proverbs/21#v1)</sup> The king’s heart is in the hand of the Lord, as the rivers of water: he turneth it whithersoever he will.
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - as the rivers of water: he turneth it whithersoever he will: So God will turn the king heart to do what he want him to do. The same thing he did with Pharaoh. He said, Pharaoh, don't let them go, don't let them go as yet. But his heart was hardened. God was whispering in his ears, don't let them go. God was there in Pharaoh heart. That's what it mean. So when you hear Trump talking all them crazy stuff he be talking that he's going to do, guess what, God is behind all of that. Whatever God want that King to do, he's going to do it. So what is it God want Trump to do? We going to touch on these things.
 
 
-**[Jeremiah 27:5-6](/bible/jeremiah/27#v5)**  *[[49:26](https://www.youtube.com/watch?v=wfofBJvTFp0&t=2966s)]*
+**[Jeremiah 27:5-6](/bible/jeremiah/27#v5)**  *[[50:37](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3037s)]*
 
 > <sup>[5](/bible/jeremiah/27#v5)</sup> I have made the earth, the man and the beast that are upon the ground, by my great power and by my outstretched arm, and have given it unto whom it seemed meet unto me.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - And now have I given all these lands into the hand of Nebuchadnezzar the king of Babylon: So he's sending a message to all the nations to Jeremiah. He said, listen, I created the whole earth, man, beast, and guess what, I given it to Nebuchadnezzar. Was Nebuchadnezzar a righteous man? No, he was not.
 
 
-**[Jeremiah 43:10-11](/bible/jeremiah/43#v10)**  *[[51:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3082s)]*
+**[Jeremiah 43:10-11](/bible/jeremiah/43#v10)**  *[[52:00](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3120s)]*
 
 > <sup>[10](/bible/jeremiah/43#v10)</sup> And say unto them, Thus saith the Lord of hosts, the God of Israel; Behold, I will send and take Nebuchadrezzar the king of Babylon, my servant, and will set his throne upon these stones that I have hid; and he shall spread his royal pavilion over them.
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - deliver such as are for death to death: Those that got to die in Egypt, like God had a mark on some people in Egypt. He say, you know what, I want to kill all these people in Egypt. I have chosen Nebuchadnezzar. He rose him up and he said, go and kill all these people in Egypt. What's so heavy with that is this Netanyahu, all of a sudden he's bombing and killing tens of thousands of people in Palestine.
 
 
-**[Isaiah 45:1](/bible/isaiah/45#v1)**  *[[53:33](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3213s)]*
+**[Isaiah 45:1](/bible/isaiah/45#v1)**  *[[54:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3262s)]*
 
 > <sup>[1](/bible/isaiah/45#v1)</sup> Thus saith the Lord to his anointed, to Cyrus, whose right hand I have holden, to subdue nations before him; and I will loose the loins of kings, to open before him the two leaved gates; and the gates shall not be shut;
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - whose right hand I have holden, to subdue nations before him: So God said I'll use Cyrus to subdue nations. Why I'm showing you all here: God says I rule it in the kingdom of men, and I'm showing you all how God rules in the kingdom of men. It's things happening in the spiritual realm that none of us could see. The angels and the Lord, they doing they thing. They making sure kings do what they got to do. They putting it in the mind of Trump to do this. Evil angel is on this dude right here: kill, kill, kill, Red Rum. That's some heavy stuff.
 
 
-**[1 Kings 22:19-22](/bible/1-kings/22#v19)**  *[[56:30](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3390s)]*
+**[1 Kings 22:19-22](/bible/1-kings/22#v19)**  *[[57:24](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3444s)]*
 
 > <sup>[19](/bible/1-kings/22#v19)</sup> And he said, Hear thou therefore the word of the Lord: I saw the Lord sitting on his throne, and all the host of heaven standing by him on his right hand and on his left.
 
@@ -237,14 +237,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - I will be a lying spirit in the mouth of all his prophets: You see that. So when these presidents and these leaders come out of their mouth, and the things they do and say, is spirits on them doing these things. I want you all to understand.
 
 
-**[Ezekiel 29:20](/bible/ezekiel/29#v20)**  *[[58:29](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3509s)]*
+**[Ezekiel 29:20](/bible/ezekiel/29#v20)**  *[[59:37](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3577s)]*
 
 > <sup>[20](/bible/ezekiel/29#v20)</sup> I have given him the land of Egypt for his labour wherewith he served against it, because they wrought for me, saith the Lord God.
 
 - I have given him the land of Egypt for his labour: So I want to show you all in all of this right here, God gave all these lands. He going to give whoever king he want to rule, he going to set him up to rule.
 
 
-**[Acts 12:21-23](/bible/acts/12#v21)**  *[[59:40](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3580s)]*
+**[Acts 12:21-23](/bible/acts/12#v21)**  *[[1:00:16](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3616s)]*
 
 > <sup>[21](/bible/acts/12#v21)</sup> And upon a set day Herod, arrayed in royal apparel, sat upon his throne, and made an oration unto them.
 
@@ -261,9 +261,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - because he gave not God the glory: Because he grew up in our institutional learning. He's supposed to know better. So the Lord killed his behind. And guess what, this was the same Herod that lock Peter up and killed James. But God didn't kill him when he killed James. God killed him down the line. He put himself up as a God, and God kill him. What I want you all to see there is that God ruleth in the kingdom of men, and he set up who he want to set up, and his purpose going to stand.
 
 
-*[[1:02:43](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3763s)]* Behind everything is God. Everything that you all see take place on this Earth, even us going into slavery, us being enslaved, us being oppressed, God is behind all of that.
+*[[1:03:28](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3808s)]* Behind everything is God. Everything that you all see take place on this Earth, even us going into slavery, us being enslaved, us being oppressed, God is behind all of that.
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:03:40](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3820s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:03:58](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3838s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - until he have destroyed thee: And that's why we are in the condition we are in today, because we have been destroyed as a people. We are destroyed. They took the yokes of iron off after we forgot our nationality, we forgot who we are. We homeborn slaves.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:05:40](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3940s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:06:02](https://www.youtube.com/watch?v=wfofBJvTFp0&t=3962s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - and no man shall buy you: No one going to be able to redeem you.
 
 
-**[Daniel 12:7](/bible/daniel/12#v7)**  *[[1:06:40](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4000s)]*
+**[Daniel 12:7](/bible/daniel/12#v7)**  *[[1:07:29](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4049s)]*
 
 > <sup>[7](/bible/daniel/12#v7)</sup> And I heard the man clothed in linen, which was upon the waters of the river, when he held up his right hand and his left hand unto heaven, and sware by him that liveth for ever that it shall be for a time, times, and an half; and when he shall have accomplished to scatter the power of the holy people, all these things shall be finished.
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - and when he shall have accomplished to scatter the power of the holy people: So the power of the holy people have been scattered. How? In slavery. We have been destroyed. That's what we read in Deuteronomy 28: until he have destroyed thee. We have been scattered throughout the four corners of the Earth in slavery. This was God counsel. God says my counsel shall stand. Now God counsel is going to stand, and let me tell you all something, Trump is not going to change the prophecies. Trump is not going to change God counsel.
 
 
-**[Matthew 24:6-8](/bible/matthew/24#v6)**  *[[1:08:46](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4126s)]*
+**[Matthew 24:6-8](/bible/matthew/24#v6)**  *[[1:09:53](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4193s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - All these are the beginning of sorrows: What I want you all to understand, it's the beginning. It's not going to stop. Trump going into office is not going to stop the things that is going to be taking place here on the earth.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:12:08](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4328s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:13:04](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4384s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -330,7 +330,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - Now if you all have been listening the news, he said we going to stop transgender out of the school, we going to stop transgenderism. And listen, that is embedded here in Babylon. This scripture was fulfilled under the Obama Administration. So this prophecy was fully enforced under Barack Obama. So Trump is not going to stop that. He's not going to change God prophecy concerning that great city.
 
 
-**[Obadiah 1:1-2](/bible/obadiah/1#v1)**  *[[1:15:17](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4517s)]*
+**[Obadiah 1:1-2](/bible/obadiah/1#v1)**  *[[1:16:05](https://www.youtube.com/watch?v=wfofBJvTFp0&t=4565s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -347,9 +347,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - thou art greatly despised: So this is what Trump is going to fulfill. He's going to make it where America and the land of Israel is despised. Trump is a major Netanyahu supporter. He support the synagogues of Satan, the Greater Israel project, or the Greater Israel plan. So guess what they got to do? They got to get rid of all them Arabs off of them lands. That's why they destroyed every building in Gaza. Almost 80% of the buildings is gone. They did that because they want them to leave and they want to resettle that land. That's what the Greater Israel plan is about, and Trump support it. Remember who signed that law making the Jewish people no longer a religion but a ethnicity? Trump did that.
 
 
-*[[1:23:32](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5012s)]* I'm showing you all what God putting him there to do. All Europe is scared and worried. The whole world is going crazy right now because Trump won the election. Because God counsel is going to stand. God counsel is that alliance, NATO, that was founded in the 1940s right after World War II, that got to disband. America is not going to be part of that no more. That's Bible prophecy. And who is going to do that? Trump.
+*[[1:23:51](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5031s)]* I'm showing you all what God putting him there to do. All Europe is scared and worried. The whole world is going crazy right now because Trump won the election. Because God counsel is going to stand. God counsel is that alliance, NATO, that was founded in the 1940s right after World War II, that got to disband. America is not going to be part of that no more. That's Bible prophecy. And who is going to do that? Trump.
 
-**[Revelation 17:16-17](/bible/revelation/17#v16)**  *[[1:26:17](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5177s)]*
+**[Revelation 17:16-17](/bible/revelation/17#v16)**  *[[1:27:05](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5225s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
@@ -362,11 +362,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 - For God hath put in their hearts to fulfil his will: Remember we said the king's heart is in what? The hand of the Lord. So God going to put it in those European countries, the leaders of those countries. God is going to put it in their heart to fulfill his will, his counsel. And what is his will? To burn this with fire.
 
 
-*[[1:30:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5422s)]* **In The News: JD Vance, the new vice president: "If NATO wants us to continue supporting them and NATO wants us to continue to be a good participant in this military alliance, why don't you respect American values and respect free speech? It's insane that we would support a military alliance if that military alliance isn't going to be pro-free speech."** — So you see, he ain't even vice president yet. They were talking about arresting Elon Musk. They threaten to arrest him if he platform Trump, put him back on X, because the Democrats and the Europeans, they all work together. But you see what the new vice president is saying: y'all can't be trying to put a muzzle on free speech, and we got a alliance with you all and we helping you all. He said we going to shut that down.
+*[[1:30:43](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5443s)]* **In The News: JD Vance, the new vice president: "If NATO wants us to continue supporting them and NATO wants us to continue to be a good participant in this military alliance, why don't you respect American values and respect free speech? It's insane that we would support a military alliance if that military alliance isn't going to be pro-free speech."** — So you see, he ain't even vice president yet. They were talking about arresting Elon Musk. They threaten to arrest him if he platform Trump, put him back on X, because the Democrats and the Europeans, they all work together. But you see what the new vice president is saying: y'all can't be trying to put a muzzle on free speech, and we got a alliance with you all and we helping you all. He said we going to shut that down.
 
-*[[1:32:14](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5534s)]* So in Revelation 17 and 12 we just read there that the Lord is going to use Trump to exit NATO. If not him, the administration after him, Republicans with his same views, they going to exit NATO. That's going to happen. Europe is going to build their own military strength. That's Bible prophecy. It says that they will give their power unto America for a time. Well, guess what, it's over 70 years. That time is up.
+*[[1:33:07](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5587s)]* So in Revelation 17 and 12 we just read there that the Lord is going to use Trump to exit NATO. If not him, the administration after him, Republicans with his same views, they going to exit NATO. That's going to happen. Europe is going to build their own military strength. That's Bible prophecy. It says that they will give their power unto America for a time. Well, guess what, it's over 70 years. That time is up.
 
-**[Daniel 2:42-43](/bible/daniel/2#v42)**  *[[1:32:14](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5534s)]*
+**[Daniel 2:42-43](/bible/daniel/2#v42)**  *[[1:33:56](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5636s)]*
 
 > <sup>[42](/bible/daniel/2#v42)</sup> And as the toes of the feet were part of iron, and part of clay, so the kingdom shall be partly strong, and partly broken.
 
@@ -381,7 +381,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 
 *[[1:35:25](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5725s)]* **In The News: A video the Bishop sent of Trump and the European Union** — Trump: get out my way, I'm America, get out my way. I'm telling you, man, Trump, I like this dude, man. That dude right there, he don't play. You see, that's America right there. He got the true American spirit. So they don't want him back. Europe don't want him back. NATO, they can't stand Trump. But guess what, before he left he said I'll be back, and guess what, he's back, and he's back with a vengeance. They convicted him as a felon. So now Trump is coming with a vengeance.
 
-**[Isaiah 19:2](/bible/isaiah/19#v2)**  *[[1:37:59](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5879s)]*
+**[Isaiah 19:2](/bible/isaiah/19#v2)**  *[[1:38:25](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5905s)]*
 
 > <sup>[2](/bible/isaiah/19#v2)</sup> And I will set the Egyptians against the Egyptians: and they shall fight every one against his brother, and every one against his neighbour; city against city, and kingdom against kingdom.
 
@@ -392,23 +392,23 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "europe-dark-ages", 
 
 *[[1:38:59](https://www.youtube.com/watch?v=wfofBJvTFp0&t=5939s)]* **In The News: A video on Trump's Agenda 47: "He will criminalize any race based advantage programs."** — So Trump coming back with a vengeance. Any race based advantage program, he's going to end it. Meaning all that civil rights that you fought for and the little rights you got, he's going to end it.
 
-*[[1:40:54](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6054s)]* **In The News: The Agenda 47 video: "Anyone with government provided healthcare will no longer be able to access gender affirming care, except for Viagra and Cialis. Those will still be available."** — So no more morning after pills and all of that birth control that you'll be getting free. No, Trump said no, you got to pay for that. No more free abortions for you sisters that like being promiscuous.
+*[[1:40:52](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6052s)]* **In The News: The Agenda 47 video: "Anyone with government provided healthcare will no longer be able to access gender affirming care, except for Viagra and Cialis. Those will still be available."** — So no more morning after pills and all of that birth control that you'll be getting free. No, Trump said no, you got to pay for that. No more free abortions for you sisters that like being promiscuous.
 
-*[[1:42:33](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6153s)]* **In The News: The Agenda 47 video: "He will increase the penalties for underage criminal offenders."** — Meaning minors. You all know these young kids be doing dumb stupid stuff. He said I'm going to increase penalties for them. Who is that targeting?
+*[[1:42:46](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6166s)]* **In The News: The Agenda 47 video: "He will increase the penalties for underage criminal offenders."** — Meaning minors. You all know these young kids be doing dumb stupid stuff. He said I'm going to increase penalties for them. Who is that targeting?
 
-*[[1:44:12](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6252s)]* **In The News: The Agenda 47 video: "On day one he will reassess our participation in NATO and says that every European country needs to pay the United States for protection."** — That's why I just touched on Revelation 17. Trump, he going to fulfill God purpose. God want America to leave NATO. God want the European unions and NATO to strengthen themselves, build their army up, to do what? To burn America with fire. So God is using him to do what he want to do. I'm telling you, Trump, I like this dude, man. I think he's God anointed.
+*[[1:44:10](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6250s)]* **In The News: The Agenda 47 video: "On day one he will reassess our participation in NATO and says that every European country needs to pay the United States for protection."** — That's why I just touched on Revelation 17. Trump, he going to fulfill God purpose. God want America to leave NATO. God want the European unions and NATO to strengthen themselves, build their army up, to do what? To burn America with fire. So God is using him to do what he want to do. I'm telling you, Trump, I like this dude, man. I think he's God anointed.
 
-*[[1:45:08](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6308s)]* **In The News: The Agenda 47 video: "He will also restore the wonderful travel ban for Muslims coming to America."** — So no more Muslims coming to America. These people hate America. Remember we read it early on: thou art despised. Why would you allow people hate you come into your country?
+*[[1:45:28](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6328s)]* **In The News: The Agenda 47 video: "He will also restore the wonderful travel ban for Muslims coming to America."** — So no more Muslims coming to America. These people hate America. Remember we read it early on: thou art despised. Why would you allow people hate you come into your country?
 
 *[[1:48:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6502s)]* **In The News: A video: "The death penalty for any migrant that kills an American citizen or a law enforcement officer."** — He said death penalty for any migrant that kill any American citizen or law officers. But what I'm showing you all is the extent this dude going, and he will be able to pass these laws. Why? Because he control the Senate, he control the House. But you should not be trying to kill police officers. I want to put that out there. You should not be killing no one.
 
-*[[1:48:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6502s)]* So that's Agenda 47. Some crazy stuff coming down the pipeline, man.
+*[[1:48:23](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6503s)]* So that's Agenda 47. Some crazy stuff coming down the pipeline, man.
 
-*[[1:50:56](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6656s)]* **In The News: Trump in the video: "I will invoke the Alien Enemies Act of 1798."** — You pay attention to that: 1798. What is the Alien Enemies Act? So he's going to implement this. This is a presidential order that he's about to implement to get rid of migrants and get rid of immigrants out of the country. This law was enacted three times. During World War II, after Pearl Harbor, they activated this act.
+*[[1:51:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6682s)]* **In The News: Trump in the video: "I will invoke the Alien Enemies Act of 1798."** — You pay attention to that: 1798. What is the Alien Enemies Act? So he's going to implement this. This is a presidential order that he's about to implement to get rid of migrants and get rid of immigrants out of the country. This law was enacted three times. During World War II, after Pearl Harbor, they activated this act.
 
 <div class="reading">
 
-Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6727s)]*
+Reading from An article on the Alien Enemies Act  *[[1:52:22](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6742s)]*
 
 > What is the Alien Enemies Act? The Alien Enemies Act of 1798 is a wartime authority that allows the president to detain or deport the natives and citizens of an enemy nation. The law permits the president to target these immigrants without a hearing and based only on their country of birth or citizenship. Although the law was enacted to prevent foreign espionage and sabotage in wartime, it can be and has been wielded against immigrants who have done nothing wrong, have evinced no signs of disloyalty, and are lawfully present in the United States.
 
@@ -417,14 +417,14 @@ Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtub
 </div>
 
 
-**[Nahum 3:13](/bible/nahum/3#v13)**  *[[1:56:21](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6981s)]*
+**[Nahum 3:13](/bible/nahum/3#v13)**  *[[1:56:30](https://www.youtube.com/watch?v=wfofBJvTFp0&t=6990s)]*
 
 > <sup>[13](/bible/nahum/3#v13)</sup> Behold, thy people in the midst of thee are women: the gates of thy land shall be set wide open unto thine enemies: the fire shall devour thy bars.
 
 - Behold, thy people in the midst of thee are women: So God says the gates going to be set wide open unto their enemies. When did this happen? This happened under the Democrats, under Joe Biden. Guess what, the enemies is already here. They hiding, they sleeping. But the real enemy is them Chinese. The real enemies that's here is people that came from Afghanistan, from Lebanon, from Yemen, from Saudi Arabia. So Trump understand that there's enemies here, so he enacting the enemies act. But all of that that he's doing is going to be mainly to target who? To target Israel. To target our people. Was I born here? No, I was not born here. So that going to even target me too: this guy don't love my country, what is he doing here? They're going to create detention centers, mass deportation.
 
 
-**[Jeremiah 51:7-9](/bible/jeremiah/51#v7)**  *[[1:58:32](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7112s)]*
+**[Jeremiah 51:7-9](/bible/jeremiah/51#v7)**  *[[1:59:05](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7145s)]*
 
 > <sup>[7](/bible/jeremiah/51#v7)</sup> Babylon hath been a golden cup in the Lord’s hand, that made all the earth drunken: the nations have drunken of her wine; therefore the nations are mad.
 
@@ -445,16 +445,16 @@ Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtub
 - forsake her, and let us go every one into his own country: That's the final thing that's going to happen. Forsake her, and let everybody go to his own country. Trump and these Christians and the Christian values want to bring back America to a so-called Christian nation. Why I say so-called? Because they not the real Christians. The conservatives.
 
 
-*[[2:03:39](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7419s)]* Now in order for America to be great again: America was great in 1945. Well, where were the Negroes? Could we vote? No. Did we get rights? No. We was living under Jim Crow. So when America was great for them, it was bad for who? For us. So in Trump trying to make America great again for them, is going to be bad for who?
+*[[2:04:23](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7463s)]* Now in order for America to be great again: America was great in 1945. Well, where were the Negroes? Could we vote? No. Did we get rights? No. We was living under Jim Crow. So when America was great for them, it was bad for who? For us. So in Trump trying to make America great again for them, is going to be bad for who?
 
-**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[2:04:36](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7476s)]*
+**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[2:05:04](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7504s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
 - The vile person shall be no more called liberal: So these liberals is talking about the Democrats. God call them a vile person.
 
 
-**[Isaiah 32:8-10](/bible/isaiah/32#v8)**  *[[2:04:36](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7476s)]*
+**[Isaiah 32:8-10](/bible/isaiah/32#v8)**  *[[2:05:26](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7526s)]*
 
 > <sup>[8](/bible/isaiah/32#v8)</sup> But the liberal deviseth liberal things; and by liberal things shall he stand.
 
@@ -477,7 +477,7 @@ Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtub
 - the gathering shall not come: Many days ye shall be troubled. Bad times is coming here in America, sisters and brothers. I want you all to understand that.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:12:12](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7932s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[2:12:52](https://www.youtube.com/watch?v=wfofBJvTFp0&t=7972s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -490,14 +490,14 @@ Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtub
 - So under the Trump Administration Israel will grow exponentially. That's what God is doing. He want to wake up his elect. So God says, I'm going to let Trump afflict them. I'm going to let Trump take away all them benefits that they have in this society and remind them that this is Egypt, this is the house of bondage, the house of oppression.
 
 
-**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[2:15:24](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8124s)]*
+**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[2:16:21](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8181s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
 - Turn you at my reproof: So God want us to turn at his reproof. His reproof going to come from Trump administration. Oppression is about to come hard on our people. But guess what, the king's heart is in the hand of the Lord, and the Lord going to sway how he want to sway. So God put Trump in office to afflict our people. That's what's going to happen. A lot of them policies he's going to institute is going to be to our detriment.
 
 
-**[Isaiah 30:1-3](/bible/isaiah/30#v1)**  *[[2:17:38](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8258s)]*
+**[Isaiah 30:1-3](/bible/isaiah/30#v1)**  *[[2:18:00](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8280s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -518,7 +518,7 @@ Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtub
 - and the trust in the shadow of Egypt your confusion: It's going to be your confusion.
 
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[2:20:51](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8451s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[2:21:37](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8497s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -527,7 +527,7 @@ Reading from An article on the Alien Enemies Act  *[[1:52:07](https://www.youtub
 
 <div class="reading">
 
-Reading from A definition of Egypt  *[[2:21:44](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8504s)]*
+Reading from A definition of Egypt  *[[2:22:19](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8539s)]*
 
 > Coptic land; from the Hebrew name Misraim, which means shut in, restraint, misery, tribulation, distress.
 
@@ -545,7 +545,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[2:22:51](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8571s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[2:22:57](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8577s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -556,7 +556,7 @@ Strong's Hebrew dictionary
 
 ## In Closing
 
-*[[2:22:51](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8571s)]* I'm going to close it off, dear brothers and sisters. Hope you all get some out of the lesson. Happy Sabbath. Shalom.
+*[[2:23:41](https://www.youtube.com/watch?v=wfofBJvTFp0&t=8621s)]* I'm going to close it off, dear brothers and sisters. Hope you all get some out of the lesson. Happy Sabbath. Shalom.
 
 ---
 

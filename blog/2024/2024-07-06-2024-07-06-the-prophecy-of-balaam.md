@@ -17,19 +17,19 @@ tags: ["IUIC in the ClassRoom", "angels", "prophecy"]
 
 ## Introduction
 
-*[[7:54](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=474s)]* All praises. How are you sisters doing the Sabbath? Good, good. All praises. How are you brothers doing the Sabbath? All right. Are we ready? All right. Y'all going to have to bear with me. I left my glasses at home, and my wife asked me if I had them. I said yes, in the bag. I didn't check. I was watching the classes from last night, Friday Night Raw. Those were very good. This morning I watched Deacon Malachi's class. Oh, your class was excellent too, by the way. Class was good.
+*[[8:48](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=528s)]* All praises. How are you sisters doing the Sabbath? Good, good. All praises. How are you brothers doing the Sabbath? All right. Are we ready? All right. Y'all going to have to bear with me. I left my glasses at home, and my wife asked me if I had them. I said yes, in the bag. I didn't check. I was watching the classes from last night, Friday Night Raw. Those were very good. This morning I watched Deacon Malachi's class. Oh, your class was excellent too, by the way. Class was good.
 
 ## Scriptures Opened
 
 *[[9:16](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=556s)]* **In The News: A short video of the city cleanups the brothers and sisters took part in** — Oh, and we definitely want to give all praises to the Lord for... Let's give ourselves a hand for that. You know why that's important? It's very important, because you get some of the disgruntled prophets out there. Why would we want to teach? Cuz many of the places where brothers and sisters are cleaning is where we teach. Why teach in the midst of filth? You got needles everywhere, you got fecal matter everywhere, you got garbage everywhere. Who wants to stand in trash and teach? Oh, I know: bums. Bums. Now, now, if you are offended at us saying anyone is a bomb, it has nothing to do with a financial base at all. It's all up here, the way you think. I'll give an example. Anybody see the movie Limitless? When he took that pill, who knows what was the first thing he did? Anybody know? Yes, cleaned his house. He walked in and said, who could operate, function in filth like this? And he realized that was a part of his problem. So he cleaned up his house. That's some heavy stuff right there. Now some of you, and I pray it's nobody here in IUIC, that's going around, you clean, but then you home and your house looks like a bomb blew off up in there, and don't clean the house. We putting on the show among us. But anyway, my point is: cleaning up where you live. Clean up your house, set your house in order, get your mind right first, get yourself right. Oh, and after he got his house in order, he cleaned up his house, then he took care of himself. Oh, I peep little things like that that people will just let slip by, but I tend to, let's rewind that, I want to look at that part again and see what I see spiritually. I don't look at movies for entertainment, right? I want to know what can I glean from it spiritually. So we want to give credit, well credit is due. We give all praise. And we ask many of the brothers and sisters who despise us, who hate our guts, you might not like us in your Yahwah Bahasham Yahawashi mentality, but we do ask that, just follow our lead. Follow our lead. That's okay, because we're all trying to get to the same place. And it will come a point in this life where the blackness of our mentality will end, and we will become unified as one mighty nation again. Everybody understand that?
 
-*[[13:57](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=837s)]* So we want to give a shout-out real quick to ISUPK, for following our lead and cleaning up a park. Now we ain't hating. In fact, we love that thing. Just follow our lead, because we are the prophets of the Lord. That's okay, that's how you can take it down now. So that's all we ask. You might not like us, but just follow our lead. We know what we doing. We know what we're talking about. Okay, leadership is in the building. Understand that thing right there.
+*[[13:38](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=818s)]* So we want to give a shout-out real quick to ISUPK, for following our lead and cleaning up a park. Now we ain't hating. In fact, we love that thing. Just follow our lead, because we are the prophets of the Lord. That's okay, that's how you can take it down now. So that's all we ask. You might not like us, but just follow our lead. We know what we doing. We know what we're talking about. Okay, leadership is in the building. Understand that thing right there.
 
-*[[14:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=893s)]* So y'all know how I like to do. I like to go over a little bit of history before we touch on the class.
+*[[15:00](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=900s)]* So y'all know how I like to do. I like to go over a little bit of history before we touch on the class.
 
 <div class="reading">
 
-Reading from *The Icon* (title as read on air)  *[[14:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=893s)]*
+Reading from *The Icon* (title as read on air)  *[[15:21](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=921s)]*
 
 > Triptych with scenes from the life of the Virgin in the Old Testament, temporal on wood, UBC, 14th century, Georgian State Art Museum
 
@@ -100,11 +100,11 @@ Reading from *The Icon* (title as read on air)  *[[14:53](https://www.youtube.co
 </div>
 
 
-*[[25:39](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1539s)]* So now the next book is, when we went to Rome in February of this year, I picked this up, called The Meaning of Icons.
+*[[26:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1597s)]* So now the next book is, when we went to Rome in February of this year, I picked this up, called The Meaning of Icons.
 
 <div class="reading">
 
-Reading from *The Meaning of Icons* (title as read on air)  *[[26:41](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1601s)]*
+Reading from *The Meaning of Icons* (title as read on air)  *[[26:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1613s)]*
 
 > The festivals of the first row do not belong to a single month. One sees there the Annunciation, March 25th, the Nativity of Christ, December 25th, the Descent into Hell, Easter, and the Conception of St. Anne, December 9th. In the three other rows, the saints celebrated at different epochs of the year are found represented side by side.
 
@@ -125,7 +125,7 @@ Reading from *The Meaning of Icons* (title as read on air)  *[[26:41](https://ww
 </div>
 
 
-**[2 Chronicles 22:3](/bible/2-chronicles/22#v3)**  *[[28:30](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1710s)]*
+**[2 Chronicles 22:3](/bible/2-chronicles/22#v3)**  *[[29:28](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1768s)]*
 
 > <sup>[3](/bible/2-chronicles/22#v3)</sup> He also walked in the ways of the house of Ahab: for his mother was his counsellor to do wickedly.
 
@@ -134,7 +134,7 @@ Reading from *The Meaning of Icons* (title as read on air)  *[[26:41](https://ww
 
 <div class="reading">
 
-Reading from *The Meaning of Icons* (continued)  *[[29:30](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1770s)]*
+Reading from *The Meaning of Icons* (continued)  *[[29:43](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1783s)]*
 
 > St. Simeon Stylites, September 1st, stands beside St. Simeon and St. Anne, February 3rd. Here the iconographer was no doubt guided by the similarity of names.
 
@@ -149,7 +149,7 @@ Reading from *The Meaning of Icons* (continued)  *[[29:30](https://www.youtube.c
 
 <div class="reading">
 
-Reading from *A Tribute for the Negro: Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Coloured Portion of Mankind* (1848, as read on air)  *[[30:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1831s)]*
+Reading from *A Tribute for the Negro: Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Coloured Portion of Mankind* (1848, as read on air)  *[[31:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1869s)]*
 
 > A Tribute for the Negro, being a vindication of the moral, intellectual and religious capabilities of the colored portion of mankind
 >
@@ -186,7 +186,7 @@ Reading from *A Tribute for the Negro: Being a Vindication of the Moral, Intelle
 
 <div class="reading">
 
-Reading from *The New Yorker*: "Outraged in the Congo" (as read on air), with pictures  *[[33:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=1991s)]*
+Reading from *The New Yorker*: "Outraged in the Congo" (as read on air), with pictures  *[[33:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2005s)]*
 
 > The New Yorker: Outraged in the Congo
 
@@ -197,11 +197,11 @@ Reading from *The New Yorker*: "Outraged in the Congo" (as read on air), with pi
 </div>
 
 
-*[[34:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2047s)]* Now, I always tell y'all, cuz Malcolm X made a statement, it's a famous statement. He said they don't persecute us because we are Christians or Muslims. He said they persecute us, they give us hell, because we are black. But I beg to defer that statement.
+*[[34:33](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2073s)]* Now, I always tell y'all, cuz Malcolm X made a statement, it's a famous statement. He said they don't persecute us because we are Christians or Muslims. He said they persecute us, they give us hell, because we are black. But I beg to defer that statement.
 
 <div class="reading">
 
-Reading from *Roget's International Thesaurus* (as read on air)  *[[34:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2047s)]*
+Reading from *Roget's International Thesaurus* (as read on air)  *[[34:58](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2098s)]*
 
 > Roget's International Thesaurus, established 1834
 
@@ -214,9 +214,9 @@ Reading from *Roget's International Thesaurus* (as read on air)  *[[34:07](https
 </div>
 
 
-*[[35:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2109s)]* Now we're going to get into the class. So today's class is entitled The Prophecy of Balaam. And I notice when we read about Balaam, there's always confusion with some brothers, some sisters. But we're going to get into it. We're going to dig down and go deep into the prophecy of Balaam. Let's open up, though, with Deuteronomy chapter 18 and verse 10.
+*[[35:42](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2142s)]* Now we're going to get into the class. So today's class is entitled The Prophecy of Balaam. And I notice when we read about Balaam, there's always confusion with some brothers, some sisters. But we're going to get into it. We're going to dig down and go deep into the prophecy of Balaam. Let's open up, though, with Deuteronomy chapter 18 and verse 10.
 
-**[Deuteronomy 18:10-11](/bible/deuteronomy/18#v10)**  *[[36:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2171s)]*
+**[Deuteronomy 18:10-11](/bible/deuteronomy/18#v10)**  *[[36:20](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2180s)]*
 
 > <sup>[10](/bible/deuteronomy/18#v10)</sup> There shall not be found among you any one that maketh his son or his daughter to pass through the fire, or that useth divination, or an observer of times, or an enchanter, or a witch,
 
@@ -227,7 +227,7 @@ Reading from *Roget's International Thesaurus* (as read on air)  *[[34:07](https
 
 <div class="reading">
 
-Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them up (on screen)  *[[36:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2171s)]*
+Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them up (on screen)  *[[36:41](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2201s)]*
 
 > In Deuteronomy 18:10 and 11, several forbidden practices are listed as examples of activities that the Israelites were prohibited from engaging in. Here is a brief explanation of each one. Number one: passing through the fire. This refers to child sacrifice,
 
@@ -274,7 +274,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 </div>
 
 
-**[1 Samuel 28:8-18](/bible/1-samuel/28#v8)**  *[[43:41](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2621s)]*
+**[1 Samuel 28:8-18](/bible/1-samuel/28#v8)**  *[[43:52](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2632s)]*
 
 > <sup>[8](/bible/1-samuel/28#v8)</sup> And Saul disguised himself, and put on other raiment, and he went, and two men with him, and they came to the woman by night: and he said, I pray thee, divine unto me by the familiar spirit, and bring me him up, whom I shall name unto thee.
 
@@ -315,9 +315,9 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - nor executedst his fierce wrath upon Amalek: He was supposed to put Amalek to death, but Saul did not put Amalek... He saved one of the Amalekites, the king. And there were other cities or villages of Amalekites. They were not exterminated off the Earth yet.
 
 
-*[[46:51](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2811s)]* So now, from there, Matthew chapter 8. I'm going show you something. So I showed y'all a witch that divined the prophet Samuel. We're going to go to Matthew 8. I'm going to show you low-level spirits.
+*[[47:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2845s)]* So now, from there, Matthew chapter 8. I'm going show you something. So I showed y'all a witch that divined the prophet Samuel. We're going to go to Matthew 8. I'm going to show you low-level spirits.
 
-**[Matthew 8:28-29](/bible/matthew/8#v28)**  *[[47:40](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2860s)]*
+**[Matthew 8:28-29](/bible/matthew/8#v28)**  *[[47:50](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2870s)]*
 
 > <sup>[28](/bible/matthew/8#v28)</sup> And when he was come to the other side into the country of the Gergesenes, there met him two possessed with devils, coming out of the tombs, exceeding fierce, so that no man might pass by that way.
 
@@ -328,7 +328,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - art thou come hither to torment us before the time: Have you come hither to torment us before the time? What am I showing you? That there are devils. There are spirits in this physical realm that are here. So there's a time for those spirits to be judged, but now, just like then, was not the time. So this man was possessed with all kind of spirits.
 
 
-**[Acts 19:15-16](/bible/acts/19#v15)**  *[[48:38](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2918s)]*
+**[Acts 19:15-16](/bible/acts/19#v15)**  *[[48:55](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2935s)]*
 
 > <sup>[15](/bible/acts/19#v15)</sup> And the evil spirit answered and said, Jesus I know, and Paul I know; but who are ye?
 
@@ -339,7 +339,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - so that they fled out of that house naked and wounded: So again, I'm showing you spirits are real. Spirits do inhabit people, male and female. They do.
 
 
-**[Acts 16:16-21](/bible/acts/16#v16)**  *[[49:40](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=2980s)]*
+**[Acts 16:16-21](/bible/acts/16#v16)**  *[[50:19](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3019s)]*
 
 > <sup>[16](/bible/acts/16#v16)</sup> And it came to pass, as we went to prayer, a certain damsel possessed with a spirit of divination met us, which brought her masters much gain by soothsaying:
 
@@ -362,7 +362,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 > <sup>[21](/bible/acts/16#v21)</sup> And teach customs, which are not lawful for us to receive, neither to observe, being Romans.
 
 
-**[Deuteronomy 13:1-4](/bible/deuteronomy/13#v1)**  *[[52:17](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3137s)]*
+**[Deuteronomy 13:1-4](/bible/deuteronomy/13#v1)**  *[[52:55](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3175s)]*
 
 > <sup>[1](/bible/deuteronomy/13#v1)</sup> If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder,
 
@@ -389,7 +389,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - and cleave unto him: So you might say to yourself, I don't understand. Well, that chapter, Deuteronomy 13, helps you out. God is testing you. These spirits are alive today on the earth to test the righteous. Everybody understand that?
 
 
-**[Isaiah 45:7](/bible/isaiah/45#v7)**  *[[56:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3397s)]*
+**[Isaiah 45:7](/bible/isaiah/45#v7)**  *[[57:44](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3464s)]*
 
 > <sup>[7](/bible/isaiah/45#v7)</sup> I form the light, and create darkness: I make peace, and create evil: I the Lord do all these things.
 
@@ -400,7 +400,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - I the Lord do all these things: So there's nothing created that the Lord has not created. He created the good and the bad, the light and the dark. Everybody understand that?
 
 
-**[Amos 3:6-7](/bible/amos/3#v6)**  *[[57:32](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3452s)]*
+**[Amos 3:6-7](/bible/amos/3#v6)**  *[[58:28](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3508s)]*
 
 > <sup>[6](/bible/amos/3#v6)</sup> Shall a trumpet be blown in the city, and the people not be afraid? shall there be evil in a city, and the Lord hath not done it?
 
@@ -411,7 +411,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - Surely the Lord God will do nothing, but he revealeth his secret unto his servants the prophets: And he's revealing it to us, and he's letting, teaching us to teach you. If evil is done in the city, the Lord is behind it. 9/11, guess who was behind that? The Lord. Any kind of evil that is there, the Lord is behind it. I know some of you confused right now, cuz you've been taught that God, yes, God is love. When the Bible says God is love, it means he's about law and order. To have law and order, there must be an opposite to that, to establish law and order.
 
 
-**[Psalms 78:49](/bible/psalms/78#v49)**  *[[59:26](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3566s)]*
+**[Psalms 78:49](/bible/psalms/78#v49)**  *[[59:40](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3580s)]*
 
 > <sup>[49](/bible/psalms/78#v49)</sup> He cast upon them the fierceness of his anger, wrath, and indignation, and trouble, by sending evil angels among them.
 
@@ -420,9 +420,9 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - by sending evil angels among them: What did he send to the Egyptians? Evil angels among them. So there are evil angels. They are evil spirits that God has created. Does everybody understand that? You ain't going to learn this in no church on Earth, I can tell you. I've been to the Baptist church, Seventh-day Adventists, Jehovah Witness, I've been to Catholic, I've been to COGIC. Growing up, my mama took us everywhere, and they all are very similar. COGIC, Church of God in Christ, that's what they call it.
 
 
-*[[1:00:23](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3623s)]* I'm laying a foundation before I get to Balaam. I'm showing you how the Lord creates everything, good and bad.
+*[[1:00:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3631s)]* I'm laying a foundation before I get to Balaam. I'm showing you how the Lord creates everything, good and bad.
 
-**[1 Kings 22:19-22](/bible/1-kings/22#v19)**  *[[1:00:23](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3623s)]*
+**[1 Kings 22:19-22](/bible/1-kings/22#v19)**  *[[1:00:52](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3652s)]*
 
 > <sup>[19](/bible/1-kings/22#v19)</sup> And he said, Hear thou therefore the word of the Lord: I saw the Lord sitting on his throne, and all the host of heaven standing by him on his right hand and on his left.
 
@@ -445,7 +445,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - Thou shalt persuade him, and prevail also: You shall persuade him, and you going to prevail.
 
 
-**[Job 4:15-17](/bible/job/4#v15)**  *[[1:02:08](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3728s)]*
+**[Job 4:15-17](/bible/job/4#v15)**  *[[1:02:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3751s)]*
 
 > <sup>[15](/bible/job/4#v15)</sup> Then a spirit passed before my face; the hair of my flesh stood up:
 
@@ -462,16 +462,16 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - Shall mortal man be more just than God: Now Yuri said it in a nice way, but we got a spirit. You got to put yourself in there. So it's something like that. Thank you.
 
 
-**[Job 1:6](/bible/job/1#v6)**  *[[1:03:52](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3832s)]*
+**[Job 1:6](/bible/job/1#v6)**  *[[1:04:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3877s)]*
 
 > <sup>[6](/bible/job/1#v6)</sup> Now there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them.
 
 - and Satan came also among them: So Satan is what, brothers? So what is Satan, brothers? A son of God. He is a son of God. How did you miss that? It's in the same verse.
 
 
-*[[1:04:46](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3886s)]* So now we read this one verse last week. We going to read it again. I'm showing you how all the evil spirits are subject to the Lord. That's what said to Christ: have you come to torment us before the time? There are certain spirits that were created to cause confusion in the earth, and at the end they're going to be destroyed. That's their sole purpose.
+*[[1:05:10](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3910s)]* So now we read this one verse last week. We going to read it again. I'm showing you how all the evil spirits are subject to the Lord. That's what said to Christ: have you come to torment us before the time? There are certain spirits that were created to cause confusion in the earth, and at the end they're going to be destroyed. That's their sole purpose.
 
-**[Jude 1:11](/bible/jude/1#v11)**  *[[1:04:46](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3886s)]*
+**[Jude 1:11](/bible/jude/1#v11)**  *[[1:05:42](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3942s)]*
 
 > <sup>[11](/bible/jude/1#v11)</sup> Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the gainsaying of Core.
 
@@ -480,7 +480,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - and ran greedily after the error of Balaam: Now that's what I want. And ran greedily after the error of Balaam, that's what I want. We're going to get into Balaam today. Balaam today.
 
 
-**[2 Peter 2:15-16](/bible/2-peter/2#v15)**  *[[1:05:47](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3947s)]*
+**[2 Peter 2:15-16](/bible/2-peter/2#v15)**  *[[1:06:27](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=3987s)]*
 
 > <sup>[15](/bible/2-peter/2#v15)</sup> Which have forsaken the right way, and are gone astray, following the way of Balaam the son of Bosor, who loved the wages of unrighteousness;
 
@@ -493,7 +493,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 - the dumb ass speaking with man’s voice forbad the madness of the prophet: When you read the history of Balaam, he was on the ass, going somewhere to curse Israel, and an angel came and was going to kill him. And the donkey saw the angel in the middle of the road, and the Lord opened the tongue of the donkey to speak. And the donkey said to Balaam, why are you hitting me? Haven't I served you well all these years? There is a spirit in the middle of the road that's there to kill you. I'm looking out for you, negro. So we all on the same page thus far, right?
 
 
-**[Numbers 22:1-7](/bible/numbers/22#v1)**  *[[1:07:33](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4053s)]*
+**[Numbers 22:1-7](/bible/numbers/22#v1)**  *[[1:08:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4114s)]*
 
 > <sup>[1](/bible/numbers/22#v1)</sup> And the children of Israel set forward, and pitched in the plains of Moab on this side Jordan by Jericho.
 >
@@ -518,7 +518,7 @@ Reading from The practices forbidden in Deuteronomy 18:10-11, as he looked them 
 
 <div class="reading">
 
-Reading from What the word divination means (on screen)  *[[1:10:19](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4219s)]*
+Reading from What the word divination means (on screen)  *[[1:10:23](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4223s)]*
 
 > Divination is the general term for a myriad of different techniques
 
@@ -531,14 +531,14 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 </div>
 
 
-**[Revelation 2:14](/bible/revelation/2#v14)**  *[[1:11:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4267s)]*
+**[Revelation 2:14](/bible/revelation/2#v14)**  *[[1:11:30](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4290s)]*
 
 > <sup>[14](/bible/revelation/2#v14)</sup> But I have a few things against thee, because thou hast there them that hold the doctrine of Balaam, who taught Balac to cast a stumblingblock before the children of Israel, to eat things sacrificed unto idols, and to commit fornication.
 
 - But I have a few things against thee: I'm going to give you a quick thing about Balaam. Balaam was the witch. Now remember, this is thousands of years later, and he's being mentioned in the Book of Revelation.
 
 
-**[Numbers 23:1-9](/bible/numbers/23#v1)**  *[[1:12:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4327s)]*
+**[Numbers 23:1-9](/bible/numbers/23#v1)**  *[[1:12:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4357s)]*
 
 > <sup>[1](/bible/numbers/23#v1)</sup> And Balaam said unto Balak, Build me here seven altars, and prepare me here seven oxen and seven rams.
 >
@@ -567,14 +567,14 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - lo, the people shall dwell alone, and shall not be reckoned among the nations: Wait. It says we should not be reckoned among the nations. We shall not be reckoned among the nations.
 
 
-**[Exodus 19:5](/bible/exodus/19#v5)**  *[[1:15:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4556s)]*
+**[Exodus 19:5](/bible/exodus/19#v5)**  *[[1:12:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4357s)]*
 
 > <sup>[5](/bible/exodus/19#v5)</sup> Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine:
 
 - for all the earth is mine: So y'all see that? So we would not be reckoned among the nations, meaning we are above all nations when we keep the peculiar commandments of the Lord. Everybody understand that?
 
 
-**[Numbers 23:9-10](/bible/numbers/23#v9)**  *[[1:15:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4556s)]*
+**[Numbers 23:9-10](/bible/numbers/23#v9)**  *[[1:15:48](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4548s)]*
 
 > <sup>[9](/bible/numbers/23#v9)</sup> For from the top of the rocks I see him, and from the hills I behold him: lo, the people shall dwell alone, and shall not be reckoned among the nations.
 >
@@ -583,7 +583,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and the number of the fourth part of Israel: Let me explain the dust of Israel.
 
 
-**[Hosea 1:10](/bible/hosea/1#v10)**  *[[1:16:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4613s)]*
+**[Hosea 1:10](/bible/hosea/1#v10)**  *[[1:17:19](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4639s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -594,7 +594,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Ye are the sons of the living God: So you're living in prophecy today. It's being said to you today: you are the sons of the living God.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[1:18:47](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4727s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[1:19:27](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4767s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -603,7 +603,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - which no man could number: So this is Hosea 1:10, which number the sands of the sea, which cannot be measured nor numbered. These are the Israelites. Everybody understand that?
 
 
-**[Numbers 23:10](/bible/numbers/23#v10)**  *[[1:19:45](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4785s)]*
+**[Numbers 23:10](/bible/numbers/23#v10)**  *[[1:20:01](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4801s)]*
 
 > <sup>[10](/bible/numbers/23#v10)</sup> Who can count the dust of Jacob, and the number of the fourth part of Israel? Let me die the death of the righteous, and let my last end be like his!
 
@@ -614,7 +614,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Let me die the death of the righteous: You hear what Balaam wanted? Balaam said, let me die the death of the righteous. What does he mean by that, let me die the death of the righteous?
 
 
-**[2 Esdras 14:35](/bible/2-esdras/14#v35)**  *[[1:21:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4894s)]*
+**[2 Esdras 14:35](/bible/2-esdras/14#v35)**  *[[1:21:38](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4898s)]*
 
 > <sup>[35](/bible/2-esdras/14#v35)</sup> For after death shall the judgment come, when we shall live again: and then shall the names of the righteous be manifest, and the works of the ungodly shall be declared.
 
@@ -623,28 +623,28 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and then shall the names of the righteous be manifest: That's when he calls up the righteous.
 
 
-**[Wisdom of Solomon 5:15](/bible/wisdom-of-solomon/5#v15)**  *[[1:22:24](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4944s)]*
+**[Wisdom of Solomon 5:15](/bible/wisdom-of-solomon/5#v15)**  *[[1:22:45](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4965s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/5#v15)</sup> But the righteous live for evermore; their reward also is with the Lord, and the care of them is with the most High.
 
 - But the righteous live for evermore: Remember, Balaam said, let me die the death of the righteous. Why?
 
 
-**[Isaiah 26:2](/bible/isaiah/26#v2)**  *[[1:22:24](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4944s)]*
+**[Isaiah 26:2](/bible/isaiah/26#v2)**  *[[1:23:21](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5001s)]*
 
 > <sup>[2](/bible/isaiah/26#v2)</sup> Open ye the gates, that the righteous nation which keepeth the truth may enter in.
 
 - Open ye the gates, that the righteous nation which keepeth the truth may enter in: So the only ones entering in through the gates of New Jerusalem is the righteous nation. That is the 12 tribes of it.
 
 
-**[Revelation 21:12](/bible/revelation/21#v12)**  *[[1:22:24](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=4944s)]*
+**[Revelation 21:12](/bible/revelation/21#v12)**  *[[1:23:50](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5030s)]*
 
 > <sup>[12](/bible/revelation/21#v12)</sup> And had a wall great and high, and had twelve gates, and at the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel:
 
 - And had a wall great and high: The precept to that is Revelation 21:12. You can actually read verse one, but I like 21 and 12, because it name it. It gives you more.
 
 
-**[Isaiah 26:1-2](/bible/isaiah/26#v1)**  *[[1:23:39](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5019s)]*
+**[Isaiah 26:1-2](/bible/isaiah/26#v1)**  *[[1:24:14](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5054s)]*
 
 > <sup>[1](/bible/isaiah/26#v1)</sup> In that day shall this song be sung in the land of Judah; We have a strong city; salvation will God appoint for walls and bulwarks.
 >
@@ -653,7 +653,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Open ye the gates, that the righteous nation which keepeth the truth may enter in: Now we know that righteous nation is the 12 tribes of Israel that keep the commandments. Everybody with me?
 
 
-**[Numbers 23:11-21](/bible/numbers/23#v11)**  *[[1:24:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5077s)]*
+**[Numbers 23:11-21](/bible/numbers/23#v11)**  *[[1:24:45](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5085s)]*
 
 > <sup>[11](/bible/numbers/23#v11)</sup> And Balak said unto Balaam, What hast thou done unto me? I took thee to curse mine enemies, and, behold, thou hast blessed them altogether.
 
@@ -696,7 +696,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - neither hath he seen perverseness in Israel: Pause right there. Remember, the Moabite soldier was speaking to the general of the army, or the king of the army, of the military, and he told them something about the Israelites. Watch this.
 
 
-**[Judith 5:20-21](/bible/judith/5#v20)**  *[[1:27:51](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5271s)]*
+**[Judith 5:20-21](/bible/judith/5#v20)**  *[[1:27:54](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5274s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error in this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 
@@ -713,7 +713,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and we become a reproach before all the world: And we get wiped off the Earth and be made a mockery before all nations. And when you read on, the king was so damn mad, they tied the dude up and threw him over to the Israelites, and said, when we come to kill Israelites, we're going to kill you too.
 
 
-**[Numbers 23:21](/bible/numbers/23#v21)**  *[[1:28:39](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5319s)]*
+**[Numbers 23:21](/bible/numbers/23#v21)**  *[[1:28:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5336s)]*
 
 > <sup>[21](/bible/numbers/23#v21)</sup> He hath not beheld iniquity in Jacob, neither hath he seen perverseness in Israel: the Lord his God is with him, and the shout of a king is among them.
 
@@ -726,7 +726,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and the shout of a king is among them: What does that mean, the shout of a king is among them?
 
 
-**[Deuteronomy 33:4-5](/bible/deuteronomy/33#v4)**  *[[1:29:27](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5367s)]*
+**[Deuteronomy 33:4-5](/bible/deuteronomy/33#v4)**  *[[1:28:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5336s)]*
 
 > <sup>[4](/bible/deuteronomy/33#v4)</sup> Moses commanded us a law, even the inheritance of the congregation of Jacob.
 >
@@ -735,7 +735,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - And he was king in Jeshurun: Meaning he was king, not in title, but Moses was as a king.
 
 
-**[Numbers 23:21-23](/bible/numbers/23#v21)**  *[[1:29:27](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5367s)]*
+**[Numbers 23:21-23](/bible/numbers/23#v21)**  *[[1:28:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5336s)]*
 
 > <sup>[21](/bible/numbers/23#v21)</sup> He hath not beheld iniquity in Jacob, neither hath he seen perverseness in Israel: the Lord his God is with him, and the shout of a king is among them.
 >
@@ -748,7 +748,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - What hath God wrought: What has God wrought? So what is Balaam telling Balak? Listen, there's a hedge around them. There's a spirit, a hedge. I cannot curse. In Job, chapter, I think it's chapter 1 or 2, where Satan said, I can't get to Job, cuz you got a hedge around him. I forgot what verse it is. It's chapter one or two, might be two. And this goes for you sisters online that's trying to cast spells on us, and it ain't working. It don't work.
 
 
-**[Job 1:10-11](/bible/job/1#v10)**  *[[1:31:15](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5475s)]*
+**[Job 1:10-11](/bible/job/1#v10)**  *[[1:31:55](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5515s)]*
 
 > <sup>[10](/bible/job/1#v10)</sup> Hast not thou made an hedge about him, and about his house, and about all that he hath on every side? thou hast blessed the work of his hands, and his substance is increased in the land.
 >
@@ -757,7 +757,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and he will curse thee to thy face: So Satan is telling the Lord, if you let down that hedge, cuz there's a spiritual hedge around Job and his whole family, he said, let that hedge down. There's spirits, there's angels around them. So when we go back to Numbers 23, that lets us know something about us when we keep the commandments.
 
 
-**[Numbers 23:23-25](/bible/numbers/23#v23)**  *[[1:32:15](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5535s)]*
+**[Numbers 23:23-25](/bible/numbers/23#v23)**  *[[1:32:38](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5558s)]*
 
 > <sup>[23](/bible/numbers/23#v23)</sup> Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to this time it shall be said of Jacob and of Israel, What hath God wrought!
 
@@ -778,7 +778,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Neither curse them at all, nor bless them at all: Now King Balak got frustrated. Damn. All right, don't curse him and don't bless him. Shoot. The hell is this?
 
 
-**[Numbers 24:1-6](/bible/numbers/24#v1)**  *[[1:34:47](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5687s)]*
+**[Numbers 24:1-6](/bible/numbers/24#v1)**  *[[1:35:14](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5714s)]*
 
 > <sup>[1](/bible/numbers/24#v1)</sup> And when Balaam saw that it pleased the Lord to bless Israel, he went not, as at other times, to seek for enchantments, but he set his face toward the wilderness.
 >
@@ -807,7 +807,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and as cedar trees beside the waters: So he's comparing the Israelites to trees growing beside waters. He says the Israelites are like trees besides still waters.
 
 
-**[Psalms 1:1-3](/bible/psalms/1#v1)**  *[[1:37:20](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5840s)]*
+**[Psalms 1:1-3](/bible/psalms/1#v1)**  *[[1:37:57](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5877s)]*
 
 > <sup>[1](/bible/psalms/1#v1)</sup> Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.
 
@@ -826,7 +826,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and whatsoever he doeth shall prosper: And whatsoever you put your hands to shall prosper.
 
 
-**[Numbers 24:5-7](/bible/numbers/24#v5)**  *[[1:39:00](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5940s)]*
+**[Numbers 24:5-7](/bible/numbers/24#v5)**  *[[1:39:06](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5946s)]*
 
 > <sup>[5](/bible/numbers/24#v5)</sup> How goodly are thy tents, O Jacob, and thy tabernacles, O Israel!
 >
@@ -839,17 +839,17 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and his seed shall be in many waters: When it says his seed shall be in many waters, meaning Israel is going to be in every nation. He's prophesying.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:39:49](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5989s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:39:51](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5991s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
 
-**[Acts 2:5](/bible/acts/2#v5)**  *[[1:39:49](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5989s)]*
+**[Acts 2:5](/bible/acts/2#v5)**  *[[1:41:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6062s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
 
-**[Numbers 24:7](/bible/numbers/24#v7)**  *[[1:39:49](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=5989s)]*
+**[Numbers 24:7](/bible/numbers/24#v7)**  *[[1:41:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6062s)]*
 
 > <sup>[7](/bible/numbers/24#v7)</sup> He shall pour the water out of his buckets, and his seed shall be in many waters, and his king shall be higher than Agag, and his kingdom shall be exalted.
 
@@ -858,7 +858,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and his king shall be higher than Agag: Now this King here is talking about Christ.
 
 
-**[2 Esdras 2:43-47](/bible/2-esdras/2#v43)**  *[[1:41:35](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6095s)]*
+**[2 Esdras 2:43-47](/bible/2-esdras/2#v43)**  *[[1:42:13](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6133s)]*
 
 > <sup>[43](/bible/2-esdras/2#v43)</sup> And in the midst of them there was a young man of a high stature, taller than all the rest, and upon every one of their heads he set crowns, and was more exalted; which I marvelled at greatly.
 
@@ -881,33 +881,33 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Then began I greatly to commend them that stood so stiffly for the name of the Lord: Stand stiffly for the name of the Lord means to obey his commandments. Stand stiffly for his laws, statutes and commandments. Cuz when our, remember, when our people came out of Egypt, they knew the name Yahwah, and they was wicked as hell, and God had to kill that whole first generation. The ones he did not kill was Caleb and Joshua. Why? Cuz those two stood stiffly for the commandments of the Lord. Those who were obedient. I don't know why Israelite camps don't understand that. We know the divine name, y'all don't. Oh, we know the name, and we're keeping the commandments, brother.
 
 
-**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:44:10](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6250s)]*
+**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:44:32](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6272s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
 
-**[Exodus 12:51](/bible/exodus/12#v51)**  *[[1:44:10](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6250s)]*
+**[Exodus 12:51](/bible/exodus/12#v51)**  *[[1:44:51](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6291s)]*
 
 > <sup>[51](/bible/exodus/12#v51)</sup> And it came to pass the selfsame day, that the Lord did bring the children of Israel out of the land of Egypt by their armies.
 
 - by their armies: By their what? By their armies. We came out in armies. So I don't know where y'all get the Christian, Baptist, Union Baptist, Catholic doctrine. Oh, we just... You got grown men who are not military nor strategic in their thinking. They just sit around and commit adultery and smoke cigars and eat pork chops. God brought us out by our armies. Well, that ain't going to be when Christ come back.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:45:14](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6314s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:45:40](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6340s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
 - and stood up upon their feet, an exceeding great army: There's the word again. We stood up on our feet, an exceeding great army. I don't know what they teach you. So you brothers that go, oh, I'm not sure if I believe anymore, I want to go back. You girly yellow make, I'm trying to be nice. I wish, if we wasn't online, I say, if we, wait till we get to the Men's Conference. You yellow make me sad. Brothers out there, I don't know what's wrong with you. I'm going take it down a notch. I'm sorry.
 
 
-**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:46:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6362s)]*
+**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:46:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6385s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
 - he shall eat up the nations his enemies: You see that? He shall eat up the nations, his enemies.
 
 
-**[Numbers 14:9](/bible/numbers/14#v9)**  *[[1:46:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6362s)]*
+**[Numbers 14:9](/bible/numbers/14#v9)**  *[[1:46:49](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6409s)]*
 
 > <sup>[9](/bible/numbers/14#v9)</sup> Only rebel not ye against the Lord, neither fear ye the people of the land; for they are bread for us: their defence is departed from them, and the Lord is with us: fear them not.
 
@@ -918,9 +918,9 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and the Lord is with us: He said the Lord is with us. He said, fear them not. That's the mentality we must have.
 
 
-*[[1:46:58](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6418s)]* From there, now let's get to some prophecy on that, because Balaam was prophesying in a spirit what he saw the Israelites do. Here's the prophecy.
+*[[1:47:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6451s)]* From there, now let's get to some prophecy on that, because Balaam was prophesying in a spirit what he saw the Israelites do. Here's the prophecy.
 
-**[Jeremiah 30:16](/bible/jeremiah/30#v16)**  *[[1:46:58](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6418s)]*
+**[Jeremiah 30:16](/bible/jeremiah/30#v16)**  *[[1:47:44](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6464s)]*
 
 > <sup>[16](/bible/jeremiah/30#v16)</sup> Therefore all they that devour thee shall be devoured; and all thine adversaries, every one of them, shall go into captivity; and they that spoil thee shall be a spoil, and all that prey upon thee will I give for a prey.
 
@@ -929,26 +929,26 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and all thine adversaries, every one of them, shall go into captivity: All the nations are going into captivity. So the Lord showed Balaam, the witch, what was going to happen.
 
 
-**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:47:50](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6470s)]*
+**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:48:16](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6496s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
 - and shall break their bones: We going to break the bones of our enemies. We ain't going to play with a damn one of them. The hell is this? I don't know what church y'all going to. See, we pick and choose what scriptures we like. We don't like that stuff about breaking bones.
 
 
-**[Psalms 72:4](/bible/psalms/72#v4)**  *[[1:48:41](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6521s)]*
+**[Psalms 72:4](/bible/psalms/72#v4)**  *[[1:48:45](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6525s)]*
 
 > <sup>[4](/bible/psalms/72#v4)</sup> He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor.
 
 - and shall break in pieces the oppressor: We going to break in pieces the oppressor, with the power of the Lord. Everybody understand that?
 
 
-**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:48:41](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6521s)]*
+**[Numbers 24:8](/bible/numbers/24#v8)**  *[[1:49:05](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6545s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
 
-**[Zechariah 9:12-15](/bible/zechariah/9#v12)**  *[[1:48:41](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6521s)]*
+**[Zechariah 9:12-15](/bible/zechariah/9#v12)**  *[[1:49:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6571s)]*
 
 > <sup>[12](/bible/zechariah/9#v12)</sup> Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;
 
@@ -983,7 +983,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and they shall devour: I just wanted to see the armor. Armor with the lions. Said we going to rise up like lions, and my mind just went, wow. I said, shoot, maybe we might have armor like lions. The hell is going on here?
 
 
-**[Numbers 24:8-9](/bible/numbers/24#v8)**  *[[1:51:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6669s)]*
+**[Numbers 24:8-9](/bible/numbers/24#v8)**  *[[1:52:54](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6774s)]*
 
 > <sup>[8](/bible/numbers/24#v8)</sup> God brought him forth out of Egypt; he hath as it were the strength of an unicorn: he shall eat up the nations his enemies, and shall break their bones, and pierce them through with his arrows.
 
@@ -998,21 +998,21 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Blessed is he that blesseth thee, and cursed is he that curseth thee: You know where that comes from? That goes back to our father Abraham.
 
 
-**[Genesis 12:3](/bible/genesis/12#v3)**  *[[1:53:43](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6823s)]*
+**[Genesis 12:3](/bible/genesis/12#v3)**  *[[1:54:16](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6856s)]*
 
 > <sup>[3](/bible/genesis/12#v3)</sup> And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.
 
 - and curse him that curseth thee: So we thought that that only pertained to Abraham alone. No. Now Balaam the witch reveals that goes for all the seed of Abraham as well. Talking about the seed that come from Isaac, the 12 tribes of Israel.
 
 
-**[Genesis 27:29](/bible/genesis/27#v29)**  *[[1:54:48](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6888s)]*
+**[Genesis 27:29](/bible/genesis/27#v29)**  *[[1:54:50](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6890s)]*
 
 > <sup>[29](/bible/genesis/27#v29)</sup> Let people serve thee, and nations bow down to thee: be lord over thy brethren, and let thy mother’s sons bow down to thee: cursed be every one that curseth thee, and blessed be he that blesseth thee.
 
 - and nations bow down to thee: And the nations shall bow down to us.
 
 
-**[Numbers 24:9](/bible/numbers/24#v9)**  *[[1:54:48](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6888s)]*
+**[Numbers 24:9](/bible/numbers/24#v9)**  *[[1:55:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6937s)]*
 
 > <sup>[9](/bible/numbers/24#v9)</sup> He couched, he lay down as a lion, and as a great lion: who shall stir him up? Blessed is he that blesseth thee, and cursed is he that curseth thee.
 
@@ -1021,14 +1021,14 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - Blessed is he that blesseth thee, and cursed is he that curseth thee: So now you got to ask yourselves the question: what nation on Earth blesses the 12 tribes of Israel? But we shall be hated. I want to know what nation is going to bless us.
 
 
-**[Matthew 24:9](/bible/matthew/24#v9)**  *[[1:55:37](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6937s)]*
+**[Matthew 24:9](/bible/matthew/24#v9)**  *[[1:56:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6971s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
 - and ye shall be hated of all nations for my name’s sake: You shall be hated of all nations. So guess what, brothers? Guess what, sisters? There's no nation that blesses us. All the nations will be cursed. Do y'all understand that? You might get scared because your pastor never taught you that. There's no nation that blesses us as a whole.
 
 
-**[Numbers 24:10-13](/bible/numbers/24#v10)**  *[[1:56:38](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=6998s)]*
+**[Numbers 24:10-13](/bible/numbers/24#v10)**  *[[1:57:05](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7025s)]*
 
 > <sup>[10](/bible/numbers/24#v10)</sup> And Balak’s anger was kindled against Balaam, and he smote his hands together: and Balak said unto Balaam, I called thee to curse mine enemies, and, behold, thou hast altogether blessed them these three times.
 
@@ -1053,30 +1053,30 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - but what the Lord saith, that will I speak: He said, I can only do and say what the Lord has said.
 
 
-*[[1:58:26](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7106s)]* We looked at Deuteronomy 18. Look at Numbers 22 and 7, real quick. I just want to remind us all about him.
+*[[1:58:59](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7139s)]* We looked at Deuteronomy 18. Look at Numbers 22 and 7, real quick. I just want to remind us all about him.
 
-**[Numbers 22:7](/bible/numbers/22#v7)**  *[[1:58:26](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7106s)]*
+**[Numbers 22:7](/bible/numbers/22#v7)**  *[[1:59:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7151s)]*
 
 > <sup>[7](/bible/numbers/22#v7)</sup> And the elders of Moab and the elders of Midian departed with the rewards of divination in their hand; and they came unto Balaam, and spake unto him the words of Balak.
 
 - And the elders of Moab and the elders of Midian departed with the rewards of divination in their hand: Remember, Balaam was a witch, a diviner. He was a wizard, a warlock.
 
 
-**[Numbers 24:13](/bible/numbers/24#v13)**  *[[1:59:21](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7161s)]*
+**[Numbers 24:13](/bible/numbers/24#v13)**  *[[1:59:35](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7175s)]*
 
 > <sup>[13](/bible/numbers/24#v13)</sup> If Balak would give me his house full of silver and gold, I cannot go beyond the commandment of the Lord, to do either good or bad of mine own mind; but what the Lord saith, that will I speak?
 
 - to do either good or bad of mine own mind: Oh, you see that? You know what's heavy about that? He said, I cannot do good or bad of my own mind. Now this is about wicked, all people are the wicked. Watch this. Now the witch, the witch told King Balak, I can't go after my own mind. But watch what God says about our people.
 
 
-**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[2:00:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7225s)]*
+**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[2:00:29](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7229s)]*
 
 > <sup>[2](/bible/isaiah/65#v2)</sup> I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts;
 
 - after their own thoughts: Y'all see that? After your own thoughts. Our mothers and fathers, some of our sisters and brothers, they do things after their own thoughts. They don't care what the Bible says. They go after their own mind. In other words, and the witch said he can't go after his own mind, but our people is more wicked, and said they go after their own thoughts.
 
 
-**[Numbers 24:14-17](/bible/numbers/24#v14)**  *[[2:00:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7225s)]*
+**[Numbers 24:14-17](/bible/numbers/24#v14)**  *[[2:01:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7269s)]*
 
 > <sup>[14](/bible/numbers/24#v14)</sup> And now, behold, I go unto my people: come therefore, and I will advertise thee what this people shall do to thy people in the latter days.
 
@@ -1097,30 +1097,30 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - there shall come a Star out of Jacob: Wait a minute. There shall come a star out of Jacob. I just want to touch on that just for a second. I'm gonna get back to this verse.
 
 
-*[[2:02:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7329s)]* A star of Jacob. Because the Bible used the word star in several ways. I just want to show you another way to use it.
+*[[2:03:00](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7380s)]* A star of Jacob. Because the Bible used the word star in several ways. I just want to show you another way to use it.
 
-**[Matthew 2:2](/bible/matthew/2#v2)**  *[[2:02:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7329s)]*
+**[Matthew 2:2](/bible/matthew/2#v2)**  *[[2:03:13](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7393s)]*
 
 > <sup>[2](/bible/matthew/2#v2)</sup> Saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him.
 
 - for we have seen his star in the east: So the wise men said, we seen the star of him that is King of the Jews.
 
 
-**[Matthew 2:9](/bible/matthew/2#v9)**  *[[2:03:09](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7389s)]*
+**[Matthew 2:9](/bible/matthew/2#v9)**  *[[2:03:29](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7409s)]*
 
 > <sup>[9](/bible/matthew/2#v9)</sup> When they had heard the king, they departed; and, lo, the star, which they saw in the east, went before them, till it came and stood over where the young child was.
 
 - till it came and stood over where the young child was: So the star came and stood over the house where Christ was. Notice it calls him a young child, cuz this is 2 years later. Two years, he was two years old. The star that they followed, the star that stood over the house, was not one of the constellations, cuz it said that, you cannot follow a constellation on horseback, on camelback. They follow the chariot, and the chariot shone down a light to show what house, cuz you had a bunch of houses, what house the child was in. Does everybody understand this? Cuz the church don't get it. What? They don't understand.
 
 
-**[Numbers 24:17](/bible/numbers/24#v17)**  *[[2:04:01](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7441s)]*
+**[Numbers 24:17](/bible/numbers/24#v17)**  *[[2:04:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7474s)]*
 
 > <sup>[17](/bible/numbers/24#v17)</sup> I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth.
 
 - and a Sceptre shall rise out of Israel: Here's the precept. Them some good images right there. I likes some things good. Yes, he's a young man. That's right.
 
 
-**[Revelation 22:16](/bible/revelation/22#v16)**  *[[2:05:05](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7505s)]*
+**[Revelation 22:16](/bible/revelation/22#v16)**  *[[2:04:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7474s)]*
 
 > <sup>[16](/bible/revelation/22#v16)</sup> I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star.
 
@@ -1129,7 +1129,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 - and the bright and morning star: What did Christ say? He is the bright and morning star. Christ is the bright and morning star.
 
 
-**[Numbers 24:17](/bible/numbers/24#v17)**  *[[2:05:05](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7505s)]*
+**[Numbers 24:17](/bible/numbers/24#v17)**  *[[2:04:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7474s)]*
 
 > <sup>[17](/bible/numbers/24#v17)</sup> I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth.
 
@@ -1140,7 +1140,7 @@ Reading from What the word divination means (on screen)  *[[1:10:19](https://www
 
 <div class="reading">
 
-Reading from *The Dragon, Image, and Demon, or the Three Religions of China: Confucianism, Buddhism, and Taoism* (1886, as read on air)  *[[2:06:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7562s)]*
+Reading from *The Dragon, Image, and Demon, or the Three Religions of China: Confucianism, Buddhism, and Taoism* (1886, as read on air)  *[[2:06:15](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7575s)]*
 
 > The Dragon, Image and Demon, or the Three Religions of China: Confucianism, Buddhism and Taoism
 >
@@ -1155,14 +1155,14 @@ Reading from *The Dragon, Image, and Demon, or the Three Religions of China: Con
 </div>
 
 
-**[Jeremiah 48:29](/bible/jeremiah/48#v29)**  *[[2:07:00](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7620s)]*
+**[Jeremiah 48:29](/bible/jeremiah/48#v29)**  *[[2:07:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7631s)]*
 
 > <sup>[29](/bible/jeremiah/48#v29)</sup> We have heard the pride of Moab, (he is exceeding proud) his loftiness, and his arrogancy, and his pride, and the haughtiness of his heart.
 
 - and the haughtiness of his heart: Notice: in 1886, instead of Moab, they put China. So guess what: the white man knows who Moab is. It's your church ministers who don't know a damn thing. So you weak brothers and weak sisters, I'm, I think I'm going back to the Baptist church. You go ahead back and learn nothing but how to sing and bang a tambourine, and how to commit adultery. Have fun. When you catch your STD, have fun. I'm being mean. I'm sorry.
 
 
-**[Numbers 24:17](/bible/numbers/24#v17)**  *[[2:07:58](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7678s)]*
+**[Numbers 24:17](/bible/numbers/24#v17)**  *[[2:08:08](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7688s)]*
 
 > <sup>[17](/bible/numbers/24#v17)</sup> I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth.
 
@@ -1175,7 +1175,7 @@ Reading from *The Dragon, Image, and Demon, or the Three Religions of China: Con
 
 <div class="reading">
 
-Reading from A page on Seth (on screen)  *[[2:08:47](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7727s)]*
+Reading from A page on Seth (on screen)  *[[2:08:48](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7728s)]*
 
 > Seth. Seth, son of Geb, Earth, and Nut, Sky, brother of Osiris, was god of the desert, foreign lands, thunderstorms, eclipses and earthquakes. Seth was a powerful and often frightening deity. However, he was also a patron god of the pharaohs, particularly Ramesses the Great.
 
@@ -1192,7 +1192,7 @@ Reading from A page on Seth (on screen)  *[[2:08:47](https://www.youtube.com/wat
 </div>
 
 
-**[Numbers 24:18](/bible/numbers/24#v18)**  *[[2:09:43](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7783s)]*
+**[Numbers 24:18](/bible/numbers/24#v18)**  *[[2:10:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7831s)]*
 
 > <sup>[18](/bible/numbers/24#v18)</sup> And Edom shall be a possession, Seir also shall be a possession for his enemies; and Israel shall do valiantly.
 
@@ -1201,7 +1201,7 @@ Reading from A page on Seth (on screen)  *[[2:08:47](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853, as read on air)  *[[2:10:35](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7835s)]*
+Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853, as read on air)  *[[2:10:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7856s)]*
 
 > The Roman Empire, the Empire of the Edomite
 >
@@ -1250,12 +1250,12 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 </div>
 
 
-**[Numbers 24:18](/bible/numbers/24#v18)**  *[[2:13:17](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=7997s)]*
+**[Numbers 24:18](/bible/numbers/24#v18)**  *[[2:14:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8047s)]*
 
 > <sup>[18](/bible/numbers/24#v18)</sup> And Edom shall be a possession, Seir also shall be a possession for his enemies; and Israel shall do valiantly.
 
 
-**[Amos 9:11-12](/bible/amos/9#v11)**  *[[2:14:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8047s)]*
+**[Amos 9:11-12](/bible/amos/9#v11)**  *[[2:14:45](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8085s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
@@ -1270,7 +1270,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - which are called by my name: Called by thy name. Like what? Jews and Christians. One group call themselves Jews, another group call themselves Christians. Christians is Greek. It means anointed ones.
 
 
-**[Numbers 24:18](/bible/numbers/24#v18)**  *[[2:15:12](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8112s)]*
+**[Numbers 24:18](/bible/numbers/24#v18)**  *[[2:15:57](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8157s)]*
 
 > <sup>[18](/bible/numbers/24#v18)</sup> And Edom shall be a possession, Seir also shall be a possession for his enemies; and Israel shall do valiantly.
 
@@ -1279,7 +1279,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and Israel shall do valiantly: You see that? It says Israel shall do valiantly.
 
 
-**[Ezekiel 25:14](/bible/ezekiel/25#v14)**  *[[2:16:03](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8163s)]*
+**[Ezekiel 25:14](/bible/ezekiel/25#v14)**  *[[2:16:29](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8189s)]*
 
 > <sup>[14](/bible/ezekiel/25#v14)</sup> And I will lay my vengeance upon Edom by the hand of my people Israel: and they shall do in Edom according to mine anger and according to my fury; and they shall know my vengeance, saith the Lord God.
 
@@ -1288,17 +1288,17 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and they shall do in Edom according to mine anger: We going to do this according to God's anger, not our own emotional tie. But the Lord said, I'm going put my spirit on you to do this thing.
 
 
-**[Numbers 24:19](/bible/numbers/24#v19)**  *[[2:16:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8213s)]*
+**[Numbers 24:19](/bible/numbers/24#v19)**  *[[2:17:12](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8232s)]*
 
 > <sup>[19](/bible/numbers/24#v19)</sup> Out of Jacob shall come he that shall have dominion, and shall destroy him that remaineth of the city.
 
 
-**[Psalms 72:8](/bible/psalms/72#v8)**  *[[2:16:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8213s)]*
+**[Psalms 72:8](/bible/psalms/72#v8)**  *[[2:17:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8254s)]*
 
 > <sup>[8](/bible/psalms/72#v8)</sup> He shall have dominion also from sea to sea, and from the river unto the ends of the earth.
 
 
-**[Psalms 72:1-8](/bible/psalms/72#v1)**  *[[2:16:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8213s)]*
+**[Psalms 72:1-8](/bible/psalms/72#v1)**  *[[2:17:56](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8276s)]*
 
 > <sup>[1](/bible/psalms/72#v1)</sup> Give the king thy judgments, O God, and thy righteousness unto the king’s son.
 >
@@ -1325,12 +1325,12 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 > <sup>[8](/bible/psalms/72#v8)</sup> He shall have dominion also from sea to sea, and from the river unto the ends of the earth.
 
 
-**[Numbers 24:19](/bible/numbers/24#v19)**  *[[2:18:43](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8323s)]*
+**[Numbers 24:19](/bible/numbers/24#v19)**  *[[2:18:55](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8335s)]*
 
 > <sup>[19](/bible/numbers/24#v19)</sup> Out of Jacob shall come he that shall have dominion, and shall destroy him that remaineth of the city.
 
 
-**[Psalms 108:9-10](/bible/psalms/108#v9)**  *[[2:18:43](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8323s)]*
+**[Psalms 108:9-10](/bible/psalms/108#v9)**  *[[2:19:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8374s)]*
 
 > <sup>[9](/bible/psalms/108#v9)</sup> Moab is my washpot; over Edom will I cast out my shoe; over Philistia will I triumph.
 
@@ -1343,7 +1343,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - who will lead me into Edom: Who will lead me into Edom? Cuz when the Lord come back, that's who he's gunning for: Edom. That's the ones he going to destroy, that remain in the city.
 
 
-**[Numbers 24:19-20](/bible/numbers/24#v19)**  *[[2:19:46](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8386s)]*
+**[Numbers 24:19-20](/bible/numbers/24#v19)**  *[[2:20:00](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8400s)]*
 
 > <sup>[19](/bible/numbers/24#v19)</sup> Out of Jacob shall come he that shall have dominion, and shall destroy him that remaineth of the city.
 >
@@ -1352,7 +1352,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - And when he looked on Amalek: Oh, Amalek. Here we go.
 
 
-**[Genesis 36:10-12](/bible/genesis/36#v10)**  *[[2:20:47](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8447s)]*
+**[Genesis 36:10-12](/bible/genesis/36#v10)**  *[[2:20:49](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8449s)]*
 
 > <sup>[10](/bible/genesis/36#v10)</sup> These are the names of Esau’s sons; Eliphaz the son of Adah the wife of Esau, Reuel the son of Bashemath the wife of Esau.
 >
@@ -1363,7 +1363,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and she bare to Eliphaz Amalek: So you see, Amalek comes from Esau. Amalek was one of the dukes, the chief families.
 
 
-**[Judges 3:13](/bible/judges/3#v13)**  *[[2:20:47](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8447s)]*
+**[Judges 3:13](/bible/judges/3#v13)**  *[[2:21:46](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8506s)]*
 
 > <sup>[13](/bible/judges/3#v13)</sup> And he gathered unto him the children of Ammon and Amalek, and went and smote Israel, and possessed the city of palm trees.
 
@@ -1372,14 +1372,14 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and possessed the city of palm trees: The city of palm trees is the land of Israel. Amalek is the one who always wanted that land. Everybody understand that? So Amalek is the ones there now, cuz they, that's the group that always want the land. Okay.
 
 
-**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[2:21:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8513s)]*
+**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[2:22:42](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8562s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 
 - set thy face against mount Seir: Brothers, who dwelt in Mount Seir? Right. Esau, Edom.
 
 
-**[Ezekiel 35:10-13](/bible/ezekiel/35#v10)**  *[[2:21:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8513s)]*
+**[Ezekiel 35:10-13](/bible/ezekiel/35#v10)**  *[[2:22:55](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8575s)]*
 
 > <sup>[10](/bible/ezekiel/35#v10)</sup> Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the Lord was there:
 
@@ -1402,19 +1402,19 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 > <sup>[13](/bible/ezekiel/35#v13)</sup> Thus with your mouth ye have boasted against me, and have multiplied your words against me: I have heard them.
 
 
-**[Ezekiel 35:12](/bible/ezekiel/35#v12)**  *[[2:24:45](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8685s)]*
+**[Ezekiel 35:12](/bible/ezekiel/35#v12)**  *[[2:24:42](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8682s)]*
 
 > <sup>[12](/bible/ezekiel/35#v12)</sup> And thou shalt know that I am the Lord, and that I have heard all thy blasphemies which thou hast spoken against the mountains of Israel, saying, They are laid desolate, they are given us to consume.
 
 - and that I have heard all thy blasphemies: Stop. How can I forget that one? How could I forget that verse? The blasphemy goes with them calling themselves Jews.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:25:32](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8732s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[2:25:52](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8752s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[2:25:32](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8732s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[2:26:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8771s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -1436,21 +1436,21 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - thou shalt be desolate, O mount Seir: Thou shalt be desolate, O white man. That's what it's saying.
 
 
-**[Numbers 24:20](/bible/numbers/24#v20)**  *[[2:27:22](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8842s)]*
+**[Numbers 24:20](/bible/numbers/24#v20)**  *[[2:27:39](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8859s)]*
 
 > <sup>[20](/bible/numbers/24#v20)</sup> And when he looked on Amalek, he took up his parable, and said, Amalek was the first of the nations; but his latter end shall be that he perish for ever.
 
 - Amalek was the first of the nations; but his latter end shall be that he perish for ever: Y'all see that prophecy right there? The prophecy: they going to perish forever. But I want to go back to the first of the nations. Watch this. They was the first ones to attack us.
 
 
-**[Exodus 17:14](/bible/exodus/17#v14)**  *[[2:27:22](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8842s)]*
+**[Exodus 17:14](/bible/exodus/17#v14)**  *[[2:28:12](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8892s)]*
 
 > <sup>[14](/bible/exodus/17#v14)</sup> And the Lord said unto Moses, Write this for a memorial in a book, and rehearse it in the ears of Joshua: for I will utterly put out the remembrance of Amalek from under heaven.
 
 - for I will utterly put out the remembrance of Amalek from under heaven: Y'all see that? He going to wipe them out.
 
 
-**[Deuteronomy 25:19](/bible/deuteronomy/25#v19)**  *[[2:28:20](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8900s)]*
+**[Deuteronomy 25:19](/bible/deuteronomy/25#v19)**  *[[2:28:42](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8922s)]*
 
 > <sup>[19](/bible/deuteronomy/25#v19)</sup> Therefore it shall be, when the Lord thy God hath given thee rest from all thine enemies round about, in the land which the Lord thy God giveth thee for an inheritance to possess it, that thou shalt blot out the remembrance of Amalek from under heaven; thou shalt not forget it.
 
@@ -1463,7 +1463,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - thou shalt not forget it: Why? Why he say that? Cuz Saul forgot. King Saul forgot. But Moses already prophesy: you will not forget on this day.
 
 
-**[Numbers 24:20-21](/bible/numbers/24#v20)**  *[[2:29:15](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8955s)]*
+**[Numbers 24:20-21](/bible/numbers/24#v20)**  *[[2:29:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8971s)]*
 
 > <sup>[20](/bible/numbers/24#v20)</sup> And when he looked on Amalek, he took up his parable, and said, Amalek was the first of the nations; but his latter end shall be that he perish for ever.
 
@@ -1474,21 +1474,21 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - And he looked on the Kenites: First, who are the Kenites?
 
 
-**[Judges 1:16](/bible/judges/1#v16)**  *[[2:29:15](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=8955s)]*
+**[Judges 1:16](/bible/judges/1#v16)**  *[[2:30:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9007s)]*
 
 > <sup>[16](/bible/judges/1#v16)</sup> And the children of the Kenite, Moses’ father in law, went up out of the city of palm trees with the children of Judah into the wilderness of Judah, which lieth in the south of Arad; and they went and dwelt among the people.
 
 - And the children of the Kenite, Moses’ father in law: See that? The Kenites were the people of Moses' father-in-law.
 
 
-**[Numbers 12:1](/bible/numbers/12#v1)**  *[[2:30:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9025s)]*
+**[Numbers 12:1](/bible/numbers/12#v1)**  *[[2:30:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9034s)]*
 
 > <sup>[1](/bible/numbers/12#v1)</sup> And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman.
 
 - because of the Ethiopian woman whom he had married: Remember, Moses married Jethro daughter. It makes it a little simpler here. Why? Because of the Ethiopian woman. He married an Ethiopian woman. So what was Jethro and them, the Kenites? Ethiopians.
 
 
-**[Numbers 24:21-22](/bible/numbers/24#v21)**  *[[2:30:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9025s)]*
+**[Numbers 24:21-22](/bible/numbers/24#v21)**  *[[2:30:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9034s)]*
 
 > <sup>[21](/bible/numbers/24#v21)</sup> And he looked on the Kenites, and took up his parable, and said, Strong is thy dwellingplace, and thou puttest thy nest in a rock.
 >
@@ -1497,7 +1497,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - until Asshur shall carry thee away captive: Until the Assyrians come and carry thee away captives.
 
 
-**[2 Kings 15:29](/bible/2-kings/15#v29)**  *[[2:30:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9025s)]*
+**[2 Kings 15:29](/bible/2-kings/15#v29)**  *[[2:30:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9034s)]*
 
 > <sup>[29](/bible/2-kings/15#v29)</sup> In the days of Pekah king of Israel came Tiglath–pileser king of Assyria, and took Ijon, and Abel–beth–maachah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all the land of Naphtali, and carried them captive to Assyria.
 
@@ -1506,7 +1506,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and carried them captive to Assyria: So we read that just to show that when the Assyrians came in power, you had Tiglath-pileser. You had several others that took many nations captive. They didn't just take Israelites captive. They took many, many nations. So that's what Balaam the witch was saying.
 
 
-**[Numbers 24:22-24](/bible/numbers/24#v22)**  *[[2:31:30](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9090s)]*
+**[Numbers 24:22-24](/bible/numbers/24#v22)**  *[[2:31:12](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9072s)]*
 
 > <sup>[22](/bible/numbers/24#v22)</sup> Nevertheless the Kenite shall be wasted, until Asshur shall carry thee away captive.
 >
@@ -1517,24 +1517,24 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - And ships shall come from the coast of Chittim: Chittim is another name. Now the word Chittim was used by Greece, and it was used by Rome. Let me show you that real quick. It was used by Greece, but it's really going into Rome.
 
 
-**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[2:32:36](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9156s)]*
+**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[2:33:27](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9207s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 
 - And it happened, after that Alexander son of Philip: I'm just showing you the history on it. So Alexander the Great. Alexander the Greek, son of Philip of Macedon.
 
 
-**[1 Maccabees 8:1](/bible/1-maccabees/8#v1)**  *[[2:33:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9214s)]*
+**[1 Maccabees 8:1](/bible/1-maccabees/8#v1)**  *[[2:33:53](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9233s)]*
 
 > <sup>[1](/bible/1-maccabees/8#v1)</sup> Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them;
 
 
-**[1 Maccabees 8:5](/bible/1-maccabees/8#v5)**  *[[2:33:34](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9214s)]*
+**[1 Maccabees 8:5](/bible/1-maccabees/8#v5)**  *[[2:34:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9247s)]*
 
 > <sup>[5](/bible/1-maccabees/8#v5)</sup> Beside this, how they had discomfited in battle Philip, and Perseus, king of the Citims, with others that lifted up themselves against them, and had overcome them:
 
 
-**[Daniel 11:30](/bible/daniel/11#v30)**  *[[2:34:27](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9267s)]*
+**[Daniel 11:30](/bible/daniel/11#v30)**  *[[2:35:03](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9303s)]*
 
 > <sup>[30](/bible/daniel/11#v30)</sup> For the ships of Chittim shall come against him: therefore he shall be grieved, and return, and have indignation against the holy covenant: so shall he do; he shall even return, and have intelligence with them that forsake the holy covenant.
 
@@ -1543,7 +1543,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - he shall even return, and have intelligence with them that forsake the holy covenant: So Antiochus got his butt kicked by Rome. He came back to the land, as he started kicking our butt, the Israelites. So that's what Daniel was prophesying about.
 
 
-**[Numbers 24:24](/bible/numbers/24#v24)**  *[[2:35:25](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9325s)]*
+**[Numbers 24:24](/bible/numbers/24#v24)**  *[[2:35:38](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9338s)]*
 
 > <sup>[24](/bible/numbers/24#v24)</sup> And ships shall come from the coast of Chittim, and shall afflict Asshur, and shall afflict Eber, and he also shall perish for ever.
 
@@ -1552,7 +1552,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and he also shall perish for ever: I ain't talking about the Hebrews. That's talking about the ships of Chittim. They're going to perish forever. Okay. Now I want to say this: when it says he shall perish forever, many scholars say, they're divided when it comes to who that's talking about. Some scholars say Antiochus, some say Antichrist. Now when they say Antichrist, let me tell you, they're referring to America and their allies. That's what they mean by Antichrist. So must deal with Antiochus first.
 
 
-**[2 Maccabees 9:9-12](/bible/2-maccabees/9#v9)**  *[[2:36:16](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9376s)]*
+**[2 Maccabees 9:9-12](/bible/2-maccabees/9#v9)**  *[[2:36:49](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9409s)]*
 
 > <sup>[9](/bible/2-maccabees/9#v9)</sup> So that the worms rose up out of the body of this wicked man, and whiles he lived in sorrow and pain, his flesh fell away, and the filthiness of his smell was noisome to all his army.
 
@@ -1581,7 +1581,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - as if he were God: Now he want to, now he want to humble himself.
 
 
-**[2 Maccabees 9:17](/bible/2-maccabees/9#v17)**  *[[2:38:54](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9534s)]*
+**[2 Maccabees 9:17](/bible/2-maccabees/9#v17)**  *[[2:39:10](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9550s)]*
 
 > <sup>[17](/bible/2-maccabees/9#v17)</sup> Yea, and that also he would become a Jew himself, and go through all the world that was inhabited, and declare the power of God.
 
@@ -1590,14 +1590,14 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and declare the power of God: So now he wanted to convert to being a Jew, and declare the power of God through all the world.
 
 
-**[2 Maccabees 9:28](/bible/2-maccabees/9#v28)**  *[[2:38:54](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9534s)]*
+**[2 Maccabees 9:28](/bible/2-maccabees/9#v28)**  *[[2:39:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9571s)]*
 
 > <sup>[28](/bible/2-maccabees/9#v28)</sup> Thus the murderer and blasphemer having suffered most grievously, as he entreated other men, so died he a miserable death in a strange country in the mountains.
 
 - so died he a miserable death: God was not hearing his little prayers.
 
 
-**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[2:39:50](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9590s)]*
+**[Daniel 8:23-25](/bible/daniel/8#v23)**  *[[2:41:11](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9671s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -1626,7 +1626,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - but he shall be broken without hand: He shall be destroyed without hands. Everybody understand that? Right. He going to be destroyed with our hand.
 
 
-**[Numbers 25:1-9](/bible/numbers/25#v1)**  *[[2:42:23](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9743s)]*
+**[Numbers 25:1-9](/bible/numbers/25#v1)**  *[[2:43:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9782s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 
@@ -1665,7 +1665,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - And those that died in the plague were twenty and four thousand: Now what you don't know about this, brothers, is not explained until Numbers chapter 31. Numbers 31. Watch, it gets explained what happened. Remember, did Balaam's witchcraft work on us? No.
 
 
-**[Numbers 31:7-8](/bible/numbers/31#v7)**  *[[2:46:18](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=9978s)]*
+**[Numbers 31:7-8](/bible/numbers/31#v7)**  *[[2:47:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10022s)]*
 
 > <sup>[7](/bible/numbers/31#v7)</sup> And they warred against the Midianites, as the Lord commanded Moses; and they slew all the males.
 >
@@ -1674,7 +1674,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - Balaam also the son of Beor they slew with the sword: Who did we kill, brothers? Balaam the witch. We killed him. Now watch this.
 
 
-**[Numbers 31:15-16](/bible/numbers/31#v15)**  *[[2:47:18](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10038s)]*
+**[Numbers 31:15-16](/bible/numbers/31#v15)**  *[[2:47:40](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10060s)]*
 
 > <sup>[15](/bible/numbers/31#v15)</sup> And Moses said unto them, Have ye saved all the women alive?
 
@@ -1685,21 +1685,21 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and there was a plague among the congregation of the Lord: Wait a minute, wait a minute. So now here, that explained everything. Balaam's witchcraft didn't work on us, but he told King Balak, get the Moabite women to go amongst the men, and finesse and fugazy them. That'll get them.
 
 
-**[Numbers 23:21](/bible/numbers/23#v21)**  *[[2:48:16](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10096s)]*
+**[Numbers 23:21](/bible/numbers/23#v21)**  *[[2:48:33](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10113s)]*
 
 > <sup>[21](/bible/numbers/23#v21)</sup> He hath not beheld iniquity in Jacob, neither hath he seen perverseness in Israel: the Lord his God is with him, and the shout of a king is among them.
 
 - He hath not beheld iniquity in Jacob, neither hath he seen perverseness in Israel: Right there. Stop there. So now, the witchcraft didn't work. He said, my witchcraft won't work on them, but I got a plan. The women. Use the women. Get them to deal with interracial relationships, step outside the God zone. And stupid brothers started dealing with the Moabite women, having sex, and that's how the plague came, and we started dying, dealing with women of the other nation. Does everybody understand the plot, the strategy? Guess what, brothers: the plot, the strategy has not changed today. You don't see these brothers getting these large NFL contracts, NBA contracts, baseball contracts, and there's always a Moabite or Edomite, a woman of another nation, there to get your money? And what, you divorce the black woman, and you marry these type of women, and you lose everything. Y'all ain't realize this in the Bible. If we just return to the book of the Lord, we'll see it. But our people, we cover with another covering. Y'all, if y'all want to jump in, y'all could say something. You know, y'all just sitting here quiet. Hell, I'm just realizing this.
 
 
-**[Joshua 13:22](/bible/joshua/13#v22)**  *[[2:50:07](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10207s)]*
+**[Joshua 13:22](/bible/joshua/13#v22)**  *[[2:50:54](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10254s)]*
 
 > <sup>[22](/bible/joshua/13#v22)</sup> Balaam also the son of Beor, the soothsayer, did the children of Israel slay with the sword among them that were slain by them.
 
 - did the children of Israel slay with the sword among them that were slain by them: So we had to kill, we had to kill Balaam the witch, the warlock, the wizard. We had to kill him. The Lord told us to kill him. And the God on the left-hand side, Satan and his minion, was giving him all the prophecies. And it was on point, to them prophecies too.
 
 
-**[Nehemiah 13:1-2](/bible/nehemiah/13#v1)**  *[[2:50:57](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10257s)]*
+**[Nehemiah 13:1-2](/bible/nehemiah/13#v1)**  *[[2:51:31](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10291s)]*
 
 > <sup>[1](/bible/nehemiah/13#v1)</sup> On that day they read in the book of Moses in the audience of the people; and therein was found written, that the Ammonite and the Moabite should not come into the congregation of God for ever;
 >
@@ -1708,7 +1708,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - howbeit our God turned the curse into a blessing: Our God turned the curse into a blessing. So the Lord had his reason. He said the Moabite and Ammonite can never enter, because of what they did.
 
 
-**[Jude 1:11](/bible/jude/1#v11)**  *[[2:51:52](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10312s)]*
+**[Jude 1:11](/bible/jude/1#v11)**  *[[2:52:17](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10337s)]*
 
 > <sup>[11](/bible/jude/1#v11)</sup> Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward, and perished in the gainsaying of Core.
 
@@ -1719,7 +1719,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - and ran greedily after the error of Balaam: The error of Balaam was getting paid to create a stumbling block. Paid to curses that didn't work. Paid to strategize and cause interracial relations amongst us, to worship other gods.
 
 
-**[Micah 6:5-6](/bible/micah/6#v5)**  *[[2:52:50](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10370s)]*
+**[Micah 6:5-6](/bible/micah/6#v5)**  *[[2:53:02](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10382s)]*
 
 > <sup>[5](/bible/micah/6#v5)</sup> O my people, remember now what Balak king of Moab consulted, and what Balaam the son of Beor answered him from Shittim unto Gilgal; that ye may know the righteousness of the Lord.
 
@@ -1732,14 +1732,14 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 - shall I come before him with burnt offerings, with calves of a year old: So now the Lord, Micah tells the Israelites, remember the history of what Balak had Balaam to do, when he counseled them to send women of other nations to phazzy us, manipulate us, okay, to get us to worship other gods. That's what happened.
 
 
-**[Numbers 22:5-6](/bible/numbers/22#v5)**  *[[2:53:46](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10426s)]*
+**[Numbers 22:5-6](/bible/numbers/22#v5)**  *[[2:54:13](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10453s)]*
 
 > <sup>[5](/bible/numbers/22#v5)</sup> He sent messengers therefore unto Balaam the son of Beor to Pethor, which is by the river of the land of the children of his people, to call him, saying, Behold, there is a people come out from Egypt: behold, they cover the face of the earth, and they abide over against me:
 >
 > <sup>[6](/bible/numbers/22#v6)</sup> Come now therefore, I pray thee, curse me this people; for they are too mighty for me: peradventure I shall prevail, that we may smite them, and that I may drive them out of the land: for I wot that he whom thou blessest is blessed, and he whom thou cursest is cursed.
 
 
-**[Numbers 23:23](/bible/numbers/23#v23)**  *[[2:54:44](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10484s)]*
+**[Numbers 23:23](/bible/numbers/23#v23)**  *[[2:55:01](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10501s)]*
 
 > <sup>[23](/bible/numbers/23#v23)</sup> Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to this time it shall be said of Jacob and of Israel, What hath God wrought!
 
@@ -1748,7 +1748,7 @@ Reading from *The Roman Empire, the Empire of the Edomite* (first published 1853
 
 ## In Closing
 
-*[[2:54:44](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10484s)]* So brothers, sisters: 12 tribes, 12 tribes, 12 tribes. And with that we say shalom. All praise.
+*[[2:55:04](https://www.youtube.com/watch?v=uL_FmbE6qKA&t=10504s)]* So brothers, sisters: 12 tribes, 12 tribes, 12 tribes. And with that we say shalom. All praise.
 
 ---
 

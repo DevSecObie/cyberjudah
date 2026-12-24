@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "justice", "sabbath", "th
 
 ## Introduction
 
-*[[27:03](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1623s)]* Oh praise to the Most High. How you sisters doing on the Sabbath day? Good, good, good, all praises. Brothers, how y'all doing? We said shalom to the brothers and sisters online, to our friends and enemies we say shalom. So today we're going to talk about the Potter's House, and how the Potter's House, that's TD Jakes, supports Jewish lies. Jakes' Potter's House supports Jewish lies.
+*[[27:04](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1624s)]* Oh praise to the Most High. How you sisters doing on the Sabbath day? Good, good, good, all praises. Brothers, how y'all doing? We said shalom to the brothers and sisters online, to our friends and enemies we say shalom. So today we're going to talk about the Potter's House, and how the Potter's House, that's TD Jakes, supports Jewish lies. Jakes' Potter's House supports Jewish lies.
 
 ## Scriptures Opened
 
-**[Amos 5:10](/bible/amos/5#v10)**  *[[28:05](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1685s)]*
+**[Amos 5:10](/bible/amos/5#v10)**  *[[28:08](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1688s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
 - They abhor him that speaketh uprightly: So what we're going to find out, as we're finding out, is when you start to stand for the word of the Most High you're going to be hated. There's no such thing as you're going to speak the truth of God and be loved by everybody. And this is why people don't understand why they killed Christ. Why was he crucified? It wasn't because he ran around talking about he loved everybody on the planet.
 
 
-**[Isaiah 29:21](/bible/isaiah/29#v21)**  *[[28:58](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1738s)]*
+**[Isaiah 29:21](/bible/isaiah/29#v21)**  *[[28:51](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1731s)]*
 
 > <sup>[21](/bible/isaiah/29#v21)</sup> That make a man an offender for a word, and lay a snare for him that reproveth in the gate, and turn aside the just for a thing of nought.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "justice", "sabbath", "th
 
 <div class="reading">
 
-Reading from *New World Jewry 1493-1825: Requiem for the Forgotten* by Seymour B. Liebman  *[[29:52](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1792s)]*
+Reading from *New World Jewry 1493-1825: Requiem for the Forgotten* by Seymour B. Liebman  *[[30:22](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1822s)]*
 
 > The ships were not only owned by Jews but were manned by Jewish crews and sailed under the command of Jewish captains.
 
@@ -54,7 +54,7 @@ Reading from *New World Jewry 1493-1825: Requiem for the Forgotten* by Seymour B
 
 <div class="reading">
 
-Reading from his old dictionary, on anti-Semitism  *[[32:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1960s)]*
+Reading from his old dictionary, on anti-Semitism  *[[33:19](https://www.youtube.com/watch?v=5qebaD9VwaY&t=1999s)]*
 
 > As a term it is misleading, for it is actually meant to represent an agitation directed against one part of the original Semitic group, the Jews.
 
@@ -65,7 +65,7 @@ Reading from his old dictionary, on anti-Semitism  *[[32:40](https://www.youtube
 
 <div class="reading">
 
-Reading from the article "Wiley, godfather of grime, launches shocking anti-Semitic rant"  *[[34:37](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2077s)]*
+Reading from the article "Wiley, godfather of grime, launches shocking anti-Semitic rant"  *[[35:44](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2144s)]*
 
 > He went on: If you work for a company owned by two Jewish men and you challenge the Jewish community in any way, of course you will get fired.
 
@@ -76,7 +76,7 @@ Reading from the article "Wiley, godfather of grime, launches shocking anti-Semi
 
 <div class="reading">
 
-Reading from the article "Wiley dropped by management over anti-Semitic posts"  *[[37:12](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2232s)]*
+Reading from the article "Wiley dropped by management over anti-Semitic posts"  *[[38:09](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2289s)]*
 
 > Wiley's Twitter account has been temporarily locked while Instagram said it deleted some of his content after a long series of posts on both platforms on Friday and Saturday. The social media giants are facing growing pressure to close his accounts.
 
@@ -91,11 +91,11 @@ Reading from the article "Wiley dropped by management over anti-Semitic posts"  
 </div>
 
 
-*[[48:41](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2921s)]* This thing is real. If you already know that y'all in the truth, you better know that now. Don't nobody give a damn about no Kemetic garbage. You could say that all day, but the second you say we the Israelites, now there's a problem, because that's where the truth is.
+*[[48:30](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2910s)]* This thing is real. If you already know that y'all in the truth, you better know that now. Don't nobody give a damn about no Kemetic garbage. You could say that all day, but the second you say we the Israelites, now there's a problem, because that's where the truth is.
 
 <div class="reading">
 
-Reading from the article "Nick Cannon visits Jewish human rights group, learns about Holocaust after anti-Semitic comments"  *[[49:32](https://www.youtube.com/watch?v=5qebaD9VwaY&t=2972s)]*
+Reading from the article "Nick Cannon visits Jewish human rights group, learns about Holocaust after anti-Semitic comments"  *[[50:09](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3009s)]*
 
 > The TV host pledged to donate his first paycheck from The Masked Singer to support the Simon Wiesenthal Center's work.
 
@@ -110,7 +110,7 @@ Reading from the article "Nick Cannon visits Jewish human rights group, learns a
 </div>
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[53:39](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3219s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[53:49](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3229s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -121,9 +121,9 @@ Reading from the article "Nick Cannon visits Jewish human rights group, learns a
 - So that proves they're not the biblical Israelites the Bible speaks of.
 
 
-*[[58:06](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3486s)]* **In The News: The video Out of the Shadows, at 48 minutes: "To control the population you have to control the people messaging the population. These people have to be controlled."** — I hope you all understand that all these actors, athletes, entertainers, they have to be controlled. You're going to see more of them going to come out.
+*[[58:01](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3481s)]* **In The News: The video Out of the Shadows, at 48 minutes: "To control the population you have to control the people messaging the population. These people have to be controlled."** — I hope you all understand that all these actors, athletes, entertainers, they have to be controlled. You're going to see more of them going to come out.
 
-**[Psalms 137:3-4](/bible/psalms/137#v3)**  *[[59:58](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3598s)]*
+**[Psalms 137:3-4](/bible/psalms/137#v3)**  *[[1:01:37](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3697s)]*
 
 > <sup>[3](/bible/psalms/137#v3)</sup> For there they that carried us away captive required of us a song; and they that wasted us required of us mirth, saying, Sing us one of the songs of Zion.
 
@@ -138,7 +138,7 @@ Reading from the article "Nick Cannon visits Jewish human rights group, learns a
 
 <div class="reading">
 
-Reading from an on-screen quote of J. Edgar Hoover  *[[1:01:51](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3711s)]*
+Reading from an on-screen quote of J. Edgar Hoover  *[[1:02:18](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3738s)]*
 
 > When FBI director J. Edgar Hoover was asked what in his opinion was a single greatest threat to United States of America, he responded: Negro unity.
 
@@ -147,11 +147,11 @@ Reading from an on-screen quote of J. Edgar Hoover  *[[1:01:51](https://www.yout
 </div>
 
 
-*[[1:03:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3820s)]* **The genealogy of Shem** — Shem is Hebrew for name. You may hear them refer to God as HaShem; that means the name. Abraham's firstborn was through Hagar: he gave birth to Ishmael, the Ishmaelites, which are today's Arab nations. Then he gave birth to Isaac, and Isaac gave birth to Esau and Jacob. Esau is the father of the, which are all Caucasians, and Jacob is the father of the Israelites, the 12 tribes, the blacks, Latinos and Native Americans. Everybody understand that? And these are your Semitic families. These are all Semites.
+*[[1:03:53](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3833s)]* **The genealogy of Shem** — Shem is Hebrew for name. You may hear them refer to God as HaShem; that means the name. Abraham's firstborn was through Hagar: he gave birth to Ishmael, the Ishmaelites, which are today's Arab nations. Then he gave birth to Isaac, and Isaac gave birth to Esau and Jacob. Esau is the father of the, which are all Caucasians, and Jacob is the father of the Israelites, the 12 tribes, the blacks, Latinos and Native Americans. Everybody understand that? And these are your Semitic families. These are all Semites.
 
 <div class="reading">
 
-Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:06:14](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3974s)]*
+Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:06:34](https://www.youtube.com/watch?v=5qebaD9VwaY&t=3994s)]*
 
 > This mural depicting Israel's bondage in Egypt was found in the Theban tomb of Rekhmire.
 
@@ -162,7 +162,7 @@ Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:06:14](https:
 
 <div class="reading">
 
-Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:07:10](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4030s)]*
+Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:08:03](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4083s)]*
 
 > A group of Youth Aliyah children leave Berlin in the first stage of their journey to Palestine, 1935.
 
@@ -171,7 +171,7 @@ Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:07:10](https:
 </div>
 
 
-**[Zephaniah 3:9](/bible/zephaniah/3#v9)**  *[[1:09:09](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4149s)]*
+**[Zephaniah 3:9](/bible/zephaniah/3#v9)**  *[[1:09:36](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4176s)]*
 
 > <sup>[9](/bible/zephaniah/3#v9)</sup> For then will I turn to the people a pure language, that they may all call upon the name of the Lord, to serve him with one consent.
 
@@ -180,7 +180,7 @@ Reading from *Pictorial History of Israel* by Jacob A. Rubin  *[[1:07:10](https:
 
 <div class="reading">
 
-Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4246s)]*
+Reading from the book *History of the Israelitish Nation*  *[[1:11:23](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4283s)]*
 
 > The descendants of Shem were very numerous, and migrated eastward, and to this day have retained their original habitations. Among them we must reckon the Hebrews, Arabians, Syrians, Persians, Hindus, Burmese, Chinese and Japanese, and most of the islanders in the southern and western ocean.
 
@@ -189,7 +189,7 @@ Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://w
 </div>
 
 
-**[Hebrews 7:14](/bible/hebrews/7#v14)**  *[[1:14:50](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4490s)]*
+**[Hebrews 7:14](/bible/hebrews/7#v14)**  *[[1:14:56](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4496s)]*
 
 > <sup>[14](/bible/hebrews/7#v14)</sup> For it is evident that our Lord sprang out of Juda; of which tribe Moses spake nothing concerning priesthood.
 
@@ -198,11 +198,11 @@ Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://w
 - When you go back to the early 13th and 1400s, they got paintings of the Jews as black. This is Christ with the 12 apostles. I want y'all to look at the wool hair. He got the afro. Notice Christ got a crown on his head, because he's the King.
 
 
-*[[1:16:44](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4604s)]* **The Potter's House** — So I was very curious, with all this clamor of alleged anti-Semitism, the public humiliation of black men in the media, DeSean Jackson, Nick Cannon and most recently Wiley. I was curious about what these black ministers have to say. So I looked for Creflo; I didn't see Creflo say anything. And something struck me about TD Jakes. He said something without saying it.
+*[[1:17:13](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4633s)]* **The Potter's House** — So I was very curious, with all this clamor of alleged anti-Semitism, the public humiliation of black men in the media, DeSean Jackson, Nick Cannon and most recently Wiley. I was curious about what these black ministers have to say. So I looked for Creflo; I didn't see Creflo say anything. And something struck me about TD Jakes. He said something without saying it.
 
 *[[1:17:42](https://www.youtube.com/watch?v=5qebaD9VwaY&t=4662s)]* **In The News: TD Jakes's sermon on the valley of dry bones, reading Ezekiel 37 from the NIV: "Prophesy to the breath; prophesy, son of man, and say to it."** — See that? NIV version. That's by Rupert Murdoch. He owns the NIV version.
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[1:25:22](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5122s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[1:25:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5140s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -215,9 +215,9 @@ Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://w
 
 *[[1:28:14](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5294s)]* Do y'all notice something? After he read Ezekiel, he has no biblical reference to substantiate that these are the Jews. Not one verse. Now he's just talking. It's all garbage, it's all lies.
 
-*[[1:29:15](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5355s)]* **In The News: TD Jakes: "The Ezekiel 37 is fulfilled in 1948 when God brings back those bones."** — God didn't do that. The League of Nations did that. And that damn six-pointed hexagram, you could find that in the Kabbalah. It's a symbol of witchcraft, it's an idolatrous symbol, and it's not a biblical symbol of God.
+*[[1:29:34](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5374s)]* **In The News: TD Jakes: "The Ezekiel 37 is fulfilled in 1948 when God brings back those bones."** — God didn't do that. The League of Nations did that. And that damn six-pointed hexagram, you could find that in the Kabbalah. It's a symbol of witchcraft, it's an idolatrous symbol, and it's not a biblical symbol of God.
 
-**[2 Corinthians 2:17](/bible/2-corinthians/2#v17)**  *[[1:32:00](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5520s)]*
+**[2 Corinthians 2:17](/bible/2-corinthians/2#v17)**  *[[1:32:52](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5572s)]*
 
 - These Christian pastors, they work for the devil, let me tell you straight. They work for the damned devil.
 
@@ -226,7 +226,7 @@ Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://w
 - For we are not as many, which corrupt the word of God: We are not like these Christians that corrupt the word of God. We are not like so-called Jewish people, which corrupt the word of God. They all corrupt the Bible. That's what they do. As soon as they open their mouth, they speak lies.
 
 
-**[Jeremiah 9:3-5](/bible/jeremiah/9#v3)**  *[[1:32:52](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5572s)]*
+**[Jeremiah 9:3-5](/bible/jeremiah/9#v3)**  *[[1:33:43](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5623s)]*
 
 > <sup>[3](/bible/jeremiah/9#v3)</sup> And they bend their tongues like their bow for lies: but they are not valiant for the truth upon the earth; for they proceed from evil to evil, and they know not me, saith the Lord.
 
@@ -251,7 +251,7 @@ Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://w
 - And they will deceive every one his neighbour: That's what we just witnessed on the TV: deceiving their neighbors, lying with no scriptural evidence. You're going to read Ezekiel 37 and just say, oh yeah, that's them, because of bones?
 
 
-**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:35:27](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5727s)]*
+**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:36:18](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5778s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -266,11 +266,11 @@ Reading from the book *History of the Israelitish Nation*  *[[1:10:46](https://w
 - They are shepherds that cannot understand: These shepherds cannot understand the Bible, cannot understand the word of God. You're going to see the worst atrocities happen to our people, but you're going to give it to the so-called Jewish man that engineered the slave trade, had slaves, beat us, ripped us, raped us, and you're going to talk about their little six million, compared to our over 100 million? Are you insane?
 
 
-*[[1:37:53](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5873s)]* **In The News: TD Jakes, again: "Still to this day are scattered in many parts of the world, from Australia to New Zealand to Europe."** — Did he say Australia? Stop right there. He said Australia and New Zealand. Because they went to Australia, that's what he said.
+*[[1:38:44](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5924s)]* **In The News: TD Jakes, again: "Still to this day are scattered in many parts of the world, from Australia to New Zealand to Europe."** — Did he say Australia? Stop right there. He said Australia and New Zealand. Because they went to Australia, that's what he said.
 
 <div class="reading">
 
-Reading from the article "History of the Jews in Australia"  *[[1:38:50](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5930s)]*
+Reading from the article "History of the Jews in Australia"  *[[1:39:43](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5983s)]*
 
 > The first Jews known to have come to Australia came as convicts transported to Botany Bay in 1788 aboard the First Fleet that established the first European settlement on the continent, on the site of present day Sydney.
 
@@ -283,16 +283,16 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 </div>
 
 
-*[[1:39:47](https://www.youtube.com/watch?v=5qebaD9VwaY&t=5987s)]* **In The News: The video on the genocide in Australia: "A government report in the 1850s spoke of the success of poisoning Aborigines."** — Wait, stop. What year did you say? 1850. Who was already there from 1788? Let's see what these Jewish people did to the Aborigines of Australia.
+*[[1:40:36](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6036s)]* **In The News: The video on the genocide in Australia: "A government report in the 1850s spoke of the success of poisoning Aborigines."** — Wait, stop. What year did you say? 1850. Who was already there from 1788? Let's see what these Jewish people did to the Aborigines of Australia.
 
-**[Micah 2:2](/bible/micah/2#v2)**  *[[1:43:31](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6211s)]*
+**[Micah 2:2](/bible/micah/2#v2)**  *[[1:44:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6280s)]*
 
 > <sup>[2](/bible/micah/2#v2)</sup> And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage.
 
 - And they covet fields, and take them by violence: Meaning fields, meaning lands. How did they get Australia? By violence. That's how they got Australia. And you said, oh, it was the white people. We already just proved Jewish people, they were amongst their brothers doing that evil to the Australians.
 
 
-**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[1:45:21](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6321s)]*
+**[Habakkuk 1:6-11](/bible/habakkuk/1#v6)**  *[[1:45:31](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6331s)]*
 
 > <sup>[6](/bible/habakkuk/1#v6)</sup> For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.
 
@@ -331,11 +331,11 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - Imputing this his power unto his god: His god is that white image of Jesus. That's his god, not the God of the Bible.
 
 
-*[[1:50:48](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6648s)]* **In The News: The video on blackface in New Zealand: six members of a local Lions Club dressed as black and white minstrels for their float in the Taranaki A&P show parade** — Because the Jews went to New Zealand too. That's what TD Jakes said: they went to Australia, and they also went to New Zealand.
+*[[1:51:05](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6665s)]* **In The News: The video on blackface in New Zealand: six members of a local Lions Club dressed as black and white minstrels for their float in the Taranaki A&P show parade** — Because the Jews went to New Zealand too. That's what TD Jakes said: they went to Australia, and they also went to New Zealand.
 
-*[[1:55:18](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6918s)]* **In The News: The video: "Dutch people dress up like this during Christmas season to remember a fictional dude called Black Pete."** — Now she said a fictional dude. This is based on actual history. When the whites conquered us as the Moors, the Christians, they took us down. That's what Black Pete symbolizes. That's why he's dressed like that. And the white man conquered us, and they have him as Saint Nick, or so-called Santa Claus. This is all historic.
+*[[1:55:32](https://www.youtube.com/watch?v=5qebaD9VwaY&t=6932s)]* **In The News: The video: "Dutch people dress up like this during Christmas season to remember a fictional dude called Black Pete."** — Now she said a fictional dude. This is based on actual history. When the whites conquered us as the Moors, the Christians, they took us down. That's what Black Pete symbolizes. That's why he's dressed like that. And the white man conquered us, and they have him as Saint Nick, or so-called Santa Claus. This is all historic.
 
-**[Ezekiel 36:33-36](/bible/ezekiel/36#v33)**  *[[2:01:32](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7292s)]*
+**[Ezekiel 36:33-36](/bible/ezekiel/36#v33)**  *[[2:01:45](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7305s)]*
 
 > <sup>[33](/bible/ezekiel/36#v33)</sup> Thus saith the Lord God; In the day that I shall have cleansed you from all your iniquities I will also cause you to dwell in the cities, and the wastes shall be builded.
 
@@ -354,7 +354,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - I the LORD build the ruined places: See, not the League of Nations is gonna do it, the America and the Britain, but the Lord's gonna do it, and it's gonna be obvious this is God's doing. So those people over the land: TD Jakes, you're wrong, you're mistaken. Stop the lie.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:03:14](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7394s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:03:35](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7415s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -367,7 +367,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - And they shall rule over their oppressors: That proves that those are not the people. What oppressors are they ruling over? They're the oppressors. So the Bible prophecy has yet to be fulfilled.
 
 
-**[Ezekiel 35:7](/bible/ezekiel/35#v7)**  *[[2:04:45](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7485s)]*
+**[Ezekiel 35:7](/bible/ezekiel/35#v7)**  *[[2:05:17](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7517s)]*
 
 > <sup>[7](/bible/ezekiel/35#v7)</sup> Thus will I make mount Seir most desolate, and cut off from it him that passeth out and him that returneth.
 
@@ -382,7 +382,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - And cut off from it him that passeth out and him that returneth: Meaning what? God's going to destroy the, the Caucasians. That's what he's saying.
 
 
-**[Ezekiel 35:9-12](/bible/ezekiel/35#v9)**  *[[2:05:47](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7547s)]*
+**[Ezekiel 35:9-12](/bible/ezekiel/35#v9)**  *[[2:06:20](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7580s)]*
 
 > <sup>[9](/bible/ezekiel/35#v9)</sup> I will make thee perpetual desolations, and thy cities shall not return: and ye shall know that I am the Lord.
 
@@ -411,7 +411,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - Saying, They are laid desolate, they are given us to consume: See that? They said this land is desolate, it has been given us to take it. The Israelites are not in the land, we can take it. That's what they did in 1948. State of Israel is born. That's how they took the land as the Jews. And they have fooled and deceived the entire planet earth.
 
 
-**[Ezekiel 35:14-15](/bible/ezekiel/35#v14)**  *[[2:10:41](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7841s)]*
+**[Ezekiel 35:14-15](/bible/ezekiel/35#v14)**  *[[2:11:22](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7882s)]*
 
 > <sup>[14](/bible/ezekiel/35#v14)</sup> Thus saith the Lord God; When the whole earth rejoiceth, I will make thee desolate.
 
@@ -424,16 +424,16 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - O mount Seir, and all Idumea, even all of it: Idumea, Greek name of Edom. So the Bible's telling you Edom would take the land of Israel. That's what God has prophesied.
 
 
-*[[2:12:25](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7945s)]* So TD Jakes says that the valley of dry bones represents the white man who suffered allegedly six million, but the Bible teaches us that we must read the Bible how? Precept upon precept. The valley of dry bones symbolizes the destruction of the 12 tribes of Israel, and guess what? The Bible describes the destruction of the 12 tribes of Israel. Let's go to Deuteronomy 28. It describes the valley of dry bones in detail.
+*[[2:13:16](https://www.youtube.com/watch?v=5qebaD9VwaY&t=7996s)]* So TD Jakes says that the valley of dry bones represents the white man who suffered allegedly six million, but the Bible teaches us that we must read the Bible how? Precept upon precept. The valley of dry bones symbolizes the destruction of the 12 tribes of Israel, and guess what? The Bible describes the destruction of the 12 tribes of Israel. Let's go to Deuteronomy 28. It describes the valley of dry bones in detail.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[2:13:29](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8009s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[2:13:57](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8037s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - That all these curses shall come upon thee, and overtake thee: So these are the curses that will come upon the Israelites, the Jews, for breaking God's commandments.
 
 
-**[Deuteronomy 28:32-34](/bible/deuteronomy/28#v32)**  *[[2:14:23](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8063s)]*
+**[Deuteronomy 28:32-34](/bible/deuteronomy/28#v32)**  *[[2:14:19](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8059s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -450,7 +450,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - So that thou shalt be mad for the sight of thine eyes which thou shalt see: So when you see these things, brothers and sisters, you're supposed to be mad. That's how TD Jakes is supposed to, but he's not mad when he sees the oppression and atrocities on his own people. You're supposed to have a love for your race first and foremost.
 
 
-**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[2:18:00](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8280s)]*
+**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[2:19:03](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8343s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
@@ -465,7 +465,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - For under the whole heaven hath not been done as hath been done upon Jerusalem: You hear that? Y'all hear that? So now we must go back. Let's read about this evil in the law of Moses.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:20:27](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8427s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:20:44](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8444s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -474,7 +474,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - And he shall put a yoke of iron upon thy neck, until he have destroyed thee: So TD Jakes, my brother, I want you to show us historically where the so-called Israelis or the so-called Jewish people has yokes of iron on their necks like this. These are young men, 15 years old, 16 years old, with what? Yokes of iron. And this was in Zanzibar. So what we're showing you, our brother TD Jakes, is that you've done nothing but lie when you open your fat mouth.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:24:08](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8648s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:24:22](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8662s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -483,7 +483,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - And there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone: So it's telling you the Israelites would lose their identities and worship foreign gods. That proves that white man is not the Jew according to the Bible. Do y'all understand that? So when we were taken from the east coast of Africa and taken to Pakistan, Saudi Arabia, India, Sri Lanka, we worship gods like Allah. So from the west coast and centrally, took us throughout the Americas, from Canada, North America, Central America, South America, and what do we worship? False gods: a false Jesus, a white Jesus and white Mary. They forced us to worship, and they beat us and killed us if we didn't worship these false gods.
 
 
-**[James 1:1](/bible/james/1#v1)**  *[[2:26:03](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8763s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[2:26:51](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8811s)]*
 
 - Oh, that's the Old Testament. The Israelites were scattered, they're not scattered now, they're back in the land. Oh really? Let's read the New Testament.
 
@@ -492,7 +492,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - To the twelve tribes which are scattered abroad: Do you see that, New Testament Christians? It said to the 12 tribes which are scattered abroad. This is why we need help to reach our brothers and sisters. I'm talking to you, Nick Cannon. You're supposed to help the Israelites raise and resurrect our people.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:26:54](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8814s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:27:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=8860s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -501,7 +501,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - And no man shall buy you: When it says no man shall buy you, mean no man shall save you from the curses of God. No man shall save you from the oppression that God put us through. So what are we reading or looking at? Bible prophecy come to pass.
 
 
-**[Ezekiel 37:10-12](/bible/ezekiel/37#v10)**  *[[2:31:27](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9087s)]*
+**[Ezekiel 37:10-12](/bible/ezekiel/37#v10)**  *[[2:32:10](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9130s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
@@ -518,7 +518,7 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - I will open your graves, and cause you to come up out of your graves: Some of your graves have the tombstone that says Baptist on it. Some of your graves have the tombstone that says Islam on it. Those are tombs that our people are coming out of.
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:33:08](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9188s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:33:42](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9222s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -531,11 +531,11 @@ Reading from the article "History of the Jews in Australia"  *[[1:38:50](https:/
 - And they ascended up to heaven in a cloud: So when did this happen to the white man that claims he's a Jew? When did he ascend up to heaven? He's not the prophetic Israelites at all.
 
 
-*[[2:34:45](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9285s)]* And our brothers and sisters in the Nation of Islam, y'all better come up out of that. You cannot mix apples and oranges. You cannot mix the Koran with the Holy Bible. You cannot mix Islam with the Israelites. You got to come 100 as the Israelites. Don't play games with the God of Abraham, Isaac and Jacob.
+*[[2:35:02](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9302s)]* And our brothers and sisters in the Nation of Islam, y'all better come up out of that. You cannot mix apples and oranges. You cannot mix the Koran with the Holy Bible. You cannot mix Islam with the Israelites. You got to come 100 as the Israelites. Don't play games with the God of Abraham, Isaac and Jacob.
 
 <div class="reading">
 
-Reading from the article "The Simon Wiesenthal Center: A House Built on Lies", FinalCall.com  *[[2:35:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9340s)]*
+Reading from the article "The Simon Wiesenthal Center: A House Built on Lies", FinalCall.com  *[[2:36:33](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9393s)]*
 
 > Minister Farrakhan has now challenged the very identity of those who have called themselves the chosen people of God.
 
@@ -548,11 +548,11 @@ Reading from the article "The Simon Wiesenthal Center: A House Built on Lies", F
 </div>
 
 
-*[[2:41:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9700s)]* **In The News: Abraham Cooper, in the video "Jewish leaders condemn hurtful words": "When you see things through the lens of race, bad things are going to happen."** — When they say bad things are going to happen: we're going to destroy your life, we're going to destroy your jobs, whatever you got, we'll try our best to take it from you. That's what he means: bad things will happen to you.
+*[[2:42:03](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9723s)]* **In The News: Abraham Cooper, in the video "Jewish leaders condemn hurtful words": "When you see things through the lens of race, bad things are going to happen."** — When they say bad things are going to happen: we're going to destroy your life, we're going to destroy your jobs, whatever you got, we'll try our best to take it from you. That's what he means: bad things will happen to you.
 
 <div class="reading">
 
-Reading from the article in the Jewish News of Northern California  *[[2:43:34](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9814s)]*
+Reading from the article in the Jewish News of Northern California  *[[2:44:22](https://www.youtube.com/watch?v=5qebaD9VwaY&t=9862s)]*
 
 > In its March 8 issue, the Hilltop newspaper lambasted the Anti-Defamation League for allegedly spying on black leaders, including Dr. Martin Luther King Jr.
 
@@ -561,7 +561,7 @@ Reading from the article in the Jewish News of Northern California  *[[2:43:34](
 </div>
 
 
-**[Sirach 12:10](/bible/sirach/12#v10)**  *[[2:47:16](https://www.youtube.com/watch?v=5qebaD9VwaY&t=10036s)]*
+**[Sirach 12:10](/bible/sirach/12#v10)**  *[[2:48:05](https://www.youtube.com/watch?v=5qebaD9VwaY&t=10085s)]*
 
 - They wanted Farrakhan to speak against Khalid Muhammad.
 
@@ -570,7 +570,7 @@ Reading from the article in the Jewish News of Northern California  *[[2:43:34](
 - Never trust thine enemy: See that? Never trust them, God says. They're marching with you: oh, these are our white allies. They're not your allies, they're your enemies, spying on you.
 
 
-**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[2:53:14](https://www.youtube.com/watch?v=5qebaD9VwaY&t=10394s)]*
+**[Zechariah 9:6](/bible/zechariah/9#v6)**  *[[2:53:43](https://www.youtube.com/watch?v=5qebaD9VwaY&t=10423s)]*
 
 - That's Zechariah 9:6, in case you think I'm cussing. Oh, why is the bishop cussing? You're not supposed to cuss. It's in the Bible. It's a biblical word.
 
@@ -585,7 +585,7 @@ Reading from the article in the Jewish News of Northern California  *[[2:43:34](
 
 *[[3:05:14](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11114s)]* **In The News: The video on the death of a 19-year-old African Hebrew woman while serving in the Israel Defense Forces** — So she's African-American. Her family moved out there to Dimona. When you go out there, you have to be in their military. Now, we're not against our brothers and sisters in Dimona, but you gotta organize and love your people above any other race. You don't stand by the oppressor.
 
-**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[3:13:38](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11618s)]*
+**[Zechariah 11:4-5](/bible/zechariah/11#v4)**  *[[3:14:10](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11650s)]*
 
 - This is why we got to hold on to the Bible for our dear lives. That's all we got. You're looking for justice from a race that hates you, and God said they have a perpetual hatred against us.
 
@@ -602,7 +602,7 @@ Reading from the article in the Jewish News of Northern California  *[[2:43:34](
 
 <div class="reading">
 
-Reading from Jay Electronica's post  *[[3:16:05](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11765s)]*
+Reading from Jay Electronica's post  *[[3:16:11](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11771s)]*
 
 > Sit down with the Honorable Louis Farrakhan or the executive council of the NOI and defend your claims and prove us wrong. We are indeed the true children of Israel, and you are an impostor and birthright stealer as described in the scriptures.
 
@@ -613,7 +613,7 @@ Reading from Jay Electronica's post  *[[3:16:05](https://www.youtube.com/watch?v
 
 <div class="reading">
 
-Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry with Rothschild, synagogue of Satan lyrics"  *[[3:17:07](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11827s)]*
+Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry with Rothschild, synagogue of Satan lyrics"  *[[3:17:42](https://www.youtube.com/watch?v=5qebaD9VwaY&t=11862s)]*
 
 > Pete Rosenberg, a Jewish radio personality who appears on multiple rap and sports shows, took issue with the lines. At first he tweeted about a different reference Electronica made to the synagogue of Satan, one of multiple phrases from the New Testament that has prompted theological debate throughout history.
 
@@ -637,14 +637,14 @@ Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry wit
 - Which say they are Jews, and are not, but are the synagogue of Satan: That's what Christ said. That's what Yeshua said. Hey, put that in your pipe and smoke it.
 
 
-**[Deuteronomy 28:65](/bible/deuteronomy/28#v65)**  *[[3:22:49](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12169s)]*
+**[Deuteronomy 28:65](/bible/deuteronomy/28#v65)**  *[[3:23:39](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12219s)]*
 
 > <sup>[65](/bible/deuteronomy/28#v65)</sup> And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind:
 
 - And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: See, we think about it just in the American context. Some of y'all been treated real good by white folks: I ain't got no problem, white man, you all been good to me, you gave me a good job, pension and all that. But you got to think outside the box. Think of your people as a whole, not just in America either. We got to think global.
 
 
-**[Matthew 28:19](/bible/matthew/28#v19)**  *[[3:24:32](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12272s)]*
+**[Matthew 28:19](/bible/matthew/28#v19)**  *[[3:25:09](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12309s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
@@ -655,7 +655,7 @@ Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry wit
 - Do y'all realize that IUIC is the only camp that's trying to reach our people in all nations? I want you to understand the work we're trying to do.
 
 
-**[Isaiah 59:9](/bible/isaiah/59#v9)**  *[[3:26:55](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12415s)]*
+**[Isaiah 59:9](/bible/isaiah/59#v9)**  *[[3:27:42](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12462s)]*
 
 > <sup>[9](/bible/isaiah/59#v9)</sup> Therefore is judgment far from us, neither doth justice overtake us: we wait for light, but behold obscurity; for brightness, but we walk in darkness.
 
@@ -664,7 +664,7 @@ Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry wit
 - We wait for light, but behold obscurity: Every time we wait for light, meaning justice, some confusion comes out. They see evil happens and they'll go, oh, I apologize, like Chase Bank. But no, you got to show acts behind your apologies. There's no acts. So-called white man gets reparations from France, he gets reparations from Germany, from England and America. No, no, no, we'll give you a job. And nobody sees nothing wrong with this.
 
 
-**[Isaiah 59:14-19](/bible/isaiah/59#v14)**  *[[3:30:17](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12617s)]*
+**[Isaiah 59:14-19](/bible/isaiah/59#v14)**  *[[3:31:40](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12700s)]*
 
 > <sup>[14](/bible/isaiah/59#v14)</sup> And judgment is turned away backward, and justice standeth afar off: for truth is fallen in the street, and equity cannot enter.
 
@@ -697,7 +697,7 @@ Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry wit
 - When the enemy shall come in like a flood, the Spirit of the LORD shall lift up a standard against him: So I know y'all all know now, this is spiritual war, and this white man is going to come against us. The Lord's only going to let this man do but so much to us. Oh, he's going to come hard on us, but don't fear and don't worry. Everybody understand that?
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[3:34:13](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12853s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[3:34:48](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12888s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -706,7 +706,7 @@ Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry wit
 - Which keep the commandments of God, and have the testimony of Jesus Christ: And the testimony of Jesus Christ, the black Messiah. That's the prophecy of what's going to happen.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[3:35:44](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12944s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[3:36:33](https://www.youtube.com/watch?v=5qebaD9VwaY&t=12993s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -721,7 +721,7 @@ Reading from the Times of Israel article "Rapper sparks anti-Semitism outcry wit
 
 ## In Closing
 
-*[[3:38:09](https://www.youtube.com/watch?v=5qebaD9VwaY&t=13089s)]* So with that, we give our praises to the Lord. All praises. We want y'all to read the Bible instead. How about that? Read the Bible. All right, all praises to the Lord. All praises.
+*[[3:38:12](https://www.youtube.com/watch?v=5qebaD9VwaY&t=13092s)]* So with that, we give our praises to the Lord. All praises. We want y'all to read the Bible instead. How about that? Read the Bible. All right, all praises to the Lord. All praises.
 
 ---
 

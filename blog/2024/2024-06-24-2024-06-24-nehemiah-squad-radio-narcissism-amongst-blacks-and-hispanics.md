@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 
 ## Scriptures Opened
 
-**[Sirach 25:13](/bible/sirach/25#v13)**  *[[33:31](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2011s)]*
+**[Sirach 25:13](/bible/sirach/25#v13)**  *[[34:22](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2062s)]*
 
 > <sup>[13](/bible/sirach/25#v13)</sup> Give me any plague, but the plague of the heart: and any wickedness, but the wickedness of a woman:
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - The narcissist is self-centered and not worried about everybody else's emotions; your mind is so torn up you tear up your whole environment, your house, your whole life.
 
 
-**[Sirach 38:1](/bible/sirach/38#v1)**  *[[35:48](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2148s)]*
+**[Sirach 38:1](/bible/sirach/38#v1)**  *[[36:35](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2195s)]*
 
 > <sup>[1](/bible/sirach/38#v1)</sup> Honour a physician with the honour due unto him for the uses which ye may have of him: for the Lord hath created him.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Just like you get your heart, liver and bones checked, you've got to get your mind checked. Sometimes we have to pressure each other to make this happen.
 
 
-**[2 Esdras 7:69](/bible/2-esdras/7#v69)**  *[[46:19](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2779s)]*
+**[2 Esdras 7:69](/bible/2-esdras/7#v69)**  *[[48:18](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2898s)]*
 
 > <sup>[69](/bible/2-esdras/7#v69)</sup> And being judge, if he should not forgive them that are cured with his word, and put out the multitude of contentions,
 
@@ -53,7 +53,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - If you measure yourself by your own mind you'll always counsel yourself to please yourself. Only a power higher than myself, God, can tell me that what I was doing was wrong.
 
 
-**[Proverbs 21:2](/bible/proverbs/21#v2)**  *[[49:27](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=2967s)]*
+**[Proverbs 21:2](/bible/proverbs/21#v2)**  *[[50:37](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3037s)]*
 
 > <sup>[2](/bible/proverbs/21#v2)</sup> Every way of a man is right in his own eyes: but the Lord pondereth the hearts.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - A lion raised in a zoo still has his nature but jumps through the hoop for the zookeeper. Our nature is biblical, and we've been taken away from it in slavery, Jim Crow, the Black Codes, the 13th Amendment. Trauma is passed down through generations, and we've had generations of trauma without any therapy.
 
 
-**[Psalms 4:4](/bible/psalms/4#v4)**  *[[53:33](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3213s)]*
+**[Psalms 4:4](/bible/psalms/4#v4)**  *[[54:00](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3240s)]*
 
 > <sup>[4](/bible/psalms/4#v4)</sup> Stand in awe, and sin not: commune with your own heart upon your bed, and be still. Selah.
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Perspective is everything. Move your mind from a solo sport to a team sport: think about your family and your nation. If my family is successful, that's success. What's telling you right and wrong has to be something higher than us, because the heart is desperately wicked.
 
 
-**[2 Esdras 14:14-15](/bible/2-esdras/14#v14)**  *[[57:42](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3462s)]*
+**[2 Esdras 14:14-15](/bible/2-esdras/14#v14)**  *[[59:00](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3540s)]*
 
 > <sup>[14](/bible/2-esdras/14#v14)</sup> Let go from thee mortal thoughts, cast away the burdens of man, put off now the weak nature,
 >
@@ -86,7 +86,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Set aside the heavy thoughts, the molestation, thinking your parents don't love you, all the things from when you were young that you hold on to. Get away from that, and if that means getting some help from the doctor, do it.
 
 
-**[Sirach 38:3-7](/bible/sirach/38#v3)**  *[[1:01:33](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3693s)]*
+**[Sirach 38:3-7](/bible/sirach/38#v3)**  *[[1:01:39](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3699s)]*
 
 > <sup>[3](/bible/sirach/38#v3)</sup> The skill of the physician shall lift up his head: and in the sight of great men he shall be in admiration.
 >
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Don't ask whether you should stop taking what your doctor prescribed: praying, fasting and medicine.
 
 
-**[Romans 1:28-32](/bible/romans/1#v28)**  *[[1:03:44](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3824s)]*
+**[Romans 1:28-32](/bible/romans/1#v28)**  *[[1:04:21](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3861s)]*
 
 > <sup>[28](/bible/romans/1#v28)</sup> And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;
 >
@@ -130,7 +130,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Have pleasure in them that do them: we aren't doing anything to correct our people, we diagnose them with ADHD. When you live with a narcissist so long you become accustomed to that behavior and start to behave that way too.
 
 
-**[1 John 3:15](/bible/1-john/3#v15)**  *[[1:06:02](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3962s)]*
+**[1 John 3:15](/bible/1-john/3#v15)**  *[[1:06:07](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=3967s)]*
 
 > <sup>[15](/bible/1-john/3#v15)</sup> Whosoever hateth his brother is a murderer: and ye know that no murderer hath eternal life abiding in him.
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - We deal with these spirits because we do not retain God in our knowledge: we don't keep the commandments and don't know who we are.
 
 
-**[2 Timothy 3:1-5](/bible/2-timothy/3#v1)**  *[[1:12:33](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=4353s)]*
+**[2 Timothy 3:1-5](/bible/2-timothy/3#v1)**  *[[1:13:29](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=4409s)]*
 
 - Lovers of their own selves, to the point where you don't even care about your kids. We've got nothing but fathers in here; you can't even picture that.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 
 
-**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:17:39](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=4659s)]*
+**[1 Corinthians 6:9-11](/bible/1-corinthians/6#v9)**  *[[1:18:37](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=4717s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 >
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - My perspective used to be get rich or die trying; now it's be content with what you've got. I used to see an enemy wearing a certain color; now I don't care what he's wearing or where he's from, that's my brother.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:22:13](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=4933s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:22:52](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=4972s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 >
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Murders: he said the overt narcissist thinks about murder, of himself or others. Deceit: running game, pretending you're somebody you're not. That was everything we just went through in five or six scriptures; the Bible is a true book.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:23:55](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5035s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:25:14](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5114s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - We can look 10, 20, 30 years clinically for a fix, but we'll grope at noonday as the blind, oppressed and spoiled even more until we come back to this. That's why we have to talk about these things with real people out there who are hurting.
 
 
-**[Sirach 30:21-24](/bible/sirach/30#v21)**  *[[1:26:48](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5208s)]*
+**[Sirach 30:21-24](/bible/sirach/30#v21)**  *[[1:27:12](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5232s)]*
 
 > <sup>[21](/bible/sirach/30#v21)</sup> Give not over thy mind to heaviness, and afflict not thyself in thine own counsel.
 >
@@ -227,7 +227,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - The narcissist is determined to bring down your esteem and destroy you, so you've got to love your own soul and comfort your heart. Sorrow has killed many; build yourself out of it, get in these scriptures and get around the brethren.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[1:29:02](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5342s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[1:29:08](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5348s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - With the temptation he makes a way to escape, and the way to escape is this book. If you do what is written you escape the symptoms of being a narcissist and have good success. We've tried everything else but keeping the commandments.
 
 
-**[Jeremiah 5:25](/bible/jeremiah/5#v25)**  *[[1:30:35](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5435s)]*
+**[Jeremiah 5:25](/bible/jeremiah/5#v25)**  *[[1:30:50](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5450s)]*
 
 > <sup>[25](/bible/jeremiah/5#v25)</sup> Your iniquities have turned away these things, and your sins have withholden good things from you.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - The two greatest commandments: love God and love your people, and the way to do those is to keep the commandments.
 
 
-**[Acts 5:12-16](/bible/acts/5#v12)**  *[[1:36:35](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5795s)]*
+**[Acts 5:12-16](/bible/acts/5#v12)**  *[[1:37:23](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5843s)]*
 
 > <sup>[12](/bible/acts/5#v12)</sup> And by the hands of the apostles were many signs and wonders wrought among the people; (and they were all with one accord in Solomon’s porch.
 >
@@ -266,14 +266,14 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - Throw in those prayers and honor the physician; then the Lord will allow the physician to help you when you're being sincere.
 
 
-**[Psalms 32:5](/bible/psalms/32#v5)**  *[[1:38:43](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=5923s)]*
+**[Psalms 32:5](/bible/psalms/32#v5)**  *[[1:40:10](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6010s)]*
 
 > <sup>[5](/bible/psalms/32#v5)</sup> I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the Lord; and thou forgavest the iniquity of my sin. Selah.
 
 - These issues can be fixed, but you have to acknowledge it, and part of that is acknowledging your sin. Once you acknowledge your sin and come to the Lord, he's going to heal you of all of it, the murderous tendencies, the violence.
 
 
-**[Daniel 9:3-5](/bible/daniel/9#v3)**  *[[1:40:25](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6025s)]*
+**[Daniel 9:3-5](/bible/daniel/9#v3)**  *[[1:41:11](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6071s)]*
 
 > <sup>[3](/bible/daniel/9#v3)</sup> And I set my face unto the Lord God, to seek by prayer and supplications, with fasting, and sackcloth, and ashes:
 >
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - We rebelled by departing from the Most High's precepts; when we left off loving our neighbors as ourselves, all the iniquity came in. The natural use of the woman is to get married, have children and establish a family, not to bounce from woman to woman.
 
 
-**[2 Corinthians 12:7-9](/bible/2-corinthians/12#v7)**  *[[1:45:47](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6347s)]*
+**[2 Corinthians 12:7-9](/bible/2-corinthians/12#v7)**  *[[1:46:03](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6363s)]*
 
 > <sup>[7](/bible/2-corinthians/12#v7)</sup> And lest I should be exalted above measure through the abundance of the revelations, there was given to me a thorn in the flesh, the messenger of Satan to buffet me, lest I should be exalted above measure.
 >
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 - My strength is made perfect in weakness: overcoming that weakness with the commandments shows the strength.
 
 
-**[Nehemiah 13:21](/bible/nehemiah/13#v21)**  *[[1:54:34](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6874s)]*
+**[Nehemiah 13:21](/bible/nehemiah/13#v21)**  *[[1:55:23](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6923s)]*
 
 > <sup>[21](/bible/nehemiah/13#v21)</sup> Then I testified against them, and said unto them, Why lodge ye about the wall? if ye do so again, I will lay hands on you. From that time forth came they no more on the sabbath.
 
@@ -322,7 +322,7 @@ tags: ["IUIC in the ClassRoom", "angels", "health", "mental-health", "prayer"]
 
 ## In Closing
 
-*[[1:43:34](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6214s)]* Let's have the conversation, then let's read about it, and really try to heal the people. We've all been healed from something, each one of us, and continue healing every day. You've got to acknowledge your sin and then seek change.
+*[[1:55:23](https://www.youtube.com/watch?v=UH6mWzOzJ2s&t=6923s)]* Let's have the conversation, then let's read about it, and really try to heal the people. We've all been healed from something, each one of us, and continue healing every day. You've got to acknowledge your sin and then seek change.
 
 ## Announcements & References
 

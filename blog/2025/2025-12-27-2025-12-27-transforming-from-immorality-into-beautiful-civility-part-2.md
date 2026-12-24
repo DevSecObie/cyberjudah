@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 
 ## Scriptures Opened
 
-**[Psalms 96:5](/bible/psalms/96#v5)**  *[[10:42](https://www.youtube.com/watch?v=6rbgmjYODZE&t=642s)]*
+**[Psalms 96:5](/bible/psalms/96#v5)**  *[[10:52](https://www.youtube.com/watch?v=6rbgmjYODZE&t=652s)]*
 
 > <sup>[5](/bible/psalms/96#v5)</sup> For all the gods of the nations are idols: but the Lord made the heavens.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
     Israel did not serve the Lord with joyfulness for the abundance of all things.
 
 
-**[Jeremiah 10:1](/bible/jeremiah/10#v1)**  *[[13:45](https://www.youtube.com/watch?v=6rbgmjYODZE&t=825s)]*
+**[Jeremiah 10:1](/bible/jeremiah/10#v1)**  *[[13:33](https://www.youtube.com/watch?v=6rbgmjYODZE&t=813s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 
 *[[18:50](https://www.youtube.com/watch?v=6rbgmjYODZE&t=1130s)]* **In The News: An encyclopedia entry on Sol Invictus, the unconquered sun god of the late Roman Empire, celebrated on December 25.** — Christmas is sun worship and has nothing to do with Christ.
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[29:27](https://www.youtube.com/watch?v=6rbgmjYODZE&t=1767s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[29:22](https://www.youtube.com/watch?v=6rbgmjYODZE&t=1762s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 
 *[[51:12](https://www.youtube.com/watch?v=6rbgmjYODZE&t=3072s)]* **In The News: An episode shown the day before titled 'Prison or Paradise'.** — Some marriages feel like prison, but marriage is meant to be paradise.
 
-**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[56:53](https://www.youtube.com/watch?v=6rbgmjYODZE&t=3413s)]*
+**[Isaiah 47:1](/bible/isaiah/47#v1)**  *[[57:23](https://www.youtube.com/watch?v=6rbgmjYODZE&t=3443s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 
 *[[1:05:45](https://www.youtube.com/watch?v=6rbgmjYODZE&t=3945s)]* **In The News: A reading from a slave-breaking manual on using the bullwhip to break the woman's resistance.** — The breaking process was aimed at the woman so the family would never be whole again.
 
-**[Genesis 3:9](/bible/genesis/3#v9)**  *[[1:13:39](https://www.youtube.com/watch?v=6rbgmjYODZE&t=4419s)]*
+**[Genesis 3:9](/bible/genesis/3#v9)**  *[[1:13:49](https://www.youtube.com/watch?v=6rbgmjYODZE&t=4429s)]*
 
 > <sup>[9](/bible/genesis/3#v9)</sup> And the Lord God called unto Adam, and said unto him, Where art thou?
 
@@ -108,7 +108,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
     Satan tempted Christ with bread, a high place and all the kingdoms of the world, the same way he showed Eve power over her husband.
 
 
-**[Judith 16:9](/bible/judith/16#v9)**  *[[1:27:40](https://www.youtube.com/watch?v=6rbgmjYODZE&t=5260s)]*
+**[Judith 16:9](/bible/judith/16#v9)**  *[[1:28:12](https://www.youtube.com/watch?v=6rbgmjYODZE&t=5292s)]*
 
 > <sup>[9](/bible/judith/16#v9)</sup> Her sandals ravished his eyes, her beauty took his mind prisoner, and the fauchion passed through his neck.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 - She knew the power of beauty and used it for a righteous cause, but men who are weak are taken by the same power.
 
 
-**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[1:31:39](https://www.youtube.com/watch?v=6rbgmjYODZE&t=5499s)]*
+**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[1:31:34](https://www.youtube.com/watch?v=6rbgmjYODZE&t=5494s)]*
 
 > <sup>[30](/bible/proverbs/31#v30)</sup> Favour is deceitful, and beauty is vain: but a woman that feareth the Lord, she shall be praised.
 
@@ -126,7 +126,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 - A plate of food and a pretty face will deceive a man who does not look for her spirit.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:39:11](https://www.youtube.com/watch?v=6rbgmjYODZE&t=5951s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:39:35](https://www.youtube.com/watch?v=6rbgmjYODZE&t=5975s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 - Whoso pleases God shall escape her, so do not rush the proving process.
 
 
-**[2 Esdras 7:6](/bible/2-esdras/7#v6)**  *[[1:59:20](https://www.youtube.com/watch?v=6rbgmjYODZE&t=7160s)]*
+**[2 Esdras 7:6](/bible/2-esdras/7#v6)**  *[[2:00:08](https://www.youtube.com/watch?v=6rbgmjYODZE&t=7208s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 - When Adam transgressed, the ways of this world became narrow and painful.
 
 
-**[1 Timothy 3:4](/bible/1-timothy/3#v4)**  *[[2:06:01](https://www.youtube.com/watch?v=6rbgmjYODZE&t=7561s)]*
+**[1 Timothy 3:4](/bible/1-timothy/3#v4)**  *[[2:06:03](https://www.youtube.com/watch?v=6rbgmjYODZE&t=7563s)]*
 
 > <sup>[4](/bible/1-timothy/3#v4)</sup> One that ruleth well his own house, having his children in subjection with all gravity;
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
 - If a man cannot rule his own house, he cannot take care of the church of God.
 
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[2:09:35](https://www.youtube.com/watch?v=6rbgmjYODZE&t=7775s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[2:10:28](https://www.youtube.com/watch?v=6rbgmjYODZE&t=7828s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "christ", "marriage-family", "satan", "the-law",
     If there be kindness, meekness and comfort in her tongue, her husband is not like other men.
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:43:06](https://www.youtube.com/watch?v=6rbgmjYODZE&t=9786s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:43:04](https://www.youtube.com/watch?v=6rbgmjYODZE&t=9784s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 

@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "war"]
 
 ## Introduction
 
-*[[0:14](https://www.youtube.com/watch?v=LLXXoFRS7Aw&t=14s)]* The Revolutionaries of Gad, from IUIC Raleigh, on Chief Red Cloud: the Oglala Lakota leader of Red Cloud's War, 1866 to 1868, against the US government's Bozeman Trail through the Powder River Country, and the Fort Laramie Treaty the government broke once it found gold. The words of his mouth were smoother than butter, but war was in his heart.
+*[[0:18](https://www.youtube.com/watch?v=LLXXoFRS7Aw&t=18s)]* The Revolutionaries of Gad, from IUIC Raleigh, on Chief Red Cloud: the Oglala Lakota leader of Red Cloud's War, 1866 to 1868, against the US government's Bozeman Trail through the Powder River Country, and the Fort Laramie Treaty the government broke once it found gold. The words of his mouth were smoother than butter, but war was in his heart.
 
 ## Scriptures Opened
 
-**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[1:22](https://www.youtube.com/watch?v=LLXXoFRS7Aw&t=82s)]*
+**[Deuteronomy 33:20](/bible/deuteronomy/33#v20)**  *[[1:17](https://www.youtube.com/watch?v=LLXXoFRS7Aw&t=77s)]*
 
 > <sup>[20](/bible/deuteronomy/33#v20)</sup> And of Gad he said, Blessed be he that enlargeth Gad: he dwelleth as a lion, and teareth the arm with the crown of the head.
 
@@ -37,7 +37,7 @@ tags: ["IUIC in the ClassRoom", "war"]
     And he provided the first part for himself, because there, in a portion of the lawgiver, was he seated; and he came with the heads of the people, he executed the justice of the Lord, and his judgments with Israel.
 
 
-**[Psalms 55:20](/bible/psalms/55#v20)**  *[[3:15](https://www.youtube.com/watch?v=LLXXoFRS7Aw&t=195s)]*
+**[Psalms 55:20](/bible/psalms/55#v20)**  *[[4:13](https://www.youtube.com/watch?v=LLXXoFRS7Aw&t=253s)]*
 
 > <sup>[20](/bible/psalms/55#v20)</sup> He hath put forth his hands against such as be at peace with him: he hath broken his covenant.
 

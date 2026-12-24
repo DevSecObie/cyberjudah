@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 
 ## Scriptures Opened
 
-**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[4:12](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=252s)]*
+**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[4:25](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=265s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -48,9 +48,9 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - and even now already is it in the world: Even at that time when this was written you had antichrist in the world. You have people that were against Christ, that you should not believe, and today we have them now manifest before our eyes. You are the Antichrist, because they give these people a platform to thrive and to grow and to deceive others.
 
 
-*[[11:20](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=680s)]* There's a lot of people here that are claiming to be in this truth, and the Bible says not to believe them. Don't believe them. So when I spoke last week on this Corona stuff, I didn't really speak my mind on it because of this, but I have to this week, because now people are going crazy with this.
+*[[11:16](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=676s)]* There's a lot of people here that are claiming to be in this truth, and the Bible says not to believe them. Don't believe them. So when I spoke last week on this Corona stuff, I didn't really speak my mind on it because of this, but I have to this week, because now people are going crazy with this.
 
-**[1 Corinthians 10:23-24](/bible/1-corinthians/10#v23)**  *[[12:34](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=754s)]*
+**[1 Corinthians 10:23-24](/bible/1-corinthians/10#v23)**  *[[12:48](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=768s)]*
 
 > <sup>[23](/bible/1-corinthians/10#v23)</sup> All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.
 
@@ -69,27 +69,27 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - When we come before you as teachers we're supposed to do things that are profitable, profitable to your spirit, to make you a better individual and to make it easier for you to walk through this evil world where there's been deception and lies told to us. So certain things I'm just not going into it, and it's gonna turn into a debate, and I'm gonna be wasting my time, my valuable saliva that I have for sincere callers, on you trying to show me how deep you are.
 
 
-*[[17:31](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=1051s)]* Where is this hysteria coming from, and why are people going crazy over this, because we don't see enough dead bodies around us? Why are people so nervous and scared, and we're not seeing no dead bodies? It's not like we're seeing people dropping in the street dying. It's the media. People are watching TV, people are watching YouTube. We're not going by what we see around us. We're not seeing a whole bunch of dead bodies. It's the media.
+*[[17:36](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=1056s)]* Where is this hysteria coming from, and why are people going crazy over this, because we don't see enough dead bodies around us? Why are people so nervous and scared, and we're not seeing no dead bodies? It's not like we're seeing people dropping in the street dying. It's the media. People are watching TV, people are watching YouTube. We're not going by what we see around us. We're not seeing a whole bunch of dead bodies. It's the media.
 
-*[[21:15](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=1275s)]* We got 48 people that died out of 327 million from this coronavirus; most of us don't know any of them. They said 12,000 people died from the flu last year. You know what they always say every year as soon as it gets cold: this is gonna be the worst flu season ever. So far this year, what's the number? We got a hundred and forty-four people, three times the amount of the coronavirus, and there's no hysteria.
+*[[22:15](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=1335s)]* We got 48 people that died out of 327 million from this coronavirus; most of us don't know any of them. They said 12,000 people died from the flu last year. You know what they always say every year as soon as it gets cold: this is gonna be the worst flu season ever. So far this year, what's the number? We got a hundred and forty-four people, three times the amount of the coronavirus, and there's no hysteria.
 
-*[[34:32](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=2072s)]* What's this obsession now with toilet paper? I've been on this earth all these years and never have I seen a shortage of toilet paper. I could understand the water, but the toilet paper, it's like Esau just said, look, let's short the toilet paper and watch how these react. I can understand the water, fine, yes, because we need that every day to live.
+*[[34:55](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=2095s)]* What's this obsession now with toilet paper? I've been on this earth all these years and never have I seen a shortage of toilet paper. I could understand the water, but the toilet paper, it's like Esau just said, look, let's short the toilet paper and watch how these react. I can understand the water, fine, yes, because we need that every day to live.
 
-*[[37:03](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=2223s)]* They created a game called coronavirus, so scared a little seven-year-old girl to the point where she don't want to go outside. So I'm like, the Scriptures tell you that Israel is just like that: they're like little kids. That's why the Scriptures call us lost sheep. That's why the scriptures say we have to be born again. It was only the media; she knew nothing about this until she started watching TV. If you look at the statistics of what's going on in the media, it doesn't match what you're seeing with your eyes.
+*[[36:50](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=2210s)]* They created a game called coronavirus, so scared a little seven-year-old girl to the point where she don't want to go outside. So I'm like, the Scriptures tell you that Israel is just like that: they're like little kids. That's why the Scriptures call us lost sheep. That's why the scriptures say we have to be born again. It was only the media; she knew nothing about this until she started watching TV. If you look at the statistics of what's going on in the media, it doesn't match what you're seeing with your eyes.
 
-*[[41:27](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=2487s)]* Mysteriously, the most highly infected places in all of the United States is ten minutes away from IUIC headquarters. Now I'm not saying, but I'm just saying, this is what's going on in New Rochelle. Every couple of hours, new update: okay, let's close Broadway, okay, let's close Disneyland, okay, let's close any gathering more than 500. It's just back-to-back media, media, media, media, media. Not something we can see with our own eyes.
+*[[42:02](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=2522s)]* Mysteriously, the most highly infected places in all of the United States is ten minutes away from IUIC headquarters. Now I'm not saying, but I'm just saying, this is what's going on in New Rochelle. Every couple of hours, new update: okay, let's close Broadway, okay, let's close Disneyland, okay, let's close any gathering more than 500. It's just back-to-back media, media, media, media, media. Not something we can see with our own eyes.
 
-*[[58:45](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=3525s)]* So now we make it 100% clear to you: I am not telling you not to worry. I'm not telling y'all just forget about it, just dismiss it. We can't, because just even if we don't believe what's going on with the people being sick, it's still having an effect on our job, where we live, on the stores that we shopping in, our travel. They're suspending travel. If the truck driver gets sick they won't let him transport stuff; next thing you know it'll affect the gas. So to a certain degree it is going to impact our lives. So although we know how the powers that be are, we still have to prepare ourself. Don't look at it from the hysteria that the media is causing; just look at it from spiritual eyes.
+*[[59:24](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=3564s)]* So now we make it 100% clear to you: I am not telling you not to worry. I'm not telling y'all just forget about it, just dismiss it. We can't, because just even if we don't believe what's going on with the people being sick, it's still having an effect on our job, where we live, on the stores that we shopping in, our travel. They're suspending travel. If the truck driver gets sick they won't let him transport stuff; next thing you know it'll affect the gas. So to a certain degree it is going to impact our lives. So although we know how the powers that be are, we still have to prepare ourself. Don't look at it from the hysteria that the media is causing; just look at it from spiritual eyes.
 
-*[[1:20:41](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=4841s)]* Now I know a lot of stuff. Most of the stuff I'm not gonna tell you, because of first Corinthians chapter 10 verse 23: all things are lawful for me, but all things are not expedient. If I take you down that path, for the stuff that I'm watching, the stuff that I've seen, some of y'all may leave this truth. This truth stabilized me from what I knew when I was in the conspiracy period, because when I knew all of that I was like, these people are unstoppable. But then I realize there is a black god in the skies that is going to shut them down.
+*[[1:20:56](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=4856s)]* Now I know a lot of stuff. Most of the stuff I'm not gonna tell you, because of first Corinthians chapter 10 verse 23: all things are lawful for me, but all things are not expedient. If I take you down that path, for the stuff that I'm watching, the stuff that I've seen, some of y'all may leave this truth. This truth stabilized me from what I knew when I was in the conspiracy period, because when I knew all of that I was like, these people are unstoppable. But then I realize there is a black god in the skies that is going to shut them down.
 
-*[[1:24:19](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5059s)]* I told somebody this week, when we was speaking, I said I don't care what's going on, they focus is to stop this truth. Finding out who the Israelites are is gonna bring forth the end of the world. This is God's plan; you cannot stop it. You cannot stop it. This is their greatest fear. It's not of me. I'm just a with a microphone that screams on Friday. I'm nothing. Your arms too short to box with God.
+*[[1:24:27](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5067s)]* I told somebody this week, when we was speaking, I said I don't care what's going on, they focus is to stop this truth. Finding out who the Israelites are is gonna bring forth the end of the world. This is God's plan; you cannot stop it. You cannot stop it. This is their greatest fear. It's not of me. I'm just a with a microphone that screams on Friday. I'm nothing. Your arms too short to box with God.
 
-*[[1:25:09](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5109s)]* I'm telling you right now, the scriptures say that the man of perdition, the man of sin, must be revealed. There's a evil force controlling this, and before God could bring destruction, like the Bible says, he must be revealed. Who is pushing it the most? The media. I don't want nobody saying Deacon Asaph said don't stock up on water. You'll be a fool not to at least say, you know what, let me prepare myself. I don't know how far the Most High will allow them to go.
+*[[1:26:00](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5160s)]* I'm telling you right now, the scriptures say that the man of perdition, the man of sin, must be revealed. There's a evil force controlling this, and before God could bring destruction, like the Bible says, he must be revealed. Who is pushing it the most? The media. I don't want nobody saying Deacon Asaph said don't stock up on water. You'll be a fool not to at least say, you know what, let me prepare myself. I don't know how far the Most High will allow them to go.
 
-*[[1:27:11](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5231s)]* I don't want you relax. I want you aware, but not in fear. And that's what I'm trying to do right now with these scriptures.
+*[[1:27:49](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5269s)]* I don't want you relax. I want you aware, but not in fear. And that's what I'm trying to do right now with these scriptures.
 
-**[Job 9:20-24](/bible/job/9#v20)**  *[[1:27:11](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5231s)]*
+**[Job 9:20-24](/bible/job/9#v20)**  *[[1:28:33](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5313s)]*
 
 > <sup>[20](/bible/job/9#v20)</sup> If I justify myself, mine own mouth shall condemn me: if I say, I am perfect, it shall also prove me perverse.
 
@@ -122,9 +122,9 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - where, and who is he: Who could you put in place that has a history of doing these abominable things on this earth, of selling human beings, of rape, rob, murder, not just to us, to everybody else on the face of the planet?
 
 
-*[[1:36:34](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5794s)]* We in the last days, and a lot of y'all are forgetting that. People still call: I want to join the Israelites. And I'm like, yo, you were Israelite; it's not something you join. The world is coming to an end and you need to wake up. You're not joining nothing. You finding out your heritage, your nationality, your culture. You're finding what God wants for you before he destroys this earth, before the wicked is taken off the planet. You are here to deliver your soul from the destruction to come, from the violence that's coming to this earth, and you still think you're joining a club.
+*[[1:37:29](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5849s)]* We in the last days, and a lot of y'all are forgetting that. People still call: I want to join the Israelites. And I'm like, yo, you were Israelite; it's not something you join. The world is coming to an end and you need to wake up. You're not joining nothing. You finding out your heritage, your nationality, your culture. You're finding what God wants for you before he destroys this earth, before the wicked is taken off the planet. You are here to deliver your soul from the destruction to come, from the violence that's coming to this earth, and you still think you're joining a club.
 
-**[Mark 13:28-33](/bible/mark/13#v28)**  *[[1:38:25](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5905s)]*
+**[Mark 13:28-33](/bible/mark/13#v28)**  *[[1:38:19](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=5899s)]*
 
 > <sup>[28](/bible/mark/13#v28)</sup> Now learn a parable of the fig tree; When her branch is yet tender, and putteth forth leaves, ye know that summer is near:
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - for ye know not when the time is: Take heed, watch and pray, not because you don't know when martial law is coming, not because you don't understand coronavirus, because there's a day talking about in the Bible when billions of people are going to burn and die. All we could do is speak based on the experience and understanding of the Scriptures that the Most High gave us to deliver your soul.
 
 
-**[Isaiah 22:1-14](/bible/isaiah/22#v1)**  *[[1:50:14](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=6614s)]*
+**[Isaiah 22:1-14](/bible/isaiah/22#v1)**  *[[1:50:35](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=6635s)]*
 
 > <sup>[1](/bible/isaiah/22#v1)</sup> The burden of the valley of vision. What aileth thee now, that thou art wholly gone up to the housetops?
 
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - Surely this iniquity shall not be purged from you till ye die: A lot of you, you cannot be saved. There's nothing we could do to fix you. No amount of teaching is gonna fix you, is what he's saying. It's because of your wickedness. It's because of your stirs and your tumultuous city and your joyous and your partying and not paying attention.
 
 
-**[Luke 21:5-28](/bible/luke/21#v5)**  *[[2:14:05](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=8045s)]*
+**[Luke 21:5-28](/bible/luke/21#v5)**  *[[2:14:16](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=8056s)]*
 
 > <sup>[5](/bible/luke/21#v5)</sup> And as some spake of the temple, how it was adorned with goodly stones and gifts, he said,
 >
@@ -347,11 +347,11 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - for your redemption draweth nigh: You're gonna be relieved. You're gonna be crying, you're gonna be saying, Lord, please take me up.
 
 
-*[[2:39:30](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=9570s)]* **Passover** — Remember, Passover is not this Monday, the next Monday. From day to day things are changing. Monday the 23rd, right at sundown, that's the date we got: we will be commencing with Passover. It's the commemorate when the Most High destroy the Egyptians that had us in captivity and gave us freedom, when he killed the firstborn of the Egyptians, and the Bible says for us to commemorate that and to honor it, because it was a great deliverance. When the first new moon appeared for this year, we count 14 days from that day, and that's how we came up with our date.
+*[[2:39:58](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=9598s)]* **Passover** — Remember, Passover is not this Monday, the next Monday. From day to day things are changing. Monday the 23rd, right at sundown, that's the date we got: we will be commencing with Passover. It's the commemorate when the Most High destroy the Egyptians that had us in captivity and gave us freedom, when he killed the firstborn of the Egyptians, and the Bible says for us to commemorate that and to honor it, because it was a great deliverance. When the first new moon appeared for this year, we count 14 days from that day, and that's how we came up with our date.
 
-*[[2:43:51](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=9831s)]* This week you should be getting all the leaven out of your house for cooking. We commemorate when we left in haste from the hands of the Egyptians, and the Most High delivered us, and destroyed our enemies.
+*[[2:44:10](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=9850s)]* This week you should be getting all the leaven out of your house for cooking. We commemorate when we left in haste from the hands of the Egyptians, and the Most High delivered us, and destroyed our enemies.
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[2:45:29](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=9929s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[2:46:07](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=9967s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -371,30 +371,30 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - therefore shall ye observe this day in your generations by an ordinance for ever: This right here says in our generations forever.
 
 
-**[Exodus 12:26-27](/bible/exodus/12#v26)**  *[[2:49:37](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10177s)]*
+**[Exodus 12:26-27](/bible/exodus/12#v26)**  *[[2:49:52](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10192s)]*
 
 > <sup>[26](/bible/exodus/12#v26)</sup> And it shall come to pass, when your children shall say unto you, What mean ye by this service?
 >
 > <sup>[27](/bible/exodus/12#v27)</sup> That ye shall say, It is the sacrifice of the Lord’s passover, who passed over the houses of the children of Israel in Egypt, when he smote the Egyptians, and delivered our houses. And the people bowed the head and worshipped.
 
 
-*[[2:50:21](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10221s)]* I would have been trembling the whole day, to hear something's gonna come through the city that I can't see, that's gonna start killing people by the thousands, and you're gonna hear screaming and yelling. Stay in your house and make sure you put blood on the door and just listen for the screams. Unbelievable, when you think about it.
+*[[2:50:58](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10258s)]* I would have been trembling the whole day, to hear something's gonna come through the city that I can't see, that's gonna start killing people by the thousands, and you're gonna hear screaming and yelling. Stay in your house and make sure you put blood on the door and just listen for the screams. Unbelievable, when you think about it.
 
-**[Exodus 12:12](/bible/exodus/12#v12)**  *[[2:51:08](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10268s)]*
+**[Exodus 12:12](/bible/exodus/12#v12)**  *[[2:51:24](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10284s)]*
 
 > <sup>[12](/bible/exodus/12#v12)</sup> For I will pass through the land of Egypt this night, and will smite all the firstborn in the land of Egypt, both man and beast; and against all the gods of Egypt I will execute judgment: I am the Lord.
 
 - and against all the gods of Egypt I will execute judgment: Same thing right now in the United States of America. You've made up false images, false leaders and false gods, and the God of the Bible is going to prove to you that they're nothing. You're gonna have to bow down to the God of the Bible. That time is coming. I don't care how big your mouth is.
 
 
-**[Acts 7:22](/bible/acts/7#v22)**  *[[2:51:58](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10318s)]*
+**[Acts 7:22](/bible/acts/7#v22)**  *[[2:52:36](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10356s)]*
 
 > <sup>[22](/bible/acts/7#v22)</sup> And Moses was learned in all the wisdom of the Egyptians, and was mighty in words and in deeds.
 
 - And Moses was learned in all the wisdom of the Egyptians: Like a lot of you are very smart concerning the things of America, Moses is very smart concerning the things of the Egyptians.
 
 
-**[Exodus 12:30-34](/bible/exodus/12#v30)**  *[[2:53:31](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10411s)]*
+**[Exodus 12:30-34](/bible/exodus/12#v30)**  *[[2:53:40](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10420s)]*
 
 > <sup>[30](/bible/exodus/12#v30)</sup> And Pharaoh rose up in the night, he, and all his servants, and all the Egyptians; and there was a great cry in Egypt; for there was not a house where there was not one dead.
 
@@ -426,7 +426,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 
 *[[2:57:49](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10669s)]* What I want is what Paul want for them: to be saved. That's what I want. I don't want nobody to perish, even the one that speak evil of me. I don't get no satisfaction in seeing harm come to my brothers, but I know what the scriptures say: judgment must begin at the house of Israel first. So when I speak this way, is to make those brothers see, oh, this is serious.
 
-**[1 Corinthians 7:7-9](/bible/1-corinthians/7#v7)**  *[[3:01:27](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10887s)]*
+**[1 Corinthians 7:7-9](/bible/1-corinthians/7#v7)**  *[[3:01:34](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10894s)]*
 
 > <sup>[7](/bible/1-corinthians/7#v7)</sup> For I would that all men were even as I myself. But every man hath his proper gift of God, one after this manner, and another after that.
 
@@ -441,9 +441,9 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - for it is better to marry: It's better that you just get someone to satisfy your urge that's in this truth. A lot of you woman, hooking up with who's not in the truth: Most High is not gonna honor that relationship.
 
 
-*[[3:02:57](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10977s)]* Just because somebody showed you an Israelite, they didn't bring you in no truth. The truth is keeping God's laws. Stop being simple. If you're simple or you just don't have no males around you who can prove this brother, you bring them around men who can see what type of spirit he is. Just because you see the breaking down some scriptures and got some Hebrew name, the truth is to keep God's commandments. If they're not keeping the commandments, I don't care what they broke down. I don't care if when they read in the scriptures they sound like Moses, they're not in no truth if they're not keeping the commandments.
+*[[3:03:16](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=10996s)]* Just because somebody showed you an Israelite, they didn't bring you in no truth. The truth is keeping God's laws. Stop being simple. If you're simple or you just don't have no males around you who can prove this brother, you bring them around men who can see what type of spirit he is. Just because you see the breaking down some scriptures and got some Hebrew name, the truth is to keep God's commandments. If they're not keeping the commandments, I don't care what they broke down. I don't care if when they read in the scriptures they sound like Moses, they're not in no truth if they're not keeping the commandments.
 
-**[Exodus 12:8-9](/bible/exodus/12#v8)**  *[[3:07:30](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=11250s)]*
+**[Exodus 12:8-9](/bible/exodus/12#v8)**  *[[3:08:34](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=11314s)]*
 
 > <sup>[8](/bible/exodus/12#v8)</sup> And they shall eat the flesh in that night, roast with fire, and unleavened bread; and with bitter herbs they shall eat it.
 
@@ -456,7 +456,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - his head with his legs, and with the purtenance thereof: That's if you have a whole lamb, you cook it that way. Most of us, we don't have the facilities. Get some lamb from the store, put it in the oven, put it on a grill, and just roast it, and you could put salt on it.
 
 
-**[Numbers 9:10-11](/bible/numbers/9#v10)**  *[[3:13:52](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=11632s)]*
+**[Numbers 9:10-11](/bible/numbers/9#v10)**  *[[3:14:15](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=11655s)]*
 
 > <sup>[10](/bible/numbers/9#v10)</sup> Speak unto the children of Israel, saying, If any man of you or of your posterity shall be unclean by reason of a dead body, or be in a journey afar off, yet he shall keep the passover unto the Lord.
 
@@ -467,7 +467,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 - The fourteenth day of the second month: Because they gotta count from when the new moon appears, right? So when the next new moon appears, you count 14 days, and you got plenty of time as a truck driver to prepare. So there is a stipulation in here: if when the Passover comes you were unclean, you couldn't come around, or if you're traveling and you couldn't be there, there's a stipulation that you could keep it the following month.
 
 
-**[Matthew 10:37-38](/bible/matthew/10#v37)**  *[[3:29:04](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=12544s)]*
+**[Matthew 10:37-38](/bible/matthew/10#v37)**  *[[3:29:18](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=12558s)]*
 
 > <sup>[37](/bible/matthew/10#v37)</sup> He that loveth father or mother more than me is not worthy of me: and he that loveth son or daughter more than me is not worthy of me.
 
@@ -497,7 +497,7 @@ tags: ["IUIC in the ClassRoom", "media", "passover-feasts"]
 
 ## In Closing
 
-*[[3:39:25](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=13165s)]* Like I said, I don't know what to expect from next week. Meditate on what I said. Stop getting crazy over this Corona stuff. Shalom.
+*[[3:39:37](https://www.youtube.com/watch?v=F-ogDbSz-Eg&t=13177s)]* Like I said, I don't know what to expect from next week. Meditate on what I said. Stop getting crazy over this Corona stuff. Shalom.
 
 ---
 

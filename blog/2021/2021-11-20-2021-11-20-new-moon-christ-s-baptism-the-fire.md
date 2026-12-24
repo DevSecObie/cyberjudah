@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 
 ## Introduction
 
-*[[4:07](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=247s)]* Shalom, shalom, shalom, Israel. Happy Sabbath. Happy Sabbath to brothers and sisters online. Happy Sabbath to you brothers and sisters here in New York. But as you all know, tonight is the new moon, but also tonight is the seventh day Sabbath. The new moon happened to fall on the seventh day Sabbath.
+*[[4:09](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=249s)]* Shalom, shalom, shalom, Israel. Happy Sabbath. Happy Sabbath to brothers and sisters online. Happy Sabbath to you brothers and sisters here in New York. But as you all know, tonight is the new moon, but also tonight is the seventh day Sabbath. The new moon happened to fall on the seventh day Sabbath.
 
 ## Scriptures Opened
 
-*[[5:04](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=304s)]* **So can we cook today?** — I know some of you all might be new. You might ask yourself, okay, sir, feast day, so can we cook today? All right, on the seventh day Sabbath we can't cook. The new moon fell on the seventh day Sabbath, so we cannot cook. So on what feast day is there where you can cook? Because there is a feast day where you could cook. I'm talking about a feast day that fall on the Sabbath, a high holy day that fall on the Sabbath, where you can cook. It's the Passover. That's it right there. On the Passover you could cook the lamb. That's all you could cook.
+*[[5:06](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=306s)]* **So can we cook today?** — I know some of you all might be new. You might ask yourself, okay, sir, feast day, so can we cook today? All right, on the seventh day Sabbath we can't cook. The new moon fell on the seventh day Sabbath, so we cannot cook. So on what feast day is there where you can cook? Because there is a feast day where you could cook. I'm talking about a feast day that fall on the Sabbath, a high holy day that fall on the Sabbath, where you can cook. It's the Passover. That's it right there. On the Passover you could cook the lamb. That's all you could cook.
 
-**[Matthew 12:5](/bible/matthew/12#v5)**  *[[7:00](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=420s)]*
+**[Matthew 12:5](/bible/matthew/12#v5)**  *[[7:19](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=439s)]*
 
 > <sup>[5](/bible/matthew/12#v5)</sup> Or have ye not read in the law, how that on the sabbath days the priests in the temple profane the sabbath, and are blameless?
 
@@ -32,9 +32,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and are blameless: They had to do that. And they were blameless because why? They were keeping the law on the sabbath. So it's the same thing for the Passover. The Passover come, it fall on the Sabbath, we could kill that Passover lamb and cook it on that day, because we keeping the law. How do they profane the sabbath? When they do the sacrifice, the animals sacrifice, the burnt offering. So the only time we could cook is if the Passover fall on a Saturday, and the only thing we could cook is the lamb.
 
 
-*[[9:11](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=551s)]* **Christ baptism, the fire** — So let me get into the topic. The topic I'm going to touch on tonight is Christ, Christ baptism, the fire. A lot of time we deal with the different forms of baptism. We deal with Christ baptism, but sometimes we forget is another part of Christ baptism that we ain't went into yet, which is the fire. So that's what I'm going to touch on tonight.
+*[[9:39](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=579s)]* **Christ baptism, the fire** — So let me get into the topic. The topic I'm going to touch on tonight is Christ, Christ baptism, the fire. A lot of time we deal with the different forms of baptism. We deal with Christ baptism, but sometimes we forget is another part of Christ baptism that we ain't went into yet, which is the fire. So that's what I'm going to touch on tonight.
 
-**[Matthew 3:1-2](/bible/matthew/3#v1)**  *[[9:58](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=598s)]*
+**[Matthew 3:1-2](/bible/matthew/3#v1)**  *[[10:14](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=614s)]*
 
 > <sup>[1](/bible/matthew/3#v1)</sup> In those days came John the Baptist, preaching in the wilderness of Judea,
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
     So the only way you could know what sin is is by knowing God laws. So John the Baptist was not just dipping people head in water, but he was teaching them God laws and teaching them repentance. That's what John the Baptist was doing.
 
 
-**[Matthew 3:5-6](/bible/matthew/3#v5)**  *[[14:06](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=846s)]*
+**[Matthew 3:5-6](/bible/matthew/3#v5)**  *[[14:37](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=877s)]*
 
 > <sup>[5](/bible/matthew/3#v5)</sup> Then went out to him Jerusalem, and all Judea, and all the region round about Jordan,
 >
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
     So the baptism that's saving you is not John baptism. As I tell you, we always did water purification for uncleanness. So the baptism that saves you is not that, because you're gonna have a homosexual, gonna dip his head in water, he gonna come up, he's still homosexual. He just wet. You could be a thief, you dip your head in water, you come up, you will still be a thief. But what save you is this. That's what's going to save you, you having a good conscience towards God. You used to be a thief, and you know in your conscience that, listen, I don't do that no more. You used to be a homosexual or a lesbian, and your conscience, your mind, you like, okay, I don't do that no more. That's what's going save you, man.
 
 
-**[Matthew 3:6-10](/bible/matthew/3#v6)**  *[[22:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=1336s)]*
+**[Matthew 3:6-10](/bible/matthew/3#v6)**  *[[22:24](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=1344s)]*
 
 > <sup>[6](/bible/matthew/3#v6)</sup> And were baptized of him in Jordan, confessing their sins.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - is hewn down, and cast into the fire: Is hewn down is cut down and cast into the fire to burn up. Now I'm going to explain that fire right here a little later on.
 
 
-**[Matthew 3:11](/bible/matthew/3#v11)**  *[[27:37](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=1657s)]*
+**[Matthew 3:11](/bible/matthew/3#v11)**  *[[27:42](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=1662s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - he shall baptize you with the Holy Ghost, and with fire: Christ going baptize us with the Holy Ghost and with fire. It's the fire I want to get to, but I'm going to explain what the Holy Ghost is too, real quick, that we gonna be baptized with.
 
 
-**[John 14:15-18](/bible/john/14#v15)**  *[[29:59](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=1799s)]*
+**[John 14:15-18](/bible/john/14#v15)**  *[[30:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=1816s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
@@ -153,7 +153,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - I will not leave you comfortless: Christ said, I will come to you, I'm not going to leave you comfortless. Christ is the one that comforts us in this time when all the trials and tribulation we're going through.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[33:23](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2003s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[33:34](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2014s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and bring all things to your remembrance: So the Holy Ghost is the spirit of Christ, the keeping of the commandments in the spirit of Christ that dwelling in all of us.
 
 
-**[Acts 19:1-5](/bible/acts/19#v1)**  *[[35:04](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2104s)]*
+**[Acts 19:1-5](/bible/acts/19#v1)**  *[[35:22](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2122s)]*
 
 > <sup>[1](/bible/acts/19#v1)</sup> And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper coasts came to Ephesus: and finding certain disciples,
 >
@@ -181,14 +181,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - When they heard this, they were baptized: When they heard the teachings of Christ, they were baptized. Were they dipped in water? It says when they heard this, they were baptized. I hope you all see that. They were dipped in water already, but Paul came and he taught them Christ, and that's how the Holy Spirit or the Holy Ghost came upon them and they were baptized. They were baptized now with Christ baptism.
 
 
-**[Acts 8:12](/bible/acts/8#v12)**  *[[38:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2296s)]*
+**[Acts 8:12](/bible/acts/8#v12)**  *[[38:35](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2315s)]*
 
 > <sup>[12](/bible/acts/8#v12)</sup> But when they believed Philip preaching the things concerning the kingdom of God, and the name of Jesus Christ, they were baptized, both men and women.
 
 - But when they believed Philip preaching the things concerning the kingdom of God: When you hear the words of the scriptures, when you hear the brothers on the street teaching that Jesus Christ is a black man, he came and he died for your sins, you are the Israelites, when you hear brothers on the street teaching that, and you believe what the brothers is teaching. That's how you brothers and sisters is baptized today. When you all hear the teachings of the gospel, of the good news, when you hear it and you change, that's how you are baptized today.
 
 
-**[1 Corinthians 1:17](/bible/1-corinthians/1#v17)**  *[[39:55](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2395s)]*
+**[1 Corinthians 1:17](/bible/1-corinthians/1#v17)**  *[[40:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2416s)]*
 
 > <sup>[17](/bible/1-corinthians/1#v17)</sup> For Christ sent me not to baptize, but to preach the gospel: not with wisdom of words, lest the cross of Christ should be made of none effect.
 
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - but to preach the gospel: Because that's Christ baptism. I was sent by Christ to teach the gospel, because in me teaching the gospel, people gonna hear and they're gonna believe, and that's how they get baptized. That's how they get the Holy Ghost, by them hearing, believing and changing.
 
 
-**[John 4:1-2](/bible/john/4#v1)**  *[[41:54](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2514s)]*
+**[John 4:1-2](/bible/john/4#v1)**  *[[41:58](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2518s)]*
 
 > <sup>[1](/bible/john/4#v1)</sup> When therefore the Lord knew how the Pharisees had heard that Jesus made and baptized more disciples than John,
 
@@ -210,7 +210,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - but his disciples: His disciples was doing that. They were the one dipping people in water, but Christ wasn't doing that. But it's really the word of God that really change you. That's what changed you.
 
 
-**[Matthew 3:11-12](/bible/matthew/3#v11)**  *[[43:38](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2618s)]*
+**[Matthew 3:11-12](/bible/matthew/3#v11)**  *[[43:49](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2629s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and gather his wheat into the garner: He gonna burn that up, but he's gonna gather the wheat. Now as I said, this scripture is twofold. First and foremost, what fire this is talking about? This is talking about that destruction that's going to take place in Armageddon.
 
 
-**[Zechariah 13:9](/bible/zechariah/13#v9)**  *[[46:30](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2790s)]*
+**[Zechariah 13:9](/bible/zechariah/13#v9)**  *[[46:51](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2811s)]*
 
 > <sup>[9](/bible/zechariah/13#v9)</sup> And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people: and they shall say, The Lord is my God.
 
@@ -234,14 +234,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and will refine them as silver is refined: Now the fire here is also double. The fire here is twofold, the same way how we read in Matthew 3:12. The fire is twofold. So that fire right there is talking about the fire when that destruction take place. It's talking about now and it's talking about when that destruction take place.
 
 
-**[Matthew 3:11](/bible/matthew/3#v11)**  *[[49:55](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=2995s)]*
+**[Matthew 3:11](/bible/matthew/3#v11)**  *[[50:02](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3002s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 
 - and with fire: That fire is Christ's baptism. That fire is those trials that we're gonna go through in this walk, those trials to make us pure. Those troubles are going to take place to make us pure. It's Christ's baptism, the fire that we got to go through to make us pure.
 
 
-**[Matthew 3:10](/bible/matthew/3#v10)**  *[[50:52](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3052s)]*
+**[Matthew 3:10](/bible/matthew/3#v10)**  *[[51:11](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3071s)]*
 
 > <sup>[10](/bible/matthew/3#v10)</sup> And now also the axe is laid unto the root of the trees: therefore every tree which bringeth not forth good fruit is hewn down, and cast into the fire.
 
@@ -258,7 +258,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
     That's the second death. That's when the Most High bring all souls back to life and cast them into the lake of fire.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[56:50](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3410s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[57:04](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3424s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and acceptable men in the furnace of adversity: If you acceptable in the sight of the Most High, guess what, you gotta go to that fire. You gotta go through that furnace of adversity. You gotta be baptized with the fire. You gotta be baptized with the Holy Ghost and with the fire, and the fire is that adversity. If you are acceptable in the sight of the Lord, you're gonna go through the adversity. The reason you go to adversity is to make you pure. That's the reason why you go to adversity, to make you pure.
 
 
-**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[58:18](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3498s)]*
+**[Matthew 20:20-23](/bible/matthew/20#v20)**  *[[59:06](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=3546s)]*
 
 > <sup>[20](/bible/matthew/20#v20)</sup> Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him.
 
@@ -296,9 +296,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and be baptized with the baptism that I am baptized with: What is the baptism that Christ is baptized with? This baptism talking about that fire. That's what that baptism is talking about. So Christ said you're going to indeed drink of that cup, and you're going to be baptized with the baptism that I am baptized with.
 
 
-*[[1:08:26](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4106s)]* Christ baptism is that cup that we all gotta drink from. That's that fire that we all gotta go to.
+*[[1:08:31](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4111s)]* Christ baptism is that cup that we all gotta drink from. That's that fire that we all gotta go to.
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[1:08:41](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4121s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[1:08:57](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4137s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 >
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - he proceeded further to take Peter also: So he also took Peter and put Peter in prison.
 
 
-**[Revelation 3:18-19](/bible/revelation/3#v18)**  *[[1:10:24](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4224s)]*
+**[Revelation 3:18-19](/bible/revelation/3#v18)**  *[[1:10:46](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4246s)]*
 
 > <sup>[18](/bible/revelation/3#v18)</sup> I counsel thee to buy of me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.
 
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - be zealous therefore, and repent: If the Lord loves you, he gonna rebuke you. Don't be in your feelings. And guess what, does the Lord literally come down and correct you? No. He gonna put the spirit on the men and them around you to correct you. Don't be in your feelings and your emotions: no, I'm leaving. I know you up there doing videos, why I left IUIC. Yup, that's what they be doing, man.
 
 
-**[1 Corinthians 3:12-15](/bible/1-corinthians/3#v12)**  *[[1:12:56](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4376s)]*
+**[1 Corinthians 3:12-15](/bible/1-corinthians/3#v12)**  *[[1:13:34](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4414s)]*
 
 > <sup>[12](/bible/1-corinthians/3#v12)</sup> Now if any man build upon this foundation gold, silver, precious stones, wood, hay, stubble;
 
@@ -353,7 +353,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - but he himself shall be saved; yet so as by fire: That brother also got to go through that fire. If you're a leader, you got to go to the fire too. All of us got to go to the fire. None of us is exempt. We all got to go to that fire to make ourselves pure. Christ want us to be pure. So everybody got to go through that fire, and that fire is Christ's baptism, and that baptism is to make us pure.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:20:21](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4821s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:20:26](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4826s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
@@ -362,14 +362,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and acceptable men in the furnace of adversity: That acceptable man is those of us that wake up in this truth. Understand that, brothers. Understand that, sisters. You're gonna go to adversity if you believe in Christ, and there's different levels to the adversity. So what he's doing, he's preparing us for different levels of adversity. So the Most High is increasing, the adversity is being increased little by little, to build us up, to make us stronger, so when certain adversities come on another level, we could handle it.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[1:22:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4936s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[1:22:21](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=4941s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
 - My son, if thou come to serve the Lord, prepare thy soul for temptation: So he says if you come to serve the Lord, prepare your soul for temptation. When we read about that temptation, we usually use it on a low level, but that temptation comes on different levels. It's different levels to that temptation. That temptation, I put it into two different categories. I put it into your personal trials that you're going to go through when you just come into this truth, getting yourself right, overcoming your shortcomings and so forth.
 
 
-**[James 1:13-14](/bible/james/1#v13)**  *[[1:23:55](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5035s)]*
+**[James 1:13-14](/bible/james/1#v13)**  *[[1:24:14](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5054s)]*
 
 > <sup>[13](/bible/james/1#v13)</sup> Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man:
 
@@ -380,7 +380,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - But every man is tempted, when he is drawn away of his own lust: It's your own lust that you got in you, why you went and did the things you did. When you come into the truth, everybody got things they dealing with. That's your own personal lust that you're dealing with, that you got to fight and overcome. You got that type of temptation. The scripture says for Satan is like a roaring lion, seeking whom he may devour. He is the one that tempts you, but he only tempt you by what's in you.
 
 
-**[James 1:2-4](/bible/james/1#v2)**  *[[1:25:46](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5146s)]*
+**[James 1:2-4](/bible/james/1#v2)**  *[[1:26:00](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5160s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - that ye may be perfect and entire, wanting nothing: So that's the key behind it. The key behind the tribulations is for you to be perfect, wanting nothing. That's the reason why you got to go through bad things, because when you go through bad things, you learn from the things you go through. Let me tell you all some, man: y'all don't be mad at people that do you wrong. People that attack you, people that do you wrong, don't be mad at them, because when they attack you and when they do you wrong, guess what, it become a lesson for you, and you become stronger. That's the only way you could grow and become stronger. There must be opposition. There must be somebody gotta play that role of the devil. That person next to you gotta turn against you and turn into the devil and attack you, because some of you all in la la land.
 
 
-**[1 Peter 1:6-7](/bible/1-peter/1#v6)**  *[[1:32:12](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5532s)]*
+**[1 Peter 1:6-7](/bible/1-peter/1#v6)**  *[[1:32:32](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5552s)]*
 
 > <sup>[6](/bible/1-peter/1#v6)</sup> Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:
 
@@ -410,7 +410,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - though it be tried with fire: Temptations gonna be manifold, meaning it's gonna be multiplied, and the reason why that's happening is because we gotta be baptized with Christ's baptism. We gotta go through that fire. Those of you all that don't have faith, that don't believe, you're gonna be the ones to turn on us. You're gonna be the ones to deliver us up to be afflicted. That's you, brother, that here three, four, five years, and you don't go to camp, you're not trying, you ain't trying to learn the scriptures, you got no works at all in this truth. Remember what Paul said. He said faith without works is dead. If you believe, you're gonna have works behind it. There's gonna be a trail of works behind it. That's not what you came for. That's what I'm preparing you all for. That's why I'm doing this class. I'm preparing you all for that. You're gonna be baptized with that fire.
 
 
-**[Luke 8:13](/bible/luke/8#v13)**  *[[1:36:58](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5818s)]*
+**[Luke 8:13](/bible/luke/8#v13)**  *[[1:37:25](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5845s)]*
 
 > <sup>[13](/bible/luke/8#v13)</sup> They on the rock are they, which, when they hear, receive the word with joy; and these have no root, which for a while believe, and in time of temptation fall away.
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and in time of temptation fall away: You're going to fall away. That temptation is that fire. That temptation is Christ's baptism.
 
 
-**[Mark 4:17](/bible/mark/4#v17)**  *[[1:38:42](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5922s)]*
+**[Mark 4:17](/bible/mark/4#v17)**  *[[1:39:09](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=5949s)]*
 
 > <sup>[17](/bible/mark/4#v17)</sup> And have no root in themselves, and so endure but for a time: afterward, when affliction or persecution ariseth for the word’s sake, immediately they are offended.
 
@@ -430,7 +430,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - immediately they are offended: They fall off.
 
 
-**[Acts 20:18-19](/bible/acts/20#v18)**  *[[1:40:04](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6004s)]*
+**[Acts 20:18-19](/bible/acts/20#v18)**  *[[1:40:27](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6027s)]*
 
 > <sup>[18](/bible/acts/20#v18)</sup> And when they were come to him, he said unto them, Ye know, from the first day that I came into Asia, after what manner I have been with you at all seasons,
 >
@@ -441,7 +441,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - which befell me by the lying in wait of the Jews: You had people lying in wait to kill me. That's another level of temptation. I hope you all understand it. He gonna allow bad things to happen to you to build you up. You're gonna be baptized in the fire. That's how you gonna be built up, so when certain things happen, you could deal with it.
 
 
-**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[1:41:38](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6098s)]*
+**[Revelation 2:9-10](/bible/revelation/2#v9)**  *[[1:42:31](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6151s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and I will give thee a crown of life: And I'm going to give you the kingdom of heaven. You're going to get the crown of life.
 
 
-**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[1:48:59](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6539s)]*
+**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[1:49:07](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6547s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -493,7 +493,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 - and acceptable men in the furnace of adversity: And the reason why we're going through bad things is because we are acceptable in the sight of God.
 
 
-**[Matthew 3:11](/bible/matthew/3#v11)**  *[[1:53:07](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6787s)]*
+**[Matthew 3:11](/bible/matthew/3#v11)**  *[[1:53:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6796s)]*
 
 > <sup>[11](/bible/matthew/3#v11)</sup> I indeed baptize you with water unto repentance: but he that cometh after me is mightier than I, whose shoes I am not worthy to bear: he shall baptize you with the Holy Ghost, and with fire:
 
@@ -504,7 +504,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "christ", "faith", "repentance", "s
 
 ## In Closing
 
-*[[1:54:16](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6856s)]* So with that, hope you all got some out of the class. Say shalom. Happy Sabbath. Happy double Sabbath. Big up to the brothers overseas. You brothers don't go too hard, man. You all gotta go to camp tomorrow. Don't be up late drinking and stuff, or chilling too late.
+*[[1:54:18](https://www.youtube.com/watch?v=oMjeHAfjxl4&t=6858s)]* So with that, hope you all got some out of the class. Say shalom. Happy Sabbath. Happy double Sabbath. Big up to the brothers overseas. You brothers don't go too hard, man. You all gotta go to camp tomorrow. Don't be up late drinking and stuff, or chilling too late.
 
 ---
 

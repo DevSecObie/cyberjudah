@@ -17,27 +17,27 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 
 ## Introduction
 
-*[[6:25](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=385s)]* Shalom brothers and sisters, happy Sabbath. He's truly a wonderful God, he really is. Near the ending of his class he was making a point that no matter what the enemies try to do is not going to stop the prophecies. Shout out to Deacon Malachi, it was an excellent class that he brought out. Unstoppable. You know the enemy don't like that thing. The whole idea is to try to stop Israel from prospering. They don't want us to return back to the Most High. So these are the attempts at the enemy to try to stop us, but it's not going to stop us, because it's recorded in the Bible that we're going to get the kingdom if we continue in this faith, if we continue in this truth, continue to stay steadfast and keeping the commandments in the face of adversity, in the face of persecution. You have no idea how hard the enemies work so that you will never find this particular day. So, like the Deacon said, do not take this for granted.
+*[[7:02](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=422s)]* Shalom brothers and sisters, happy Sabbath. He's truly a wonderful God, he really is. Near the ending of his class he was making a point that no matter what the enemies try to do is not going to stop the prophecies. Shout out to Deacon Malachi, it was an excellent class that he brought out. Unstoppable. You know the enemy don't like that thing. The whole idea is to try to stop Israel from prospering. They don't want us to return back to the Most High. So these are the attempts at the enemy to try to stop us, but it's not going to stop us, because it's recorded in the Bible that we're going to get the kingdom if we continue in this faith, if we continue in this truth, continue to stay steadfast and keeping the commandments in the face of adversity, in the face of persecution. You have no idea how hard the enemies work so that you will never find this particular day. So, like the Deacon said, do not take this for granted.
 
 ## Scriptures Opened
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[9:12](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=552s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[9:46](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=586s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
 - Declaring the end from the beginning: The Lord said he declared the ending from the beginning. There's so much connected in that verse. If God declared the end from the beginning, that means everybody's just following a course. If the Lord said that the Israelites are my people, that's who the Israelites are. That means you can't change them.
 
 
-*[[9:56](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=596s)]* This particular class is actually a part two to what I had did two weeks ago about the Nemesis of Israel, and this is called The Arch Enemy Doctrine of Christianity. And then, Lord willing, will be part three. I really believe that this lesson is a lesson that our people need.
+*[[10:34](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=634s)]* This particular class is actually a part two to what I had did two weeks ago about the Nemesis of Israel, and this is called The Arch Enemy Doctrine of Christianity. And then, Lord willing, will be part three. I really believe that this lesson is a lesson that our people need.
 
-**[Malachi 3:6](/bible/malachi/3#v6)**  *[[10:49](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=649s)]*
+**[Malachi 3:6](/bible/malachi/3#v6)**  *[[11:16](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=676s)]*
 
 > <sup>[6](/bible/malachi/3#v6)</sup> For I am the Lord, I change not; therefore ye sons of Jacob are not consumed.
 
 - For I am the Lord, I change not: The Lord said I change not. Why is it that he said he changed not? Because of what we just read in Isaiah.
 
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[11:35](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=695s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[11:38](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=698s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - the things that are not yet done: From ancient times he declared things that are not even in our present yet. Just ponder on that. Before he said let there be light, he had declared things that has not even happened yet. Can you dig it?
 
 
-**[Romans 9:22](/bible/romans/9#v22)**  *[[12:20](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=740s)]*
+**[Romans 9:22](/bible/romans/9#v22)**  *[[13:11](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=791s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -57,7 +57,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - fitted to destruction: He was made to be destroyed. He was a tailor-made suit that was made to be destroyed. That's his whole purpose. So black folks trying to bring him into your church and all of that, you're gonna get bit. You're gonna get bit trying to reform the snake. God told you not to do that.
 
 
-**[Romans 9:23](/bible/romans/9#v23)**  *[[14:06](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=846s)]*
+**[Romans 9:23](/bible/romans/9#v23)**  *[[14:03](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=843s)]*
 
 > <sup>[23](/bible/romans/9#v23)</sup> And that he might make known the riches of his glory on the vessels of mercy, which he had afore prepared unto glory,
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - the riches of his glory: The vessels of mercy is Jacob. This chapter is talking about Esau and Jacob. Esau is the vessel of God's wrath, and Jacob is the vessel of God's mercy.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[17:19](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1039s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[17:49](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1069s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -75,9 +75,9 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - which deceiveth the whole world: What Bible can you read that shows a description of Jesus looking like that image that they made you all believe? None of them. There is no Bible written, regardless of what translation you come up with, that describes a blonde hair, blue-eyed Jesus, but yet when your kids see it, that's Jesus. He deceived everybody.
 
 
-*[[21:38](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1298s)]* **The picture they call Jesus** — I just want to drop these things and show you that Christianity is the arch enemy's doctrine. The so-called Christianity got nothing to do with the Bible, because they definitely gave you that Charles Manson. This guy is a mass murderer, and believe it or not, his real life is similar to Cesare Borgia. Y'all thought he was a saintly holy man, didn't you? Cesare Borgia was committing incest with his sister Lucrezia: a murderer, an incest committer, a homosexual, all that.
+*[[21:40](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1300s)]* **The picture they call Jesus** — I just want to drop these things and show you that Christianity is the arch enemy's doctrine. The so-called Christianity got nothing to do with the Bible, because they definitely gave you that Charles Manson. This guy is a mass murderer, and believe it or not, his real life is similar to Cesare Borgia. Y'all thought he was a saintly holy man, didn't you? Cesare Borgia was committing incest with his sister Lucrezia: a murderer, an incest committer, a homosexual, all that.
 
-**[Revelation 1:1-3](/bible/revelation/1#v1)**  *[[23:13](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1393s)]*
+**[Revelation 1:1-3](/bible/revelation/1#v1)**  *[[24:00](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1440s)]*
 
 > <sup>[1](/bible/revelation/1#v1)</sup> The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - Blessed is he that readeth: Blessed is he that read the Bible, not look at it, hold it. People in the church, they got the Bible sitting there, but they ain't reading it. Not put it on the dashboard of your car hoping that you won't get a ticket, not use it to prop up the nightstand because one of the legs are short.
 
 
-**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[26:40](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1600s)]*
+**[Revelation 1:13-15](/bible/revelation/1#v13)**  *[[26:57](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1617s)]*
 
 > <sup>[13](/bible/revelation/1#v13)</sup> And in the midst of the seven candlesticks one like unto the Son of man, clothed with a garment down to the foot, and girt about the paps with a golden girdle.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - as if they burned in a furnace: So it didn't say that Jesus Christ's feet was burned, but the color of it symbolizes somebody that looked like they were burned in a furnace. So let's talk about a dark, dark chocolate man with woolly hair. Let your children get a good look at that, to get that crack pill out of their head.
 
 
-**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[31:12](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1872s)]*
+**[Revelation 12:9-10](/bible/revelation/12#v9)**  *[[31:28](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=1888s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - and the kingdom of our God: The Lord's Prayer, so you can understand: thy kingdom come, thy will be done, where? In earth.
 
 
-**[Matthew 11:11-12](/bible/matthew/11#v11)**  *[[34:43](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2083s)]*
+**[Matthew 11:11-12](/bible/matthew/11#v11)**  *[[35:24](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2124s)]*
 
 > <sup>[11](/bible/matthew/11#v11)</sup> Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - the kingdom of heaven suffereth violence: Is the kingdom of heaven in the sky suffering any violence? No. So who's the kingdom of heaven? You are.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[36:24](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2184s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[37:07](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2227s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
     That's the reason why in Acts 1 and 6 they asked of Christ, because they knew that the Israelites were supposed to be in rulership.
 
 
-**[Revelation 12:10](/bible/revelation/12#v10)**  *[[38:40](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2320s)]*
+**[Revelation 12:10](/bible/revelation/12#v10)**  *[[39:30](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2370s)]*
 
 > <sup>[10](/bible/revelation/12#v10)</sup> And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - which accused them before our God day and night: Meaning they actually sent up prayers to make sure that we stay in sin. They put these filthy videos out there to keep us in sin. They do things to make sure that you're breaking the Lord's Sabbath days. Everything that they do is to keep us out of the vibration of keeping God's laws. Once you repent, the nations are in trouble. They know that.
 
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[42:00](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2520s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[42:38](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2558s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -197,11 +197,11 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "heaven-he
 - saying, My counsel shall stand: God's counsel, meaning his prophecies, his declaration. Where's God's declarations recorded at? In the Bible.
 
 
-*[[43:53](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2633s)]* The doctrine of Christianity, and it is an arch enemy's doctrine. Can you dig it? Two weeks ago I did a class called The Nemesis of Israel, and I wanted to point out what nemesis means. So nemesis went down in its definition, and it brought up another word.
+*[[44:32](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2672s)]* The doctrine of Christianity, and it is an arch enemy's doctrine. Can you dig it? Two weeks ago I did a class called The Nemesis of Israel, and I wanted to point out what nemesis means. So nemesis went down in its definition, and it brought up another word.
 
 <div class="reading">
 
-Reading from The definition of nemesis  *[[44:55](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2695s)]*
+Reading from The definition of nemesis  *[[45:13](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2713s)]*
 
 > Nemesis: the inescapable agent of someone's or something's downfall.
 
@@ -214,14 +214,14 @@ Reading from The definition of nemesis  *[[44:55](https://www.youtube.com/watch?
 </div>
 
 
-**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[46:56](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2816s)]*
+**[Ezekiel 35:2](/bible/ezekiel/35#v2)**  *[[47:28](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2848s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 
 - set thy face against mount Seir: Mount Seir is Edom, E-D-O-M, Esau, Vocab. They're all the same name.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[47:58](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2878s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[48:06](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=2886s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -236,7 +236,7 @@ Reading from The definition of nemesis  *[[44:55](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of archenemy  *[[50:32](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3032s)]*
+Reading from The definition of archenemy  *[[50:29](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3029s)]*
 
 > Archenemy: a person who is extremely hostile or opposed to someone or something.
 
@@ -245,7 +245,7 @@ Reading from The definition of archenemy  *[[50:32](https://www.youtube.com/watc
 </div>
 
 
-**[Jeremiah 16:16](/bible/jeremiah/16#v16)**  *[[52:39](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3159s)]*
+**[Jeremiah 16:16](/bible/jeremiah/16#v16)**  *[[52:55](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3175s)]*
 
 > <sup>[16](/bible/jeremiah/16#v16)</sup> Behold, I will send for many fishers, saith the Lord, and they shall fish them; and after will I send for many hunters, and they shall hunt them from every mountain, and from every hill, and out of the holes of the rocks.
 
@@ -263,7 +263,7 @@ Reading from The definition of archenemy, the example  *[[53:20](https://www.you
 </div>
 
 
-**[Genesis 25:21-23](/bible/genesis/25#v21)**  *[[54:15](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3255s)]*
+**[Genesis 25:21-23](/bible/genesis/25#v21)**  *[[54:23](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3263s)]*
 
 > <sup>[21](/bible/genesis/25#v21)</sup> And Isaac intreated the Lord for his wife, because she was barren: and the Lord was intreated of him, and Rebekah his wife conceived.
 
@@ -280,20 +280,20 @@ Reading from The definition of archenemy, the example  *[[53:20](https://www.you
 - and two manner of people shall be separated from thy bowels: Manner means two different spirits, two opposites. These two boys were arch enemies to each other. The two greatest enemies of the Bible is Esau and Jacob. That's why it's recorded that way. These two boys are diametrically opposed to each other: one is left, one is right; one is evil, one is good; one is black and one is white. They know who we are, and they know who they are. That's the reason why that same perpetual hatred spirit is in them, because it comes from Esau.
 
 
-*[[56:47](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3407s)]* **A holocaust that deals with us** — Christianity will make you forget. Like for instance, we have a holocaust that deals with us. I want to get to those parts, to show you what kind of drug that was put over us to make us forget obvious atrocities and make us value someone else's over our own. When does six equal 77? The 6 million, quote unquote. How does that compare to 77 million North American Indians? You ain't talking about the Negroes yet. Over 90 million of us being brought over here on the slave ships. Millions of our bodies right now are at the bottom of the Atlantic Ocean. In the middle passage, for every one that made it to the Americas, another one died in the middle passage.
+*[[57:34](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3454s)]* **A holocaust that deals with us** — Christianity will make you forget. Like for instance, we have a holocaust that deals with us. I want to get to those parts, to show you what kind of drug that was put over us to make us forget obvious atrocities and make us value someone else's over our own. When does six equal 77? The 6 million, quote unquote. How does that compare to 77 million North American Indians? You ain't talking about the Negroes yet. Over 90 million of us being brought over here on the slave ships. Millions of our bodies right now are at the bottom of the Atlantic Ocean. In the middle passage, for every one that made it to the Americas, another one died in the middle passage.
 
-*[[1:01:24](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3684s)]* Haman don't want you to get this understanding. He wanted you to have that wrong understanding of Deuteronomy the 28th chapter, but let's read what the Bible says.
+*[[1:01:27](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3687s)]* Haman don't want you to get this understanding. He wanted you to have that wrong understanding of Deuteronomy the 28th chapter, but let's read what the Bible says.
 
-**[Daniel 9:11](/bible/daniel/9#v11)**  *[[1:01:24](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3684s)]*
+**[Daniel 9:11](/bible/daniel/9#v11)**  *[[1:01:57](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3717s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
 - therefore the curse is poured upon us: It didn't say a curse, it said the curse. If the Bible is using words like the curse, the, in English, means particular. English 101. If it's saying the curse, what curse is he talking about? Meaning Deuteronomy the 28th chapter.
 
 
-*[[1:03:18](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3798s)]* **Our True Heritage** — This right here is the DVD that Bishop Nathanyel had made during the beginning of IUIC in 2003. The name of this disc, and the information on it, is about our true heritage. The whole chapter of Deuteronomy the 28th chapter, every verse broken down, crystal clear, with no stones unturned. Why did Bishop do that? Because it was important for you to know your true heritage.
+*[[1:03:37](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=3817s)]* **Our True Heritage** — This right here is the DVD that Bishop Nathanyel had made during the beginning of IUIC in 2003. The name of this disc, and the information on it, is about our true heritage. The whole chapter of Deuteronomy the 28th chapter, every verse broken down, crystal clear, with no stones unturned. Why did Bishop do that? Because it was important for you to know your true heritage.
 
-**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[1:07:46](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4066s)]*
+**[Daniel 9:11-12](/bible/daniel/9#v11)**  *[[1:07:54](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4074s)]*
 
 > <sup>[11](/bible/daniel/9#v11)</sup> Yea, all Israel have transgressed thy law, even by departing, that they might not obey thy voice; therefore the curse is poured upon us, and the oath that is written in the law of Moses the servant of God, because we have sinned against him.
 
@@ -306,9 +306,9 @@ Reading from The definition of archenemy, the example  *[[53:20](https://www.you
 - And he hath confirmed his words: How is God's words confirmed? It come to pass. Slave ships. You know what the confirmation of God's words are? You make the Bible real. When I first came into the truth, I said, well, who fits this? That's us. We fit this Bible.
 
 
-*[[1:10:27](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4227s)]* Christianity has nothing to do with the Bible. That's what the problem is. You've been made to associate white supremacy, which is Christianity, and you married that in your mind with the Bible. And then when you're trying to get your mind right, they say you're in a cult. But the real cult is you following something that you can't even explain. You can't even explain where did the white Jesus come from. It ain't in the Bible. That kind of deception make you overlook your own tragedies, which was hundreds of times worse than others.
+*[[1:10:39](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4239s)]* Christianity has nothing to do with the Bible. That's what the problem is. You've been made to associate white supremacy, which is Christianity, and you married that in your mind with the Bible. And then when you're trying to get your mind right, they say you're in a cult. But the real cult is you following something that you can't even explain. You can't even explain where did the white Jesus come from. It ain't in the Bible. That kind of deception make you overlook your own tragedies, which was hundreds of times worse than others.
 
-**[Daniel 9:12](/bible/daniel/9#v12)**  *[[1:12:09](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4329s)]*
+**[Daniel 9:12](/bible/daniel/9#v12)**  *[[1:12:31](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4351s)]*
 
 > <sup>[12](/bible/daniel/9#v12)</sup> And he hath confirmed his words, which he spake against us, and against our judges that judged us, by bringing upon us a great evil: for under the whole heaven hath not been done as hath been done upon Jerusalem.
 
@@ -321,11 +321,11 @@ Reading from The definition of archenemy, the example  *[[53:20](https://www.you
     God got the price in Revelation 13:10. Thank God for that. That's the price: he that leadeth into captivity shall go into captivity. That's the paycheck.
 
 
-*[[1:14:51](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4491s)]* **The slave ship** — This is known as a legacy of trauma. Not just trauma in one generation; this is passed down trauma that can't be paid back, not by their means. This is not a cruise, this is not a love boat. This is a ship that is designed to carry cargo, not human beings. There's no beds on here. For 90 damn days we were laying on our backs, months at a time: stench, filled vomit, disease, defecation, urinating. Some of us gave birth, and that's where we died, laying on our backs. Who in the hell went through this? Nobody. That's what Daniel meant. 200 years of this, but in church you're taught to ignore this. In church you're taught that you're anti-Semitic if you mention this.
+*[[1:15:20](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4520s)]* **The slave ship** — This is known as a legacy of trauma. Not just trauma in one generation; this is passed down trauma that can't be paid back, not by their means. This is not a cruise, this is not a love boat. This is a ship that is designed to carry cargo, not human beings. There's no beds on here. For 90 damn days we were laying on our backs, months at a time: stench, filled vomit, disease, defecation, urinating. Some of us gave birth, and that's where we died, laying on our backs. Who in the hell went through this? Nobody. That's what Daniel meant. 200 years of this, but in church you're taught to ignore this. In church you're taught that you're anti-Semitic if you mention this.
 
 <div class="reading">
 
-Reading from The slave ship plan, on screen  *[[1:19:14](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4754s)]*
+Reading from The slave ship plan, on screen  *[[1:19:28](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=4768s)]*
 
 > Plan of lower deck with the stowage of 292 slaves, 130 of these being stowed under the shelves, as shown in figure
 
@@ -342,7 +342,7 @@ Reading from The slave ship plan, on screen  *[[1:19:14](https://www.youtube.com
 </div>
 
 
-**[Daniel 9:12](/bible/daniel/9#v12)**  *[[1:24:28](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=5068s)]*
+**[Daniel 9:12](/bible/daniel/9#v12)**  *[[1:24:38](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=5078s)]*
 
 > <sup>[12](/bible/daniel/9#v12)</sup> And he hath confirmed his words, which he spake against us, and against our judges that judged us, by bringing upon us a great evil: for under the whole heaven hath not been done as hath been done upon Jerusalem.
 
@@ -351,7 +351,7 @@ Reading from The slave ship plan, on screen  *[[1:19:14](https://www.youtube.com
 
 <div class="reading">
 
-Reading from War Unleashed: The Use of War Dogs During the Haitian War of Independence  *[[1:26:17](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=5177s)]*
+Reading from War Unleashed: The Use of War Dogs During the Haitian War of Independence  *[[1:27:30](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=5250s)]*
 
 > An enthusiastic crowd lined the streets to celebrate the dogs' arrival. People threw flowers on their path and decorated them
 
@@ -388,7 +388,7 @@ Reading from War Unleashed: The Use of War Dogs During the Haitian War of Indepe
 
 <div class="reading">
 
-Reading from A Short Account of the Destruction of the Indies, by Bartolomé de las Casas  *[[1:39:55](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=5995s)]*
+Reading from A Short Account of the Destruction of the Indies, by Bartolomé de las Casas  *[[1:40:07](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6007s)]*
 
 > One woman, determined that the dogs should not tear her to pieces, tied her child to her leg and hanged herself from a beam.
 
@@ -405,15 +405,15 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 </div>
 
 
-*[[1:43:52](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6232s)]* **The audio tape** — Let's go to the audio tape, because we were talking about Rochambeau. I was in New York, listening to WLIB, that's the radio station in New York. This was actually before I came into the truth, like in the 80s. I would not allow the radio to play without having a tape recording running all the time, because knowledge seemed to be so scarce. And one day, The Global Black Experience, WLIB AM radio, I left it recording, and I caught it.
+*[[1:44:06](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6246s)]* **The audio tape** — Let's go to the audio tape, because we were talking about Rochambeau. I was in New York, listening to WLIB, that's the radio station in New York. This was actually before I came into the truth, like in the 80s. I would not allow the radio to play without having a tape recording running all the time, because knowledge seemed to be so scarce. And one day, The Global Black Experience, WLIB AM radio, I left it recording, and I caught it.
 
-*[[1:48:24](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6504s)]* **In The News: A speaker on The Global Black Experience, live from the Apollo Theater on WLIB: "He was an African through and through. He did not have any half measures about him. In fact, once someone asked him, why is it that you hate the white so much?"** — He is the victim of his people being destroyed, and they have the nerve, the audacity, or the temerity to ask him, why do you hate whites so much? The gall of these people. That's what you call a devil. Nobody asked the white man why he hate God so much. But if any of those people who were the victims of all levels of violence even frowns at one of them for their violence against us, they got the audacity to ask why do you hate them so much.
+*[[1:47:46](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6466s)]* **In The News: A speaker on The Global Black Experience, live from the Apollo Theater on WLIB: "He was an African through and through. He did not have any half measures about him. In fact, once someone asked him, why is it that you hate the white so much?"** — He is the victim of his people being destroyed, and they have the nerve, the audacity, or the temerity to ask him, why do you hate whites so much? The gall of these people. That's what you call a devil. Nobody asked the white man why he hate God so much. But if any of those people who were the victims of all levels of violence even frowns at one of them for their violence against us, they got the audacity to ask why do you hate them so much.
 
-*[[1:54:40](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6880s)]* **In The News: The speaker: "Stretching her out naked, rubbing blood on her pregnant stomach, putting meat on the stomach and letting loose a cage of hungry dogs."** — What do you think happened? The damn bastards pulled the plug. I see that the signal was still there but the sound was gone. The people still in the Apollo Theater, the audience heard everything, but the people that were listening by radio, it got cut off.
+*[[1:55:19](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=6919s)]* **In The News: The speaker: "Stretching her out naked, rubbing blood on her pregnant stomach, putting meat on the stomach and letting loose a cage of hungry dogs."** — What do you think happened? The damn bastards pulled the plug. I see that the signal was still there but the sound was gone. The people still in the Apollo Theater, the audience heard everything, but the people that were listening by radio, it got cut off.
 
 *[[1:58:00](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7080s)]* So it's no mystery why they have a blackout on what we're talking about. Christianity is at the forefront of the blackout, and the main blackout is on your damn brain. There's no hate teaching up here. We're giving you facts.
 
-**[Matthew 10:22](/bible/matthew/10#v22)**  *[[1:58:58](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7138s)]*
+**[Matthew 10:22](/bible/matthew/10#v22)**  *[[1:59:17](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7157s)]*
 
 > <sup>[22](/bible/matthew/10#v22)</sup> And ye shall be hated of all men for my name’s sake: but he that endureth to the end shall be saved.
 
@@ -427,21 +427,21 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 - and they that hate thee have lifted up the head: They that hate us, the real hate group that hate us, have lifted up their head and called themselves Jews, call themselves Christians. You want me to look at Charles Manson and say that's Jesus, but when we read about the real Jesus in the Bible, you said we anti-Semitic. Why? Because Jesus was a Jew.
 
 
-**[Hebrews 7:14](/bible/hebrews/7#v14)**  *[[2:00:58](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7258s)]*
+**[Hebrews 7:14](/bible/hebrews/7#v14)**  *[[2:01:39](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7299s)]*
 
 > <sup>[14](/bible/hebrews/7#v14)</sup> For it is evident that our Lord sprang out of Juda; of which tribe Moses spake nothing concerning priesthood.
 
 - For it is evident that our Lord sprang out of Juda: Our Lord Jesus Christ sprang out of Judah. We already read that Jesus Christ was a black man.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[2:01:56](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7316s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[2:02:01](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7321s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
 - they are black unto the ground: The Jews are black unto the ground. It's saying that because that's the color of the Jews.
 
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[2:01:56](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7316s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[2:02:30](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7350s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -450,7 +450,7 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 - as the curtains of Solomon: The curtains of Solomon were black.
 
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[2:03:02](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7382s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[2:03:30](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7410s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -463,7 +463,7 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 - that the name of Israel may be no more in remembrance: So what did they give us? A substitute called Christianity. You have a form of godliness, but you will deny the real power, that you're the true Jews. You are the real Jews, and that's the good news.
 
 
-**[Matthew 10:22](/bible/matthew/10#v22)**  *[[2:06:46](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7606s)]*
+**[Matthew 10:22](/bible/matthew/10#v22)**  *[[2:07:50](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7670s)]*
 
 > <sup>[22](/bible/matthew/10#v22)</sup> And ye shall be hated of all men for my name’s sake: but he that endureth to the end shall be saved.
 
@@ -482,9 +482,9 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 
 *[[2:11:45](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=7905s)]* **In The News: Vocab Malone, in his video, to Christians watching: "They're in your family."** — Do you hear the paranoia? He said to Christians, in other words, to my. That's what he's really saying. But he's so smooth with it, so delightful, so respectable, Oxford. This man is basically injected a needle of dope inside your head. Why don't you ask Haman, what nation do you come from? He said, don't even worry about that, you're washed in the blood of Jesus, and put you right back to sleep.
 
-*[[2:13:57](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8037s)]* Here's the reason why I call him Haman. Haman was this Edomite that was against the Israelites, against the Jews, during the time of Mordecai and Esther, and he wanted to have the whole nation of Israel put to death because Mordecai wouldn't bow. Queen Esther had to use her influence to make sure that the truth come out, and had that damn devil hanged on the gallows that he had originally set up for us.
+*[[2:14:32](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8072s)]* Here's the reason why I call him Haman. Haman was this Edomite that was against the Israelites, against the Jews, during the time of Mordecai and Esther, and he wanted to have the whole nation of Israel put to death because Mordecai wouldn't bow. Queen Esther had to use her influence to make sure that the truth come out, and had that damn devil hanged on the gallows that he had originally set up for us.
 
-**[Esther (Greek) 13:4](/bible/esther-greek/13#v4)**  *[[2:14:45](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8085s)]*
+**[Esther (Greek) 13:4](/bible/esther-greek/13#v4)**  *[[2:15:34](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8134s)]*
 
 > <sup>[4](/bible/esther-greek/13#v4)</sup> Declared unto us, that in all nations throughout the world there was scattered a certain malicious people, that had laws contrary to all nations, and continually despised the commandments of kings, so as the uniting of our kingdoms, honourably intended by us, cannot go forward.
 
@@ -497,7 +497,7 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 - so as the uniting of our kingdoms: They said no, in order for us to have our nation thriving, we need you and slaves. That's the UN. That's the message behind that.
 
 
-**[Psalms 83:5-7](/bible/psalms/83#v5)**  *[[2:20:31](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8431s)]*
+**[Psalms 83:5-7](/bible/psalms/83#v5)**  *[[2:20:59](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8459s)]*
 
 > <sup>[5](/bible/psalms/83#v5)</sup> For they have consulted together with one consent: they are confederate against thee:
 
@@ -512,16 +512,16 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 - and Amalek: All of these people are together with one consent to make sure that we don't never come back to who we are as Israel.
 
 
-**[Esther (Greek) 13:5](/bible/esther-greek/13#v5)**  *[[2:22:13](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8533s)]*
+**[Esther (Greek) 13:5](/bible/esther-greek/13#v5)**  *[[2:22:36](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8556s)]*
 
 > <sup>[5](/bible/esther-greek/13#v5)</sup> Seeing then we understand that this people alone is continually in opposition unto all men, differing in the strange manner of their laws, and evil affected to our state, working all the mischief they can, that our kingdom may not be firmly established:
 
 - this people alone is continually in opposition unto all men: So how are we in opposition? Because we're trying to keep the commandments of God. But they say, if you keep the commandments of God, you cannot successfully be our slaves, and all of the nations are in agreement to keep us in slavery.
 
 
-*[[2:23:02](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8582s)]* **In The News: Vocab Malone: "It's going to rival and surpass the Nation of Islam as the largest competitor in the city for the Christian church. I think that's almost certain."** — What he called the Israelite movement: we are the nation of Israel, we're not no damn movement. We're the 12 tribes of Israel, and that is going to crush all lies, and he knows that. He's trying to ring the alarm and wake up white supremacy to do vigorous attacks. This guy is a stone cold arch enemy to the nation of Israel. Make no mistake about it.
+*[[2:23:28](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8608s)]* **In The News: Vocab Malone: "It's going to rival and surpass the Nation of Islam as the largest competitor in the city for the Christian church. I think that's almost certain."** — What he called the Israelite movement: we are the nation of Israel, we're not no damn movement. We're the 12 tribes of Israel, and that is going to crush all lies, and he knows that. He's trying to ring the alarm and wake up white supremacy to do vigorous attacks. This guy is a stone cold arch enemy to the nation of Israel. Make no mistake about it.
 
-**[Ezekiel 37:15-20](/bible/ezekiel/37#v15)**  *[[2:24:54](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8694s)]*
+**[Ezekiel 37:15-20](/bible/ezekiel/37#v15)**  *[[2:25:36](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=8736s)]*
 
 > <sup>[15](/bible/ezekiel/37#v15)</sup> The word of the Lord came again unto me, saying,
 >
@@ -546,11 +546,11 @@ Reading from A Short Account of the Destruction of the Indies, by Bartolomé de 
 - shall be in thine hand before their eyes: So what the hell are they talking about in this mess they call Christianity? This Bible is not talking about them, and you better wake the hell up fast.
 
 
-*[[2:30:52](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9052s)]* The devil wanted to say that we made it up. We didn't make up a damn thing. Talking about the spirit was on that man: he found out who the tribes was in the Bible first, then came the books to back it up. Whose books? The so-called white man's books.
+*[[2:31:34](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9094s)]* The devil wanted to say that we made it up. We didn't make up a damn thing. Talking about the spirit was on that man: he found out who the tribes was in the Bible first, then came the books to back it up. Whose books? The so-called white man's books.
 
 <div class="reading">
 
-Reading from The History of the American Indians, by James Adair  *[[2:32:38](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9158s)]*
+Reading from The History of the American Indians, by James Adair  *[[2:32:36](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9156s)]*
 
 > The History of the American Indians; particularly those nations adjoining to the Mississippi, East and West Florida, Georgia, South and North Carolina, and Virginia: containing an account of their origin, language, manners, religious and civil customs, laws, form of government, punishments, conduct in war and domestic life,
 
@@ -571,7 +571,7 @@ Reading from The History of the American Indians, by James Adair  *[[2:32:38](ht
 
 <div class="reading">
 
-Reading from Mysteries of the Past, by Lionel Casson, Robert Claiborne, Brian Fagan and Walter Karp  *[[2:39:02](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9542s)]*
+Reading from Mysteries of the Past, by Lionel Casson, Robert Claiborne, Brian Fagan and Walter Karp  *[[2:39:50](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9590s)]*
 
 > In 1641 Antonio de Montezinos, a Portuguese Jew, made a voyage to South America and reported that while journeying near Quito in Ecuador he met up with a native who, to his astonishment, was Jewish.
 
@@ -596,7 +596,7 @@ Reading from Mysteries of the Past, by Lionel Casson, Robert Claiborne, Brian Fa
 
 ## In Closing
 
-*[[2:43:06](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9786s)]* Shalom. Stay tuned for Bishop Nathanyel. Most High in Christ bless you all. Happy Sabbath. Never give up, never give up, never give up. So we say shalom. Stay in the spirit.
+*[[2:43:36](https://www.youtube.com/watch?v=VS6wYFxlwcU&t=9816s)]* Shalom. Stay tuned for Bishop Nathanyel. Most High in Christ bless you all. Happy Sabbath. Never give up, never give up, never give up. So we say shalom. Stay in the spirit.
 
 ---
 

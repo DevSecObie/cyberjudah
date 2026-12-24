@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "mercy", "sabbath", "wis
 
 ## Introduction
 
-*[[9:59](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=599s)]* Trying to please somebody else beside God: you're gonna find out that's what we've been doing all our lives, trying to please somebody or trying to worship somebody, because we didn't know better. But now we do know better. What we're going to do, Israel? Are we going to continue trims our ways to be loved, or are we just going to say the hell with it?
+*[[10:08](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=608s)]* Trying to please somebody else beside God: you're gonna find out that's what we've been doing all our lives, trying to please somebody or trying to worship somebody, because we didn't know better. But now we do know better. What we're going to do, Israel? Are we going to continue trims our ways to be loved, or are we just going to say the hell with it?
 
 ## Scriptures Opened
 
-**[Jeremiah 2:33](/bible/jeremiah/2#v33)**  *[[10:48](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=648s)]*
+**[Jeremiah 2:33](/bible/jeremiah/2#v33)**  *[[10:50](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=650s)]*
 
 > <sup>[33](/bible/jeremiah/2#v33)</sup> Why trimmest thou thy way to seek love? therefore hast thou also taught the wicked ones thy ways.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "mercy", "sabbath", "wis
 - You've been in the truth for five years. You've been inviting them for straight five years, they never give you a chance to come sit in a chair to know what this truth is all about. But there you go, anytime they invite you to anything else you find your simple behind in their seat. That's you trying to trim your way to be loved. I don't think you're spiritual yet, because it's hard for you to get these laws inside that mind. So Jeremiah let us know that we're not supposed to trims our way to be loved.
 
 
-**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[12:20](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=740s)]*
+**[1 Corinthians 9:27](/bible/1-corinthians/9#v27)**  *[[12:57](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=777s)]*
 
 > <sup>[27](/bible/1-corinthians/9#v27)</sup> But I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "mercy", "sabbath", "wis
 - lest that by any means, when I have preached to others, I myself should be a castaway: The only way you're able to bring your body to the subjections is through God's law. Because if you don't believe in the laws of God, no way you can bring your body to anything, or yourself to anything.
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[14:50](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=890s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[15:20](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=920s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "mercy", "sabbath", "wis
 - and thou forgavest the iniquity of my sin: If you confess, then the Lord gonna forgive your sin. So now if the Lord has forgiven your sin, who you should be focused on? The brother, the sister that is next to you, so you may also have mercy and forgive them for the things they have done to you also, because the Lord has forgive you. Are you willing to show the same love towards the brother or to the sister?
 
 
-**[Sirach 28:3-7](/bible/sirach/28#v3)**  *[[21:22](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1282s)]*
+**[Sirach 28:3-7](/bible/sirach/28#v3)**  *[[22:34](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1354s)]*
 
 > <sup>[3](/bible/sirach/28#v3)</sup> One man beareth hatred against another, and doth he seek pardon from the Lord?
 >
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "mercy", "sabbath", "wis
 
 <div class="reading">
 
-Reading from The word malice, looked up on screen  *[[24:05](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1445s)]*
+Reading from The word malice, looked up on screen  *[[24:20](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1460s)]*
 
 > The intention or desire to do evil.
 
@@ -93,7 +93,7 @@ Reading from The word malice, looked up on screen  *[[24:05](https://www.youtube
 
 <div class="reading">
 
-Reading from The word bitterness, looked up on screen  *[[25:02](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1502s)]*
+Reading from The word bitterness, looked up on screen  *[[26:02](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1562s)]*
 
 > Anger and disappointment at being treated unfairly; resentment.
 
@@ -102,7 +102,7 @@ Reading from The word bitterness, looked up on screen  *[[25:02](https://www.you
 </div>
 
 
-**[Sirach 28:7-10](/bible/sirach/28#v7)**  *[[27:03](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1623s)]*
+**[Sirach 28:7-10](/bible/sirach/28#v7)**  *[[27:28](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=1648s)]*
 
 > <sup>[7](/bible/sirach/28#v7)</sup> Remember the commandments, and bear no malice to thy neighbour: remember the covenant of the Highest, and wink at ignorance.
 
@@ -125,7 +125,7 @@ Reading from The word bitterness, looked up on screen  *[[25:02](https://www.you
 - As the matter of the fire is, so it burneth: I want you guys to focus in the spirit of anger, spirit of wrath. So you should focus on you, but a lot of times we're easy to point the fingers on other brothers and other sisters. We refuse to use the same scripture that we point out to the brother and sister to fix ourselves. But at the end of the day, just like Paul said, we have to bring ourselves into the submission. If you cannot even bring yourself to the submission, how good are you?
 
 
-**[Sirach 28:2-4](/bible/sirach/28#v2)**  *[[38:11](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2291s)]*
+**[Sirach 28:2-4](/bible/sirach/28#v2)**  *[[38:32](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2312s)]*
 
 > <sup>[2](/bible/sirach/28#v2)</sup> Forgive thy neighbour the hurt that he hath done unto thee, so shall thy sins also be forgiven when thou prayest.
 
@@ -140,14 +140,14 @@ Reading from The word bitterness, looked up on screen  *[[25:02](https://www.you
 - He sheweth no mercy to a man: That's the same thing Christ say in Matthew 6, the prayer. You praying the Lord for forgiveness of your sin, but a brother or sister has done something to you, you have bitterness inside you for him or her, or you got hatred for the brother or the sister, but you can swear that you worship the Lord.
 
 
-**[Matthew 6:12](/bible/matthew/6#v12)**  *[[39:56](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2396s)]*
+**[Matthew 6:12](/bible/matthew/6#v12)**  *[[40:04](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2404s)]*
 
 > <sup>[12](/bible/matthew/6#v12)</sup> And forgive us our debts, as we forgive our debtors.
 
 - And forgive us our debts, as we forgive our debtors: That's how it works. You go in front of the Lord to forgive your debt, then your job is to forgive somebody that did the same thing to you. We're going to have those that sin against us, our debtor: those are brothers that offend us, those are sisters that offend us. We also have to forgive them as well. A lot of times we're not operating of the spirit of forgiveness, but we quick to go to the Lord for forgiveness. You have to also operate within the spirit of forgiveness, the spirit of mercy, because you're gonna get hurt in this truth.
 
 
-**[Matthew 6:14-15](/bible/matthew/6#v14)**  *[[42:14](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2534s)]*
+**[Matthew 6:14-15](/bible/matthew/6#v14)**  *[[43:23](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2603s)]*
 
 > <sup>[14](/bible/matthew/6#v14)</sup> For if ye forgive men their trespasses, your heavenly Father will also forgive you:
 
@@ -158,7 +158,7 @@ Reading from The word bitterness, looked up on screen  *[[25:02](https://www.you
 - But if ye forgive not men their trespasses, neither will your Father forgive your trespasses: The Lord is telling you in the prayer: if you cannot forgive a brother, or if you cannot forgive a sister, for the hurt he's gonna do unto you, the Lord said you're not worthy of the kingdom. Because guess what, we don't see the Lord. What we do see is the brother that represent the Lord, that's sitting next to you. It's the sister that you're supposed to see the Lord in her. But a simple one would never believe that, because it's easy for him to bear the hatred, it's easy for him to bear the bitterness, strife, envy towards his own flesh.
 
 
-**[Matthew 18:26](/bible/matthew/18#v26)**  *[[45:41](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2741s)]*
+**[Matthew 18:26](/bible/matthew/18#v26)**  *[[45:49](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2749s)]*
 
 > <sup>[26](/bible/matthew/18#v26)</sup> The servant therefore fell down, and worshipped him, saying, Lord, have patience with me, and I will pay thee all.
 
@@ -169,7 +169,7 @@ Reading from The word bitterness, looked up on screen  *[[25:02](https://www.you
 
 <div class="reading">
 
-Reading from The word compassion, looked up on screen  *[[46:36](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2796s)]*
+Reading from The word compassion, looked up on screen  *[[46:58](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2818s)]*
 
 > Sympathetic pity and concern for the suffering or misfortunes of others.
 
@@ -178,7 +178,7 @@ Reading from The word compassion, looked up on screen  *[[46:36](https://www.you
 </div>
 
 
-**[Matthew 18:27-29](/bible/matthew/18#v27)**  *[[47:38](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2858s)]*
+**[Matthew 18:27-29](/bible/matthew/18#v27)**  *[[48:16](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=2896s)]*
 
 > <sup>[27](/bible/matthew/18#v27)</sup> Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt.
 
@@ -201,14 +201,14 @@ Reading from The word compassion, looked up on screen  *[[46:36](https://www.you
 - and I will pay thee all: That's what grace is all about, people: is you telling the Lord, be patient with me, I'm gonna get it together, I'm gonna get my life together. But when the Lord returns, he see you still hold a bill, guess what, he's gonna kill you. You didn't work nothing to get rid of the bill. Your bill is your sin, people. You sitting in that class drinking the wine, eating the bread, with that envy, the hatred spirit: that's why you never change.
 
 
-**[Sirach 28:1](/bible/sirach/28#v1)**  *[[59:02](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3542s)]*
+**[Sirach 28:1](/bible/sirach/28#v1)**  *[[59:05](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3545s)]*
 
 > <sup>[1](/bible/sirach/28#v1)</sup> He that revengeth shall find vengeance from the Lord, and he will surely keep his sins in remembrance.
 
 - He that revengeth shall find vengeance from the Lord: When you decide to have the spirit of vengeance against a brother, against a sister, then vengeance of the Lord is coming for you. When you feel like that, put your two hands up, give the burden to the Lord. Because if you meditate on that, pound upon that, the solution you're gonna come up with is to do evil, I'm telling you, it's not to do good. Sometimes you got to say, you know what, Lord, I wanna hurt that brother, but I know if I hurt him is not of your laws. Because the bible said vengeance is of the Lord, so when you operate in the spirit of vengeance, you better get ready.
 
 
-**[Matthew 18:31-34](/bible/matthew/18#v31)**  *[[1:00:56](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3656s)]*
+**[Matthew 18:31-34](/bible/matthew/18#v31)**  *[[1:01:19](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3679s)]*
 
 > <sup>[31](/bible/matthew/18#v31)</sup> So when his fellowservants saw what was done, they were very sorry, and came and told unto their lord all that was done.
 >
@@ -223,14 +223,14 @@ Reading from The word compassion, looked up on screen  *[[46:36](https://www.you
 - and delivered him to the tormentors: That's what's going to happen to some of us who refuse to love your brethren as you love yourself. You must love your neighbour as you love yourself, because if you don't, your debts still remain. Why would you want the Lord to remember your sin? You have to pray for that spirit: the Lord put the spirit on you to learn how to forgive, learn how to have compassion upon your fellow brothers and sisters.
 
 
-**[Matthew 18:15](/bible/matthew/18#v15)**  *[[1:03:33](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3813s)]*
+**[Matthew 18:15](/bible/matthew/18#v15)**  *[[1:04:22](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3862s)]*
 
 > <sup>[15](/bible/matthew/18#v15)</sup> Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother.
 
 - go and tell him his fault between thee and him alone: That little part right here, that's that love that you have towards a brother. You say, you know what, let me take it to the brother: hey, brother, I didn't like what you did; I was offended by what you did. Man, I didn't know that, man, I apologize to you, please forgive me. Then you hug your brother or you hug your sister. But some of us have so much malice in us, we like, nah, I cannot forgive what he did. But there you go, every morning you want to go in front of the Lord for forgiveness. Now you really think the Lord gonna forgive you? We just read where they say he's not gonna forgive you; your sins still remain. You're gonna have to go deep within your soul and find out the hatred, find out the malice, find out the envy, because you're not gonna make it in the kingdom.
 
 
-**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[1:05:58](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3958s)]*
+**[1 Corinthians 6:9-10](/bible/1-corinthians/6#v9)**  *[[1:06:10](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=3970s)]*
 
 > <sup>[9](/bible/1-corinthians/6#v9)</sup> Know ye not that the unrighteous shall not inherit the kingdom of God? Be not deceived: neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind,
 
@@ -247,7 +247,7 @@ Reading from The word compassion, looked up on screen  *[[46:36](https://www.you
 
 <div class="reading">
 
-Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4715s)]*
+Reading from The word extortion, looked up on screen  *[[1:18:49](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4729s)]*
 
 > The practice of obtaining something, especially money, through force or threats.
 
@@ -256,14 +256,14 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 </div>
 
 
-**[1 Corinthians 6:11](/bible/1-corinthians/6#v11)**  *[[1:18:35](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4715s)]*
+**[1 Corinthians 6:11](/bible/1-corinthians/6#v11)**  *[[1:19:06](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4746s)]*
 
 > <sup>[11](/bible/1-corinthians/6#v11)</sup> And such were some of you: but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus, and by the Spirit of our God.
 
 - And such were some of you: but ye are washed: Paul said some of us was in the spirit we just mentioned earlier. But now, brother, now, sister, now you all cleanse, so you should not be still the same person after 10 years later or five years later or three years later.
 
 
-**[Ephesians 5:26-27](/bible/ephesians/5#v26)**  *[[1:19:39](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4779s)]*
+**[Ephesians 5:26-27](/bible/ephesians/5#v26)**  *[[1:19:49](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4789s)]*
 
 > <sup>[26](/bible/ephesians/5#v26)</sup> That he might sanctify and cleanse it with the washing of water by the word,
 
@@ -274,7 +274,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - That he might present it to himself a glorious church: Nobody can cleanse you; use the word to cleanse you. Use God's word to remove from you bitterness, envy, hatred, malice, gossiping, complaining about the congregation. It's good, brothers, you want to line up precept upon precept, it's good, but when it's time to apply it, why not?
 
 
-**[1 Corinthians 6:11](/bible/1-corinthians/6#v11)**  *[[1:21:23](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4883s)]*
+**[1 Corinthians 6:11](/bible/1-corinthians/6#v11)**  *[[1:21:57](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=4917s)]*
 
 > <sup>[11](/bible/1-corinthians/6#v11)</sup> And such were some of you: but ye are washed, but ye are sanctified, but ye are justified in the name of the Lord Jesus, and by the Spirit of our God.
 
@@ -283,14 +283,14 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - but ye are justified in the name of the Lord Jesus: That's how you're gonna be justified: by the laws of God. That's the only thing that can justify you in this earth, is the laws of God through Jesus Christ. You think you're gonna be justified by the spirit of bitterness in you? You think you're going to be justified by the spirit of lying in you? You think you're going to be justified by adultery? Nah, you have to be justified within God's laws. Whatever you do in this earth, you're going to be justified by you applying these commandments.
 
 
-**[Proverbs 17:15](/bible/proverbs/17#v15)**  *[[1:23:58](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=5038s)]*
+**[Proverbs 17:15](/bible/proverbs/17#v15)**  *[[1:24:14](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=5054s)]*
 
 > <sup>[15](/bible/proverbs/17#v15)</sup> He that justifieth the wicked, and he that condemneth the just, even they both are abomination to the Lord.
 
 - He that justifieth the wicked: That's the society we live in today. Our people would justify the wicked men: maybe she was born a lesbian, maybe he was born gay. There's a chance for the brother that operate within these elements; there's a chance for the sister that want to live that life; there's a chance for you, sister, there's a chance for you, brother, to repent and receive Christ. Don't be deceived.
 
 
-**[Proverbs 16:7](/bible/proverbs/16#v7)**  *[[1:27:58](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=5278s)]*
+**[Proverbs 16:7](/bible/proverbs/16#v7)**  *[[1:28:35](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=5315s)]*
 
 > <sup>[7](/bible/proverbs/16#v7)</sup> When a man’s ways please the Lord, he maketh even his enemies to be at peace with him.
 
@@ -299,7 +299,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - he maketh even his enemies to be at peace with him: How could you please the Lord? It's when you applying that commandment; then the Lord gonna make the white man easy upon you. The Lord allowed the white men to fire you so you can see how great you are, that you can go out here and create your own thing. That moment you get fired, you thinking, damn the white man. No, the Lord used him to get you to use that wisdom, the wisdom that can create stuff, the wisdom that can depend upon your own businesses. But a lot of times you guys don't see it, because you too caught up in the nine to five.
 
 
-**[Psalms 32:7-11](/bible/psalms/32#v7)**  *[[1:33:06](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=5586s)]*
+**[Psalms 32:7-11](/bible/psalms/32#v7)**  *[[1:33:55](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=5635s)]*
 
 > <sup>[7](/bible/psalms/32#v7)</sup> Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah.
 
@@ -342,7 +342,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - and shout for joy, all ye that are upright in heart: No, hell no, this body need to party; this body need to rejoice in the Lord, Sabbath, feast days. You have to rejoice in him that made you. Just like David rejoiced: how many wars David went, he came in front of the Lord with music playing; he rejoiced in his maker. Us likewise, family: you came from a world of sin; when these feast days come, give the Lord his glory, rejoice in front of him. You're in a feast day, act like it's a feast day.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[1:50:55](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=6655s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[1:52:07](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=6727s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -357,7 +357,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - Anyone that put a yoke of iron upon your neck is not your friend, people. The white man never was your friend.
 
 
-**[Proverbs 15:32-33](/bible/proverbs/15#v32)**  *[[1:56:56](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7016s)]*
+**[Proverbs 15:32-33](/bible/proverbs/15#v32)**  *[[1:57:18](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7038s)]*
 
 > <sup>[32](/bible/proverbs/15#v32)</sup> He that refuseth instruction despiseth his own soul: but he that heareth reproof getteth understanding.
 
@@ -387,7 +387,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - For into a malicious soul wisdom shall not enter: That's why you have to constantly acknowledge things, confess things, and repent out of these things. The life you want to live is a godly life; the life you once lived was an evil life. But now the Lord is calling you to teach you the good side: how to be good, how to be a sister, how to be a brother, how to be loyal. So when you learn how to be good, you're gonna go back and tell people that you can be good according to God's laws. I used to be a drug dealer, so now I stop being that. But we was doing it in a form of survival. Selling drugs is not a survivor, brother; you live in an evil life.
 
 
-**[Proverbs 15:29](/bible/proverbs/15#v29)**  *[[2:04:53](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7493s)]*
+**[Proverbs 15:29](/bible/proverbs/15#v29)**  *[[2:05:53](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7553s)]*
 
 > <sup>[29](/bible/proverbs/15#v29)</sup> The Lord is far from the wicked: but he heareth the prayer of the righteous.
 
@@ -413,14 +413,14 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - I speak this to your shame: You're supposed to be ashamed. How we know you don't have the knowledge of God? Because you're still in the mix of your sin. You should be ashamed of that. You should be more focus in reading this four chapter, upload these things they called laws in your mind. God could have killed you when you was in the world. He gets you in these doors; he's telling you, now be awake and sin not.
 
 
-**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[2:11:22](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7882s)]*
+**[Deuteronomy 6:25](/bible/deuteronomy/6#v25)**  *[[2:11:30](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7890s)]*
 
 > <sup>[25](/bible/deuteronomy/6#v25)</sup> And it shall be our righteousness, if we observe to do all these commandments before the Lord our God, as he hath commanded us.
 
 - And it shall be our righteousness, if we observe to do all these commandments: It's gonna be our righteousness when we obey to do the commandment of God. Who write that book? White folks. Oh yeah, it's very spiritual. What make him spiritual? Because he go deep within his own imagination and give you a book. You're crazy, man.
 
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[2:13:09](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7989s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[2:13:12](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=7992s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
@@ -433,11 +433,11 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
     That's how you live a good life: by taking God's commandments. The law is spiritual. God is giving you his laws to live a spiritual life on earth, but we've been living a carnal life. So we have to tune back to the true God. That's what's wrong with us as a people: we always want to do our own thing. When we do our own thing, we find ourselves being jacked up in everything. It's not time for you to do your own thing right now. It's time for you to observe and tell yourself: shut the hell up, self. Is that complicated, to just look at yourself in the mirror and tell yourself, I'm not listening to you right now, I need you to be quiet?
 
 
-*[[2:14:59](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8099s)]* I remember one day, we was in Brooklyn, we get out the church, we chilling, and the cops came. He went up on us like we were a bunch of savage. I take up on myself to say, yo, you cannot walk upon us like that. The Lord sometimes tell you that you have to learn how to just be quiet in a time like that. When he went upon us, I was supposed to be quiet, to say, you know what, let me see what the hell this gonna do with the white boy. But I take up on myself to say that, because I'm from the street; I still had this little street just kick in for that moment. Then I was arrested. After three days later, the judge apologized to me. So I come in, I expect sympathy: hey, shalom, Bishop. Everybody look at me, and Bishop say, hey, Labachaa, listen, you're not gonna mess it up for all of us here. Then I found out that it's better to be quiet in a moment like that. That's how I learn how to tell myself: self, you need to learn how to just be quiet. We're gonna win many victory if you can learn how to just tell yourself be quiet.
+*[[2:15:09](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8109s)]* I remember one day, we was in Brooklyn, we get out the church, we chilling, and the cops came. He went up on us like we were a bunch of savage. I take up on myself to say, yo, you cannot walk upon us like that. The Lord sometimes tell you that you have to learn how to just be quiet in a time like that. When he went upon us, I was supposed to be quiet, to say, you know what, let me see what the hell this gonna do with the white boy. But I take up on myself to say that, because I'm from the street; I still had this little street just kick in for that moment. Then I was arrested. After three days later, the judge apologized to me. So I come in, I expect sympathy: hey, shalom, Bishop. Everybody look at me, and Bishop say, hey, Labachaa, listen, you're not gonna mess it up for all of us here. Then I found out that it's better to be quiet in a moment like that. That's how I learn how to tell myself: self, you need to learn how to just be quiet. We're gonna win many victory if you can learn how to just tell yourself be quiet.
 
-*[[2:18:30](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8310s)]* When correction come, you don't try to explain yourself. Brother, did you do that? Yes. Hold on, can I explain why did I do it? Brother, shut the hell up, sit your ashy black behind down, wait for that judgment. Sister said, can I explain why I disrespect my husband? Sister, I'm on one verse: that verse said submit yourself under your husband. Did you do that? No. Do not use your thought in this truth. Your thought is the most evil things. That's why you sister have to pay attention: when your lord says something, you got to sit there and just say, you know what, I know what I want to say, but what I want to say, that's not scriptural. That's when you have to humble yourself.
+*[[2:18:42](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8322s)]* When correction come, you don't try to explain yourself. Brother, did you do that? Yes. Hold on, can I explain why did I do it? Brother, shut the hell up, sit your ashy black behind down, wait for that judgment. Sister said, can I explain why I disrespect my husband? Sister, I'm on one verse: that verse said submit yourself under your husband. Did you do that? No. Do not use your thought in this truth. Your thought is the most evil things. That's why you sister have to pay attention: when your lord says something, you got to sit there and just say, you know what, I know what I want to say, but what I want to say, that's not scriptural. That's when you have to humble yourself.
 
-**[Leviticus 26:14-16](/bible/leviticus/26#v14)**  *[[2:23:59](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8639s)]*
+**[Leviticus 26:14-16](/bible/leviticus/26#v14)**  *[[2:24:13](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8653s)]*
 
 > <sup>[14](/bible/leviticus/26#v14)</sup> But if ye will not hearken unto me, and will not do all these commandments;
 >
@@ -454,7 +454,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - and ye shall sow your seed in vain, for your enemies shall eat it: That's captivity for you.
 
 
-**[Leviticus 26:37](/bible/leviticus/26#v37)**  *[[2:29:15](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8955s)]*
+**[Leviticus 26:37](/bible/leviticus/26#v37)**  *[[2:29:25](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=8965s)]*
 
 > <sup>[37](/bible/leviticus/26#v37)</sup> And they shall fall one upon another, as it were before a sword, when none pursueth: and ye shall have no power to stand before your enemies.
 
@@ -463,35 +463,35 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - If God says something, you find yourself not doing it, you also lack of wisdom as well. If God says something, you're not doing it, your wisdom is also questioning. I see their weakness is because they decide to say, you know what, I'm feeling comfortable breaking this habits, God know we're in captivity anyway. That's the word of Satan.
 
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[2:32:52](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9172s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[2:33:09](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9189s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
 - And I will set my face against you: In the world you heard that language: try to do the best, be at your best. You come in this, you forgot the language. Let me tell you guys something, man: try your best in this, keeping the commitment. Don't listen to anybody that tell you that you can break everything.
 
 
-**[Exodus 20:10](/bible/exodus/20#v10)**  *[[2:35:37](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9337s)]*
+**[Exodus 20:10](/bible/exodus/20#v10)**  *[[2:35:40](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9340s)]*
 
 > <sup>[10](/bible/exodus/20#v10)</sup> But the seventh day is the sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that is within thy gates:
 
 - But the seventh day is the sabbath of the Lord thy God: That verse right here have to do with your faith. Think about the system we're living in: where's the most busy traffic? Friday, Saturday, where people go crazy buying anything, everything. But this verse right here have to do with faith.
 
 
-**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[2:36:29](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9389s)]*
+**[Deuteronomy 28:47](/bible/deuteronomy/28#v47)**  *[[2:36:51](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9411s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
 - Because thou servedst not the Lord thy God with joyfulness: Why did God want you to close shop? This is why he wants you to close shop. When these holidays come, we caught up in working. Now you didn't want to do what I said, right, now you serving your enemy. Then now it's hard for you to keep this commandment. You're gonna have to build that faith, man, that faith that can allow you to keep these commandments. There's jobs out here that can allow you to keep these commandments.
 
 
-**[Exodus 20:10](/bible/exodus/20#v10)**  *[[2:38:18](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9498s)]*
+**[Exodus 20:10](/bible/exodus/20#v10)**  *[[2:38:45](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9525s)]*
 
 > <sup>[10](/bible/exodus/20#v10)</sup> But the seventh day is the sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that is within thy gates:
 
 - in it thou shalt not do any work: The Lord, the sabbath, he intervened. Hey, look at me, stop what you're doing, serve me; that day is for you to serve me. If it's not yours, I understand, but if it's yours, close shop, and put your trust in the Lord. When I close shop, then I find myself a week later the Lord already blessed for that week. Then now you say it's captivity, I got to do what I got to do. When you think you wise, but when you're not thinking, brothers and sisters, you sound like a fool.
 
 
-**[Proverbs 3:5](/bible/proverbs/3#v5)**  *[[2:40:52](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9652s)]*
+**[Proverbs 3:5](/bible/proverbs/3#v5)**  *[[2:41:32](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9692s)]*
 
 > <sup>[5](/bible/proverbs/3#v5)</sup> Trust in the Lord with all thine heart; and lean not unto thine own understanding.
 
@@ -502,7 +502,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 - Trust in the Lord with all thine heart: When we trust upon the Lord, brothers, we don't have to worry about where our food gonna come from, because we know that him as a father, he's a provider. The Lord wants you to just trust him, him only, then he will give you everything you needed. His secret place where we can never be touched, his secret place where we gonna be blessed, where he gonna provide, where he gonna give us what we need. It's not what we want, people, is what we need in this captivity.
 
 
-**[Matthew 6:33](/bible/matthew/6#v33)**  *[[2:45:19](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9919s)]*
+**[Matthew 6:33](/bible/matthew/6#v33)**  *[[2:45:26](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9926s)]*
 
 > <sup>[33](/bible/matthew/6#v33)</sup> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
 
@@ -511,7 +511,7 @@ Reading from The word extortion, looked up on screen  *[[1:18:35](https://www.yo
 
 ## In Closing
 
-*[[2:45:19](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9919s)]* You don't have to justify yourself doing wickedness. You don't have to trim your ways to be loved by the old man or the old woman that you once were. Don't trim your ways to be loved by anyone. Keep God's commandments and seek ye first his kingdom; then that's when you're gonna be blessed. Shalom, Israel.
+*[[2:45:42](https://www.youtube.com/watch?v=nIWyPk0NkFg&t=9942s)]* You don't have to justify yourself doing wickedness. You don't have to trim your ways to be loved by the old man or the old woman that you once were. Don't trim your ways to be loved by anyone. Keep God's commandments and seek ye first his kingdom; then that's when you're gonna be blessed. Shalom, Israel.
 
 ---
 

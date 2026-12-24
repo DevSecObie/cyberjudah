@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 
 ## Scriptures Opened
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[0:00](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=0s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[0:05](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - I'm talking about this evil black woman that don't want to shut up, don't know her place, talk out of turn. Because as Bishop Yawasap said, the black man was made in a laboratory called America, and that black woman was made right along with him.
 
 
-**[1 Timothy 2:14](/bible/1-timothy/2#v14)**  *[[6:59](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=419s)]*
+**[1 Timothy 2:14](/bible/1-timothy/2#v14)**  *[[7:40](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=460s)]*
 
 > <sup>[14](/bible/1-timothy/2#v14)</sup> And Adam was not deceived, but the woman being deceived was in the transgression.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - but the woman being deceived was in the transgression: But the woman was deceived when she thought, you know what, I could be like Adam. And who did that? The white man did it to you here in America. They put you apart from your man. Even when we was in ignorance, when the black family was together, there was more of a structure. The minute he started giving you jobs and paying you more money and kept us in prisons, whatever, you thought there was no use for us.
 
 
-**[Genesis 3:1](/bible/genesis/3#v1)**  *[[9:35](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=575s)]*
+**[Genesis 3:1](/bible/genesis/3#v1)**  *[[10:26](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=626s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -72,7 +72,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - So now here's the point. The people envied Adam, and how do they make their way in? Through the woman. The woman was the breach. She was the weak link that broke that whole thing. And him, Adam, he followed along with her. He went ahead and listened to what she said. And a lot of times the breach in our family would be the woman. The white man would go through her.
 
 
-**[Genesis 3:2-3](/bible/genesis/3#v2)**  *[[16:13](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=973s)]*
+**[Genesis 3:2-3](/bible/genesis/3#v2)**  *[[16:31](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=991s)]*
 
 > <sup>[2](/bible/genesis/3#v2)</sup> And the woman said unto the serpent, We may eat of the fruit of the trees of the garden:
 >
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
     That's why you got to shut them up, keep them quiet, keep them in subjection. And remember, this talking about a wicked woman. If you righteous, it ain't gonna bother you, but hit dogs holla.
 
 
-**[Genesis 3:4-5](/bible/genesis/3#v4)**  *[[22:01](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1321s)]*
+**[Genesis 3:4-5](/bible/genesis/3#v4)**  *[[22:29](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1349s)]*
 
 > <sup>[4](/bible/genesis/3#v4)</sup> And the serpent said unto the woman, Ye shall not surely die:
 >
@@ -150,14 +150,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - Man, do you know the power you possess being subjection unto Christ? There's a power in that. There's nothing wrong with that. It's good. It's called order, it's called structure, and until we get it, we don't go nowhere.
 
 
-**[Genesis 3:6](/bible/genesis/3#v6)**  *[[24:49](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1489s)]*
+**[Genesis 3:6](/bible/genesis/3#v6)**  *[[24:55](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1495s)]*
 
 > <sup>[6](/bible/genesis/3#v6)</sup> And when the woman saw that the tree was good for food, and that it was pleasant to the eyes, and a tree to be desired to make one wise, she took of the fruit thereof, and did eat, and gave also unto her husband with her; and he did eat.
 
 - and gave also unto her husband with her; and he did eat: So wait a second. She ate of the fruit, and as she gave unto her husband, she was able to convince a god that we should do this. How strong is the woman? Damn, you are a God on earth. She came from you, and now she's dictating to you, and you listen. There's no way we could rule this earth if we're like that.
 
 
-**[Genesis 3:7](/bible/genesis/3#v7)**  *[[25:52](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1552s)]*
+**[Genesis 3:7](/bible/genesis/3#v7)**  *[[26:50](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1610s)]*
 
 > <sup>[7](/bible/genesis/3#v7)</sup> And the eyes of them both were opened, and they knew that they were naked; and they sewed fig leaves together, and made themselves aprons.
 
@@ -189,7 +189,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - But of the tree of the knowledge of good and evil, thou shalt not eat of it: So he told him in advance. This is before the woman was even created. You're gonna let this woman that came afterwards instruct you? Adam, shame on you, shame on you. I already told you what to do.
 
 
-**[Genesis 2:19](/bible/genesis/2#v19)**  *[[31:29](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1889s)]*
+**[Genesis 2:19](/bible/genesis/2#v19)**  *[[31:27](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1887s)]*
 
 > <sup>[19](/bible/genesis/2#v19)</sup> And out of the ground the Lord God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof.
 
@@ -198,14 +198,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - The angels and Christ will return when the number is sealed, the 144 thousand. Focus on that number.
 
 
-**[Genesis 2:23](/bible/genesis/2#v23)**  *[[33:09](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1989s)]*
+**[Genesis 2:23](/bible/genesis/2#v23)**  *[[33:11](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=1991s)]*
 
 > <sup>[23](/bible/genesis/2#v23)</sup> And Adam said, This is now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man.
 
 - she shall be called Woman, because she was taken out of Man: Women come from men. That's right. The genesis of the woman's existence is she came out of man. Listen, you were created from me. I wasn't created from you. Just remember that you came from man.
 
 
-**[Genesis 3:9-10](/bible/genesis/3#v9)**  *[[34:17](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2057s)]*
+**[Genesis 3:9-10](/bible/genesis/3#v9)**  *[[34:26](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2066s)]*
 
 > <sup>[9](/bible/genesis/3#v9)</sup> And the Lord God called unto Adam, and said unto him, Where art thou?
 
@@ -216,14 +216,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - I was afraid, because I was naked; and I hid myself: He knew he sinned against God now, because God already told him in chapter two, listen, don't do this.
 
 
-**[Genesis 3:12](/bible/genesis/3#v12)**  *[[35:02](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2102s)]*
+**[Genesis 3:12](/bible/genesis/3#v12)**  *[[35:16](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2116s)]*
 
 > <sup>[12](/bible/genesis/3#v12)</sup> And the man said, The woman whom thou gavest to be with me, she gave me of the tree, and I did eat.
 
 - The woman whom thou gavest to be with me, she gave me of the tree: So here we go. Here you go blaming Eve now, even though through her death came in. But when you play the role as a man, take accountability. Step up. You're supposed to be guiding her. How the hell is she guiding you? You gotta look at yourself too. Can't always blame them.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[37:28](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2248s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[37:41](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2261s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -234,14 +234,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - in sorrow thou shalt bring forth children: When women are in childbirth or when they conceive, it is one of the most fragile times in their life, because you could be fully healthy and die in childbirth. God said, I'm going to put a pain that you're going to feel, and that's to always remind you that, and he shall rule over thee. That's what that pain is for, to keep on as a constant reminder that this man who God has chosen is your lord.
 
 
-**[Genesis 3:17](/bible/genesis/3#v17)**  *[[40:48](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2448s)]*
+**[Genesis 3:17](/bible/genesis/3#v17)**  *[[40:59](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2459s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
 - Because thou hast hearkened unto the voice of thy wife: Because you listen to your wife over God. God said, curse will be the ground, and we're going to work. Why? Because we listen to the woman.
 
 
-**[Ephesians 5:21-24](/bible/ephesians/5#v21)**  *[[42:20](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2540s)]*
+**[Ephesians 5:21-24](/bible/ephesians/5#v21)**  *[[43:00](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2580s)]*
 
 > <sup>[21](/bible/ephesians/5#v21)</sup> Submitting yourselves one to another in the fear of God.
 
@@ -262,7 +262,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - in every thing: Some things? In everything. Once in a while? In everything. Here's the thing, there's a reason why it's written like that. In everything. Everything means everything, because a lot of women, they will abide in what their husband wants once they're in agreement with it, but once they don't like it, that's where the attitude comes in. That's where the pushback comes in.
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[47:49](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2869s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[48:34](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=2914s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
@@ -277,14 +277,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - So it seemed like there's an ongoing thing, Old Testament, New Testament, where women just didn't know their place.
 
 
-**[Numbers 12:1](/bible/numbers/12#v1)**  *[[50:32](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3032s)]*
+**[Numbers 12:1](/bible/numbers/12#v1)**  *[[51:20](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3080s)]*
 
 > <sup>[1](/bible/numbers/12#v1)</sup> And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman.
 
 - And Miriam and Aaron spake against Moses: What was Aaron doing with Miriam? Murmuring, running his mouth.
 
 
-**[Numbers 12:8](/bible/numbers/12#v8)**  *[[53:22](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3202s)]*
+**[Numbers 12:8](/bible/numbers/12#v8)**  *[[53:08](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3188s)]*
 
 > <sup>[8](/bible/numbers/12#v8)</sup> With him will I speak mouth to mouth, even apparently, and not in dark speeches; and the similitude of the Lord shall he behold: wherefore then were ye not afraid to speak against my servant Moses?
 
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - wherefore then were ye not afraid to speak against my servant Moses: You wasn't afraid to speak against Moses? Damn it, y'all didn't, y'all just come through the Red Sea, and Moses led you all? Do you know that was me who had him do that, right? And y'all still think to talk.
 
 
-**[Numbers 12:10-11](/bible/numbers/12#v10)**  *[[54:04](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3244s)]*
+**[Numbers 12:10-11](/bible/numbers/12#v10)**  *[[53:53](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3233s)]*
 
 > <sup>[10](/bible/numbers/12#v10)</sup> And the cloud departed from off the tabernacle; and, behold, Miriam became leprous, white as snow: and Aaron looked upon Miriam, and, behold, she was leprous.
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - lay not the sin upon us: Look what it says. He knew it was sin for him to speak against Moses. Many of you women speak against this leadership here. You step in here, you say you believe, but murmur behind your back. But look what he had to do. He recognized that it was a sin. She's the one who got punished, but he had enough wherewithal to say, well, if you could do it to her, hey, I'm sorry, please forgive us.
 
 
-**[Numbers 12:14](/bible/numbers/12#v14)**  *[[55:04](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3304s)]*
+**[Numbers 12:14](/bible/numbers/12#v14)**  *[[55:42](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3342s)]*
 
 > <sup>[14](/bible/numbers/12#v14)</sup> And the Lord said unto Moses, If her father had but spit in her face, should she not be ashamed seven days? let her be shut out from the camp seven days, and after that let her be received in again.
 
@@ -313,14 +313,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - let her be shut out from the camp seven days: And look, Moses still prayed for her. She ran her black lips. Remember, he didn't punish Aaron like that, but Aaron quickly spoke up. There's a grace found in silence.
 
 
-**[Micah 6:4](/bible/micah/6#v4)**  *[[58:57](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3537s)]*
+**[Micah 6:4](/bible/micah/6#v4)**  *[[59:37](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3577s)]*
 
 > <sup>[4](/bible/micah/6#v4)</sup> For I brought thee up out of the land of Egypt, and redeemed thee out of the house of servants; and I sent before thee Moses, Aaron, and Miriam.
 
 - and I sent before thee Moses, Aaron, and Miriam: Here you go running your big black lips. You're supposed to teach the other women how to move. You as an example being used of God, and guess what, that was a bad example, by speaking against the anointed.
 
 
-**[Titus 2:3-4](/bible/titus/2#v3)**  *[[1:00:45](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3645s)]*
+**[Titus 2:3-4](/bible/titus/2#v3)**  *[[1:01:24](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3684s)]*
 
 > <sup>[3](/bible/titus/2#v3)</sup> The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 > <sup>[4](/bible/titus/2#v4)</sup> That they may teach the young women to be sober, to love their husbands, to love their children,
 
 
-**[Proverbs 31:1-4](/bible/proverbs/31#v1)**  *[[1:02:24](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3744s)]*
+**[Proverbs 31:1-4](/bible/proverbs/31#v1)**  *[[1:03:04](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3784s)]*
 
 > <sup>[1](/bible/proverbs/31#v1)</sup> The words of king Lemuel, the prophecy that his mother taught him.
 
@@ -346,21 +346,21 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - it is not for kings to drink wine: So now the two ways that destroys kings will be wine and women. This is a mother speaking, instructing her son. Listen, son, don't give your strength unto no woman, because once she got it, you're gonna have problems prying out of her hands. You can't be no king, no ruler, and some woman got control over you.
 
 
-**[Colossians 3:18](/bible/colossians/3#v18)**  *[[1:05:09](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3909s)]*
+**[Colossians 3:18](/bible/colossians/3#v18)**  *[[1:05:21](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3921s)]*
 
 > <sup>[18](/bible/colossians/3#v18)</sup> Wives, submit yourselves unto your own husbands, as it is fit in the Lord.
 
 - as it is fit in the Lord: Don't you know, so many scriptures on the same thing over and over. Don't you know there's a message that God is trying to share with us? Why is he saying the same things over and over in different books? He went to the Church of Corinth, the Church of Colossi, the Church of Ephesians. He said it over and over again about wives, submit to your husband.
 
 
-**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:06:15](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3975s)]*
+**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[1:06:39](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=3999s)]*
 
 > <sup>[22](/bible/jeremiah/31#v22)</sup> How long wilt thou go about, O thou backsliding daughter? for the Lord hath created a new thing in the earth, A woman shall compass a man.
 
 - A woman shall compass a man: She set the route. She set the direction. That is, she set the pace. This is a new thing in the earth: a woman will compass a man. That's when you get Madea and all these stupid shows, The Proud Family, where the woman is belittling a man, and a man is a buffoon, a clown. You can't speak up in the house.
 
 
-**[Sirach 33:19-20](/bible/sirach/33#v19)**  *[[1:09:33](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4173s)]*
+**[Sirach 33:19-20](/bible/sirach/33#v19)**  *[[1:10:08](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4208s)]*
 
 > <sup>[19](/bible/sirach/33#v19)</sup> Give not thy son and wife, thy brother and friend, power over thee while thou livest, and give not thy goods to another: lest it repent thee, and thou intreat for the same again.
 
@@ -371,28 +371,28 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - give not thyself over to any: Don't give your son, no friend, nobody power over you, because once you do that, you're in a subservient role, and you're supposed to be gods. Only person you lean on is God and our Lord and Savior Jesus the Christ.
 
 
-**[Sirach 25:23](/bible/sirach/25#v23)**  *[[1:13:24](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4404s)]*
+**[Sirach 25:23](/bible/sirach/25#v23)**  *[[1:13:37](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4417s)]*
 
 > <sup>[23](/bible/sirach/25#v23)</sup> A wicked woman abateth the courage, maketh an heavy countenance and a wounded heart: a woman that will not comfort her husband in distress maketh weak hands and feeble knees.
 
 - A wicked woman abateth the courage: Look up the word abate. It says to become defeated. Why would you try to emasculate your man? You're hindering yourself. But a wicked woman would do that. A wicked one would abate the courage of a good man.
 
 
-**[Sirach 25:26](/bible/sirach/25#v26)**  *[[1:17:46](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4666s)]*
+**[Sirach 25:26](/bible/sirach/25#v26)**  *[[1:17:37](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4657s)]*
 
 > <sup>[26](/bible/sirach/25#v26)</sup> If she go not as thou wouldest have her, cut her off from thy flesh, and give her a bill of divorce, and let her go.
 
 - If she go not as thou wouldest have her: It seemed like there's a lot of scriptures concerning this topic. Why? Because these women don't want to be in subjection. It has been the battle from Genesis. It's the same narrative that today we're fighting. And then when you start speaking up, and people like Kevin Samuels, even though he was evil as hell, but he spoke some truth, they hated him.
 
 
-**[1 Timothy 5:15](/bible/1-timothy/5#v15)**  *[[1:20:36](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4836s)]*
+**[1 Timothy 5:15](/bible/1-timothy/5#v15)**  *[[1:20:52](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4852s)]*
 
 > <sup>[15](/bible/1-timothy/5#v15)</sup> For some are already turned aside after Satan.
 
 - For some are already turned aside after Satan: Some of them turn aside after Satan because they have not learned not to be idle wanderers from house to house, busybodies running their mouth. They have turned aside to Satan.
 
 
-**[Job 2:9-10](/bible/job/2#v9)**  *[[1:22:47](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4967s)]*
+**[Job 2:9-10](/bible/job/2#v9)**  *[[1:23:19](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=4999s)]*
 
 > <sup>[9](/bible/job/2#v9)</sup> Then said his wife unto him, Dost thou still retain thine integrity? curse God, and die.
 
@@ -411,7 +411,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
     Yes, Job wasn't going for it.
 
 
-*[[1:25:30](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5130s)]* So let me explain what's happening here so you understand. These men had a wise saying. Who's going to have the wise saying, and they're going to present it before the king, and whoever is the wise saying, the king is going to honor.
+*[[1:26:19](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5179s)]* So let me explain what's happening here so you understand. These men had a wise saying. Who's going to have the wise saying, and they're going to present it before the king, and whoever is the wise saying, the king is going to honor.
 
 **[1 Esdras 4:29-31](/bible/1-esdras/4#v29)**  *[[1:28:45](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5325s)]*
 
@@ -428,7 +428,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - And yet for all this the king gaped and gazed upon her with open mouth: I'm trying to picture myself as a ruler, ruling, sitting on a throne, and a woman come in and snatch the crown off your head, hit you, and all you do? Oh my goodness. If she laughed, then he laughed.
 
 
-**[1 Esdras 4:34-35](/bible/1-esdras/4#v34)**  *[[1:30:37](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5437s)]*
+**[1 Esdras 4:34-35](/bible/1-esdras/4#v34)**  *[[1:31:02](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5462s)]*
 
 > <sup>[34](/bible/1-esdras/4#v34)</sup> O ye men, are not women strong? great is the earth, high is the heaven, swift is the sun in his course, for he compasseth the heavens round about, and fetcheth his course again to his own place in one day.
 >
@@ -439,7 +439,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - therefore great is the truth, and stronger than all things: And great is the laws that he gave us, and stronger than all things. And that is what's going to conquer the woman: the laws of God being applied. Do you understand it? That's how you're going to conquer them. That's how you rip this power from them. You keep the laws, and then you can escape the clutches.
 
 
-**[1 Samuel 18:20-21](/bible/1-samuel/18#v20)**  *[[1:33:23](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5603s)]*
+**[1 Samuel 18:20-21](/bible/1-samuel/18#v20)**  *[[1:33:57](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5637s)]*
 
 > <sup>[20](/bible/1-samuel/18#v20)</sup> And Michal Saul’s daughter loved David: and they told Saul, and the thing pleased him.
 >
@@ -450,21 +450,21 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - Husband, wife and children, we are unstoppable under the laws of God. Everything else falls in place. That's why he understood to keep the family divided, keep the woman against the man, the man against the woman, the children unruly, ungodly, because once I can keep the family fragmented, they will never recover.
 
 
-**[2 Samuel 6:20](/bible/2-samuel/6#v20)**  *[[1:36:21](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5781s)]*
+**[2 Samuel 6:20](/bible/2-samuel/6#v20)**  *[[1:36:59](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5819s)]*
 
 > <sup>[20](/bible/2-samuel/6#v20)</sup> Then David returned to bless his household. And Michal the daughter of Saul came out to meet David, and said, How glorious was the king of Israel to day, who uncovered himself to day in the eyes of the handmaids of his servants, as one of the vain fellows shamelessly uncovereth himself!
 
 - How glorious was the king of Israel to day: Now just imagine, David's coming in from the victory, praising God. Now he's coming to bless his household, and meets him on the way in this nagging woman who says you're like a vain fella. He's like, you know who you're talking to? You know who I am? I got men that honor me. Who the hell are you to talk against me like that?
 
 
-**[2 Samuel 6:23](/bible/2-samuel/6#v23)**  *[[1:38:06](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5886s)]*
+**[2 Samuel 6:23](/bible/2-samuel/6#v23)**  *[[1:38:45](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5925s)]*
 
 > <sup>[23](/bible/2-samuel/6#v23)</sup> Therefore Michal the daughter of Saul had no child unto the day of her death.
 
 - Therefore Michal the daughter of Saul had no child: David cut her off because she ran her black lips. Okay, you know what, that's how you feel? Set you aside. If she don't go the way you want, cut off.
 
 
-**[1 Kings 21:4](/bible/1-kings/21#v4)**  *[[1:38:48](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=5928s)]*
+**[1 Kings 21:4](/bible/1-kings/21#v4)**  *[[1:40:22](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6022s)]*
 
 > <sup>[4](/bible/1-kings/21#v4)</sup> And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him: for he had said, I will not give thee the inheritance of my fathers. And he laid him down upon his bed, and turned away his face, and would eat no bread.
 
@@ -473,7 +473,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - would eat no bread: Super emotional because he can't get his way. He's like a big kid. So he pouts, and then he says, I'm not going to eat, I'm going to bed. Now imagine a woman seeing her man like that. Look at this weak negro right here.
 
 
-**[1 Kings 21:7](/bible/1-kings/21#v7)**  *[[1:41:41](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6101s)]*
+**[1 Kings 21:7](/bible/1-kings/21#v7)**  *[[1:42:26](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6146s)]*
 
 > <sup>[7](/bible/1-kings/21#v7)</sup> And Jezebel his wife said unto him, Dost thou now govern the kingdom of Israel? arise, and eat bread, and let thine heart be merry: I will give thee the vineyard of Naboth the Jezreelite.
 
@@ -482,7 +482,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - I will give thee the vineyard of Naboth the Jezreelite: She said, I'ma handle that. Listen, I got this, I got this man. If that is not emasculation. But he allowed it. She said, listen, go get something to eat, I'll take care of this man. She got preeminence. She got rulership. She got dominion. She is God to him.
 
 
-**[Jeremiah 44:15-16](/bible/jeremiah/44#v15)**  *[[1:44:25](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6265s)]*
+**[Jeremiah 44:15-16](/bible/jeremiah/44#v15)**  *[[1:44:34](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6274s)]*
 
 > <sup>[15](/bible/jeremiah/44#v15)</sup> Then all the men which knew that their wives had burned incense unto other gods, and all the women that stood by, a great multitude, even all the people that dwelt in the land of Egypt, in Pathros, answered Jeremiah, saying,
 
@@ -493,7 +493,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - we will not hearken unto thee: These are the women speaking.
 
 
-**[Jeremiah 44:19](/bible/jeremiah/44#v19)**  *[[1:47:07](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6427s)]*
+**[Jeremiah 44:19](/bible/jeremiah/44#v19)**  *[[1:46:54](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6414s)]*
 
 > <sup>[19](/bible/jeremiah/44#v19)</sup> And when we burned incense to the queen of heaven, and poured out drink offerings unto her, did we make her cakes to worship her, and pour out drink offerings unto her, without our men?
 
@@ -509,14 +509,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - Let the woman learn in silence: Women keep quiet.
 
 
-**[1 Corinthians 14:34](/bible/1-corinthians/14#v34)**  *[[1:54:03](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6843s)]*
+**[1 Corinthians 14:34](/bible/1-corinthians/14#v34)**  *[[1:54:14](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6854s)]*
 
 > <sup>[34](/bible/1-corinthians/14#v34)</sup> Let your women keep silence in the churches: for it is not permitted unto them to speak; but they are commanded to be under obedience, as also saith the law.
 
 - for it is not permitted unto them to speak: It's not permitted for them to speak.
 
 
-**[Sirach 26:14](/bible/sirach/26#v14)**  *[[1:54:03](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6843s)]*
+**[Sirach 26:14](/bible/sirach/26#v14)**  *[[1:54:44](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6884s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - a mind well instructed: Know when to speak. Keep quiet.
 
 
-**[Proverbs 9:13](/bible/proverbs/9#v13)**  *[[1:54:55](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6895s)]*
+**[Proverbs 9:13](/bible/proverbs/9#v13)**  *[[1:55:07](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6907s)]*
 
 > <sup>[13](/bible/proverbs/9#v13)</sup> A foolish woman is clamorous: she is simple, and knoweth nothing.
 
@@ -534,14 +534,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 - she is simple, and knoweth nothing: She knows nothing.
 
 
-**[Proverbs 7:11](/bible/proverbs/7#v11)**  *[[1:54:55](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6895s)]*
+**[Proverbs 7:11](/bible/proverbs/7#v11)**  *[[1:55:18](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6918s)]*
 
 > <sup>[11](/bible/proverbs/7#v11)</sup> (She is loud and stubborn; her feet abide not in her house:
 
 - her feet abide not in her house: She can't shut up and she's everywhere else.
 
 
-**[Sirach 26:27](/bible/sirach/26#v27)**  *[[1:55:49](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6949s)]*
+**[Sirach 26:27](/bible/sirach/26#v27)**  *[[1:56:08](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6968s)]*
 
 > <sup>[27](/bible/sirach/26#v27)</sup> A loud crying woman and a scold shall be sought out to drive away the enemies.
 
@@ -550,7 +550,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "marriage-family", "obedience", "p
 
 <div class="reading">
 
-Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=6949s)]*
+Reading from The word scold, on screen  *[[1:56:51](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7011s)]*
 
 > remonstrate with or rebuke someone angrily
 
@@ -559,7 +559,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 </div>
 
 
-**[Sirach 26:26](/bible/sirach/26#v26)**  *[[1:57:11](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7031s)]*
+**[Sirach 26:26](/bible/sirach/26#v26)**  *[[1:57:33](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7053s)]*
 
 > <sup>[26](/bible/sirach/26#v26)</sup> A woman that honoureth her husband shall be judged wise of all; but she that dishonoureth him in her pride shall be counted ungodly of all.
 
@@ -568,7 +568,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - Shut up and do what I say to do. I'm watching for your soul. I'm only saying it one time. I'm not negotiating with you. I'm not asking you permission. I'm telling you. We gonna find out if you godly or not.
 
 
-**[Sirach 5:2-3](/bible/sirach/5#v2)**  *[[2:00:07](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7207s)]*
+**[Sirach 5:2-3](/bible/sirach/5#v2)**  *[[2:00:36](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7236s)]*
 
 > <sup>[2](/bible/sirach/5#v2)</sup> Follow not thine own mind and thy strength, to walk in the ways of thy heart:
 >
@@ -583,14 +583,14 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - Christ ain't gonna tolerate we having our own mind. God is not going to tolerate Christ having his own mind. But we're supposed to tolerate the woman having her own mind? Your mind after my mind. Some of you, you just gotta let go and let them burn.
 
 
-**[Proverbs 8:13](/bible/proverbs/8#v13)**  *[[2:01:39](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7299s)]*
+**[Proverbs 8:13](/bible/proverbs/8#v13)**  *[[2:02:03](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7323s)]*
 
 > <sup>[13](/bible/proverbs/8#v13)</sup> The fear of the Lord is to hate evil: pride, and arrogancy, and the evil way, and the froward mouth, do I hate.
 
 - The fear of the Lord is to hate evil: pride, and arrogancy: The fear of the Lord said, hate to be arrogant. Hate that. Hate the pride. Pride is when one departed from the Lord.
 
 
-**[1 Timothy 5:1-2](/bible/1-timothy/5#v1)**  *[[2:02:46](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7366s)]*
+**[1 Timothy 5:1-2](/bible/1-timothy/5#v1)**  *[[2:03:50](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7430s)]*
 
 > <sup>[1](/bible/1-timothy/5#v1)</sup> Rebuke not an elder, but intreat him as a father; and the younger men as brethren;
 
@@ -599,7 +599,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 > <sup>[2](/bible/1-timothy/5#v2)</sup> The elder women as mothers; the younger as sisters, with all purity.
 
 
-**[1 Thessalonians 5:12-13](/bible/1-thessalonians/5#v12)**  *[[2:05:52](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7552s)]*
+**[1 Thessalonians 5:12-13](/bible/1-thessalonians/5#v12)**  *[[2:06:17](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7577s)]*
 
 > <sup>[12](/bible/1-thessalonians/5#v12)</sup> And we beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you;
 
@@ -623,7 +623,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 > <sup>[11](/bible/sirach/34#v11)</sup> When I travelled, I saw many things; and I understand more than I can express.
 
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:09:42](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7782s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[2:10:31](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7831s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
@@ -632,7 +632,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - for they watch for your souls: When your husband tells you something, how about you give him double honors and respect him? When your parents tell you something, how about you listen? When Christ said to do something, how about we listen?
 
 
-**[Ephesians 6:1-2](/bible/ephesians/6#v1)**  *[[2:11:42](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7902s)]*
+**[Ephesians 6:1-2](/bible/ephesians/6#v1)**  *[[2:12:19](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=7939s)]*
 
 > <sup>[1](/bible/ephesians/6#v1)</sup> Children, obey your parents in the Lord: for this is right.
 
@@ -643,7 +643,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - Honour thy father and mother: Who's the father, mother? Those that are in the Lord, because your worldly family ain't in the Lord. Doesn't mean be disrespectful to them. That's not what I'm saying.
 
 
-**[Matthew 10:36-37](/bible/matthew/10#v36)**  *[[2:13:27](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8007s)]*
+**[Matthew 10:36-37](/bible/matthew/10#v36)**  *[[2:13:48](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8028s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
@@ -654,7 +654,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - He that loveth father or mother more than me is not worthy of me: You choose your worldly family over what God says, is not worthy of me. You got to let go your mommy, your daddy.
 
 
-**[Matthew 19:28-29](/bible/matthew/19#v28)**  *[[2:14:19](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8059s)]*
+**[Matthew 19:28-29](/bible/matthew/19#v28)**  *[[2:14:41](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8081s)]*
 
 > <sup>[28](/bible/matthew/19#v28)</sup> And Jesus said unto them, Verily I say unto you, That ye which have followed me, in the regeneration when the Son of man shall sit in the throne of his glory, ye also shall sit upon twelve thrones, judging the twelve tribes of Israel.
 
@@ -665,7 +665,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - shall receive an hundredfold, and shall inherit everlasting life: I want to judge the 12 tribes. I want to live. I want to live to see that. I want to be one of those men. I want to be number with that. So ain't nothing coming before that.
 
 
-**[Mark 10:30](/bible/mark/10#v30)**  *[[2:16:49](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8209s)]*
+**[Mark 10:30](/bible/mark/10#v30)**  *[[2:16:51](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8211s)]*
 
 > <sup>[30](/bible/mark/10#v30)</sup> But he shall receive an hundredfold now in this time, houses, and brethren, and sisters, and mothers, and children, and lands, with persecutions; and in the world to come eternal life.
 
@@ -674,7 +674,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - with persecutions: But with that comes persecution. You better be respectful to them. You better listen when they speaking. Shut your black lips and listen.
 
 
-**[1 Timothy 3:5-6](/bible/1-timothy/3#v5)**  *[[2:18:18](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8298s)]*
+**[1 Timothy 3:5-6](/bible/1-timothy/3#v5)**  *[[2:18:56](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8336s)]*
 
 > <sup>[5](/bible/1-timothy/3#v5)</sup> (For if a man know not how to rule his own house, how shall he take care of the church of God?)
 
@@ -685,7 +685,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - Not a novice, lest being lifted up with pride: Don't turn this over to a novice, because a novice would be lift up in pride. We cannot take it unless we have dominion over our families. Do you all understand that?
 
 
-**[Sirach 32:8-9](/bible/sirach/32#v8)**  *[[2:20:13](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8413s)]*
+**[Sirach 32:8-9](/bible/sirach/32#v8)**  *[[2:20:25](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8425s)]*
 
 > <sup>[8](/bible/sirach/32#v8)</sup> Let thy speech be short, comprehending much in few words; be as one that knoweth and yet holdeth his tongue.
 
@@ -696,7 +696,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - If thou be among great men: The man you see out there on these streets teaching, you men are the great men. You see the leadership here, we're the great man. You came and found this machine moving. You didn't come here and build this machine. The machine is moving, is for the works of God, and giving our honor to God. Not no praise to me, but honor to God. And when we speak, we speak in the oracles of God. Listen or leave. It is what it is.
 
 
-**[James 1:21-22](/bible/james/1#v21)**  *[[2:21:55](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8515s)]*
+**[James 1:21-22](/bible/james/1#v21)**  *[[2:22:01](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8521s)]*
 
 > <sup>[21](/bible/james/1#v21)</sup> Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.
 
@@ -707,7 +707,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 - But be ye doers of the word: How about you obey them and treat the elders as fathers? How about you apply that? Obey your lord in all things. It's a good thing for you to do.
 
 
-**[James 1:26](/bible/james/1#v26)**  *[[2:22:48](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8568s)]*
+**[James 1:26](/bible/james/1#v26)**  *[[2:23:17](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8597s)]*
 
 > <sup>[26](/bible/james/1#v26)</sup> If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain.
 
@@ -723,7 +723,7 @@ Reading from The word scold, on screen  *[[1:55:49](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:23:39](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8619s)]* So that goes to you evil black women and you weak men that followed them. For the rest of us that are doing right, trying to be right, doesn't apply. For online, I pray you all receive something.
+*[[2:23:42](https://www.youtube.com/watch?v=sUBiNaN_c7Q&t=8622s)]* So that goes to you evil black women and you weak men that followed them. For the rest of us that are doing right, trying to be right, doesn't apply. For online, I pray you all receive something.
 
 ---
 

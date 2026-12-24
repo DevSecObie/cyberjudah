@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 
 ## Scriptures Opened
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[2:41](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=161s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[3:14](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=194s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - but not of my spirit: The covering we cover ourselves with is all the lies that we was taught here in Babylon. That's the covering that we cover ourselves with. But the Lord says we did not cover ourselves with his spirit. What is his spirit? John 6 and 63, that explained what the Spirit is.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[4:31](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=271s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[5:21](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=321s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -43,21 +43,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - they are spirit, and they are life: Christ said they are spirit and they are life. The words, this Bible right here, this is the spirit. This is what gives you life.
 
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[5:32](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=332s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[6:20](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=380s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
 - but not of my spirit, that they may add sin to sin: We add sin upon sin. So let's see what is that covering, what we supposed to cover our self with.
 
 
-**[Genesis 3:21](/bible/genesis/3#v21)**  *[[6:28](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=388s)]*
+**[Genesis 3:21](/bible/genesis/3#v21)**  *[[7:15](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=435s)]*
 
 > <sup>[21](/bible/genesis/3#v21)</sup> Unto Adam also and to his wife did the Lord God make coats of skins, and clothed them.
 
 - did the Lord God make coats of skins, and clothed them: So that clothing, or that covering that God put on Adam and Eve, right, that clothing or that covering was what? The coats of skin is talking about animal sacrifice, is going into what? Repentance. Repentance. Because when Adam and Eve messed up and they went off, God gave them coats of skin, meaning he gave them animal sacrifice.
 
 
-**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[7:38](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=458s)]*
+**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[8:16](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=496s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -72,21 +72,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - and to trust in the shadow of Egypt: So it says that we trust in the shadow of Egypt. First it says Egypt, then it says the shadow of Egypt. What does it mean by the shadow of Egypt? Where is the shadow of Egypt? Because it's not talking about ancient Egypt, because it says the shadow, meaning what? Meaning this place is just like Egypt. This place is just like Egypt. Let me tell you all something: America is the shadow of Egypt that we all trust in. Let me prove that.
 
 
-**[Exodus 20:2](/bible/exodus/20#v2)**  *[[11:29](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=689s)]*
+**[Exodus 20:2](/bible/exodus/20#v2)**  *[[11:47](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=707s)]*
 
 > <sup>[2](/bible/exodus/20#v2)</sup> I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.
 
 - out of the house of bondage: So Egypt, when you read about Egypt in the Bible, Egypt means house of bondage. House of bondage. So when you read about Egypt, that's what it means, mean the house of bondage.
 
 
-**[Isaiah 30:2](/bible/isaiah/30#v2)**  *[[12:42](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=762s)]*
+**[Isaiah 30:2](/bible/isaiah/30#v2)**  *[[12:32](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=752s)]*
 
 > <sup>[2](/bible/isaiah/30#v2)</sup> That walk to go down into Egypt, and have not asked at my mouth; to strengthen themselves in the strength of Pharaoh, and to trust in the shadow of Egypt!
 
 - and to trust in the shadow of Egypt: So we trust in the shadow of Egypt. It's also talking about today, because you had Egypt back then that we literally trust in, and then you got the shadow of Egypt. Where is the shadow of Egypt?
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[12:42](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=762s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[13:23](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=803s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - The scripture says that we trust in the shadow of Egypt. That's what we as a people do. We trust in the shadow of Egypt, man.
 
 
-**[Isaiah 30:2](/bible/isaiah/30#v2)**  *[[14:49](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=889s)]*
+**[Isaiah 30:2](/bible/isaiah/30#v2)**  *[[15:12](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=912s)]*
 
 > <sup>[2](/bible/isaiah/30#v2)</sup> That walk to go down into Egypt, and have not asked at my mouth; to strengthen themselves in the strength of Pharaoh, and to trust in the shadow of Egypt!
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - the shadow of Egypt: So not just they had the Israelites in slavery here in America, which is the shadow of Egypt, but they also take on a lot of the characteristics of Egypt. Even if you look on the dollar bill, you see the all-seeing eye. You see the pyramid on top of the money and all of that. Where that come from? Egypt. This place is not Egypt, this is America, but spiritually America have taken a lot of the characteristics of ancient Egypt.
 
 
-**[Isaiah 30:3](/bible/isaiah/30#v3)**  *[[16:55](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1015s)]*
+**[Isaiah 30:3](/bible/isaiah/30#v3)**  *[[17:44](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1064s)]*
 
 > <sup>[3](/bible/isaiah/30#v3)</sup> Therefore shall the strength of Pharaoh be your shame, and the trust in the shadow of Egypt your confusion.
 
@@ -115,11 +115,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - the trust in the shadow of Egypt: You know what they tell you? They say stay in your house and pray to God. That's what they tell you. Even the enemy telling you, even these demon telling you: "Listen, you gotta pray to God. That's all you could do. We got no cures, no remedies, nothing for you." That's what they say. Even the devil telling you to pray to God, man.
 
 
-*[[20:30](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1230s)]* **In The News: A speaker in a video with President Trump: "God had been taken out of our schools and lives, a nation had turned his back on God."** — I'm glad he said that. I want you brothers and sisters that's living here in Babylon: most of you all have turned your back against God, man.
+*[[20:12](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1212s)]* **In The News: A speaker in a video with President Trump: "God had been taken out of our schools and lives, a nation had turned his back on God."** — I'm glad he said that. I want you brothers and sisters that's living here in Babylon: most of you all have turned your back against God, man.
 
 *[[21:54](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1314s)]* **In The News: President Trump, in the same video: "I did not know he was gonna do that, but he's a friend of mine and I do appreciate it. Thank you, Mike."** — What I'm showing you all is that, listen, man: it's the beginning of sorrows, man. It's the beginning of sorrows. Some of us will get caught in the crossfire. I just want you all to understand that.
 
-**[Isaiah 30:3-5](/bible/isaiah/30#v3)**  *[[22:45](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1365s)]*
+**[Isaiah 30:3-5](/bible/isaiah/30#v3)**  *[[23:10](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1390s)]*
 
 > <sup>[3](/bible/isaiah/30#v3)</sup> Therefore shall the strength of Pharaoh be your shame, and the trust in the shadow of Egypt your confusion.
 
@@ -130,12 +130,12 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 > <sup>[5](/bible/isaiah/30#v5)</sup> They were all ashamed of a people that could not profit them, nor be an help nor profit, but a shame, and also a reproach.
 
 
-**[Isaiah 30:7](/bible/isaiah/30#v7)**  *[[23:38](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1418s)]*
+**[Isaiah 30:7](/bible/isaiah/30#v7)**  *[[24:01](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1441s)]*
 
 > <sup>[7](/bible/isaiah/30#v7)</sup> For the Egyptians shall help in vain, and to no purpose: therefore have I cried concerning this, Their strength is to sit still.
 
 
-**[Isaiah 30:12-13](/bible/isaiah/30#v12)**  *[[23:38](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1418s)]*
+**[Isaiah 30:12-13](/bible/isaiah/30#v12)**  *[[24:18](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1458s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -150,7 +150,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 > <sup>[13](/bible/isaiah/30#v13)</sup> Therefore this iniquity shall be to you as a breach ready to fall, swelling out in a high wall, whose breaking cometh suddenly at an instant.
 
 
-**[Psalms 62:10](/bible/psalms/62#v10)**  *[[24:44](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1484s)]*
+**[Psalms 62:10](/bible/psalms/62#v10)**  *[[25:45](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1545s)]*
 
 > <sup>[10](/bible/psalms/62#v10)</sup> Trust not in oppression, and become not vain in robbery: if riches increase, set not your heart upon them.
 
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - Trust not in oppression: That's because, as I said, you brothers and sisters, when you trust in oppression. But I'm telling you brothers and sisters, this is the beginning of sorrows. Things is gonna be getting worse and worse and worse, and it's gonna mainly be geared to you Israelites. It's gonna be geared to you Israelites that scatter throughout the four corners of the earth. That's who these things gonna be geared at. Why? Because the Lord wants you to see what's going on, and he wants you to repent.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[28:40](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1720s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[29:17](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1757s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
@@ -176,9 +176,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - in their affliction they will seek me early: So God says in our affliction, that's the time we gonna seek Him.
 
 
-*[[31:29](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1889s)]* **The last days** — If you all do understand that we live in, this is the last days, and these things are happening, it is the work of God, man. In my 37 years on this earth I never see nothing that's happening right now, man. What's happening right now, what it's supposed to do to you brothers and sisters? It's supposed to strengthen your faith. It's supposed to strengthen your faith, for you to take and understand that this kingdom is coming to an end. You saw the pastor say it's gonna get better. "Let's pray and so forth, and it's gonna get better." Let me tell y'all something: it's gonna get worse. It's gonna get worse, and it's gonna get worse. It's not gonna get better. Wars is gonna pop off. This is gonna happen. You're gonna have other plagues that comes out, man. They might call it the bird flu number 50 or something like that. I'm telling you, this is the things, we're gonna have plagues coming on this earth, man.
+*[[32:30](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=1950s)]* **The last days** — If you all do understand that we live in, this is the last days, and these things are happening, it is the work of God, man. In my 37 years on this earth I never see nothing that's happening right now, man. What's happening right now, what it's supposed to do to you brothers and sisters? It's supposed to strengthen your faith. It's supposed to strengthen your faith, for you to take and understand that this kingdom is coming to an end. You saw the pastor say it's gonna get better. "Let's pray and so forth, and it's gonna get better." Let me tell y'all something: it's gonna get worse. It's gonna get worse, and it's gonna get worse. It's not gonna get better. Wars is gonna pop off. This is gonna happen. You're gonna have other plagues that comes out, man. They might call it the bird flu number 50 or something like that. I'm telling you, this is the things, we're gonna have plagues coming on this earth, man.
 
-**[Psalms 62:10](/bible/psalms/62#v10)**  *[[34:32](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2072s)]*
+**[Psalms 62:10](/bible/psalms/62#v10)**  *[[34:40](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2080s)]*
 
 > <sup>[10](/bible/psalms/62#v10)</sup> Trust not in oppression, and become not vain in robbery: if riches increase, set not your heart upon them.
 
@@ -189,9 +189,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - Trust not in oppression: Our forefathers, when they saw the things that was coming, they say, "Woe is me, will I be alive in that time?" Our forefathers, they saw these things and they were afraid when they saw those vision, when the Lord showed him them visions, man.
 
 
-*[[36:27](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2187s)]* **Eugenics** — A lot of the oppression that our people go through, a lot of it stem from eugenics. Eugenics meaning good genes. Good genes, that's what it means. Now let me tell you brothers and sisters: when it come to genes, we got the best genes. Who got the best genes, man? Who got the best genes on the planet Earth? Our people, man. Our people, we got the best genes, and I'm gonna prove that. When you look at brothers, like, no blemish in our people. Not just that, we are stronger. I know we got some, they come every Saturdays and put a bunch of dumb comments up there. I just made the statement that when it comes to genes, blacks, Hispanics, Native American Indians, the twelve tribe of Israel, our genes are superior. Our genes are superior. So I'm gonna prove that.
+*[[37:14](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2234s)]* **Eugenics** — A lot of the oppression that our people go through, a lot of it stem from eugenics. Eugenics meaning good genes. Good genes, that's what it means. Now let me tell you brothers and sisters: when it come to genes, we got the best genes. Who got the best genes, man? Who got the best genes on the planet Earth? Our people, man. Our people, we got the best genes, and I'm gonna prove that. When you look at brothers, like, no blemish in our people. Not just that, we are stronger. I know we got some, they come every Saturdays and put a bunch of dumb comments up there. I just made the statement that when it comes to genes, blacks, Hispanics, Native American Indians, the twelve tribe of Israel, our genes are superior. Our genes are superior. So I'm gonna prove that.
 
-**[Genesis 25:23](/bible/genesis/25#v23)**  *[[39:36](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2376s)]*
+**[Genesis 25:23](/bible/genesis/25#v23)**  *[[39:57](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2397s)]*
 
 > <sup>[23](/bible/genesis/25#v23)</sup> And the Lord said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.
 
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - the elder shall serve the younger: Who was the younger? The younger was Jacob. Esau came out first. So when I said we got the stronger genes, that's what the scriptures say: one shall be stronger than the other, because what? Jacob is different. He was made different.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[42:46](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2566s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[42:57](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2577s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -215,7 +215,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "egypt", "money", "prophecy",
 - that are upon the face of the earth: Than all the people on the face of this planet Earth. So when I made that statement early on that we are better than the Moabites, that we are better than the Arabs, we got better genes and so forth, when I said that, guess what? That's what God said. That's what God said. And guess what, brothers and sisters, that's why you all got to think that way. You have to start thinking like that: we are better than them. And guess what, sisters? Y'all are better than them. Y'all look better than them. Y'all built different from them.
 
 
-*[[43:48](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2628s)]* **Sarah Baartman** — Now when you go into the history, that sister that they took from Africa, what's her name? Sarah Baartman. So what they did, they brought her over here, promised her to be famous and so forth.
+*[[44:28](https://www.youtube.com/watch?v=sDkXh1VGrzg&t=2668s)]* **Sarah Baartman** — Now when you go into the history, that sister that they took from Africa, what's her name? Sarah Baartman. So what they did, they brought her over here, promised her to be famous and so forth.
 
 ---
 

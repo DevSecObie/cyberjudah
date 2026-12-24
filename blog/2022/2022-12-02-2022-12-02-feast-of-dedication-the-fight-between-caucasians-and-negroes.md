@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 
 ## Introduction
 
-*[[3:26](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=206s)]* Yes, as you all know, tonight is the Sabbath. Happy Sabbath to everybody online, happy Sabbath to everybody inside here, and it's also the Feast of Dedication. So happy Feast of Dedication to everybody all over the world. Feast of Dedication, yes, we rededicated the temple, all of that, but Feast of Dedication is also going into us fighting against our oppressor. Feast of Dedication is going into us fighting against the Caucasians, against the Greeks, us fighting Greek subjugation. When you read the book of the Maccabees, guess who enslaved us? Guess who was murdering us and killing our babies? Was the Caucasian race, was the Greeks. They came, they enslaved us, they subjugated us, they forced us to worship other gods, they forced us to eat unclean foods, we couldn't even circumcise ourselves. So the Feast of Dedication is, yes, we dedicated the temple, but we also fought these evil demons, the Caucasians, the Greeks. We fought them and we pushed them out of our land.
+*[[4:04](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=244s)]* Yes, as you all know, tonight is the Sabbath. Happy Sabbath to everybody online, happy Sabbath to everybody inside here, and it's also the Feast of Dedication. So happy Feast of Dedication to everybody all over the world. Feast of Dedication, yes, we rededicated the temple, all of that, but Feast of Dedication is also going into us fighting against our oppressor. Feast of Dedication is going into us fighting against the Caucasians, against the Greeks, us fighting Greek subjugation. When you read the book of the Maccabees, guess who enslaved us? Guess who was murdering us and killing our babies? Was the Caucasian race, was the Greeks. They came, they enslaved us, they subjugated us, they forced us to worship other gods, they forced us to eat unclean foods, we couldn't even circumcise ourselves. So the Feast of Dedication is, yes, we dedicated the temple, but we also fought these evil demons, the Caucasians, the Greeks. We fought them and we pushed them out of our land.
 
 ## Scriptures Opened
 
-*[[7:56](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=476s)]* **The holiday** — You got to ask yourself, why does the temple need to be rededicated? It needed to be rededicated because the Caucasian race, they came against us and they subjugated us and they enslaved us. That's what this holiday was really about. The Greeks had us in subjection. You couldn't even call yourself an Israelite, you couldn't circumcise, you couldn't keep the Sabbath day. That's how bad it was. As we're reading about the Maccabees, I want you guys to focus, see yourself within that reading. When we read this, I want you all to understand it's talking about Negroes fighting Caucasians.
+*[[8:21](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=501s)]* **The holiday** — You got to ask yourself, why does the temple need to be rededicated? It needed to be rededicated because the Caucasian race, they came against us and they subjugated us and they enslaved us. That's what this holiday was really about. The Greeks had us in subjection. You couldn't even call yourself an Israelite, you couldn't circumcise, you couldn't keep the Sabbath day. That's how bad it was. As we're reading about the Maccabees, I want you guys to focus, see yourself within that reading. When we read this, I want you all to understand it's talking about Negroes fighting Caucasians.
 
-*[[9:29](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=569s)]* **The war from the beginning** — From the beginning of Genesis there have been a war between the sons of God and the sons of the devil, between good, between evil, between Jacob and Esau. And that war fully started, fully in effect, when the Greeks came into power. And then the Greeks fell and then the Romans took on that war, and then the Romans fell and then Spain took on that war, and then Spain fell, and then the Portuguese and all these other white nations, they took on that war. Then America took on that war.
+*[[10:01](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=601s)]* **The war from the beginning** — From the beginning of Genesis there have been a war between the sons of God and the sons of the devil, between good, between evil, between Jacob and Esau. And that war fully started, fully in effect, when the Greeks came into power. And then the Greeks fell and then the Romans took on that war, and then the Romans fell and then Spain took on that war, and then Spain fell, and then the Portuguese and all these other white nations, they took on that war. Then America took on that war.
 
-**[Genesis 3:15](/bible/genesis/3#v15)**  *[[11:10](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=670s)]*
+**[Genesis 3:15](/bible/genesis/3#v15)**  *[[11:28](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=688s)]*
 
 > <sup>[15](/bible/genesis/3#v15)</sup> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and between thy seed and her seed: Between thy seed, meaning the sons of Satan, the sons of the devil. And her seed, her seed is the 12 tribes of Israel. Who became the sons of the devil in the beginning? Cain and his descendants. Cain kill his brother Abel, and he became the son of the devil, him and his descendants. His descendants is back on the Earth today as Esau.
 
 
-**[Genesis 25:22-25](/bible/genesis/25#v22)**  *[[12:58](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=778s)]*
+**[Genesis 25:22-25](/bible/genesis/25#v22)**  *[[13:30](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=810s)]*
 
 > <sup>[22](/bible/genesis/25#v22)</sup> And the children struggled together within her; and she said, If it be so, why am I thus? And she went to enquire of the Lord.
 
@@ -57,21 +57,21 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and they called his name Esau: Esau is the father of the Greeks, the Romans, Macedonians, the Spaniards, all of them. They all descended from Edom. So that war that been prophesied in Genesis, I will put enmity between thy seed and her seed, is the 12 tribes of Israel fighting against the so-called Caucasian race, or the nation of Edom.
 
 
-**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[19:02](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1142s)]*
+**[1 Corinthians 11:1](/bible/1-corinthians/11#v1)**  *[[19:16](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1156s)]*
 
 > <sup>[1](/bible/1-corinthians/11#v1)</sup> Be ye followers of me, even as I also am of Christ.
 
 - Be ye followers of me, even as I also am of Christ: So Paul say, follow me the same way how I follow Christ. Now let's see what holidays Christ used to celebrate.
 
 
-**[John 10:22](/bible/john/10#v22)**  *[[19:02](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1142s)]*
+**[John 10:22](/bible/john/10#v22)**  *[[19:52](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1192s)]*
 
 > <sup>[22](/bible/john/10#v22)</sup> And it was at Jerusalem the feast of the dedication, and it was winter.
 
 - And it was at Jerusalem the feast of the dedication: Now when you read Leviticus 23, does Leviticus 23 mention the Feast of Dedication? No, it does not. We just read that Christ celebrated the Feast of Dedication. So should we celebrate the Feast of Dedication? Yes, we should. We find that history in the Apocrypha, which is part of the Bible. The Protestant Christians took it out. What I'm gonna do, I'm going to go into the Bible and break down the Feast of Dedication before I go into the Apocrypha.
 
 
-**[Daniel 8:3-4](/bible/daniel/8#v3)**  *[[22:01](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1321s)]*
+**[Daniel 8:3-4](/bible/daniel/8#v3)**  *[[22:54](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1374s)]*
 
 > <sup>[3](/bible/daniel/8#v3)</sup> Then I lifted up mine eyes, and saw, and, behold, there stood before the river a ram which had two horns: and the two horns were high; but one was higher than the other, and the higher came up last.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - I saw the ram pushing westward, and northward, and southward: So this is going into the Persians and the Medes conquering.
 
 
-**[Daniel 8:5-7](/bible/daniel/8#v5)**  *[[24:32](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1472s)]*
+**[Daniel 8:5-7](/bible/daniel/8#v5)**  *[[25:00](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1500s)]*
 
 > <sup>[5](/bible/daniel/8#v5)</sup> And as I was considering, behold, an he goat came from the west on the face of the whole earth, and touched not the ground: and the goat had a notable horn between his eyes.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and brake his two horns: Now what we read in here is prophecy. It became history. Daniel prophesied this would happen long before the Greeks came into power, and it happened. That's why I tell you this Bible is a true book.
 
 
-**[Daniel 8:21](/bible/daniel/8#v21)**  *[[26:56](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1616s)]*
+**[Daniel 8:21](/bible/daniel/8#v21)**  *[[27:21](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1641s)]*
 
 > <sup>[21](/bible/daniel/8#v21)</sup> And the rough goat is the king of Grecia: and the great horn that is between his eyes is the first king.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
     You could explain the time of the Greeks in the Book of Daniel, but the book of Maccabees explain it plain. Alexander, who you all know as Alexander the Great. We call him Alexander the Greek. So Alexander is that he goat with that horn that destroyed the ram and its two horns, which is the king of Persia and Medes.
 
 
-**[Daniel 8:8](/bible/daniel/8#v8)**  *[[32:15](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1935s)]*
+**[Daniel 8:8](/bible/daniel/8#v8)**  *[[31:37](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=1897s)]*
 
 > <sup>[8](/bible/daniel/8#v8)</sup> Therefore the he goat waxed very great: and when he was strong, the great horn was broken; and for it came up four notable ones toward the four winds of heaven.
 
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and for it came up four notable ones: So what I'm doing, I'm explaining Hanukkah, the time of the Maccabees. I'm explaining that in the Bible.
 
 
-**[1 Maccabees 1:5-6](/bible/1-maccabees/1#v5)**  *[[33:59](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2039s)]*
+**[1 Maccabees 1:5-6](/bible/1-maccabees/1#v5)**  *[[34:12](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2052s)]*
 
 > <sup>[5](/bible/1-maccabees/1#v5)</sup> And after these things he fell sick, and perceived that he should die.
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and it cast down some of the host and of the stars to the ground: Those three tribes that was in Israel at that time, Judah, Benjamin and Levi, they were cast down to the ground, meaning they conquer us. Antiochus Epiphanes came and conquered us.
 
 
-**[1 Maccabees 1:9-10](/bible/1-maccabees/1#v9)**  *[[39:02](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2342s)]*
+**[1 Maccabees 1:9-10](/bible/1-maccabees/1#v9)**  *[[39:35](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2375s)]*
 
 > <sup>[9](/bible/1-maccabees/1#v9)</sup> And after his death they all put crowns upon themselves; so did their sons after them many years: and evils were multiplied in the earth.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - Antiochus surnamed Epiphanes: Meaning God on Earth. He called himself a God on Earth.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[43:08](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2588s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[43:16](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2596s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and they shall call them, The border of wickedness: God said wherever they dwell at is the borders of wickedness. So America, the border of wickedness. Europe, the border of wickedness. Because in these land, the kind of wickedness that is done here, such as what? Homosexuality legalized, murder is legalized. When you have abortion, that's murder.
 
 
-**[Daniel 8:23-24](/bible/daniel/8#v23)**  *[[45:52](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2752s)]*
+**[Daniel 8:23-24](/bible/daniel/8#v23)**  *[[46:03](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2763s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 > <sup>[24](/bible/daniel/8#v24)</sup> And his power shall be mighty, but not by his own power: and he shall destroy wonderfully, and shall prosper, and practise, and shall destroy the mighty and the holy people.
 
 
-**[1 Maccabees 1:11-15](/bible/1-maccabees/1#v11)**  *[[47:32](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2852s)]*
+**[1 Maccabees 1:11-15](/bible/1-maccabees/1#v11)**  *[[47:48](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=2868s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 
@@ -207,28 +207,28 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - And made themselves uncircumcised: How can you make yourself uncircumcised? You're already circumcised. Circumcision really represents you getting rid of all of them evil that you got in your spirit, in your mind, and you casting it away. So when it says that they made themselves uncircumcised, it means that they went into all type of wickedness. They broke God laws.
 
 
-**[Daniel 8:10](/bible/daniel/8#v10)**  *[[54:16](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3256s)]*
+**[Daniel 8:10](/bible/daniel/8#v10)**  *[[54:11](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3251s)]*
 
 > <sup>[10](/bible/daniel/8#v10)</sup> And it waxed great, even to the host of heaven; and it cast down some of the host and of the stars to the ground, and stamped upon them.
 
 - and stamped upon them: He stamped upon us. This is talking about the Greeks fighting the Israelites. This is talking about Caucasians fighting against Negroes, oppressing Negroes, enslaving Negroes. This is not talking about those Caucasians that live in the land over there, those Jewish Caucasians.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[55:12](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3312s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[55:47](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3347s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - wherein the heathen had sought to paint the likeness of their images: So the Greeks tried to paint the likeness of their images in the Bible. My question is this: if the Israelites were white and the Greeks is white, why would the Greeks want to paint the likeness of their images in the Bible? The reason why, because they don't look the same. Because when you read Job 30, you remember what Job said, my skin is black upon me. The Israelites is people of color. They Negroes.
 
 
-**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[58:56](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3536s)]*
+**[1 Maccabees 1:41](/bible/1-maccabees/1#v41)**  *[[59:30](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3570s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
 - that all should be one people: The same thing you see they do here in America. Everybody's one people, democracy, but yet we to the bottom and they to the top. Everybody is not equal. Don't be fooled. When the white man say we all equal, no, we ain't all equal. That's a lie.
 
 
-**[Daniel 8:11-12](/bible/daniel/8#v11)**  *[[1:01:26](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3686s)]*
+**[Daniel 8:11-12](/bible/daniel/8#v11)**  *[[1:03:44](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3824s)]*
 
 > <sup>[11](/bible/daniel/8#v11)</sup> Yea, he magnified himself even to the prince of the host, and by him the daily sacrifice was taken away, and the place of his sanctuary was cast down.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and it cast down the truth to the ground: When he said the truth was cast down to the ground, what it mean? You couldn't circumcise your kids, you couldn't keep the feast days no more, you couldn't keep the Sabbath day no more, you couldn't even call yourself a Jew.
 
 
-**[Daniel 8:13-14](/bible/daniel/8#v13)**  *[[1:05:49](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3949s)]*
+**[Daniel 8:13-14](/bible/daniel/8#v13)**  *[[1:06:07](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=3967s)]*
 
 > <sup>[13](/bible/daniel/8#v13)</sup> Then I heard one saint speaking, and another saint said unto that certain saint which spake, How long shall be the vision concerning the daily sacrifice, and the transgression of desolation, to give both the sanctuary and the host to be trodden under foot?
 >
@@ -256,16 +256,16 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - then shall the sanctuary be cleansed: Then shall the sanctuary be dedicated. So Daniel is prophesying about the Feast of Dedication right here. We are reading about a Feast of Dedication right here in Daniel 8.
 
 
-**[1 Maccabees 4:36](/bible/1-maccabees/4#v36)**  *[[1:07:46](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4066s)]*
+**[1 Maccabees 4:36](/bible/1-maccabees/4#v36)**  *[[1:08:34](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4114s)]*
 
 > <sup>[36](/bible/1-maccabees/4#v36)</sup> Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.
 
 - let us go up to cleanse and dedicate the sanctuary: They dedicated back the temple to the Most High. And they cleanse it, why? Because the Greeks came up in there, they sacrificed idol up in there, they profane the holy of holies. That's what the Feast of Dedication is about, cleansing and dedicating the temple back to the Most High.
 
 
-*[[1:09:34](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4174s)]* **Not a coincidence** — What history is Daniel talking about? The history it's talking about is the history in the time of the Greeks, when the Negroes was fighting the Caucasians. It's not a coincidence we came here, we got enslaved, we couldn't read and write, and we was lynched, and we are oppressed here in all these land that we was made slaves. It's a war going on between good and evil from the foundation of this world. And you all are the children of God. You all are the children of light. That's why they're so mad at Kyrie Irving, they so mad at Ye, they so mad at anybody that's an influencer that mentioned that we are the children of Israel. They cancel them.
+*[[1:10:31](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4231s)]* **Not a coincidence** — What history is Daniel talking about? The history it's talking about is the history in the time of the Greeks, when the Negroes was fighting the Caucasians. It's not a coincidence we came here, we got enslaved, we couldn't read and write, and we was lynched, and we are oppressed here in all these land that we was made slaves. It's a war going on between good and evil from the foundation of this world. And you all are the children of God. You all are the children of light. That's why they're so mad at Kyrie Irving, they so mad at Ye, they so mad at anybody that's an influencer that mentioned that we are the children of Israel. They cancel them.
 
-**[Daniel 11:30](/bible/daniel/11#v30)**  *[[1:13:15](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4395s)]*
+**[Daniel 11:30](/bible/daniel/11#v30)**  *[[1:13:54](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4434s)]*
 
 > <sup>[30](/bible/daniel/11#v30)</sup> For the ships of Chittim shall come against him: therefore he shall be grieved, and return, and have indignation against the holy covenant: so shall he do; he shall even return, and have intelligence with them that forsake the holy covenant.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - have intelligence with them that forsake the holy covenant: Them that forsake the holy covenant is those wicked Israelites that we just read about in First Maccabees.
 
 
-**[Daniel 11:31-34](/bible/daniel/11#v31)**  *[[1:16:06](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4566s)]*
+**[Daniel 11:31-34](/bible/daniel/11#v31)**  *[[1:16:09](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4569s)]*
 
 > <sup>[31](/bible/daniel/11#v31)</sup> And arms shall stand on his part, and they shall pollute the sanctuary of strength, and shall take away the daily sacrifice, and they shall place the abomination that maketh desolate.
 
@@ -303,7 +303,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - they shall be holpen with a little help: What is that little help? Mattathias and his sons. We always got to start with the daddy, because he taught his sons, he taught them to be the men who they are. When you all read history and you hear about the Hasmonean Dynasty, is talking about Mattathias and his sons.
 
 
-**[1 Maccabees 2:8-10](/bible/1-maccabees/2#v8)**  *[[1:21:48](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4908s)]*
+**[1 Maccabees 2:8-10](/bible/1-maccabees/2#v8)**  *[[1:21:58](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=4918s)]*
 
 > <sup>[8](/bible/1-maccabees/2#v8)</sup> Her temple is become as a man without glory.
 >
@@ -316,9 +316,9 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - What nation hath not had a part in her kingdom: What nation haven't taken a part in the destruction of the so-called Negroes that have been scattered throughout the four corners of the Earth in slavery? All nations had a role to play in our destruction, in our enslavement. Psalms 83 explains that.
 
 
-*[[1:24:51](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5091s)]* **A little help today** — The Lord send men today on the earth to give a little help for us. That's why we all here right now. We ain't just get up one morning and say I'm an Israelite. No, somebody you heard teaching, and they woke you up to this truth.
+*[[1:24:58](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5098s)]* **A little help today** — The Lord send men today on the earth to give a little help for us. That's why we all here right now. We ain't just get up one morning and say I'm an Israelite. No, somebody you heard teaching, and they woke you up to this truth.
 
-**[1 Maccabees 2:18-20](/bible/1-maccabees/2#v18)**  *[[1:25:38](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5138s)]*
+**[1 Maccabees 2:18-20](/bible/1-maccabees/2#v18)**  *[[1:25:52](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5152s)]*
 
 > <sup>[18](/bible/1-maccabees/2#v18)</sup> Now therefore come thou first, and fulfil the king’s commandment, like as all the heathen have done, yea, and the men of Juda also, and such as remain at Jerusalem: so shalt thou and thy house be in the number of the king’s friends, and thou and thy children shall be honoured with silver and gold, and many rewards.
 
@@ -333,14 +333,14 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - Yet will I and my sons and my brethren walk in the covenant of our fathers: The time is going to come when a lot of you are going to have to make that same decision. The line going to be drawn in the sand, and you're going to have to make a choice: you stand with God or you stand with the devil.
 
 
-**[Daniel 11:35](/bible/daniel/11#v35)**  *[[1:30:53](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5453s)]*
+**[Daniel 11:35](/bible/daniel/11#v35)**  *[[1:31:00](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5460s)]*
 
 > <sup>[35](/bible/daniel/11#v35)</sup> And some of them of understanding shall fall, to try them, and to purge, and to make them white, even to the time of the end: because it is yet for a time appointed.
 
 - and to make them white: When it says many shall be tried, at this time a lot of brothers and sisters got sealed that stood stiffly for the word of God.
 
 
-**[1 Maccabees 1:49](/bible/1-maccabees/1#v49)**  *[[1:34:56](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5696s)]*
+**[1 Maccabees 1:49](/bible/1-maccabees/1#v49)**  *[[1:35:34](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5734s)]*
 
 > <sup>[49](/bible/1-maccabees/1#v49)</sup> To the end they might forget the law, and change all the ordinances.
 
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and change all the ordinances: We have forgot the law, and the white men have changed all the ordinances.
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:36:42](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5802s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:36:45](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5805s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - but they shall fall: They fall at this time because the Lord sent a little help. He sent Mattathias and his sons. The vision that they wanted to establish is, one, they wanted us to forget our laws. Two, they wanted to set themselves up as the people of God. It's also talking about today, in the last day. Guess what, they gonna fail today too. Our King is about to return, and he's going to destroy them.
 
 
-**[1 Maccabees 1:50-52](/bible/1-maccabees/1#v50)**  *[[1:39:53](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=5993s)]*
+**[1 Maccabees 1:50-52](/bible/1-maccabees/1#v50)**  *[[1:40:48](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=6048s)]*
 
 > <sup>[50](/bible/1-maccabees/1#v50)</sup> And whosoever would not do according to the commandment of the king, he said, he should die.
 
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and so they committed evils in the land: He wants you to forget the law, because he know when you forget the law, you're gonna give in to evil.
 
 
-**[1 Maccabees 1:60-63](/bible/1-maccabees/1#v60)**  *[[1:45:26](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=6326s)]*
+**[1 Maccabees 1:60-63](/bible/1-maccabees/1#v60)**  *[[1:45:53](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=6353s)]*
 
 > <sup>[60](/bible/1-maccabees/1#v60)</sup> At which time according to the commandment they put to death certain women, that had caused their children to be circumcised.
 
@@ -388,9 +388,9 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - Wherefore they chose rather to die, that they might not be defiled with meats: We gotta come to that level where you'd rather die than go against your God. The same thing that happened in the time of the Greeks is the same thing is going to happen in this kingdom, in Babylon the Great.
 
 
-*[[1:54:49](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=6889s)]* **On the front line** — We in IUIC, whatever we do, we do for the nation. It's the Most High put us there. Let me tell you all something, the man that is on the front line, they're going to suffer the most. Ever since I come into the truth, the Bishop been training me as a soldier in Christ, and we training all of you all as soldiers in Christ. Our job is to tear down imaginations. Our job is to destroy all lies on this Earth. Our job is to wake you up to see this war the way we see this war.
+*[[1:55:04](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=6904s)]* **On the front line** — We in IUIC, whatever we do, we do for the nation. It's the Most High put us there. Let me tell you all something, the man that is on the front line, they're going to suffer the most. Ever since I come into the truth, the Bishop been training me as a soldier in Christ, and we training all of you all as soldiers in Christ. Our job is to tear down imaginations. Our job is to destroy all lies on this Earth. Our job is to wake you up to see this war the way we see this war.
 
-**[1 Maccabees 2:23-27](/bible/1-maccabees/2#v23)**  *[[2:01:15](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=7275s)]*
+**[1 Maccabees 2:23-27](/bible/1-maccabees/2#v23)**  *[[2:01:24](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=7284s)]*
 
 > <sup>[23](/bible/1-maccabees/2#v23)</sup> Now when he had left speaking these words, there came one of the Jews in the sight of all to sacrifice on the altar which was at Modin, according to the king’s commandment.
 
@@ -413,7 +413,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - and maintaineth the covenant: Meaning you keeping the covenant. A lot of brothers and sisters, they went following Greek custom. They didn't maintain the covenant.
 
 
-**[1 Maccabees 2:37-38](/bible/1-maccabees/2#v37)**  *[[2:13:30](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8010s)]*
+**[1 Maccabees 2:37-38](/bible/1-maccabees/2#v37)**  *[[2:13:34](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8014s)]*
 
 > <sup>[37](/bible/1-maccabees/2#v37)</sup> But said, Let us die all in our innocency: heaven and earth shall testify for us, that ye put us to death wrongfully.
 
@@ -424,21 +424,21 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - So they rose up against them in battle on the sabbath, and they slew them: This is what the Caucasian race did to us.
 
 
-**[1 Maccabees 2:42](/bible/1-maccabees/2#v42)**  *[[2:14:57](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8097s)]*
+**[1 Maccabees 2:42](/bible/1-maccabees/2#v42)**  *[[2:15:14](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8114s)]*
 
 > <sup>[42](/bible/1-maccabees/2#v42)</sup> Then came there unto him a company of Assideans, who were mighty men of Israel, even all such as were voluntarily devoted unto the law.
 
 - a company of Assideans: That's who the Pharisees came from. That's who Paul was. Paul was an Assidean.
 
 
-**[1 Maccabees 2:47](/bible/1-maccabees/2#v47)**  *[[2:16:29](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8189s)]*
+**[1 Maccabees 2:47](/bible/1-maccabees/2#v47)**  *[[2:16:37](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8197s)]*
 
 > <sup>[47](/bible/1-maccabees/2#v47)</sup> They pursued also after the proud men, and the work prospered in their hand.
 
 - and the work prospered in their hand: Because they surround themselves with righteous men and men that fear God. The only way the work is going to prosper in our hands is we got to keep ourselves pure. We got to keep God's commandments.
 
 
-**[1 Maccabees 2:50-51](/bible/1-maccabees/2#v50)**  *[[2:17:15](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8235s)]*
+**[1 Maccabees 2:50-51](/bible/1-maccabees/2#v50)**  *[[2:17:42](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8262s)]*
 
 > <sup>[50](/bible/1-maccabees/2#v50)</sup> Now therefore, my sons, be ye zealous for the law, and give your lives for the covenant of your fathers.
 
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - Call to remembrance what acts our fathers did in their time: Christ said the same thing. Christ said, listen, if you can't lose your life, you can't be my disciple. And guess what, all his sons was killed defending their people.
 
 
-**[1 Maccabees 2:62-64](/bible/1-maccabees/2#v62)**  *[[2:19:40](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8380s)]*
+**[1 Maccabees 2:62-64](/bible/1-maccabees/2#v62)**  *[[2:20:11](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8411s)]*
 
 > <sup>[62](/bible/1-maccabees/2#v62)</sup> Fear not then the words of a sinful man: for his glory shall be dung and worms.
 
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - for by it shall ye obtain glory: The way how you obtain glory is by standing up for this truth.
 
 
-**[1 Maccabees 4:8-9](/bible/1-maccabees/4#v8)**  *[[2:26:02](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8762s)]*
+**[1 Maccabees 4:8-9](/bible/1-maccabees/4#v8)**  *[[2:26:37](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8797s)]*
 
 > <sup>[8](/bible/1-maccabees/4#v8)</sup> Then said Judas to the men that were with him, Fear ye not their multitude, neither be ye afraid of their assault.
 
@@ -475,49 +475,49 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 - Remember how our fathers were delivered in the Red sea: Always remember how the Lord dealt with your forefathers and had mercy on your forefathers.
 
 
-**[1 Maccabees 4:17](/bible/1-maccabees/4#v17)**  *[[2:28:18](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8898s)]*
+**[1 Maccabees 4:17](/bible/1-maccabees/4#v17)**  *[[2:28:24](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8904s)]*
 
 > <sup>[17](/bible/1-maccabees/4#v17)</sup> And said to the people, Be not greedy of the spoils, inasmuch as there is a battle before us,
 
 - Be not greedy of the spoils: That's another thing when it come to war, brothers. You can't be covetous. You can't be greedy. We still at war.
 
 
-**[1 Maccabees 4:23](/bible/1-maccabees/4#v23)**  *[[2:29:05](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8945s)]*
+**[1 Maccabees 4:23](/bible/1-maccabees/4#v23)**  *[[2:29:30](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=8970s)]*
 
 > <sup>[23](/bible/1-maccabees/4#v23)</sup> Then Judas returned to spoil the tents, where they got much gold, and silver, and blue silk, and purple of the sea, and great riches.
 
 - and purple of the sea: Only royalty wear purple back then. That's why they put the purple garment on Christ and mocked him, because a king wear purple. So the color purple, brothers, be proud of that purple color, man. It's royalty.
 
 
-**[1 Maccabees 4:30](/bible/1-maccabees/4#v30)**  *[[2:31:25](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9085s)]*
+**[1 Maccabees 4:30](/bible/1-maccabees/4#v30)**  *[[2:31:34](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9094s)]*
 
 > <sup>[30](/bible/1-maccabees/4#v30)</sup> And when he saw that mighty army, he prayed and said, Blessed art thou, O Saviour of Israel, who didst quell the violence of the mighty man by the hand of thy servant David, and gavest the host of strangers into the hands of Jonathan the son of Saul, and his armourbearer;
 
 - Blessed art thou, O Saviour of Israel: Every time before he go to war, he praised God, and he given God the victory. The scripture says not by power or by might, but by my spirit. When you fight in a war, make sure you're in the right spirit. You want God to be with you.
 
 
-**[1 Maccabees 4:35](/bible/1-maccabees/4#v35)**  *[[2:33:04](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9184s)]*
+**[1 Maccabees 4:35](/bible/1-maccabees/4#v35)**  *[[2:33:09](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9189s)]*
 
 > <sup>[35](/bible/1-maccabees/4#v35)</sup> Now when Lysias saw his army put to flight, and the manliness of Judas’ soldiers, and how they were ready either to live or die valiantly, he went into Antiochia, and gathered together a company of strangers, and having made his army greater than it was, he purposed to come again into Judea.
 
 - and the manliness of Judas’ soldiers: The manliness is that these dudes was ready to die for they land and their people and they God and what they believe.
 
 
-**[1 Maccabees 4:46](/bible/1-maccabees/4#v46)**  *[[2:36:58](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9418s)]*
+**[1 Maccabees 4:46](/bible/1-maccabees/4#v46)**  *[[2:36:53](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9413s)]*
 
 > <sup>[46](/bible/1-maccabees/4#v46)</sup> And laid up the stones in the mountain of the temple in a convenient place, until there should come a prophet to shew what should be done with them.
 
 - until there should come a prophet to shew what should be done with them: At this time there were no prophets to show what to be done. Sometimes you might not know what to do as a leader. All they know, we got a fight, and God was dealing with them at that time.
 
 
-**[1 Maccabees 4:56](/bible/1-maccabees/4#v56)**  *[[2:39:49](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9589s)]*
+**[1 Maccabees 4:56](/bible/1-maccabees/4#v56)**  *[[2:39:51](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9591s)]*
 
 > <sup>[56](/bible/1-maccabees/4#v56)</sup> And so they kept the dedication of the altar eight days, and offered burnt offerings with gladness, and sacrificed the sacrifice of deliverance and praise.
 
 - And so they kept the dedication of the altar eight days: So it's an eight days feast.
 
 
-**[John 10:22-23](/bible/john/10#v22)**  *[[2:41:18](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9678s)]*
+**[John 10:22-23](/bible/john/10#v22)**  *[[2:41:47](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9707s)]*
 
 > <sup>[22](/bible/john/10#v22)</sup> And it was at Jerusalem the feast of the dedication, and it was winter.
 >
@@ -528,7 +528,7 @@ tags: ["IUIC in the ClassRoom", "greece", "passover-feasts", "persia-medes", "pu
 
 ## In Closing
 
-*[[2:42:06](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9726s)]* The time when the Lord sent that little help, he sent Mattathias and his sons to fight off the Greeks, to fight the Caucasian race, when they came and they was enslaving us. So you'll see where the Feast of the Dedication come from. The Bible explains all things. The same thing we read in the Book of Daniel is the same thing we're reading in the book of the Maccabees.
+*[[2:42:09](https://www.youtube.com/watch?v=PcBHzTVgLzs&t=9729s)]* The time when the Lord sent that little help, he sent Mattathias and his sons to fight off the Greeks, to fight the Caucasian race, when they came and they was enslaving us. So you'll see where the Feast of the Dedication come from. The Bible explains all things. The same thing we read in the Book of Daniel is the same thing we're reading in the book of the Maccabees.
 
 ---
 

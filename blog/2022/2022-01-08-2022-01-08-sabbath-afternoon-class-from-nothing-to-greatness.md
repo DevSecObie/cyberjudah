@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[13:32](https://www.youtube.com/watch?v=Gf402GhfLXM&t=812s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[13:44](https://www.youtube.com/watch?v=Gf402GhfLXM&t=824s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -30,14 +30,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - that we through patience and comfort of the scriptures might have hope: That's where our strength come from, brothers and sisters. That's where our hope should come from, in the scriptures, in the scriptures.
 
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[15:03](https://www.youtube.com/watch?v=Gf402GhfLXM&t=903s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[15:18](https://www.youtube.com/watch?v=Gf402GhfLXM&t=918s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
 - and thou shalt be only oppressed and crushed alway: You see that prophecy? The Bible said we're gonna be oppressed and crushed always. Why? Because of our rebellious. That's why I said now we are nothing. We're in the bottom. We're in the bottom. Our people is dropping dead left and right. Our hope should be in the Lord. We come to a point right now in this society, listen, there's only one person who can fight for you. Most High God is bringing us to a place where he the only one you can depend on, not on yourself, not on your husband, not on your wife, not on your children. In these last days the enemy come with a vengeance.
 
 
-**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[17:28](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1048s)]*
+**[Proverbs 3:31](/bible/proverbs/3#v31)**  *[[17:32](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1052s)]*
 
 > <sup>[31](/bible/proverbs/3#v31)</sup> Envy thou not the oppressor, and choose none of his ways.
 
@@ -48,14 +48,14 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - We are what you call identity crisis. You as a black man who is here have no idea. I'm African-American, I'm black, I'm this. Then you go say I'm half white, I'm half black, I'm half German. What the hell that mean? What does that mean? We have identity crisis, and we're the only people who have that. We the only people worshipping a god that doesn't look like us.
 
 
-**[Malachi 3:6](/bible/malachi/3#v6)**  *[[21:41](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1301s)]*
+**[Malachi 3:6](/bible/malachi/3#v6)**  *[[21:44](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1304s)]*
 
 > <sup>[6](/bible/malachi/3#v6)</sup> For I am the Lord, I change not; therefore ye sons of Jacob are not consumed.
 
 - For I am the LORD, I change not: God don't change. That same God that's take our forefathers from nothing, bring them to greatness, is the same God today. This is exactly what God's going to do again. Right now nobody believe your so-called negroes is going to rule this earth one day. When you say that, they think you're a joke. They look at you like you crazy. Why? Because we are nothing. We are in the bottom. Nobody think about you. Nobody like you. Everybody hate our guts. That's a fact. So when you tell them, listen, I'm going to be a rulership one day, they look at you like you got four heads. They look at you like you're crazy. There is a God, and the God we worship is a just God.
 
 
-**[1 Samuel 9:1-2](/bible/1-samuel/9#v1)**  *[[22:57](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1377s)]*
+**[1 Samuel 9:1-2](/bible/1-samuel/9#v1)**  *[[22:59](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1379s)]*
 
 > <sup>[1](/bible/1-samuel/9#v1)</sup> Now there was a man of Benjamin, whose name was Kish, the son of Abiel, the son of Zeror, the son of Bechorath, the son of Aphiah, a Benjamite, a mighty man of power.
 >
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - from his shoulders and upward he was higher than any of the people: So Saul was a very tall brother. In other words, when you see him, you're going to recognize him like, okay, that's him. He was different. He was taller than all his brothers. He was very tall.
 
 
-**[1 Samuel 9:16-17](/bible/1-samuel/9#v16)**  *[[26:03](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1563s)]*
+**[1 Samuel 9:16-17](/bible/1-samuel/9#v16)**  *[[26:05](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1565s)]*
 
 > <sup>[16](/bible/1-samuel/9#v16)</sup> To morrow about this time I will send thee a man out of the land of Benjamin, and thou shalt anoint him to be captain over my people Israel, that he may save my people out of the hand of the Philistines: for I have looked upon my people, because their cry is come unto me.
 
@@ -90,11 +90,11 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - and made them sit in the chiefest place: From nothing, from nothing. Now you sit down with the greatest prophet in Israel, and he recognized, I'm a nobody. How the hell I find myself sitting here?
 
 
-*[[30:27](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1827s)]* You know this week, I don't know if many of you know, this actor Sidney Poitier passed away. I don't believe he ever date a black woman in his life. I think every woman he ever married is white woman. But if I'm not mistaken, I think he's just like Quincy Jones. They never married to black woman. Never. The whole world know who this guy is, but guess what? He lost his own soul. Now think about it. But what is the purpose of get this out of this world, and you lost your own soul? Think about it. It's all for a season. Now he died. He was at 94. He's 94, he's in this earth, he done nothing for his own soul. Think about it. That's something each and everyone should meditate on. Everybody's talking about him, oh, he's in heaven. No, he's not. I hate to bust you bubble. I hate to disappoint you. No, he's not. I'm just telling you straight. He's asleep.
+*[[30:20](https://www.youtube.com/watch?v=Gf402GhfLXM&t=1820s)]* You know this week, I don't know if many of you know, this actor Sidney Poitier passed away. I don't believe he ever date a black woman in his life. I think every woman he ever married is white woman. But if I'm not mistaken, I think he's just like Quincy Jones. They never married to black woman. Never. The whole world know who this guy is, but guess what? He lost his own soul. Now think about it. But what is the purpose of get this out of this world, and you lost your own soul? Think about it. It's all for a season. Now he died. He was at 94. He's 94, he's in this earth, he done nothing for his own soul. Think about it. That's something each and everyone should meditate on. Everybody's talking about him, oh, he's in heaven. No, he's not. I hate to bust you bubble. I hate to disappoint you. No, he's not. I'm just telling you straight. He's asleep.
 
 *[[35:58](https://www.youtube.com/watch?v=Gf402GhfLXM&t=2158s)]* When you read Genesis chapter 3 verse 16, is talking about the enmity between her seed, the serpent seed, and the woman's seed. The woman seed is Israel. The serpent seed is actually Esau. So the word enmity means deep hatred. Let me tell you something. Your negroes dealing with this white woman, or your sister dealing with these white men, they don't love you. They love what you can provide for them. Like that sister Serena Williams who married to that white dude. He don't love her. He's the same thing with our people. Our brothers who's married these white women, they don't love you. They love the lifestyle you provide for them.
 
-**[1 Samuel 10:6](/bible/1-samuel/10#v6)**  *[[38:30](https://www.youtube.com/watch?v=Gf402GhfLXM&t=2310s)]*
+**[1 Samuel 10:6](/bible/1-samuel/10#v6)**  *[[38:27](https://www.youtube.com/watch?v=Gf402GhfLXM&t=2307s)]*
 
 > <sup>[6](/bible/1-samuel/10#v6)</sup> And the Spirit of the Lord will come upon thee, and thou shalt prophesy with them, and shalt be turned into another man.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - But brother, listen, don't worry about it. One day that shall come to pass. It's all going to end. Trust me, it's only temporary. When you look at 94 years, you think it is a long time. It's not. You're a vapor. The scripture said the next kingdom, they're never going to be an end to the next kingdom. That's what we're seeking.
 
 
-**[1 Samuel 13:10-14](/bible/1-samuel/13#v10)**  *[[43:27](https://www.youtube.com/watch?v=Gf402GhfLXM&t=2607s)]*
+**[1 Samuel 13:10-14](/bible/1-samuel/13#v10)**  *[[43:30](https://www.youtube.com/watch?v=Gf402GhfLXM&t=2610s)]*
 
 > <sup>[10](/bible/1-samuel/13#v10)</sup> And it came to pass, that as soon as he had made an end of offering the burnt offering, behold, Samuel came; and Saul went out to meet him, that he might salute him.
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - the LORD hath sought him a man after his own heart: So God rejected Saul. God rejected him. Brother, one thing you don't want is being replaced. You don't want God to replace you. You want to be one of the one third.
 
 
-**[1 Samuel 15:2-4](/bible/1-samuel/15#v2)**  *[[50:50](https://www.youtube.com/watch?v=Gf402GhfLXM&t=3050s)]*
+**[1 Samuel 15:2-4](/bible/1-samuel/15#v2)**  *[[51:02](https://www.youtube.com/watch?v=Gf402GhfLXM&t=3062s)]*
 
 > <sup>[2](/bible/1-samuel/15#v2)</sup> Thus saith the Lord of hosts, I remember that which Amalek did to Israel, how he laid wait for him in the way, when he came up from Egypt.
 >
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - the LORD hath rejected thee from being king over Israel: You see that? Samuel said I cannot go with you. So there's nothing I can do for you. It doesn't matter. I cannot go with you.
 
 
-**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[1:06:38](https://www.youtube.com/watch?v=Gf402GhfLXM&t=3998s)]*
+**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[1:06:44](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4004s)]*
 
 > <sup>[14](/bible/1-samuel/16#v14)</sup> But the Spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him.
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 - and an evil spirit from the LORD troubled him: There's another spirit there. It's called an evil spirit. And it's worse for you, because you taste the spirit of messiah. Whatever evil spirit you had before you come here, now the double. Some of you, that triple. The spirit of God left you long time ago. You're dealing with Satan now.
 
 
-**[2 Samuel 11:1](/bible/2-samuel/11#v1)**  *[[1:11:15](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4275s)]*
+**[2 Samuel 11:1](/bible/2-samuel/11#v1)**  *[[1:11:18](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4278s)]*
 
 > <sup>[1](/bible/2-samuel/11#v1)</sup> And it came to pass, after the year was expired, at the time when kings go forth to battle, that David sent Joab, and his servants with him, and all Israel; and they destroyed the children of Ammon, and besieged Rabbah. But David tarried still at Jerusalem.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "obedience", "sabbath"]
 
 <div class="reading">
 
-Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4371s)]*
+Reading from The definition of a shepherd  *[[1:13:16](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4396s)]*
 
 > Shepherd: a person who tends and rears sheep.
 
@@ -231,7 +231,7 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 </div>
 
 
-*[[1:14:26](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4466s)]* God is a just God. Any of us who tell the other nations that one day we're going to be great, they will never believe you. But King David wasn't nobody. But God took this, that same God took him. For us who keep his laws, his commandment, what do you think he's going to do? It's beyond our understanding. It's beyond our mindset, how the kingdom of God is going to be. The kingdom is going to be glorious. You can trust me. You cannot comprehend it. When you look at Israel kingdom, it's garbage compared to what God is about to put in this earth. And you gonna have a chance to be part of it. All you have to do is keep the laws.
+*[[1:14:28](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4468s)]* God is a just God. Any of us who tell the other nations that one day we're going to be great, they will never believe you. But King David wasn't nobody. But God took this, that same God took him. For us who keep his laws, his commandment, what do you think he's going to do? It's beyond our understanding. It's beyond our mindset, how the kingdom of God is going to be. The kingdom is going to be glorious. You can trust me. You cannot comprehend it. When you look at Israel kingdom, it's garbage compared to what God is about to put in this earth. And you gonna have a chance to be part of it. All you have to do is keep the laws.
 
 **[2 Samuel 11:2-4](/bible/2-samuel/11#v2)**  *[[1:16:28](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4588s)]*
 
@@ -250,9 +250,9 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - I'm a king, I can get away with anything. You know what David forgot? He forgot who put him there. David forgot who put him in that position. He didn't get that position by himself. God put him in that position. David forgot there's a God who was watching him. When that lust jump on us, we forgot all the commandments. You know what I call it? I call it the devil nut. Oh, I can't believe I just did that. Hey, that's why I call it the devil nut. You need to know how to control those devil nut. That's what it is. That lust jump on you, you let that lust control you. That's what happened.
 
 
-*[[1:20:20](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4820s)]* Some brothers say the sister was guilty too. I didn't say the sister wasn't guilty. But I think you guys forgot something. You do not say no to the king. You guys forget that. You guys forget what happened when the king's wife said no? What happened? There was a heavy consequences, right? You see, this is the thing. The way we look at things today, you look at things different than our fathers look at things. You don't say no to the king. Yes, don't get me wrong, yes, she guilty too. Because David know the law.
+*[[1:20:28](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4828s)]* Some brothers say the sister was guilty too. I didn't say the sister wasn't guilty. But I think you guys forgot something. You do not say no to the king. You guys forget that. You guys forget what happened when the king's wife said no? What happened? There was a heavy consequences, right? You see, this is the thing. The way we look at things today, you look at things different than our fathers look at things. You don't say no to the king. Yes, don't get me wrong, yes, she guilty too. Because David know the law.
 
-**[2 Samuel 12:5-7](/bible/2-samuel/12#v5)**  *[[1:21:50](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4910s)]*
+**[2 Samuel 12:5-7](/bible/2-samuel/12#v5)**  *[[1:22:21](https://www.youtube.com/watch?v=Gf402GhfLXM&t=4941s)]*
 
 > <sup>[5](/bible/2-samuel/12#v5)</sup> And David’s anger was greatly kindled against the man; and he said to Nathan, As the Lord liveth, the man that hath done this thing shall surely die:
 
@@ -291,7 +291,7 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - Sit not at all with another man's wife: You hear what the Bible says? That's the mistake David made. The Bible say sit not at all with another man wife. At all. I know what some of you think: can I say shalom to her? No.
 
 
-**[2 Samuel 12:10-13](/bible/2-samuel/12#v10)**  *[[1:31:14](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5474s)]*
+**[2 Samuel 12:10-13](/bible/2-samuel/12#v10)**  *[[1:31:30](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5490s)]*
 
 > <sup>[10](/bible/2-samuel/12#v10)</sup> Now therefore the sword shall never depart from thine house; because thou hast despised me, and hast taken the wife of Uriah the Hittite to be thy wife.
 >
@@ -306,21 +306,21 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - I have sinned against the LORD: We all know what happened. The baby die. Remember, Bathsheba ended up getting pregnant, and God ended up killed the baby. Some of you, you're still saying to us, I didn't do anything.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:33:28](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5608s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:33:38](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5618s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - in their affliction they will seek me early: Now we've been afflicted with this virus that's going on. We've been afflicted. Now listen, there is no other better time to call in the name of the Lord right now than right now. Call on the Lord every minute, every second, every hour, because right now we've been afflicted by this thing right there. We see our brothers and sisters dying right in front of us, and there's nothing we can do to help them out.
 
 
-**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[1:35:16](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5716s)]*
+**[Isaiah 30:1](/bible/isaiah/30#v1)**  *[[1:35:18](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5718s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
 - and that cover with a covering, but not of my spirit: You're covering with Christmas, Thanksgiving.
 
 
-**[Isaiah 52:1-2](/bible/isaiah/52#v1)**  *[[1:36:01](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5761s)]*
+**[Isaiah 52:1-2](/bible/isaiah/52#v1)**  *[[1:36:04](https://www.youtube.com/watch?v=Gf402GhfLXM&t=5764s)]*
 
 > <sup>[1](/bible/isaiah/52#v1)</sup> Awake, awake; put on thy strength, O Zion; put on thy beautiful garments, O Jerusalem, the holy city: for henceforth there shall no more come into thee the uncircumcised and the unclean.
 
@@ -344,14 +344,14 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - that I might break the brotherhood between Judah and Israel: Our job is to bring back the brotherhood. Brothers, never think you can become great by yourself. You cannot. None of us can become good by ourselves. We need each other. Whether you believe it or not, we need each other. We wanna do it with you. But those of you thinking this work, this truth is gonna stop because the devil jump on you, you're totally mistaken. You can never become great by yourself. This is not me, myself and I. God don't deal with me, myself and I. Because me plus myself plus I equal. That's what is equal to. God deal with nations. God deal with nations.
 
 
-**[1 Peter 2:17](/bible/1-peter/2#v17)**  *[[1:43:40](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6220s)]*
+**[1 Peter 2:17](/bible/1-peter/2#v17)**  *[[1:43:43](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6223s)]*
 
 > <sup>[17](/bible/1-peter/2#v17)</sup> Honour all men. Love the brotherhood. Fear God. Honour the king.
 
 - Love the brotherhood: If you love the brotherhood, you're not going to betray the brotherhood. You're not going to run out of here. That's what that means when you say love the brotherhood. You want perfection from the brotherhood, but you yourself, you're not perfect. I can't believe he did that. What you mean you can't believe he did that? Are you saying he cannot repent? What are you talking about? Whatever he did, guess what, he can catch himself up, get back, shake that dust and get up again and keep it moving, man. None of us is perfect, but what we're doing is we all seek perfection. We should look for the good in each other, because we all got good in us. We all got greatness in us. That's what we should do. Don't criticize, because when your turn come, what's going to happen?
 
 
-**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[1:45:50](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6350s)]*
+**[Hebrews 10:25](/bible/hebrews/10#v25)**  *[[1:45:53](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6353s)]*
 
 > <sup>[25](/bible/hebrews/10#v25)</sup> Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching.
 
@@ -364,7 +364,7 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - That's what I always tell you, brothers. During the week, have somebody can talk to, because some of us got weak in this. Those of us who strong, strengthen you brothers. Tell them, let them know, hey bro, you can do this, man. Let them know, bro, you an Israelite. You are the son of the living God. Brother, don't do this. Don't do this. So what I'm telling you, brothers, sisters, don't get weak. Now is the time to strengthen your spirit. Everything's gonna be all right, because God is on our side. Don't forget that.
 
 
-**[Isaiah 14:1-3](/bible/isaiah/14#v1)**  *[[1:51:41](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6701s)]*
+**[Isaiah 14:1-3](/bible/isaiah/14#v1)**  *[[1:51:39](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6699s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -383,7 +383,7 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - and from the hard bondage wherein thou wast made to serve: Some of you cannot afford to lose one week from work, because you're gonna be backed up on bills. That's not a good life, man. That's not greatness. That's torture. You've been tortured.
 
 
-**[Isaiah 41:14-16](/bible/isaiah/41#v14)**  *[[1:56:38](https://www.youtube.com/watch?v=Gf402GhfLXM&t=6998s)]*
+**[Isaiah 41:14-16](/bible/isaiah/41#v14)**  *[[1:56:55](https://www.youtube.com/watch?v=Gf402GhfLXM&t=7015s)]*
 
 > <sup>[14](/bible/isaiah/41#v14)</sup> Fear not, thou worm Jacob, and ye men of Israel; I will help thee, saith the Lord, and thy redeemer, the Holy One of Israel.
 
@@ -415,7 +415,7 @@ Reading from The definition of a shepherd  *[[1:12:51](https://www.youtube.com/w
 - both treadeth down, and teareth in pieces, and none can deliver: When we go through these nations, nobody's gonna be able to deliver them out of our hand. We're gonna tear them up. We're gonna tear them out. It's like a lion that's go through a bunch of sheep. That's a young lion, strong lion. That's gonna be us. That's called transformation. Yes, that's gonna be us.
 
 
-**[Isaiah 61:3-10](/bible/isaiah/61#v3)**  *[[2:07:05](https://www.youtube.com/watch?v=Gf402GhfLXM&t=7625s)]*
+**[Isaiah 61:3-10](/bible/isaiah/61#v3)**  *[[2:07:33](https://www.youtube.com/watch?v=Gf402GhfLXM&t=7653s)]*
 
 > <sup>[3](/bible/isaiah/61#v3)</sup> To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the Lord, that he might be glorified.
 

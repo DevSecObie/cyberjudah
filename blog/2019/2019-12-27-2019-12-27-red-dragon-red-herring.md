@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "media", "the-law"]
 
 ## Introduction
 
-*[[0:33](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=33s)]* Shalom. Let's go to the article called red herring. Red herring. What is a red herring?
+*[[0:56](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=56s)]* Shalom. Let's go to the article called red herring. Red herring. What is a red herring?
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from *Red herring* (article)  *[[0:33](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=33s)]*
+Reading from *Red herring* (article)  *[[1:22](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=82s)]*
 
 > A red herring is something that misleads or distracts from a relevant or important question.
 
@@ -141,15 +141,15 @@ Reading from *What are Black Hebrew Israelites? The group Jersey City shooters w
 </div>
 
 
-*[[16:37](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=997s)]* **In The News: A news report: "An Orthodox Jew beaten in the streets of Brooklyn, another sucker punched in New York."** — You see how they do this? I don't think they stupid. They are very good with editing.
+*[[17:16](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1036s)]* **In The News: A news report: "An Orthodox Jew beaten in the streets of Brooklyn, another sucker punched in New York."** — You see how they do this? I don't think they stupid. They are very good with editing.
 
-*[[18:18](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1098s)]* **In The News: The news report: "The Anti-Defamation League says anti-Semitic incidents in America rose to near historic highs."** — If any of y'all get interview, got to bring out: we are Semitic. Stop with the BS with these trigger words.
+*[[18:15](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1095s)]* **In The News: The news report: "The Anti-Defamation League says anti-Semitic incidents in America rose to near historic highs."** — If any of y'all get interview, got to bring out: we are Semitic. Stop with the BS with these trigger words.
 
-*[[19:08](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1148s)]* **In The News: The news report: "The evidence of the growing threat is plain to see: synagogues now pockmarked with bullet holes."** — We get, black people get shot up all the time. And if you notice, around every Hanukkah or Passover something happens with these people, and they got to get a police escort.
+*[[19:10](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1150s)]* **In The News: The news report: "The evidence of the growing threat is plain to see: synagogues now pockmarked with bullet holes."** — We get, black people get shot up all the time. And if you notice, around every Hanukkah or Passover something happens with these people, and they got to get a police escort.
 
 <div class="reading">
 
-Reading from *Trump aims to crack down on anti-Semitism on college campuses using civil rights protections* (article, CNN)  *[[19:52](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1192s)]*
+Reading from *Trump aims to crack down on anti-Semitism on college campuses using civil rights protections* (article, CNN)  *[[19:48](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1188s)]*
 
 > Trump aims to crack down on anti-Semitism on college campuses using civil rights protections.
 
@@ -172,14 +172,14 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 </div>
 
 
-**[Revelation 12:15](/bible/revelation/12#v15)**  *[[22:25](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1345s)]*
+**[Revelation 12:15](/bible/revelation/12#v15)**  *[[23:05](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1385s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
 - And the serpent cast out of his mouth water as a flood: And you know what? When I read it, I'm not stressed about that. You know why?
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[23:21](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1401s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[23:43](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1423s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -199,7 +199,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - Truth shall spring out of the earth: You see that? Truth shall spring out of the earth. Meaning what? This Bible is going to be taught throughout the earth. The Bible is the earth that's helping the woman. Remember who the woman is. The woman with 12 stars on her head represents the 12 tribes of Israel. The Bible is helping us.
 
 
-**[Revelation 12:16](/bible/revelation/12#v16)**  *[[25:18](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1518s)]*
+**[Revelation 12:16](/bible/revelation/12#v16)**  *[[24:51](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1491s)]*
 
 > <sup>[16](/bible/revelation/12#v16)</sup> And the earth helped the woman, and the earth opened her mouth, and swallowed up the flood which the dragon cast out of his mouth.
 
@@ -208,7 +208,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - and swallowed up the flood which the dragon cast out of his mouth: So the Bible is what swallows up lie after lie after lie, and they can't take it. They are mad.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[26:07](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1567s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[26:16](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1576s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -228,7 +228,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - and blindness, and astonishment of heart: That word heart translates a mind. We are mentally unstable. A lot, not all of us, but a large portion of us.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[29:38](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1778s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[29:43](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1783s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -239,7 +239,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - which keep the commandments of God: And this is why, when things occur in the body throughout IUIC congregations, we must respond quickly and speedily, especially if it's a detriment to any brother or sister in the body or even in the world. We got to respond quickly. Why? The media is waiting for one of us. So to every captain and deacon: we must respond quickly and speedily, because there's crazy men and women among us who are determined on bringing us down from within. We can't let that happen. We cannot let that happen.
 
 
-*[[32:10](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1930s)]* We all got things we may do, leisure time, whatever, but Deac Malachi is warning you: the media is waiting to take those images and videos. Here's the evidence right here.
+*[[32:41](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1961s)]* We all got things we may do, leisure time, whatever, but Deac Malachi is warning you: the media is waiting to take those images and videos. Here's the evidence right here.
 
 **[2 Corinthians 6:3](/bible/2-corinthians/6#v3)**  *[[32:57](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=1977s)]*
 
@@ -250,23 +250,23 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - that the ministry be not blamed: This is why we warn you. If you're doing anything, like you said, mention going to gun range, don't put Israel United in Christ on those things. If you have gun, that's okay, as long as it's legal. Don't go, here's Israel United in Christ, here's the logo. Don't do that, because they're waiting to get us on anything.
 
 
-*[[33:42](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2022s)]* I'm going back to that red herring we discuss.
+*[[34:08](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2048s)]* I'm going back to that red herring we discuss.
 
-**[1 Esdras 5:72](/bible/1-esdras/5#v72)**  *[[33:42](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2022s)]*
+**[1 Esdras 5:72](/bible/1-esdras/5#v72)**  *[[34:08](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2048s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 
 - hindered their building: Guess what, although it was a physical building back then, today this is a spiritual building.
 
 
-**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[34:30](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2070s)]*
+**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[34:57](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2097s)]*
 
 > <sup>[5](/bible/1-peter/2#v5)</sup> Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.
 
 - are built up a spiritual house: See that? We have built up a spiritual house.
 
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[35:19](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2119s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[35:21](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2121s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 
@@ -283,14 +283,14 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - until the reign of Darius: Guess what, they're not gonna hinder this. This is gonna keep going on and on until Christ's return.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[36:57](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2217s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[37:28](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2248s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
 - and went to make war with the remnant of her seed: Now let me explain this. Let me explain it in detail. Although that's one verse, I'm gonna show you step-by-step how it's occurring. Why does he know he has a short time? They are watching Israel rise.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[38:25](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2305s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[39:13](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2353s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -307,9 +307,9 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - that they may go into the gates of the nobles: That's what I wanted to see right there. The effect of us teaching the Bible, and our people not wanting to be corrected, not wanting to change their lives, causes them to go into the gates of the nobles. I'm going to the congressman, I'm going to the senators, I'm going to the mayors, the governors, I'm going to the president against you Israelites. I don't want to live a godly life. I don't want to live a disciplined life. I like a carefree life, do what I want, feel how I want. So that's what's happening right there. They're going into the gates of the nobles, and guess what, they said, these people are not breaking laws, they have freedom of religion. What can we do about that? We got to come up with some secret plots against them. That's the only way we can get them to stop. Make them seem crazy. That's what they're doing.
 
 
-*[[41:00](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2460s)]* I'm showing you step by step, chain of events.
+*[[41:33](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2493s)]* I'm showing you step by step, chain of events.
 
-**[Esther (Greek) 13:4-5](/bible/esther-greek/13#v4)**  *[[41:00](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2460s)]*
+**[Esther (Greek) 13:4-5](/bible/esther-greek/13#v4)**  *[[42:04](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2524s)]*
 
 > <sup>[4](/bible/esther-greek/13#v4)</sup> Declared unto us, that in all nations throughout the world there was scattered a certain malicious people, that had laws contrary to all nations, and continually despised the commandments of kings, so as the uniting of our kingdoms, honourably intended by us, cannot go forward.
 
@@ -332,7 +332,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - working all the mischief they can: Working on what? What is the mischief that we were working? Teaching the Bible.
 
 
-**[Wisdom of Solomon 2:10-16](/bible/wisdom-of-solomon/2#v10)**  *[[44:13](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2653s)]*
+**[Wisdom of Solomon 2:10-16](/bible/wisdom-of-solomon/2#v10)**  *[[44:45](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2685s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 
@@ -373,7 +373,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - maketh his boast that God is his father: That's right. God is our Father.
 
 
-**[1 Peter 4:14-18](/bible/1-peter/4#v14)**  *[[49:54](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=2994s)]*
+**[1 Peter 4:14-18](/bible/1-peter/4#v14)**  *[[50:02](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3002s)]*
 
 > <sup>[14](/bible/1-peter/4#v14)</sup> If ye be reproached for the name of Christ, happy are ye; for the spirit of glory and of God resteth upon you: on their part he is evil spoken of, but on your part he is glorified.
 
@@ -406,7 +406,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - And if the righteous scarcely be saved: Remember, we read in Revelation 12, it says, and they overcame him by the blood of the Lamb, and by the word of their testimony. That's what it's going into here.
 
 
-**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[53:12](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3192s)]*
+**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[53:59](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3239s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 >
@@ -415,7 +415,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 - so that ye cannot do the things that ye would: This is why we're gonna scarcely make it. It's a constant battle within our mind. To keep the law or break the law, to live a disciplined life or a carefree life: it's a constant battle from when you wake up to when you go to sleep. Even in your dreams there's a battle. It's a constant struggle. That's why we shall scarcely be saved. It's a constant battle. So we're in this fight.
 
 
-**[1 Peter 4:18-19](/bible/1-peter/4#v18)**  *[[54:45](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3285s)]*
+**[1 Peter 4:18-19](/bible/1-peter/4#v18)**  *[[55:11](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3311s)]*
 
 > <sup>[18](/bible/1-peter/4#v18)</sup> And if the righteous scarcely be saved, where shall the ungodly and the sinner appear?
 >
@@ -424,7 +424,7 @@ Reading from *Trump aims to crack down on anti-Semitism on college campuses usin
 
 ## In Closing
 
-*[[54:45](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3285s)]* So brothers, sisters, commit ourselves to the keeping of our souls in well-doing, which means keeping the commandments. Can I get an amen on that?
+*[[55:25](https://www.youtube.com/watch?v=ixoMGS1rXrs&t=3325s)]* So brothers, sisters, commit ourselves to the keeping of our souls in well-doing, which means keeping the commandments. Can I get an amen on that?
 
 ---
 

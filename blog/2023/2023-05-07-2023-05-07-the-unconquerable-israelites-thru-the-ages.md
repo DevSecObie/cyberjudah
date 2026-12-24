@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "europe-dark-ages", "prophecy", "rome", "so-call
 
 ## Introduction
 
-*[[0:00](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=0s)]* We know archers, when they shoot a arrow, it doesn't make any noise. But that ain't what the Bible's talking about. The noise of archers is talking about missiles. This is the noise of archers.
+*[[0:23](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=23s)]* We know archers, when they shoot a arrow, it doesn't make any noise. But that ain't what the Bible's talking about. The noise of archers is talking about missiles. This is the noise of archers.
 
 ## Scriptures Opened
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[0:00](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=0s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[0:51](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=51s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "europe-dark-ages", "prophecy", "rome", "so-call
 - there shall they rehearse the righteous acts of the Lord: This is rehearsal right now, brothers. This is rehearsal. This ain't the real deal. We are rehearsing for when we get to the other side. This is all rehearsal time right now. Every man, every woman, this is rehearsal. When you're rehearsing, you will stumble. You will make mistakes. You will fall. You will flounder. That's okay. Just do what? Get back up. Get back up and don't give in. These are the places of drawing waters.
 
 
-**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[2:52](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=172s)]*
+**[Ezekiel 20:37-38](/bible/ezekiel/20#v37)**  *[[3:14](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=194s)]*
 
 > <sup>[37](/bible/ezekiel/20#v37)</sup> And I will cause you to pass under the rod, and I will bring you into the bond of the covenant:
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "europe-dark-ages", "prophecy", "rome", "so-call
 - and they shall not enter into the land of Israel: Notice, we're going to be in the wilderness of Egypt and you shall not enter the land of Israel. So, rehearsal time is over.
 
 
-**[Isaiah 11:15](/bible/isaiah/11#v15)**  *[[4:23](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=263s)]*
+**[Isaiah 11:15](/bible/isaiah/11#v15)**  *[[5:10](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=310s)]*
 
 > <sup>[15](/bible/isaiah/11#v15)</sup> And the Lord shall utterly destroy the tongue of the Egyptian sea; and with his mighty wind shall he shake his hand over the river, and shall smite it in the seven streams, and make men go over dryshod.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "europe-dark-ages", "prophecy", "rome", "so-call
 
 <div class="reading">
 
-Reading from Dry shod  *[[5:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=308s)]*
+Reading from Dry shod  *[[5:46](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=346s)]*
 
 > Dry shod. Having or keeping the shoes dry.
 
@@ -65,7 +65,7 @@ Reading from Dry shod  *[[5:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=30
 </div>
 
 
-**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[6:03](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=363s)]*
+**[2 Esdras 6:26](/bible/2-esdras/6#v26)**  *[[6:34](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=394s)]*
 
 > <sup>[26](/bible/2-esdras/6#v26)</sup> And the men that are received shall see it, who have not tasted death from their birth: and the heart of the inhabitants shall be changed, and turned into another meaning.
 
@@ -84,7 +84,7 @@ Reading from Dry shod  *[[5:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=30
     Unto the coming of the Lord. There's going to be 1/3 of the nation of Israel alive to see the coming of the Lord. So don't worry about the men and women that die before Christ come back. He said they're going to rise first, rise from their chambers. The ones that's already, they're going to be with Christ in the clouds already. Those that are alive going to be caught up to meet them in the air. Always comfort one another with these words. I understand when people pass away we get sad. You got to believe the dead in Christ is going to rise first.
 
 
-**[2 Esdras 7:27-28](/bible/2-esdras/7#v27)**  *[[8:24](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=504s)]*
+**[2 Esdras 7:27-28](/bible/2-esdras/7#v27)**  *[[9:07](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=547s)]*
 
 > <sup>[27](/bible/2-esdras/7#v27)</sup> And whosoever is delivered from the foresaid evils shall see my wonders.
 
@@ -119,7 +119,7 @@ Reading from Dry shod  *[[5:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=30
     Don't worry, Jerusalem. Esay, that's Isaiah. Write that down. Isaiah and Jeremiah. 12 other men that's going to come with Isaiah and Jeremiah. So, the Lord is saying, "Don't worry. These spirits that's like Esdras, they're going to be at the last days." You hating Isaac. You hating Jacob. You hating Isaiah, Jeremiah. That's what the Lord told us that you got to put that spirit of hatred from you. Some Israelite camps hear this, they still: I hate that I hate that I hate, I hate. You don't know who you hating, brother. The Most High called Abraham his what? His friend. Here you are hating. You don't know who you hating.
 
 
-**[2 Esdras 7:29-30](/bible/2-esdras/7#v29)**  *[[13:48](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=828s)]*
+**[2 Esdras 7:29-30](/bible/2-esdras/7#v29)**  *[[14:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=848s)]*
 
 > <sup>[29](/bible/2-esdras/7#v29)</sup> After these years shall my son Christ die, and all men that have life.
 
@@ -134,7 +134,7 @@ Reading from Dry shod  *[[5:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=30
 
 <div class="reading">
 
-Reading from Painting from Dura-Europos, 3rd century AD  *[[15:38](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=938s)]*
+Reading from Painting from Dura-Europos, 3rd century AD  *[[16:38](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=998s)]*
 
 > And behold, they brought to him a man sick of the palsy lying on a bed and he arose and departed to his house. Matthew 9:2-7.
 >
@@ -151,11 +151,11 @@ Reading from Painting from Dura-Europos, 3rd century AD  *[[15:38](https://www.y
 </div>
 
 
-*[[18:16](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1096s)]* **Vespasian and Titus** — This is Vespasian and his son, Titus. Vespasian was the governor and then Titus was the general over the army. They were instrumental in the destruction of Jerusalem.
+*[[18:42](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1122s)]* **Vespasian and Titus** — This is Vespasian and his son, Titus. Vespasian was the governor and then Titus was the general over the army. They were instrumental in the destruction of Jerusalem.
 
 <div class="reading">
 
-Reading from Vespasian and the Jewish war  *[[18:16](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1096s)]*
+Reading from Vespasian and the Jewish war  *[[19:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1148s)]*
 
 > Vespasian had been sent to the East by Nero to suppress the Jewish rebellion in 67. He recovered Galilee and the coastal cities of Judea. In the following year, captured Jericho and Emmaus, leaving Jerusalem increasingly isolated. Then in July 69, Vespasian was proclaimed emperor by the eastern legions and a few months later departed for Alexandria, leaving the completion of the Jewish war to his son Titus
 
@@ -180,7 +180,7 @@ Reading from Vespasian and the Jewish war  *[[18:16](https://www.youtube.com/wat
 </div>
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[20:58](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1258s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[21:43](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1303s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -193,7 +193,7 @@ Reading from Vespasian and the Jewish war  *[[18:16](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from The Jews of Africa  *[[22:40](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1360s)]*
+Reading from The Jews of Africa  *[[23:09](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1389s)]*
 
 > In the 2nd century, the Jews of Africa in the city of Cyrene on the Mediterranean revolted from the Romans. And after slaying 200,000 Greeks and Romans, the Jews were subdued with a great number massacred about AD 114.
 
@@ -204,11 +204,11 @@ Reading from The Jews of Africa  *[[22:40](https://www.youtube.com/watch?v=g_RlA
 </div>
 
 
-*[[23:38](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1418s)]* **Septimius Severus** — Y'all see Septimius Severus. We always talk about him, how he overthrew Rome in 193 AD.
+*[[23:44](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1424s)]* **Septimius Severus** — Y'all see Septimius Severus. We always talk about him, how he overthrew Rome in 193 AD.
 
 <div class="reading">
 
-Reading from Septimius Severus  *[[23:38](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1418s)]*
+Reading from Septimius Severus  *[[24:00](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1440s)]*
 
 > Armies based in several of the provinces had already proclaimed their own commanders as emperor. And one of them, Septimius Severus
 
@@ -227,7 +227,7 @@ Reading from Septimius Severus  *[[23:38](https://www.youtube.com/watch?v=g_RlA2
 
 <div class="reading">
 
-Reading from *The History of the Jews from the Destruction of Jerusalem to the Present Time*, 1818  *[[25:17](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1517s)]*
+Reading from *The History of the Jews from the Destruction of Jerusalem to the Present Time*, 1818  *[[26:10](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1570s)]*
 
 > AD 197, the emperor Septimius Severus in the commencement of his reign declared war against the Samaritans and Jews.
 
@@ -244,11 +244,11 @@ Reading from *The History of the Jews from the Destruction of Jerusalem to the P
 </div>
 
 
-*[[27:47](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1667s)]* That's a painting of Septimius Severus and his family. He's black. That's a picture of him right there with his family.
+*[[27:57](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1677s)]* That's a painting of Septimius Severus and his family. He's black. That's a picture of him right there with his family.
 
 <div class="reading">
 
-Reading from Emperor Justinian  *[[27:47](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1667s)]*
+Reading from Emperor Justinian  *[[28:26](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1706s)]*
 
 > Justinian the First, also known as Justinian the Great was the Eastern Roman Emperor from 527 to 565. His reign is marked by the ambitious, but only partly realized renovatio imperii, or restoration of the empire. This ambition was expressed by the partial recovery of the territories of the defunct Western Roman Empire.
 
@@ -269,7 +269,7 @@ Reading from Emperor Justinian  *[[27:47](https://www.youtube.com/watch?v=g_RlA2
 
 <div class="reading">
 
-Reading from Paintings of the Middle Ages  *[[30:22](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1822s)]*
+Reading from Paintings of the Middle Ages  *[[30:43](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=1843s)]*
 
 > Transfiguration of the Lord.
 
@@ -292,13 +292,13 @@ Reading from Paintings of the Middle Ages  *[[30:22](https://www.youtube.com/wat
 </div>
 
 
-*[[34:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2048s)]* **Iconoclasm** — So, how they get from black to white? This is how right here. Called iconoclast or iconoclasm. You see a black Jesus in the background? And look what the Orthodox Edomite is doing, painting a white image.
+*[[34:37](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2077s)]* **Iconoclasm** — So, how they get from black to white? This is how right here. Called iconoclast or iconoclasm. You see a black Jesus in the background? And look what the Orthodox Edomite is doing, painting a white image.
 
-*[[35:45](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2145s)]* But they want all this history to be hidden, secret, never let them know that they're great. This is why if you ever notice movies like Black Panther, it'll always start off and say, "This is fictional." They don't do that with Superman. They don't do that with Batman or Wonder Woman. But with black characters, they say this is fictional. That's so that in our minds, we never say, "You know what? Let's rise up and be great. We are great people." Never let that go into the heads of your young sons and your young daughters. So, this is a whole conspiracy against us.
+*[[35:31](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2131s)]* But they want all this history to be hidden, secret, never let them know that they're great. This is why if you ever notice movies like Black Panther, it'll always start off and say, "This is fictional." They don't do that with Superman. They don't do that with Batman or Wonder Woman. But with black characters, they say this is fictional. That's so that in our minds, we never say, "You know what? Let's rise up and be great. We are great people." Never let that go into the heads of your young sons and your young daughters. So, this is a whole conspiracy against us.
 
-*[[36:26](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2186s)]* The Black Panther part one had such an impact worldwide on black people. They said the next one we got to make sure all the men are feminized and the women are the leaders. They said we got to kill that thought. They don't want you men to get any sense of greatness of honor in you. So they said put their women over them. That's what they did in part two.
+*[[36:56](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2216s)]* The Black Panther part one had such an impact worldwide on black people. They said the next one we got to make sure all the men are feminized and the women are the leaders. They said we got to kill that thought. They don't want you men to get any sense of greatness of honor in you. So they said put their women over them. That's what they did in part two.
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[37:53](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2273s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[38:10](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2290s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 >
@@ -307,15 +307,15 @@ Reading from Paintings of the Middle Ages  *[[30:22](https://www.youtube.com/wat
 - that the name of Israel may be no more in remembrance: So that's telling you crystal clear that the true Israelites, it's like Isaiah 1 and 3 says, they don't know that they're the Israelites. So the whole planet is against the real Jews waking up. So, you are the Jews. You're the Israelites. Super crystal clear.
 
 
-*[[42:32](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2552s)]* You see Mary and a baby Jesus. What color are they? Well, if Jesus is a black baby right there, who the hell is that monstrosity? That's what they do. You see the image of Mary and Christ. You see the other image below that one, Christ is a man of color. Then look at that idolatry with that egg right there. That's paganism right there.
+*[[43:23](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2603s)]* You see Mary and a baby Jesus. What color are they? Well, if Jesus is a black baby right there, who the hell is that monstrosity? That's what they do. You see the image of Mary and Christ. You see the other image below that one, Christ is a man of color. Then look at that idolatry with that egg right there. That's paganism right there.
 
-*[[44:12](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2652s)]* They paint new images. Paint over the black ones and they put those Caucasian images in the public for our women and children. So that they will always hate the true image of our people. This is in Russia. Do y'all see the black images in the background? All them black images of the forefathers and you got the white man in Russia doing his satanic rituals. And these are things they don't put in the public, they don't put it in the churches. They don't put it in the school system. Now, the churches, some of the churches see, "Oh, y'all coming with hatred." We coming to show y'all the truth with these images. "Oh, no, that's hate. Oh, we all equals." Then why you got white images all throughout the church?
+*[[44:32](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2672s)]* They paint new images. Paint over the black ones and they put those Caucasian images in the public for our women and children. So that they will always hate the true image of our people. This is in Russia. Do y'all see the black images in the background? All them black images of the forefathers and you got the white man in Russia doing his satanic rituals. And these are things they don't put in the public, they don't put it in the churches. They don't put it in the school system. Now, the churches, some of the churches see, "Oh, y'all coming with hatred." We coming to show y'all the truth with these images. "Oh, no, that's hate. Oh, we all equals." Then why you got white images all throughout the church?
 
-*[[45:37](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2737s)]* Look at those dark images. They got a statue of Peter in the background, black. That's what they do. And they pray to those images, idolatry. They pray to these images. They made an ark of a covenant. They're all black people on that ark. All black faces. That they carry around. But your sons and daughters, we don't know this stuff. And we are the hate group when we bring it out. I didn't make this up. I didn't paint this. I didn't take a photo of this. It's in their own books.
+*[[46:13](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2773s)]* Look at those dark images. They got a statue of Peter in the background, black. That's what they do. And they pray to those images, idolatry. They pray to these images. They made an ark of a covenant. They're all black people on that ark. All black faces. That they carry around. But your sons and daughters, we don't know this stuff. And we are the hate group when we bring it out. I didn't make this up. I didn't paint this. I didn't take a photo of this. It's in their own books.
 
 <div class="reading">
 
-Reading from *A Tribute for the Negro, Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Colored Portion of Mankind*, 1848  *[[47:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2828s)]*
+Reading from *A Tribute for the Negro, Being a Vindication of the Moral, Intellectual, and Religious Capabilities of the Colored Portion of Mankind*, 1848  *[[47:16](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2836s)]*
 
 > A tribute for the Negro being a vindication of the moral, intellectual, and religious capabilities of the colored portion of mankind.
 >
@@ -340,7 +340,7 @@ Reading from *A Tribute for the Negro, Being a Vindication of the Moral, Intelle
 
 <div class="reading">
 
-Reading from The Khazars  *[[49:49](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2989s)]*
+Reading from The Khazars  *[[49:47](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=2987s)]*
 
 > Perhaps the most interesting aspect of the Khazars history was their adoption of the Jewish religion. For centuries, the Khazar territory was a major region of settlement for Jewish refugees escaping persecution. And these refugees soon introduced Judaism to the Khazars.
 
@@ -383,7 +383,7 @@ Reading from The Khazars  *[[49:49](https://www.youtube.com/watch?v=g_RlA2CbcdY&
 
 <div class="reading">
 
-Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg, 1911  *[[53:32](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3212s)]*
+Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg, 1911  *[[53:42](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3222s)]*
 
 > The Jews, a study of race and environment.
 
@@ -402,11 +402,11 @@ Reading from *The Jews: A Study of Race and Environment* by Maurice Fishberg, 19
 </div>
 
 
-*[[55:28](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3328s)]* **Martin Luther** — Y'all heard of this devil right here called Martin Luther? You get Christian apologists. They say, "Oh, he's one of the church fathers. He's the church father."
+*[[55:21](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3321s)]* **Martin Luther** — Y'all heard of this devil right here called Martin Luther? You get Christian apologists. They say, "Oh, he's one of the church fathers. He's the church father."
 
 <div class="reading">
 
-Reading from Martin Luther and the Jews  *[[55:28](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3328s)]*
+Reading from Martin Luther and the Jews  *[[56:09](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3369s)]*
 
 > In defense of the Jews. Europe in the meantime had witnessed the rise of a rebellion within the Roman Catholic Church. Martin Luther, an Augustinian monk and an ordained priest, had started out to preach reform and found an unexpectedly large following among the people and the nobility of Germany.
 
@@ -447,14 +447,14 @@ Reading from Martin Luther and the Jews  *[[55:28](https://www.youtube.com/watch
 </div>
 
 
-**[Psalms 55:21](/bible/psalms/55#v21)**  *[[1:01:23](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3683s)]*
+**[Psalms 55:21](/bible/psalms/55#v21)**  *[[1:01:53](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3713s)]*
 
 > <sup>[21](/bible/psalms/55#v21)</sup> The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords.
 
 
 <div class="reading">
 
-Reading from *The Bible in Ancient and Modern History, Containing the Universal History of the Colored and the Indian Race*, 1844  *[[1:03:38](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3818s)]*
+Reading from *The Bible in Ancient and Modern History, Containing the Universal History of the Colored and the Indian Race*, 1844  *[[1:04:08](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3848s)]*
 
 > The Bible in ancient and modern history containing the universal history of the colored and the Indian race.
 >
@@ -473,7 +473,7 @@ Reading from *The Bible in Ancient and Modern History, Containing the Universal 
 </div>
 
 
-**[2 Esdras 7:30-31](/bible/2-esdras/7#v30)**  *[[1:05:24](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3924s)]*
+**[2 Esdras 7:30-31](/bible/2-esdras/7#v30)**  *[[1:05:43](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=3943s)]*
 
 > <sup>[30](/bible/2-esdras/7#v30)</sup> And the world shall be turned into the old silence seven days, like as in the former judgments: so that no man shall remain.
 
@@ -492,7 +492,7 @@ Reading from *The Bible in Ancient and Modern History, Containing the Universal 
     We're dealing with the part about us being raised up. Like we read in Matthew 25 then all those virgins woke up. So, what we're reading here is when those virgins woke up as Israelites five of them were wise, five of them were foolish. Five kept the commandments in obedience. The five foolish said, "We could turn corners. We could go to the left and right of God's law. We really ain't got to keep it. We're under grace." They ran with that.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:07:49](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4069s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:08:40](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4120s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -501,7 +501,7 @@ Reading from *The Bible in Ancient and Modern History, Containing the Universal 
 - and great fear fell upon them which saw them: That great fear translates to hatred. Hatred. That's what it translates to. Now they're waking up. "We spend billions of dollars to keep these asleep. Now they're waking up to the truth. Call them a hate group. Call them racist. Call them anti-Semitic. Say it." They said we're the public enemy number one. They said we're worse than Al-Qaeda and stuff like that.
 
 
-**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[1:11:49](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4309s)]*
+**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[1:12:19](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4339s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -528,7 +528,7 @@ Reading from *The Bible in Ancient and Modern History, Containing the Universal 
 - which keep the commandments of God, and have the testimony of Jesus Christ: Those five wise virgins. The spiritual war was verse 16. The physical war is verse 17.
 
 
-**[2 Esdras 16:68-73](/bible/2-esdras/16#v68)**  *[[1:15:49](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4549s)]*
+**[2 Esdras 16:68-73](/bible/2-esdras/16#v68)**  *[[1:15:57](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4557s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -569,7 +569,7 @@ Reading from *The Bible in Ancient and Modern History, Containing the Universal 
 - Then shall they be known, who are my chosen; and they shall be tried as the gold in the fire: That's the five wise virgins. That's what they're going to have to go through. The only way you know that you're called and chosen is if you go through this coming tribulation.
 
 
-**[Matthew 24:9-13](/bible/matthew/24#v9)**  *[[1:19:46](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4786s)]*
+**[Matthew 24:9-13](/bible/matthew/24#v9)**  *[[1:20:07](https://www.youtube.com/watch?v=g_RlA2CbcdY&t=4807s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 

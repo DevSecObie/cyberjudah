@@ -23,7 +23,7 @@ tags: ["IUIC in the ClassRoom", "nations"]
 
 <div class="reading">
 
-Reading from The definition of repatriation, shown on screen  *[[14:25](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=865s)]*
+Reading from The definition of repatriation, shown on screen  *[[15:05](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=905s)]*
 
 > Repatriation: the return of someone to their own country.
 
@@ -32,7 +32,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 </div>
 
 
-**[Exodus 3:10](/bible/exodus/3#v10)**  *[[16:00](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=960s)]*
+**[Exodus 3:10](/bible/exodus/3#v10)**  *[[16:26](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=986s)]*
 
 > <sup>[10](/bible/exodus/3#v10)</sup> Come now therefore, and I will send thee unto Pharaoh, that thou mayest bring forth my people the children of Israel out of Egypt.
 
@@ -41,7 +41,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - my people the children of Israel: So the children of Israel, that's who God people is. God people is not the Chinese, God people is not the Arabs, God people is not the Palestines, not the Jewish people, not the converts. God people are the children of Israel.
 
 
-**[Isaiah 40:17](/bible/isaiah/40#v17)**  *[[18:59](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1139s)]*
+**[Isaiah 40:17](/bible/isaiah/40#v17)**  *[[19:32](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1172s)]*
 
 > <sup>[17](/bible/isaiah/40#v17)</sup> All nations before him are as nothing; and they are counted to him less than nothing, and vanity.
 
@@ -50,7 +50,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - and they are counted to him less than nothing: God says they are even less than nothing.
 
 
-**[2 Esdras 6:54-56](/bible/2-esdras/6#v54)**  *[[20:21](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1221s)]*
+**[2 Esdras 6:54-56](/bible/2-esdras/6#v54)**  *[[20:58](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1258s)]*
 
 > <sup>[54](/bible/2-esdras/6#v54)</sup> And after these, Adam also, whom thou madest lord of all thy creatures: of him come we all, and the people also whom thou hast chosen.
 
@@ -69,7 +69,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - a drop that falleth from a vessel: So you got a vessel, you got a cup with water and a little drop fall from that cup, it's nothing. That's how he liken the other nations. That's how the other nations is to him.
 
 
-**[Zephaniah 2:9-10](/bible/zephaniah/2#v9)**  *[[25:42](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1542s)]*
+**[Zephaniah 2:9-10](/bible/zephaniah/2#v9)**  *[[26:10](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1570s)]*
 
 > <sup>[9](/bible/zephaniah/2#v9)</sup> Therefore as I live, saith the Lord of hosts, the God of Israel, Surely Moab shall be as Sodom, and the children of Ammon as Gomorrah, even the breeding of nettles, and saltpits, and a perpetual desolation: the residue of my people shall spoil them, and the remnant of my people shall possess them.
 
@@ -86,7 +86,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 > <sup>[10](/bible/zephaniah/2#v10)</sup> This shall they have for their pride, because they have reproached and magnified themselves against the people of the Lord of hosts.
 
 
-**[Romans 11:1-5](/bible/romans/11#v1)**  *[[28:31](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1711s)]*
+**[Romans 11:1-5](/bible/romans/11#v1)**  *[[29:17](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1757s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -111,7 +111,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - there is a remnant according to the election of grace: Same way in this time period, meaning there is a certain number of us that's going to get it right in Israel. So God have not cast away his people. God people, the 12 tribes of Israel, they are here today.
 
 
-**[Jeremiah 31:35-37](/bible/jeremiah/31#v35)**  *[[33:04](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=1984s)]*
+**[Jeremiah 31:35-37](/bible/jeremiah/31#v35)**  *[[33:37](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2017s)]*
 
 > <sup>[35](/bible/jeremiah/31#v35)</sup> Thus saith the Lord, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The Lord of hosts is his name:
 >
@@ -126,7 +126,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - If heaven above can be measured, and the foundations of the earth searched out beneath: So the Lord said, in order for me to cast away the children of Israel you gotta search the heaven, meaning go search space. That's why you see Esau keep trying to search space out. But can they search out the bottom of the ocean? No. Even till this day the ocean is so deep that no living person could go below there, man. The Lord say if you could do that, I'm gonna cast away Israel.
 
 
-**[James 1:1](/bible/james/1#v1)**  *[[36:37](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2197s)]*
+**[James 1:1](/bible/james/1#v1)**  *[[37:20](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2240s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
@@ -135,9 +135,9 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - So that's who we teaching, that's who the apostles was teaching, that's who Christ was teaching, that's who Paul was teaching. They were teaching the 12 tribes that was scattered abroad.
 
 
-*[[39:17](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2357s)]* So from there, now who is God people today and what happened to them? How do we know that we are the Israelites? Are we just crazy? Are we that stupid that somebody could open the bible and show us bible verses and we just follow it blindly? A lot of you all is new, so I'm gonna show you how you prove that we are the sons of God today, the children of the slave trade.
+*[[39:27](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2367s)]* So from there, now who is God people today and what happened to them? How do we know that we are the Israelites? Are we just crazy? Are we that stupid that somebody could open the bible and show us bible verses and we just follow it blindly? A lot of you all is new, so I'm gonna show you how you prove that we are the sons of God today, the children of the slave trade.
 
-**[Luke 21:20-24](/bible/luke/21#v20)**  *[[42:02](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2522s)]*
+**[Luke 21:20-24](/bible/luke/21#v20)**  *[[42:07](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=2527s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -172,7 +172,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - until the times of the Gentiles be fulfilled: So are we still living in the time of the Gentiles? So what does that say about the people that's living in that land today? They are Gentiles. They were carried as slaves into all nations, and that didn't fully take place until the 1400s.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[50:09](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3009s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[51:04](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3064s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -181,7 +181,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - and there thou shalt serve other gods, which neither thou nor thy fathers have known: These gods that we are serving today, our forefathers never served these gods. The Kaaba stone, Allah, Cesare Borgia, the image of the beast. These gods we never served. These is new gods on the earth.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[52:57](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3177s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[52:51](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3171s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -190,7 +190,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - I would make the remembrance of them to cease from among men: Now let me tell you something. In the 1700s, in the 1800s, in the 1600s, in the 15, 1400s, guess what, they know who the Israelites were. Today you go outside and you look for a Chinese, the regular Chinese man, not the higher echelon, meaning them up in society, or you find a regular Edomite, a white dude, and you ask them who are the Jews today, they're going to point to those converts in Jerusalem. Nobody knows who are the Israelites.
 
 
-**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[56:35](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3395s)]*
+**[Psalms 83:1-4](/bible/psalms/83#v1)**  *[[57:14](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3434s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -213,7 +213,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - that the name of Israel may be no more in remembrance: And it's no more in our remembrance. The name Israel was no more in our remembrance for centuries. Because why? Because the nations came together and they destroyed us and they took our nationality from us, and they embedded a people in that land that is not the people. We were scattered through the four corners of the earth and our nationality was taken from us. That's what happened to the 12 tribe of Israel.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[1:04:35](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3875s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[1:05:10](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=3910s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -240,7 +240,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - lest I come and smite the earth with a curse: So if Elijah didn't come and do that, the earth would have been smite with a curse. If you brothers and sisters wasn't waking up today to the knowledge that you Israel, the Lord said he would have cursed this earth. It would have been destroyed, man. So my point: something took place. What took place? Elijah came.
 
 
-**[Romans 8:16](/bible/romans/8#v16)**  *[[1:10:55](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=4255s)]*
+**[Romans 8:16](/bible/romans/8#v16)**  *[[1:11:31](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=4291s)]*
 
 > <sup>[16](/bible/romans/8#v16)</sup> The Spirit itself beareth witness with our spirit, that we are the children of God:
 
@@ -255,7 +255,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - that we are the children of God: The spirit, meaning the words of the bible, that's what the spirit is. The bible bear witness with our spirit that we are the children of God, that we are the Israelites. That's how we know that we are the Israelites today, man. We don't need no DNA. Because if they take your DNA, they're gonna say you from somewhere in Africa, right? Does Esau got their DNA? No. So that DNA testing is garbage. It fit us. It don't fit these people that call themselves Jewish.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:16:40](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=4600s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:17:34](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=4654s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -274,7 +274,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - and no man shall buy you: And no man was able to redeem us.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:21:12](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=4872s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:23:18](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=4998s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -287,7 +287,7 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
 - and he shall put a yoke of iron upon thy neck, until he have destroyed thee: Didn't not that happen to our people? We had yokes of iron upon our necks literally, until they have destroyed us, until they took our nationality from us, our names from us. That's why the way how they destroy us was diabolical, man.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[1:26:26](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=5186s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[1:26:57](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=5217s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -308,9 +308,9 @@ Reading from The definition of repatriation, shown on screen  *[[14:25](https://
     Solomon say he's black and handsome. You gotta be proud to be dark skinned, man. Do not hate your skin complexion. Do not bleach out your skin, especially you damn Jamaicans, don't be bleaching out your skin. However God created you, love yourself the way you are. So my point is, when you read these scriptures, they show you the Jews were people of color, and I could go right to the bible and show you all hundreds of scriptures proven that the Jews was people of color.
 
 
-*[[1:31:03](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=5463s)]* So remember the topic we're going over is the repatriation of God people. And in these lands you have many leaders that rose up, meaning they want to leave the land of the oppressor and go to another country or to another land where they probably don't got to deal with the same oppression. You had Marcus Garvey. You got some Rastafarians in Jamaica, a group of them, they repatriated to Ethiopia. And you got the Ethiopian Jews that under the Operation Solomon, they repatriated to Jerusalem. And you also had a group of Israelites, Ben Ammi group, that repatriated to Israel also. But my point is this: you cannot repatriate, because remember the definition of repatriation, to go back to your own land. You cannot repatriate and you don't know where your land is. But what I could say is that unless you know who you are, you cannot repatriate. But you cannot repatriate back to land and you don't know what land belongs to you. Not because we was taken from Africa as slaves, that mean that that place is our land. It go further back than Africa. They say Africa is the motherland, but it go further back than Africa, man.
+*[[1:31:47](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=5507s)]* So remember the topic we're going over is the repatriation of God people. And in these lands you have many leaders that rose up, meaning they want to leave the land of the oppressor and go to another country or to another land where they probably don't got to deal with the same oppression. You had Marcus Garvey. You got some Rastafarians in Jamaica, a group of them, they repatriated to Ethiopia. And you got the Ethiopian Jews that under the Operation Solomon, they repatriated to Jerusalem. And you also had a group of Israelites, Ben Ammi group, that repatriated to Israel also. But my point is this: you cannot repatriate, because remember the definition of repatriation, to go back to your own land. You cannot repatriate and you don't know where your land is. But what I could say is that unless you know who you are, you cannot repatriate. But you cannot repatriate back to land and you don't know what land belongs to you. Not because we was taken from Africa as slaves, that mean that that place is our land. It go further back than Africa. They say Africa is the motherland, but it go further back than Africa, man.
 
-**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:34:53](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=5693s)]*
+**[Isaiah 1:3](/bible/isaiah/1#v3)**  *[[1:35:08](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=5708s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -342,11 +342,11 @@ Reading from A report on the Rastafarians in Ethiopia, shown on screen  *[[1:40:
 </div>
 
 
-*[[1:43:18](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6198s)]* In order to repatriate you must know who you are and what land you came from. We are not Ethiopians. Now a lot of them Jews in Ethiopia, they are Israel. Not all of them, but a lot of them. The scripture said we will be scattered throughout the four corners of the earth. So a lot of these brothers and sisters that you see moving back to Israel, they are our people. And since then a lot of Ethiopian Jews been migrating to Israel. The Ethiopian Jews, the Falasha Jews, they are repatriating back to the land of Israel because they're like, yo, that's my homeland, I want to go back home. The Jewish people over there, they don't acknowledge them as the real Israelites.
+*[[1:43:35](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6215s)]* In order to repatriate you must know who you are and what land you came from. We are not Ethiopians. Now a lot of them Jews in Ethiopia, they are Israel. Not all of them, but a lot of them. The scripture said we will be scattered throughout the four corners of the earth. So a lot of these brothers and sisters that you see moving back to Israel, they are our people. And since then a lot of Ethiopian Jews been migrating to Israel. The Ethiopian Jews, the Falasha Jews, they are repatriating back to the land of Israel because they're like, yo, that's my homeland, I want to go back home. The Jewish people over there, they don't acknowledge them as the real Israelites.
 
 <div class="reading">
 
-Reading from The Law of Return, looked up on screen  *[[1:47:33](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6453s)]*
+Reading from The Law of Return, looked up on screen  *[[1:48:10](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6490s)]*
 
 > The Law of Return is an Israeli law passed on the 5th July 1950, which gives Jews the right to come and live in Israel and to gain Israeli citizenship.
 
@@ -355,19 +355,19 @@ Reading from The Law of Return, looked up on screen  *[[1:47:33](https://www.you
 </div>
 
 
-*[[1:49:35](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6575s)]* **In The News: A report on the African Hebrew Israelites of Jerusalem: "The way they tell the story, they were driven out of the holy land thousands of years ago by the Romans, then they fled to Africa, where they were enslaved and taken to America."** — They got up and they left America, and first they went to Ethiopia, then they went to Liberia, then they went to the land of Israel. That's the same thing read early on. So these brothers have the understanding that they are the Israelites.
+*[[1:49:49](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6589s)]* **In The News: A report on the African Hebrew Israelites of Jerusalem: "The way they tell the story, they were driven out of the holy land thousands of years ago by the Romans, then they fled to Africa, where they were enslaved and taken to America."** — They got up and they left America, and first they went to Ethiopia, then they went to Liberia, then they went to the land of Israel. That's the same thing read early on. So these brothers have the understanding that they are the Israelites.
 
-*[[1:50:43](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6643s)]* **In The News: The same report: "Around 2000 black Hebrews, as they're called, have made their home in southern Israel."** — So you got over two thousand, well right now it's about three thousand brothers and sisters that repatriated and went back to the land of Israel and is living over there in Dimona, Israel today.
+*[[1:51:17](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6677s)]* **In The News: The same report: "Around 2000 black Hebrews, as they're called, have made their home in southern Israel."** — So you got over two thousand, well right now it's about three thousand brothers and sisters that repatriated and went back to the land of Israel and is living over there in Dimona, Israel today.
 
-*[[1:51:51](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6711s)]* If you don't believe in Christ, you could go back to the land and all of that, but you don't believe in the Messiah, you could repatriate back to the land of Israel, it does not matter. Unless you believe in Christ, you ain't getting the kingdom. Our hope is that these brothers and sisters in Dimona, they wake up to the truth and follow after the Messiah.
+*[[1:52:27](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6747s)]* If you don't believe in Christ, you could go back to the land and all of that, but you don't believe in the Messiah, you could repatriate back to the land of Israel, it does not matter. Unless you believe in Christ, you ain't getting the kingdom. Our hope is that these brothers and sisters in Dimona, they wake up to the truth and follow after the Messiah.
 
 *[[1:54:07](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6847s)]* **In The News: A news report from Israel: "Thousands of Ethiopian Jews have flooded the streets of a southern Israeli town to protest against discrimination."** — So the same oppression that we are suffering over here. Yo, listen, you got a lot of brothers and sisters running to Jerusalem, that's the holy land, and they suffer in the same oppression over there too, man. So the brothers and sisters from Ethiopia, they go over there and they suffering the same thing too, being oppressed by the enemy.
 
-*[[1:56:32](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=6992s)]* **In The News: The same report: "Since then a steady wave of Ethiopian Jews have been making aliyah and moving to Israel."** — Aliyah, that's what it's called. Law of return. Thousands of Ethiopian Jews been doing the aliyah, meaning the law of return, but the white Jews like, this land does not belong to you all. That's what the white converts, that's what they say.
+*[[1:56:44](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7004s)]* **In The News: The same report: "Since then a steady wave of Ethiopian Jews have been making aliyah and moving to Israel."** — Aliyah, that's what it's called. Law of return. Thousands of Ethiopian Jews been doing the aliyah, meaning the law of return, but the white Jews like, this land does not belong to you all. That's what the white converts, that's what they say.
 
 <div class="reading">
 
-Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7101s)]*
+Reading from A Yahoo News article, shown on screen  *[[1:58:58](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7138s)]*
 
 > Israel to deport dozens of African Hebrews.
 
@@ -384,7 +384,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 </div>
 
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[2:04:38](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7478s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[2:04:54](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7494s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
@@ -393,7 +393,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 
 *[[2:05:26](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7526s)]* Now let me tell you all something. You cannot repatriate, I'm going to make this clear, clear as day. You cannot repatriate without Christ. You cannot return to your own land, because that's what repatriate mean. You could get a visa and go over there and visit and stuff like that, but I'm talking about going back to establish a government, community, and ruling. That ain't happening without Christ. Because I ain't going and beg nobody for no damn green card or no citizenship.
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[2:06:26](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7586s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[2:06:41](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7601s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -406,7 +406,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - for all the earth shall be devoured with the fire of my jealousy: The jealousies, that is what you did to his people.
 
 
-**[Daniel 7:18](/bible/daniel/7#v18)**  *[[2:09:59](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7799s)]*
+**[Daniel 7:18](/bible/daniel/7#v18)**  *[[2:11:45](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=7905s)]*
 
 > <sup>[18](/bible/daniel/7#v18)</sup> But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
@@ -425,7 +425,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - and possess the kingdom for ever: We going to be able to take the kingdom because no weapons formed against thee shall prosper, because Christ says he that endured to the end, will I give power over the nations. So we're going to possess the kingdom. We ain't begging nobody for no green card or no citizenship to go into our own land. We cannot repatriate to our land without Christ.
 
 
-**[Hebrews 11:14-16](/bible/hebrews/11#v14)**  *[[2:15:39](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8139s)]*
+**[Hebrews 11:14-16](/bible/hebrews/11#v14)**  *[[2:15:50](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8150s)]*
 
 > <sup>[14](/bible/hebrews/11#v14)</sup> For they that say such things declare plainly that they seek a country.
 
@@ -452,7 +452,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - that is, an heavenly: Now that same heavenly country gonna be in that land.
 
 
-**[Revelation 21:2-3](/bible/revelation/21#v2)**  *[[2:22:08](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8528s)]*
+**[Revelation 21:2-3](/bible/revelation/21#v2)**  *[[2:22:29](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8549s)]*
 
 > <sup>[2](/bible/revelation/21#v2)</sup> And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband.
 
@@ -463,7 +463,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - Behold, the tabernacle of God is with men: So that city that gonna be put on this earth is gonna be like the tabernacle of God, man. Why? Because Christ gonna be there.
 
 
-**[Revelation 21:12](/bible/revelation/21#v12)**  *[[2:23:10](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8590s)]*
+**[Revelation 21:12](/bible/revelation/21#v12)**  *[[2:23:54](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8634s)]*
 
 > <sup>[12](/bible/revelation/21#v12)</sup> And had a wall great and high, and had twelve gates, and at the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel:
 
@@ -472,7 +472,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - which are the names of the twelve tribes of the children of Israel: So it's only the children of Israel gonna be entering into that city, man. There's 12 gates. If you're not of the tribe of Benjamin, of Judah, of Ephraim, of Issachar, you ain't enter into that city. Showing you the kingdom is not for everybody. The people are going to be ruling this earth is the 12 tribes of Israel.
 
 
-**[Ezekiel 36:33-36](/bible/ezekiel/36#v33)**  *[[2:24:53](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8693s)]*
+**[Ezekiel 36:33-36](/bible/ezekiel/36#v33)**  *[[2:25:21](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8721s)]*
 
 > <sup>[33](/bible/ezekiel/36#v33)</sup> Thus saith the Lord God; In the day that I shall have cleansed you from all your iniquities I will also cause you to dwell in the cities, and the wastes shall be builded.
 
@@ -493,7 +493,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - I the Lord build the ruined places: So God, the Lord is going to build up Jerusalem, man. There's other scriptures that tell you the nations going to bring their gold, and we're going to use them to build up our cities, man.
 
 
-**[Isaiah 14:1-3](/bible/isaiah/14#v1)**  *[[2:28:19](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8899s)]*
+**[Isaiah 14:1-3](/bible/isaiah/14#v1)**  *[[2:29:04](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=8944s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -514,7 +514,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - from the hard bondage wherein thou wast made to serve: The scripture says that the Lord will give us rest. We going be repatriated back to our own land. He's gonna give us rest. You ain't gotta worry about nobody oppressing you no more, man.
 
 
-**[Isaiah 11:10-13](/bible/isaiah/11#v10)**  *[[2:37:48](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=9468s)]*
+**[Isaiah 11:10-13](/bible/isaiah/11#v10)**  *[[2:38:37](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=9517s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
@@ -537,7 +537,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - Ephraim shall not envy Judah: So this what we're reading about here is repatriation, the Lord taken the disperse of Judah from all four corners of the earth.
 
 
-**[Jeremiah 3:17-18](/bible/jeremiah/3#v17)**  *[[2:42:59](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=9779s)]*
+**[Jeremiah 3:17-18](/bible/jeremiah/3#v17)**  *[[2:43:59](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=9839s)]*
 
 > <sup>[17](/bible/jeremiah/3#v17)</sup> At that time they shall call Jerusalem the throne of the Lord; and all the nations shall be gathered unto it, to the name of the Lord, to Jerusalem: neither shall they walk any more after the imagination of their evil heart.
 
@@ -554,7 +554,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 - to the land that I have given for an inheritance unto your fathers: That's repatriation, us going back to our own land, the land of our fathers. Who is our father? Israel. Our homeland is Israel.
 
 
-**[Acts 1:6-7](/bible/acts/1#v6)**  *[[2:47:34](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=10054s)]*
+**[Acts 1:6-7](/bible/acts/1#v6)**  *[[2:47:56](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=10076s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
@@ -571,7 +571,7 @@ Reading from A Yahoo News article, shown on screen  *[[1:58:21](https://www.yout
 
 ## In Closing
 
-*[[2:49:09](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=10149s)]* So as I said, there could be no repatriation without Christ. It's war, destruction, famine. There will be no repatriation without Christ. Those brothers that repatriate back to Jerusalem, you'll see the hell they are catching over there right now. Send up the prayers that the Lord have mercy on them brothers in Dimona, man, and also on our other brothers that came from Ethiopia and is over there in Israel also. And we ain't begging nobody for no freaking citizenship, man.
+*[[2:49:14](https://www.youtube.com/watch?v=_NDiyIVPbgQ&t=10154s)]* So as I said, there could be no repatriation without Christ. It's war, destruction, famine. There will be no repatriation without Christ. Those brothers that repatriate back to Jerusalem, you'll see the hell they are catching over there right now. Send up the prayers that the Lord have mercy on them brothers in Dimona, man, and also on our other brothers that came from Ethiopia and is over there in Israel also. And we ain't begging nobody for no freaking citizenship, man.
 
 ---
 

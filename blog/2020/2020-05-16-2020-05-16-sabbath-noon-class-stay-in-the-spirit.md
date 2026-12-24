@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 
 ## Introduction
 
-*[[2:29](https://www.youtube.com/watch?v=mXT10X-h0-0&t=149s)]* The name of the class is Stay in the Spirit.
+*[[3:16](https://www.youtube.com/watch?v=mXT10X-h0-0&t=196s)]* The name of the class is Stay in the Spirit.
 
 ## Scriptures Opened
 
-**[1 Corinthians 3:1-4](/bible/1-corinthians/3#v1)**  *[[2:29](https://www.youtube.com/watch?v=mXT10X-h0-0&t=149s)]*
+**[1 Corinthians 3:1-4](/bible/1-corinthians/3#v1)**  *[[3:31](https://www.youtube.com/watch?v=mXT10X-h0-0&t=211s)]*
 
 > <sup>[1](/bible/1-corinthians/3#v1)</sup> And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ.
 >
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Those are foolish thoughts, because you're only looking at men; you're not look at spiritual man, you're looking at men, carnal men that rise up against Christ. You don't study, you don't give a damn about the truth.
 
 
-**[1 Corinthians 3:6-10](/bible/1-corinthians/3#v6)**  *[[9:07](https://www.youtube.com/watch?v=mXT10X-h0-0&t=547s)]*
+**[1 Corinthians 3:6-10](/bible/1-corinthians/3#v6)**  *[[9:22](https://www.youtube.com/watch?v=mXT10X-h0-0&t=562s)]*
 
 > <sup>[6](/bible/1-corinthians/3#v6)</sup> I have planted, Apollos watered; but God gave the increase.
 >
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - as a wise masterbuilder: His job as a wise masterbuilder is to build the people up, to get them to prepare for Christ.
 
 
-**[1 Corinthians 5:4](/bible/1-corinthians/5#v4)**  *[[12:23](https://www.youtube.com/watch?v=mXT10X-h0-0&t=743s)]*
+**[1 Corinthians 5:4](/bible/1-corinthians/5#v4)**  *[[13:00](https://www.youtube.com/watch?v=mXT10X-h0-0&t=780s)]*
 
 > <sup>[4](/bible/1-corinthians/5#v4)</sup> In the name of our Lord Jesus Christ, when ye are gathered together, and my spirit, with the power of our Lord Jesus Christ,
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Scripture say you have to repent, then you be forgiven. Pride would make you believe you still in these truth. You gonna condemn your own soul out of that.
 
 
-**[1 Corinthians 3:10-13](/bible/1-corinthians/3#v10)**  *[[17:17](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1037s)]*
+**[1 Corinthians 3:10-13](/bible/1-corinthians/3#v10)**  *[[17:20](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1040s)]*
 
 > <sup>[10](/bible/1-corinthians/3#v10)</sup> According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.
 
@@ -115,9 +115,9 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - and the fire shall try every man’s work of what sort it is: The fire gonna try every man works. Like I tell you, wait, sit back, let the smoke disappear, then you're gonna see the man's works.
 
 
-*[[26:36](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1596s)]* They don't have reason. Is it something you have to sit back and reason and say, no, this is right, this is wrong? But they cannot reason it. You know why they cannot reason? I'm gonna show you why they cannot reason.
+*[[27:14](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1634s)]* They don't have reason. Is it something you have to sit back and reason and say, no, this is right, this is wrong? But they cannot reason it. You know why they cannot reason? I'm gonna show you why they cannot reason.
 
-**[Leviticus 26:39-42](/bible/leviticus/26#v39)**  *[[27:23](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1643s)]*
+**[Leviticus 26:39-42](/bible/leviticus/26#v39)**  *[[28:31](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1711s)]*
 
 > <sup>[39](/bible/leviticus/26#v39)</sup> And they that are left of you shall pine away in their iniquity in your enemies’ lands; and also in the iniquities of their fathers shall they pine away with them.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 > <sup>[42](/bible/leviticus/26#v42)</sup> Then will I remember my covenant with Jacob, and also my covenant with Isaac, and also my covenant with Abraham will I remember; and I will remember the land.
 
 
-**[2 Timothy 3:5-7](/bible/2-timothy/3#v5)**  *[[30:46](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1846s)]*
+**[2 Timothy 3:5-7](/bible/2-timothy/3#v5)**  *[[31:08](https://www.youtube.com/watch?v=mXT10X-h0-0&t=1868s)]*
 
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Don't worry, Israel. Just keep the commandments, stay in the spirit of the Messiah, stay in the spirit.
 
 
-**[Matthew 24:4-9](/bible/matthew/24#v4)**  *[[45:13](https://www.youtube.com/watch?v=mXT10X-h0-0&t=2713s)]*
+**[Matthew 24:4-9](/bible/matthew/24#v4)**  *[[45:50](https://www.youtube.com/watch?v=mXT10X-h0-0&t=2750s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -225,7 +225,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Then shall they deliver you up to be afflicted: Christ let us know that these things gonna happen to us. The same people you are trying to teach, they're gonna give us up, because there is spies.
 
 
-**[2 Timothy 3:2-3](/bible/2-timothy/3#v2)**  *[[53:04](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3184s)]*
+**[2 Timothy 3:2-3](/bible/2-timothy/3#v2)**  *[[54:45](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3285s)]*
 
 > <sup>[2](/bible/2-timothy/3#v2)</sup> For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,
 
@@ -238,7 +238,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - despisers of those that are good: Why they're gonna war like that? Because they're despise those that do good.
 
 
-**[Leviticus 26:23-25](/bible/leviticus/26#v23)**  *[[55:57](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3357s)]*
+**[Leviticus 26:23-25](/bible/leviticus/26#v23)**  *[[56:13](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3373s)]*
 
 > <sup>[23](/bible/leviticus/26#v23)</sup> And if ye will not be reformed by me by these things, but will walk contrary unto me;
 
@@ -261,7 +261,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - If your family is evil, the Lord said leave him the hell alone.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:00:13](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3613s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:00:53](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3653s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -272,14 +272,14 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - that ye may prove what is that good, and acceptable, and perfect, will of God: You gonna know what is the will, what is the perfect will of God.
 
 
-**[2 Corinthians 4:4](/bible/2-corinthians/4#v4)**  *[[1:02:55](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3775s)]*
+**[2 Corinthians 4:4](/bible/2-corinthians/4#v4)**  *[[1:03:09](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3789s)]*
 
 > <sup>[4](/bible/2-corinthians/4#v4)</sup> In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them.
 
 - lest the light of the glorious gospel of Christ: The gospel is the light that supposed to shine upon us.
 
 
-**[John 3:19](/bible/john/3#v19)**  *[[1:03:48](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3828s)]*
+**[John 3:19](/bible/john/3#v19)**  *[[1:04:02](https://www.youtube.com/watch?v=mXT10X-h0-0&t=3842s)]*
 
 > <sup>[19](/bible/john/3#v19)</sup> And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil.
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - We have to start eating healthy. Make sure that tea is constantly in your diet. Warm your body up to fight against virus.
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[1:08:21](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4101s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[1:08:33](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4113s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Why is strife inside a house? Because you're not applying the scriptures. But we refuse to follow their element that God's given us, which is the spirit world.
 
 
-**[2 Esdras 14:34](/bible/2-esdras/14#v34)**  *[[1:16:25](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4585s)]*
+**[2 Esdras 14:34](/bible/2-esdras/14#v34)**  *[[1:17:15](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4635s)]*
 
 - For you to be reformed, people don't realize that you got to submit yourself to be reformed. When you read scripture, your job is to submit yourself under the diet, your job is to submit yourself under the leadership, your job is to submit yourself under your leader. It's not about how you thinking. You got to submit your thoughts.
 
@@ -318,7 +318,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Therefore if so be that ye will subdue your own understanding: You have to learn how to submit yourself, submit yourself, submit yourself.
 
 
-**[Romans 7:25](/bible/romans/7#v25)**  *[[1:17:15](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4635s)]*
+**[Romans 7:25](/bible/romans/7#v25)**  *[[1:18:14](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4694s)]*
 
 > <sup>[25](/bible/romans/7#v25)</sup> I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin.
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - That's what Christ understood. He said, I come to do the will of God. He came as a man to do the will of God on the earth. We come to do the will of God on earth. You have to humble yourself.
 
 
-**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[1:19:52](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4792s)]*
+**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[1:20:29](https://www.youtube.com/watch?v=mXT10X-h0-0&t=4829s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - and acceptable men in the furnace of adversity: Where you gonna be acceptable? You have to go to the fire. A lot of you, you don't want to go to the fire.
 
 
-**[Philippians 2:3-8](/bible/philippians/2#v3)**  *[[1:44:22](https://www.youtube.com/watch?v=mXT10X-h0-0&t=6262s)]*
+**[Philippians 2:3-8](/bible/philippians/2#v3)**  *[[1:44:47](https://www.youtube.com/watch?v=mXT10X-h0-0&t=6287s)]*
 
 > <sup>[3](/bible/philippians/2#v3)</sup> Let nothing be done through strife or vainglory; but in lowliness of mind let each esteem other better than themselves.
 
@@ -419,7 +419,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - Why are we sitting gossip with one another? Destruction is coming for this earth. While we sit together complaining about the congregation, destruction is coming for this earth. If you're gonna complain about something, if you don't have no solution for it, why complain about it? Be quiet.
 
 
-**[Proverbs 31:9-11](/bible/proverbs/31#v9)**  *[[1:56:21](https://www.youtube.com/watch?v=mXT10X-h0-0&t=6981s)]*
+**[Proverbs 31:9-11](/bible/proverbs/31#v9)**  *[[1:56:50](https://www.youtube.com/watch?v=mXT10X-h0-0&t=7010s)]*
 
 - We have to be in the same mind, same spirit.
 
@@ -438,7 +438,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - That's what the Lord said: we must reform, we must reform, we must reform.
 
 
-**[Leviticus 26:23-24](/bible/leviticus/26#v23)**  *[[2:03:00](https://www.youtube.com/watch?v=mXT10X-h0-0&t=7380s)]*
+**[Leviticus 26:23-24](/bible/leviticus/26#v23)**  *[[2:03:21](https://www.youtube.com/watch?v=mXT10X-h0-0&t=7401s)]*
 
 > <sup>[23](/bible/leviticus/26#v23)</sup> And if ye will not be reformed by me by these things, but will walk contrary unto me;
 
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - and will punish you yet seven times for your sins: We've been punished seven time for our sins.
 
 
-**[Titus 2:11-12](/bible/titus/2#v11)**  *[[2:09:14](https://www.youtube.com/watch?v=mXT10X-h0-0&t=7754s)]*
+**[Titus 2:11-12](/bible/titus/2#v11)**  *[[2:11:06](https://www.youtube.com/watch?v=mXT10X-h0-0&t=7866s)]*
 
 > <sup>[11](/bible/titus/2#v11)</sup> For the grace of God that bringeth salvation hath appeared to all men,
 >
@@ -468,11 +468,11 @@ tags: ["IUIC in the ClassRoom", "endurance", "sabbath"]
 - We're all used to be garbage. The grace is given to each one of us to live a godly life. Sometimes you have to submit yourself. Submit your spirit under the guidance; constantly endure these things.
 
 
-*[[2:21:55](https://www.youtube.com/watch?v=mXT10X-h0-0&t=8515s)]* We here to care about your health, we're here to tell you what's good for you. Don't get offend; what's good for your health.
+*[[2:22:51](https://www.youtube.com/watch?v=mXT10X-h0-0&t=8571s)]* We here to care about your health, we're here to tell you what's good for you. Don't get offend; what's good for your health.
 
 ## In Closing
 
-*[[2:23:28](https://www.youtube.com/watch?v=mXT10X-h0-0&t=8608s)]* I'm gonna leave you with that. I'm not trying to offend any one of you; we just trying to establish something solid, so we're not looking at each other like we each other enemy. We love one another, so let's prove that by doing what the scripture said. Diet is good in little exercise good for us. The way we eat, we have to change: eat a little better. Then the way we talk to each other, we have to be more respectable. Love one another; that's all we preaching. Love each other. All right, with that we say shalom, fam.
+*[[2:23:25](https://www.youtube.com/watch?v=mXT10X-h0-0&t=8605s)]* I'm gonna leave you with that. I'm not trying to offend any one of you; we just trying to establish something solid, so we're not looking at each other like we each other enemy. We love one another, so let's prove that by doing what the scripture said. Diet is good in little exercise good for us. The way we eat, we have to change: eat a little better. Then the way we talk to each other, we have to be more respectable. Love one another; that's all we preaching. Love each other. All right, with that we say shalom, fam.
 
 ---
 

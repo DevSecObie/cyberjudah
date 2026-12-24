@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "money", "sabbath"]
 
 ## Introduction
 
-*[[3:16](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=196s)]* Shalom brothers, shalom sisters, shalom brothers online, shalom sisters online. Happy Sabbath to all of you. Today we're going to talk about entitlement. The scriptures say examine thyself. Actually, let's open up with that scripture.
+*[[3:56](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=236s)]* Shalom brothers, shalom sisters, shalom brothers online, shalom sisters online. Happy Sabbath to all of you. Today we're going to talk about entitlement. The scriptures say examine thyself. Actually, let's open up with that scripture.
 
 ## Scriptures Opened
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[4:40](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=280s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[4:41](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=281s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "heaven-hell", "money", "sabbath"]
 
 <div class="reading">
 
-Reading from A definition of entitlement  *[[4:55](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=295s)]*
+Reading from A definition of entitlement  *[[5:25](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=325s)]*
 
 > Entitlement: the fact of having a right to something.
 
@@ -39,7 +39,7 @@ Reading from A definition of entitlement  *[[4:55](https://www.youtube.com/watch
 </div>
 
 
-*[[6:20](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=380s)]* That's the only thing you're entitled to. What I notice in IUIC is a lot of you thinking you gotta do this for me. What scripture is that? The name of the class is Entitlement Is A White Folks Spirit. Some of you have white folk spirit, I'm telling you straight. Some of you have white people's spirit. We're not supposed to have that spirit, but you have that spirit, and you use that spirit among your brothers, among your sisters. You take advantage. You ungrateful, because you think you're entitled to something. Listen, after this class you're going to examine: do I have white folk spirit or not? And you're the only one who can say if you have it or not.
+*[[6:22](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=382s)]* That's the only thing you're entitled to. What I notice in IUIC is a lot of you thinking you gotta do this for me. What scripture is that? The name of the class is Entitlement Is A White Folks Spirit. Some of you have white folk spirit, I'm telling you straight. Some of you have white people's spirit. We're not supposed to have that spirit, but you have that spirit, and you use that spirit among your brothers, among your sisters. You take advantage. You ungrateful, because you think you're entitled to something. Listen, after this class you're going to examine: do I have white folk spirit or not? And you're the only one who can say if you have it or not.
 
 **[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[7:16](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=436s)]*
 
@@ -50,7 +50,7 @@ Reading from A definition of entitlement  *[[4:55](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from An article on the sense of entitlement  *[[8:18](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=498s)]*
+Reading from An article on the sense of entitlement  *[[8:51](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=531s)]*
 
 > A sense of entitlement is a personality characteristic based on the belief that someone deserves special treatment or recognition for something they didn't earn.
 
@@ -63,7 +63,7 @@ Reading from An article on the sense of entitlement  *[[8:18](https://www.youtub
 </div>
 
 
-**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[10:22](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=622s)]*
+**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[11:13](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=673s)]*
 
 > <sup>[15](/bible/hebrews/12#v15)</sup> Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;
 
@@ -82,11 +82,11 @@ Reading from An article on the sense of entitlement  *[[8:18](https://www.youtub
 - Though he sought it carefully with tears: He was rejected. Some of you have that spirit in Israel. It's time to repent. Stop it.
 
 
-*[[13:19](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=799s)]* I'm going to give you a quick example of an entitlement I see here, sisters. Six o'clock is when class start. Sisters walk in the middle of class. That's entitlement. Oh, you know who I am? I'm a captain wife, I'm the deacon wife, I'm an officer wife. Your black behind gonna sit on the back from now on. That's what's gonna happen. Look at me. You're gonna sit in the back. It's called partiality. We're not supposed to be partial as judge. It is what it is. You don't like it, here's the door. That entitlement spirit is gotta stop.
+*[[13:56](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=836s)]* I'm going to give you a quick example of an entitlement I see here, sisters. Six o'clock is when class start. Sisters walk in the middle of class. That's entitlement. Oh, you know who I am? I'm a captain wife, I'm the deacon wife, I'm an officer wife. Your black behind gonna sit on the back from now on. That's what's gonna happen. Look at me. You're gonna sit in the back. It's called partiality. We're not supposed to be partial as judge. It is what it is. You don't like it, here's the door. That entitlement spirit is gotta stop.
 
-*[[15:50](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=950s)]* There ain't no holding seat in this building, and I'm going to tell all the captains they are not holding seat in their building either. In that particular school, a sister late, they're going to sit on the back. It is what it is, and I don't care whose wife are they either.
+*[[16:08](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=968s)]* There ain't no holding seat in this building, and I'm going to tell all the captains they are not holding seat in their building either. In that particular school, a sister late, they're going to sit on the back. It is what it is, and I don't care whose wife are they either.
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[16:45](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1005s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[16:54](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1014s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -97,7 +97,7 @@ Reading from An article on the sense of entitlement  *[[8:18](https://www.youtub
 - Is the same thing, brothers and sisters: when you go to Burger King, before they give you that little hat, they give you a little booklet. You go to something you call training. That little booklet is telling you what the company expect of you. Some of you, you don't want it? Get the hell out. You're wasting your time. That's why I say whatever was written was written for our learning. You think God write this because he didn't have nothing to do?
 
 
-**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[18:43](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1123s)]*
+**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[19:01](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1141s)]*
 
 > <sup>[10](/bible/1-timothy/6#v10)</sup> For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.
 
@@ -110,7 +110,7 @@ Reading from An article on the sense of entitlement  *[[8:18](https://www.youtub
 - Some of you, you what you call ungrateful. Very ungrateful. You're not satisfied with nothing. You got some type of complain. It's never enough. That's, guess what, that's the Esau spirit, because he shall never have enough. And Esau always think he's entitled to everything. That's Esau spirit. That's a white man's spirit. They never have enough.
 
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[22:16](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1336s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[22:38](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1358s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 
@@ -127,20 +127,20 @@ Reading from An article on the sense of entitlement  *[[8:18](https://www.youtub
 - How are the things of Esau searched out: Oh, not Esau. Esau take the dirt with them. Esau take the dirt. Some of you will do the same damn thing.
 
 
-*[[25:40](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1540s)]* Some of you truck drivers, you don't belong in the street. You're going to kill somebody. Some of you need to go back and work at the warehouse. For those of you brothers who got companies, I got a little advice for you, because I see firsthand brothers and sisters got that entitlement spirit. For those of you who got those trucking companies, guess what, these brothers, they're going to destroy you companies. You should not hire these brothers unless they spend a year on the road, maybe two, even two, because some of these brothers, their spirit is to destroy you company. A brother is making that much of money, he complained, guess what, his mindset is to destroy your company. Get rid of them quick, and don't be scared. This is business. Can you go to the white man company and do whatever the hell you want? No, you can't. Some of you, you are ungrateful, bro. I see brothers open companies, try to help the body. Here come the knucklehead, excuse my language.
+*[[26:11](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1571s)]* Some of you truck drivers, you don't belong in the street. You're going to kill somebody. Some of you need to go back and work at the warehouse. For those of you brothers who got companies, I got a little advice for you, because I see firsthand brothers and sisters got that entitlement spirit. For those of you who got those trucking companies, guess what, these brothers, they're going to destroy you companies. You should not hire these brothers unless they spend a year on the road, maybe two, even two, because some of these brothers, their spirit is to destroy you company. A brother is making that much of money, he complained, guess what, his mindset is to destroy your company. Get rid of them quick, and don't be scared. This is business. Can you go to the white man company and do whatever the hell you want? No, you can't. Some of you, you are ungrateful, bro. I see brothers open companies, try to help the body. Here come the knucklehead, excuse my language.
 
 *[[29:16](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=1756s)]* **In The News: A video on the entitlement complex: "It is normal for babies to get so sad and cry when they request things and don't get them. This is because they feel entitled to everything."** — Some of you are big babies. Yeah, you are big babies, because you know why? Babies feel they're entitled because they cannot talk. When a baby hungry, he cried. He said, give me food. When the baby is cold, he cry. Guess what, it's up to the mother and the father to pick up what the baby, he or she is saying. Am I right? So the baby is entitled. Some of you are big babies.
 
-**[Sirach 40:29](/bible/sirach/40#v29)**  *[[34:54](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=2094s)]*
+**[Sirach 40:29](/bible/sirach/40#v29)**  *[[35:34](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=2134s)]*
 
 > <sup>[29](/bible/sirach/40#v29)</sup> The life of him that dependeth on another man’s table is not to be counted for a life; for he polluteth himself with other men’s meat: but a wise man well nurtured will beware thereof.
 
 
-*[[41:19](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=2479s)]* **In The News: The same video: "If you have ever been called any of the following names then you have to check your attitude towards people again. Names such as bully, manipulative, ruthless, egotistical, vain or a liar."** — He's talking about manipulative spirit.
+*[[41:50](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=2510s)]* **In The News: The same video: "If you have ever been called any of the following names then you have to check your attitude towards people again. Names such as bully, manipulative, ruthless, egotistical, vain or a liar."** — He's talking about manipulative spirit.
 
 <div class="reading">
 
-Reading from An article on the signs of a sense of entitlement  *[[44:50](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=2690s)]*
+Reading from An article on the signs of a sense of entitlement  *[[45:25](https://www.youtube.com/watch?v=JfYP41Sj3KI&t=2725s)]*
 
 > What are the signs of a sense of entitlement? If you aren't sure whether someone you know might have a sense of entitlement, read through the following characteristics and see if they apply.
 

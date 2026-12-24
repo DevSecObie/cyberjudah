@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon"]
 
 ## Introduction
 
-*[[12:36](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=756s)]* All praises, all praises. How are you sisters doing this sabbath day? All praises. Brothers, how you doing? All praises. Oh, shalom to the brothers and sisters online. Happy Sabbath to you all. Shalom to our friends online, and our enemies, and our friendenemies. Friendenemies, we thank you. All right, today's lesson, or class, is entitled America's New State of Hate Policies. Yes, okay, I like that thumbnail. I don't know who did it, but that's a nice one. All right, but y'all know what I like to do. I like to open up with a little bit of archaeology first.
+*[[13:27](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=807s)]* All praises, all praises. How are you sisters doing this sabbath day? All praises. Brothers, how you doing? All praises. Oh, shalom to the brothers and sisters online. Happy Sabbath to you all. Shalom to our friends online, and our enemies, and our friendenemies. Friendenemies, we thank you. All right, today's lesson, or class, is entitled America's New State of Hate Policies. Yes, okay, I like that thumbnail. I don't know who did it, but that's a nice one. All right, but y'all know what I like to do. I like to open up with a little bit of archaeology first.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from *The Annunciation Cathedral of the Moscow Kremlin* · read by Officer Yuri  *[[14:45](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=885s)]*
+Reading from *The Annunciation Cathedral of the Moscow Kremlin* · read by Officer Yuri  *[[16:15](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=975s)]*
 
 > The forother Eve. Fresco in the central Capa, 1547-1551.
 
@@ -65,11 +65,11 @@ Reading from *Russian Icons* by Father Vladimir Ivanov · read by Officer Yuri  
 </div>
 
 
-*[[21:51](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1311s)]* Y'all know who this is. This is the crucifixion. That's Christ, his mother Mary on the left with the halo, women around her weeping. See, the loin cloth is white, but the skin is black. So that thing, that comment about it was a fire, the fire jumped over the loin cloth. The angels around them are black. All right, you see one of the Roman gods is black, because they had Israelites in their military. Okay, let's get to the next one. And this is the history of what happened. It's called iconoclasm, the destruction of black iconic art. Okay, black. They destroyed the black religious art, and they hire paint artists to paint over all the black images and make them Caucasian, to help push the narrative. And there's so many black paintings of our people throughout Europe. Thousands, millions. I dare say millions, because they couldn't get rid of everything. Time's been short.
+*[[22:03](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1323s)]* Y'all know who this is. This is the crucifixion. That's Christ, his mother Mary on the left with the halo, women around her weeping. See, the loin cloth is white, but the skin is black. So that thing, that comment about it was a fire, the fire jumped over the loin cloth. The angels around them are black. All right, you see one of the Roman gods is black, because they had Israelites in their military. Okay, let's get to the next one. And this is the history of what happened. It's called iconoclasm, the destruction of black iconic art. Okay, black. They destroyed the black religious art, and they hire paint artists to paint over all the black images and make them Caucasian, to help push the narrative. And there's so many black paintings of our people throughout Europe. Thousands, millions. I dare say millions, because they couldn't get rid of everything. Time's been short.
 
 <div class="reading">
 
-Reading from *A History of the Jews: From the Babylonian Exile to the Present* by Solomon Grayzel (the Jewish Publication Society of America, 1968) · read by Officer Yuri  *[[22:58](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1378s)]*
+Reading from *A History of the Jews: From the Babylonian Exile to the Present* by Solomon Grayzel (the Jewish Publication Society of America, 1968) · read by Officer Yuri  *[[24:33](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1473s)]*
 
 > The results of Paul's teachings. It is not what happened to Paul personally that is important, but rather what happened to Paul's teachings.
 
@@ -90,11 +90,11 @@ Reading from *A History of the Jews: From the Babylonian Exile to the Present* b
 </div>
 
 
-*[[26:55](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1615s)]* Chosen People is the next book. What has always been the problem? Some of you going to like this, some of you going to get mad online. I don't care, but it's the truth, the whole truth and nothing but the truth.
+*[[27:24](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1644s)]* Chosen People is the next book. What has always been the problem? Some of you going to like this, some of you going to get mad online. I don't care, but it's the truth, the whole truth and nothing but the truth.
 
 <div class="reading">
 
-Reading from *The Chosen People from the Caucasus* by Michael Bradley · read by Officer Yuri  *[[26:55](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1615s)]*
+Reading from *The Chosen People from the Caucasus* by Michael Bradley · read by Officer Yuri  *[[27:52](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=1672s)]*
 
 > Today a large number of black Americans
 
@@ -145,11 +145,11 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley · read by
 </div>
 
 
-*[[34:30](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2070s)]* And I hope all you brothers get this book, you teachers out there. Charles A. Weisman is so-called Jewish, and I like to reference their books, because when you get a black author, or you're biased: ah, you're just saying it because you're angry. Okay, well, this is one of your own people.
+*[[34:51](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2091s)]* And I hope all you brothers get this book, you teachers out there. Charles A. Weisman is so-called Jewish, and I like to reference their books, because when you get a black author, or you're biased: ah, you're just saying it because you're angry. Okay, well, this is one of your own people.
 
 <div class="reading">
 
-Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 8-9 · read by Officer Yuri  *[[34:30](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2070s)]*
+Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 8-9 · read by Officer Yuri  *[[35:38](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2138s)]*
 
 > Herod was a shrewd and unscrupulous tyrant and was despised by the Judahites, because he was an Idumean and not one of their own stock.
 
@@ -216,11 +216,11 @@ Reading from *Who Is Esau-Edom?* by Charles A. Weisman, pp. 8-9 · read by Offic
 </div>
 
 
-*[[45:09](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2709s)]* All right, so now I was reading up on the military, and this caught my eye.
+*[[45:27](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2727s)]* All right, so now I was reading up on the military, and this caught my eye.
 
 <div class="reading">
 
-Reading from On screen: Armed Forces Day 2018 · read by Officer Yuri  *[[45:09](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2709s)]*
+Reading from On screen: Armed Forces Day 2018 · read by Officer Yuri  *[[45:34](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2734s)]*
 
 > Armed Forces Day 2018: a time to reflect on freedom and those who defend it. America is blessed to have true heroes among us. May 19th, 2018.
 
@@ -239,7 +239,7 @@ Reading from On screen: Armed Forces Day 2018 · read by Officer Yuri  *[[45:09]
 
 <div class="reading">
 
-Reading from Nicholas Irving, Wikipedia · read by Officer Yuri  *[[46:57](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2817s)]*
+Reading from Nicholas Irving, Wikipedia · read by Officer Yuri  *[[48:00](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2880s)]*
 
 > Nicholas Irving, born November 28th, 1986, is an American author and former soldier. He was a special operations sniper in the 3rd Ranger Battalion for the US Army.
 
@@ -252,11 +252,11 @@ Reading from Nicholas Irving, Wikipedia · read by Officer Yuri  *[[46:57](https
 
 *[[48:15](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2895s)]* **In The News: The Instagram short on Nicholas Irving: "12 tribes of Judah, Hebrew Israelites, are what we know today as black people in America, are descendants from those tribes."** — So this was some good stuff. So that caught my eye. And during an interview, as it went on, when he was talking about his confirmed kills, I don't know if y'all call it PTSD, but he was like having a sort of a nervous breakdown, broke down crying. I don't know if you saw it. It's good, very good. It's about an hour and a half, I think. Excellent. If you get a chance, check it out. But what I'm happy for is that the brother is waking up to the truth that he's an Israelite. Everybody understand? Let's get the Lord a hand for that thing. And just like the Apostle Paul was forgiven for the murders he did, our brother Nicholas Irving, the Lord will forgive him as well, if he, you know, repents. I'm not sure about how far he's gone with repentance, but maybe one day we'll get to meet that brother. One day, may be Lord's will.
 
-*[[48:15](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2895s)]* It's an Instagram video. It's a short regarding him. So this is what caught my attention.
+*[[48:47](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=2927s)]* It's an Instagram video. It's a short regarding him. So this is what caught my attention.
 
 *[[50:42](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3042s)]* Give me Micah, Micah chapter 2. So I talked about the new hate policies that America is going to bring forth, but I'm going to go back historically. I'mma delve into some history and prophecy today.
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[50:42](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3042s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[51:04](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3064s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -275,13 +275,13 @@ Reading from Nicholas Irving, Wikipedia · read by Officer Yuri  *[[46:57](https
 - so they oppress a man and his house, even a man and his heritage: Like we just read about Herod. He oppressed the true black nation of Israel, and oppressed our heritage. Meaning what? He became us. I'm you, and you're nobody. You're Negroes.
 
 
-*[[52:34](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3154s)]* Now when we often break this scripture down, I know on my behalf, show me Africa. And this is a correct breakdown. In between 1884 all the way to 1914 you had the Berlin Conference, wherein white society divided up the continent of Africa. The pink highlights is where Britain took. The red highlights is where France took. The green highlights, Germany took. The orange is where Italy took. The brown highlights is where Portugal took. The beige highlight is what Belgium took. The purple highlight is what Spain took. Like you can see Spain up there on the top left, Spanish Sahara. Okay. And the plain one is independent. They were Ethiopia. Never got colonized. But during World War II they did get conquered for five years, but they were never colonized.
+*[[53:16](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3196s)]* Now when we often break this scripture down, I know on my behalf, show me Africa. And this is a correct breakdown. In between 1884 all the way to 1914 you had the Berlin Conference, wherein white society divided up the continent of Africa. The pink highlights is where Britain took. The red highlights is where France took. The green highlights, Germany took. The orange is where Italy took. The brown highlights is where Portugal took. The beige highlight is what Belgium took. The purple highlight is what Spain took. Like you can see Spain up there on the top left, Spanish Sahara. Okay. And the plain one is independent. They were Ethiopia. Never got colonized. But during World War II they did get conquered for five years, but they were never colonized.
 
-*[[53:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3212s)]* South Africa. South Africa was conquered in 1652. I hope y'all write this stuff down for your notes. Write this down.
+*[[54:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3272s)]* South Africa. South Africa was conquered in 1652. I hope y'all write this stuff down for your notes. Write this down.
 
 <div class="reading">
 
-Reading from On screen: Dutch colonization of South Africa · read by Officer Yuri  *[[54:38](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3278s)]*
+Reading from On screen: Dutch colonization of South Africa · read by Officer Yuri  *[[54:43](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3283s)]*
 
 > Dutch colonization. In 1652, Jan van Riebeeck established a settlement on behalf of the Dutch East India Company.
 
@@ -300,13 +300,13 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 </div>
 
 
-*[[55:33](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3333s)]* Now these are places that white folks used violence and took the lands by force. So far we talked about the whole continent of Africa, South Africa. Now let's talk about Australia, just for brief. Write this down: they took Australia in 1788. Britain conquered, destroyed the black Aborigines of Australia in 1788. And they have something called the Tasmania devil. There was an island called Tasmania nearby, where they wiped out all the black inhabitants. They murdered everybody, and they make a joke on it with Bugs Bunny, the Tasmanian devil. That's where the joke comes from. Okay.
+*[[56:10](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3370s)]* Now these are places that white folks used violence and took the lands by force. So far we talked about the whole continent of Africa, South Africa. Now let's talk about Australia, just for brief. Write this down: they took Australia in 1788. Britain conquered, destroyed the black Aborigines of Australia in 1788. And they have something called the Tasmania devil. There was an island called Tasmania nearby, where they wiped out all the black inhabitants. They murdered everybody, and they make a joke on it with Bugs Bunny, the Tasmanian devil. That's where the joke comes from. Okay.
 
-*[[56:30](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3390s)]* They also did it in Israel. They want you to think that the atrocities going on there started October 7th of last year. That's a lie. Let me tell y'all something. Hamas and Hezbollah were all created as a result of these so-called Jewish invasions, slaughtering of Arabs. Those groups, just like when they were slaughtering us, the Black Panthers rose up, that's what happened with the Arabs. White folks went in there killing them. They said, you know what, we need groups to fight against these devils. So 1948 was the first Arab-Israeli War. Think about it: 1948, that was what, three years after World War II. I want y'all to imagine this. They just came from being destroyed by Adolf Hitler. They were both impoverished, devastated. They said, we need a homeland. But you know what they needed? They needed a homeland, and they needed weapons. Britain and America gave them weapons. Britain and America took them to the land of Israel and said, now go forth. This is part, it falls under Manifest Destiny: you have the right to kill everybody. And that's what they did. White folks. White folks. Everybody with me so far?
+*[[57:01](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3421s)]* They also did it in Israel. They want you to think that the atrocities going on there started October 7th of last year. That's a lie. Let me tell y'all something. Hamas and Hezbollah were all created as a result of these so-called Jewish invasions, slaughtering of Arabs. Those groups, just like when they were slaughtering us, the Black Panthers rose up, that's what happened with the Arabs. White folks went in there killing them. They said, you know what, we need groups to fight against these devils. So 1948 was the first Arab-Israeli War. Think about it: 1948, that was what, three years after World War II. I want y'all to imagine this. They just came from being destroyed by Adolf Hitler. They were both impoverished, devastated. They said, we need a homeland. But you know what they needed? They needed a homeland, and they needed weapons. Britain and America gave them weapons. Britain and America took them to the land of Israel and said, now go forth. This is part, it falls under Manifest Destiny: you have the right to kill everybody. And that's what they did. White folks. White folks. Everybody with me so far?
 
-*[[58:21](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3501s)]* All righty then. So America's Christians, America's Christians, white folks I'm talking about, if you don't know what I'm talking about, white folks, they've killed us every time we tried to be free of the mental shackles of white supremacy. You understand what I'm saying? Anytime we try to shake ourselves, here, I'm talking about here in America, we try to shake ourselves from the mental slavery of white supremacy, we wanton our own communities, white folks said, we can't allow that, we have to kill you. Okay, I'm going prove my point.
+*[[58:29](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3509s)]* All righty then. So America's Christians, America's Christians, white folks I'm talking about, if you don't know what I'm talking about, white folks, they've killed us every time we tried to be free of the mental shackles of white supremacy. You understand what I'm saying? Anytime we try to shake ourselves, here, I'm talking about here in America, we try to shake ourselves from the mental slavery of white supremacy, we wanton our own communities, white folks said, we can't allow that, we have to kill you. Okay, I'm going prove my point.
 
-**[2 Esdras 16:46](/bible/2-esdras/16#v46)**  *[[58:21](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3501s)]*
+**[2 Esdras 16:46](/bible/2-esdras/16#v46)**  *[[59:18](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3558s)]*
 
 > <sup>[46](/bible/2-esdras/16#v46)</sup> For strangers shall reap their fruits, and spoil their goods, overthrow their houses, and take their children captives, for in captivity and famine shall they get children.
 
@@ -321,7 +321,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - for in captivity and famine shall they get children: Now when we read that, we bring it oftentimes for prophecy, but it precepts with what Micah 2 was saying.
 
 
-**[John 10:10](/bible/john/10#v10)**  *[[59:18](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3558s)]*
+**[John 10:10](/bible/john/10#v10)**  *[[1:00:11](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3611s)]*
 
 > <sup>[10](/bible/john/10#v10)</sup> The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.
 
@@ -332,7 +332,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - and that they might have it more abundantly: So now many times we read the scriptures, and we sometimes, like in theology school, they teach them to use the scriptural references for only one point in time. I'm going show you a mystery. Here's a secret.
 
 
-**[2 Esdras 5:42](/bible/2-esdras/5#v42)**  *[[1:00:15](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3615s)]*
+**[2 Esdras 5:42](/bible/2-esdras/5#v42)**  *[[1:01:01](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3661s)]*
 
 > <sup>[42](/bible/2-esdras/5#v42)</sup> And he said unto me, I will liken my judgment unto a ring: like as there is no slackness of the last, even so there is no swiftness of the first.
 
@@ -341,21 +341,21 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - like as there is no slackness of the last, even so there is no swiftness of the first: Meaning a steady rotation. One part of his judgments ain't quick and another part ain't slow. It's a steady rotation. Everybody understand that, right?
 
 
-*[[1:01:16](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3676s)]* So now we read in Micah chapter 2 about how they covered fields, take them by violence. Correct, brothers? Okay. So like I said, we often bring that out as we show the continent of Africa. Oh, you know, I didn't mention how they took America, 1776, but you can add that to your notes too. America, they took it 1776. They took Canada too. Okay. So, but what we rarely do, rarely, but it holds true also, is that they did it within America.
+*[[1:01:41](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3701s)]* So now we read in Micah chapter 2 about how they covered fields, take them by violence. Correct, brothers? Okay. So like I said, we often bring that out as we show the continent of Africa. Oh, you know, I didn't mention how they took America, 1776, but you can add that to your notes too. America, they took it 1776. They took Canada too. Okay. So, but what we rarely do, rarely, but it holds true also, is that they did it within America.
 
-*[[1:02:01](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3721s)]* **In The News: Garrison Hayes, in Town on Fire: "The year is 1825, and a 25-year-old African-American shoe shiner named Andrew Williams spends $125 to purchase three of the available 200 lots in the newly founded Seneca Village"** — Pause it one second. You know why I liked it? It was a young man that bought those properties for $125. He was a shoe shine guy. He saved his money. We were into property. That's how we used to think back then. But now what are y'all into? Sneakers. What's that thing, Xbox or whatever, your games y'all play. We're really weaker now. We're destroyed now. This generation is, forget it.
+*[[1:02:48](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3768s)]* **In The News: Garrison Hayes, in Town on Fire: "The year is 1825, and a 25-year-old African-American shoe shiner named Andrew Williams spends $125 to purchase three of the available 200 lots in the newly founded Seneca Village"** — Pause it one second. You know why I liked it? It was a young man that bought those properties for $125. He was a shoe shine guy. He saved his money. We were into property. That's how we used to think back then. But now what are y'all into? Sneakers. What's that thing, Xbox or whatever, your games y'all play. We're really weaker now. We're destroyed now. This generation is, forget it.
 
-*[[1:03:51](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3831s)]* **In The News: Garrison Hayes, in Town on Fire, on the land of Seneca Village** — That's Central Park today. That whole grass, tree area, all Central Park, that was all ours. And some …, a few of them, but mostly us. So what's important about that, Seneca Village is called Central Park today. When I was in high school we went on many field trips to Central Park, and after school we would go hang out there. It's a huge park. It's huge. Okay. Beautiful. I had a story; it's after class anyway. But they never taught us that it used to be called Seneca Village. That part of history was never taught us in school.
+*[[1:02:48](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3768s)]* **In The News: Garrison Hayes, in Town on Fire, on the land of Seneca Village** — That's Central Park today. That whole grass, tree area, all Central Park, that was all ours. And some …, a few of them, but mostly us. So what's important about that, Seneca Village is called Central Park today. When I was in high school we went on many field trips to Central Park, and after school we would go hang out there. It's a huge park. It's huge. Okay. Beautiful. I had a story; it's after class anyway. But they never taught us that it used to be called Seneca Village. That part of history was never taught us in school.
 
-*[[1:04:44](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3884s)]* **In The News: Garrison Hayes, in Town on Fire: "The plan was insidious: deride black people as scoundrels and vagabonds and squatters, use the media to play up racist stereotypes and call for the removal of their community"** — Pause it. Y'all see what they did? They created propaganda against our people first: squatters, what do you say, scoundrels, criminals, all those type of things, to get everybody against us. That's what they did. And they used their media. They did it. And I'm showing you that cuz what they did in the past, they've not changed. White folks have not changed.
+*[[1:02:48](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3768s)]* **In The News: Garrison Hayes, in Town on Fire: "The plan was insidious: deride black people as scoundrels and vagabonds and squatters, use the media to play up racist stereotypes and call for the removal of their community"** — Pause it. Y'all see what they did? They created propaganda against our people first: squatters, what do you say, scoundrels, criminals, all those type of things, to get everybody against us. That's what they did. And they used their media. They did it. And I'm showing you that cuz what they did in the past, they've not changed. White folks have not changed.
 
 *[[1:05:30](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3930s)]* **In The News: Garrison Hayes, in Town on Fire: "all of the inhabitants were evicted by 1857"** — Wait, wait. There's other videos on this. He's trying to be hygienic. A lot of them were killed and slaughtered, homes burned down. He's just trying to be nice to white folks. I'm not that nice. They burned down a lot of black orphanages there too.
 
 *[[1:06:24](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=3984s)]* **In The News: Garrison Hayes, in Town on Fire: "50 homes, three churches, a school for black children and a burial ground were destroyed. Seneca Village died"** — You see, it's a word, destroyed, but he didn't explain the steps. And that's what a lot of these politically correct black people, they make me sick.
 
-*[[1:07:57](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4077s)]* So now go back, Officer Yuri, to Micah 2. Like I said, we often use it to break it down outside of America, but it pertains to inside of America too.
+*[[1:08:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4112s)]* So now go back, Officer Yuri, to Micah 2. Like I said, we often use it to break it down outside of America, but it pertains to inside of America too.
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:08:44](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4124s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:08:49](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4129s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -372,19 +372,19 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 
 *[[1:09:34](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4174s)]* **In The News: A CBS News report on Tulsa: "Between May 31st and June 1st of 1921, Tulsa, Oklahoma's prosperous African-American community known as Black Wall Street was burned to the ground"** — So that's another example.
 
-**[Micah 2:2](/bible/micah/2#v2)**  *[[1:12:51](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4371s)]*
+**[Micah 2:2](/bible/micah/2#v2)**  *[[1:13:05](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4385s)]*
 
 > <sup>[2](/bible/micah/2#v2)</sup> And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:18:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4712s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:18:58](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4738s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 >
 > <sup>[2](/bible/micah/2#v2)</sup> And they covet fields, and take them by violence; and houses, and take them away: so they oppress a man and his house, even a man and his heritage.
 
 
-**[John 10:10](/bible/john/10#v10)**  *[[1:19:22](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4762s)]*
+**[John 10:10](/bible/john/10#v10)**  *[[1:19:35](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4775s)]*
 
 > <sup>[10](/bible/john/10#v10)</sup> The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.
 
@@ -393,13 +393,13 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - cometh not, but for to steal, and to kill, and to destroy: So that's why they went to Oscarville. That's why they went to Seneca Village. That's why they went to Black Wall Street. And those are just a few examples, and there's a lot more. We could spend months, if not years, on the atrocities they've done to us. And this is a result of us trying to pull ourselves up by our bootstraps, so to speak, as they like to say. Have our own community, our own society, cuz we're not wanted.
 
 
-*[[1:20:12](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4812s)]* **In The News: A video on freedom: "the reason why a lot of black people don't think about this this way is that they killed all the people who thought of it this way"** — Do you hear what he said? Now that was a good. Hey, I want y'all to play it again, cuz some of y'all in here might be slow, especially some of you sisters.
+*[[1:19:35](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4775s)]* **In The News: A video on freedom: "the reason why a lot of black people don't think about this this way is that they killed all the people who thought of it this way"** — Do you hear what he said? Now that was a good. Hey, I want y'all to play it again, cuz some of y'all in here might be slow, especially some of you sisters.
 
-*[[1:20:12](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4812s)]* So now the question has to be asked: are black people really free? Are we free to do as we desire, as we please? We want our own community, we want to do this, we want to do that.
+*[[1:20:07](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4807s)]* So now the question has to be asked: are black people really free? Are we free to do as we desire, as we please? We want our own community, we want to do this, we want to do that.
 
 *[[1:20:50](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4850s)]* **In The News: The same video, played again: "they killed all the people who thought of it this way"** — So, hey, you know what that means? Y'all can give it up. So you know what that means? Because what he said, we think of it that way. So you know what that means? Christ thought of it that way, and look what happened. That's some heavy stuff.
 
-**[John 8:32-34](/bible/john/8#v32)**  *[[1:22:07](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4927s)]*
+**[John 8:32-34](/bible/john/8#v32)**  *[[1:22:45](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=4965s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -414,7 +414,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin: Whoever commit, if you break the law, you are a servant to sin. Sin is slavery. Oppression, colonization is a result of sin. Does everybody understand that? Slavery, oppression and colonization is a result of sin. Watch this.
 
 
-**[Matthew 17:24-26](/bible/matthew/17#v24)**  *[[1:23:51](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5031s)]*
+**[Matthew 17:24-26](/bible/matthew/17#v24)**  *[[1:24:31](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5071s)]*
 
 > <sup>[24](/bible/matthew/17#v24)</sup> And when they were come to Capernaum, they that received tribute money came to Peter, and said, Doth not your master pay tribute?
 
@@ -437,7 +437,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - Jesus saith unto him, Then are the children free: Then are the children of Israel free. When you are collecting taxes from other nations, that's when you're free. That's what he's saying to him. So Christ was revealing, as long as you paying taxes to another nation, you are not free. The Pharisees didn't understand that. When we're free, it's the same thing Christians say today.
 
 
-**[Isaiah 60:11-17](/bible/isaiah/60#v11)**  *[[1:25:44](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5144s)]*
+**[Isaiah 60:11-17](/bible/isaiah/60#v11)**  *[[1:25:57](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5157s)]*
 
 > <sup>[11](/bible/isaiah/60#v11)</sup> Therefore thy gates shall be open continually; they shall not be shut day nor night; that men may bring unto thee the forces of the Gentiles, and that their kings may be brought.
 
@@ -480,9 +480,9 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - and thine exactors righteousness: The word exactor means tax collectors. We are going to take tribute money from all the nations. Everybody understand that thing right there? What you scared for? What you all depressed for? This is war. And notice it says, I will make also thy officers peace. Offices is still going to be set up in the coming kingdom. What we doing here is not going away. It's going to continue. Everybody understand that thing?
 
 
-*[[1:30:49](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5449s)]* Give me Psalm 44 and 12. You suffer from a victim's mentality? You suffer from racial idolatry. I'm rich and you're a broky. That's for my man Andrew Tate, that's his line: you're a broy.
+*[[1:31:15](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5475s)]* Give me Psalm 44 and 12. You suffer from a victim's mentality? You suffer from racial idolatry. I'm rich and you're a broky. That's for my man Andrew Tate, that's his line: you're a broy.
 
-**[Psalms 44:12-22](/bible/psalms/44#v12)**  *[[1:30:49](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5449s)]*
+**[Psalms 44:12-22](/bible/psalms/44#v12)**  *[[1:31:42](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=5502s)]*
 
 > <sup>[12](/bible/psalms/44#v12)</sup> Thou sellest thy people for nought, and dost not increase thy wealth by their price.
 
@@ -563,7 +563,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
     So what was Paul talking about there? There was bounties, warrants for the followers of Christ. Paul was letting everybody know. He said, we are counted as sheep for the slaughter. For thy sake we are killed all the day long, we are counted as sheep for the slaughter. He got that from Psalms. Now we get a little bit of understanding of what David was saying.
 
 
-**[Psalms 44:19-26](/bible/psalms/44#v19)**  *[[1:40:58](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6058s)]*
+**[Psalms 44:19-26](/bible/psalms/44#v19)**  *[[1:41:42](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6102s)]*
 
 > <sup>[19](/bible/psalms/44#v19)</sup> Though thou hast sore broken us in the place of dragons, and covered us with the shadow of death.
 
@@ -604,7 +604,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 - Arise for our help: That's what verse 23 is saying. Arise for our help. So when he says, awake, why sleepest thou, O Lord, it means arise, Father, our help. Lord, help us, do something, deliver us now. We all want salvation today, and we all want the Lord to come today. Look, no. Everybody's not the remnant. The number that I have chosen to wake up is not here yet. But we get thousands; that's still not the number I'm looking for.
 
 
-**[Daniel 8:23](/bible/daniel/8#v23)**  *[[1:45:00](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6300s)]*
+**[Daniel 8:23](/bible/daniel/8#v23)**  *[[1:45:29](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6329s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -627,7 +627,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
     That's Christ, referring to Christ. Christ said, I will open dark sayings of old. So when Christ spoke in parables, he revealed dark sayings of old.
 
 
-**[Daniel 8:23](/bible/daniel/8#v23)**  *[[1:47:03](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6423s)]*
+**[Daniel 8:23](/bible/daniel/8#v23)**  *[[1:47:35](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6455s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 
@@ -652,7 +652,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
     Write this down: politics comes out of the mouth of the dragon. Politics. And out of the mouth of the beast: economics, money. And out of the mouth of the false prophet: Christianity. That's the part I want. The false prophet is the one I want. The false prophet is the one understanding dark sentences. Why? Because the false prophet, in order to be false, you got to know the truth, in order to twist it properly. Okay.
 
 
-**[Daniel 8:23-24](/bible/daniel/8#v23)**  *[[1:50:53](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6653s)]*
+**[Daniel 8:23-24](/bible/daniel/8#v23)**  *[[1:51:25](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=6685s)]*
 
 > <sup>[23](/bible/daniel/8#v23)</sup> And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up.
 >
@@ -693,7 +693,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
     So the seven heads: you got Greece, Rome, Spain, France, Germany, Russia, Great Britain, and out of Great Britain came the eighth head, which is America. Okay. The ten horns: Belgium, Luxembourg, Netherlands, Germany, United Kingdom, Italy, Greece, France, Denmark and Ireland. So when it says his feet, the beast which I saw was like unto a leopard: they took elements. Write this down. The leopard represents ancient Greece. They took elements of Greece. And his feet were as the feet of a bear: meaning Persia and Media. They took elements of Persia and Media, and you can reference this with Daniel 7 and Daniel 8, the top halves. And his mouth as the mouth of a lion: they took elements of ancient Babylon. Here's the part we want: and the dragon gave him his power, and his seat, and great authority. Y'all see that part right there? The dragon, meaning Satan, gave him his power and his seat and great authority, which goes back to Matthew 4:8-9.
 
 
-**[Daniel 8:24](/bible/daniel/8#v24)**  *[[1:59:04](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7144s)]*
+**[Daniel 8:24](/bible/daniel/8#v24)**  *[[1:59:06](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7146s)]*
 
 > <sup>[24](/bible/daniel/8#v24)</sup> And his power shall be mighty, but not by his own power: and he shall destroy wonderfully, and shall prosper, and practise, and shall destroy the mighty and the holy people.
 
@@ -710,7 +710,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
     So Solomon in the spirit saw all the oppressions done under the heaven, on the whole earth. And behold the tears of such as were oppressed, and they had no comforter: so he's talking about our people. He saw the tears of us that were oppressed, and we had no comforter. And on the side of their oppressors, the white man, they have what, brothers? Power. Military power, economic power, nuclear power, you name it, they got it. We have none of those things. And I know somebody's going, but in Africa they got, listen, they got what the white man allowed them to have. And it's only about 11 or 12 African countries allowed to manufacture small weapons. Everybody understand what I'm saying? And you could Google it. You could fact check me. Look it up.
 
 
-**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:00:52](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7252s)]*
+**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:01:33](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7293s)]*
 
 > <sup>[24](/bible/daniel/8#v24)</sup> And his power shall be mighty, but not by his own power: and he shall destroy wonderfully, and shall prosper, and practise, and shall destroy the mighty and the holy people.
 
@@ -723,7 +723,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
     They wanted us to entertain them. And they that wasted us: that's the word I wanted. Another word for wasted is destroyed. And they that wasted us required of us mirth. So they wasted us in slavery. This is how they wasted us. This is all how they wasted us, from coast to coast. Okay. That's called wasting.
 
 
-**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:02:49](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7369s)]*
+**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:02:58](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7378s)]*
 
 > <sup>[24](/bible/daniel/8#v24)</sup> And his power shall be mighty, but not by his own power: and he shall destroy wonderfully, and shall prosper, and practise, and shall destroy the mighty and the holy people.
 
@@ -742,7 +742,7 @@ Reading from On screen: Dutch colonization of South Africa · read by Officer Yu
 
 <div class="reading">
 
-Reading from On screen: the New York law of 1711 · read by Officer Yuri  *[[2:03:51](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7431s)]*
+Reading from On screen: the New York law of 1711 · read by Officer Yuri  *[[2:04:15](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7455s)]*
 
 > On December 14th, 1711, a law passed by the New York City Common Council made Wall Street the city's first official slave market, for the sale and rental of enslaved Africans and Native Americans.
 
@@ -753,7 +753,7 @@ Reading from On screen: the New York law of 1711 · read by Officer Yuri  *[[2:0
 
 <div class="reading">
 
-Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:47](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7487s)]*
+Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:05:04](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7504s)]*
 
 > This is GW Today: How banks played a role in upholding slavery during the 19th century.
 
@@ -802,7 +802,7 @@ Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:4
 </div>
 
 
-**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:10:02](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7802s)]*
+**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:10:13](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7813s)]*
 
 > <sup>[24](/bible/daniel/8#v24)</sup> And his power shall be mighty, but not by his own power: and he shall destroy wonderfully, and shall prosper, and practise, and shall destroy the mighty and the holy people.
 
@@ -821,14 +821,14 @@ Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:4
     Because thou hast destroyed thy land: the white man destroys his own land. And slain thy people: and the white man kills his own people. That's why they got the 1% and the rest. They got the elites and the non-elites. They don't care about these peon whites. They will let them die. Okay. What they did to our people was the template for how they would deal with other countries. I remember during the war in Afghanistan, where they wanted police officers, they wanted lawyers to go over and set up the beginnings of a democratic system. And they told us, they said, it'll be tax free, go on over there. And a lot of people, I remember, some of the district attorneys I knew went over there. It was for a year. And I thought, I said, no, I'm not doing that. Because what they did to us over here, they're practising it worldwide, in countries they decimate and destroy. That's what they do.
 
 
-**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:11:59](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7919s)]*
+**[Daniel 8:24](/bible/daniel/8#v24)**  *[[2:12:09](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7929s)]*
 
 > <sup>[24](/bible/daniel/8#v24)</sup> And his power shall be mighty, but not by his own power: and he shall destroy wonderfully, and shall prosper, and practise, and shall destroy the mighty and the holy people.
 
 - and shall destroy the mighty and the holy people: Stop. Now it says, and shall destroy the mighty and the holy people. But I thought above it he already destroyed us. He did. He did. Now it's talking about, as we wake up, we are the, what it say, the mighty and the holy people. We are the mighty and the holy people, cuz we're waking up. Now there's going to be a new campaign to destroy us. Okay.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:13:07](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7987s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[2:13:01](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=7981s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -853,7 +853,7 @@ Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:4
 - and they shall be tried as the gold in the fire: Right, because right now everybody say they believe, but soon as true tribulation and real persecution come, you going to see the right from the unright, the righteous from the unrighteous.
 
 
-**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:14:40](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8080s)]*
+**[Revelation 12:14](/bible/revelation/12#v14)**  *[[2:15:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8132s)]*
 
 > <sup>[14](/bible/revelation/12#v14)</sup> And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
 
@@ -862,9 +862,9 @@ Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:4
 
 *[[2:16:28](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8188s)]* **In The News: The video on freedom, played again: "Freedom from slavery means nothing if you don't have freedom from the people who are enslaving you"** — So that's an example of us, we depend on this man, this white man, for everything. Even the rich and famous of our people, they're rich and famous because of the privileges white folks allow them. Ask Diddy. Ask Kanye. Ask them. You say one thing wrong, your whole career is finished, your bank account diminished. That's why LeBron don't say nothing. That's why all the famous people. Michael Jackson tried to say something at the end, they said kill him. Prince tried to say something, he had a mysterious death. Okay. Y'all keep playing. Here, you going to realize this Bible is a true book. This is war.
 
-*[[2:16:28](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8188s)]* Give me that video again, where the brother talked about being free. I want to play it one more again, for the free Negroes, free Latinos. Here's an example of being nourished from the face of the serpent.
+*[[2:16:31](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8191s)]* Give me that video again, where the brother talked about being free. I want to play it one more again, for the free Negroes, free Latinos. Here's an example of being nourished from the face of the serpent.
 
-**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:17:53](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8273s)]*
+**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:18:31](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8311s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -891,14 +891,14 @@ Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:4
 - and have the testimony of Jesus Christ: And those that believe in Christ. You need those two. That's what they're looking for. But guess what? They said, how can you just pick them up by just looking at them? I know, Charlie, let's get them all. But them in the Christian church too. Get them all. Get everybody, because they might have the propensity, is that a word, propensity, to wake up. That's what they did with Martin. When he was under that white love-everybody, he was fine. He got Malcolm X. They said, oh God, he just might change his whole focus. They said, we got to take them all out. Harry, take them out.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:20:14](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8414s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:20:57](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8457s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
 - And through his policy also he shall cause craft to prosper in his hand: Stop. And through his policy. Let me write this down: policy is laws, legislation. Laws and legislation. Policy is laws and legislation. I want to discuss a few things. I'm going show a couple of policies. Revelation 13 and 13, we often read this. Let's start there. Now I'm not changing the topic. I'm just showing you a precept. In Revelation 13, it's discussing the same thing Daniel 8 is talking about, from verse 23 down.
 
 
-**[Revelation 13:13](/bible/revelation/13#v13)**  *[[2:22:20](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8540s)]*
+**[Revelation 13:13](/bible/revelation/13#v13)**  *[[2:22:26](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8546s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -907,7 +907,7 @@ Reading from On screen: the banks and slavery · read by Officer Yuri  *[[2:04:4
 
 <div class="reading">
 
-Reading from On screen: how the advent of nuclear weapons changed the course of history · read by Officer Yuri  *[[2:22:20](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8540s)]*
+Reading from On screen: how the advent of nuclear weapons changed the course of history · read by Officer Yuri  *[[2:22:39](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8559s)]*
 
 > How the advent of nuclear weapons changed the course of history. Many scientists came to regret their role in creating a weapon that can obliterate anyone and anything in its vicinity in seconds.
 
@@ -918,7 +918,7 @@ Reading from On screen: how the advent of nuclear weapons changed the course of 
 </div>
 
 
-**[Revelation 13:13-14](/bible/revelation/13#v13)**  *[[2:23:24](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8604s)]*
+**[Revelation 13:13-14](/bible/revelation/13#v13)**  *[[2:23:48](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8628s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 >
@@ -931,7 +931,7 @@ Reading from On screen: how the advent of nuclear weapons changed the course of 
 
 <div class="reading">
 
-Reading from Head of Christ, Wikipedia · read by Officer Yuri  *[[2:25:14](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8714s)]*
+Reading from Head of Christ, Wikipedia · read by Officer Yuri  *[[2:25:50](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8750s)]*
 
 > The Head of Christ is a 1940 portrait painting of Jesus of Nazareth by American artist Warner Sallman, 1892-1968.
 
@@ -942,7 +942,7 @@ Reading from Head of Christ, Wikipedia · read by Officer Yuri  *[[2:25:14](http
 </div>
 
 
-**[Revelation 13:14-17](/bible/revelation/13#v14)**  *[[2:27:21](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8841s)]*
+**[Revelation 13:14-17](/bible/revelation/13#v14)**  *[[2:27:36](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=8856s)]*
 
 > <sup>[14](/bible/revelation/13#v14)</sup> And deceiveth them that dwell on the earth by the means of those miracles which he had power to do in the sight of the beast; saying to them that dwell on the earth, that they should make an image to the beast, which had the wound by a sword, and did live.
 >
@@ -965,7 +965,7 @@ Reading from Head of Christ, Wikipedia · read by Officer Yuri  *[[2:25:14](http
 
 <div class="reading">
 
-Reading from *The Christian Science Monitor*: America's political crisis and the war in Gaza · read by Officer Yuri  *[[2:30:16](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9016s)]*
+Reading from *The Christian Science Monitor*: America's political crisis and the war in Gaza · read by Officer Yuri  *[[2:30:59](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9059s)]*
 
 > America's political crisis and the war in Gaza are more intertwined than you might think.
 
@@ -978,7 +978,7 @@ Reading from *The Christian Science Monitor*: America's political crisis and the
 
 <div class="reading">
 
-Reading from On screen: articles on Israel and a wider war · read by Officer Yuri  *[[2:32:23](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9143s)]*
+Reading from On screen: articles on Israel and a wider war · read by Officer Yuri  *[[2:33:04](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9184s)]*
 
 > Will Israel drag the US into another ruinous war?
 
@@ -997,9 +997,9 @@ Reading from On screen: articles on Israel and a wider war · read by Officer Yu
 </div>
 
 
-*[[2:34:30](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9270s)]* **In The News: A video on the one world religion: "these Abrahamic religions are just different expressions of God to different people, and that's an absolute lie"** — This is war. So imagine, not even imagine, it's already in the works, of a one world religion. Now we all, I would never follow that crap, that garbage. Everybody would say that.
+*[[2:34:33](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9273s)]* **In The News: A video on the one world religion: "these Abrahamic religions are just different expressions of God to different people, and that's an absolute lie"** — This is war. So imagine, not even imagine, it's already in the works, of a one world religion. Now we all, I would never follow that crap, that garbage. Everybody would say that.
 
-**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[2:38:12](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9492s)]*
+**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[2:38:46](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9526s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 >
@@ -1010,7 +1010,7 @@ Reading from On screen: articles on Israel and a wider war · read by Officer Yu
 
 <div class="reading">
 
-Reading from On screen: what is an embargo · read by Officer Yuri  *[[2:39:52](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9592s)]*
+Reading from On screen: what is an embargo · read by Officer Yuri  *[[2:40:04](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9604s)]*
 
 > What is the definition of an embargo? An embargo is a government restriction placed on the importation or export of goods, services or currency to another state. Embargoes are most often directed at a state, a country or a group of countries.
 
@@ -1023,7 +1023,7 @@ Reading from On screen: what is an embargo · read by Officer Yuri  *[[2:39:52](
 </div>
 
 
-**[Revelation 13:16](/bible/revelation/13#v16)**  *[[2:40:54](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9654s)]*
+**[Revelation 13:16](/bible/revelation/13#v16)**  *[[2:41:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9692s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -1044,7 +1044,7 @@ Reading from On screen: what is an embargo · read by Officer Yuri  *[[2:39:52](
     Idolatry was the beginning of the sin of sins, with Adam and Eve. God is letting us know that that's going to be the ending thing as well: idolatry. That's what we'll say: I would never conform to a one world religion, where you bring all of them together, and follow that crap. Okay, well, you know a lot of them won't, but let's control their buying and selling. No food, no job. We already tried it. We did experiment with Covid. It did, I mean, it went pretty good, if you ask me. We can do it again.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:43:06](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9786s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:43:53](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9833s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -1053,7 +1053,7 @@ Reading from On screen: what is an embargo · read by Officer Yuri  *[[2:39:52](
 
 <div class="reading">
 
-Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:44:06](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9846s)]*
+Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:44:13](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9853s)]*
 
 > Craft, craftiness, crafty. The original meaning is that of ability to do anything, universally applied in a bad sense
 
@@ -1074,7 +1074,7 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
 </div>
 
 
-**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[2:45:09](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9909s)]*
+**[1 Maccabees 1:41-50](/bible/1-maccabees/1#v41)**  *[[2:45:22](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=9922s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -1109,14 +1109,14 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
 - And whosoever would not do according to the commandment of the king, he said, he should die: It's the same thing. We go back to Revelation, it's saying the same thing.
 
 
-**[Revelation 13:15](/bible/revelation/13#v15)**  *[[2:47:04](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10024s)]*
+**[Revelation 13:15](/bible/revelation/13#v15)**  *[[2:47:43](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10063s)]*
 
 > <sup>[15](/bible/revelation/13#v15)</sup> And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.
 
 - And he had power to give life unto the image of the beast: It's the same thing that happened in the book of Maccabees. It's the same thing that happened in the book of Daniel. It's the same thing. Like God said, his judgments are like a what, brothers? Ring. It goes on until that remnant wakes up. Okay.
 
 
-**[2 Esdras 16:68-78](/bible/2-esdras/16#v68)**  *[[2:48:00](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10080s)]*
+**[2 Esdras 16:68-78](/bible/2-esdras/16#v68)**  *[[2:48:32](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10112s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -1161,7 +1161,7 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
 - It is left undressed, and is cast into the fire to be consumed therewith: You know what, I'm sitting here thinking, it just dawned on me. You know, if you're not allowed, or we not allowed to buy and sell, you know what that would be called? You can't get no food. What is that called? Famine. Famine for the believers. You won't be able to go into, you can't get nothing. And they have laws where you can't buy, I mean, you can't even grow your own. You ever see those new laws they got? They're making it illegal for farmers to have their own crops. Try to starve us out.
 
 
-**[2 Thessalonians 2:1-12](/bible/2-thessalonians/2#v1)**  *[[2:51:37](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10297s)]*
+**[2 Thessalonians 2:1-12](/bible/2-thessalonians/2#v1)**  *[[2:52:40](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10360s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
@@ -1238,7 +1238,7 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
 - who believed not the truth, but had pleasure in unrighteousness: So now I want you to look at this. Look at verse 10. Look at the words, with all deceivableness of unrighteousness. In other words, you're breaking the commandments. Y'all understand that? Look at verse, it says, they receive not the love of the truth. They receive not keeping the commandments. They did not receive faith in Christ. Then look at verse 11: God send strong delusion, that they should believe a what, brothers? A lie. Then look at verse 12: what? Have pleasure in unrighteousness. So when it talks about Revelation 13, what I want y'all to see is that it's talking about the same thing.
 
 
-**[Revelation 13:15-16](/bible/revelation/13#v15)**  *[[2:58:30](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10710s)]*
+**[Revelation 13:15-16](/bible/revelation/13#v15)**  *[[2:58:53](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10733s)]*
 
 > <sup>[15](/bible/revelation/13#v15)</sup> And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.
 >
@@ -1247,7 +1247,7 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
 - And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads: So based on Job 10:14 that we read earlier, the mark is what, brothers? It's going into sin, which goes back to unrighteousness in Thessalonians. It uses the words unrighteousness; verse 11, a lie; verse 10, it said, receive not the truth; verse 10 again, deceived with unrighteousness. It's all sin. It's sin, sin, sin. Paul is just using different words. In Revelation he used a different word. He said, I'm going to use the word mark. You got the mark. That's what he's talking about. And in order to force that mark, they have to be able to control your buying and selling. Then we can force you to do what we want. That's the plan. That is the agenda.
 
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[2:59:28](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10768s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[3:00:20](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=10820s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -1278,9 +1278,9 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
     Wait, Yuri, hold that. Now go back to Daniel 8, which you just read, so we can see it's talking about the same thing. Without hand. Y'all see that?
 
 
-*[[3:04:29](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11069s)]* From there, 2 Thessalonians chapter 1. Hey, so I'm going to get back to that, their policies, when it talked about that. Real quick, it just popped in my mind.
+*[[3:05:17](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11117s)]* From there, 2 Thessalonians chapter 1. Hey, so I'm going to get back to that, their policies, when it talked about that. Real quick, it just popped in my mind.
 
-**[Daniel 8:25](/bible/daniel/8#v25)**  *[[3:05:35](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11135s)]*
+**[Daniel 8:25](/bible/daniel/8#v25)**  *[[3:05:46](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11146s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 
@@ -1295,9 +1295,9 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
     That's laws. That's legislation. And he causeth all, both small and great: these are policies. To receive a mark in their right hand: to sin in their mind, and to support that. And that no man might buy or sell: that's a policy. That is a policy, what we're reading. We got to follow whatever the system sets up. That's what they want. But it's not going to happen.
 
 
-*[[3:06:38](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11198s)]* I just had to get that up. So as we know, the ADL, the SPLC, Canary Mission are working with the FBI. Jonathan Greenblatt said he's working closely to create new laws on anti-Semitism. I don't give a damn about that. Neither does God.
+*[[3:06:44](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11204s)]* I just had to get that up. So as we know, the ADL, the SPLC, Canary Mission are working with the FBI. Jonathan Greenblatt said he's working closely to create new laws on anti-Semitism. I don't give a damn about that. Neither does God.
 
-**[2 Thessalonians 1:4](/bible/2-thessalonians/1#v4)**  *[[3:06:38](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11198s)]*
+**[2 Thessalonians 1:4](/bible/2-thessalonians/1#v4)**  *[[3:07:10](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11230s)]*
 
 > <sup>[4](/bible/2-thessalonians/1#v4)</sup> So that we ourselves glory in you in the churches of God for your patience and faith in all your persecutions and tribulations that ye endure:
 
@@ -1363,7 +1363,7 @@ Reading from On screen: craft, craftiness, crafty · read by Officer Yuri  *[[2:
 - and to be admired in all them that believe: He's going to be admired in all them that believe.
 
 
-**[Daniel 8:25-27](/bible/daniel/8#v25)**  *[[3:13:07](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11587s)]*
+**[Daniel 8:25-27](/bible/daniel/8#v25)**  *[[3:13:20](https://www.youtube.com/watch?v=xq2_FUAs2XE&t=11600s)]*
 
 > <sup>[25](/bible/daniel/8#v25)</sup> And through his policy also he shall cause craft to prosper in his hand; and he shall magnify himself in his heart, and by peace shall destroy many: he shall also stand up against the Prince of princes; but he shall be broken without hand.
 

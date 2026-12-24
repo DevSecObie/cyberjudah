@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 
 ## Introduction
 
-*[[10:59](https://www.youtube.com/watch?v=PX8oxvxj084&t=659s)]* Shalom family out there, Most High Christ bless you all, happy Sabbath. And for the family here in Tulsa, Most High in Christ bless, happy Sabbath. Today's class is entitled Bittersweet Wisdom. I pray today's class will be edifying. So for wisdom, here's the thing with wisdom: we all want it, right? All right. With it comes great responsibility. With wisdom, it begins to reveal things to you that you understand; you start to get to understand the totality of what this Bible is talking about. And I can be honest with you: as you learn, a lot of it could be grim. It could seem grim, at least. All right, so as you go to understanding it, it should mature you. As you grow in knowledge of God's will, it should mature you to understanding the severity of what we're taking on and the price we pay for getting wisdom.
+*[[11:43](https://www.youtube.com/watch?v=PX8oxvxj084&t=703s)]* Shalom family out there, Most High Christ bless you all, happy Sabbath. And for the family here in Tulsa, Most High in Christ bless, happy Sabbath. Today's class is entitled Bittersweet Wisdom. I pray today's class will be edifying. So for wisdom, here's the thing with wisdom: we all want it, right? All right. With it comes great responsibility. With wisdom, it begins to reveal things to you that you understand; you start to get to understand the totality of what this Bible is talking about. And I can be honest with you: as you learn, a lot of it could be grim. It could seem grim, at least. All right, so as you go to understanding it, it should mature you. As you grow in knowledge of God's will, it should mature you to understanding the severity of what we're taking on and the price we pay for getting wisdom.
 
 ## Scriptures Opened
 
-**[2 Esdras 7:56-59](/bible/2-esdras/7#v56)**  *[[12:29](https://www.youtube.com/watch?v=PX8oxvxj084&t=749s)]*
+**[2 Esdras 7:56-59](/bible/2-esdras/7#v56)**  *[[14:20](https://www.youtube.com/watch?v=PX8oxvxj084&t=860s)]*
 
 > <sup>[56](/bible/2-esdras/7#v56)</sup> For while we lived and committed iniquity, we considered not that we should begin to suffer for it after death.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - that thou mayest live: So he's telling you, I would advise you to choose life.
 
 
-**[Deuteronomy 30:19-20](/bible/deuteronomy/30#v19)**  *[[16:27](https://www.youtube.com/watch?v=PX8oxvxj084&t=987s)]*
+**[Deuteronomy 30:19-20](/bible/deuteronomy/30#v19)**  *[[17:30](https://www.youtube.com/watch?v=PX8oxvxj084&t=1050s)]*
 
 > <sup>[19](/bible/deuteronomy/30#v19)</sup> I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live:
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - Now here's the thing about wisdom: if you don't give a damn about yourself, you don't got wisdom. But if you don't give a damn about yourself, you would think, you would think about how your actions will directly affect your children. So when you're moving in wisdom and you grow in wisdom, you still understand that your actions have ramifications that far exceed even you. God said, listen, I'm not gonna get you, I'm get your children.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[22:04](https://www.youtube.com/watch?v=PX8oxvxj084&t=1324s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[22:36](https://www.youtube.com/watch?v=PX8oxvxj084&t=1356s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -68,23 +68,23 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - There's nothing that you can't go through that you don't realize there's always an out. You understand? So when people fall away, it's because they just don't take that out. They would hear it, they would hear it in class or whatever, they'll take notes, their Bible be highlighted up, but they will not act upon their way out. And then the effects could be generational: it'd affect you, your children, your children's children.
 
 
-**[John 5:39](/bible/john/5#v39)**  *[[26:21](https://www.youtube.com/watch?v=PX8oxvxj084&t=1581s)]*
+**[John 5:39](/bible/john/5#v39)**  *[[27:08](https://www.youtube.com/watch?v=PX8oxvxj084&t=1628s)]*
 
 > <sup>[39](/bible/john/5#v39)</sup> Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me.
 
 - Search the scriptures: So you want a way to escape is to search the scriptures. Study, search the scriptures. And after you highlight up your Bible, you do all that stuff, all you got to do, I keep on saying, is open it back up, and it's an open book exam. You see that big highlight with the notes next to it? Do what it's saying to do there. See another highlight with the notes, when it says don't? Don't do that. As simple as that. That's the way out.
 
 
-*[[27:16](https://www.youtube.com/watch?v=PX8oxvxj084&t=1636s)]* I think a lot of times people fall away because they do not have a healthy fear of God, or they don't believe what the Bible says. Do we all believe that at one time we ate our children? I mean, we say it, that we believe it. What do you really believe in? When I say, do you really believe it, do you play it out in your mind, that that's your child there, and starvation is hitting you so bad that you begin to look at your child as a meal? He's not the one to play with. And we're in this ease, this time of ease. This is a time of ease for us right now, and that's when we get complacent. But when you understand the fear of God, you understand this wisdom is bittersweet. You understand what God is saying when he begins to judge you, and it's going to hit this earth again. The Bible is repetitious. Most High will meditate terrors on us. That's why, when it hits you, and his word hits you and resonate with your spirit, we will learn to tread lightly in every actions we make. And certainly I made my gang of mistakes in this truth. So he always makes a way out.
+*[[27:42](https://www.youtube.com/watch?v=PX8oxvxj084&t=1662s)]* I think a lot of times people fall away because they do not have a healthy fear of God, or they don't believe what the Bible says. Do we all believe that at one time we ate our children? I mean, we say it, that we believe it. What do you really believe in? When I say, do you really believe it, do you play it out in your mind, that that's your child there, and starvation is hitting you so bad that you begin to look at your child as a meal? He's not the one to play with. And we're in this ease, this time of ease. This is a time of ease for us right now, and that's when we get complacent. But when you understand the fear of God, you understand this wisdom is bittersweet. You understand what God is saying when he begins to judge you, and it's going to hit this earth again. The Bible is repetitious. Most High will meditate terrors on us. That's why, when it hits you, and his word hits you and resonate with your spirit, we will learn to tread lightly in every actions we make. And certainly I made my gang of mistakes in this truth. So he always makes a way out.
 
-**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[29:56](https://www.youtube.com/watch?v=PX8oxvxj084&t=1796s)]*
+**[2 Timothy 2:15](/bible/2-timothy/2#v15)**  *[[30:26](https://www.youtube.com/watch?v=PX8oxvxj084&t=1826s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
 - Study to shew thyself approved unto God: Back to what we're somewhat having: a way to escape. All scriptures given by the inspiration of God is profitable for reproof. Search the scriptures. There's always that key component: the Most High always give you a way out of it, to get away from this.
 
 
-**[2 Esdras 14:38-39](/bible/2-esdras/14#v38)**  *[[29:56](https://www.youtube.com/watch?v=PX8oxvxj084&t=1796s)]*
+**[2 Esdras 14:38-39](/bible/2-esdras/14#v38)**  *[[31:10](https://www.youtube.com/watch?v=PX8oxvxj084&t=1870s)]*
 
 > <sup>[38](/bible/2-esdras/14#v38)</sup> And the next day, behold, a voice called me, saying, Esdras, open thy mouth, and drink that I give thee to drink.
 >
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
     That's dope. That's a good scripture right there.
 
 
-**[2 Esdras 14:39-43](/bible/2-esdras/14#v39)**  *[[34:53](https://www.youtube.com/watch?v=PX8oxvxj084&t=2093s)]*
+**[2 Esdras 14:39-43](/bible/2-esdras/14#v39)**  *[[35:00](https://www.youtube.com/watch?v=PX8oxvxj084&t=2100s)]*
 
 > <sup>[39](/bible/2-esdras/14#v39)</sup> Then opened I my mouth, and, behold, he reached me a full cup, which was full as it were with water, but the colour of it was like fire.
 >
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - As for me, I spake in the day, and I held not my tongue by night: And he began to utter all that he was given.
 
 
-**[Revelation 10:9-10](/bible/revelation/10#v9)**  *[[39:32](https://www.youtube.com/watch?v=PX8oxvxj084&t=2372s)]*
+**[Revelation 10:9-10](/bible/revelation/10#v9)**  *[[39:40](https://www.youtube.com/watch?v=PX8oxvxj084&t=2380s)]*
 
 > <sup>[9](/bible/revelation/10#v9)</sup> And I went unto the angel, and said unto him, Give me the little book. And he said unto me, Take it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mouth sweet as honey.
 >
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
     It says through much tribulation, so that's not going to change for any one of us. Through much tribulation you enter. So we hear the word, sound good, and then you still find out, what is the cost that I got to pay for this? He told me it's going to be much tribulation. Now, those words don't mean nothing to somebody without wisdom, but to us who supposedly have wisdom, we understand that there's a price to pay for it. God is not giving us anything for free. He did it once before; it didn't work out. Now he wants something back in return. You know what that is? Your life devoted to him, which he wanted the first time. We didn't do it, but this time we have to work for it. Now, so he's telling you, to enter into the kingdom, it's going to be through much tribulation. God is a God of equity and judgment. He's just, he's fair. No, that's not how it works. God said, through much tribulation you're going to get this. So it's sweet, and then it becomes bitter.
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[43:08](https://www.youtube.com/watch?v=PX8oxvxj084&t=2588s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[43:38](https://www.youtube.com/watch?v=PX8oxvxj084&t=2618s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
@@ -168,7 +168,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - It only struck me when Moses went to Pharaoh and said the things he said. He went to Pharaoh and said, listen, either free God's people or your firstborn is going to be killed. You think you could just talk to him like that? It take a special spirit for you to go up to a man and tell him your child is going to die, who's the heir to his kingdom. That's not no regular man. There ain't no regular man doing that.
 
 
-**[Acts 14:24-28](/bible/acts/14#v24)**  *[[45:43](https://www.youtube.com/watch?v=PX8oxvxj084&t=2743s)]*
+**[Acts 14:24-28](/bible/acts/14#v24)**  *[[46:18](https://www.youtube.com/watch?v=PX8oxvxj084&t=2778s)]*
 
 > <sup>[24](/bible/acts/14#v24)</sup> And after they had passed throughout Pisidia, they came to Pamphylia.
 >
@@ -183,9 +183,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - And there they abode long time with the disciples: What do you think they were doing? Thou must prophesy again before many peoples, and nations, and tongues, and kings. That's what they were doing: they were traveling throughout the regions preaching. You think they weren't bucking up against the leaders of those cities?
 
 
-*[[47:22](https://www.youtube.com/watch?v=PX8oxvxj084&t=2842s)]* So you hear the word, it tastes sweet in the mouth, but then you have to deal with the hardcore reality. And you men are right now dealing, when you go on them streets and you got to go and contend with these people. That's the price to pay, and you can't be a coward. You can't be afraid to do it. It takes a special spirit to stand in corners and scream at the top of your lungs and tell people that they're evil, and I commend every one of you that put your work in on those corners. And I keep on saying, we go to these countries and we teach these words, and even in these states here, we see brothers' cars getting shot at. That's the bitter part of it: you start realizing that every time you leave this door to do the work, your life is in jeopardy. So sidebar for you sisters: you better praise God for the minute you have for the brothers that you have in this truth, and every time they walk through that door.
+*[[47:20](https://www.youtube.com/watch?v=PX8oxvxj084&t=2840s)]* So you hear the word, it tastes sweet in the mouth, but then you have to deal with the hardcore reality. And you men are right now dealing, when you go on them streets and you got to go and contend with these people. That's the price to pay, and you can't be a coward. You can't be afraid to do it. It takes a special spirit to stand in corners and scream at the top of your lungs and tell people that they're evil, and I commend every one of you that put your work in on those corners. And I keep on saying, we go to these countries and we teach these words, and even in these states here, we see brothers' cars getting shot at. That's the bitter part of it: you start realizing that every time you leave this door to do the work, your life is in jeopardy. So sidebar for you sisters: you better praise God for the minute you have for the brothers that you have in this truth, and every time they walk through that door.
 
-**[Mark 4:5-6](/bible/mark/4#v5)**  *[[50:59](https://www.youtube.com/watch?v=PX8oxvxj084&t=3059s)]*
+**[Mark 4:5-6](/bible/mark/4#v5)**  *[[51:36](https://www.youtube.com/watch?v=PX8oxvxj084&t=3096s)]*
 
 > <sup>[5](/bible/mark/4#v5)</sup> And some fell on stony ground, where it had not much earth; and immediately it sprang up, because it had no depth of earth:
 >
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - because it had no root, it withered away: Now here's the understanding of it.
 
 
-**[Mark 4:16-17](/bible/mark/4#v16)**  *[[50:59](https://www.youtube.com/watch?v=PX8oxvxj084&t=3059s)]*
+**[Mark 4:16-17](/bible/mark/4#v16)**  *[[51:53](https://www.youtube.com/watch?v=PX8oxvxj084&t=3113s)]*
 
 > <sup>[16](/bible/mark/4#v16)</sup> And these are they likewise which are sown on stony ground; who, when they have heard the word, immediately receive it with gladness;
 
@@ -205,14 +205,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - afterward, when affliction or persecution ariseth for the word's sake, immediately they are offended: Here's the bitter part. For the word's sake they immediately are offended. We know, through much tribulations, so we already established that if you got wisdom, you understand, through much, there's no way around it. So when persecution or affliction comes, you should not be offended. You should understand this is the price to pay. You want wisdom, you take all of it: you take the sweet and the bitter.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[53:23](https://www.youtube.com/watch?v=PX8oxvxj084&t=3203s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[54:25](https://www.youtube.com/watch?v=PX8oxvxj084&t=3265s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
 - prophesied both against many countries, and against great kingdoms: Look who did that. Moses did that. In the known world, Egypt was the greatest superpower on the earth; he spoke against the fall of it. In history, read about John the Baptist: he spoke against Herod. The Maccabees, Isaiah, Paul, all the apostles: this is the job. Do you know that's what you men are doing today, right now? You're speaking the words of God to the demise of this kingdom. You are bringing to life these scriptures, what the prophets did.
 
 
-**[Jeremiah 32:1-5](/bible/jeremiah/32#v1)**  *[[55:45](https://www.youtube.com/watch?v=PX8oxvxj084&t=3345s)]*
+**[Jeremiah 32:1-5](/bible/jeremiah/32#v1)**  *[[56:05](https://www.youtube.com/watch?v=PX8oxvxj084&t=3365s)]*
 
 > <sup>[1](/bible/jeremiah/32#v1)</sup> The word that came to Jeremiah from the Lord in the tenth year of Zedekiah king of Judah, which was the eighteenth year of Nebuchadrezzar.
 >
@@ -231,14 +231,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 > <sup>[5](/bible/jeremiah/32#v5)</sup> And he shall lead Zedekiah to Babylon, and there shall he be until I visit him, saith the Lord: though ye fight with the Chaldeans, ye shall not prosper.
 
 
-**[Jeremiah 37:21](/bible/jeremiah/37#v21)**  *[[59:13](https://www.youtube.com/watch?v=PX8oxvxj084&t=3553s)]*
+**[Jeremiah 37:21](/bible/jeremiah/37#v21)**  *[[1:00:31](https://www.youtube.com/watch?v=PX8oxvxj084&t=3631s)]*
 
 > <sup>[21](/bible/jeremiah/37#v21)</sup> Then Zedekiah the king commanded that they should commit Jeremiah into the court of the prison, and that they should give him daily a piece of bread out of the bakers’ street, until all the bread in the city were spent. Thus Jeremiah remained in the court of the prison.
 
 - they should give him daily a piece of bread out of the bakers' street: Now, I'ma tell you what's so important about that. Remember, they were going through a famine. Nebuchadnezzar besieged Jerusalem. Now, so the little food they had, you know, the common people weren't eating, they were starving to death. The king had a little piece or whatever, but he made sure: you feed Jeremiah. The Most High made sure his prophets were always taken care of, and all that destruction was going on. After Jeremiah prophesied against him, God put the spirit on him to make sure Jeremiah was taken care of.
 
 
-**[Jeremiah 38:5-6](/bible/jeremiah/38#v5)**  *[[1:01:20](https://www.youtube.com/watch?v=PX8oxvxj084&t=3680s)]*
+**[Jeremiah 38:5-6](/bible/jeremiah/38#v5)**  *[[1:01:35](https://www.youtube.com/watch?v=PX8oxvxj084&t=3695s)]*
 
 > <sup>[5](/bible/jeremiah/38#v5)</sup> Then Zedekiah the king said, Behold, he is in your hand: for the king is not he that can do any thing against you.
 >
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - so Jeremiah sunk in the mire: I want you to understand: who wants Jeremiah's life? You all want to be him. You all signed up for it. We all did. There was no water down it; it was mud. What do you think was in mud? Feces, pee. You think that's what he signed up for? You know that's what you all signed up for? Do you all understand that's what you signed up for? If you uncertain, say you're uncertain.
 
 
-**[Jeremiah 1:4-10](/bible/jeremiah/1#v4)**  *[[1:05:46](https://www.youtube.com/watch?v=PX8oxvxj084&t=3946s)]*
+**[Jeremiah 1:4-10](/bible/jeremiah/1#v4)**  *[[1:06:30](https://www.youtube.com/watch?v=PX8oxvxj084&t=3990s)]*
 
 > <sup>[4](/bible/jeremiah/1#v4)</sup> Then the word of the Lord came unto me, saying,
 >
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - to root out, and to pull down, and to destroy: By this time Babylon was done encroaching on them. Babylon was already inhabiting where we were known as northern kingdom by that time, so they was on our heels. He said, Jeremiah, I set thee to be over the nations. That's us today: to root up, to pull down, to destroy, and to plant, and to re-establish back up God's will. To root out, to pull down: you're going to get resistance. We just read that Jeremiah went into a pit. There's going to be resistance.
 
 
-**[Matthew 13:54-58](/bible/matthew/13#v54)**  *[[1:10:04](https://www.youtube.com/watch?v=PX8oxvxj084&t=4204s)]*
+**[Matthew 13:54-58](/bible/matthew/13#v54)**  *[[1:10:28](https://www.youtube.com/watch?v=PX8oxvxj084&t=4228s)]*
 
 > <sup>[54](/bible/matthew/13#v54)</sup> And when he was come into his own country, he taught them in their synagogue, insomuch that they were astonished, and said, Whence hath this man this wisdom, and these mighty works?
 >
@@ -293,7 +293,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - And he did not many mighty works there because of their unbelief: He did not works there because the people did not believe. The people of his own city, who he raised up around, did not believe him. They didn't want to hear what he had to say. People he's supposed to be close with, they all turned on him. You know how bitter that must be, to be there, and you in your city, you're like, oh, that's Mr. So-and-so. You know everybody, and they all know you. And then now all these people are turning against you, and all this for the Lord's sake. He's like, I gotta, I'm out, doing someplace else. These people don't want to hear the word.
 
 
-**[Matthew 10:16-18](/bible/matthew/10#v16)**  *[[1:17:10](https://www.youtube.com/watch?v=PX8oxvxj084&t=4630s)]*
+**[Matthew 10:16-18](/bible/matthew/10#v16)**  *[[1:17:50](https://www.youtube.com/watch?v=PX8oxvxj084&t=4670s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -306,14 +306,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 > <sup>[18](/bible/matthew/10#v18)</sup> And ye shall be brought before governors and kings for my sake, for a testimony against them and the Gentiles.
 
 
-**[Matthew 10:7](/bible/matthew/10#v7)**  *[[1:19:38](https://www.youtube.com/watch?v=PX8oxvxj084&t=4778s)]*
+**[Matthew 10:7](/bible/matthew/10#v7)**  *[[1:19:46](https://www.youtube.com/watch?v=PX8oxvxj084&t=4786s)]*
 
 > <sup>[7](/bible/matthew/10#v7)</sup> And as ye go, preach, saying, The kingdom of heaven is at hand.
 
 - And as ye go, preach, saying, The kingdom of heaven is at hand: So what do you think he was doing? You think the Herodians didn't hear them? He said, I'm sending you as sheep out in the midst of wolves. You're going the streets today, you're gonna be in front of police, FBI, CIA, gang members, the sodomite crews, the church, and we got to operate different. We can't be carnal. We're the sheep, and those are the wolves out there. And get ready, they're going to beat you.
 
 
-**[Matthew 10:19-22](/bible/matthew/10#v19)**  *[[1:20:30](https://www.youtube.com/watch?v=PX8oxvxj084&t=4830s)]*
+**[Matthew 10:19-22](/bible/matthew/10#v19)**  *[[1:20:41](https://www.youtube.com/watch?v=PX8oxvxj084&t=4841s)]*
 
 > <sup>[19](/bible/matthew/10#v19)</sup> But when they deliver you up, take no thought how or what ye shall speak: for it shall be given you in that same hour what ye shall speak.
 >
@@ -330,14 +330,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - but he that endureth to the end shall be saved: You're gonna be hated. Everybody going to hate you. Everybody's not going to like you. Everybody's going to hate your guts for this truth, but if you can endure, the kingdom is yours.
 
 
-**[Matthew 10:36](/bible/matthew/10#v36)**  *[[1:23:13](https://www.youtube.com/watch?v=PX8oxvxj084&t=4993s)]*
+**[Matthew 10:36](/bible/matthew/10#v36)**  *[[1:23:49](https://www.youtube.com/watch?v=PX8oxvxj084&t=5029s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
 - a man's foes shall be they of his own household: That's why he said in the same chapter, a man's foes shall be they of his own household. Imagine them talking, preaching this gospel, and saying that this kingdom is going to fall: all you wicked priests, and what you're teaching is going to fall. All this is going to be undermined. They were doing the same thing Jeremiah was doing. We're doing the same thing they were doing. So if you're doing the same thing, you kind of got to expect the same results.
 
 
-**[Jeremiah 1:17-19](/bible/jeremiah/1#v17)**  *[[1:24:08](https://www.youtube.com/watch?v=PX8oxvxj084&t=5048s)]*
+**[Jeremiah 1:17-19](/bible/jeremiah/1#v17)**  *[[1:24:53](https://www.youtube.com/watch?v=PX8oxvxj084&t=5093s)]*
 
 > <sup>[17](/bible/jeremiah/1#v17)</sup> Thou therefore gird up thy loins, and arise, and speak unto them all that I command thee: be not dismayed at their faces, lest I confound thee before them.
 
@@ -352,7 +352,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - they shall not prevail against thee: So he's telling you already: listen, they're gonna fight you. People gonna throw you in prison, they're gonna try to kill you, murder you, put you to death. He's telling you they're gonna fight against you, so prepare yourself. This is the bitter part of what we're swallowing. All those good times when we get together and we take photos, I said, okay, let's see if you ready. Let's see if you can keep that energy. Let's see when it pop off, or are you running and leaving everybody behind?
 
 
-**[Matthew 16:24-28](/bible/matthew/16#v24)**  *[[1:28:20](https://www.youtube.com/watch?v=PX8oxvxj084&t=5300s)]*
+**[Matthew 16:24-28](/bible/matthew/16#v24)**  *[[1:29:38](https://www.youtube.com/watch?v=PX8oxvxj084&t=5378s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
@@ -373,7 +373,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - There be some standing here, which shall not taste of death: In that time period, he was referring to returning after three days, after he died, and he came back. Some people think there's people live from back then till now. No.
 
 
-**[Philippians 3:7-9](/bible/philippians/3#v7)**  *[[1:32:56](https://www.youtube.com/watch?v=PX8oxvxj084&t=5576s)]*
+**[Philippians 3:7-9](/bible/philippians/3#v7)**  *[[1:33:22](https://www.youtube.com/watch?v=PX8oxvxj084&t=5602s)]*
 
 > <sup>[7](/bible/philippians/3#v7)</sup> But what things were gain to me, those I counted loss for Christ.
 >
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 > <sup>[9](/bible/philippians/3#v9)</sup> And be found in him, not having mine own righteousness, which is of the law, but that which is through the faith of Christ, the righteousness which is of God by faith:
 
 
-**[2 Corinthians 11:23](/bible/2-corinthians/11#v23)**  *[[1:36:29](https://www.youtube.com/watch?v=PX8oxvxj084&t=5789s)]*
+**[2 Corinthians 11:23](/bible/2-corinthians/11#v23)**  *[[1:36:55](https://www.youtube.com/watch?v=PX8oxvxj084&t=5815s)]*
 
 > <sup>[23](/bible/2-corinthians/11#v23)</sup> Are they ministers of Christ? (I speak as a fool) I am more; in labours more abundant, in stripes above measure, in prisons more frequent, in deaths oft.
 
@@ -402,14 +402,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - they cast them into prison: Stop. Wait a second. What struck me when I read this was the cities they went over. And then after all that, when he went through these streets, they got beat.
 
 
-**[2 Corinthians 11:24](/bible/2-corinthians/11#v24)**  *[[1:41:42](https://www.youtube.com/watch?v=PX8oxvxj084&t=6102s)]*
+**[2 Corinthians 11:24](/bible/2-corinthians/11#v24)**  *[[1:42:08](https://www.youtube.com/watch?v=PX8oxvxj084&t=6128s)]*
 
 > <sup>[24](/bible/2-corinthians/11#v24)</sup> Of the Jews five times received I forty stripes save one.
 
 - Of the Jews five times received I forty stripes save one: Of his own people. He got beat by the heathens, and then when he got around to Jews, he got beat. How many times? Five times he received 40 stripes. Five times 40 is 200, minus one: he got 199 lashes by his own people, the Jews. Paul was hauling them off to prison before he converted, and now I'm turning to Christ. I can't go back to Jerusalem like that. You think Paul's walking through Jerusalem freely? Letting this man down in baskets, hiding him: they wanted to kill this man. All those old relationships was all done, finished; wasn't going back to that stuff. That's the price you got to pay. You better count the cost when you say you believe this stuff.
 
 
-**[2 Corinthians 11:25](/bible/2-corinthians/11#v25)**  *[[1:43:32](https://www.youtube.com/watch?v=PX8oxvxj084&t=6212s)]*
+**[2 Corinthians 11:25](/bible/2-corinthians/11#v25)**  *[[1:43:59](https://www.youtube.com/watch?v=PX8oxvxj084&t=6239s)]*
 
 > <sup>[25](/bible/2-corinthians/11#v25)</sup> Thrice was I beaten with rods, once was I stoned, thrice I suffered shipwreck, a night and a day I have been in the deep;
 
@@ -428,21 +428,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
     The law back then, Roman law, was that if anybody escaped, you give your life for their lives. But he wouldn't do it, just because of Paul. Paul wasn't running from his death. Because of their relationship, the respect they have for Paul, they said this man is too honorable to run. Now you on a board in the middle of the sea at night, on a piece of wood, all this for the gospel of this truth. He still have a purpose to serve. If they were to kill Paul out there, do you know many of these books wouldn't have been written? He was in Rome, in prison, writing all these letters. Most High is a massive chess player.
 
 
-**[2 Corinthians 4:17](/bible/2-corinthians/4#v17)**  *[[1:46:17](https://www.youtube.com/watch?v=PX8oxvxj084&t=6377s)]*
+**[2 Corinthians 4:17](/bible/2-corinthians/4#v17)**  *[[1:46:42](https://www.youtube.com/watch?v=PX8oxvxj084&t=6402s)]*
 
 > <sup>[17](/bible/2-corinthians/4#v17)</sup> For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;
 
 - For our light affliction, which is but for a moment: Now you understand why he calls it a light affliction he went through, because he know, for the kingdom, this is a light affliction.
 
 
-**[2 Corinthians 4:9](/bible/2-corinthians/4#v9)**  *[[1:46:17](https://www.youtube.com/watch?v=PX8oxvxj084&t=6377s)]*
+**[2 Corinthians 4:9](/bible/2-corinthians/4#v9)**  *[[1:46:59](https://www.youtube.com/watch?v=PX8oxvxj084&t=6419s)]*
 
 > <sup>[9](/bible/2-corinthians/4#v9)</sup> Persecuted, but not forsaken; cast down, but not destroyed;
 
 - Persecuted, but not forsaken: Now you understand why he says that. Persecuted, but, you know, I'm not forsaken. This stuff is a light affliction. That's how Paul processed what he had to go through, to his death, as a light affliction. Somehow he's able to process that bitter part very well, to me, because it just sounds bitter. In his mind he understood that all I'm going through, this is a light affliction. My death is a light affliction. Paul was looking for his death. He wasn't running from it; he was running to it. But he had to believe that he's going to be rise again. He said, man, there's a crown waiting for me. That's a bad man.
 
 
-**[Romans 5:3-4](/bible/romans/5#v3)**  *[[1:48:05](https://www.youtube.com/watch?v=PX8oxvxj084&t=6485s)]*
+**[Romans 5:3-4](/bible/romans/5#v3)**  *[[1:48:48](https://www.youtube.com/watch?v=PX8oxvxj084&t=6528s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - and experience, hope: It's just an exercise to build your faith. All that you go through is an exercise to build your faith. For what? For a greater trial. A little bit here, and once you conquer that, I got some little more for you to deal with. Right? A little bit more. By that time, Paul: I've been through so much, man, whatever. My faith is strong. I have faith I'm gonna get the kingdom. Oh, so bitter it is.
 
 
-**[Luke 10:1-2](/bible/luke/10#v1)**  *[[1:49:46](https://www.youtube.com/watch?v=PX8oxvxj084&t=6586s)]*
+**[Luke 10:1-2](/bible/luke/10#v1)**  *[[1:50:32](https://www.youtube.com/watch?v=PX8oxvxj084&t=6632s)]*
 
 > <sup>[1](/bible/luke/10#v1)</sup> After these things the Lord appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come.
 >
@@ -462,14 +462,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - pray ye therefore the Lord of the harvest, that he would send forth labourers into his harvest: Do you know something, brothers? I'm telling you something. Do you know we prayed for you all to come here? We pray for you laborers to come into this harvest. Many of you just hear us right now; we was praying. You didn't know that, right? Lord, send them. He sent them. You're that. Now it's time to go to work, laborers. This is the job. We prayed for laborers to come into this body, and the Most High answer to our prayers.
 
 
-**[Luke 9:62](/bible/luke/9#v62)**  *[[1:50:52](https://www.youtube.com/watch?v=PX8oxvxj084&t=6652s)]*
+**[Luke 9:62](/bible/luke/9#v62)**  *[[1:51:54](https://www.youtube.com/watch?v=PX8oxvxj084&t=6714s)]*
 
 > <sup>[62](/bible/luke/9#v62)</sup> And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.
 
 - No man, having put his hand to the plough, and looking back, is fit for the kingdom of God: Okay, we prayed for you, and God sent you all, so you're the laborers that's pushing this plow. If you look back now, you're not fit for the kingdom. You understand? All right, there's no turning back. That's it. We prayed for you, God sent you; that means you approved of God. You're gonna take everything that comes along with this, good and bad. But if you put your hand to that plow and you decide you want to look back, and you don't want to lose your life for his sake, you don't deny yourself, then you ain't fit for the kingdom. Shouldn't have prayed for you. Too late now; you're in it.
 
 
-**[Judges 5:13-18](/bible/judges/5#v13)**  *[[1:52:46](https://www.youtube.com/watch?v=PX8oxvxj084&t=6766s)]*
+**[Judges 5:13-18](/bible/judges/5#v13)**  *[[1:53:32](https://www.youtube.com/watch?v=PX8oxvxj084&t=6812s)]*
 
 > <sup>[13](/bible/judges/5#v13)</sup> Then he made him that remaineth have dominion over the nobles among the people: the Lord made me have dominion over the mighty.
 
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 - Zebulun and Naphtali were a people that jeoparded their lives unto the death: And Zebulun and Naphtali, they jeopardy lives for this truth.
 
 
-**[Luke 14:31-33](/bible/luke/14#v31)**  *[[1:57:05](https://www.youtube.com/watch?v=PX8oxvxj084&t=7025s)]*
+**[Luke 14:31-33](/bible/luke/14#v31)**  *[[1:57:49](https://www.youtube.com/watch?v=PX8oxvxj084&t=7069s)]*
 
 > <sup>[31](/bible/luke/14#v31)</sup> Or what king, going to make war against another king, sitteth not down first, and consulteth whether he be able with ten thousand to meet him that cometh against him with twenty thousand?
 
@@ -525,7 +525,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "bitterness", "sabbath", "the-word"
 
 ## In Closing
 
-*[[1:59:46](https://www.youtube.com/watch?v=PX8oxvxj084&t=7186s)]* All right, but it's a price to pay for it. All right, so I prayed about this. Stay strong in the Lord. All praises.
+*[[1:59:54](https://www.youtube.com/watch?v=PX8oxvxj084&t=7194s)]* All right, but it's a price to pay for it. All right, so I prayed about this. Stay strong in the Lord. All praises.
 
 ---
 

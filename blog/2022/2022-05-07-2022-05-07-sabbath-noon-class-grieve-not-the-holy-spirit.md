@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 
 ## Introduction
 
-*[[5:34](https://www.youtube.com/watch?v=pwXqDCCpemM&t=334s)]* Shalom, everybody. Hope you're doing fine. Hope you're having a blessed Sabbath thus far, everybody here in headquarters, everybody online. Hope everybody's doing fine. I hope everybody enduring the trials and the tribulation in this walk. You all don't give up the fight. I want to go over more healing topics, because a lot of brothers and sisters battling. We're battling our own lust in our members. Is a lot of oppositions and things that we all have to deal with. So that's why I go into these classes. So the class I'm going to touch on today is Grieve Not the Holy Spirit.
+*[[7:02](https://www.youtube.com/watch?v=pwXqDCCpemM&t=422s)]* Shalom, everybody. Hope you're doing fine. Hope you're having a blessed Sabbath thus far, everybody here in headquarters, everybody online. Hope everybody's doing fine. I hope everybody enduring the trials and the tribulation in this walk. You all don't give up the fight. I want to go over more healing topics, because a lot of brothers and sisters battling. We're battling our own lust in our members. Is a lot of oppositions and things that we all have to deal with. So that's why I go into these classes. So the class I'm going to touch on today is Grieve Not the Holy Spirit.
 
 ## Scriptures Opened
 
-**[Ephesians 4:30](/bible/ephesians/4#v30)**  *[[7:25](https://www.youtube.com/watch?v=pwXqDCCpemM&t=445s)]*
+**[Ephesians 4:30](/bible/ephesians/4#v30)**  *[[8:17](https://www.youtube.com/watch?v=pwXqDCCpemM&t=497s)]*
 
 > <sup>[30](/bible/ephesians/4#v30)</sup> And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption.
 
@@ -30,9 +30,9 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - And grieve not the holy Spirit of God: What does it mean to grieve? Meaning, like somebody did something, like your son or your daughter did something wrong. To grieve the holy spirit is the holy spirit in you like, damn, what's wrong with this brother? What's wrong with this sister? They doing the same dumb stuff again. That's the holy spirit in you grieving like, yo, what you doing?
 
 
-*[[9:32](https://www.youtube.com/watch?v=pwXqDCCpemM&t=572s)]* Yo, you all always be confident when you talk. We gods on this earth. So when you speak, when it comes to this Bible, this is your book. So I'm going to go into the holy spirit and explain it.
+*[[10:21](https://www.youtube.com/watch?v=pwXqDCCpemM&t=621s)]* Yo, you all always be confident when you talk. We gods on this earth. So when you speak, when it comes to this Bible, this is your book. So I'm going to go into the holy spirit and explain it.
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[12:12](https://www.youtube.com/watch?v=pwXqDCCpemM&t=732s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[13:09](https://www.youtube.com/watch?v=pwXqDCCpemM&t=789s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and great fear fell upon them which saw them: That's what you all see happening today. Great fear is falling upon everybody that see the Israelites rising up. The nations and them, they're afraid. The government is afraid. The nations understand that.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[16:30](https://www.youtube.com/watch?v=pwXqDCCpemM&t=990s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[16:45](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1005s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -56,23 +56,23 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and Egypt: Why Egypt? Because this is the land of the Israelites' captivity. The Israelites was brought here as slaves. That's why this great city, which is America, is spiritually called Egypt, because the Israelites is here as slaves.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[18:08](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1088s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[18:55](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1135s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
 - and they stood upon their feet: So the reason why you all are here, we all are here, because the spirit of life from God have entered into us. So the spirit of life from God is what? The holy spirit. The holy spirit ain't dwelling in no Christians. The holy spirit is not in or Dollar, T.D. Jakes, none of these lying pastors. You brothers and sisters that have woke up to the truth that you Israel, that the spirit of life from God have entered into you, you all have the holy spirit.
 
 
-*[[19:53](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1193s)]* And this is the same thing that it says in Ezekiel. Can these dead bones live? The valley of dry bone is talking about us. I'm going to show you all the holy ghost or the holy spirit or the spirit from God is nothing new. We always had it. Our forefathers always had it.
+*[[20:00](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1200s)]* And this is the same thing that it says in Ezekiel. Can these dead bones live? The valley of dry bone is talking about us. I'm going to show you all the holy ghost or the holy spirit or the spirit from God is nothing new. We always had it. Our forefathers always had it.
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[20:49](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1249s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[21:01](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1261s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
 - and breathed into his nostrils the breath of life: So when it says he breathe into his nostril the breath of life, the breath of life is going into what? Yes, it is the commandments, but is what also? Is the holy spirit. You cannot have the holy spirit without keeping the commandments. And the holy spirit that Adam had right here, the spirit of God that was dwelling in Adam, that holy spirit, it was on another level. That's why Adam was, he was a god on the earth. He was able to name all the creatures. He had supernatural powers.
 
 
-**[Genesis 6:1-4](/bible/genesis/6#v1)**  *[[22:39](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1359s)]*
+**[Genesis 6:1-4](/bible/genesis/6#v1)**  *[[23:03](https://www.youtube.com/watch?v=pwXqDCCpemM&t=1383s)]*
 
 > <sup>[1](/bible/genesis/6#v1)</sup> And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,
 >
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - when the sons of God came in unto the daughters of men: I heard a doctrine the Christians and them teaches: angel came down from heaven and had sex with the daughters of men. Like, yo, that's not what happened. Is not talking about angels coming down from heaven with their spiritual body and violating women on the earth.
 
 
-**[Jude 1:6](/bible/jude/1#v6)**  *[[36:39](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2199s)]*
+**[Jude 1:6](/bible/jude/1#v6)**  *[[36:57](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2217s)]*
 
 > <sup>[6](/bible/jude/1#v6)</sup> And the angels which kept not their first estate, but left their own habitation, he hath reserved in everlasting chains under darkness unto the judgment of the great day.
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - unto the judgment of the great day: Because the great day is when Christ's return, is destruction. Those of us that left it and don't repent, don't want to come back, they are an everlasting chain until the day of judgment.
 
 
-**[Isaiah 63:10-11](/bible/isaiah/63#v10)**  *[[38:23](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2303s)]*
+**[Isaiah 63:10-11](/bible/isaiah/63#v10)**  *[[38:57](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2337s)]*
 
 > <sup>[10](/bible/isaiah/63#v10)</sup> But they rebelled, and vexed his holy Spirit: therefore he was turned to be their enemy, and he fought against them.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - where is he that put his holy Spirit within him?: Moses had his holy spirit. The holy spirit or the spirit of God is nothing new. And that holy spirit that was in Moses, the Lord took it and put it into all the elders. The Lord said, listen, I'm going to take your spirit, which is what? The holy spirit, and I'm going to divide it amongst these different elders to help you to guide the people. The holy spirit or the holy ghost or the comforter, all of them things you're reading about is talking about what? The spirit of God.
 
 
-**[Daniel 5:11](/bible/daniel/5#v11)**  *[[40:17](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2417s)]*
+**[Daniel 5:11](/bible/daniel/5#v11)**  *[[41:06](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2466s)]*
 
 > <sup>[11](/bible/daniel/5#v11)</sup> There is a man in thy kingdom, in whom is the spirit of the holy gods; and in the days of thy father light and understanding and wisdom, like the wisdom of the gods, was found in him; whom the king Nebuchadnezzar thy father, the king, I say, thy father, made master of the magicians, astrologers, Chaldeans, and soothsayers;
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - made master of the magicians: So he was made master over all the wise men.
 
 
-**[Susanna 1:45](/bible/susanna/1#v45)**  *[[42:16](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2536s)]*
+**[Susanna 1:45](/bible/susanna/1#v45)**  *[[42:49](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2569s)]*
 
 > <sup>[45](/bible/susanna/1#v45)</sup> Therefore when she was led to be put to death, the Lord raised up the holy spirit of a young youth, whose name was Daniel:
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - the Lord raised up the holy spirit of a young youth: The holy spirit of God enter into Daniel. So the holy spirit been around from the beginning. These Christians be running around talking about, ah, we got the holy spirit. Have you been water baptized? You got the holy spirit. When they got the holy spirit they start talking in mumbo jumbo, blah, blah, blah. What the hell that means? I think deep down you Christians know you faking it, and you stupid as hell.
 
 
-**[Wisdom of Solomon 9:15-17](/bible/wisdom-of-solomon/9#v15)**  *[[44:56](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2696s)]*
+**[Wisdom of Solomon 9:15-17](/bible/wisdom-of-solomon/9#v15)**  *[[45:15](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2715s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/9#v15)</sup> For the corruptible body presseth down the soul, and the earthy tabernacle weigheth down the mind that museth upon many things.
 >
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and send thy Holy Spirit from above?: That's the way how you get wisdom. The Lord have to send his holy spirit, and his holy spirit got to come and dwell in you. That's why you learning that Jesus Christ is black. You learning that you are an Israelite. Guess what? That's wisdom. The holy spirit have to come and dwell in you for you to understand that.
 
 
-**[Wisdom of Solomon 7:25-27](/bible/wisdom-of-solomon/7#v25)**  *[[48:57](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2937s)]*
+**[Wisdom of Solomon 7:25-27](/bible/wisdom-of-solomon/7#v25)**  *[[49:14](https://www.youtube.com/watch?v=pwXqDCCpemM&t=2954s)]*
 
 > <sup>[25](/bible/wisdom-of-solomon/7#v25)</sup> For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her.
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and in all ages entering into holy souls: It says that she enter into holy souls. Holy souls like who? Holy souls like Moses, holy soul like Elijah, holy souls like Daniel. Wisdom, or the holy spirit, it enter into them.
 
 
-**[Acts 7:51](/bible/acts/7#v51)**  *[[52:30](https://www.youtube.com/watch?v=pwXqDCCpemM&t=3150s)]*
+**[Acts 7:51](/bible/acts/7#v51)**  *[[54:33](https://www.youtube.com/watch?v=pwXqDCCpemM&t=3273s)]*
 
 > <sup>[51](/bible/acts/7#v51)</sup> Ye stiffnecked and uncircumcised in heart and ears, ye do always resist the Holy Ghost: as your fathers did, so do ye.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - as your fathers did, so do ye: They was rejecting Christ. They was rejecting what the Bible was saying. They was rejecting the prophecies. So the holy ghost is the keeping of the commandments. The holy ghost is wisdom. All of these things go hand in hand. It's all combined in one.
 
 
-**[John 14:15-21](/bible/john/14#v15)**  *[[58:40](https://www.youtube.com/watch?v=pwXqDCCpemM&t=3520s)]*
+**[John 14:15-21](/bible/john/14#v15)**  *[[59:02](https://www.youtube.com/watch?v=pwXqDCCpemM&t=3542s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
@@ -227,7 +227,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and will manifest myself to him: He mean, I'm gonna put my spirit on him, because Christ is also known as what? Wisdom. That's what he mean by I'm gonna manifest myself unto him.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:09:15](https://www.youtube.com/watch?v=pwXqDCCpemM&t=4155s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[1:09:41](https://www.youtube.com/watch?v=pwXqDCCpemM&t=4181s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -236,14 +236,14 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and bring all things to your remembrance: That's why I asked you brothers, do you have the holy spirit? The answer is yes. Why? Because you're remembering that you're an Israelite. So you have the holy spirit. The holy spirit is dwelling on every last one of you brothers and sisters that know you are an Israelite and you keep in the laws.
 
 
-**[Ephesians 4:30](/bible/ephesians/4#v30)**  *[[1:11:48](https://www.youtube.com/watch?v=pwXqDCCpemM&t=4308s)]*
+**[Ephesians 4:30](/bible/ephesians/4#v30)**  *[[1:12:19](https://www.youtube.com/watch?v=pwXqDCCpemM&t=4339s)]*
 
 > <sup>[30](/bible/ephesians/4#v30)</sup> And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption.
 
 - And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption: So everybody inside, you understand what the holy spirit of God is. The Bible says don't grieve that holy spirit, because you are sealed with that holy spirit until when? Until the day when the Lord returned.
 
 
-**[Wisdom of Solomon 1:1-7](/bible/wisdom-of-solomon/1#v1)**  *[[1:12:42](https://www.youtube.com/watch?v=pwXqDCCpemM&t=4362s)]*
+**[Wisdom of Solomon 1:1-7](/bible/wisdom-of-solomon/1#v1)**  *[[1:13:12](https://www.youtube.com/watch?v=pwXqDCCpemM&t=4392s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/1#v1)</sup> Love righteousness, ye that be judges of the earth: think of the Lord with a good (heart,) and in simplicity of heart seek him.
 
@@ -296,7 +296,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 > <sup>[7](/bible/wisdom-of-solomon/1#v7)</sup> For the Spirit of the Lord filleth the world: and that which containeth all things hath knowledge of the voice.
 
 
-**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:34:39](https://www.youtube.com/watch?v=pwXqDCCpemM&t=5679s)]*
+**[Mark 7:21-23](/bible/mark/7#v21)**  *[[1:35:12](https://www.youtube.com/watch?v=pwXqDCCpemM&t=5712s)]*
 
 > <sup>[21](/bible/mark/7#v21)</sup> For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,
 
@@ -309,14 +309,14 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - All these evil things come from within, and defile the man: All these things is what defile you. That's why the holy spirit is no longer want to dwell in you.
 
 
-**[Matthew 12:36](/bible/matthew/12#v36)**  *[[1:36:29](https://www.youtube.com/watch?v=pwXqDCCpemM&t=5789s)]*
+**[Matthew 12:36](/bible/matthew/12#v36)**  *[[1:36:42](https://www.youtube.com/watch?v=pwXqDCCpemM&t=5802s)]*
 
 > <sup>[36](/bible/matthew/12#v36)</sup> But I say unto you, That every idle word that men shall speak, they shall give account thereof in the day of judgment.
 
 - every idle word that men shall speak, they shall give account thereof in the day of judgment: It says speak evil of no man. That's the law. Right now, when you go on YouTube, as I said, you will see a bunch of people speaking evil. They speaking evil about Bishop. The Bible says in the day of judgment, everybody gonna have to pay for every idle word that they speak, man.
 
 
-**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:37:30](https://www.youtube.com/watch?v=pwXqDCCpemM&t=5850s)]*
+**[2 Peter 2:10](/bible/2-peter/2#v10)**  *[[1:38:17](https://www.youtube.com/watch?v=pwXqDCCpemM&t=5897s)]*
 
 > <sup>[10](/bible/2-peter/2#v10)</sup> But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities.
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - they are not afraid to speak evil of dignities: When he says dignities, is talking about the leaders. Our forefathers was not afraid to speak against Moses. Moses bring us here to die. Moses, you ain't right. Moses want to set himself king over us.
 
 
-**[Wisdom of Solomon 1:8-13](/bible/wisdom-of-solomon/1#v8)**  *[[1:42:24](https://www.youtube.com/watch?v=pwXqDCCpemM&t=6144s)]*
+**[Wisdom of Solomon 1:8-13](/bible/wisdom-of-solomon/1#v8)**  *[[1:42:58](https://www.youtube.com/watch?v=pwXqDCCpemM&t=6178s)]*
 
 > <sup>[8](/bible/wisdom-of-solomon/1#v8)</sup> Therefore he that speaketh unrighteous things cannot be hid: neither shall vengeance, when it punisheth, pass by him.
 
@@ -364,14 +364,14 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - For God made not death: The Lord didn't want to kill you, but he will kill you don't get your stuff together.
 
 
-**[Sirach 4:11](/bible/sirach/4#v11)**  *[[1:48:32](https://www.youtube.com/watch?v=pwXqDCCpemM&t=6512s)]*
+**[Sirach 4:11](/bible/sirach/4#v11)**  *[[1:49:49](https://www.youtube.com/watch?v=pwXqDCCpemM&t=6589s)]*
 
 > <sup>[11](/bible/sirach/4#v11)</sup> Wisdom exalteth her children, and layeth hold of them that seek her.
 
 - Wisdom exalteth her children: Meaning as you learn wisdom, you're gonna be exalted. People could be like, yo, this brother, he got wisdom. God have given him the wisdom. The way how he explained the scriptures, it's plain. I could understand it. I could tell that this man have wisdom of God. The holy spirit is dwelling in him. And that's what wisdom is too. Wisdom is the holy spirit.
 
 
-**[Sirach 4:17](/bible/sirach/4#v17)**  *[[1:50:22](https://www.youtube.com/watch?v=pwXqDCCpemM&t=6622s)]*
+**[Sirach 4:17](/bible/sirach/4#v17)**  *[[1:50:19](https://www.youtube.com/watch?v=pwXqDCCpemM&t=6619s)]*
 
 > <sup>[17](/bible/sirach/4#v17)</sup> For at the first she will walk with him by crooked ways, and bring fear and dread upon him, and torment him with her discipline, until she may trust his soul, and try him by her laws.
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - until she may trust his soul, and try him by her laws: Until the holy spirit could trust you. And when the holy spirit is able to trust you, that's when you start growing. When wisdom trusts you, that's when you start growing and she start revealing her secrets to you. But first you got to overcome the things that you're dealing with inside: the hatred, the envy.
 
 
-**[Galatians 5:17-21](/bible/galatians/5#v17)**  *[[2:09:00](https://www.youtube.com/watch?v=pwXqDCCpemM&t=7740s)]*
+**[Galatians 5:17-21](/bible/galatians/5#v17)**  *[[2:10:06](https://www.youtube.com/watch?v=pwXqDCCpemM&t=7806s)]*
 
 > <sup>[17](/bible/galatians/5#v17)</sup> For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.
 
@@ -431,7 +431,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - that they which do such things shall not inherit the kingdom of God: So if you do such things, you're not going to inherit the kingdom of God. And if you do such things, the holy spirit gonna leave you. You murmur, whatever it is, the spirit of God is gonna leave you. You got hatred for each other. I don't like this sister. Listen, in the truth you got to learn to like her. We are not perfect in here, but we're trying to become perfect. And the only way you could become perfect is by dealing with each other.
 
 
-**[Sirach 4:18-21](/bible/sirach/4#v18)**  *[[2:14:39](https://www.youtube.com/watch?v=pwXqDCCpemM&t=8079s)]*
+**[Sirach 4:18-21](/bible/sirach/4#v18)**  *[[2:14:52](https://www.youtube.com/watch?v=pwXqDCCpemM&t=8092s)]*
 
 > <sup>[18](/bible/sirach/4#v18)</sup> Then will she return the straight way unto him, and comfort him, and shew him her secrets.
 
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and there is a shame which is glory and grace: Meaning you get mercy through that shame. What's that shame? That shame like what David went through. David was shame in front of the whole nation of Israel, right? But the Lord had mercy upon him, and he repented of what he did. That's the shame that bringeth mercy and grace.
 
 
-**[2 Corinthians 7:10](/bible/2-corinthians/7#v10)**  *[[2:23:34](https://www.youtube.com/watch?v=pwXqDCCpemM&t=8614s)]*
+**[2 Corinthians 7:10](/bible/2-corinthians/7#v10)**  *[[2:23:49](https://www.youtube.com/watch?v=pwXqDCCpemM&t=8629s)]*
 
 > <sup>[10](/bible/2-corinthians/7#v10)</sup> For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death.
 
@@ -473,7 +473,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - but the sorrow of the world worketh death: The sorrow of the world is that you don't really repent. You ain't changing. You said, you know what, next time I'm making sure I put on a condom, man. You ain't gonna say, yo, I gotta stop committing adultery. You like, next time I'll use two condoms. You don't understand that there is a God. You aren't really trying to stop and change. This truth is about change.
 
 
-**[Psalms 51:9-13](/bible/psalms/51#v9)**  *[[2:25:12](https://www.youtube.com/watch?v=pwXqDCCpemM&t=8712s)]*
+**[Psalms 51:9-13](/bible/psalms/51#v9)**  *[[2:26:24](https://www.youtube.com/watch?v=pwXqDCCpemM&t=8784s)]*
 
 > <sup>[9](/bible/psalms/51#v9)</sup> Hide thy face from my sins, and blot out all mine iniquities.
 
@@ -504,7 +504,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - and sinners shall be converted unto thee: You're gonna be able to go to brothers and sisters that's evil and change them. Say, brothers, listen, man, you gotta change your life, man. Stop selling drugs. Stop killing your people. And they gonna listen, because the spirit of wisdom is on you. So you got that gift where you could change the minds of the people.
 
 
-**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[2:34:54](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9294s)]*
+**[Proverbs 28:13](/bible/proverbs/28#v13)**  *[[2:36:14](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9374s)]*
 
 > <sup>[13](/bible/proverbs/28#v13)</sup> He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.
 
@@ -513,7 +513,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - but whoso confesseth and forsaketh them shall have mercy: You know why the holy spirit left that brother or left that sister? They never confess and forsake whatever they was dealing with. In other words, you never acknowledge your flaws. You never acknowledge you was wrong. You never say, you know what, I was wrong for this. God, forgive me for what I did. A lot of you all, when things happen, especially when it comes to judgments, and we correct you, you end up hating us. You point the finger at everybody else. And when you do that, God take his spirit from you. God took his spirit from you because you never acknowledged what you did wrong.
 
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[2:38:04](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9484s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[2:38:26](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9506s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
@@ -522,7 +522,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 - so, being returned, seek him ten times more: So now you come back. The Bible says you got to seek the Lord 10 times more. Some of you all do evil, we put you out of the school, we bring you back a year or two years after. So now what you got to understand is that sin you committed, God could take his spirit away from you. You gotta go even harder, man. Here you've been put out for adultery, or you did this and you did that, and you just come back in here and sit down and expect us to put you back in the position you was at? Hell's no. You gotta assure us you deserve that. You better go ten times harder. Because usually when you do some evil, that's when the spirit leave, and you could feel it fading.
 
 
-**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[2:41:18](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9678s)]*
+**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[2:41:43](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9703s)]*
 
 > <sup>[14](/bible/1-samuel/16#v14)</sup> But the Spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him.
 
@@ -537,7 +537,7 @@ tags: ["IUIC in the ClassRoom", "gossip", "sabbath", "the-law", "wisdom"]
 
 ## In Closing
 
-*[[2:44:05](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9845s)]* So listen, I'm gonna cut the class short. It's getting late. I didn't see the time, you know, when you're in the spirit.
+*[[2:44:54](https://www.youtube.com/watch?v=pwXqDCCpemM&t=9894s)]* So listen, I'm gonna cut the class short. It's getting late. I didn't see the time, you know, when you're in the spirit.
 
 ---
 

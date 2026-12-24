@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 
 ## Introduction
 
-*[[20:03](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1203s)]* All right, all right, all right. All praises be to the Most High God. Day of Atonement is upon us. Happy Day of Atonement. Which, has it hit here for us yet? I don't think it's not here officially yet, but for those, all their family on the East Coast and everywhere else where it's hit, happy Day of Atonement. What they say, Yom Kippur, same thing. All praises be to the Most High God. This is, I believe, a needed topic in Israel, especially with some of the things that's going on. Things are being said which is old. Nothing's new. We've seen this rhetoric before concerning our Lord and Saviour, especially by them Old Testament Israelites that like to scoff and speak against the Bible.
+*[[20:18](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1218s)]* All right, all right, all right. All praises be to the Most High God. Day of Atonement is upon us. Happy Day of Atonement. Which, has it hit here for us yet? I don't think it's not here officially yet, but for those, all their family on the East Coast and everywhere else where it's hit, happy Day of Atonement. What they say, Yom Kippur, same thing. All praises be to the Most High God. This is, I believe, a needed topic in Israel, especially with some of the things that's going on. Things are being said which is old. Nothing's new. We've seen this rhetoric before concerning our Lord and Saviour, especially by them Old Testament Israelites that like to scoff and speak against the Bible.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[21:03](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1263s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[21:37](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1297s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - That we through patience and comfort of the scriptures might have hope: Might have hope. We're going to reflect on this Bible. We ain't worried about what nobody got to say.
 
 
-**[Romans 3:3-4](/bible/romans/3#v3)**  *[[21:51](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1311s)]*
+**[Romans 3:3-4](/bible/romans/3#v3)**  *[[22:16](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1336s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 
@@ -41,9 +41,9 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - God forbid: No, it's not changing anything. It's not going to change this outcome. It's not going to change what, the Lord and Saviour coming back. It's not going to change Israel rising up. You just might not be one of them. We're going to find out today.
 
 
-*[[22:26](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1346s)]* All right, let's get into the topic. I want to go back and understanding our Lord and Saviour, his sacrifice, his appeasement he made for us. I want to get the old covenant. I'm not going to do this class over old covenant, new covenant, but I do want to touch on these things, because you need this as a basis, and I want y'all to remember these scriptures as we read later on.
+*[[22:46](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1366s)]* All right, let's get into the topic. I want to go back and understanding our Lord and Saviour, his sacrifice, his appeasement he made for us. I want to get the old covenant. I'm not going to do this class over old covenant, new covenant, but I do want to touch on these things, because you need this as a basis, and I want y'all to remember these scriptures as we read later on.
 
-**[Exodus 24:3-8](/bible/exodus/24#v3)**  *[[23:08](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1388s)]*
+**[Exodus 24:3-8](/bible/exodus/24#v3)**  *[[23:21](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1401s)]*
 
 > <sup>[3](/bible/exodus/24#v3)</sup> And Moses came and told the people all the words of the Lord, and all the judgments: and all the people answered with one voice, and said, All the words which the Lord hath said will we do.
 
@@ -103,7 +103,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - His blood be on us, and on our children: What did the people say? His blood be on us, his blood be on us, and on our children. That's just so symbolic, man. I love that, the irony in what we do as a people. Here it is, we knew, we understood his blood's gonna be on us and our children. I want y'all to remember these two passages as we read on.
 
 
-**[Hebrews 9:1-3](/bible/hebrews/9#v1)**  *[[29:59](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1799s)]*
+**[Hebrews 9:1-3](/bible/hebrews/9#v1)**  *[[30:19](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=1819s)]*
 
 > <sup>[1](/bible/hebrews/9#v1)</sup> Then verily the first covenant had also ordinances of divine service, and a worldly sanctuary.
 
@@ -152,9 +152,9 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
     Follow the instructions the Lord gave. Showing that there was a divide between certain rooms in the sanctuary. And what you're seeing here also, when you be watching Esau's movies and they be trying to depict the Israelites, that stuff be so bunk, it'd be so wack. Listen, the sanctuary was decked out. The sanctuary was nice. We read about gold, everything was dope. It wasn't what you'd be seeing in these movies. Some of y'all still got, what's that dude, Charlton Heston, on your mind, man. All right, drop that.
 
 
-*[[35:19](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2119s)]* Some of y'all just get on your phone, man. Nah, man, how about that concordance, man? Take a trip, bro. I'm telling you, man, the old school brothers know what I'm talking about. That concordance will take you on a journey, man. Here it is, you start off looking for one thing and you find yourself all the way over here finding out all types of information, man. I'm telling you, that trip right there, that love of studying, man, we got to get that back.
+*[[35:33](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2133s)]* Some of y'all just get on your phone, man. Nah, man, how about that concordance, man? Take a trip, bro. I'm telling you, man, the old school brothers know what I'm talking about. That concordance will take you on a journey, man. Here it is, you start off looking for one thing and you find yourself all the way over here finding out all types of information, man. I'm telling you, that trip right there, that love of studying, man, we got to get that back.
 
-**[Hebrews 9:4-9](/bible/hebrews/9#v4)**  *[[35:57](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2157s)]*
+**[Hebrews 9:4-9](/bible/hebrews/9#v4)**  *[[36:01](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2161s)]*
 
 > <sup>[4](/bible/hebrews/9#v4)</sup> Which had the golden censer, and the ark of the covenant overlaid round about with gold, wherein was the golden pot that had manna, and Aaron’s rod that budded, and the tables of the covenant;
 >
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - Which was a figure for the time then present: This whole system of things, sacrificing. Here it is, you mess up, you gotta look this turtle dove in his face as you take it to the priest so he can be killed, because he gotta die for something that you did. That is a schoolmaster. Some of y'all don't like cleaning fish, let alone killing the fish. Because you messed up, imagine a lesson that that's teaching us: now this animal has to die because of something that I did. What more should our mind frame be in now, seeing that the Son of God had to die so that we could inherit the kingdom of heaven?
 
 
-**[Hebrews 8:7-10](/bible/hebrews/8#v7)**  *[[39:10](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2350s)]*
+**[Hebrews 8:7-10](/bible/hebrews/8#v7)**  *[[39:28](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2368s)]*
 
 > <sup>[7](/bible/hebrews/8#v7)</sup> For if that first covenant had been faultless, then should no place have been sought for the second.
 >
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
     Your reasonable service.
 
 
-**[Hebrews 9:8-13](/bible/hebrews/9#v8)**  *[[43:50](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2630s)]*
+**[Hebrews 9:8-13](/bible/hebrews/9#v8)**  *[[44:34](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2674s)]*
 
 > <sup>[8](/bible/hebrews/9#v8)</sup> The Holy Ghost this signifying, that the way into the holiest of all was not yet made manifest, while as the first tabernacle was yet standing:
 
@@ -239,16 +239,16 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - For if the blood of bulls and of goats: The blood of bulls and goats, animals. How much more shall the Son of God do? How much more? This is why we got to take this serious. We've been bugging for too long, y'all, and it has a lot to do with us not understanding the Bible. Scripture says a good understanding of all they that do his commandments. Here it is, you can't look at one law and say, nah, I forget that, I ain't trying to do that.
 
 
-*[[46:58](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2818s)]* I don't hold a candle to the bishops, even some of the deacons, but in the little time that I've been in, I've seen a lot, and I've seen a whole lot over and over and over, same M.O. We see brothers come to the understanding of who they are, the glorious understanding of Christ, and then when they get a little understanding under the belt, which they think, they start feeling themselves. All of a sudden now they switch up. They start thinking that they smarter than the words that's written, that they got more understanding than what brought you in. How did that happen? Foolish Galatians, how did that happen? Now all of a sudden you're starting to waver. I don't like what Paul said about the head covering. Some people want to appear more, or look as a Israelite, versus actually being one, and it's sad. They see us on the street corners, and then they see something they don't like, whether it be about marriage, whether it be about multiple wives. There's many things that offend them, the priesthood. All of a sudden now, I don't know about this, Paul's a liar. No, you're making the same grave mistake that's been made by so many before. I've watched brothers come into this strong and then go with that stuff, but I don't know about Paul. Every last one of them died a slow death, meaning denying Christ. Because what happens whenever you now say, man, I don't see the writings of Paul, I don't believe that anymore? What happens? Of course, you know, Galatians, Ephesians, what else is there, you got Corinthians, all that's gone. Titus, Timothy's gone. Romans is out of there. But then you got to get rid of Acts. Yeah, Acts got to go. And when you take Acts away, now you got to get rid of Luke. Oh snap, Peter's is gone now. It's a slow but deadly process that you see them go through, and you try to warn them. I've seen brothers up in here went down this road. Some of them you could snatch up out of it, some of them you can't, because it's something that they are offended by, that Paul said.
+*[[47:21](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=2841s)]* I don't hold a candle to the bishops, even some of the deacons, but in the little time that I've been in, I've seen a lot, and I've seen a whole lot over and over and over, same M.O. We see brothers come to the understanding of who they are, the glorious understanding of Christ, and then when they get a little understanding under the belt, which they think, they start feeling themselves. All of a sudden now they switch up. They start thinking that they smarter than the words that's written, that they got more understanding than what brought you in. How did that happen? Foolish Galatians, how did that happen? Now all of a sudden you're starting to waver. I don't like what Paul said about the head covering. Some people want to appear more, or look as a Israelite, versus actually being one, and it's sad. They see us on the street corners, and then they see something they don't like, whether it be about marriage, whether it be about multiple wives. There's many things that offend them, the priesthood. All of a sudden now, I don't know about this, Paul's a liar. No, you're making the same grave mistake that's been made by so many before. I've watched brothers come into this strong and then go with that stuff, but I don't know about Paul. Every last one of them died a slow death, meaning denying Christ. Because what happens whenever you now say, man, I don't see the writings of Paul, I don't believe that anymore? What happens? Of course, you know, Galatians, Ephesians, what else is there, you got Corinthians, all that's gone. Titus, Timothy's gone. Romans is out of there. But then you got to get rid of Acts. Yeah, Acts got to go. And when you take Acts away, now you got to get rid of Luke. Oh snap, Peter's is gone now. It's a slow but deadly process that you see them go through, and you try to warn them. I've seen brothers up in here went down this road. Some of them you could snatch up out of it, some of them you can't, because it's something that they are offended by, that Paul said.
 
-**[2 Peter 3:15](/bible/2-peter/3#v15)**  *[[50:09](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3009s)]*
+**[2 Peter 3:15](/bible/2-peter/3#v15)**  *[[50:24](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3024s)]*
 
 > <sup>[15](/bible/2-peter/3#v15)</sup> And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
 
 - Even as our beloved brother Paul also according to the wisdom given unto him hath written unto you: First and Second Peter's is gone if you don't be careful. Brothers and sisters, you gonna find yourself, especially if you're listening to folks who's teaching this rhetoric, it's heresy, period. Point blank, it's heresy. You'll find yourself reading from the LeBron James Version Bible. You got 23 chapters, that's it. You gon' find yourself up here really trying to figure out, man, what is what? So what's next? What happens now? It's sad, but it's real. This is why you must stay girded.
 
 
-**[Hebrews 9:14-28](/bible/hebrews/9#v14)**  *[[50:57](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3057s)]*
+**[Hebrews 9:14-28](/bible/hebrews/9#v14)**  *[[51:16](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3076s)]*
 
 > <sup>[14](/bible/hebrews/9#v14)</sup> How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?
 
@@ -307,14 +307,14 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - Shall he appear the second time without sin unto salvation: What we got to understand is, for you to look for any other sacrifice shows you do not believe. You do not believe on the Lord.
 
 
-**[Acts 21:26](/bible/acts/21#v26)**  *[[58:25](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3505s)]*
+**[Acts 21:26](/bible/acts/21#v26)**  *[[58:46](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3526s)]*
 
 > <sup>[26](/bible/acts/21#v26)</sup> Then Paul took the men, and the next day purifying himself with them entered into the temple, to signify the accomplishment of the days of purification, until that an offering should be offered for every one of them.
 
 - Then Paul took the men, and the next day purifying himself with them entered into the temple: People get tripped up because they say, well, Paul, he sacrificed. He sacrificed back then, and Christ had already died and risen again. Paul made a sacrifice, you're right. Why was this done?
 
 
-**[Acts 21:18-20](/bible/acts/21#v18)**  *[[59:21](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3561s)]*
+**[Acts 21:18-20](/bible/acts/21#v18)**  *[[59:51](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3591s)]*
 
 > <sup>[18](/bible/acts/21#v18)</sup> And the day following Paul went in with us unto James; and all the elders were present.
 
@@ -346,7 +346,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
     They checked out. They checked out.
 
 
-**[1 Corinthians 7:18](/bible/1-corinthians/7#v18)**  *[[1:04:15](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3855s)]*
+**[1 Corinthians 7:18](/bible/1-corinthians/7#v18)**  *[[1:02:04](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3724s)]*
 
 > <sup>[18](/bible/1-corinthians/7#v18)</sup> Is any man called being circumcised? let him not become uncircumcised. Is any called in uncircumcision? let him not be circumcised.
 
@@ -355,7 +355,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - Is any man called being circumcised: You were raised under the sacrificial law, and that's all, that's what you knew. You were called, you now understand Christ, right? The temple is still standing. He's instructed you, listen, continue doing what you're doing. Why? Because the temple is still there. Was it evil for them to go and do the sacrifice? No, because they understood, as the prophecy stated.
 
 
-**[Luke 21:5-6](/bible/luke/21#v5)**  *[[1:05:13](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3913s)]*
+**[Luke 21:5-6](/bible/luke/21#v5)**  *[[1:05:38](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3938s)]*
 
 > <sup>[5](/bible/luke/21#v5)</sup> And as some spake of the temple, how it was adorned with goodly stones and gifts, he said,
 
@@ -366,7 +366,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - There shall not be left one stone upon another, that shall not be thrown down: He told us the day was going to come when the temple was going to be no more. What happened in 70 A.D.? Titus and Vespasian, they sacked Jerusalem, forced us into slavery, murdered us, killed us, stole everything that was ours. This was the beginning of our culture being stolen, the beginning of identity theft. They stole everything, destroyed everything. We were forced out. He told us to flee to the mountains, and that's what we did. When you see Jerusalem surrounded with armies, you better get up out of there. Well, guess what, the day came that nobody was sacrificing anymore. You would have no choice but to lean on Christ now, meaning what? You understand the true sacrifice. Paul understood the true sacrifice. This was the schoolmaster, just leading us up unto the Messiah.
 
 
-**[Acts 21:21-24](/bible/acts/21#v21)**  *[[1:06:38](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=3998s)]*
+**[Acts 21:21-24](/bible/acts/21#v21)**  *[[1:07:06](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4026s)]*
 
 > <sup>[21](/bible/acts/21#v21)</sup> And they are informed of thee, that thou teachest all the Jews which are among the Gentiles to forsake Moses, saying that they ought not to circumcise their children, neither to walk after the customs.
 
@@ -389,7 +389,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - But that thou thyself also walkest orderly, and keepest the law: Our people still need this reality check today, because a lot of our people are saying, man, no, he taught not to keep the commandments. Shame on you. You didn't understand.
 
 
-**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[1:09:31](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4171s)]*
+**[2 Peter 3:16](/bible/2-peter/3#v16)**  *[[1:09:40](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4180s)]*
 
 > <sup>[16](/bible/2-peter/3#v16)</sup> As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.
 
@@ -398,7 +398,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - As they do also the other scriptures: Now they start butchering everything else. Now this don't mean that you got to get the book of Enoch, you got to get this book over here of Jasher. They go clearly left, y'all. This is a sad road, but we've seen many people go down this way. It's nothing new.
 
 
-*[[1:11:05](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4265s)]* So here we see that the elders instructed Paul to take this vow to show everybody that he himself walketh orderly and also keeps the law. He keeps the law. That's why he took the vow, and he understood that, what, Christ is the sacrifice. But it's evil if you think that you got to do this to enter the kingdom of heaven. Some of y'all saying it's the law, it's the law, you got to sacrifice now. How did we get to this point? Same thing, brothers come out of Christianity. Lest you be baptized by the Father, the Son and the Holy Spirit, right, you cannot be saved. You getting wet, bro. You wet. I took a shower this morning. Y'all see that video? She came back up like she was trying to model for Victoria's Secret. What did the water do? So she good now, huh? She good. Okay. But the brother that's putting the work, that's doing what God said, oh no, he can't make it till he get wet.
+*[[1:11:21](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4281s)]* So here we see that the elders instructed Paul to take this vow to show everybody that he himself walketh orderly and also keeps the law. He keeps the law. That's why he took the vow, and he understood that, what, Christ is the sacrifice. But it's evil if you think that you got to do this to enter the kingdom of heaven. Some of y'all saying it's the law, it's the law, you got to sacrifice now. How did we get to this point? Same thing, brothers come out of Christianity. Lest you be baptized by the Father, the Son and the Holy Spirit, right, you cannot be saved. You getting wet, bro. You wet. I took a shower this morning. Y'all see that video? She came back up like she was trying to model for Victoria's Secret. What did the water do? So she good now, huh? She good. Okay. But the brother that's putting the work, that's doing what God said, oh no, he can't make it till he get wet.
 
 **[Galatians 3:1-3](/bible/galatians/3#v1)**  *[[1:12:47](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4367s)]*
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 - Are ye now made perfect by the flesh: You begun in the spirit of Christ, now you made perfect through animal sacrifice? Oh foolish Galatians. Brothers and sisters, now you want to go back to sacrificing? What's wrong with you? We can't allow this spirit to come on us, family. We cannot allow it.
 
 
-**[1 John 2:1](/bible/1-john/2#v1)**  *[[1:15:20](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4520s)]*
+**[1 John 2:1](/bible/1-john/2#v1)**  *[[1:15:57](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4557s)]*
 
 > <sup>[1](/bible/1-john/2#v1)</sup> My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous:
 
@@ -434,7 +434,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose"]
 
 <div class="reading">
 
-Reading from A definition of propitiation  *[[1:16:50](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4610s)]*
+Reading from A definition of propitiation  *[[1:17:14](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4634s)]*
 
 > The act of gaining or regaining the favor, a good will of someone or something.
 >
@@ -443,7 +443,7 @@ Reading from A definition of propitiation  *[[1:16:50](https://www.youtube.com/w
 </div>
 
 
-**[1 John 2:2](/bible/1-john/2#v2)**  *[[1:17:22](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4642s)]*
+**[1 John 2:2](/bible/1-john/2#v2)**  *[[1:17:49](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4669s)]*
 
 > <sup>[2](/bible/1-john/2#v2)</sup> And he is the propitiation for our sins: and not for ours only, but also for the sins of the whole world.
 
@@ -452,7 +452,7 @@ Reading from A definition of propitiation  *[[1:16:50](https://www.youtube.com/w
 - But also for the sins of the whole world: All of Israel. All of Israel benefited from Christ giving his life for his people. He is the appeasement for our sins. Who the hell are you to want to go back to animal sacrifice, brothers, sisters?
 
 
-**[2 Corinthians 12:6-9](/bible/2-corinthians/12#v6)**  *[[1:18:22](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4702s)]*
+**[2 Corinthians 12:6-9](/bible/2-corinthians/12#v6)**  *[[1:18:25](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4705s)]*
 
 > <sup>[6](/bible/2-corinthians/12#v6)</sup> For though I would desire to glory, I shall not be a fool; for I will say the truth: but now I forbear, lest any man should think of me above that which he seeth me to be, or that he heareth of me.
 >
@@ -471,7 +471,7 @@ Reading from A definition of propitiation  *[[1:16:50](https://www.youtube.com/w
 - That the power of Christ may rest upon me: We got to make sure that we lean on our Lord and Saviour. By doing that, guess what, we gonna make it, y'all. We gonna make the kingdom. We just can't give up. Don't find yourself sliding backwards, going back, thinking you gotta go cut up a turtle dove, you and your backyard, killing pigeons. What's wrong with you? What's wrong with you?
 
 
-**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[1:20:39](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4839s)]*
+**[Hebrews 2:1](/bible/hebrews/2#v1)**  *[[1:21:06](https://www.youtube.com/watch?v=lMnOP6IRhhw&t=4866s)]*
 
 > <sup>[1](/bible/hebrews/2#v1)</sup> Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip.
 

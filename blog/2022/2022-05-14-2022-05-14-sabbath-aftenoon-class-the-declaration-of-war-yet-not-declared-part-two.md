@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 
 ## Introduction
 
-*[[8:00](https://www.youtube.com/watch?v=cAk9sWisR-8&t=480s)]* Shalom. All praise to the Most High. Happy Sabbath, my brothers. Happy Sabbath, sisters. Happy Sabbath to our brothers and sisters that are following online. We're going to continue with our class from last week, The Declaration of War, Yet Not Declared. I think I want to explain that again in terms of the title. But I first like to again give thanks to the Father for sending his Son. He sacrificed his Son for us to be redeemed. I'm going to read two scriptures before I even get into that.
+*[[8:27](https://www.youtube.com/watch?v=cAk9sWisR-8&t=507s)]* Shalom. All praise to the Most High. Happy Sabbath, my brothers. Happy Sabbath, sisters. Happy Sabbath to our brothers and sisters that are following online. We're going to continue with our class from last week, The Declaration of War, Yet Not Declared. I think I want to explain that again in terms of the title. But I first like to again give thanks to the Father for sending his Son. He sacrificed his Son for us to be redeemed. I'm going to read two scriptures before I even get into that.
 
 ## Scriptures Opened
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - to do thy will, O God: What was the will that Christ had to do? He came to do the will of the Most High. What was the will of the Most High? To die for the children of Israel. That's what it was.
 
 
-**[Luke 22:42](/bible/luke/22#v42)**  *[[12:44](https://www.youtube.com/watch?v=cAk9sWisR-8&t=764s)]*
+**[Luke 22:42](/bible/luke/22#v42)**  *[[12:54](https://www.youtube.com/watch?v=cAk9sWisR-8&t=774s)]*
 
 > <sup>[42](/bible/luke/22#v42)</sup> Saying, Father, if thou be willing, remove this cup from me: nevertheless not my will, but thine, be done.
 
@@ -43,14 +43,14 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - but thine, be done: But while he thought about that, he remembered. He said, you know what, I was sent to die for the Israelites, so you know what, I'm going to go through this. That's the reason why the punishment is going to be so much hell on those of us that disobey Christ.
 
 
-**[John 3:16](/bible/john/3#v16)**  *[[16:15](https://www.youtube.com/watch?v=cAk9sWisR-8&t=975s)]*
+**[John 3:16](/bible/john/3#v16)**  *[[16:47](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1007s)]*
 
 > <sup>[16](/bible/john/3#v16)</sup> For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.
 
 - that whosoever believeth in him: Whosoever is the same people that Moses dealt with, when you go back into the book of Numbers. When you read two verses above what we read, it makes reference to Moses. And as Moses lifted up the serpent in the wilderness: as, meaning we need to go back and find out what it was talking about.
 
 
-**[Numbers 21:6-9](/bible/numbers/21#v6)**  *[[17:17](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1037s)]*
+**[Numbers 21:6-9](/bible/numbers/21#v6)**  *[[17:35](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1055s)]*
 
 > <sup>[6](/bible/numbers/21#v6)</sup> And the Lord sent fiery serpents among the people, and they bit the people; and much people of Israel died.
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - when he beheld the serpent of brass: Because who was the serpent held up to? The Israelites. Why was it held up to the Israelites? Because Israel sinned and Israel was dying. So the people was looking for a symbol of salvation; that's the point. And they prayed to Moses to get that symbol of salvation, and the Lord told them to build that serpent of brass, and all the things they had to do was look up to it and they would be saved, they will be healed. That's what this is saying.
 
 
-**[John 3:14-16](/bible/john/3#v14)**  *[[22:31](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1351s)]*
+**[John 3:14-16](/bible/john/3#v14)**  *[[22:47](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1367s)]*
 
 > <sup>[14](/bible/john/3#v14)</sup> And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up:
 
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - should not perish, but have everlasting life: Should not die like we was reading in Numbers. But he shall live; but on this life you're gonna have everlasting life if we repent. That's what John 3:16 was all about. This was a conversation between two Israelites, Nicodemus and Christ. That's why the Bible is our book and ain't got nothing to do with the nations.
 
 
-**[1 Kings 8:44-50](/bible/1-kings/8#v44)**  *[[25:40](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1540s)]*
+**[1 Kings 8:44-50](/bible/1-kings/8#v44)**  *[[25:52](https://www.youtube.com/watch?v=cAk9sWisR-8&t=1552s)]*
 
 > <sup>[44](/bible/1-kings/8#v44)</sup> If thy people go out to battle against their enemy, whithersoever thou shalt send them, and shall pray unto the Lord toward the city which thou hast chosen, and toward the house that I have built for thy name:
 >
@@ -125,17 +125,17 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - that they may have compassion on them: So the Most High is gonna make sure that we get this job done. Now the Most High is showing signs and wonders all over this earth that he's ready to make moves, and we better be on the right side of the Most High. I'm not kidding when I say that.
 
 
-*[[40:04](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2404s)]* **The Declaration of War** — Like I said, talking about the title. The title was The Declaration of War, because war has been declared against us. Has been declared against our fathers, our mothers, sons and daughters, anything about us. War has been declared to destroy us, to keep us in slavery, because that's the whole objective as to why they even brought us over here. We need to understand that we are not like the other nations, we are not like the other people. We are a special people; the Most High set us apart. But if we don't want to be what God made us, the Lord is going to discard us, and we're going to die with our enemies, the ones of us that's stupid enough to do that.
+*[[40:21](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2421s)]* **The Declaration of War** — Like I said, talking about the title. The title was The Declaration of War, because war has been declared against us. Has been declared against our fathers, our mothers, sons and daughters, anything about us. War has been declared to destroy us, to keep us in slavery, because that's the whole objective as to why they even brought us over here. We need to understand that we are not like the other nations, we are not like the other people. We are a special people; the Most High set us apart. But if we don't want to be what God made us, the Lord is going to discard us, and we're going to die with our enemies, the ones of us that's stupid enough to do that.
 
-*[[43:55](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2635s)]* So war has been declared, and the reason why I had came up with this title, like I said last week was part one, I came up with this title because I thought about what an enemy said, the enemy from the apologetics group. We are an organized nation; there's a big difference. We are an organized nation that the Most High set up. We're not an organization per se, but they use the term organization to demean us, to marginalize us, to relegate us to the corners so that we're not readily seen. So the Edomite said that the Israelite movement is a fractured organization. That's the word he used. This is the nation of Israel, but he relegated the plan of God to a regular movement.
+*[[44:30](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2670s)]* So war has been declared, and the reason why I had came up with this title, like I said last week was part one, I came up with this title because I thought about what an enemy said, the enemy from the apologetics group. We are an organized nation; there's a big difference. We are an organized nation that the Most High set up. We're not an organization per se, but they use the term organization to demean us, to marginalize us, to relegate us to the corners so that we're not readily seen. So the Edomite said that the Israelite movement is a fractured organization. That's the word he used. This is the nation of Israel, but he relegated the plan of God to a regular movement.
 
-*[[46:31](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2791s)]* Fractured, meaning that the older heads are going to hold on to this because they came up through the hard times to build it. Like I put that thing up there last week: hard times create strong men, strong men create good times, good times create weak men, and weak men create hard times. So they're looking at us as a strong man. Then the people coming in, they might not have gone through the work that the hardliners did, and said, well, we can buy them off with a gift. A gift can destroy their hearts, and we would separate the elders from the young. That's what he meant when he said fractured organization, because their objective is to fracture off the next generation. It is designed to turn the minds of our next generation, so there is no succession.
+*[[46:55](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2815s)]* Fractured, meaning that the older heads are going to hold on to this because they came up through the hard times to build it. Like I put that thing up there last week: hard times create strong men, strong men create good times, good times create weak men, and weak men create hard times. So they're looking at us as a strong man. Then the people coming in, they might not have gone through the work that the hardliners did, and said, well, we can buy them off with a gift. A gift can destroy their hearts, and we would separate the elders from the young. That's what he meant when he said fractured organization, because their objective is to fracture off the next generation. It is designed to turn the minds of our next generation, so there is no succession.
 
-*[[48:06](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2886s)]* **Yet Not Declared** — So they declared war, but they tell you they still love you. That's what I said: yet not declared, because they didn't come out open and say it. Why are you waiting for them to tell you that something is wrong with your nation? Why are we waiting for the so-called white man to confirm that we was brought over in slave ships, when you can see the results of it? That's what I meant when I said yet not declared, because they're not telling you that they've sent the dope, that they sent the guns, that they sent the murder. They sent gangs and set all of that up, diseases. They did it all, but they ain't gonna tell you that they did it. So war has been levied against us, brothers and sisters. Don't wait for them to tell us. You better recognize what it is.
+*[[48:18](https://www.youtube.com/watch?v=cAk9sWisR-8&t=2898s)]* **Yet Not Declared** — So they declared war, but they tell you they still love you. That's what I said: yet not declared, because they didn't come out open and say it. Why are you waiting for them to tell you that something is wrong with your nation? Why are we waiting for the so-called white man to confirm that we was brought over in slave ships, when you can see the results of it? That's what I meant when I said yet not declared, because they're not telling you that they've sent the dope, that they sent the guns, that they sent the murder. They sent gangs and set all of that up, diseases. They did it all, but they ain't gonna tell you that they did it. So war has been levied against us, brothers and sisters. Don't wait for them to tell us. You better recognize what it is.
 
-*[[50:19](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3019s)]* **Struggle** — In our captivity we learned something called struggle. Struggle is what gives life meaning. Hard times create strong men. Struggle is what gives life meaning, not victory. We know the value of IUIC, we know the value of what we did, because we had to bust our asses for it. Ain't nobody just handed this to us. Somebody just hand you the rank, someone just hand you leadership? No. Got to earn it. You got to strive lawfully for it. When you quit striving lawfully, then they would have beaten you. And once it beat you, you end up in the street with your hands out.
+*[[50:46](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3046s)]* **Struggle** — In our captivity we learned something called struggle. Struggle is what gives life meaning. Hard times create strong men. Struggle is what gives life meaning, not victory. We know the value of IUIC, we know the value of what we did, because we had to bust our asses for it. Ain't nobody just handed this to us. Somebody just hand you the rank, someone just hand you leadership? No. Got to earn it. You got to strive lawfully for it. When you quit striving lawfully, then they would have beaten you. And once it beat you, you end up in the street with your hands out.
 
-**[Micah 4:10](/bible/micah/4#v10)**  *[[54:17](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3257s)]*
+**[Micah 4:10](/bible/micah/4#v10)**  *[[54:41](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3281s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - and thou shalt go even to Babylon; there shalt thou be delivered: Then shall Israel be delivered. We weren't delivered in Babylon per se, in the real kingdom of Babylon. We were delivered and we went right into another captivity. This is talking about today. We're going to be delivered from this Babylon, because our enemies are going to be destroyed by God and Christ and angels. That's the war of Armageddon. That's the war when the angels and Christ come back to obliterate and to save our people.
 
 
-**[Luke 1:71](/bible/luke/1#v71)**  *[[1:00:41](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3641s)]*
+**[Luke 1:71](/bible/luke/1#v71)**  *[[1:01:31](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3691s)]*
 
 > <sup>[71](/bible/luke/1#v71)</sup> That we should be saved from our enemies, and from the hand of all that hate us;
 
@@ -176,7 +176,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
     How are we going to be saved? Because you're going to put your enemies to death. That's what the law said. You think Christ dealt away with the law?
 
 
-**[Matthew 5:17](/bible/matthew/5#v17)**  *[[1:03:12](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3792s)]*
+**[Matthew 5:17](/bible/matthew/5#v17)**  *[[1:03:48](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3828s)]*
 
 > <sup>[17](/bible/matthew/5#v17)</sup> Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.
 
@@ -185,13 +185,13 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - I am not come to destroy, but to fulfil: I am not come to destroy what's written in the gospel and what's written in the Old Testament, but I come to fulfill it, to make sure that it comes to pass. That's what Christ came to do. So what we read in Exodus is going to come to pass. The New Testament confirmed it.
 
 
-*[[1:04:42](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3882s)]* **The Covert War** — Just because our enemies today haven't straight out told us that they hate us doesn't mean that they don't hate us. They hate us with an absolute passion, and it's a covert war that they have against us. There's a covert war to destroy us, and the objective is to kill the mind and the spirit. A lot of people think they just want us dead. No, they don't want us physically dead. They want us to work in their favor. They want us to be the burden bearers. They want us to be their slaves; that's it. They don't want you dead, but they don't want a brain inside that body. We want your women out of order. We want you men like effeminate weaklings, emasculated. We want masculine women, so that you men can't do nothing with them. So the objective is for them to kill the mind, to turn them into slaves. And if they can't buy us off, then they say ain't nothing left to do but kill them, so that he can't be an example.
+*[[1:04:35](https://www.youtube.com/watch?v=cAk9sWisR-8&t=3875s)]* **The Covert War** — Just because our enemies today haven't straight out told us that they hate us doesn't mean that they don't hate us. They hate us with an absolute passion, and it's a covert war that they have against us. There's a covert war to destroy us, and the objective is to kill the mind and the spirit. A lot of people think they just want us dead. No, they don't want us physically dead. They want us to work in their favor. They want us to be the burden bearers. They want us to be their slaves; that's it. They don't want you dead, but they don't want a brain inside that body. We want your women out of order. We want you men like effeminate weaklings, emasculated. We want masculine women, so that you men can't do nothing with them. So the objective is for them to kill the mind, to turn them into slaves. And if they can't buy us off, then they say ain't nothing left to do but kill them, so that he can't be an example.
 
 *[[1:08:04](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4084s)]* This is the real deal, brothers. This is the real deal, sisters. Remember last week the passing of the brother. He wasn't in the truth, in this gospel, the brother Kevin Samuels. And no, we didn't agree with his lifestyle, but a lot of our people is not quote-unquote in the Bible, but we admire what they try to do. But the minute he started to try to deal with the sisters, that's when the so-called white man unleashed Satan, because that black woman is his agent against the black man. Yes, I'm gonna say it. The black woman has been programmed to be an agent against the black man. Now they to the point where they actually wish death on the brother.
 
-*[[1:09:45](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4185s)]* **In The News: A brother speaking on Kevin Samuels' death: "We celebrate the fact that he's dead, but we cry for the rappers... I think we're at a point of no return."** — This is a brother in the world. He said they glorified rappers. You got rappers literally making videos about killing brothers. All that, so-called Jews are behind all of that. But here's a brother that's trying to fix black people in his own way. We should at least have enough respect. That's the reason why you won't hear me speak against Martin Luther King. I didn't agree with him, but that man believed in his method.
+*[[1:10:19](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4219s)]* **In The News: A brother speaking on Kevin Samuels' death: "We celebrate the fact that he's dead, but we cry for the rappers... I think we're at a point of no return."** — This is a brother in the world. He said they glorified rappers. You got rappers literally making videos about killing brothers. All that, so-called Jews are behind all of that. But here's a brother that's trying to fix black people in his own way. We should at least have enough respect. That's the reason why you won't hear me speak against Martin Luther King. I didn't agree with him, but that man believed in his method.
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:13:40](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4420s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[1:14:31](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4471s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 
 *[[1:16:25](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4585s)]* **In The News: The same brother, in the rest of the clip: "We honor the things that destroy us and we resent the things that hold us accountable, and all Kevin Samuels ever did was hold people accountable for what they brought to him."** — They hate him that rebuketh in the gate. He said that they hate. Anything that holds us accountable, we hate it, find things to have wrong with it. But how is it that have so much hate for Kevin Samuels when he's trying to undo the damage that was done to us by an oppressor, but you have no problem with the oppressor?
 
-**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:19:23](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4763s)]*
+**[Ecclesiastes 7:7](/bible/ecclesiastes/7#v7)**  *[[1:20:55](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4855s)]*
 
 > <sup>[7](/bible/ecclesiastes/7#v7)</sup> Surely oppression maketh a wise man mad; and a gift destroyeth the heart.
 
@@ -222,11 +222,11 @@ tags: ["IUIC in the ClassRoom", "repentance", "sabbath", "war"]
 - and a gift destroyeth the heart: So oppression maketh a wise man realize that something is wrong with our nation. But a wise man will say, wait a minute, there's got to be some remedy to fix us. As long as there's breath in your body, you can do something to help bring this truth to our people, to resurrect them. So hope is not lost.
 
 
-*[[1:22:02](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4922s)]* **Carter G. Woodson** — This is what happened to us, and we have to recognize this here: The Mis-Education of the Negro. This happened to all of our people. All the tribes went through this indoctrination; that's what it is. That picture that you see there, with that lock around the brain, is exactly the mentality of our people.
+*[[1:22:43](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4963s)]* **Carter G. Woodson** — This is what happened to us, and we have to recognize this here: The Mis-Education of the Negro. This happened to all of our people. All the tribes went through this indoctrination; that's what it is. That picture that you see there, with that lock around the brain, is exactly the mentality of our people.
 
 <div class="reading">
 
-Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:22:54](https://www.youtube.com/watch?v=cAk9sWisR-8&t=4974s)]*
+Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:23:28](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5008s)]*
 
 > If you can control a man's thinking you do not have to worry about his action.
 
@@ -251,7 +251,7 @@ Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:22:54](
 </div>
 
 
-**[Amos 5:10](/bible/amos/5#v10)**  *[[1:23:39](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5019s)]*
+**[Amos 5:10](/bible/amos/5#v10)**  *[[1:23:52](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5032s)]*
 
 > <sup>[10](/bible/amos/5#v10)</sup> They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly.
 
@@ -262,7 +262,7 @@ Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:22:54](
 - and they abhor him that speaketh uprightly: I'm just using Kevin for an example. Kevin Samuels, when he got on these women about how they were dealing, he was speaking truth to them, and they did not like it. And they, being the agents of Satan, was dispatched to speak evil about this brother in his death.
 
 
-**[Exodus 20:12](/bible/exodus/20#v12)**  *[[1:36:48](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5808s)]*
+**[Exodus 20:12](/bible/exodus/20#v12)**  *[[1:36:57](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5817s)]*
 
 > <sup>[12](/bible/exodus/20#v12)</sup> Honour thy father and thy mother: that thy days may be long upon the land which the Lord thy God giveth thee.
 
@@ -271,7 +271,7 @@ Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:22:54](
 - that thy days may be long upon the land: So if you want to talk about Mother's Day or Father's Day, that's every day. Honor thy father and thy mother; you're supposed to honor them every day. That's what that's supposed to mean, not one day. What they really saying: I'd rather go through the back door where there's no door. You brothers are trying to show me to come through the front door that's open. They said, no, we're not going to pay attention to that; we're going to go through the back, because we're gonna avoid truth. Because we are marginalized into inferiority, and Christianity is the crack that made them think that way, and they love it.
 
 
-**[Wisdom of Solomon 14:15-18](/bible/wisdom-of-solomon/14#v15)**  *[[1:39:08](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5948s)]*
+**[Wisdom of Solomon 14:15-18](/bible/wisdom-of-solomon/14#v15)**  *[[1:39:46](https://www.youtube.com/watch?v=cAk9sWisR-8&t=5986s)]*
 
 > <sup>[15](/bible/wisdom-of-solomon/14#v15)</sup> For a father afflicted with untimely mourning, when he hath made an image of his child soon taken away, now honoured him as a god, which was then a dead man, and delivered to those that were under him ceremonies and sacrifices.
 
@@ -308,7 +308,7 @@ Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:22:54](
 
 *[[1:47:32](https://www.youtube.com/watch?v=cAk9sWisR-8&t=6452s)]* **In The News: A video on an experiment: four monkeys in a room with a stepladder and bananas, the others sprayed with cold water whenever one climbed; a new monkey "wearing a raincoat" is attacked and learns not to climb, and then attacks the next new monkey "despite the fact that it had never been sprayed with cold water."** — Do y'all notice? These would be the children, so you can understand, the ones in the raincoat. Notice why they're wearing a raincoat: because they're prepared for the rain. They don't even know the reason why the others are beating on them. These would be your children that know better, that's gonna question reality, like the child would question, why is it that they saying that Jesus is black? But the conditioned parents would beat the hell out of the child if the child even questioned.
 
-*[[1:51:25](https://www.youtube.com/watch?v=cAk9sWisR-8&t=6685s)]* **Ashtaroth, Queen of Heaven** — Look at this. This is also known as Diana. See all the little breasts on her? That represents the fertility. That's the original statue. Y'all see this? It says Ashtaroth, queen of heaven. That's what they're celebrating on so-called Easter. This got nothing to do with the resurrection of Jesus at all. The Bible says that Jesus was going to be in the ground three days and three nights. Mama, the Bible says three days and three nights the Son of man shall lay in the belly of the earth. That's 72 hours. So how is it that Friday sundown and Sunday morning? I'm not going to get 72 hours out of that. Shut up, boy. So that's been entangled in the gospels, and the people sitting up there in church loving that.
+*[[1:51:39](https://www.youtube.com/watch?v=cAk9sWisR-8&t=6699s)]* **Ashtaroth, Queen of Heaven** — Look at this. This is also known as Diana. See all the little breasts on her? That represents the fertility. That's the original statue. Y'all see this? It says Ashtaroth, queen of heaven. That's what they're celebrating on so-called Easter. This got nothing to do with the resurrection of Jesus at all. The Bible says that Jesus was going to be in the ground three days and three nights. Mama, the Bible says three days and three nights the Son of man shall lay in the belly of the earth. That's 72 hours. So how is it that Friday sundown and Sunday morning? I'm not going to get 72 hours out of that. Shut up, boy. So that's been entangled in the gospels, and the people sitting up there in church loving that.
 
 *[[1:54:12](https://www.youtube.com/watch?v=cAk9sWisR-8&t=6852s)]* **In The News: The end of the monkey video: a third and a fourth monkey substituted in, and still the others would prevent any from climbing, "even though none of them had ever been sprayed with the cold water."** — After the children have learned, your children will ignore basic understanding of three days and three nights. They will ignore a Christmas tree and bulbs, and they will acquiesce to lies. That's what the four new monkeys represented, and they didn't even know why they're following that. That's the conditioning. That's our people; that's what's in the church. That's the reason why we got to do the Bishop's order. We all gonna back that order up.
 
@@ -318,7 +318,7 @@ Reading from *The Mis-Education of the Negro* by Carter G. Woodson  *[[1:22:54](
 
 <div class="reading">
 
-Reading from The word marginalize, looked up on screen  *[[2:06:02](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7562s)]*
+Reading from The word marginalize, looked up on screen  *[[2:06:52](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7612s)]*
 
 > Marginalize: treat a person, group, or concept as insignificant or peripheral.
 
@@ -327,14 +327,14 @@ Reading from The word marginalize, looked up on screen  *[[2:06:02](https://www.
 </div>
 
 
-**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[2:06:56](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7616s)]*
+**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[2:07:29](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7649s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
 - And the Lord shall scatter you among the nations: Somebody find a scripture for me that use the word corners.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[2:07:50](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7670s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[2:08:03](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7683s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -345,7 +345,7 @@ Reading from The word marginalize, looked up on screen  *[[2:06:02](https://www.
 
 <div class="reading">
 
-Reading from The word marginalize, its synonyms and antonyms, read on screen  *[[2:09:38](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7778s)]*
+Reading from The word marginalize, its synonyms and antonyms, read on screen  *[[2:09:51](https://www.youtube.com/watch?v=cAk9sWisR-8&t=7791s)]*
 
 > Treat a person, group, or concept as insignificant.
 
@@ -362,11 +362,11 @@ Reading from The word marginalize, its synonyms and antonyms, read on screen  *[
 </div>
 
 
-*[[2:15:09](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8109s)]* It keeps us in orbital confusion, like a revolving ball of confusion, where he or she can't even process the reality of being isolated and alone. We see the evil that's going on with us and we don't even question it, because Christianity made us think this way. So that's the conditioning again, just like the monkeys. That's what the experiment was showing: learn behavior.
+*[[2:15:31](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8131s)]* It keeps us in orbital confusion, like a revolving ball of confusion, where he or she can't even process the reality of being isolated and alone. We see the evil that's going on with us and we don't even question it, because Christianity made us think this way. So that's the conditioning again, just like the monkeys. That's what the experiment was showing: learn behavior.
 
 *[[2:16:49](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8209s)]* **In The News: The Bishop, in a video from the week before: "Starting tomorrow, Mother's Day, we're going to blitz the Christian church... We're going to meet him outside, we're going to meet him where they're at in the spirit. Hand out flyers, teach the gospel, no more than an hour."** — That's our job: to win the spirits of our people out of those crack houses. So yes, we're at war. Because I would not want to be left in there. So we're going to do that for our brothers, and we're going to do that for our sisters. Get them out of them damn crack houses. All praise to the Lord.
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:18:17](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8297s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[2:18:22](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8302s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -375,7 +375,7 @@ Reading from The word marginalize, its synonyms and antonyms, read on screen  *[
 - I will also reject thee: So the law is going to reject a lot of people that don't come out of them churches. Come out of them damn churches. Come out of that false white supremacy. That Christianity is white supremacy. Burn that phrase into your brain. Whenever time somebody mentions Christianity, associate that, relegate that, marginalize that word into white supremacy. Anytime somebody says Christianity to you, let the bulbs light up: this is white supremacy.
 
 
-**[2 Timothy 2:1-4](/bible/2-timothy/2#v1)**  *[[2:20:52](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8452s)]*
+**[2 Timothy 2:1-4](/bible/2-timothy/2#v1)**  *[[2:21:19](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8479s)]*
 
 > <sup>[1](/bible/2-timothy/2#v1)</sup> Thou therefore, my son, be strong in the grace that is in Christ Jesus.
 
@@ -398,7 +398,7 @@ Reading from The word marginalize, its synonyms and antonyms, read on screen  *[
 - that he may please him who hath chosen him to be a soldier: That we may please the Most High that have chosen us to be a soldier. All of us are soldiers in Christ, and we're here, like the Bishop said, to win the hearts and minds of our people, to get him the hell out of that crack house. That's exactly how you have to see it.
 
 
-**[2 Corinthians 10:3-6](/bible/2-corinthians/10#v3)**  *[[2:24:46](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8686s)]*
+**[2 Corinthians 10:3-6](/bible/2-corinthians/10#v3)**  *[[2:25:20](https://www.youtube.com/watch?v=cAk9sWisR-8&t=8720s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -421,7 +421,7 @@ Reading from The word marginalize, its synonyms and antonyms, read on screen  *[
 - when your obedience is fulfilled: When our obedience is fulfilled. That's the reason why we have to have trained men to do this work. The men that's going to go and deal with these camps, they're going to be disciplined men that know how to keep order and know how to keep structure. They're going to do it exactly the way the Bishop said to do it. And we gonna win the battle.
 
 
-**[Jeremiah 1:5-10](/bible/jeremiah/1#v5)**  *[[2:30:07](https://www.youtube.com/watch?v=cAk9sWisR-8&t=9007s)]*
+**[Jeremiah 1:5-10](/bible/jeremiah/1#v5)**  *[[2:31:07](https://www.youtube.com/watch?v=cAk9sWisR-8&t=9067s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -452,7 +452,7 @@ Reading from The word marginalize, its synonyms and antonyms, read on screen  *[
 
 ## In Closing
 
-*[[2:34:05](https://www.youtube.com/watch?v=cAk9sWisR-8&t=9245s)]* Like we said, we're going to stand across the street. We're not going to be on your property; we got much more sense than that. But when they come out, they're going to hear this word. You declared war on us; God has declared war on you. That's right. All praise to the Lord. So brothers and sisters, all praise to the Most High.
+*[[2:34:16](https://www.youtube.com/watch?v=cAk9sWisR-8&t=9256s)]* Like we said, we're going to stand across the street. We're not going to be on your property; we got much more sense than that. But when they come out, they're going to hear this word. You declared war on us; God has declared war on you. That's right. All praise to the Lord. So brothers and sisters, all praise to the Most High.
 
 ---
 

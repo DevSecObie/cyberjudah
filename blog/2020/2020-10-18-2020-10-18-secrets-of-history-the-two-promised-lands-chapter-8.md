@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "prophecy", "
 
 <div class="reading">
 
-Reading from View of the Hebrews, page 115, Dr. Boudinot  *[[3:36](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=216s)]*
+Reading from View of the Hebrews, page 115, Dr. Boudinot  *[[4:26](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=266s)]*
 
 > Dr. Boudinot gives it as their tradition, that the book which the white people have was once theirs; that while they had this book things went well with them; they prospered exceedingly; but that other people got it from them; that the Indians lost their credit, offended the Great Spirit, and suffered exceedingly from the neighboring nations; … took pity on them and directed them to this country.
 
@@ -37,14 +37,14 @@ Reading from View of the Hebrews, page 115, Dr. Boudinot  *[[3:36](https://www.y
 </div>
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[5:12](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=312s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[5:27](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=327s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 - Other people got it from them: the heathen laid open the book of the law and painted their own likeness in it. They made themselves the Christians, the Jews, the saints, God, the Messiah, the angels and the heavenly father.
 
 
-**[2 Maccabees 8:36](/bible/2-maccabees/8#v36)**  *[[6:44](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=404s)]*
+**[2 Maccabees 8:36](/bible/2-maccabees/8#v36)**  *[[7:31](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=451s)]*
 
 > <sup>[36](/bible/2-maccabees/8#v36)</sup> Thus he, that took upon him to make good to the Romans their tribute by means of captives in Jerusalem, told abroad, that the Jews had God to fight for them, and therefore they could not be hurt, because they followed the laws that he gave them.
 
@@ -53,7 +53,7 @@ Reading from View of the Hebrews, page 115, Dr. Boudinot  *[[3:36](https://www.y
 
 <div class="reading">
 
-Reading from View of the Hebrews, page 264  *[[9:54](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=594s)]*
+Reading from View of the Hebrews, page 264  *[[10:26](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=626s)]*
 
 > Whence their ideas that their ancestors once had the book of God, and then were happy; but that they lost it, and then became miserable.
 
@@ -69,7 +69,7 @@ Reading from View of the Hebrews, page 264  *[[9:54](https://www.youtube.com/wat
 - Our fathers put things in writing. Israel always put things in writing: etched in stone, on tablets, on parchment, like we did in Africa also.
 
 
-**[1 Maccabees 13:42](/bible/1-maccabees/13#v42)**  *[[12:27](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=747s)]*
+**[1 Maccabees 13:42](/bible/1-maccabees/13#v42)**  *[[12:24](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=744s)]*
 
 > <sup>[42](/bible/1-maccabees/13#v42)</sup> Then the people of Israel began to write in their instruments and contracts, In the first year of Simon the high priest, the governor and leader of the Jews.
 
@@ -80,7 +80,7 @@ Reading from View of the Hebrews, page 264  *[[9:54](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from View of the Hebrews, pages 80 and 81, James Adair  *[[17:27](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1047s)]*
+Reading from View of the Hebrews, pages 80 and 81, James Adair  *[[18:33](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1113s)]*
 
 > The main pillar of his evidence is James Adair. Mr. Adair was a man of established character, as appears from good authority. He lived a trader among the Indians, in the south of North America, for forty years. He left them and returned to England in 1774.
 
@@ -99,7 +99,7 @@ Reading from View of the Hebrews, pages 80 and 81, James Adair  *[[17:27](https:
 
 <div class="reading">
 
-Reading from View of the Hebrews, pages 99 and 100, the Peruvians  *[[21:30](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1290s)]*
+Reading from View of the Hebrews, pages 99 and 100, the Peruvians  *[[22:10](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1330s)]*
 
 > The Peruvians have been spoken of as paying adoration to the sun, and as receiving their race of Incas as children of the sun, in their succession of twelve monarchs. The Indians have had much of an apprehension that their one Great Spirit had a great affinity to fire.
 
@@ -112,7 +112,7 @@ Reading from View of the Hebrews, pages 99 and 100, the Peruvians  *[[21:30](htt
 </div>
 
 
-**[Deuteronomy 4:24](/bible/deuteronomy/4#v24)**  *[[22:56](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1376s)]*
+**[Deuteronomy 4:24](/bible/deuteronomy/4#v24)**  *[[23:32](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1412s)]*
 
 > <sup>[24](/bible/deuteronomy/4#v24)</sup> For the Lord thy God is a consuming fire, even a jealous God.
 
@@ -127,7 +127,7 @@ Reading from View of the Hebrews, pages 99 and 100, the Peruvians  *[[21:30](htt
 
 <div class="reading">
 
-Reading from A book from the early 1800s, page 115, on coins  *[[27:07](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1627s)]*
+Reading from A book from the early 1800s, page 115, on coins  *[[27:19](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=1639s)]*
 
 > Various kinds of coins have been found in many parts of our land. These, like the implements of iron, were lost or deposited in remote periods from each other. Those which the Europeans gave the natives are but little defaced by time and rust; those brought here by the first settlers from Asia … much more defaced, and are of a very different stamp. Some of these have the old Persian stamp, and others have characters upon them which none have been able to decipher or exp…
 
@@ -165,7 +165,7 @@ Reading from Wikipedia, the Shawnee Prophet (Tenskwatawa)  *[[32:55](https://www
 
 <div class="reading">
 
-Reading from Origins of the American Indians, pages 60 and 61, Garcia  *[[39:18](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=2358s)]*
+Reading from Origins of the American Indians, pages 60 and 61, Garcia  *[[39:46](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=2386s)]*
 
 > … in order to discover as best he could what the origins of the Indians were. Garcia evaluated what he read, what he was told by both Spaniards and Indians, and what he had seen. He did not quote very often, for his purpose in the Origin did not require it. He was primarily interested in identifying all possible sources for man in America and stating each of the arguments based on those sources as strongly as possible. Thus for each opinion Garcia posed all the objections he knew and refuted them in turn.
 
@@ -203,7 +203,7 @@ Reading from Origins of the American Indians, pages 65 and on, Garcia against Ac
 
 <div class="reading">
 
-Reading from Origins of the American Indians, pages 69 to 71, the Hebrew theory  *[[52:06](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=3126s)]*
+Reading from Origins of the American Indians, pages 69 to 71, the Hebrew theory  *[[52:21](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=3141s)]*
 
 > Until 1607 the theory of a Jewish origin for the Indians had not played a dominant role in the literature. Several writers used it, but as many had rejected as had accepted this theory. This theory, however, probably enjoyed a greater popularity among laymen … and if the importance or popularity of a theory were judged by the space Garcia devoted to it, the Hebrew theory would seem paramount. Garcia himself testified to the popularity of the theory among the common people of America, who he said thought the Indians descended from the tribes of Hebrews lost in the captivity of Shalmaneser. They based their belief on the condition, nature and customs of the Indians, which they thought similar to the condition, nature …
 
@@ -249,7 +249,7 @@ Reading from Origins of the American Indians, pages 69 to 71, the Hebrew theory 
 
 <div class="reading">
 
-Reading from Wikipedia, the Mexica  *[[1:11:38](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=4298s)]*
+Reading from Wikipedia, the Mexica  *[[1:12:04](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=4324s)]*
 
 > The Mexica … were a Nahuatl-speaking indigenous people of the Valley of Mexico who were the rulers of the Aztec Empire. They were the last Nahua-speaking immigrants to enter the Basin of Mexico after the Toltec decline … This group was also known as the Culhua-Mexica, in recognition of its kinship alliance with the neighboring Culhua, descendants of the revered Toltec …
 
@@ -266,14 +266,14 @@ Reading from Wikipedia, the Mexica  *[[1:11:38](https://www.youtube.com/watch?v=
 </div>
 
 
-**[Isaiah 56:8](/bible/isaiah/56#v8)**  *[[1:33:30](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=5610s)]*
+**[Isaiah 56:8](/bible/isaiah/56#v8)**  *[[1:33:47](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=5627s)]*
 
 > <sup>[8](/bible/isaiah/56#v8)</sup> The Lord God which gathereth the outcasts of Israel saith, Yet will I gather others to him, beside those that are gathered unto him.
 
 - We already went through Hosea 1, Ezekiel 37, John 10:15-16, John 11:49-50 and Isaiah 7:8: broken, that it be not a people, to be gathered together in one. Somebody asked whether we believe in Isaiah 11; they haven't watched from the beginning. Yet will I gather others to him: Judah had the temple, the priests and Jerusalem and was already gathered; the others are the northern kingdom.
 
 
-**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[1:34:15](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=5655s)]*
+**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[1:34:31](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=5671s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
@@ -317,14 +317,14 @@ Reading from View of the Hebrews, pages 228 and 229, on Isaiah 18  *[[1:36:57](h
 </div>
 
 
-**[Isaiah 59:19](/bible/isaiah/59#v19)**  *[[1:40:52](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6052s)]*
+**[Isaiah 59:19](/bible/isaiah/59#v19)**  *[[1:40:56](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6056s)]*
 
 > <sup>[19](/bible/isaiah/59#v19)</sup> So shall they fear the name of the Lord from the west, and his glory from the rising of the sun. When the enemy shall come in like a flood, the Spirit of the Lord shall lift up a standard against him.
 
 - The west is this side of the world, America, and his glory from the rising of the sun, because Israel is still in the east as well, in Africa and other parts of the old world. When the enemy comes in like a flood we prophesy against him wherever we are, and they shall fear the name of the Lord.
 
 
-**[Jeremiah 30:6](/bible/jeremiah/30#v6)**  *[[1:44:41](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6281s)]*
+**[Jeremiah 30:6](/bible/jeremiah/30#v6)**  *[[1:44:36](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6276s)]*
 
 > <sup>[6](/bible/jeremiah/30#v6)</sup> Ask ye now, and see whether a man doth travail with child? wherefore do I see every man with his hands on his loins, as a woman in travail, and all faces are turned into paleness?
 
@@ -341,7 +341,7 @@ Reading from View of the Hebrews, pages 228 and 229, on Isaiah 18  *[[1:36:57](h
     For it shall come to pass in that day, saith the Lord of hosts, that I will break his yoke from off thy neck, and will burst thy bonds, and strangers shall no more serve themselves of him:
 
 
-**[Jeremiah 30:9](/bible/jeremiah/30#v9)**  *[[1:45:26](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6326s)]*
+**[Jeremiah 30:9](/bible/jeremiah/30#v9)**  *[[1:45:18](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6318s)]*
 
 > <sup>[9](/bible/jeremiah/30#v9)</sup> But they shall serve the Lord their God, and David their king, whom I will raise up unto them.
 
@@ -354,7 +354,7 @@ Reading from View of the Hebrews, pages 228 and 229, on Isaiah 18  *[[1:36:57](h
     Therefore fear thou not, O my servant Jacob, saith the Lord; neither be dismayed, O Israel: for, lo, I will save thee from afar, and thy seed from the land of their captivity; and Jacob shall return, and shall be in rest, and be quiet, and none shall make him afraid.
 
 
-**[Jeremiah 30:23](/bible/jeremiah/30#v23)**  *[[1:46:15](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6375s)]*
+**[Jeremiah 30:23](/bible/jeremiah/30#v23)**  *[[1:46:09](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6369s)]*
 
 > <sup>[23](/bible/jeremiah/30#v23)</sup> Behold, the whirlwind of the Lord goeth forth with fury, a continuing whirlwind: it shall fall with pain upon the head of the wicked.
 
@@ -369,7 +369,7 @@ Reading from View of the Hebrews, pages 228 and 229, on Isaiah 18  *[[1:36:57](h
 
 <div class="reading">
 
-Reading from View of the Hebrews, page 230, Jeremiah 31  *[[1:47:37](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6457s)]*
+Reading from View of the Hebrews, page 230, Jeremiah 31  *[[1:47:35](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6455s)]*
 
 > Much of the substance of these chapters … is appropriated to the ten tribes of Israel, though Judah is expressly to be restored with them, the former having then been outcast 120 years. God says, chapter 31, verse 20: Is Ephraim my dear son? Is he a pleasant child? For since I spake against him, or expelled him from Canaan, I do earnestly remember him still … The next verse invites and predicts his final restoration. These yearnings of divine compassion for Ephraim, one noted name of the ten tribes, are the immediate precursor of his restoration.
 
@@ -378,7 +378,7 @@ Reading from View of the Hebrews, page 230, Jeremiah 31  *[[1:47:37](https://www
 </div>
 
 
-**[Jeremiah 31:20](/bible/jeremiah/31#v20)**  *[[1:48:33](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6513s)]*
+**[Jeremiah 31:20](/bible/jeremiah/31#v20)**  *[[1:48:26](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6506s)]*
 
 > <sup>[20](/bible/jeremiah/31#v20)</sup> Is Ephraim my dear son? is he a pleasant child? for since I spake against him, I do earnestly remember him still: therefore my bowels are troubled for him; I will surely have mercy upon him, saith the Lord.
 
@@ -391,7 +391,7 @@ Reading from View of the Hebrews, page 230, Jeremiah 31  *[[1:47:37](https://www
     Set thee up waymarks, make thee high heaps: set thine heart toward the highway, even the way which thou wentest: turn again, O virgin of Israel, turn again to these thy cities.
 
 
-**[Zechariah 2:6](/bible/zechariah/2#v6)**  *[[1:50:23](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6623s)]*
+**[Zechariah 2:6](/bible/zechariah/2#v6)**  *[[1:51:02](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6662s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -410,7 +410,7 @@ Reading from View of the Hebrews, page 230, Jeremiah 31  *[[1:47:37](https://www
 
 <div class="reading">
 
-Reading from View of the Hebrews, pages 232 and 233  *[[1:51:58](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6718s)]*
+Reading from View of the Hebrews, pages 232 and 233  *[[1:52:41](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=6761s)]*
 
 > … in Isaiah … God promises this same restoration of Israel: But now thus saith the Lord that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called … I have loved thee … therefore will I give men for thee, and people for thy life. Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west; I will say to the north, Give up … and my daughters from the ends of the earth … Thus saith the Lord, which maketh a way in the sea, and a path in the mighty waters … Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert.
 
@@ -437,7 +437,7 @@ Reading from View of the Hebrews, pages 232 and 233  *[[1:51:58](https://www.you
 
 <div class="reading">
 
-Reading from An article on Pope Alexander VI's bulls  *[[2:04:36](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=7476s)]*
+Reading from An article on Pope Alexander VI's bulls  *[[2:04:43](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=7483s)]*
 
 > In the wake of Columbus's landing in the New World, Pope Alexander was asked by the Spanish monarchy to confirm their ownership of these newly found lands. The bulls issued by Pope Alexander VI … May 1493 … granted rights … Nicholas V had previously conferred on Portugal with the bulls Romanus Pontifex and Dum Diversas. Morales Padron (1979) concludes that these bulls gave power to enslave the natives.
 
@@ -450,7 +450,7 @@ Reading from An article on Pope Alexander VI's bulls  *[[2:04:36](https://www.yo
 </div>
 
 
-**[Revelation 13:12](/bible/revelation/13#v12)**  *[[2:08:25](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=7705s)]*
+**[Revelation 13:12](/bible/revelation/13#v12)**  *[[2:08:49](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=7729s)]*
 
 > <sup>[12](/bible/revelation/13#v12)</sup> And he exerciseth all the power of the first beast before him, and causeth the earth and them which dwell therein to worship the first beast, whose deadly wound was healed.
 
@@ -473,7 +473,7 @@ Reading from An article on Pope Alexander VI's bulls  *[[2:04:36](https://www.yo
 
 <div class="reading">
 
-Reading from Wikipedia, an old postcard: Carib Indian, Orinoco River, 1890s  *[[2:11:56](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=7916s)]*
+Reading from Wikipedia, an old postcard: Carib Indian, Orinoco River, 1890s  *[[2:12:23](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=7943s)]*
 
 > This image was on an ancient postcard among a number of papers I inherited from my father, who had it from his father … The old postcard simply has Carib Indian, Orinoco River, 1890s printed on the reverse. The river is in Venezuela and Colombia. There is no other information …
 >
@@ -486,7 +486,7 @@ Reading from Wikipedia, an old postcard: Carib Indian, Orinoco River, 1890s  *[[
 
 ## In Closing
 
-*[[2:13:55](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=8035s)]* More to come; next we go back to the other side of the world. Shout-outs to the IT team and the breakfast team. Support the boosters club and Our Hidden History, to reach the four corners of the earth, upgrade the equipment and buy the books we can't get, and Captain Joel's book fund: he is a couple of books behind.
+*[[2:14:52](https://www.youtube.com/watch?v=ZEkyw3JFH_A&t=8092s)]* More to come; next we go back to the other side of the world. Shout-outs to the IT team and the breakfast team. Support the boosters club and Our Hidden History, to reach the four corners of the earth, upgrade the equipment and buy the books we can't get, and Captain Joel's book fund: he is a couple of books behind.
 
 ---
 

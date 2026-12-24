@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prayer", "wisdom"]
 
 ## Introduction
 
-*[[2:07](https://www.youtube.com/watch?v=MOYpU5Zj150&t=127s)]* So Christ taught us to love our neighbors, we love ourselves. He taught us to count the cost. He taught us to see this truth as a treasure. And now he's instructing us to pray for wisdom.
+*[[1:52](https://www.youtube.com/watch?v=MOYpU5Zj150&t=112s)]* So Christ taught us to love our neighbors, we love ourselves. He taught us to count the cost. He taught us to see this truth as a treasure. And now he's instructing us to pray for wisdom.
 
 ## Scriptures Opened
 
-**[Luke 11:5-13](/bible/luke/11#v5)**  *[[2:19](https://www.youtube.com/watch?v=MOYpU5Zj150&t=139s)]*
+**[Luke 11:5-13](/bible/luke/11#v5)**  *[[2:24](https://www.youtube.com/watch?v=MOYpU5Zj150&t=144s)]*
 
 > <sup>[5](/bible/luke/11#v5)</sup> And he said unto them, Which of you shall have a friend, and shall go unto him at midnight, and say unto him, Friend, lend me three loaves;
 >
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "prayer", "wisdom"]
 
 <div class="reading">
 
-Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v=MOYpU5Zj150&t=255s)]*
+Reading from A dictionary: importunity  *[[4:24](https://www.youtube.com/watch?v=MOYpU5Zj150&t=264s)]*
 
 > Importunity: persistence, especially to the point of annoyance.
 
@@ -61,7 +61,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 </div>
 
 
-**[James 1:5-8](/bible/james/1#v5)**  *[[4:15](https://www.youtube.com/watch?v=MOYpU5Zj150&t=255s)]*
+**[James 1:5-8](/bible/james/1#v5)**  *[[4:51](https://www.youtube.com/watch?v=MOYpU5Zj150&t=291s)]*
 
 > <sup>[5](/bible/james/1#v5)</sup> If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.
 
@@ -88,7 +88,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - A double minded man is unstable in all his ways: Meaning what? You faithful today, but tomorrow you're in the midst of sin; the next day you come back, you try to get it right; then the next day you back to your filth all over again. This is the guy's double minded. You claim you want to do right, but you don't do right. It's always that in and out with you in this truth, and so that guy, that guy's a double-minded man.
 
 
-**[Wisdom of Solomon 1:4-6](/bible/wisdom-of-solomon/1#v4)**  *[[5:52](https://www.youtube.com/watch?v=MOYpU5Zj150&t=352s)]*
+**[Wisdom of Solomon 1:4-6](/bible/wisdom-of-solomon/1#v4)**  *[[6:36](https://www.youtube.com/watch?v=MOYpU5Zj150&t=396s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 
@@ -103,7 +103,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and a hearer of his tongue: The Lord hears all the secret stuff you do at night, or with your boy, your girlfriend. The Lord hears all that.
 
 
-**[Sirach 39:3](/bible/sirach/39#v3)**  *[[8:11](https://www.youtube.com/watch?v=MOYpU5Zj150&t=491s)]*
+**[Sirach 39:3](/bible/sirach/39#v3)**  *[[8:13](https://www.youtube.com/watch?v=MOYpU5Zj150&t=493s)]*
 
 > <sup>[3](/bible/sirach/39#v3)</sup> He will seek out the secrets of grave sentences, and be conversant in dark parables.
 
@@ -114,7 +114,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and be conversant in dark parables: Meaning that's your conversation: let's talk about these things right here, let's talk about these scriptures.
 
 
-**[Matthew 5:14](/bible/matthew/5#v14)**  *[[8:54](https://www.youtube.com/watch?v=MOYpU5Zj150&t=534s)]*
+**[Matthew 5:14](/bible/matthew/5#v14)**  *[[9:31](https://www.youtube.com/watch?v=MOYpU5Zj150&t=571s)]*
 
 - So after we pray for wisdom, what do we do? What do we do with this wisdom that we've been praying and asking for, that the Lord gave us?
 
@@ -133,7 +133,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - Now we'll read that and we'll say, okay, we're the light. Okay, but it's going beyond that.
 
 
-**[Isaiah 2:1-3](/bible/isaiah/2#v1)**  *[[10:31](https://www.youtube.com/watch?v=MOYpU5Zj150&t=631s)]*
+**[Isaiah 2:1-3](/bible/isaiah/2#v1)**  *[[9:31](https://www.youtube.com/watch?v=MOYpU5Zj150&t=571s)]*
 
 > <sup>[1](/bible/isaiah/2#v1)</sup> The word that Isaiah the son of Amoz saw concerning Judah and Jerusalem.
 >
@@ -146,7 +146,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - for out of Zion shall go forth the law, and the word of the Lord from Jerusalem: So imagine: the kingdom of heaven is going to be at the top of the highest mountain on the planet earth at the time. Everybody's gonna be able to see our kingdom, and from that kingdom the laws of God will be taught to everybody on the planet.
 
 
-**[Matthew 5:14-16](/bible/matthew/5#v14)**  *[[11:18](https://www.youtube.com/watch?v=MOYpU5Zj150&t=678s)]*
+**[Matthew 5:14-16](/bible/matthew/5#v14)**  *[[10:16](https://www.youtube.com/watch?v=MOYpU5Zj150&t=616s)]*
 
 - So we go back to Matthew 5. We look at it at a low level, but it's really twofold.
 
@@ -169,7 +169,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and glorify your Father which is in heaven: Why would it glorify our Father which is in heaven? Because they'll do what? Repent. They'll see our example and say, you know what, that right there, the way these guys, these men and women live, I want that. And they'll change their life based on your example.
 
 
-**[Mark 4:21-25](/bible/mark/4#v21)**  *[[12:51](https://www.youtube.com/watch?v=MOYpU5Zj150&t=771s)]*
+**[Mark 4:21-25](/bible/mark/4#v21)**  *[[13:27](https://www.youtube.com/watch?v=MOYpU5Zj150&t=807s)]*
 
 > <sup>[21](/bible/mark/4#v21)</sup> And he said unto them, Is a candle brought to be put under a bushel, or under a bed? and not to be set on a candlestick?
 >
@@ -188,9 +188,9 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and he that hath not, from him shall be taken even that which he hath: So that's for those men and women that leave this truth. Whatever understanding or blessing they were going to get shall be taken from them and given to those that endure till the end.
 
 
-*[[14:31](https://www.youtube.com/watch?v=MOYpU5Zj150&t=871s)]* So thus far Christ has shown us parables regarding loving our neighbor. He's shown us parables about dealing with this truth like treasure, more than silver and gold. He showed us parables about praying for wisdom, praying for the Holy Spirit, and don't stop praying for those things. And he taught us what to do once you attain the wisdom: let your example shine. Then he's showing us what we must do with that wisdom on another level.
+*[[14:47](https://www.youtube.com/watch?v=MOYpU5Zj150&t=887s)]* So thus far Christ has shown us parables regarding loving our neighbor. He's shown us parables about dealing with this truth like treasure, more than silver and gold. He showed us parables about praying for wisdom, praying for the Holy Spirit, and don't stop praying for those things. And he taught us what to do once you attain the wisdom: let your example shine. Then he's showing us what we must do with that wisdom on another level.
 
-**[Matthew 18:10-14](/bible/matthew/18#v10)**  *[[15:22](https://www.youtube.com/watch?v=MOYpU5Zj150&t=922s)]*
+**[Matthew 18:10-14](/bible/matthew/18#v10)**  *[[15:27](https://www.youtube.com/watch?v=MOYpU5Zj150&t=927s)]*
 
 > <sup>[10](/bible/matthew/18#v10)</sup> Take heed that ye despise not one of these little ones; for I say unto you, That in heaven their angels do always behold the face of my Father which is in heaven.
 
@@ -221,7 +221,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 > <sup>[14](/bible/matthew/18#v14)</sup> Even so it is not the will of your Father which is in heaven, that one of these little ones should perish.
 
 
-**[John 6:64-69](/bible/john/6#v64)**  *[[19:14](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1154s)]*
+**[John 6:64-69](/bible/john/6#v64)**  *[[19:27](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1167s)]*
 
 > <sup>[64](/bible/john/6#v64)</sup> But there are some of you that believe not. For Jesus knew from the beginning who they were that believed not, and who should betray him.
 
@@ -248,7 +248,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - And we believe and are sure that thou art that Christ: Now you got to think about why did these dudes leave. They come with new doctrine: oh, this guy Christ, you know what he's talking about, I know more than him. Same spirituality today on social media. Guess what? Those spirits still think they're in the truth, and the idiots that follow them still think they're in the truth.
 
 
-**[John 6:51-53](/bible/john/6#v51)**  *[[21:41](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1301s)]*
+**[John 6:51-53](/bible/john/6#v51)**  *[[21:57](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1317s)]*
 
 > <sup>[51](/bible/john/6#v51)</sup> I am the living bread which came down from heaven: if any man eat of this bread, he shall live for ever: and the bread that I will give is my flesh, which I will give for the life of the world.
 >
@@ -259,7 +259,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - Except ye eat the flesh of the Son of man, and drink his blood: He was talking about what they call communion: breaking the bread and drinking the wine. But they were so damn simple.
 
 
-**[John 6:59-62](/bible/john/6#v59)**  *[[22:33](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1353s)]*
+**[John 6:59-62](/bible/john/6#v59)**  *[[22:42](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1362s)]*
 
 > <sup>[59](/bible/john/6#v59)</sup> These things said he in the synagogue, as he taught in Capernaum.
 >
@@ -272,14 +272,14 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - What and if ye shall see the Son of man ascend up where he was before: He could have just said it plain. He could have just spoke to them plain.
 
 
-**[John 16:29-30](/bible/john/16#v29)**  *[[22:33](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1353s)]*
+**[John 16:29-30](/bible/john/16#v29)**  *[[23:27](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1407s)]*
 
 > <sup>[29](/bible/john/16#v29)</sup> His disciples said unto him, Lo, now speakest thou plainly, and speakest no proverb.
 >
 > <sup>[30](/bible/john/16#v30)</sup> Now are we sure that thou knowest all things, and needest not that any man should ask thee: by this we believe that thou camest forth from God.
 
 
-**[Matthew 13:34-36](/bible/matthew/13#v34)**  *[[23:32](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1412s)]*
+**[Matthew 13:34-36](/bible/matthew/13#v34)**  *[[23:51](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1431s)]*
 
 > <sup>[34](/bible/matthew/13#v34)</sup> All these things spake Jesus unto the multitude in parables; and without a parable spake he not unto them:
 >
@@ -290,7 +290,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - Declare unto us the parable of the tares of the field: So notice, the disciples went unto Christ privately and said, can you explain this parable unto us? That's the same thing all they had to do in John 6. But rather than say to Christ, can you explain this to us, that group that left: ah, to hell with that, we don't know what you talking about, we out, deuces, and bounced. The hell is this? Same evil spirits today.
 
 
-**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[24:27](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1467s)]*
+**[Matthew 13:10-11](/bible/matthew/13#v10)**  *[[24:59](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1499s)]*
 
 > <sup>[10](/bible/matthew/13#v10)</sup> And the disciples came, and said unto him, Why speakest thou unto them in parables?
 >
@@ -301,7 +301,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - And he had taught all the people everything, what would happen? I know as much as you know; you ain't nobody, who you think you is? I know what you know. He said, we gonna avoid all that foolishness. This group here is gonna have the understanding: you twelve, your job is to teach the rest of them. And after the twelve you had the seventy.
 
 
-**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[25:56](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1556s)]*
+**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[26:11](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1571s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
@@ -318,14 +318,14 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 > <sup>[20](/bible/matthew/28#v20)</sup> Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.
 
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[27:38](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1658s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[27:47](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1667s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
 - Hear, Lord, the voice of Judah, and bring him unto his people: So that shows us, even when Christ came, it was Judah being taught first. There was an order. The Lord didn't do things confused; he did everything according to prophecy. Judah is going to learn first, then Judah's going to be the one sent out to teach the rest of them. And that's exactly what happened here.
 
 
-**[Isaiah 49:6](/bible/isaiah/49#v6)**  *[[28:34](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1714s)]*
+**[Isaiah 49:6](/bible/isaiah/49#v6)**  *[[28:30](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1710s)]*
 
 > <sup>[6](/bible/isaiah/49#v6)</sup> And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth.
 
@@ -348,9 +348,9 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - that thou mayest be my salvation unto the end of the earth: That thou mayest be my salvation to the ends of the earth.
 
 
-*[[30:10](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1810s)]* So we learn to love our neighbors, we love ourselves. We also learn that we must pray for wisdom consistently. Lord, I need some wisdom, give it to me, please. And I'ma keep asking every day, every night, until I get it. So from there we also learn what to do with that wisdom once it comes. We also learned that we must gather Israel. Now, once Israel is gathered, Christ taught us something.
+*[[30:18](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1818s)]* So we learn to love our neighbors, we love ourselves. We also learn that we must pray for wisdom consistently. Lord, I need some wisdom, give it to me, please. And I'ma keep asking every day, every night, until I get it. So from there we also learn what to do with that wisdom once it comes. We also learned that we must gather Israel. Now, once Israel is gathered, Christ taught us something.
 
-**[Matthew 7:24-25](/bible/matthew/7#v24)**  *[[31:03](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1863s)]*
+**[Matthew 7:24-25](/bible/matthew/7#v24)**  *[[31:09](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1869s)]*
 
 > <sup>[24](/bible/matthew/7#v24)</sup> Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock:
 
@@ -367,7 +367,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - And the rain descended, and the floods came, and the winds blew, and beat upon that house: So we want to know: what is the rain that descended, the floods that came, the winds that blew and that beat upon that house? And that house, remember, that house is us.
 
 
-**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[31:53](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1913s)]*
+**[Sirach 2:1-5](/bible/sirach/2#v1)**  *[[32:28](https://www.youtube.com/watch?v=MOYpU5Zj150&t=1948s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -394,7 +394,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and acceptable men in the furnace of adversity: You're going to be chosen out of the furnace of adversity. Adversity: what is that adversity? In the parable it said the rain descended, the floods came, the winds blew and beat upon.
 
 
-**[Matthew 7:25-27](/bible/matthew/7#v25)**  *[[34:13](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2053s)]*
+**[Matthew 7:25-27](/bible/matthew/7#v25)**  *[[34:46](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2086s)]*
 
 > <sup>[25](/bible/matthew/7#v25)</sup> And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock.
 
@@ -417,7 +417,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and great was the fall of it: So when you fall, you fall. We can't help you up.
 
 
-**[1 Corinthians 3:10-15](/bible/1-corinthians/3#v10)**  *[[36:33](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2193s)]*
+**[1 Corinthians 3:10-15](/bible/1-corinthians/3#v10)**  *[[36:53](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2213s)]*
 
 > <sup>[10](/bible/1-corinthians/3#v10)</sup> According to the grace of God which is given unto me, as a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon.
 
@@ -474,7 +474,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - but he himself shall be saved; yet so as by fire: Because the teacher, he himself applied certain things, and he knew not to leave this truth, not to fall out this truth. But the students that was under him didn't have that same spirit, and they're gone. They're gone back into the world. Right now they think they know more than the teachers.
 
 
-**[Matthew 13:31-32](/bible/matthew/13#v31)**  *[[45:35](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2735s)]*
+**[Matthew 13:31-32](/bible/matthew/13#v31)**  *[[46:02](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2762s)]*
 
 - And you better believe one thing, that this truth will grow.
 
@@ -487,7 +487,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - so that the birds of the air come and lodge in the branches thereof: So this truth, it starts off like a mustard seed. That mustard seed started with who? Elijah, according to Malachi chapter 4. That was Elijah: one Elijah went out teaching, and from that one spirit, look how Israel has grown through time.
 
 
-**[Mark 4:30-34](/bible/mark/4#v30)**  *[[46:25](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2785s)]*
+**[Mark 4:30-34](/bible/mark/4#v30)**  *[[47:02](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2822s)]*
 
 > <sup>[30](/bible/mark/4#v30)</sup> And he said, Whereunto shall we liken the kingdom of God? or with what comparison shall we compare it?
 >
@@ -506,7 +506,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and when they were alone, he expounded all things to his disciples: See that. He made it plain to them. Why? That was for order's sake.
 
 
-**[Luke 19:11](/bible/luke/19#v11)**  *[[47:57](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2877s)]*
+**[Luke 19:11](/bible/luke/19#v11)**  *[[48:22](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2902s)]*
 
 - So this truth gonna grow exponentially, and guess what's going to come? The kingdom.
 
@@ -521,7 +521,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
     See that.
 
 
-**[Matthew 11:1-3](/bible/matthew/11#v1)**  *[[48:39](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2919s)]*
+**[Matthew 11:1-3](/bible/matthew/11#v1)**  *[[49:04](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2944s)]*
 
 > <sup>[1](/bible/matthew/11#v1)</sup> And it came to pass, when Jesus had made an end of commanding his twelve disciples, he departed thence to teach and to preach in their cities.
 >
@@ -532,7 +532,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - Art thou he that should come, or do we look for another: Why do you ask that? He was in prison. He thought the kingdom was coming; he was going to get delivered out of prison. He said, maybe this ain't the guy. Now remember, the Father told John: he who you see the spirit descend like a dove, that's the anointing, that's the chosen, that's the Messiah. So John saw that, but now he's doubting. Why? Because he's in prison. Why? Because he thought the kingdom was coming. Just like we just read in Luke 19:11 and Acts 1 verse 6. And that's why Paul had to deal with this same topic.
 
 
-**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[49:29](https://www.youtube.com/watch?v=MOYpU5Zj150&t=2969s)]*
+**[2 Thessalonians 2:1-3](/bible/2-thessalonians/2#v1)**  *[[50:14](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3014s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 >
@@ -549,7 +549,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - and that man of sin be revealed, the son of perdition: That's the white man, Esau, Edom. He's the man of sin, he's the man of perdition. That means hell.
 
 
-**[Luke 19:12](/bible/luke/19#v12)**  *[[51:05](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3065s)]*
+**[Luke 19:12](/bible/luke/19#v12)**  *[[51:14](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3074s)]*
 
 > <sup>[12](/bible/luke/19#v12)</sup> He said therefore, A certain nobleman went into a far country to receive for himself a kingdom, and to return.
 
@@ -566,7 +566,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
     So a chariot came; Christ ascended up into a chariot. So you saw him ascend into a chariot: he's gonna come back the same exact way.
 
 
-**[Luke 19:12-21](/bible/luke/19#v12)**  *[[51:59](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3119s)]*
+**[Luke 19:12-21](/bible/luke/19#v12)**  *[[52:38](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3158s)]*
 
 > <sup>[12](/bible/luke/19#v12)</sup> He said therefore, A certain nobleman went into a far country to receive for himself a kingdom, and to return.
 
@@ -609,7 +609,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 > <sup>[21](/bible/luke/19#v21)</sup> For I feared thee, because thou art an austere man: thou takest up that thou layedst not down, and reapest that thou didst not sow.
 
 
-**[Revelation 2:25-27](/bible/revelation/2#v25)**  *[[56:42](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3402s)]*
+**[Revelation 2:25-27](/bible/revelation/2#v25)**  *[[57:00](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3420s)]*
 
 > <sup>[25](/bible/revelation/2#v25)</sup> But that which ye have already hold fast till I come.
 
@@ -632,7 +632,7 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - even as I received of my Father: So Christ said, the same power I've been given, I'm giving to y'all. That's why we gotta stay in this truth.
 
 
-**[Luke 19:16-27](/bible/luke/19#v16)**  *[[59:20](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3560s)]*
+**[Luke 19:16-27](/bible/luke/19#v16)**  *[[59:58](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3598s)]*
 
 > <sup>[16](/bible/luke/19#v16)</sup> Then came the first, saying, Lord, thy pound hath gained ten pounds.
 >
@@ -671,14 +671,14 @@ Reading from A dictionary: importunity  *[[4:15](https://www.youtube.com/watch?v
 - But those mine enemies, which would not that I should reign over them, bring hither, and slay them before me: So that goes back to verse 14: but his citizens hated him.
 
 
-**[Zechariah 13:2-3](/bible/zechariah/13#v2)**  *[[1:02:20](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3740s)]*
+**[Zechariah 13:2-3](/bible/zechariah/13#v2)**  *[[1:02:47](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3767s)]*
 
 > <sup>[2](/bible/zechariah/13#v2)</sup> And it shall come to pass in that day, saith the Lord of hosts, that I will cut off the names of the idols out of the land, and they shall no more be remembered: and also I will cause the prophets and the unclean spirit to pass out of the land.
 >
 > <sup>[3](/bible/zechariah/13#v3)</sup> And it shall come to pass, that when any shall yet prophesy, then his father and his mother that begat him shall say unto him, Thou shalt not live; for thou speakest lies in the name of the Lord: and his father and his mother that begat him shall thrust him through when he prophesieth.
 
 
-**[Ezekiel 20:34-38](/bible/ezekiel/20#v34)**  *[[1:03:09](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3789s)]*
+**[Ezekiel 20:34-38](/bible/ezekiel/20#v34)**  *[[1:03:37](https://www.youtube.com/watch?v=MOYpU5Zj150&t=3817s)]*
 
 > <sup>[34](/bible/ezekiel/20#v34)</sup> And I will bring you out from the people, and will gather you out of the countries wherein ye are scattered, with a mighty hand, and with a stretched out arm, and with fury poured out.
 >

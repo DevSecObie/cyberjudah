@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "war"]
 
 ## Introduction
 
-*[[5:45](https://www.youtube.com/watch?v=24ed6LB7114&t=345s)]* Shalom brothers and sisters, happy Sabbath. Shalom, brothers and sisters online, happy Sabbath. It sounds good. It's a beautiful thing. I'm going to continue it, but I want to go a little deeper. I'm going to go to a little history lesson with y'all. Bear with me. What's the guy named, Vladimir Putin? Supposedly he's the bad guy. The name of this class is Kingdom Against Kingdom.
+*[[6:37](https://www.youtube.com/watch?v=24ed6LB7114&t=397s)]* Shalom brothers and sisters, happy Sabbath. Shalom, brothers and sisters online, happy Sabbath. It sounds good. It's a beautiful thing. I'm going to continue it, but I want to go a little deeper. I'm going to go to a little history lesson with y'all. Bear with me. What's the guy named, Vladimir Putin? Supposedly he's the bad guy. The name of this class is Kingdom Against Kingdom.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[8:17](https://www.youtube.com/watch?v=24ed6LB7114&t=497s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[8:20](https://www.youtube.com/watch?v=24ed6LB7114&t=500s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -30,14 +30,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "war"]
 - that we through patience and comfort of the scriptures might have hope: So in these last days, our hope is in the scriptures. Our strength is in the scriptures. And brothers and sisters, when you see those things happen, like the war you see going on right now, Russia and Ukraine, you should celebrate. You should be happy. Don't go and talk about, "Oh Messiah, I want peace." Hell with peace. Hell with peace. We want war. We want that thing to keep going.
 
 
-**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[10:35](https://www.youtube.com/watch?v=24ed6LB7114&t=635s)]*
+**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[10:43](https://www.youtube.com/watch?v=24ed6LB7114&t=643s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
 - and there is no new thing under the sun: Brothers and sisters, there is no new thing under the sun. There is no new thing under the sun.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[11:05](https://www.youtube.com/watch?v=24ed6LB7114&t=665s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[11:09](https://www.youtube.com/watch?v=24ed6LB7114&t=669s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -54,9 +54,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "war"]
 
 *[[17:13](https://www.youtube.com/watch?v=24ed6LB7114&t=1033s)]* **In The News: A video an officer sent: "This is a war between slave masters."** — You gotta pray that they continue killing each other. That's what he's saying. This is for your Christians talking about, "Let's pray for peace." No. Let these devils die.
 
-*[[18:21](https://www.youtube.com/watch?v=24ed6LB7114&t=1101s)]* **In The News: The same video: "We are welcoming the defeat of these modern day slave masters."** — I'm gonna change what he's saying. He's one step closer to our redemption. That's what he's saying. When you see this thing happening, brothers, we're getting closer, closer to get the hell out of this place called Babylon.
+*[[18:58](https://www.youtube.com/watch?v=24ed6LB7114&t=1138s)]* **In The News: The same video: "We are welcoming the defeat of these modern day slave masters."** — I'm gonna change what he's saying. He's one step closer to our redemption. That's what he's saying. When you see this thing happening, brothers, we're getting closer, closer to get the hell out of this place called Babylon.
 
-**[Matthew 24:6](/bible/matthew/24#v6)**  *[[20:28](https://www.youtube.com/watch?v=24ed6LB7114&t=1228s)]*
+**[Matthew 24:6](/bible/matthew/24#v6)**  *[[21:30](https://www.youtube.com/watch?v=24ed6LB7114&t=1290s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "war"]
 - but the end is not yet: All these things must come to pass. I'm gonna show one thing that's not come to pass. All these things must, not maybe. Christ said must. All these things must come to pass. So I know some of you said, "Oh, this is World War Three." No, it's not. No, it's not. This haven't happened yet. Ezekiel is actually talking about after the thousand years. The other nation's gonna come against us again, and then we're gonna wipe that Esau. Oh, that's gonna be a glorious day.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[24:41](https://www.youtube.com/watch?v=24ed6LB7114&t=1481s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[24:44](https://www.youtube.com/watch?v=24ed6LB7114&t=1484s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "war"]
 - and they shall be tried as the gold in the fire: We have not been to the fire yet. I know some of you think, "Oh, I cannot pay my rent, Deac. I cannot pay my car note." Maybe you should start working. What Paul went through: the governor wanted to kill Paul. They have to put him in a basket to the window. None of you have been to that. None of you can say you woke up one day you don't have no food in the fridge to eat. The white men been good to some of y'all.
 
 
-**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[32:46](https://www.youtube.com/watch?v=24ed6LB7114&t=1966s)]*
+**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[33:02](https://www.youtube.com/watch?v=24ed6LB7114&t=1982s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
@@ -101,15 +101,15 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "war"]
 - shake the hand, that they may go into the gates of the nobles: Those are your pastors. Those are your politicians. Those are your Christians. Yes, they're going to go to the gate of the nobles. Those politicians, those senators, their congressmen, those governors, those men, those police chief. They're going to go to them and say, "Hey, we have to remove these negroes out of the street. They're messing up with our money." It's only gonna get worse. All these stuff are war. We are at war.
 
 
-*[[35:45](https://www.youtube.com/watch?v=24ed6LB7114&t=2145s)]* Remember I said earlier, would you like a man to come in your backyard, put gun? They give him no choice. He had to do it, and I'm going to show you why he had to do it. And make no mistake about it, Ukraine is not gonna be the only place he invaded. The media is not telling you that. Russia is not the bad guy. The media wants you to believe he's the bad guy. No, he's not.
+*[[36:06](https://www.youtube.com/watch?v=24ed6LB7114&t=2166s)]* Remember I said earlier, would you like a man to come in your backyard, put gun? They give him no choice. He had to do it, and I'm going to show you why he had to do it. And make no mistake about it, Ukraine is not gonna be the only place he invaded. The media is not telling you that. Russia is not the bad guy. The media wants you to believe he's the bad guy. No, he's not.
 
-*[[37:22](https://www.youtube.com/watch?v=24ed6LB7114&t=2242s)]* **In The News: A video from 2016: "The Russians now have a reason for their paranoia. They are scared right now that they could be under attack."** — This video was put up 2016. It's about what, six years ago. Now I want you to listen to what these guys say.
+*[[38:03](https://www.youtube.com/watch?v=24ed6LB7114&t=2283s)]* **In The News: A video from 2016: "The Russians now have a reason for their paranoia. They are scared right now that they could be under attack."** — This video was put up 2016. It's about what, six years ago. Now I want you to listen to what these guys say.
 
-*[[39:30](https://www.youtube.com/watch?v=24ed6LB7114&t=2370s)]* **NATO** — Now I'm going to tell you what NATO is, when NATO was first created. Hitler started invading all these countries, right? So now after World War II, all these countries come together and say, "We're going to create something called NATO." Why? So NATO was created. In other words, if another Hitler rise up, he invaded one of these countries, all of them going to go to war against them. In other words, you attack one, you attack them all. That was the purpose behind it. Now keep in mind, NATO was created in 1949, right? But I'm going to show you what America did. I'm going to show you America is a big bully. Now they're trying to tell you Putin is a bully. No, America is a bully.
+*[[39:22](https://www.youtube.com/watch?v=24ed6LB7114&t=2362s)]* **NATO** — Now I'm going to tell you what NATO is, when NATO was first created. Hitler started invading all these countries, right? So now after World War II, all these countries come together and say, "We're going to create something called NATO." Why? So NATO was created. In other words, if another Hitler rise up, he invaded one of these countries, all of them going to go to war against them. In other words, you attack one, you attack them all. That was the purpose behind it. Now keep in mind, NATO was created in 1949, right? But I'm going to show you what America did. I'm going to show you America is a big bully. Now they're trying to tell you Putin is a bully. No, America is a bully.
 
 <div class="reading">
 
-Reading from The Warsaw Pact  *[[41:28](https://www.youtube.com/watch?v=24ed6LB7114&t=2488s)]*
+Reading from The Warsaw Pact  *[[41:51](https://www.youtube.com/watch?v=24ed6LB7114&t=2511s)]*
 
 > The Warsaw Pact, the Warsaw Treaty Organization, WTO, officially the Treaty of Friendship, Cooperation and Mutual Assistance, commonly known as the Warsaw Pact, was a collective defense treaty signed in Warsaw, Poland, between the Soviet Union and seven other Eastern Bloc socialist republics of Central and Eastern Europe.
 
@@ -118,11 +118,11 @@ Reading from The Warsaw Pact  *[[41:28](https://www.youtube.com/watch?v=24ed6LB7
 </div>
 
 
-*[[46:02](https://www.youtube.com/watch?v=24ed6LB7114&t=2762s)]* **The map** — Now when you look at this map, right, the Warsaw Pact was created in 1955. Those were the one that was under the Warsaw Pact, right? Now something happened in 1991, where America come in. Russia become divided. Now some of these countries, they start taking independence from Russia. Romania is one of them. Poland is one of them. Ukraine is one of them. In other words, they'll go their separate ways. Some of those same countries, they start joining NATO. Now America use NATO to stop Russia from spreading communism. That's what America did. So now back in 1991, America make a deal with Russia. The deal was they're not gonna extend NATO. That was a deal. Later on, America back down from that deal. This is NATO in 1998, and this is NATO in 2022. Because Ukraine is in his backyard. They're going to put weapon on Ukraine. Where do you think this weapon's going to point? They're going to point to Russia. He cannot allow that to happen.
+*[[46:04](https://www.youtube.com/watch?v=24ed6LB7114&t=2764s)]* **The map** — Now when you look at this map, right, the Warsaw Pact was created in 1955. Those were the one that was under the Warsaw Pact, right? Now something happened in 1991, where America come in. Russia become divided. Now some of these countries, they start taking independence from Russia. Romania is one of them. Poland is one of them. Ukraine is one of them. In other words, they'll go their separate ways. Some of those same countries, they start joining NATO. Now America use NATO to stop Russia from spreading communism. That's what America did. So now back in 1991, America make a deal with Russia. The deal was they're not gonna extend NATO. That was a deal. Later on, America back down from that deal. This is NATO in 1998, and this is NATO in 2022. Because Ukraine is in his backyard. They're going to put weapon on Ukraine. Where do you think this weapon's going to point? They're going to point to Russia. He cannot allow that to happen.
 
 <div class="reading">
 
-Reading from An article on the tensions in Ukraine  *[[48:54](https://www.youtube.com/watch?v=24ed6LB7114&t=2934s)]*
+Reading from An article on the tensions in Ukraine  *[[49:13](https://www.youtube.com/watch?v=24ed6LB7114&t=2953s)]*
 
 > The tensions in Ukraine between the United States and some of its allies on the one hand and the Russian Federation on the other are developing within a very complex context, where several factors play an important role. There is the issue of the energy crisis and the importance of Russians gas for Europe, the division of Europe into East and West, the crisis in the Anglo-Saxon world, in England after Brexit and especially in the USA.
 
@@ -151,11 +151,11 @@ Reading from An article on the tensions in Ukraine  *[[48:54](https://www.youtub
 </div>
 
 
-*[[1:06:24](https://www.youtube.com/watch?v=24ed6LB7114&t=3984s)]* This is not the time to be playing game. This is the time to stay in the scriptures. Any of these neighbors and their backyard try to join NATO, they're going to invade them too. And guess what, they have the right to do it.
+*[[1:06:26](https://www.youtube.com/watch?v=24ed6LB7114&t=3986s)]* This is not the time to be playing game. This is the time to stay in the scriptures. Any of these neighbors and their backyard try to join NATO, they're going to invade them too. And guess what, they have the right to do it.
 
 <div class="reading">
 
-Reading from Russia threatens military and political consequences if Finland, Sweden try joining NATO  *[[1:06:24](https://www.youtube.com/watch?v=24ed6LB7114&t=3984s)]*
+Reading from Russia threatens military and political consequences if Finland, Sweden try joining NATO  *[[1:07:36](https://www.youtube.com/watch?v=24ed6LB7114&t=4056s)]*
 
 > Russia threatened military and political consequences against Finland and Sweden on Friday if they attempted to join NATO.
 
@@ -166,7 +166,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 
 *[[1:09:46](https://www.youtube.com/watch?v=24ed6LB7114&t=4186s)]* **The NATO members map** — They were part of the Warsaw Pact. So you got Poland right there. Poland became a member in 1999. You got Germany become a member in 1955. Romania just became a member in 2004. And you know what's so crazy? All these countries, they're in the border of Russia. So what I'm showing you is the promise they make back in 1990. Now you see why you never trust the white man. They make a promise back in 1990. Right now you got countries who become a member in 2004, in 1999.
 
-**[1 Maccabees 11:9-12](/bible/1-maccabees/11#v9)**  *[[1:11:01](https://www.youtube.com/watch?v=24ed6LB7114&t=4261s)]*
+**[1 Maccabees 11:9-12](/bible/1-maccabees/11#v9)**  *[[1:11:30](https://www.youtube.com/watch?v=24ed6LB7114&t=4290s)]*
 
 > <sup>[9](/bible/1-maccabees/11#v9)</sup> Whereupon he sent ambassadors unto king Demetrius, saying, Come, let us make a league betwixt us, and I will give thee my daughter whom Alexander hath, and thou shalt reign in thy father’s kingdom:
 >
@@ -177,7 +177,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 > <sup>[12](/bible/1-maccabees/11#v12)</sup> Wherefore he took his daughter from him, and gave her to Demetrius, and forsook Alexander, so that their hatred was openly known.
 
 
-**[Hosea 12:10](/bible/hosea/12#v10)**  *[[1:14:18](https://www.youtube.com/watch?v=24ed6LB7114&t=4458s)]*
+**[Hosea 12:10](/bible/hosea/12#v10)**  *[[1:14:32](https://www.youtube.com/watch?v=24ed6LB7114&t=4472s)]*
 
 > <sup>[10](/bible/hosea/12#v10)</sup> I have also spoken by the prophets, and I have multiplied visions, and used similitudes, by the ministry of the prophets.
 
@@ -186,7 +186,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - and I have multiplied visions: So God multiplied vision.
 
 
-**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[1:14:18](https://www.youtube.com/watch?v=24ed6LB7114&t=4458s)]*
+**[Isaiah 46:8-10](/bible/isaiah/46#v8)**  *[[1:15:35](https://www.youtube.com/watch?v=24ed6LB7114&t=4535s)]*
 
 > <sup>[8](/bible/isaiah/46#v8)</sup> Remember this, and shew yourselves men: bring it again to mind, O ye transgressors.
 >
@@ -205,7 +205,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - and I will do all my pleasure: And God is going to do all his pleasure.
 
 
-**[Revelation 13:7-10](/bible/revelation/13#v7)**  *[[1:17:51](https://www.youtube.com/watch?v=24ed6LB7114&t=4671s)]*
+**[Revelation 13:7-10](/bible/revelation/13#v7)**  *[[1:18:15](https://www.youtube.com/watch?v=24ed6LB7114&t=4695s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -222,9 +222,9 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - He that killeth with the sword must be killed with the sword: Those who kill with the sword must be killed with the sword. No, he didn't say maybe.
 
 
-*[[1:22:37](https://www.youtube.com/watch?v=24ed6LB7114&t=4957s)]* God counsel shall stand. God said my word do not go out void. Since we're talking about war, brothers, listen, you're men. Your brother should love war. When you hear about war, listen man, you should buy yourself some popcorn. Get some champagne. You haven't heard the devil's killing themselves?
+*[[1:22:48](https://www.youtube.com/watch?v=24ed6LB7114&t=4968s)]* God counsel shall stand. God said my word do not go out void. Since we're talking about war, brothers, listen, you're men. Your brother should love war. When you hear about war, listen man, you should buy yourself some popcorn. Get some champagne. You haven't heard the devil's killing themselves?
 
-**[Isaiah 55:11](/bible/isaiah/55#v11)**  *[[1:23:53](https://www.youtube.com/watch?v=24ed6LB7114&t=5033s)]*
+**[Isaiah 55:11](/bible/isaiah/55#v11)**  *[[1:24:28](https://www.youtube.com/watch?v=24ed6LB7114&t=5068s)]*
 
 > <sup>[11](/bible/isaiah/55#v11)</sup> So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.
 
@@ -233,7 +233,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - and it shall prosper: You know what's so heavy about this? God have a judgment coming for our enemies. We are here suffering. Guess what, we're still suffering it. That's how we know we are the Israelites.
 
 
-**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[1:28:00](https://www.youtube.com/watch?v=24ed6LB7114&t=5280s)]*
+**[Revelation 13:9-10](/bible/revelation/13#v9)**  *[[1:28:38](https://www.youtube.com/watch?v=24ed6LB7114&t=5318s)]*
 
 > <sup>[9](/bible/revelation/13#v9)</sup> If any man have an ear, let him hear.
 
@@ -248,7 +248,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - Here is the patience and the faith of the saints: Be patient. Be patient. Don't be stupid. Don't pick up no little gun. Be patient. Only Christ can take this man down. Be patient. Our time is coming, brothers. Be patient.
 
 
-**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[1:29:18](https://www.youtube.com/watch?v=24ed6LB7114&t=5358s)]*
+**[Revelation 18:1-2](/bible/revelation/18#v1)**  *[[1:30:04](https://www.youtube.com/watch?v=24ed6LB7114&t=5404s)]*
 
 > <sup>[1](/bible/revelation/18#v1)</sup> And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
 >
@@ -259,7 +259,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - is become the habitation of devils, and the hold of every foul spirit: You find it here in America. I would never thought I would have seen in my lifetime where two women get married and people celebrating that. I'm sorry. And the church and people see nothing wrong with that. Seriously. I never thought I saw two men get married. I never thought I would see that in my lifetime.
 
 
-**[Revelation 18:18-20](/bible/revelation/18#v18)**  *[[1:36:07](https://www.youtube.com/watch?v=24ed6LB7114&t=5767s)]*
+**[Revelation 18:18-20](/bible/revelation/18#v18)**  *[[1:36:35](https://www.youtube.com/watch?v=24ed6LB7114&t=5795s)]*
 
 > <sup>[18](/bible/revelation/18#v18)</sup> And cried when they saw the smoke of her burning, saying, What city is like unto this great city!
 >
@@ -268,7 +268,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 > <sup>[20](/bible/revelation/18#v20)</sup> Rejoice over her, thou heaven, and ye holy apostles and prophets; for God hath avenged you on her.
 
 
-**[Nahum 3:1-4](/bible/nahum/3#v1)**  *[[1:37:59](https://www.youtube.com/watch?v=24ed6LB7114&t=5879s)]*
+**[Nahum 3:1-4](/bible/nahum/3#v1)**  *[[1:38:48](https://www.youtube.com/watch?v=24ed6LB7114&t=5928s)]*
 
 > <sup>[1](/bible/nahum/3#v1)</sup> Woe to the bloody city! it is all full of lies and robbery; the prey departeth not;
 
@@ -289,7 +289,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - that selleth nations through her whoredoms, and families through her witchcrafts: But some of you don't know, there was a time we was a nation. There was a time we didn't hate each other. You see every time in the news now, you see how we killing each other. That was the time we was not doing that.
 
 
-**[Habakkuk 2:2-8](/bible/habakkuk/2#v2)**  *[[1:45:41](https://www.youtube.com/watch?v=24ed6LB7114&t=6341s)]*
+**[Habakkuk 2:2-8](/bible/habakkuk/2#v2)**  *[[1:46:34](https://www.youtube.com/watch?v=24ed6LB7114&t=6394s)]*
 
 > <sup>[2](/bible/habakkuk/2#v2)</sup> And the Lord answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it.
 
@@ -340,7 +340,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - because of men's blood, and for the violence of the land: All the murder, all the stuff you did to the Israelites, guess what, he's going to come back to you. There is a God. It's called judgment. It's called judgment, justice.
 
 
-**[2 Corinthians 10:3-4](/bible/2-corinthians/10#v3)**  *[[2:10:39](https://www.youtube.com/watch?v=24ed6LB7114&t=7839s)]*
+**[2 Corinthians 10:3-4](/bible/2-corinthians/10#v3)**  *[[2:11:11](https://www.youtube.com/watch?v=24ed6LB7114&t=7871s)]*
 
 > <sup>[3](/bible/2-corinthians/10#v3)</sup> For though we walk in the flesh, we do not war after the flesh:
 
@@ -353,7 +353,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - but mighty through God to the pulling down of strong holds: The only way we gonna pull down this stronghold on our people is with that weapon, the Bible. Not your word, not your opinion. Every witchcraft, everything they put on our people, we're gonna use the Bible to destroy it. The war you see going on right now, Russia against Ukraine, that's not your war, brother. Stay the hell away from it. Don't get involved in foolishness. Let them kill each other. That have nothing to do with you. Stay focused. Stay in the Bible. Stay in your weapon. Your gun is the Bible. That's your weapon. That Bible will never run out of bullet. You know what the bullet is? The scriptures. You never going to run out of scriptures. Your job as soldier in the army of God is to fight for the soul of you people. That's your job, not to get involved in foolishness.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[2:14:38](https://www.youtube.com/watch?v=24ed6LB7114&t=8078s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[2:14:58](https://www.youtube.com/watch?v=24ed6LB7114&t=8098s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -362,7 +362,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - that he may please him who hath chosen him to be a soldier: Who told you to be a soldier? That's right, Christ. We are soldier in the army of Christ. We've been chosen to be a soldier. Guess what that means? We are at war, and this is not a regular war. This is spiritual warfare.
 
 
-**[2 Corinthians 10:5-6](/bible/2-corinthians/10#v5)**  *[[2:18:24](https://www.youtube.com/watch?v=24ed6LB7114&t=8304s)]*
+**[2 Corinthians 10:5-6](/bible/2-corinthians/10#v5)**  *[[2:18:28](https://www.youtube.com/watch?v=24ed6LB7114&t=8308s)]*
 
 > <sup>[5](/bible/2-corinthians/10#v5)</sup> Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;
 
@@ -375,7 +375,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 > <sup>[6](/bible/2-corinthians/10#v6)</sup> And having in a readiness to revenge all disobedience, when your obedience is fulfilled.
 
 
-**[Isaiah 47:1-7](/bible/isaiah/47#v1)**  *[[2:25:50](https://www.youtube.com/watch?v=24ed6LB7114&t=8750s)]*
+**[Isaiah 47:1-7](/bible/isaiah/47#v1)**  *[[2:26:37](https://www.youtube.com/watch?v=24ed6LB7114&t=8797s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -410,7 +410,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 - And thou saidst, I shall be a lady for ever: America think this kingdom is going to last forever. He's not going to last forever. He said I will do all my pleasure. Whatever God said, guess what, it's going to come to pass. We read in Revelation this place is going to go down. Guess what, it's going to go down. There is no prayer you can say that can save it. This place is going to go down. That's the prophecy. God said my word shall not come back void. That's the prophecy.
 
 
-**[Isaiah 47:11](/bible/isaiah/47#v11)**  *[[2:36:18](https://www.youtube.com/watch?v=24ed6LB7114&t=9378s)]*
+**[Isaiah 47:11](/bible/isaiah/47#v11)**  *[[2:36:53](https://www.youtube.com/watch?v=24ed6LB7114&t=9413s)]*
 
 > <sup>[11](/bible/isaiah/47#v11)</sup> Therefore shall evil come upon thee; thou shalt not know from whence it riseth: and mischief shall fall upon thee; thou shalt not be able to put it off: and desolation shall come upon thee suddenly, which thou shalt not know.
 
@@ -419,7 +419,7 @@ Reading from Russia threatens military and political consequences if Finland, Sw
 
 ## In Closing
 
-*[[2:37:07](https://www.youtube.com/watch?v=24ed6LB7114&t=9427s)]* Never give up. Never give up. Never give up. With that, brothers and sisters, happy Sabbath. Shalom.
+*[[2:37:12](https://www.youtube.com/watch?v=24ed6LB7114&t=9432s)]* Never give up. Never give up. Never give up. With that, brothers and sisters, happy Sabbath. Shalom.
 
 ---
 

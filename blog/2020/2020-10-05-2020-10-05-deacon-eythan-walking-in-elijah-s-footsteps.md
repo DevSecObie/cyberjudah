@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 
 ## Scriptures Opened
 
-**[1 Kings 17:1-3](/bible/1-kings/17#v1)**  *[[2:47](https://www.youtube.com/watch?v=w9pAQ71idGY&t=167s)]*
+**[1 Kings 17:1-3](/bible/1-kings/17#v1)**  *[[2:51](https://www.youtube.com/watch?v=w9pAQ71idGY&t=171s)]*
 
 > <sup>[1](/bible/1-kings/17#v1)</sup> And Elijah the Tishbite, who was of the inhabitants of Gilead, said unto Ahab, As the Lord God of Israel liveth, before whom I stand, there shall not be dew nor rain these years, but according to my word.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - Now by this I know that thou art a man of God, and that the word of the Lord in thy mouth is truth: So you know a man of God because the word in his mouth is the word of truth. Okay, so Elijah's words are the words of truth, the words of the Lord.
 
 
-**[1 Kings 18:17-18](/bible/1-kings/18#v17)**  *[[7:18](https://www.youtube.com/watch?v=w9pAQ71idGY&t=438s)]*
+**[1 Kings 18:17-18](/bible/1-kings/18#v17)**  *[[7:52](https://www.youtube.com/watch?v=w9pAQ71idGY&t=472s)]*
 
 > <sup>[17](/bible/1-kings/18#v17)</sup> And it came to pass, when Ahab saw Elijah, that Ahab said unto him, Art thou he that troubleth Israel?
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - I have not troubled Israel: I just said I didn't trouble Israel. You trouble Israel.
 
 
-**[1 Kings 18:21-27](/bible/1-kings/18#v21)**  *[[8:01](https://www.youtube.com/watch?v=w9pAQ71idGY&t=481s)]*
+**[1 Kings 18:21-27](/bible/1-kings/18#v21)**  *[[8:34](https://www.youtube.com/watch?v=w9pAQ71idGY&t=514s)]*
 
 > <sup>[21](/bible/1-kings/18#v21)</sup> And Elijah came unto all the people, and said, How long halt ye between two opinions? if the Lord be God, follow him: but if Baal, then follow him. And the people answered him not a word.
 
@@ -83,7 +83,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - or he is in a journey: Maybe he ain't home. You call him but he ain't answering.
 
 
-**[1 Kings 18:38-40](/bible/1-kings/18#v38)**  *[[14:18](https://www.youtube.com/watch?v=w9pAQ71idGY&t=858s)]*
+**[1 Kings 18:38-40](/bible/1-kings/18#v38)**  *[[14:39](https://www.youtube.com/watch?v=w9pAQ71idGY&t=879s)]*
 
 > <sup>[38](/bible/1-kings/18#v38)</sup> Then the fire of the Lord fell, and consumed the burnt sacrifice, and the wood, and the stones, and the dust, and licked up the water that was in the trench.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - and slew them there: Killed all of them. Killed all 450 of the prophets, fake false prophets, and their stupid gods.
 
 
-**[1 Kings 19:2-4](/bible/1-kings/19#v2)**  *[[15:57](https://www.youtube.com/watch?v=w9pAQ71idGY&t=957s)]*
+**[1 Kings 19:2-4](/bible/1-kings/19#v2)**  *[[16:10](https://www.youtube.com/watch?v=w9pAQ71idGY&t=970s)]*
 
 > <sup>[2](/bible/1-kings/19#v2)</sup> Then Jezebel sent a messenger unto Elijah, saying, So let the gods do to me, and more also, if I make not thy life as the life of one of them by to morrow about this time.
 
@@ -144,16 +144,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - and after the fire a still small voice: A still calm voice.
 
 
-**[1 Kings 19:18](/bible/1-kings/19#v18)**  *[[23:13](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1393s)]*
+**[1 Kings 19:18](/bible/1-kings/19#v18)**  *[[23:19](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1399s)]*
 
 > <sup>[18](/bible/1-kings/19#v18)</sup> Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal, and every mouth which hath not kissed him.
 
 - Yet I have left me seven thousand in Israel: He answers Elijah's question regarding him being alone. There's seven thousand Israel. There's some left. It's not just those hundreds that were spared by Obadiah. It's not just you. There's 7,000 others that the Lord is still dealing with. You're not alone. There's 7,000.
 
 
-*[[23:59](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1439s)]* So likewise in this truth, you oftentimes feel alone, like you're the only one that knows what's going on. Everybody else is in the dark, and they all serving the devil. They're Americanized and Christianized and Islamicized and whatever you can think of. But you're not alone. There's many out there of us throughout the earth, like us, waiting or seeking to call upon the name of the Lord.
+*[[23:50](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1430s)]* So likewise in this truth, you oftentimes feel alone, like you're the only one that knows what's going on. Everybody else is in the dark, and they all serving the devil. They're Americanized and Christianized and Islamicized and whatever you can think of. But you're not alone. There's many out there of us throughout the earth, like us, waiting or seeking to call upon the name of the Lord.
 
-**[Romans 11:1-5](/bible/romans/11#v1)**  *[[24:00](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1440s)]*
+**[Romans 11:1-5](/bible/romans/11#v1)**  *[[24:24](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1464s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -176,9 +176,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - there is a remnant according to the election of grace: Those who are faithful to the true black Messiah, not Baal, the white one. This is the number of Israelites who are elect to not fall into the devil's hands, who are not lost. We have a job to do. The Most High is telling us through the prophets, as well as the apostles, that there's remnants of our people out there waiting to hear the words, the Lord's call, and that was our job to answer that call.
 
 
-*[[27:46](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1666s)]* Let's get our job description now.
+*[[28:04](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1684s)]* Let's get our job description now.
 
-**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[27:46](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1666s)]*
+**[Jeremiah 3:15](/bible/jeremiah/3#v15)**  *[[28:15](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1695s)]*
 
 > <sup>[15](/bible/jeremiah/3#v15)</sup> And I will give you pastors according to mine heart, which shall feed you with knowledge and understanding.
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - which shall feed you with knowledge and understanding: That's all. That's it.
 
 
-**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[28:30](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1710s)]*
+**[Isaiah 30:20-21](/bible/isaiah/30#v20)**  *[[28:44](https://www.youtube.com/watch?v=w9pAQ71idGY&t=1724s)]*
 
 > <sup>[20](/bible/isaiah/30#v20)</sup> And though the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:
 
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - This is the way: That's what the Lord said. In your affliction you will seek me early. You're going to go to the teachers and ask questions. The Bible says you shall see your teachers. False teachers you won't see. You won't see them in the streets. But you will see your teachers.
 
 
-**[Romans 10:11-15](/bible/romans/10#v11)**  *[[38:38](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2318s)]*
+**[Romans 10:11-15](/bible/romans/10#v11)**  *[[38:55](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2335s)]*
 
 > <sup>[11](/bible/romans/10#v11)</sup> For the scripture saith, Whosoever believeth on him shall not be ashamed.
 
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - How beautiful are the feet of them that preach the gospel of peace: Why is it saying gospel of peace? Because we're going to be preaching to people who are under the waters of affliction and are suffering adversity. A preacher is needed. A teacher is needed. You cannot learn that on your own. That is the most dumbest, most stupid doctrine ever to think of. The Bible says a preacher must be sent to them, a teacher must be sent to them. And once the teacher sent to them, those same teachers and preachers send them out, and so on and so forth.
 
 
-**[Sirach 44:3-4](/bible/sirach/44#v3)**  *[[44:57](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2697s)]*
+**[Sirach 44:3-4](/bible/sirach/44#v3)**  *[[45:29](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2729s)]*
 
 > <sup>[3](/bible/sirach/44#v3)</sup> Such as did bear rule in their kingdoms, men renowned for their power, giving counsel by their understanding, and declaring prophecies:
 
@@ -256,7 +256,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - wise and eloquent: The prophets and the kings were wise and eloquent in their instructions, by declaring prophecies and giving counsel by their understanding, who are renowned or popular for their power, that we read about in this very book.
 
 
-**[Sirach 44:15](/bible/sirach/44#v15)**  *[[46:48](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2808s)]*
+**[Sirach 44:15](/bible/sirach/44#v15)**  *[[46:57](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2817s)]*
 
 > <sup>[15](/bible/sirach/44#v15)</sup> The people will tell of their wisdom, and the congregation will shew forth their praise.
 
@@ -265,7 +265,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - and the congregation will: Because congregations are necessary. Convocations are necessary. There's no lonelyites in the Bible. You're not finding the Bible someone's saying, I am so holy, I'm so perfect. That's nowhere in the Bible, not in one place. And if it is, I would love for someone to show it to me. Educate me, enlighten me. Because congregations are biblical.
 
 
-**[Sirach 38:33-34](/bible/sirach/38#v33)**  *[[47:43](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2863s)]*
+**[Sirach 38:33-34](/bible/sirach/38#v33)**  *[[48:26](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2906s)]*
 
 > <sup>[33](/bible/sirach/38#v33)</sup> They shall not be sought for in publick counsel, nor sit high in the congregation: they shall not sit on the judges’ seat, nor understand the sentence of judgment: they cannot declare justice and judgment; and they shall not be found where parables are spoken.
 >
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - But they will maintain the state of the world, and all their desire is in the work of their craft: So if your main focus is your job, your main focus is your job, your job, your job, your job, your job. Because your focus is to maintain the state of the world. If your focus is to maintain the state of the world, you cannot lead nobody. You are a waste of time.
 
 
-**[Sirach 39:1-4](/bible/sirach/39#v1)**  *[[49:17](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2957s)]*
+**[Sirach 39:1-4](/bible/sirach/39#v1)**  *[[49:35](https://www.youtube.com/watch?v=w9pAQ71idGY&t=2975s)]*
 
 > <sup>[1](/bible/sirach/39#v1)</sup> But he that giveth his mind to the law of the most High, and is occupied in the meditation thereof, will seek out the wisdom of all the ancient, and be occupied in prophecies.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - the good and the evil among men: Because his spirit is exercised. He has understanding. His understanding has grown to the point now we can travel and do the work. He has experience. When you gain experience, you're able to travel through strange countries.
 
 
-**[Sirach 34:9-10](/bible/sirach/34#v9)**  *[[51:37](https://www.youtube.com/watch?v=w9pAQ71idGY&t=3097s)]*
+**[Sirach 34:9-10](/bible/sirach/34#v9)**  *[[52:10](https://www.youtube.com/watch?v=w9pAQ71idGY&t=3130s)]*
 
 > <sup>[9](/bible/sirach/34#v9)</sup> A man that hath travelled knoweth many things; and he that hath much experience will declare wisdom.
 
@@ -306,7 +306,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 - full of prudence: He has traveled, is full of knowledge, understanding. He's not local. Those who are experienced, they become international. The prophets, the apostles, the disciples became international, based upon understanding, based upon experience, in their mind meditating the laws of God, like 39 verse 1 just said.
 
 
-**[Sirach 39:8-9](/bible/sirach/39#v8)**  *[[53:22](https://www.youtube.com/watch?v=w9pAQ71idGY&t=3202s)]*
+**[Sirach 39:8-9](/bible/sirach/39#v8)**  *[[53:41](https://www.youtube.com/watch?v=w9pAQ71idGY&t=3221s)]*
 
 > <sup>[8](/bible/sirach/39#v8)</sup> He shall shew forth that which he hath learned, and shall glory in the law of the covenant of the Lord.
 
@@ -319,7 +319,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "wisdom"]
 
 <div class="reading">
 
-Reading from From a book, page 15, headed Moral leaders  *[[54:03](https://www.youtube.com/watch?v=w9pAQ71idGY&t=3243s)]*
+Reading from From a book, page 15, headed Moral leaders  *[[54:46](https://www.youtube.com/watch?v=w9pAQ71idGY&t=3286s)]*
 
 > At times the message was like a burden upon the prophets, urging them on with divine compulsion, but they were never mechanically controlled. They were free men, to speak or to remain silent.
 
@@ -350,7 +350,7 @@ Reading from From a book, page 15, headed Moral leaders  *[[54:03](https://www.y
 </div>
 
 
-**[1 Kings 21:23-25](/bible/1-kings/21#v23)**  *[[1:08:33](https://www.youtube.com/watch?v=w9pAQ71idGY&t=4113s)]*
+**[1 Kings 21:23-25](/bible/1-kings/21#v23)**  *[[1:08:58](https://www.youtube.com/watch?v=w9pAQ71idGY&t=4138s)]*
 
 > <sup>[23](/bible/1-kings/21#v23)</sup> And of Jezebel also spake the Lord, saying, The dogs shall eat Jezebel by the wall of Jezreel.
 >
@@ -363,7 +363,7 @@ Reading from From a book, page 15, headed Moral leaders  *[[54:03](https://www.y
 
 <div class="reading">
 
-Reading from From another book, pages 199 and 200  *[[1:09:31](https://www.youtube.com/watch?v=w9pAQ71idGY&t=4171s)]*
+Reading from From another book, pages 199 and 200  *[[1:10:42](https://www.youtube.com/watch?v=w9pAQ71idGY&t=4242s)]*
 
 > He was of a tempestuous nature, and was guided by no considerations of expediency.
 
@@ -417,7 +417,7 @@ Reading from From another book, pages 199 and 200  *[[1:09:31](https://www.youtu
 - and bowed themselves to the ground before him: Because he took his place.
 
 
-**[2 Kings 1:8-10](/bible/2-kings/1#v8)**  *[[1:22:25](https://www.youtube.com/watch?v=w9pAQ71idGY&t=4945s)]*
+**[2 Kings 1:8-10](/bible/2-kings/1#v8)**  *[[1:22:54](https://www.youtube.com/watch?v=w9pAQ71idGY&t=4974s)]*
 
 > <sup>[8](/bible/2-kings/1#v8)</sup> And they answered him, He was an hairy man, and girt with a girdle of leather about his loins. And he said, It is Elijah the Tishbite.
 
@@ -436,7 +436,7 @@ Reading from From another book, pages 199 and 200  *[[1:09:31](https://www.youtu
 
 <div class="reading">
 
-Reading from From a book, page 208  *[[1:25:37](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5137s)]*
+Reading from From a book, page 208  *[[1:25:54](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5154s)]*
 
 > The greatest marvel, however, which Elijah accomplished consisted in founding a circle of disciples who succeeded in keeping alive the teachings of the ancient law, and who raised their voices against the perversions of the mighty ones of the land.
 
@@ -449,7 +449,7 @@ Reading from From a book, page 208  *[[1:25:37](https://www.youtube.com/watch?v=
 </div>
 
 
-**[2 Kings 4:38](/bible/2-kings/4#v38)**  *[[1:27:11](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5231s)]*
+**[2 Kings 4:38](/bible/2-kings/4#v38)**  *[[1:27:29](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5249s)]*
 
 > <sup>[38](/bible/2-kings/4#v38)</sup> And Elisha came again to Gilgal: and there was a dearth in the land; and the sons of the prophets were sitting before him: and he said unto his servant, Set on the great pot, and seethe pottage for the sons of the prophets.
 
@@ -458,7 +458,7 @@ Reading from From a book, page 208  *[[1:25:37](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from From a book in small, old English print, page two  *[[1:28:12](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5292s)]*
+Reading from From a book in small, old English print, page two  *[[1:28:35](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5315s)]*
 
 > Elijah and Elisha, two old prophets, were, if not presidents of this college, yet at the least visitors of it, to examine how the sons and students profited there, to instruct, reform, and to put all into good order.
 
@@ -483,7 +483,7 @@ Reading from From a book in small, old English print, page two  *[[1:28:12](http
 
 <div class="reading">
 
-Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5653s)]*
+Reading from From a book, pages 234 and 235  *[[1:35:36](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5736s)]*
 
 > The young, who are generally readier to receive ideal impressions, felt a disgust at the increasing moral ruin which came on them, and assembled round the prophetic disciples in Bethel, Gilgal and Jericho.
 
@@ -504,7 +504,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 </div>
 
 
-**[Malachi 4:1](/bible/malachi/4#v1)**  *[[1:38:45](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5925s)]*
+**[Malachi 4:1](/bible/malachi/4#v1)**  *[[1:39:12](https://www.youtube.com/watch?v=w9pAQ71idGY&t=5952s)]*
 
 > <sup>[1](/bible/malachi/4#v1)</sup> For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the Lord of hosts, that it shall leave them neither root nor branch.
 
@@ -513,7 +513,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - and all that do wickedly: Now remember, during this time there was no technology at this time that can do this. So we believe this by faith. Now, in the time where this is possible, so the understanding of the Bible is amplified. Bombs and planes. They didn't even call planes. They said there's serpents, there's a serpent's flying in the sky. Now we know that those missiles. Because understanding is amplified. We're living out what our forefathers saw, and it's more clear now, based upon what information that we have to our knowledge. We can bring it out in the streets more clear now.
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:40:23](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6023s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:40:30](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6030s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 
@@ -530,7 +530,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - lest I come and smite the earth with a curse: If I don't do that, I'm gonna destroy everybody.
 
 
-**[Isaiah 40:1-3](/bible/isaiah/40#v1)**  *[[1:41:05](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6065s)]*
+**[Isaiah 40:1-3](/bible/isaiah/40#v1)**  *[[1:41:25](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6085s)]*
 
 > <sup>[1](/bible/isaiah/40#v1)</sup> Comfort ye, comfort ye my people, saith your God.
 >
@@ -547,7 +547,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - make straight in the desert a highway for our God: Meaning paved the way. He's referring to a particular person, and he's also talking to us, because we are walking in Elijah's footsteps. Keep that in mind.
 
 
-**[Matthew 3:1-4](/bible/matthew/3#v1)**  *[[1:41:51](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6111s)]*
+**[Matthew 3:1-4](/bible/matthew/3#v1)**  *[[1:42:37](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6157s)]*
 
 > <sup>[1](/bible/matthew/3#v1)</sup> In those days came John the Baptist, preaching in the wilderness of Judea,
 >
@@ -564,7 +564,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - and wild honey: And John the Baptist, like Elijah, was a Nazarite by birth as well.
 
 
-**[Luke 3:9-16](/bible/luke/3#v9)**  *[[1:45:43](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6343s)]*
+**[Luke 3:9-16](/bible/luke/3#v9)**  *[[1:45:56](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6356s)]*
 
 > <sup>[9](/bible/luke/3#v9)</sup> And now also the axe is laid unto the root of the trees: every tree therefore which bringeth not forth good fruit is hewn down, and cast into the fire.
 
@@ -593,7 +593,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - he shall baptize you with the Holy Ghost and with fire: So now he's talking about his cousin, Christ.
 
 
-**[Mark 1:4-6](/bible/mark/1#v4)**  *[[1:47:53](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6473s)]*
+**[Mark 1:4-6](/bible/mark/1#v4)**  *[[1:48:14](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6494s)]*
 
 > <sup>[4](/bible/mark/1#v4)</sup> John did baptize in the wilderness, and preach the baptism of repentance for the remission of sins.
 
@@ -608,7 +608,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - with a girdle of a skin about his loins: Leather. They keep emphasizing what he's wearing over and over and over again.
 
 
-**[Acts 13:23-25](/bible/acts/13#v23)**  *[[1:48:42](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6522s)]*
+**[Acts 13:23-25](/bible/acts/13#v23)**  *[[1:49:09](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6549s)]*
 
 > <sup>[23](/bible/acts/13#v23)</sup> Of this man’s seed hath God according to his promise raised unto Israel a Saviour, Jesus:
 
@@ -623,7 +623,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - I am not he: I am not Christ.
 
 
-**[Matthew 11:12-14](/bible/matthew/11#v12)**  *[[1:49:36](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6576s)]*
+**[Matthew 11:12-14](/bible/matthew/11#v12)**  *[[1:50:15](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6615s)]*
 
 > <sup>[12](/bible/matthew/11#v12)</sup> And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.
 
@@ -638,9 +638,9 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - this is Elias, which was for to come: So John was Elijah. He wore the same thing. Same thing, preaching the same place, same clothing.
 
 
-*[[1:51:03](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6663s)]* I'm not gonna go over that due to time. Elijah raised a child from the dead. A child died, a little boy, and Elijah breathed into him, and he came back to life. You remember that history? It's in Kings. Those who don't know, look it up. Elijah breathes life into a boy, and the boy's soul came back into him.
+*[[1:51:39](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6699s)]* I'm not gonna go over that due to time. Elijah raised a child from the dead. A child died, a little boy, and Elijah breathed into him, and he came back to life. You remember that history? It's in Kings. Those who don't know, look it up. Elijah breathes life into a boy, and the boy's soul came back into him.
 
-**[Matthew 17:11-13](/bible/matthew/17#v11)**  *[[1:52:38](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6758s)]*
+**[Matthew 17:11-13](/bible/matthew/17#v11)**  *[[1:52:36](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6756s)]*
 
 > <sup>[11](/bible/matthew/17#v11)</sup> And Jesus answered and said unto them, Elias truly shall first come, and restore all things.
 
@@ -659,9 +659,9 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - that he spake unto them of John the Baptist: So Elijah came before the Lord showed up, in that time. Before the great destruction, to return the heart of the fathers to the children, the children to the heart of the fathers. That's why in Luke 3 he was saying, What shall we do? We're doing the exact same thing Elijah's doing before the Lord shows up. We're walking in the same footsteps.
 
 
-*[[1:55:29](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6929s)]* He shall come and restore all things. What would he restore? The heart of the father to the children, and the children back to the heart of their fathers. He would bring repentance, bring us back to our nationality.
+*[[1:55:59](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6959s)]* He shall come and restore all things. What would he restore? The heart of the father to the children, and the children back to the heart of their fathers. He would bring repentance, bring us back to our nationality.
 
-**[2 Esdras 7:39](/bible/2-esdras/7#v39)**  *[[1:56:15](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6975s)]*
+**[2 Esdras 7:39](/bible/2-esdras/7#v39)**  *[[1:56:38](https://www.youtube.com/watch?v=w9pAQ71idGY&t=6998s)]*
 
 > <sup>[39](/bible/2-esdras/7#v39)</sup> And Helias for those that received rain; and for the dead, that he might live:
 
@@ -679,9 +679,9 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - and they lived, and stood up upon their feet: That's what Elijah did. Elijah came at some point in this time in here. He taught them. He came a second time, and that's how the breath came in, the understanding came about.
 
 
-*[[1:57:54](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7074s)]* And the reason why Esau spends so much time focusing on the year 1619, because he knows you count 350 years after that, it gives you 1969. We came here right before that. Bishop brought it out in Inquisition. But he says, Nope, that isn't the right time. It's 1619. We're going to count from that year, because they woke up around this year. We got to go back to that year. 1619, that's the most pivotal year. But the undocumented history of us arriving here was fourteen hundreds. But he still goes, Nope, you don't care about that.
+*[[1:58:01](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7081s)]* And the reason why Esau spends so much time focusing on the year 1619, because he knows you count 350 years after that, it gives you 1969. We came here right before that. Bishop brought it out in Inquisition. But he says, Nope, that isn't the right time. It's 1619. We're going to count from that year, because they woke up around this year. We got to go back to that year. 1619, that's the most pivotal year. But the undocumented history of us arriving here was fourteen hundreds. But he still goes, Nope, you don't care about that.
 
-**[John 14:16-17](/bible/john/14#v16)**  *[[1:59:27](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7167s)]*
+**[John 14:16-17](/bible/john/14#v16)**  *[[2:00:05](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7205s)]*
 
 > <sup>[16](/bible/john/14#v16)</sup> And I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever;
 >
@@ -694,7 +694,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - and shall be in you: The breath of Ezekiel 37 and the spirit of truth is one and the same. That's Christ dwelling in us. We have to be taught first before he can dwell in us, which would be Elijah. Elijah put the spirit that was on him in everyone that woke up.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[2:02:29](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7349s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[2:02:36](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7356s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -705,7 +705,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - whatsoever I have said unto you: Whoever Christ said unto us, Elijah will bring those things to our remembrance before Christ would return a second time. We are witness of that. We are living witnesses of that now.
 
 
-**[Revelation 11:3-6](/bible/revelation/11#v3)**  *[[2:03:17](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7397s)]*
+**[Revelation 11:3-6](/bible/revelation/11#v3)**  *[[2:03:44](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7424s)]*
 
 > <sup>[3](/bible/revelation/11#v3)</sup> And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth.
 
@@ -736,7 +736,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - have power over waters to turn them to blood: Who's that? That's Moses.
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:07:57](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7677s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:07:53](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7673s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -747,14 +747,14 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 - and their enemies beheld them: Boom. Malachi 4. Elijah, Elijah all over again, once they woke up from Elijah's teachings.
 
 
-**[Sirach 48:1](/bible/sirach/48#v1)**  *[[2:09:41](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7781s)]*
+**[Sirach 48:1](/bible/sirach/48#v1)**  *[[2:09:43](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7783s)]*
 
 > <sup>[1](/bible/sirach/48#v1)</sup> Then stood up Elias the prophet as fire, and his word burned like a lamp.
 
 - Then stood up Elias the prophet as fire: This Elias is Elijah in the Greek. He stood up as fire.
 
 
-**[Sirach 48:10-12](/bible/sirach/48#v10)**  *[[2:11:17](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7877s)]*
+**[Sirach 48:10-12](/bible/sirach/48#v10)**  *[[2:11:15](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7875s)]*
 
 > <sup>[10](/bible/sirach/48#v10)</sup> Who wast ordained for reproofs in their times, to pacify the wrath of the Lord’s judgment, before it brake forth into fury, and to turn the heart of the father unto the son, and to restore the tribes of Jacob.
 
@@ -773,7 +773,7 @@ Reading from From a book, pages 234 and 235  *[[1:34:13](https://www.youtube.com
 
 ## In Closing
 
-*[[2:12:05](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7925s)]* All right, so we ended on that.
+*[[2:12:45](https://www.youtube.com/watch?v=w9pAQ71idGY&t=7965s)]* All right, so we ended on that.
 
 ---
 

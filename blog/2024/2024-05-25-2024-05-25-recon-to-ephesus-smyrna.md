@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "islam-arabs"]
 
 ## Introduction
 
-*[[6:14](https://www.youtube.com/watch?v=wvcimtOtuBI&t=374s)]* Sisters, to the Honorable Daughters of Sarah, we say shalom. High in Christ, bless Israel. We in this building. All praise, all praises. A lot going on, a lot going on. We went on a special recon mission this week to the country called Turkey. It was... all praises. That's right. We in this building. Myself, Deacon Isaac, Deacon Malachi, Captain a Chanel, Captain Gedaliah, ASAP Judah, Officer aaria, Officer Samson, Officer Abshalom, who else, oh, Officer Ezekiel from Netherlands. That's the names I remember off the top. If I forgot anybody's name, I do apologize. Sis, how you doing? Brothers, how are y'all doing? Good. All praises, all praises. Oh, they went to South Carolina for the blitz. Understood, understood. Lord be with them all. All right. Recon to Ephesus and Smyrna. So I'm going to let you know what occurred out there. I'm going to show you some history. I'm going into the scriptures, because a lot of us, we're probably unaware that our people live in Turkey. But before we do that, I want to go over some brief...
+*[[6:44](https://www.youtube.com/watch?v=wvcimtOtuBI&t=404s)]* Sisters, to the Honorable Daughters of Sarah, we say shalom. High in Christ, bless Israel. We in this building. All praise, all praises. A lot going on, a lot going on. We went on a special recon mission this week to the country called Turkey. It was... all praises. That's right. We in this building. Myself, Deacon Isaac, Deacon Malachi, Captain a Chanel, Captain Gedaliah, ASAP Judah, Officer aaria, Officer Samson, Officer Abshalom, who else, oh, Officer Ezekiel from Netherlands. That's the names I remember off the top. If I forgot anybody's name, I do apologize. Sis, how you doing? Brothers, how are y'all doing? Good. All praises, all praises. Oh, they went to South Carolina for the blitz. Understood, understood. Lord be with them all. All right. Recon to Ephesus and Smyrna. So I'm going to let you know what occurred out there. I'm going to show you some history. I'm going into the scriptures, because a lot of us, we're probably unaware that our people live in Turkey. But before we do that, I want to go over some brief...
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from *Who's Who in Philadelphia* by Charles Fred White (published 1912, as stated on air)  *[[8:57](https://www.youtube.com/watch?v=wvcimtOtuBI&t=537s)]*
+Reading from *Who's Who in Philadelphia* by Charles Fred White (published 1912, as stated on air)  *[[10:03](https://www.youtube.com/watch?v=wvcimtOtuBI&t=603s)]*
 
 > Who's Who in Philadelphia: a collection of 30 biographical sketches of Philadelphia colored people, selected from among the most useful and practical, illustrating what is being done among them in the city, together with cuts and information of some of their leading institutions and organizations. By Charles Fred White.
 
@@ -52,7 +52,7 @@ Reading from *Who's Who in Philadelphia* by Charles Fred White (published 1912, 
 
 <div class="reading">
 
-Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack  *[[12:56](https://www.youtube.com/watch?v=wvcimtOtuBI&t=776s)]*
+Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack  *[[13:37](https://www.youtube.com/watch?v=wvcimtOtuBI&t=817s)]*
 
 > As the reader may be aware, large segments of world Jewry have been lost through the course of history as a result of war, exile and forced conversions. The greater part of the Jewish people was lost in the 8th century BCE, when the 10 northern Israelite tribes were conquered by Assyria and the captives were forcibly resettled
 
@@ -107,13 +107,13 @@ Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack  *[[
 </div>
 
 
-*[[20:48](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1248s)]* Y'all see these old photos of Arab... Berbers in West Africa? Y'all see these black people? That's them. Look at this. So don't let these … out there fool you with their deceptive lies. Look up Haratin, H-A-R-A-T-I-N. That's the best old pictures. I'll show a modern one. Right. Pity is minimal for them. I don't see why you're crying for the Palestinians. You know the war in Sudan is Arabs trying to take over the whole... That's what it's about. They're killing black people. It's two groups, the Arabs and the black Christians, and the Arabs are trying to... and the UAE, United Arab Emirates, is funding the Arabs there to kill the blacks. I'm sorry.
+*[[21:10](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1270s)]* Y'all see these old photos of Arab... Berbers in West Africa? Y'all see these black people? That's them. Look at this. So don't let these … out there fool you with their deceptive lies. Look up Haratin, H-A-R-A-T-I-N. That's the best old pictures. I'll show a modern one. Right. Pity is minimal for them. I don't see why you're crying for the Palestinians. You know the war in Sudan is Arabs trying to take over the whole... That's what it's about. They're killing black people. It's two groups, the Arabs and the black Christians, and the Arabs are trying to... and the UAE, United Arab Emirates, is funding the Arabs there to kill the blacks. I'm sorry.
 
-*[[22:00](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1320s)]* That's Berber right there. She's a Berber. They call Haratin. They call them black Moors over there today, and they have them as slaves. They have them in servile conditions. It means... Haratin means black. It's a derogatory term. It's a byword.
+*[[22:45](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1365s)]* That's Berber right there. She's a Berber. They call Haratin. They call them black Moors over there today, and they have them as slaves. They have them in servile conditions. It means... Haratin means black. It's a derogatory term. It's a byword.
 
 <div class="reading">
 
-Reading from Wikipedia, "Haratin" (on screen)  *[[22:54](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1374s)]*
+Reading from Wikipedia, "Haratin" (on screen)  *[[23:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1384s)]*
 
 > The Haratin are an ethnic group found in Western Sahel and southwestern Maghreb
 
@@ -182,7 +182,7 @@ Reading from Wikipedia, "Haratin" (on screen)  *[[22:54](https://www.youtube.com
 
 <div class="reading">
 
-Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack (back to the book)  *[[27:15](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1635s)]*
+Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack (back to the book)  *[[27:35](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1655s)]*
 
 > Yet indeed, there are a number of historical records of small Jewish kingdoms and tribal groups known as Beni Israel
 
@@ -211,7 +211,7 @@ Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack (bac
 </div>
 
 
-**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[31:17](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1877s)]*
+**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[31:32](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1892s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
@@ -228,7 +228,7 @@ Reading from *Jews in Places You Never Thought Of*, edited by Karen Primack (bac
 
 <div class="reading">
 
-Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1936s)]*
+Reading from Dictionary definition of "ensign" (on screen)  *[[32:39](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1959s)]*
 
 > Ensign: a flag or standard, especially a military or naval one indicating nationality; a commissioned officer of the lowest rank
 
@@ -237,7 +237,7 @@ Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://ww
 </div>
 
 
-**[Numbers 2:1-2](/bible/numbers/2#v1)**  *[[32:16](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1936s)]*
+**[Numbers 2:1-2](/bible/numbers/2#v1)**  *[[33:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=1992s)]*
 
 > <sup>[1](/bible/numbers/2#v1)</sup> And the Lord spake unto Moses and unto Aaron, saying,
 >
@@ -246,16 +246,16 @@ Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://ww
 - with the ensign of their father's house: So we were set up in a military formation. Every tribe had to stand by the ensign of their father's house.
 
 
-*[[33:23](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2003s)]* **The ensigns of the tribes** — Who knows what this tribe is? That's right. You see the ensign there? That's right. That's Judah again. I just like Judah. I'm sorry. That's Benji. You see the puppy on the flag? I'm sorry, I'm joking, I'm joking. What tribe is this one? That's right. What the hell is wrong with y'all? What tribe is that one? Oh, that's a hard one. Who know that one? Oh, Reuben. Very good. Y'all see the water around the symbol? That's some good stuff right there.
+*[[33:36](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2016s)]* **The ensigns of the tribes** — Who knows what this tribe is? That's right. You see the ensign there? That's right. That's Judah again. I just like Judah. I'm sorry. That's Benji. You see the puppy on the flag? I'm sorry, I'm joking, I'm joking. What tribe is this one? That's right. What the hell is wrong with y'all? What tribe is that one? Oh, that's a hard one. Who know that one? Oh, Reuben. Very good. Y'all see the water around the symbol? That's some good stuff right there.
 
-**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[34:15](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2055s)]*
+**[Isaiah 11:10](/bible/isaiah/11#v10)**  *[[35:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2112s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
 - which shall stand for an ensign of the people: Now this, I'm going back to the ensign. We know we're not standing around holding a literal flag, right? So we're not literally holding a flag. Okay. I'm going show you what it's talking about.
 
 
-**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[35:17](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2117s)]*
+**[Isaiah 13:1-2](/bible/isaiah/13#v1)**  *[[35:38](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2138s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 >
@@ -264,9 +264,9 @@ Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://ww
 - Lift ye up a banner upon the high mountain: So this ensign, which is the banner, is what, brothers? The Bible. This is the thing that we're holding up and teaching from.
 
 
-*[[35:17](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2117s)]* These were not as powerful, but I liked them. So the banner it's talking about is the Bible. That's the book we're reading from. That is the book that breaks all spells that is on minds of our people. Believe it or not, Christianity, these religions are spells that have our people captive.
+*[[36:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2168s)]* These were not as powerful, but I liked them. So the banner it's talking about is the Bible. That's the book we're reading from. That is the book that breaks all spells that is on minds of our people. Believe it or not, Christianity, these religions are spells that have our people captive.
 
-**[Isaiah 11:10-13](/bible/isaiah/11#v10)**  *[[36:11](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2171s)]*
+**[Isaiah 11:10-13](/bible/isaiah/11#v10)**  *[[36:44](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2204s)]*
 
 > <sup>[10](/bible/isaiah/11#v10)</sup> And in that day there shall be a root of Jesse, which shall stand for an ensign of the people; to it shall the Gentiles seek: and his rest shall be glorious.
 
@@ -301,7 +301,7 @@ Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://ww
 - The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Because why? We're going to teach Christ, and we're going to teach them to love your neighbor as you love yourself, for example. Tribes must learn that. In order to get salvation, Ephraim and Judah, two kingdoms, are not being saved if they have that hatred one for another.
 
 
-**[Isaiah 42:1-2](/bible/isaiah/42#v1)**  *[[38:44](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2324s)]*
+**[Isaiah 42:1-2](/bible/isaiah/42#v1)**  *[[39:33](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2373s)]*
 
 > <sup>[1](/bible/isaiah/42#v1)</sup> Behold my servant, whom I uphold; mine elect, in whom my soul delighteth; I have put my spirit upon him: he shall bring forth judgment to the Gentiles.
 
@@ -312,7 +312,7 @@ Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://ww
 - He shall not cry, nor lift up, nor cause his voice to be heard in the street: Meaning he wasn't debating, arguing in the street. He teach, answer question.
 
 
-**[John 12:32-35](/bible/john/12#v32)**  *[[39:36](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2376s)]*
+**[John 12:32-35](/bible/john/12#v32)**  *[[40:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2413s)]*
 
 > <sup>[32](/bible/john/12#v32)</sup> And I, if I be lifted up from the earth, will draw all men unto me.
 
@@ -333,7 +333,7 @@ Reading from Dictionary definition of "ensign" (on screen)  *[[32:16](https://ww
 
 <div class="reading">
 
-Reading from Wikipedia, "Ottoman Turks" (on screen)  *[[41:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2473s)]*
+Reading from Wikipedia, "Ottoman Turks" (on screen)  *[[41:39](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2499s)]*
 
 > Ottoman Turks. The Ottoman Turks were a Turkic ethnic group originally from Central Asia. They migrated to Anatolia in the 13th century and founded the Ottoman Empire
 
@@ -360,7 +360,7 @@ Reading from Wikipedia, "Ottoman Turks" (on screen)  *[[41:13](https://www.youtu
 
 <div class="reading">
 
-Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?" (copyright 1921, as shown on air)  *[[43:49](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2629s)]*
+Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?" (copyright 1921, as shown on air)  *[[44:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2653s)]*
 
 > Esau, as we said before, is also Idumea
 
@@ -387,7 +387,7 @@ Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?"
 </div>
 
 
-**[Mark 16:15-16](/bible/mark/16#v15)**  *[[46:18](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2778s)]*
+**[Mark 16:15-16](/bible/mark/16#v15)**  *[[46:43](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2803s)]*
 
 > <sup>[15](/bible/mark/16#v15)</sup> And he said unto them, Go ye into all the world, and preach the gospel to every creature.
 
@@ -410,21 +410,21 @@ Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?"
 > <sup>[16](/bible/mark/16#v16)</sup> He that believeth and is baptized shall be saved; but he that believeth not shall be damned.
 
 
-**[Luke 24:47](/bible/luke/24#v47)**  *[[48:28](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2908s)]*
+**[Luke 24:47](/bible/luke/24#v47)**  *[[49:19](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2959s)]*
 
 > <sup>[47](/bible/luke/24#v47)</sup> And that repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.
 
 - among all nations, beginning at Jerusalem: So the all nations there. Okay, the all nations. I want to touch on the all nations, because Christians, like, they look for scriptures that say all nations or all people when they go, see, see, everybody. And because they don't do no biblical research, they end up with dumb understandings.
 
 
-**[Deuteronomy 4:1](/bible/deuteronomy/4#v1)**  *[[49:24](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2964s)]*
+**[Deuteronomy 4:1](/bible/deuteronomy/4#v1)**  *[[49:51](https://www.youtube.com/watch?v=wvcimtOtuBI&t=2991s)]*
 
 > <sup>[1](/bible/deuteronomy/4#v1)</sup> Now therefore hearken, O Israel, unto the statutes and unto the judgments, which I teach you, for to do them, that ye may live, and go in and possess the land which the Lord God of your fathers giveth you.
 
 - Now therefore hearken, O Israel: So I wanted to start there because it's talking to the Israelites. Everybody with me?
 
 
-**[Deuteronomy 4:27-31](/bible/deuteronomy/4#v27)**  *[[50:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3008s)]*
+**[Deuteronomy 4:27-31](/bible/deuteronomy/4#v27)**  *[[50:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3012s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -453,7 +453,7 @@ Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?"
 - he will not forsake thee, neither destroy thee, nor forget the covenant of thy fathers: So what y'all need to look at is that in these latter days there will be tribulation. Your money is not going to save you.
 
 
-**[Isaiah 52:2-3](/bible/isaiah/52#v2)**  *[[53:39](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3219s)]*
+**[Isaiah 52:2-3](/bible/isaiah/52#v2)**  *[[53:53](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3233s)]*
 
 > <sup>[2](/bible/isaiah/52#v2)</sup> Shake thyself from the dust; arise, and sit down, O Jerusalem: loose thyself from the bands of thy neck, O captive daughter of Zion.
 
@@ -470,7 +470,7 @@ Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?"
 - and ye shall be redeemed without money: And a lot of these people screaming about reparations, some of them have, when you look at them on YouTube, have the most corrupt or evil financial habits you could ever... Some of them get busted, you know, they caught with prostitutes and stuff like that. But these are the ones screaming about reparations. But wait, you just bought prostitutes. You was just in strip clubs. So here, you got a million dollars, what you going to do? Buy a million hoes. So financial freedom, that's not going to liberate us at all.
 
 
-**[Amos 9:9-10](/bible/amos/9#v9)**  *[[55:19](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3319s)]*
+**[Amos 9:9-10](/bible/amos/9#v9)**  *[[56:01](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3361s)]*
 
 > <sup>[9](/bible/amos/9#v9)</sup> For, lo, I will command, and I will sift the house of Israel among all nations, like as corn is sifted in a sieve, yet shall not the least grain fall upon the earth.
 
@@ -489,7 +489,7 @@ Reading from *The Destiny of America*, with an appendix, "Who Are the Japanese?"
 - which say, The evil shall not overtake nor prevent us: Because they don't believe the prophecies in the Bible. They don't believe, just like our ancestors did not believe Moses, when Moses said, if you break God's commandments, all these curses shall come upon you and overtake you. We said, ah, that's never going to happen. Here we are today, 2024. Here we are. Here we are.
 
 
-**[Isaiah 66:20](/bible/isaiah/66#v20)**  *[[57:54](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3474s)]*
+**[Isaiah 66:20](/bible/isaiah/66#v20)**  *[[58:20](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3500s)]*
 
 > <sup>[20](/bible/isaiah/66#v20)</sup> And they shall bring all your brethren for an offering unto the Lord out of all nations upon horses, and in chariots, and in litters, and upon mules, and upon swift beasts, to my holy mountain Jerusalem, saith the Lord, as the children of Israel bring an offering in a clean vessel into the house of the Lord.
 
@@ -551,7 +551,7 @@ Reading from Article, "Afro-Turks speak of life in Anatolia" (on screen)  *[[1:0
 </div>
 
 
-**[Acts 16:1-3](/bible/acts/16#v1)**  *[[1:05:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3913s)]*
+**[Acts 16:1-3](/bible/acts/16#v1)**  *[[1:06:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=3973s)]*
 
 > <sup>[1](/bible/acts/16#v1)</sup> Then came he to Derbe and Lystra: and, behold, a certain disciple was there, named Timotheus, the son of a certain woman, which was a Jewess, and believed; but his father was a Greek:
 
@@ -564,7 +564,7 @@ Reading from Article, "Afro-Turks speak of life in Anatolia" (on screen)  *[[1:0
 
 <div class="reading">
 
-Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4121s)]*
+Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:33](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4113s)]*
 
 > Hellenists: Jews who made Greek their tongue, and with it often adopted Greek ideas and practices
 
@@ -573,7 +573,7 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 </div>
 
 
-**[Acts 16:1-4](/bible/acts/16#v1)**  *[[1:08:41](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4121s)]*
+**[Acts 16:1-4](/bible/acts/16#v1)**  *[[1:08:52](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4132s)]*
 
 > <sup>[1](/bible/acts/16#v1)</sup> Then came he to Derbe and Lystra: and, behold, a certain disciple was there, named Timotheus, the son of a certain woman, which was a Jewess, and believed; but his father was a Greek:
 
@@ -590,7 +590,7 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 - they delivered them the decrees for to keep: So now, the decrees for to keep. I just want to touch it real quick. What decrees were they to keep?
 
 
-**[Acts 15:19-23](/bible/acts/15#v19)**  *[[1:09:34](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4174s)]*
+**[Acts 15:19-23](/bible/acts/15#v19)**  *[[1:09:54](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4194s)]*
 
 > <sup>[19](/bible/acts/15#v19)</sup> Wherefore my sentence is, that we trouble not them, which from among the Gentiles are turned to God:
 >
@@ -625,7 +625,7 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 
 *[[1:14:53](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4493s)]* **In The News: His Instagram video from Ephesus: "Fertility. So you see all of these relics right here. These are the things that the Apostle Paul seen during the time of the Roman captivity upon his travels."** — So now we talk about fornication, it was big in these locations. Look at this. Zoom in. See the man having sex with the woman? That was a coin. That was a coin. Walk around with coins like that. So you see all this, and then look here, they got these other idols. Wow. So they had a lot of sexual things out there. So we read about fornication and think Paul didn't understand what people go through today. It was bad back then too. There penises everywhere, vaginas everywhere, as wall decorations. Like, what the hell is this?
 
-**[Acts 15:20-21](/bible/acts/15#v20)**  *[[1:16:00](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4560s)]*
+**[Acts 15:20-21](/bible/acts/15#v20)**  *[[1:16:45](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4605s)]*
 
 > <sup>[20](/bible/acts/15#v20)</sup> But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.
 >
@@ -634,7 +634,7 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 - For Moses of old time hath in every city them that preach him: So verse 21 is letting you know, if they want to learn anything other than those main things, let them go to the synagogues. So don't let a Christian tell you, oh no, the apostles didn't teach the commandments. That's a lie. We just proved. Everybody understand that?
 
 
-**[Acts 16:4-10](/bible/acts/16#v4)**  *[[1:16:55](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4615s)]*
+**[Acts 16:4-10](/bible/acts/16#v4)**  *[[1:17:18](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4638s)]*
 
 > <sup>[4](/bible/acts/16#v4)</sup> And as they went through the cities, they delivered them the decrees for to keep, that were ordained of the apostles and elders which were at Jerusalem.
 >
@@ -659,16 +659,16 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 - assuredly gathering that the Lord had called us for to preach the gospel unto them: So I wanted to read that to let you know what happened in Turkey. We kept trying to get with our people, the Afro Turks, and a black woman kept running interference. So we were like, dag, it's all … out here. So Captain asan and officers, other young men, they went out, like, I think around 11 at night. They said, we're just going to drive around. If we see anybody, we're going to give up fly. All right. So the rest of us, they back. And sure enough, they saw on the street, so they gave them a fly. I said, hey, are y'all the only black people here? And they said, no, there's hundreds of us up in this area over here. They said, we only come out at night, because during the day we don't have our papers. They give us hell out here, so we come out at night. So asan and them went there and was teaching, and from there... So the black woman tried to stop the gospel, it still got taught. You understand that?
 
 
-*[[1:19:14](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4754s)]* **The seven churches** — So these are the seven churches. The ones we went to at first, two we went to: Ephesus and Smyrna. You also have Pergamos, Thyatira, Sardis, Philadelphia and Laodicea. Okay, so we were at near the Aegean. That's where we were at, number one and number two.
+*[[1:19:40](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4780s)]* **The seven churches** — So these are the seven churches. The ones we went to at first, two we went to: Ephesus and Smyrna. You also have Pergamos, Thyatira, Sardis, Philadelphia and Laodicea. Okay, so we were at near the Aegean. That's where we were at, number one and number two.
 
-**[Revelation 1:11](/bible/revelation/1#v11)**  *[[1:19:14](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4754s)]*
+**[Revelation 1:11](/bible/revelation/1#v11)**  *[[1:20:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4808s)]*
 
 > <sup>[11](/bible/revelation/1#v11)</sup> Saying, I am Alpha and Omega, the first and the last: and, What thou seest, write in a book, and send it unto the seven churches which are in Asia; unto Ephesus, and unto Smyrna, and unto Pergamos, and unto Thyatira, and unto Sardis, and unto Philadelphia, and unto Laodicea.
 
 - unto Ephesus, and unto Smyrna: So these are colonies of Israelites, colonies of Jews that were in this area of Turkey.
 
 
-**[Revelation 2:1](/bible/revelation/2#v1)**  *[[1:20:17](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4817s)]*
+**[Revelation 2:1](/bible/revelation/2#v1)**  *[[1:20:42](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4842s)]*
 
 > <sup>[1](/bible/revelation/2#v1)</sup> Unto the angel of the church of Ephesus write; These things saith he that holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks;
 
@@ -689,14 +689,14 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
     I should have read that one. I like that. What do they symbolize? These are the leaders. Those are the congregations, the colonies of Israelites. Everybody understand that?
 
 
-**[Revelation 2:2](/bible/revelation/2#v2)**  *[[1:22:50](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4970s)]*
+**[Revelation 2:2](/bible/revelation/2#v2)**  *[[1:22:55](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4975s)]*
 
 > <sup>[2](/bible/revelation/2#v2)</sup> I know thy works, and thy labour, and thy patience, and how thou canst not bear them which are evil: and thou hast tried them which say they are apostles, and are not, and hast found them liars:
 
 - and thou hast tried them which say they are apostles, and are not, and hast found them liars: So now in Ephesus you had men trying to set themselves up as apostles, as the main followers of Christ.
 
 
-**[2 Corinthians 11:12-13](/bible/2-corinthians/11#v12)**  *[[1:22:50](https://www.youtube.com/watch?v=wvcimtOtuBI&t=4970s)]*
+**[2 Corinthians 11:12-13](/bible/2-corinthians/11#v12)**  *[[1:23:35](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5015s)]*
 
 > <sup>[12](/bible/2-corinthians/11#v12)</sup> But what I do, that I will do, that I may cut off occasion from them which desire occasion; that wherein they glory, they may be found even as we.
 
@@ -713,7 +713,7 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 - For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ: So here in Corinth you had men trying to set themselves up as the apostles of Christ. We walked with Christ, we knew his teachings. No, you didn't. You lying. You don't even do the works of an apostle. The word apostle means to be sent forth. Where are you going? Where are you being sent? Uh-uh, my mama couch. I sit on my mama couch and yell at the camera all day. That's not the work of an apostle.
 
 
-**[Revelation 2:2-5](/bible/revelation/2#v2)**  *[[1:24:37](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5077s)]*
+**[Revelation 2:2-5](/bible/revelation/2#v2)**  *[[1:25:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5104s)]*
 
 > <sup>[2](/bible/revelation/2#v2)</sup> I know thy works, and thy labour, and thy patience, and how thou canst not bear them which are evil: and thou hast tried them which say they are apostles, and are not, and hast found them liars:
 
@@ -759,9 +759,9 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 > <sup>[22](/bible/2-peter/2#v22)</sup> But it is happened unto them according to the true proverb, The dog is turned to his own vomit again; and the sow that was washed to her wallowing in the mire.
 
 
-*[[1:29:32](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5372s)]* What I'm showing you now: when Christ, I'm going to take out your candlestick, pluck it out, he's telling you, you going to get a terrible judgment, cuz you have a knowledge and understanding that men and women online don't know, but you decide, I'mma go back into my old ways.
+*[[1:29:45](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5385s)]* What I'm showing you now: when Christ, I'm going to take out your candlestick, pluck it out, he's telling you, you going to get a terrible judgment, cuz you have a knowledge and understanding that men and women online don't know, but you decide, I'mma go back into my old ways.
 
-**[Hebrews 10:26-29](/bible/hebrews/10#v26)**  *[[1:29:32](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5372s)]*
+**[Hebrews 10:26-29](/bible/hebrews/10#v26)**  *[[1:30:07](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5407s)]*
 
 > <sup>[26](/bible/hebrews/10#v26)</sup> For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,
 
@@ -791,7 +791,7 @@ Reading from Bible dictionary, "Hellenists" (on screen)  *[[1:08:41](https://www
 
 <div class="reading">
 
-Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5518s)]*
+Reading from On-screen note, "Nicolaitans"  *[[1:32:32](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5552s)]*
 
 > The Nicolaitans are the followers of that Nicolas who was one of the seven first ordained to the diaconate by the apostles. They led lives of unrestrained indulgence.
 
@@ -805,7 +805,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - and Nicolas a proselyte of Antioch: So that's the Nicholas right there. That is the Nicholas, right, that they're making reference to.
 
 
-**[Acts 6:2-3](/bible/acts/6#v2)**  *[[1:33:10](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5590s)]*
+**[Acts 6:2-3](/bible/acts/6#v2)**  *[[1:34:10](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5650s)]*
 
 > <sup>[2](/bible/acts/6#v2)</sup> Then the twelve called the multitude of the disciples unto them, and said, It is not reason that we should leave the word of God, and serve tables.
 
@@ -816,7 +816,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - full of the Holy Ghost and wisdom, whom we may appoint over this business: So there was a criteria they had to fit. So Nicholas, those seven men, were full of the Holy Ghost. They had the spirit on them. They fulfilled First Timothy.
 
 
-**[1 Timothy 3:8-11](/bible/1-timothy/3#v8)**  *[[1:34:17](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5657s)]*
+**[1 Timothy 3:8-11](/bible/1-timothy/3#v8)**  *[[1:35:15](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5715s)]*
 
 > <sup>[8](/bible/1-timothy/3#v8)</sup> Likewise must the deacons be grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
 
@@ -833,7 +833,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - Even so must their wives be grave, not slanderers, sober, faithful in all things: So your wife had to be living like that too. You could not be a deacon and your wife is an …. Yeah, I'm sorry, but yeah, she could not be all that. Uh-uh. That your family is all out of order. Your kids couldn't run around wearing women's clothes. What the hell is this? Why little JoJo got on his mama shoes? Hell, you can't be a deacon. No, sit down. So what I'm showing you is that they had to fit a certain criteria. Nicholas, he fit that. But something often happens with men. This is why the Bible says...
 
 
-**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[1:36:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5773s)]*
+**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[1:37:00](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5820s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -842,7 +842,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - and maketh flesh his arm: Remember Christ gave the parable of he that built his house on a rock, which was Christ, and he that built his house on sand. That sand represents man. Oh, I love this brother so much. This the brother. What happened when that brother go off? What happens now? You lost in the sauce. I seen it at the old school when the elders started going off. All hell broke loose. Nine out of 10 of the people in the school back out in the world. Why? Because they built their foundation on man and not Christ. We want all you men and women, make sure your foundation is Christ and not a man, cuz men can go off. Okay, you put them in the, I don't know what the proper word is, in the wrong situation at the right time, and you see what he'll do. I don't know if that's right, but you...
 
 
-**[Acts 20:28-31](/bible/acts/20#v28)**  *[[1:37:51](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5871s)]*
+**[Acts 20:28-31](/bible/acts/20#v28)**  *[[1:38:41](https://www.youtube.com/watch?v=wvcimtOtuBI&t=5921s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -875,7 +875,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - Therefore watch, and remember, that by the space of three years I ceased not to warn every one night and day with tears: Paul warned him for three years, cuz he knew it was coming. He knew it was coming. We do the same with y'all. We tell y'all it's going to happen.
 
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[1:43:46](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6226s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[1:45:09](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6309s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
@@ -888,7 +888,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - that they which are approved may be made manifest among you: And you got some sisters, they'll see this march, and the men, we take care of our wives, we take care of our kids, and they like that. They go, oh, I want one of those type of men that take care of their wives. And they sit around and wait, and they check you out, see what you got. You got any kind of money. Remember the sister found the brother? Anyway, so the brother, he tell his sister, I got a nice house, blah blah blah. And she was like, oh, you got a house? He said, yeah, fully paid for. She said, oh yeah. She marries the dude. She moves in her three adult daughters with their kids into his house. Three adult daughters who don't work. He got to pay for everybody's food, and he's said, what the hell is this? And she waited for about maybe six months to a year, till some time went, and then she said, you know what, this isn't working out. I think we need to be divorced. What? And by the way, remember, you put my name on the deed? I want half your house. I'm taking half, Eddie. I want half. Only the old heads know what I'm talking about. They're like, half Eddie? What are you talking about, Eddie? So that's what happened. That's true, true stories. So I don't know, why did I go there? Why am I talking about this?
 
 
-**[Revelation 2:6-7](/bible/revelation/2#v6)**  *[[1:48:10](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6490s)]*
+**[Revelation 2:6-7](/bible/revelation/2#v6)**  *[[1:49:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6548s)]*
 
 > <sup>[6](/bible/revelation/2#v6)</sup> But this thou hast, that thou hatest the deeds of the Nicolaitans, which I also hate.
 
@@ -909,11 +909,11 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - which is in the midst of the paradise of God: That's why Christ said he will give us the morning star. He's going to give us knowledge, wisdom and understanding beyond belief. That's what he's talking about.
 
 
-*[[1:50:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6608s)]* **The ruins of Ephesus** — So this, what you're looking at here, are the ruins of Ephesus, of the Ephesians. And so when we were here, you got to think about, you get a lot of our people in the comedic community that tries to tell us the Egyptology too, the Bibles are not a true book. But we're standing in the archaeological ruins. What do you mean it's not true? What do you mean there was no such thing as the Ephesians? We're standing there. We're looking at the ruins. Oh, dumb one. Stop listening to these dumb negroes. Oh, I want y'all to look at... Stop right there. We asked the tour guide about various things, and he said that in Ephesus you had colonies of Jews. So Captain Gedaliah said, what color with the Jews? He goes, well, you had some from Africa, you have whites, different ones. So we said, what did they do in the fields there? Guess what he said: pick cotton. Pick cotton. He said they had tobacco and cotton fields in Ephesus, and the slave's job was to pick it. So these are things we would not have known had we not been there.
+*[[1:50:40](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6640s)]* **The ruins of Ephesus** — So this, what you're looking at here, are the ruins of Ephesus, of the Ephesians. And so when we were here, you got to think about, you get a lot of our people in the comedic community that tries to tell us the Egyptology too, the Bibles are not a true book. But we're standing in the archaeological ruins. What do you mean it's not true? What do you mean there was no such thing as the Ephesians? We're standing there. We're looking at the ruins. Oh, dumb one. Stop listening to these dumb negroes. Oh, I want y'all to look at... Stop right there. We asked the tour guide about various things, and he said that in Ephesus you had colonies of Jews. So Captain Gedaliah said, what color with the Jews? He goes, well, you had some from Africa, you have whites, different ones. So we said, what did they do in the fields there? Guess what he said: pick cotton. Pick cotton. He said they had tobacco and cotton fields in Ephesus, and the slave's job was to pick it. So these are things we would not have known had we not been there.
 
 *[[1:52:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6724s)]* Oh, you know, that tall guy didn't like us, cuz we had to answer for everything. All the other people were sitting around confused, dumbfounded, but we kept saying, just like in America. Everything he said was just like they did us in America. They got over to Ephesus on ships, brought there by the Greeks or Syria on ships, then they were forced to pick cotton. We said, just like America. Oh, he didn't like that talk. We didn't give a dag on.
 
-**[Acts 19:22-41](/bible/acts/19#v22)**  *[[1:52:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6724s)]*
+**[Acts 19:22-41](/bible/acts/19#v22)**  *[[1:52:20](https://www.youtube.com/watch?v=wvcimtOtuBI&t=6740s)]*
 
 > <sup>[22](/bible/acts/19#v22)</sup> So he sent into Macedonia two of them that ministered unto him, Timotheus and Erastus; but he himself stayed in Asia for a season.
 >
@@ -992,7 +992,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 > <sup>[41](/bible/acts/19#v41)</sup> And when he had thus spoken, he dismissed the assembly.
 
 
-**[2 Timothy 4:14-15](/bible/2-timothy/4#v14)**  *[[2:00:30](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7230s)]*
+**[2 Timothy 4:14-15](/bible/2-timothy/4#v14)**  *[[2:01:15](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7275s)]*
 
 > <sup>[14](/bible/2-timothy/4#v14)</sup> Alexander the coppersmith did me much evil: the Lord reward him according to his works:
 
@@ -1003,11 +1003,11 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - for he hath greatly withstood our words: So this friend of Paul's turned on him, right then. That's what it's talking about.
 
 
-*[[2:01:40](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7300s)]* **In The News: Officer aaria's video, getting off the plane in Turkey: "We just landed here in Turkey, and we're in the airport, and look what we got here. Look what we see: idol worship, just like in time past."** — So these are the images that they were selling all throughout Ephesus.
+*[[2:01:44](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7304s)]* **In The News: Officer aaria's video, getting off the plane in Turkey: "We just landed here in Turkey, and we're in the airport, and look what we got here. Look what we see: idol worship, just like in time past."** — So these are the images that they were selling all throughout Ephesus.
 
-*[[2:02:25](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7345s)]* **The amphitheater at Ephesus** — So Turkey, like I said, it's not really Muslim. When we were out and they had the morning, you know, got the morning prayer, call to prayer, nobody stops to pray. And we're like, huh, you Muslim? They're like, no, we just say that, but we're not. We don't practice that. Oh shoot, the hell is going on here? Nobody did the morning prayer, the noon prayer. They not supposed to pray five times a day? They don't do that. This is the amphitheater. That's Captain Gedaliah. This is the amphitheater where they took Gaius and, what was his name, Aristarchus. They snatched them and took them in there. That is the amphitheater. Imagine thousands of people all there screaming for two hours, great is Diana of the Ephesians, for two hours. So that's how big it is. Okay. So imagine, filled with people just screaming great is Diana, and you're at the bottom, right down there, trying to say something. Ain't nobody listening to you. The hell is this? And this same amphitheater where they had Roman gladiators, Israelite gladiators, which were Roman citizens, fight. Well, they weren't citizens. They said they were slaves and/or criminals. And when they say criminals, it may be murder, but he said, but they also, if you were teaching about Christ, you were considered a criminal. Wow. So you will put him there to fight, okay, animals or each other.
+*[[2:02:53](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7373s)]* **The amphitheater at Ephesus** — So Turkey, like I said, it's not really Muslim. When we were out and they had the morning, you know, got the morning prayer, call to prayer, nobody stops to pray. And we're like, huh, you Muslim? They're like, no, we just say that, but we're not. We don't practice that. Oh shoot, the hell is going on here? Nobody did the morning prayer, the noon prayer. They not supposed to pray five times a day? They don't do that. This is the amphitheater. That's Captain Gedaliah. This is the amphitheater where they took Gaius and, what was his name, Aristarchus. They snatched them and took them in there. That is the amphitheater. Imagine thousands of people all there screaming for two hours, great is Diana of the Ephesians, for two hours. So that's how big it is. Okay. So imagine, filled with people just screaming great is Diana, and you're at the bottom, right down there, trying to say something. Ain't nobody listening to you. The hell is this? And this same amphitheater where they had Roman gladiators, Israelite gladiators, which were Roman citizens, fight. Well, they weren't citizens. They said they were slaves and/or criminals. And when they say criminals, it may be murder, but he said, but they also, if you were teaching about Christ, you were considered a criminal. Wow. So you will put him there to fight, okay, animals or each other.
 
-**[Habakkuk 2:18-20](/bible/habakkuk/2#v18)**  *[[2:04:03](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7443s)]*
+**[Habakkuk 2:18-20](/bible/habakkuk/2#v18)**  *[[2:04:51](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7491s)]*
 
 > <sup>[18](/bible/habakkuk/2#v18)</sup> What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?
 
@@ -1028,7 +1028,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - But the Lord is in his holy temple: let all the earth keep silence before him: So this is what Paul was teaching in Ephesus. Okay, this is what Paul was teaching. This what we were teaching when we had to go back there. Okay, the same thing: teaching God's commandments to our people, to repent from these dumb idols.
 
 
-**[1 Corinthians 15:32](/bible/1-corinthians/15#v32)**  *[[2:06:39](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7599s)]*
+**[1 Corinthians 15:32](/bible/1-corinthians/15#v32)**  *[[2:06:49](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7609s)]*
 
 > <sup>[32](/bible/1-corinthians/15#v32)</sup> If after the manner of men I have fought with beasts at Ephesus, what advantageth it me, if the dead rise not? let us eat and drink; for to morrow we die.
 
@@ -1055,7 +1055,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - what advantageth it me, if the dead rise not? let us eat and drink; for to morrow we die: Cuz the argument was that there's no resurrection. There is no resurrection. So Paul was debating with them on that subject.
 
 
-**[Ephesians 1:1](/bible/ephesians/1#v1)**  *[[2:09:24](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7764s)]*
+**[Ephesians 1:1](/bible/ephesians/1#v1)**  *[[2:09:34](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7774s)]*
 
 > <sup>[1](/bible/ephesians/1#v1)</sup> Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus:
 
@@ -1070,7 +1070,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - and to the faithful in Christ Jesus: So these saints are Israelites. The Ephesians are Israelites.
 
 
-**[Ephesians 1:11-12](/bible/ephesians/1#v11)**  *[[2:10:22](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7822s)]*
+**[Ephesians 1:11-12](/bible/ephesians/1#v11)**  *[[2:10:24](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7824s)]*
 
 > <sup>[11](/bible/ephesians/1#v11)</sup> In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will:
 
@@ -1079,7 +1079,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 > <sup>[12](/bible/ephesians/1#v12)</sup> That we should be to the praise of his glory, who first trusted in Christ.
 
 
-**[Ephesians 1:18-19](/bible/ephesians/1#v18)**  *[[2:11:11](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7871s)]*
+**[Ephesians 1:18-19](/bible/ephesians/1#v18)**  *[[2:11:16](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7876s)]*
 
 > <sup>[18](/bible/ephesians/1#v18)</sup> The eyes of your understanding being enlightened; that ye may know what is the hope of his calling, and what the riches of the glory of his inheritance in the saints,
 
@@ -1088,7 +1088,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 > <sup>[19](/bible/ephesians/1#v19)</sup> And what is the exceeding greatness of his power to us-ward who believe, according to the working of his mighty power,
 
 
-**[1 Timothy 1:3-4](/bible/1-timothy/1#v3)**  *[[2:12:00](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7920s)]*
+**[1 Timothy 1:3-4](/bible/1-timothy/1#v3)**  *[[2:12:40](https://www.youtube.com/watch?v=wvcimtOtuBI&t=7960s)]*
 
 > <sup>[3](/bible/1-timothy/1#v3)</sup> As I besought thee to abide still at Ephesus, when I went into Macedonia, that thou mightest charge some that they teach no other doctrine,
 
@@ -1107,7 +1107,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - which is in faith: so do: So you all see that? Which is in faith. Okay. This walk is about faith. Okay, you hear this calling, you know, you believe this, that's it. Hey, y'all might be surprised at what I'm about to say regarding genealogy. Y'all ready for this? Women lie. Y'all don't know women lie? Right. Oh, this your daddy. Oh no, oh no, this your daddy over here. Oh no, oh, maybe it's that one over there. Now you all messed up in the head cause of her. Y'all don't see them, what them little shows they got, court DNA, where all these lying women, and then after they get busted, run off the stage? Oh, cry me a river. You lying. Then you got the ones, I knew he wasn't the father in the first place. And the judge would say, well, if you knew, who's the father? Women lie. So you on the street talking to a brother or sister who's confused about their father: Paul says avoid endless genealogy, which minister questions. Questions primarily from them, cuz they lie.
 
 
-**[Revelation 2:8-10](/bible/revelation/2#v8)**  *[[2:16:26](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8186s)]*
+**[Revelation 2:8-10](/bible/revelation/2#v8)**  *[[2:16:43](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8203s)]*
 
 > <sup>[8](/bible/revelation/2#v8)</sup> And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;
 
@@ -1130,7 +1130,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 - be thou faithful unto death: So we want to know who is Christ talking about, because you got people that say, no, no, no, it's not talking about the Jews, these white people. Yes, it is. Here's a proof.
 
 
-**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:18:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8288s)]*
+**[Acts 12:1-3](/bible/acts/12#v1)**  *[[2:18:54](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8334s)]*
 
 > <sup>[1](/bible/acts/12#v1)</sup> Now about that time Herod the king stretched forth his hands to vex certain of the church.
 
@@ -1147,7 +1147,7 @@ Reading from On-screen note, "Nicolaitans"  *[[1:31:58](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from Genealogical chart of the Herodian dynasty, and a page on Herod (on screen)  *[[2:19:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8348s)]*
+Reading from Genealogical chart of the Herodian dynasty, and a page on Herod (on screen)  *[[2:19:28](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8368s)]*
 
 > A genealogical chart of the Herodian dynasty
 
@@ -1164,7 +1164,7 @@ Reading from Genealogical chart of the Herodian dynasty, and a page on Herod (on
 </div>
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[2:22:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8532s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[2:22:40](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8560s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -1177,7 +1177,7 @@ Reading from Genealogical chart of the Herodian dynasty, and a page on Herod (on
 
 <div class="reading">
 
-Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on screen)  *[[2:23:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8584s)]*
+Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on screen)  *[[2:22:40](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8560s)]*
 
 > The church that was at Antioch. See the notes on Acts 11:20. Certain prophets. See the notes on Acts 11:27. And teachers. Teachers are several times mentioned in the New Testament as an order of ministers, 1 Corinthians 12:28-29; Ephesians 4:11; 2 Peter 2:1.
 
@@ -1208,7 +1208,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 </div>
 
 
-**[Acts 26:2-3](/bible/acts/26#v2)**  *[[2:25:49](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8749s)]*
+**[Acts 26:2-3](/bible/acts/26#v2)**  *[[2:26:37](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8797s)]*
 
 > <sup>[2](/bible/acts/26#v2)</sup> I think myself happy, king Agrippa, because I shall answer for myself this day before thee touching all the things whereof I am accused of the Jews:
 
@@ -1219,7 +1219,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - Especially because I know thee to be expert in all customs and questions which are among the Jews: How was he expert in all customs and questions which are among the Jews? They were educated with our people in the same schools. Everybody understand that? That's what we just read in Acts 13:1, for example. That's just an example.
 
 
-**[Revelation 2:8-11](/bible/revelation/2#v8)**  *[[2:26:44](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8804s)]*
+**[Revelation 2:8-11](/bible/revelation/2#v8)**  *[[2:27:24](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8844s)]*
 
 > <sup>[8](/bible/revelation/2#v8)</sup> And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;
 
@@ -1244,42 +1244,42 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 
 *[[2:28:22](https://www.youtube.com/watch?v=wvcimtOtuBI&t=8902s)]* **Teaching in the homes in Smyrna** — Okay, so now Smyrna. In Smyrna we had to do a different kind of teaching. We could not teach on the streets, because our people that we were teaching, the cops would always come by and say, I want to see your papers. I want to see papers, I want to see passports, I want to see all of that. So they were always in hiding. So this is the brothers. I see Deacon Isaac's head right there on the right. I see officer... that's Ezekiel, right? Oh, there were two Ezekiels there, one from London and one from Netherlands. That's Officer Ezekiel in the back. All praises to the Lord for them. So they were teaching inside the homes, inside the houses. So this, that's ASAP Judah. Y'all know him. You know his name ain't ASAP Judah? I just found out his Hebrew name. I said, we all call you ASAP Judah. What the hell is this? So they were outside on the backyard of a home, teaching, as Deacon Malachi, Ezekiel and the left, teaching the men and women there. This was at night, like I told you, the first night. You got Captain Gedaliah there, Officer Samson, ASAP Judah in the back. That's Ezekiel from the Netherlands, bottom left. Oh, that's Isaac in the back back there. Right. So they were out teaching the gospel. All praise to the Lord. Don't be ashamed. What you're ashamed for? So there's Deacon Malachi, ASAP Judah again, Officer Ezekiel.
 
-*[[2:30:46](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9046s)]* That's me cursing the Muslims out, cuz those guys in the back were Muslim. I said, explain to me about Islam. I said, how the hell you become Muslim? My mom said I'm Muslim. I said, you stupid as hell. When y'all see the video, you're going to laugh at this. The guy in the back, I don't know if you can zoom in, that brother in the back, way in the back, in blue. See that crazy hairstyle? I had to curse this dude out too. He Muslim. Nice brothers. They trying to get their lives together. Good brothers, nice brothers. They all said they Muslims. We lit into them with that rock crap. We're on the roof of a house. There's another day where to teach them on the roofs out there. Okay. It was cramped there. This is another roof. You got ASAP, myself, Captain Gedaliah, Deacon Isaac there. This was them. And believe it or not, one of them there was a legitimate doctor, a legitimate doctor, and he didn't have money to buy... like, one of the sisters there had the cops raided their home. One of the sisters there jumped out the window and jacked up her leg. Her whole leg all swole and jacked up. Imagine you want to run all the time. That's not a life. So we had to get medicine that the doctor prescribed. We had to go there and get it for them. Y'all have no idea what we went through on this trip. This was a trip like none... totally, totally different. Okay, we were teaching them about clean and unclean, showing them fins and scales on the cell phone there. You see the brother there showing the pregnant sister there. One brother there, him, his wife and a five-month-old baby had been in jail for five months for not being documented. Five months. Okay, that's on the roof. Hey, y'all see in the back, zoom in on the back. See the dude with his hands on his hips? Esau, or Esau, whatever the hell he was, back there mad. Soon as you start teaching black people coming together, they are furious, and they don't know why. It's a demon within them. I don't want him yet. I'll tell you him in a minute.
+*[[2:30:42](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9042s)]* That's me cursing the Muslims out, cuz those guys in the back were Muslim. I said, explain to me about Islam. I said, how the hell you become Muslim? My mom said I'm Muslim. I said, you stupid as hell. When y'all see the video, you're going to laugh at this. The guy in the back, I don't know if you can zoom in, that brother in the back, way in the back, in blue. See that crazy hairstyle? I had to curse this dude out too. He Muslim. Nice brothers. They trying to get their lives together. Good brothers, nice brothers. They all said they Muslims. We lit into them with that rock crap. We're on the roof of a house. There's another day where to teach them on the roofs out there. Okay. It was cramped there. This is another roof. You got ASAP, myself, Captain Gedaliah, Deacon Isaac there. This was them. And believe it or not, one of them there was a legitimate doctor, a legitimate doctor, and he didn't have money to buy... like, one of the sisters there had the cops raided their home. One of the sisters there jumped out the window and jacked up her leg. Her whole leg all swole and jacked up. Imagine you want to run all the time. That's not a life. So we had to get medicine that the doctor prescribed. We had to go there and get it for them. Y'all have no idea what we went through on this trip. This was a trip like none... totally, totally different. Okay, we were teaching them about clean and unclean, showing them fins and scales on the cell phone there. You see the brother there showing the pregnant sister there. One brother there, him, his wife and a five-month-old baby had been in jail for five months for not being documented. Five months. Okay, that's on the roof. Hey, y'all see in the back, zoom in on the back. See the dude with his hands on his hips? Esau, or Esau, whatever the hell he was, back there mad. Soon as you start teaching black people coming together, they are furious, and they don't know why. It's a demon within them. I don't want him yet. I'll tell you him in a minute.
 
-**[Acts 8:3](/bible/acts/8#v3)**  *[[2:33:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9192s)]*
+**[Acts 8:3](/bible/acts/8#v3)**  *[[2:33:25](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9205s)]*
 
 > <sup>[3](/bible/acts/8#v3)</sup> As for Saul, he made havock of the church, entering into every house, and haling men and women committed them to prison.
 
 - entering into every house, and haling men and women committed them to prison: So the Apostle Paul, when he was known as Saul, the Pharisee Saul, he went into homes and houses and brought them to prison. Under whose direction? Herod. Okay. Why? Because we were gathering in homes and houses.
 
 
-**[Acts 12:12](/bible/acts/12#v12)**  *[[2:33:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9192s)]*
+**[Acts 12:12](/bible/acts/12#v12)**  *[[2:33:52](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9232s)]*
 
 > <sup>[12](/bible/acts/12#v12)</sup> And when he had considered the thing, he came to the house of Mary the mother of John, whose surname was Mark; where many were gathered together praying.
 
 - where many were gathered together praying: So I'm showing you scriptures how we did fellowship in homes and houses, especially during dire times, like over there in Greece. It was just the same way. Captain a Chanel, they went to Greece. Same thing. Smyrna, Ephesus, the same thing.
 
 
-**[Romans 16:5](/bible/romans/16#v5)**  *[[2:34:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9244s)]*
+**[Romans 16:5](/bible/romans/16#v5)**  *[[2:34:32](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9272s)]*
 
 > <sup>[5](/bible/romans/16#v5)</sup> Likewise greet the church that is in their house. Salute my wellbeloved Epenetus, who is the firstfruits of Achaia unto Christ.
 
 - Likewise greet the church that is in their house: So you see that? So they're meeting in the houses.
 
 
-**[1 Corinthians 16:19](/bible/1-corinthians/16#v19)**  *[[2:34:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9244s)]*
+**[1 Corinthians 16:19](/bible/1-corinthians/16#v19)**  *[[2:35:00](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9300s)]*
 
 > <sup>[19](/bible/1-corinthians/16#v19)</sup> The churches of Asia salute you. Aquila and Priscilla salute you much in the Lord, with the church that is in their house.
 
 - with the church that is in their house: Believe it or not, IUIC started in a house. My house. That's how it started. They had a congregation in the house.
 
 
-**[Colossians 4:15](/bible/colossians/4#v15)**  *[[2:35:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9308s)]*
+**[Colossians 4:15](/bible/colossians/4#v15)**  *[[2:35:23](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9323s)]*
 
 > <sup>[15](/bible/colossians/4#v15)</sup> Salute the brethren which are in Laodicea, and Nymphas, and the church which is in his house.
 
 
-**[Philemon 1:1-2](/bible/philemon/1#v1)**  *[[2:35:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9308s)]*
+**[Philemon 1:1-2](/bible/philemon/1#v1)**  *[[2:35:45](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9345s)]*
 
 > <sup>[1](/bible/philemon/1#v1)</sup> Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer,
 >
@@ -1288,7 +1288,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - and to the church in thy house: You have no idea what it means to be in a constant state of fear. Okay, when you need food, you need clothes, because they, some, they had babies, and they didn't have the financial resources to take care of one another. A couple of the men did have side jobs, not all of them, but like three of them, but the rest of them, no. Okay. So the little liberties we take, we have here, don't take it for granted. Things could change very drastically for us on this side of the world. It will.
 
 
-**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[2:36:22](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9382s)]*
+**[Deuteronomy 28:65-67](/bible/deuteronomy/28#v65)**  *[[2:36:47](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9407s)]*
 
 > <sup>[65](/bible/deuteronomy/28#v65)</sup> And among these nations shalt thou find no ease, neither shall the sole of thy foot have rest: but the Lord shall give thee there a trembling heart, and failing of eyes, and sorrow of mind:
 
@@ -1303,9 +1303,9 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - In the morning thou shalt say, Would God it were even: You just want to pass by. Some of them came from Sudan, some of them come... remember, those are war-torn countries, where the Sudan, you got the Arabs trying to kill off the blacks there. They running over there in Turkey for some kind of safe haven. You got the Congo war over there. Okay. So they going to these place, in the same bad conditions.
 
 
-*[[2:38:04](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9484s)]* **The Edomite in the orange vest** — Now go back to that dude with the orange vest. This devil right here made us sick. The devil. This guy, Amalek right here. Amalek hated us. He sent one kid, he sent over, find out what they're doing, and the kid fell through a hole in the ground. It was so damn funny. It was a covering. He went wham, start screaming and crying. Damn bastard. That dude was a demon from hell. Put all the little community in fear. When Esau got the fly, they got hold to one of the flyers, they was burning them up. They hate the fact that we are teaching we're the Israelites and Christ is black. They despise that. Smell of death.
+*[[2:38:19](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9499s)]* **The Edomite in the orange vest** — Now go back to that dude with the orange vest. This devil right here made us sick. The devil. This guy, Amalek right here. Amalek hated us. He sent one kid, he sent over, find out what they're doing, and the kid fell through a hole in the ground. It was so damn funny. It was a covering. He went wham, start screaming and crying. Damn bastard. That dude was a demon from hell. Put all the little community in fear. When Esau got the fly, they got hold to one of the flyers, they was burning them up. They hate the fact that we are teaching we're the Israelites and Christ is black. They despise that. Smell of death.
 
-**[2 Corinthians 2:15-17](/bible/2-corinthians/2#v15)**  *[[2:38:58](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9538s)]*
+**[2 Corinthians 2:15-17](/bible/2-corinthians/2#v15)**  *[[2:39:38](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9578s)]*
 
 > <sup>[15](/bible/2-corinthians/2#v15)</sup> For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:
 
@@ -1328,9 +1328,9 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 
 *[[2:40:47](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9647s)]* **In The News: The video from Smyrna, where the people were stopped from gathering: "Nope, nope, nope."** — Give me the video, the manager. It's a manager who was mad when the brothers... It's a small video, and the people were scared to gather, because this dude owned the places where they were at. See the Edomite in the back? He put our people there in fear. No, you can't meet here, you can't gather, call the cops. So the people were scared.
 
-*[[2:43:14](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9794s)]* **In The News: Captain Gedaliah's video, teaching about the color of Christ: "What color is Jesus? He black. So who is this? That's not Jesus."** — A video with Captain Gedaliah teaching about the color of Christ.
+*[[2:44:03](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9843s)]* **In The News: Captain Gedaliah's video, teaching about the color of Christ: "What color is Jesus? He black. So who is this? That's not Jesus."** — A video with Captain Gedaliah teaching about the color of Christ.
 
-**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[2:44:29](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9869s)]*
+**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[2:45:33](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9933s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 
@@ -1341,7 +1341,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 > <sup>[20](/bible/matthew/28#v20)</sup> Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.
 
 
-**[Romans 10:14-15](/bible/romans/10#v14)**  *[[2:45:39](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9939s)]*
+**[Romans 10:14-15](/bible/romans/10#v14)**  *[[2:46:03](https://www.youtube.com/watch?v=wvcimtOtuBI&t=9963s)]*
 
 > <sup>[14](/bible/romans/10#v14)</sup> How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?
 
@@ -1363,7 +1363,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - so is good news from a far country: You see that? So is good news. What do gospel mean? Good news. So it's the gospel from a far country. So when we send you men out, you're bringing some cold water to these brothers, sisters.
 
 
-**[2 Corinthians 10:5](/bible/2-corinthians/10#v5)**  *[[2:47:19](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10039s)]*
+**[2 Corinthians 10:5](/bible/2-corinthians/10#v5)**  *[[2:47:51](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10071s)]*
 
 > <sup>[5](/bible/2-corinthians/10#v5)</sup> Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;
 
@@ -1374,7 +1374,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - and bringing into captivity every thought to the obedience of Christ: We got to bring the mindset of the men and women we're teaching to every word that this Bible says. They got to adhere to it. Everybody understand that?
 
 
-**[Romans 3:7-8](/bible/romans/3#v7)**  *[[2:48:10](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10090s)]*
+**[Romans 3:7-8](/bible/romans/3#v7)**  *[[2:48:30](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10110s)]*
 
 > <sup>[7](/bible/romans/3#v7)</sup> For if the truth of God hath more abounded through my lie unto his glory; why yet am I also judged as a sinner?
 
@@ -1391,9 +1391,9 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - For if the truth of God hath more abounded through my lie unto his glory: Do y'all realize the Lord is using us like no other group on the planet earth? Do y'all realize that? Give the Lord a hand. And we're not saying it out of arrogance. We're saying it out of humility, cuz we love this truth.
 
 
-*[[2:49:42](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10182s)]* I forgot about this. This was one of the last days. We gave them that, written in the Turkish language, because they could speak that language. We gave him some clothes also. We gave him food later on. Okay. All praise to the Lord. No, you can't tell me that's not our people over there, right? You can't. You cannot tell me that's not our people. You can't. Y'all just need to be quiet, those of you, just be quiet, man. The men of God going to do what the Bible say to do. The same things you see we reading here, guess what, the men of God going to do it.
+*[[2:50:15](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10215s)]* I forgot about this. This was one of the last days. We gave them that, written in the Turkish language, because they could speak that language. We gave him some clothes also. We gave him food later on. Okay. All praise to the Lord. No, you can't tell me that's not our people over there, right? You can't. You cannot tell me that's not our people. You can't. Y'all just need to be quiet, those of you, just be quiet, man. The men of God going to do what the Bible say to do. The same things you see we reading here, guess what, the men of God going to do it.
 
-**[2 Corinthians 6:8-10](/bible/2-corinthians/6#v8)**  *[[2:51:21](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10281s)]*
+**[2 Corinthians 6:8-10](/bible/2-corinthians/6#v8)**  *[[2:51:41](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10301s)]*
 
 > <sup>[8](/bible/2-corinthians/6#v8)</sup> By honour and dishonour, by evil report and good report: as deceivers, and yet true;
 
@@ -1408,7 +1408,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 > <sup>[10](/bible/2-corinthians/6#v10)</sup> As sorrowful, yet alway rejoicing; as poor, yet making many rich; as having nothing, and yet possessing all things.
 
 
-**[2 Corinthians 11:24-27](/bible/2-corinthians/11#v24)**  *[[2:52:08](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10328s)]*
+**[2 Corinthians 11:24-27](/bible/2-corinthians/11#v24)**  *[[2:52:42](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10362s)]*
 
 > <sup>[24](/bible/2-corinthians/11#v24)</sup> Of the Jews five times received I forty stripes save one.
 
@@ -1433,7 +1433,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 > <sup>[27](/bible/2-corinthians/11#v27)</sup> In weariness and painfulness, in watchings often, in hunger and thirst, in fastings often, in cold and nakedness.
 
 
-**[Matthew 10:16-39](/bible/matthew/10#v16)**  *[[2:53:45](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10425s)]*
+**[Matthew 10:16-39](/bible/matthew/10#v16)**  *[[2:54:13](https://www.youtube.com/watch?v=wvcimtOtuBI&t=10453s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -1548,14 +1548,14 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - and he that loseth his life for my sake shall find it: You're willing to sacrifice your life for the gospel's sake. You going to get the kingdom. You going to get eternal life on earth. Everybody understand that?
 
 
-**[2 John 1:8](/bible/2-john/1#v8)**  *[[3:03:46](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11026s)]*
+**[2 John 1:8](/bible/2-john/1#v8)**  *[[3:04:23](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11063s)]*
 
 > <sup>[8](/bible/2-john/1#v8)</sup> Look to yourselves, that we lose not those things which we have wrought, but that we receive a full reward.
 
 - but that we receive a full reward: Why do we do this? What is our reward? Everybody in here, I know... I don't know about y'all, I want a full reward. I don't want a partial reward. I want a full reward. That's why we do what we do. That's why we here studying the scriptures. This why we read the four chapters a day. This why we apply the scriptures to our lives to the best of our ability. Right. This is why we go on the street and teach. This is why we have class. This why we travel. This why we help the sick. This why we visit brothers and sisters in prison. Because we want that reward.
 
 
-**[2 Esdras 8:33-39](/bible/2-esdras/8#v33)**  *[[3:04:26](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11066s)]*
+**[2 Esdras 8:33-39](/bible/2-esdras/8#v33)**  *[[3:05:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11112s)]*
 
 > <sup>[33](/bible/2-esdras/8#v33)</sup> For the just, which have many good works laid up with thee, shall out of their own deeds receive reward.
 
@@ -1586,7 +1586,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - and the salvation, and the reward, that they shall have: So we want that reward.
 
 
-**[Revelation 7:11-17](/bible/revelation/7#v11)**  *[[3:06:02](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11162s)]*
+**[Revelation 7:11-17](/bible/revelation/7#v11)**  *[[3:06:44](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11204s)]*
 
 > <sup>[11](/bible/revelation/7#v11)</sup> And all the angels stood round about the throne, and about the elders and the four beasts, and fell before the throne on their faces, and worshipped God,
 >
@@ -1611,7 +1611,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 - and God shall wipe away all tears from their eyes: All tears.
 
 
-**[2 Esdras 2:42-48](/bible/2-esdras/2#v42)**  *[[3:07:45](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11265s)]*
+**[2 Esdras 2:42-48](/bible/2-esdras/2#v42)**  *[[3:08:39](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11319s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 
@@ -1658,7 +1658,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 > <sup>[48](/bible/2-esdras/2#v48)</sup> Then the angel said unto me, Go thy way, and tell my people what manner of things, and how great wonders of the Lord thy God, thou hast seen.
 
 
-**[Isaiah 41:14-16](/bible/isaiah/41#v14)**  *[[3:10:55](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11455s)]*
+**[Isaiah 41:14-16](/bible/isaiah/41#v14)**  *[[3:11:19](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11479s)]*
 
 > <sup>[14](/bible/isaiah/41#v14)</sup> Fear not, thou worm Jacob, and ye men of Israel; I will help thee, saith the Lord, and thy redeemer, the Holy One of Israel.
 
@@ -1681,7 +1681,7 @@ Reading from *Barnes' Notes on the Bible*, on Acts 13:1 (from Bible Hub, on scre
 
 ## In Closing
 
-*[[3:14:12](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11652s)]* And with that, we say shalom.
+*[[3:14:24](https://www.youtube.com/watch?v=wvcimtOtuBI&t=11664s)]* And with that, we say shalom.
 
 ---
 

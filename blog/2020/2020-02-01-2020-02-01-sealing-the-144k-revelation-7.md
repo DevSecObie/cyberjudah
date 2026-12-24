@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 
 ## Introduction
 
-*[[23:03](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=1383s)]* I say Shalom to brothers and sisters online, friends and enemies, friends and foes. We say Shalom to you all. I told you I'm going over the Book of Revelations. So I know some of you are new; I'll try and take it a little bit slow. This is more so for the intermediate and more senior people in the congregation. What's the name, the title of today's class? Sealing the 144 thousand.
+*[[24:16](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=1456s)]* I say Shalom to brothers and sisters online, friends and enemies, friends and foes. We say Shalom to you all. I told you I'm going over the Book of Revelations. So I know some of you are new; I'll try and take it a little bit slow. This is more so for the intermediate and more senior people in the congregation. What's the name, the title of today's class? Sealing the 144 thousand.
 
 ## Scriptures Opened
 
-**[Revelation 5:1](/bible/revelation/5#v1)**  *[[27:59](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=1679s)]*
+**[Revelation 5:1](/bible/revelation/5#v1)**  *[[28:37](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=1717s)]*
 
 > <sup>[1](/bible/revelation/5#v1)</sup> And I saw in the right hand of him that sat on the throne a book written within and on the backside, sealed with seven seals.
 
 - sealed with seven seals: So again, we went over this before. This is in the heavens. The Father has a book with seven seals on it that no one can open the seals except Christ.
 
 
-**[Revelation 6:9-11](/bible/revelation/6#v9)**  *[[28:56](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=1736s)]*
+**[Revelation 6:9-11](/bible/revelation/6#v9)**  *[[29:27](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=1767s)]*
 
 > <sup>[9](/bible/revelation/6#v9)</sup> And when he had opened the fifth seal, I saw under the altar the souls of them that were slain for the word of God, and for the testimony which they held:
 
@@ -59,7 +59,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - So I wanted that one in Revelation 6:9 through 11 to show us that we are in the fifth seal, because somebody been asking, and I don't know when I'm gonna get to chapter five.
 
 
-**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[34:14](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2054s)]*
+**[Revelation 7:1-3](/bible/revelation/7#v1)**  *[[34:50](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2090s)]*
 
 > <sup>[1](/bible/revelation/7#v1)</sup> And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - till we have sealed the servants of our God in their foreheads: What's behind your forehead is your mind. That's what this sealing is all about: being sealed in our mind, our understanding.
 
 
-**[Ezekiel 9:1-11](/bible/ezekiel/9#v1)**  *[[38:58](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2338s)]*
+**[Ezekiel 9:1-11](/bible/ezekiel/9#v1)**  *[[39:39](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2379s)]*
 
 > <sup>[1](/bible/ezekiel/9#v1)</sup> He cried also in mine ears with a loud voice, saying, Cause them that have charge over the city to draw near, even every man with his destroying weapon in his hand.
 
@@ -145,16 +145,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - I have done as thou hast commanded me: So the angel said, I have done as thou hast commanded, Lord. So now this is some heavy stuff there. That's an example of what was going on.
 
 
-*[[49:04](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2944s)]* Before we go back, just, I'm still showing you how we were being sealed even back then. Cuz you know how we be waiting for Israel to come in, pick up the pace, and it's like we're waiting for 12,000 of each tribe. Now it's not gonna be like that. Some have already been sealed already.
+*[[49:08](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2948s)]* Before we go back, just, I'm still showing you how we were being sealed even back then. Cuz you know how we be waiting for Israel to come in, pick up the pace, and it's like we're waiting for 12,000 of each tribe. Now it's not gonna be like that. Some have already been sealed already.
 
-**[2 Corinthians 1:22](/bible/2-corinthians/1#v22)**  *[[49:04](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2944s)]*
+**[2 Corinthians 1:22](/bible/2-corinthians/1#v22)**  *[[49:36](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2976s)]*
 
 > <sup>[22](/bible/2-corinthians/1#v22)</sup> Who hath also sealed us, and given the earnest of the Spirit in our hearts.
 
 - Who hath also sealed us: So Paul is a part of that us.
 
 
-**[Ephesians 1:13](/bible/ephesians/1#v13)**  *[[49:57](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2997s)]*
+**[Ephesians 1:13](/bible/ephesians/1#v13)**  *[[49:59](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=2999s)]*
 
 > <sup>[13](/bible/ephesians/1#v13)</sup> In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise,
 
@@ -166,16 +166,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - whereby ye are sealed unto the day of redemption: In the second coming.
 
 
-*[[50:53](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3053s)]* So this is why I want you to see this. We be waiting for 12,000 of each tribe: don't hold your breath. Remember another scripture said the dead in Christ shall what? Rise first.
+*[[50:49](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3049s)]* So this is why I want you to see this. We be waiting for 12,000 of each tribe: don't hold your breath. Remember another scripture said the dead in Christ shall what? Rise first.
 
-**[Ezekiel 9:6](/bible/ezekiel/9#v6)**  *[[51:52](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3112s)]*
+**[Ezekiel 9:6](/bible/ezekiel/9#v6)**  *[[52:04](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3124s)]*
 
 > <sup>[6](/bible/ezekiel/9#v6)</sup> Slay utterly old and young, both maids, and little children, and women: but come not near any man upon whom is the mark; and begin at my sanctuary. Then they began at the ancient men which were before the house.
 
 - and little children: Now you see that little children part? A lot of us in here, some of us online, y'all have some cute and adorable little children. They are so adorable, but they're demons.
 
 
-**[2 Kings 2:23-24](/bible/2-kings/2#v23)**  *[[54:54](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3294s)]*
+**[2 Kings 2:23-24](/bible/2-kings/2#v23)**  *[[55:01](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3301s)]*
 
 > <sup>[23](/bible/2-kings/2#v23)</sup> And he went up from thence unto Beth–el: and as he was going up by the way, there came forth little children out of the city, and mocked him, and said unto him, Go up, thou bald head; go up, thou bald head.
 
@@ -192,14 +192,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - tare forty and two children of them: Killed forty two adorable little children to pieces. Just slaughter them.
 
 
-**[Ezekiel 9:6](/bible/ezekiel/9#v6)**  *[[58:24](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3504s)]*
+**[Ezekiel 9:6](/bible/ezekiel/9#v6)**  *[[58:52](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3532s)]*
 
 > <sup>[6](/bible/ezekiel/9#v6)</sup> Slay utterly old and young, both maids, and little children, and women: but come not near any man upon whom is the mark; and begin at my sanctuary. Then they began at the ancient men which were before the house.
 
 - and women: I wanted to get that part right there: and women. Let me show you women something that's gonna happen. This sister here was about the feminist movement. This sister here was about manipulation and contradiction. This is the American woman; that's how I see this sister here. She's the American minded woman.
 
 
-**[2 Kings 9:30-37](/bible/2-kings/9#v30)**  *[[59:29](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3569s)]*
+**[2 Kings 9:30-37](/bible/2-kings/9#v30)**  *[[59:38](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=3578s)]*
 
 > <sup>[30](/bible/2-kings/9#v30)</sup> And when Jehu was come to Jezreel, Jezebel heard of it; and she painted her face, and tired her head, and looked out at a window.
 
@@ -230,7 +230,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 > <sup>[37](/bible/2-kings/9#v37)</sup> And the carcase of Jezebel shall be as dung upon the face of the field in the portion of Jezreel; so that they shall not say, This is Jezebel.
 
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[1:07:02](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4022s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[1:07:16](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4036s)]*
 
 - We want to save you from being thrown out of a window. We want to save you from the dogs eating you up. We want to help you.
 
@@ -239,7 +239,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - she shall be saved in childbearing: See, the woman is going to be saved. It says notwithstanding she, meaning a woman, shall be saved in childbearing. I'm gonna pause right there, cuz you know when women read that, they say, oh, I just had a baby, so I'm safe. No, that don't mean that, sister. It goes back to a verse that many American women despise. It's easy thing to just pop out a baby.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:07:56](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4076s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:07:16](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4036s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -252,7 +252,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - and he shall rule over thee: That's the judgment right there.
 
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[1:08:45](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4125s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[1:07:16](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4036s)]*
 
 > <sup>[15](/bible/1-timothy/2#v15)</sup> Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - and charity: Meaning you gotta love your neighbor like you love yourself.
 
 
-**[Matthew 10:36-37](/bible/matthew/10#v36)**  *[[1:11:20](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4280s)]*
+**[Matthew 10:36-37](/bible/matthew/10#v36)**  *[[1:12:31](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4351s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
@@ -274,7 +274,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - He that loveth father or mother more than me is not worthy of me: That's some heavy stuff right there.
 
 
-**[2 Esdras 2:38-41](/bible/2-esdras/2#v38)**  *[[1:13:02](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4382s)]*
+**[2 Esdras 2:38-41](/bible/2-esdras/2#v38)**  *[[1:13:42](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4422s)]*
 
 > <sup>[38](/bible/2-esdras/2#v38)</sup> Arise up and stand, behold the number of those that be sealed in the feast of the Lord;
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - having his Father's name written in their foreheads: So the 144 is here with Christ in Revelation 14, having a Father's name in their minds.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[1:20:10](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4810s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[1:20:41](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=4841s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -313,12 +313,12 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - being the firstfruits unto God and to the Lamb: So the 144 is God's government under Christ. That's what the 144 are. These are Israelites.
 
 
-**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[1:23:38](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5018s)]*
+**[Zechariah 12:7](/bible/zechariah/12#v7)**  *[[1:23:43](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5023s)]*
 
 > <sup>[7](/bible/zechariah/12#v7)</sup> The Lord also shall save the tents of Judah first, that the glory of the house of David and the glory of the inhabitants of Jerusalem do not magnify themselves against Judah.
 
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:24:38](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5078s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:24:49](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5089s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -329,14 +329,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - be thou an help to him from his enemies: So when the enemies rise up against the tribe of Judah, the prophecy is that God will help them, and it's been done. Even from the time of Martin Luther King, even back then.
 
 
-**[Revelation 7:5](/bible/revelation/7#v5)**  *[[1:27:18](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5238s)]*
+**[Revelation 7:5](/bible/revelation/7#v5)**  *[[1:27:27](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5247s)]*
 
 > <sup>[5](/bible/revelation/7#v5)</sup> Of the tribe of Juda were sealed twelve thousand. Of the tribe of Reuben were sealed twelve thousand. Of the tribe of Gad were sealed twelve thousand.
 
 - Of the tribe of Gad were sealed twelve thousand: Now Gad, I'm just gonna touch on. I don't want to be too long.
 
 
-**[Deuteronomy 33:20-21](/bible/deuteronomy/33#v20)**  *[[1:30:40](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5440s)]*
+**[Deuteronomy 33:20-21](/bible/deuteronomy/33#v20)**  *[[1:30:57](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5457s)]*
 
 > <sup>[20](/bible/deuteronomy/33#v20)</sup> And of Gad he said, Blessed be he that enlargeth Gad: he dwelleth as a lion, and teareth the arm with the crown of the head.
 
@@ -351,7 +351,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - he came with the heads of the people: That was Ephraim and Manasseh. They were the heads of the people.
 
 
-**[Jeremiah 49:1](/bible/jeremiah/49#v1)**  *[[1:32:07](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5527s)]*
+**[Jeremiah 49:1](/bible/jeremiah/49#v1)**  *[[1:32:30](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5550s)]*
 
 > <sup>[1](/bible/jeremiah/49#v1)</sup> Concerning the Ammonites, thus saith the Lord; Hath Israel no sons? hath he no heir? why then doth their king inherit Gad, and his people dwell in his cities?
 
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - why then doth their king inherit Gad, and his people dwell in his cities: So it tells you that Ammon, the Asian, so-called Japanese, the Asians would inherit the land of Gad, would be amongst them. When you read about the Industrial Revolution, with the construction of the railroads, remember they brought many Asians over. Then Esau began to move in on those reservations and have children, and hence you got this extreme look difference now. So we're not saying that none of them are Gadites; we're saying some of them are.
 
 
-**[1 Timothy 1:4](/bible/1-timothy/1#v4)**  *[[1:33:52](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5632s)]*
+**[1 Timothy 1:4](/bible/1-timothy/1#v4)**  *[[1:34:07](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5647s)]*
 
 > <sup>[4](/bible/1-timothy/1#v4)</sup> Neither give heed to fables and endless genealogies, which minister questions, rather than godly edifying which is in faith: so do.
 
@@ -369,14 +369,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - which minister questions, rather than godly edifying which is in faith: Too many questions. You got to go back to this one and that one and that one. It's endless. Remember Christ said, my sheep what? Hear my voice. Paul was saying, just deal with that. Let God settle out the rest.
 
 
-**[Revelation 7:7](/bible/revelation/7#v7)**  *[[1:39:44](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5984s)]*
+**[Revelation 7:7](/bible/revelation/7#v7)**  *[[1:39:41](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=5981s)]*
 
 > <sup>[7](/bible/revelation/7#v7)</sup> Of the tribe of Simeon were sealed twelve thousand. Of the tribe of Levi were sealed twelve thousand. Of the tribe of Issachar were sealed twelve thousand.
 
 - Of the tribe of Issachar were sealed twelve thousand: I want to stop with Issachar, because there's been a lot of hate against Issachar. I can't believe the amount of hatred there is. They're bringing their hatred from the gang world into the truth, and they want to use that to justify them not being Israel. That's false.
 
 
-**[Genesis 49:14-15](/bible/genesis/49#v14)**  *[[1:41:23](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6083s)]*
+**[Genesis 49:14-15](/bible/genesis/49#v14)**  *[[1:41:27](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6087s)]*
 
 > <sup>[14](/bible/genesis/49#v14)</sup> Issachar is a strong ass couching down between two burdens:
 >
@@ -385,9 +385,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - And he saw that rest was good: Now many South American countries celebrate the siesta, but they're not famous for it like the Mexicans are. Mexico is famous for the siesta.
 
 
-*[[1:42:14](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6134s)]* They want to drag us into an argument about all the North American Indians or Mexicans. Israelites: they are Israelites, and that's it. That's all we're gonna say to it.
+*[[1:42:40](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6160s)]* They want to drag us into an argument about all the North American Indians or Mexicans. Israelites: they are Israelites, and that's it. That's all we're gonna say to it.
 
-**[Revelation 7:7-8](/bible/revelation/7#v7)**  *[[1:52:46](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6766s)]*
+**[Revelation 7:7-8](/bible/revelation/7#v7)**  *[[1:53:11](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6791s)]*
 
 > <sup>[7](/bible/revelation/7#v7)</sup> Of the tribe of Simeon were sealed twelve thousand. Of the tribe of Levi were sealed twelve thousand. Of the tribe of Issachar were sealed twelve thousand.
 >
@@ -396,7 +396,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - Of the tribe of Zabulon were sealed twelve thousand: Stop. I wanted you to read Issachar and Zebulun. The reason I wanted them together, cause it's written together, is because of Deuteronomy 33.
 
 
-**[Deuteronomy 33:18-19](/bible/deuteronomy/33#v18)**  *[[1:52:46](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6766s)]*
+**[Deuteronomy 33:18-19](/bible/deuteronomy/33#v18)**  *[[1:53:47](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6827s)]*
 
 > <sup>[18](/bible/deuteronomy/33#v18)</sup> And of Zebulun he said, Rejoice, Zebulun, in thy going out; and, Issachar, in thy tents.
 
@@ -405,14 +405,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 > <sup>[19](/bible/deuteronomy/33#v19)</sup> They shall call the people unto the mountain; there they shall offer sacrifices of righteousness: for they shall suck of the abundance of the seas, and of treasures hid in the sand.
 
 
-**[Genesis 49:13](/bible/genesis/49#v13)**  *[[1:54:46](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6886s)]*
+**[Genesis 49:13](/bible/genesis/49#v13)**  *[[1:55:28](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6928s)]*
 
 > <sup>[13](/bible/genesis/49#v13)</sup> Zebulun shall dwell at the haven of the sea; and he shall be for an haven of ships; and his border shall be unto Zidon.
 
 - Zebulun shall dwell at the haven of the sea: The haven of the sea is the Panama Canal. I say it again: the haven of the sea is the Panama Canal. That's what God says.
 
 
-**[Revelation 7:8](/bible/revelation/7#v8)**  *[[1:55:38](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6938s)]*
+**[Revelation 7:8](/bible/revelation/7#v8)**  *[[1:56:22](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6982s)]*
 
 > <sup>[8](/bible/revelation/7#v8)</sup> Of the tribe of Zabulon were sealed twelve thousand. Of the tribe of Joseph were sealed twelve thousand. Of the tribe of Benjamin were sealed twelve thousand.
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - Of the tribe of Benjamin were sealed twelve thousand: Jamaica, Trini, that's Benjamin right there, the Bahamas, all around it. But my focus now, I'm still going back to Northern Kingdom, where it says Joseph. People get simple and say, see, it says Joseph, not Ephraim.
 
 
-**[Ezekiel 37:16-19](/bible/ezekiel/37#v16)**  *[[1:56:36](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=6996s)]*
+**[Ezekiel 37:16-19](/bible/ezekiel/37#v16)**  *[[1:57:11](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7031s)]*
 
 > <sup>[16](/bible/ezekiel/37#v16)</sup> Moreover, thou son of man, take thee one stick, and write upon it, For Judah, and for the children of Israel his companions: then take another stick, and write upon it, For Joseph, the stick of Ephraim, and for all the house of Israel his companions:
 
@@ -450,9 +450,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - make them one stick: So this one stick means one piece of wood. It's a metaphor, but it has a literal meaning to it.
 
 
-*[[2:02:46](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7366s)]* I'm going back to Northern Kingdom again. I just gotta say this. These people that used to be in the truth who fell out, now they're saying that we are saying that the 12 tribes of Israel are only here in the West hemisphere, on this side of the world. Did we ever teach that? We never taught that. And there's another one who's saying the northern kingdom never left Africa; they're still over there. We gonna put that to rest right now.
+*[[2:03:27](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7407s)]* I'm going back to Northern Kingdom again. I just gotta say this. These people that used to be in the truth who fell out, now they're saying that we are saying that the 12 tribes of Israel are only here in the West hemisphere, on this side of the world. Did we ever teach that? We never taught that. And there's another one who's saying the northern kingdom never left Africa; they're still over there. We gonna put that to rest right now.
 
-**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[2:04:29](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7469s)]*
+**[Deuteronomy 33:17](/bible/deuteronomy/33#v17)**  *[[2:05:06](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7506s)]*
 
 > <sup>[17](/bible/deuteronomy/33#v17)</sup> His glory is like the firstling of his bullock, and his horns are like the horns of unicorns: with them he shall push the people together to the ends of the earth: and they are the ten thousands of Ephraim, and they are the thousands of Manasseh.
 
@@ -461,21 +461,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - they are the ten thousands of Ephraim, and they are the thousands of Manasseh: So Ephraim and Manasseh would push the people together to the ends of the earth. So now, is that just Africa? That's what the Yaya's are saying. Watch this.
 
 
-**[Hosea 11:10](/bible/hosea/11#v10)**  *[[2:05:25](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7525s)]*
+**[Hosea 11:10](/bible/hosea/11#v10)**  *[[2:06:07](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7567s)]*
 
 > <sup>[10](/bible/hosea/11#v10)</sup> They shall walk after the Lord: he shall roar like a lion: when he shall roar, then the children shall tremble from the west.
 
 - then the children shall tremble from the west: They're gonna tremble from where? From the west. The west is the other side of the earth, because that's how Africa is called the east, the eastern hemisphere. This is the west.
 
 
-**[Isaiah 43:5](/bible/isaiah/43#v5)**  *[[2:06:18](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7578s)]*
+**[Isaiah 43:5](/bible/isaiah/43#v5)**  *[[2:06:54](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7614s)]*
 
 > <sup>[5](/bible/isaiah/43#v5)</sup> Fear not: for I am with thee: I will bring thy seed from the east, and gather thee from the west;
 
 - I will bring thy seed from the east, and gather thee from the west: And a book of Isaiah, by the way, was making reference to northern kingdom, the bulk of it. So wait a minute, for the west: how did we get there?
 
 
-**[Zechariah 8:7](/bible/zechariah/8#v7)**  *[[2:07:11](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7631s)]*
+**[Zechariah 8:7](/bible/zechariah/8#v7)**  *[[2:07:27](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7647s)]*
 
 > <sup>[7](/bible/zechariah/8#v7)</sup> Thus saith the Lord of hosts; Behold, I will save my people from the east country, and from the west country;
 
@@ -484,21 +484,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - and from the west country: That's Americas, on this side of the world. I don't know why people can't understand that. It's clear as day.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:07:11](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7631s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[2:07:57](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7677s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
 - of all nations, and kindreds, and people, and tongues: Now here's another thing that Yaya say: they say that this is all races. Verse 9 is not talking about all races. Here's the precept.
 
 
-**[2 Esdras 2:42](/bible/2-esdras/2#v42)**  *[[2:08:18](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7698s)]*
+**[2 Esdras 2:42](/bible/2-esdras/2#v42)**  *[[2:08:34](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7714s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 
 - I Esdras saw upon the mount Sion a great people, whom I could not number: Remember, we read 38 down to 41. Verse 42 explains Revelation 7 and 9. Mount Zion is another name for the Israelites. So 2 Esdras 2:42 is explaining Revelation 7.
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:09:19](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7759s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:09:34](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7774s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -507,7 +507,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 
 *[[2:10:38](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=7838s)]* **In The News: The woman in the clip "Little White Lie": "I grew up in a world with synagogue, Hebrew school, bar mitzvahs, so it never occurred to me that I was passing."** — She was raised as white. So when we go back to Deuteronomy 28:64, God knows what he's talking about. He know it's us.
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:13:48](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8028s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[2:14:10](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8050s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -516,7 +516,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 
 *[[2:15:35](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8135s)]* Now here's the next thing, the confusion with the Yaya's: you can't prove who all the tribes are throughout the world. No, you're right. Families travel and move around the earth. You know how many black and Latins men went to Vietnam and had babies over there? A lot of babies over there. So now it would be damn near impossible for us to go over and determine based on our looking. It's impossible for us as men to be able to determine. But guess what: there is a God, and this is what God said.
 
-**[Wisdom of Solomon 8:14](/bible/wisdom-of-solomon/8#v14)**  *[[2:16:22](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8182s)]*
+**[Wisdom of Solomon 8:14](/bible/wisdom-of-solomon/8#v14)**  *[[2:16:41](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8201s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/8#v14)</sup> I shall set the people in order, and the nations shall be subject unto me.
 
@@ -531,7 +531,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - So before we get to walk through them gates. That's what we want right there. The Lord is gonna set the people, so there's no need to bug out.
 
 
-**[Revelation 7:9-10](/bible/revelation/7#v9)**  *[[2:17:13](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8233s)]*
+**[Revelation 7:9-10](/bible/revelation/7#v9)**  *[[2:18:07](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8287s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -542,7 +542,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 - Salvation to our God which sitteth upon the throne: Now you see that it says salvation to our God which sitteth upon the throne.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[2:18:54](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8334s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[2:19:43](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8383s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
@@ -551,7 +551,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "the-americas", "women
 
 <div class="reading">
 
-Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8467s)]*
+Reading from *Afro-Germans*  *[[2:22:02](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8522s)]*
 
 > The end of World War two brought Allied occupation forces into Germany. United States, British and French forces included numerous soldiers of African-American, Afro-Caribbean or African descent, and some of them fathered children with ethnic German women.
 
@@ -568,7 +568,7 @@ Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u
 </div>
 
 
-**[Tobit 13:3-5](/bible/tobit/13#v3)**  *[[2:24:30](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8670s)]*
+**[Tobit 13:3-5](/bible/tobit/13#v3)**  *[[2:24:38](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8678s)]*
 
 > <sup>[3](/bible/tobit/13#v3)</sup> Confess him before the Gentiles, ye children of Israel: for he hath scattered us among them.
 
@@ -589,7 +589,7 @@ Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u
     It says, and they were dwelling at Jerusalem Jews, devout men, out of every nation under heaven. So the prophecy here in Tobit: he's gonna gather. So the rapture, the deliverance, is not for literal all other nations. It's for the Israelites scattered amongst those nations.
 
 
-**[Revelation 7:13-14](/bible/revelation/7#v13)**  *[[2:26:15](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8775s)]*
+**[Revelation 7:13-14](/bible/revelation/7#v13)**  *[[2:26:33](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8793s)]*
 
 > <sup>[13](/bible/revelation/7#v13)</sup> And one of the elders answered, saying unto me, What are these which are arrayed in white robes? and whence came they?
 
@@ -600,7 +600,7 @@ Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u
 - These are they which came out of great tribulation: I'm gonna talk about Christian commentaries just for a second. Christian commentaries: blacks, Latinos, Native Indians don't exist when you read Christian commentaries. We don't exist. It's as if we've never walked the earth, ever. Because we don't exist in their world.
 
 
-**[Deuteronomy 4:27-30](/bible/deuteronomy/4#v27)**  *[[2:28:59](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8939s)]*
+**[Deuteronomy 4:27-30](/bible/deuteronomy/4#v27)**  *[[2:29:41](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=8981s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -625,7 +625,7 @@ Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u
 
 *[[2:33:10](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9190s)]* **In The News: A video on slavery, Alex Haley's Roots and chattel slavery** — They like to make believe slavery never existed when it comes to Christian commentary. I'm talk about our slavery. It didn't exist.
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[2:36:08](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9368s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[2:36:19](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9379s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
@@ -634,14 +634,14 @@ Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u
 - and there shall be no might in thine hand: No military might, no economic might, no political might.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:36:56](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9416s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:36:46](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9406s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - he shall put a yoke of iron upon thy neck, until he have destroyed thee: See that? Slavery never happened. It didn't exist, according to white Christians.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:36:56](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9416s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[2:37:16](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9436s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -652,7 +652,7 @@ Reading from *Afro-Germans*  *[[2:21:07](https://www.youtube.com/watch?v=LF8ie-u
 
 <div class="reading">
 
-Reading from *Derby's dose*  *[[2:37:54](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9474s)]*
+Reading from *Derby's dose*  *[[2:38:01](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9481s)]*
 
 > Derby's dose was a form of torture used in Jamaica to punish slaves who attempted to escape or committed other offenses like stealing food.
 
@@ -669,23 +669,23 @@ Reading from *Derby's dose*  *[[2:37:54](https://www.youtube.com/watch?v=LF8ie-u
 </div>
 
 
-*[[2:40:14](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9614s)]* **In The News: A video: five things you didn't know about black children during slavery** — Give me the next video on the children. But in Christian commentaries, this never exists. It never happened.
+*[[2:41:14](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9674s)]* **In The News: A video: five things you didn't know about black children during slavery** — Give me the next video on the children. But in Christian commentaries, this never exists. It never happened.
 
-**[Deuteronomy 4:30](/bible/deuteronomy/4#v30)**  *[[2:45:10](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9910s)]*
+**[Deuteronomy 4:30](/bible/deuteronomy/4#v30)**  *[[2:46:03](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9963s)]*
 
 > <sup>[30](/bible/deuteronomy/4#v30)</sup> When thou art in tribulation, and all these things are come upon thee, even in the latter days, if thou turn to the Lord thy God, and shalt be obedient unto his voice;
 
 - When thou art in tribulation, and all these things are come upon thee: I don't want us to forget the thought. What things? Slavery.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[2:46:03](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9963s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[2:46:25](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=9985s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
 - These are they which came out of great tribulation: So the tribulation that nobody wants to talk about is slavery, our captivity. That's the Great Tribulation, from then until now.
 
 
-**[Isaiah 49:10](/bible/isaiah/49#v10)**  *[[2:46:57](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=10017s)]*
+**[Isaiah 49:10](/bible/isaiah/49#v10)**  *[[2:47:21](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=10041s)]*
 
 > <sup>[10](/bible/isaiah/49#v10)</sup> They shall not hunger nor thirst; neither shall the heat nor sun smite them: for he that hath mercy on them shall lead them, even by the springs of water shall he guide them.
 
@@ -707,7 +707,7 @@ Reading from *Derby's dose*  *[[2:37:54](https://www.youtube.com/watch?v=LF8ie-u
 
 ## In Closing
 
-*[[2:48:43](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=10123s)]* So we're being sealed. Those of us, some of us are being sealed, and all of us are being gathered.
+*[[2:49:19](https://www.youtube.com/watch?v=LF8ie-u_dRQ&t=10159s)]* So we're being sealed. Those of us, some of us are being sealed, and all of us are being gathered.
 
 ---
 

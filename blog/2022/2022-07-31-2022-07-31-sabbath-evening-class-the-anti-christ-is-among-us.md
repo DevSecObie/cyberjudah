@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 
 ## Introduction
 
-*[[12:56](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=776s)]* I'm hoping you're ready for the heat. It's gonna be a dope class. It is good to be back in Atlanta. Let's open up with 2nd Thessalonians chapter 2. Oh, the name of the class is Antichrist is living among us. Antichrist is living among us. And if anybody noticed, I went over Second Thessalonians chapter one a couple of weeks ago.
+*[[14:24](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=864s)]* I'm hoping you're ready for the heat. It's gonna be a dope class. It is good to be back in Atlanta. Let's open up with 2nd Thessalonians chapter 2. Oh, the name of the class is Antichrist is living among us. Antichrist is living among us. And if anybody noticed, I went over Second Thessalonians chapter one a couple of weeks ago.
 
 ## Scriptures Opened
 
-**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[17:44](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1064s)]*
+**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[18:29](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1109s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
 - and by our gathering together unto him: Unto who? Unto Christ. Don't let nobody on earth tell you that they are the only man that can gather the 12 tribes of Israel. The only one that can gather all 12 tribes together is Christ. Only Christ can gather us together as one and put us all on one accord. No other man, no man on earth can do it. Y'all see it, all the bickering with the BHI camps. Okay, so don't let nobody fool you.
 
 
-**[Genesis 49:10](/bible/genesis/49#v10)**  *[[18:38](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1118s)]*
+**[Genesis 49:10](/bible/genesis/49#v10)**  *[[19:13](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1153s)]*
 
 > <sup>[10](/bible/genesis/49#v10)</sup> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - and unto him shall the gathering of the people be: And unto him, Shiloh, the peaceable one, the king, the high priest, shall the gathering of the people be. That's prophecy right there.
 
 
-**[2 Timothy 2:17-18](/bible/2-timothy/2#v17)**  *[[20:20](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1220s)]*
+**[2 Timothy 2:17-18](/bible/2-timothy/2#v17)**  *[[21:19](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1279s)]*
 
 > <sup>[17](/bible/2-timothy/2#v17)</sup> And their word will eat as doth a canker: of whom is Hymeneus and Philetus;
 >
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - saying that the resurrection is past already; and overthrow the faith of some: So they went around, they were amongst the apostles and then went around, started their own doctrine saying that the second coming already occurred. Okay, and overthrew the faith of brothers and sisters in the body. See, what we read as one sentence, it was a major thing at that time. So they had things like that during the time of the apostles, when demons came in the body and caused major, major confusion.
 
 
-**[2 Thessalonians 2:2-3](/bible/2-thessalonians/2#v2)**  *[[22:06](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1326s)]*
+**[2 Thessalonians 2:2-3](/bible/2-thessalonians/2#v2)**  *[[22:34](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1354s)]*
 
 > <sup>[2](/bible/2-thessalonians/2#v2)</sup> That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand.
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - except there come a falling away first: What is that falling away he's talking about? Israel had to fall into captivity. All 12 tribes had to fall and go into captivity. They were under Roman dominion, but Rome had not enslaved them yet. That didn't come until 70 A.D.
 
 
-**[Revelation 12:4](/bible/revelation/12#v4)**  *[[23:49](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1429s)]*
+**[Revelation 12:4](/bible/revelation/12#v4)**  *[[24:30](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1470s)]*
 
 > <sup>[4](/bible/revelation/12#v4)</sup> And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born.
 
@@ -76,14 +76,14 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - for to devour her child as soon as it was born: As soon as the child was born. So this dragon is Rome, which was Herod the Great.
 
 
-**[Matthew 2:13](/bible/matthew/2#v13)**  *[[24:39](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1479s)]*
+**[Matthew 2:13](/bible/matthew/2#v13)**  *[[25:27](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1527s)]*
 
 > <sup>[13](/bible/matthew/2#v13)</sup> And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him.
 
 - for Herod will seek the young child to destroy him: So this great red dragon is making reference to the so-called white man. Herod was a Roman, was an Edomite. So Herod would seek the young child to destroy him. That's what John said in Revelation 12, but John didn't use the name Herod. He said the great red dragon. That's what he's talking about. So you always wonder why, why did I say the white man is the devil? Because the Bible describes him that way.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[27:03](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1623s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[27:06](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1626s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - which deceiveth the whole world: The white man's job, in case you didn't know, is to deceive everybody on the planet. That's his job. That's what YouTube is about. That's what TV is about. That's what the media is about. Deception.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[27:57](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1677s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[28:26](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1706s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - until the times of the Gentiles be fulfilled: Gentiles means nations. Now how deep did our falling away go? How deep was the rabbit hole when we fell into captivity?
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[29:49](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1789s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[30:22](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1822s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -118,9 +118,9 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - for ye have kindled a fire in mine anger, which shall burn for ever: So that happened during the time of 70 A.D. It happened during the time of Spain, Rome, France, Britain, America. It happened many, many times when we fell into captivity. But the point of it that I want y'all to see is that us going into captivity wasn't just that we lost everything. That's what Jeremiah 17:4 was saying: we would lose our heritage, our culture.
 
 
-*[[30:40](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1840s)]* The white man had an agreement with the Arab nations and the Nilotic Africans. A lot of people don't realize you got two groups of people in Africa: you got Hamites and Shemites, 'cause in 70 A.D. a lot of us fled deeper into Africa. So when you hear people say, oh, Africans were selling Africans, they don't know the difference of the races.
+*[[31:43](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1903s)]* The white man had an agreement with the Arab nations and the Nilotic Africans. A lot of people don't realize you got two groups of people in Africa: you got Hamites and Shemites, 'cause in 70 A.D. a lot of us fled deeper into Africa. So when you hear people say, oh, Africans were selling Africans, they don't know the difference of the races.
 
-**[Joel 3:4](/bible/joel/3#v4)**  *[[32:31](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1951s)]*
+**[Joel 3:4](/bible/joel/3#v4)**  *[[32:35](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=1955s)]*
 
 > <sup>[4](/bible/joel/3#v4)</sup> Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine? will ye render me a recompence? and if ye recompense me, swiftly and speedily will I return your recompence upon your own head;
 
@@ -133,30 +133,30 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - swiftly and speedily will I return your recompence upon your own head: So God's judgment is that the same thing these nations, the Nilots and the Arabians, did to us, God said, I'm gonna return. It's gonna be payback time real soon.
 
 
-*[[35:00](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2100s)]* You see everybody in the picture is black. The one with the whip is black. With the gun, he's black. These are the Nilots, Africans. These were the Hamites. The Nilots put the Shemites, the Israelites, into captivity. And they knew who we were. When we fled in 70 A.D., some of us fled during the time of Babylon too, we fled deeper into Africa and we mingled among them.
+*[[34:59](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2099s)]* You see everybody in the picture is black. The one with the whip is black. With the gun, he's black. These are the Nilots, Africans. These were the Hamites. The Nilots put the Shemites, the Israelites, into captivity. And they knew who we were. When we fled in 70 A.D., some of us fled during the time of Babylon too, we fled deeper into Africa and we mingled among them.
 
-**[Psalms 106:35](/bible/psalms/106#v35)**  *[[35:49](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2149s)]*
+**[Psalms 106:35](/bible/psalms/106#v35)**  *[[35:51](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2151s)]*
 
 > <sup>[35](/bible/psalms/106#v35)</sup> But were mingled among the heathen, and learned their works.
 
 - But were mingled among the heathen, and learned their works: So you think we were only mingled amongst the white men to learn their works? No, not just here. When we were in Africa, the deepest parts of Africa, we were mingled among them and learned their works. That's why when a slave trade came, they knew exactly who to get. They knew exactly who we were. We were raised amongst them. We learned their languages, their religions, all that. We were mingled among them like the Bible says.
 
 
-**[Joel 3:6](/bible/joel/3#v6)**  *[[37:23](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2243s)]*
+**[Joel 3:6](/bible/joel/3#v6)**  *[[37:33](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2253s)]*
 
 > <sup>[6](/bible/joel/3#v6)</sup> The children also of Judah and the children of Jerusalem have ye sold unto the Grecians, that ye might remove them far from their border.
 
 - have ye sold unto the Grecians: That's the white man. That's where they teach civilization started, with the Greeks.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[39:04](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2344s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[40:08](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2408s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - and he shall put a yoke of iron upon thy neck: These are examples of the yoke of iron. And we challenge all you Christians, because Christians, black Christians, like, we're not the Israelites? Then who are the Israelites, the white man? Well then, we want historic evidence that the white man went into slavery with yokes of iron on their neck like that right there. We want to see it. We want to read about it too.
 
 
-**[Deuteronomy 28:23](/bible/deuteronomy/28#v23)**  *[[40:59](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2459s)]*
+**[Deuteronomy 28:23](/bible/deuteronomy/28#v23)**  *[[41:14](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2474s)]*
 
 > <sup>[23](/bible/deuteronomy/28#v23)</sup> And thy heaven that is over thy head shall be brass, and the earth that is under thee shall be iron.
 
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - and the earth that is under thee shall be iron: And Christian commentaries say, oh, that just means the grass won't grow. But it's more than that, deeper than that. And we had iron shackles on our legs.
 
 
-*[[41:47](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2507s)]* Okay, now the falling away: they put us in slavery. It wasn't only that they put shackles on us, because Assyria put shackles on us, so did Babylon. But guess what, they never destroyed our identity. We always knew we were Israelites. The only ones that were successful with destroying us 100 was this white man, Britain and America. When they enslaved us, they sent missionaries among us. They taught us Christianity, even in Africa during the time of colonialism. This was the brainwashing that they did to us.
+*[[42:02](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2522s)]* Okay, now the falling away: they put us in slavery. It wasn't only that they put shackles on us, because Assyria put shackles on us, so did Babylon. But guess what, they never destroyed our identity. We always knew we were Israelites. The only ones that were successful with destroying us 100 was this white man, Britain and America. When they enslaved us, they sent missionaries among us. They taught us Christianity, even in Africa during the time of colonialism. This was the brainwashing that they did to us.
 
 **[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[43:49](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2629s)]*
 
@@ -176,11 +176,11 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "false-religion", "obedience
 - among all nations whither the Lord shall lead thee: This is what happened to us.
 
 
-*[[44:48](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2688s)]* When I tell you how Christians lie, they lie. When we tell you that Christians hate the black image of Christ, we mean what we say, and it's documented. Ebony magazine was almost put out of business. Why? They published the March 1969 issue of the Ebony magazine with a black Jesus on the cover.
+*[[44:51](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2691s)]* When I tell you how Christians lie, they lie. When we tell you that Christians hate the black image of Christ, we mean what we say, and it's documented. Ebony magazine was almost put out of business. Why? They published the March 1969 issue of the Ebony magazine with a black Jesus on the cover.
 
 <div class="reading">
 
-Reading from Article: "The quest for black Jesus almost put Ebony magazine out of business"  *[[44:48](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2688s)]*
+Reading from Article: "The quest for black Jesus almost put Ebony magazine out of business"  *[[45:10](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=2710s)]*
 
 > The quest for black Jesus almost put Ebony magazine out of business in March 1969.
 
@@ -221,9 +221,9 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 </div>
 
 
-*[[57:35](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=3455s)]* Because you got this new doctrine. This is the new doctrine. Gino Jennings started this after once we approached him. Now he's coming with this crap, and it's not just him. Okay, if Jesus, we don't accept black Jesus, we don't accept a black god, and if that's true, that means all images are evil, black and white. Meaning don't put nothing, no images. You got an Israelite camp in Brockton, Massachusetts that teaches that. Not our camp.
+*[[58:10](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=3490s)]* Because you got this new doctrine. This is the new doctrine. Gino Jennings started this after once we approached him. Now he's coming with this crap, and it's not just him. Okay, if Jesus, we don't accept black Jesus, we don't accept a black god, and if that's true, that means all images are evil, black and white. Meaning don't put nothing, no images. You got an Israelite camp in Brockton, Massachusetts that teaches that. Not our camp.
 
-**[Deuteronomy 4:16-19](/bible/deuteronomy/4#v16)**  *[[58:25](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=3505s)]*
+**[Deuteronomy 4:16-19](/bible/deuteronomy/4#v16)**  *[[59:46](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=3586s)]*
 
 > <sup>[16](/bible/deuteronomy/4#v16)</sup> Lest ye corrupt yourselves, and make you a graven image, the similitude of any figure, the likeness of male or female,
 
@@ -240,7 +240,7 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 - and serve them: These evil black Christians, they're the devil the Bible speaks of, doing the bidding of their white slave masters. They say, well, we don't accept black Jesus, and if Jesus is black in the Bible, that means there's no images. All images are evil, black and white. But they never said that when it was just the white image. Never said that.
 
 
-**[Exodus 25:18-20](/bible/exodus/25#v18)**  *[[1:01:32](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=3692s)]*
+**[Exodus 25:18-20](/bible/exodus/25#v18)**  *[[1:01:58](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=3718s)]*
 
 > <sup>[18](/bible/exodus/25#v18)</sup> And thou shalt make two cherubims of gold, of beaten work shalt thou make them, in the two ends of the mercy seat.
 
@@ -253,14 +253,14 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 - and their faces shall look one to another: Oh, they had faces too. But I thought images were wrong.
 
 
-**[2 Chronicles 3:11](/bible/2-chronicles/3#v11)**  *[[1:08:20](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4100s)]*
+**[2 Chronicles 3:11](/bible/2-chronicles/3#v11)**  *[[1:08:48](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4128s)]*
 
 > <sup>[11](/bible/2-chronicles/3#v11)</sup> And the wings of the cherubims were twenty cubits long: one wing of the one cherub was five cubits, reaching to the wall of the house: and the other wing was likewise five cubits, reaching to the wing of the other cherub.
 
 - And the wings of the cherubims were twenty cubits long: A cubit is like almost like three feet, anywhere between two and a half to three feet. So three times, let's do three for giggles, three times 20 is what? 60. So how big were those wings? 60 feet. God told Solomon, when you build my temple, I want two images of angels with wingspan of 60 feet. So what in the hell is Gino Jennings and all these dumb Christians talking about, that all images are evil? You evil black Christians make me sick.
 
 
-**[1 Kings 7:25](/bible/1-kings/7#v25)**  *[[1:10:13](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4213s)]*
+**[1 Kings 7:25](/bible/1-kings/7#v25)**  *[[1:10:52](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4252s)]*
 
 > <sup>[25](/bible/1-kings/7#v25)</sup> It stood upon twelve oxen, three looking toward the north, and three looking toward the west, and three looking toward the south, and three looking toward the east: and the sea was set above upon them, and all their hinder parts were inward.
 
@@ -286,13 +286,13 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 - shewing himself that he is God: He shows himself that he is God.
 
 
-*[[1:16:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4577s)]* These were the sketches of Leonardo da Vinci. He made sketches of Cesare Borgia, the second son of Pope Alexander VI of Rome, as the new Jesus Christ. And guess what, listen good: these images are generational, these images are global. Even if somebody tried to be slick for one of these stupid BHI camps and said the Arabs don't worship the white image of Jesus, I guarantee you, you show an Arab that image right there, ask, who is that? He'll say, that is Jesus, my brother, the prophet of Allah. That's what he'll say. I've done the test. And it's generational and it's global.
+*[[1:16:23](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4583s)]* These were the sketches of Leonardo da Vinci. He made sketches of Cesare Borgia, the second son of Pope Alexander VI of Rome, as the new Jesus Christ. And guess what, listen good: these images are generational, these images are global. Even if somebody tried to be slick for one of these stupid BHI camps and said the Arabs don't worship the white image of Jesus, I guarantee you, you show an Arab that image right there, ask, who is that? He'll say, that is Jesus, my brother, the prophet of Allah. That's what he'll say. I've done the test. And it's generational and it's global.
 
-*[[1:18:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4697s)]* So when you hear Christians say, no, no, don't show no images, how can you not show proper images to undo this, which is worldwide? You just gonna say to your little baby girl, his hair was white like wool. What does wool look like, mommy? Don't worry about it, baby, just believe it. You have to show a two-year-old what wool is, a three-year-old. What the hell is wrong with Christians?
+*[[1:18:29](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4709s)]* So when you hear Christians say, no, no, don't show no images, how can you not show proper images to undo this, which is worldwide? You just gonna say to your little baby girl, his hair was white like wool. What does wool look like, mommy? Don't worry about it, baby, just believe it. You have to show a two-year-old what wool is, a three-year-old. What the hell is wrong with Christians?
 
-*[[1:20:50](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4850s)]* Write this down. Ezekiel 28 verse 1 through 10 is talking about Esau, Edom. Although it's a metaphor about the king of Tyrus, it's a metaphor for Esau, Edom. Verse 11 to 19 is a metaphor of Cain and his descendants. Now if you've been following these lessons, you know that Cain and Esau, it's the same. Cain was before the flood, Esau came after the flood. It's the same spirit.
+*[[1:20:59](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4859s)]* Write this down. Ezekiel 28 verse 1 through 10 is talking about Esau, Edom. Although it's a metaphor about the king of Tyrus, it's a metaphor for Esau, Edom. Verse 11 to 19 is a metaphor of Cain and his descendants. Now if you've been following these lessons, you know that Cain and Esau, it's the same. Cain was before the flood, Esau came after the flood. It's the same spirit.
 
-**[Ezekiel 28:2-4](/bible/ezekiel/28#v2)**  *[[1:22:04](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4924s)]*
+**[Ezekiel 28:2-4](/bible/ezekiel/28#v2)**  *[[1:22:08](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=4928s)]*
 
 > <sup>[2](/bible/ezekiel/28#v2)</sup> Son of man, say unto the prince of Tyrus, Thus saith the Lord God; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; yet thou art a man, and not God, though thou set thine heart as the heart of God:
 
@@ -309,7 +309,7 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 - With thy wisdom and with thine understanding thou hast gotten thee riches: How did the economy start in America? With the slave trade, with the transatlantic. That's how they got wealthy here. We were the first commodities.
 
 
-**[John 11:46-48](/bible/john/11#v46)**  *[[1:30:13](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5413s)]*
+**[John 11:46-48](/bible/john/11#v46)**  *[[1:30:43](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5443s)]*
 
 > <sup>[46](/bible/john/11#v46)</sup> But some of them went their ways to the Pharisees, and told them what things Jesus had done.
 
@@ -322,7 +322,7 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 - and take away both our place and nation: Their place. Who gave them their place of authority? The Romans. Who gave people like Gino Jennings and TD Jakes and Creflo their place of authority? America. In order to get in those seats, you must go to those theology schools and submit yourself. This is why when you look at their broadcast, there's sprinkles of white people in the audience. It's not because white people love being around black people. They're working for the state.
 
 
-**[1 John 2:18-19](/bible/1-john/2#v18)**  *[[1:32:47](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5567s)]*
+**[1 John 2:18-19](/bible/1-john/2#v18)**  *[[1:33:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5597s)]*
 
 > <sup>[18](/bible/1-john/2#v18)</sup> Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time.
 
@@ -333,7 +333,7 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 - They went out from us, but they were not of us: So that goes to the history when those men and women left the apostles and went back to the scribes and Pharisees on their own. They went back to that thing.
 
 
-**[1 John 4:3](/bible/1-john/4#v3)**  *[[1:33:42](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5622s)]*
+**[1 John 4:3](/bible/1-john/4#v3)**  *[[1:34:29](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5669s)]*
 
 > <sup>[3](/bible/1-john/4#v3)</sup> And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God: and this is that spirit of antichrist, whereof ye have heard that it should come; and even now already is it in the world.
 
@@ -342,7 +342,7 @@ Reading from Article: "The quest for black Jesus almost put Ebony magazine out o
 
 <div class="reading">
 
-Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5676s)]*
+Reading from *The Image of the Black in Western Art*  *[[1:35:38](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=5738s)]*
 
 > A little further on in the manuscript, monstrous white men and blacks carrying curved sabers and an emblazoned shield marched toward the antichrist, and kings from all over the world worship him.
 
@@ -361,9 +361,9 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 </div>
 
 
-*[[1:40:10](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6010s)]* You see the black people in the castle. This is all during the Dark Ages. We were always fighting against these people. Now you see black men and women fighting for their lives, and the castle was ours. Why? Because we ruled Europe for a thousand years, and then these demons, the Lord allowed them to rise up from the caves of Europe and come against us and fight us and overthrow us, because we were divided against ourselves. And we were divided against ourselves in Europe, and a white man collectively overthrew us. This is the history you're not going to find in any church, in any school.
+*[[1:40:27](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6027s)]* You see the black people in the castle. This is all during the Dark Ages. We were always fighting against these people. Now you see black men and women fighting for their lives, and the castle was ours. Why? Because we ruled Europe for a thousand years, and then these demons, the Lord allowed them to rise up from the caves of Europe and come against us and fight us and overthrow us, because we were divided against ourselves. And we were divided against ourselves in Europe, and a white man collectively overthrew us. This is the history you're not going to find in any church, in any school.
 
-**[Acts 20:29-31](/bible/acts/20#v29)**  *[[1:42:50](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6170s)]*
+**[Acts 20:29-31](/bible/acts/20#v29)**  *[[1:43:55](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6235s)]*
 
 > <sup>[29](/bible/acts/20#v29)</sup> For I know this, that after my departing shall grievous wolves enter in among you, not sparing the flock.
 
@@ -387,7 +387,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - that he might be revealed in his time: That the white man might be revealed in his time. Because before Christ returns, he said two things have to happen: there must be a falling away first, and that man of sin must be revealed. The son of perdition has to be revealed before Christ come back. So when we try to reveal him now, we get all kinds of opposition. There's a media blackout on us. Why? They don't want the man of sin to be revealed.
 
 
-**[2 Thessalonians 2:7](/bible/2-thessalonians/2#v7)**  *[[1:47:04](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6424s)]*
+**[2 Thessalonians 2:7](/bible/2-thessalonians/2#v7)**  *[[1:47:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6437s)]*
 
 > <sup>[7](/bible/2-thessalonians/2#v7)</sup> For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.
 
@@ -396,7 +396,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - until he be taken out of the way: Until the white man be taken out of the way.
 
 
-**[Revelation 17:6](/bible/revelation/17#v6)**  *[[1:47:57](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6477s)]*
+**[Revelation 17:6](/bible/revelation/17#v6)**  *[[1:48:22](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6502s)]*
 
 > <sup>[6](/bible/revelation/17#v6)</sup> And I saw the woman drunken with the blood of the saints, and with the blood of the martyrs of Jesus: and when I saw her, I wondered with great admiration.
 
@@ -405,14 +405,14 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - and with the blood of the martyrs of Jesus: That should give you a clue right there. The martyrs of Jesus were the apostles in them at that time. So who was killing them? Rome. So this woman that we're reading about represents Rome, the white race.
 
 
-**[Revelation 17:18](/bible/revelation/17#v18)**  *[[1:51:30](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6690s)]*
+**[Revelation 17:18](/bible/revelation/17#v18)**  *[[1:51:37](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6697s)]*
 
 > <sup>[18](/bible/revelation/17#v18)</sup> And the woman which thou sawest is that great city, which reigneth over the kings of the earth.
 
 - And the woman which thou sawest is that great city: That great city is who, brothers? America. Babylon the Great. So that's what the woman represented.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:52:21](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6741s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:53:01](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6781s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -423,7 +423,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - The people against whom the Lord hath indignation for ever: You want to pause on that term right there, because you know what the argument from Christians is? That's only talking about Esau the individual. But it said what? And the people. You got to stress that: the people. The people who the Lord has indignation against forever. How long? Forever. You can't change what the Bible says. Your feelings have nothing to do with the word of God. But Christians believe, if I don't believe it, it's not so.
 
 
-**[Romans 3:3](/bible/romans/3#v3)**  *[[1:55:26](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6926s)]*
+**[Romans 3:3](/bible/romans/3#v3)**  *[[1:55:46](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6946s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 
@@ -432,7 +432,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - shall their unbelief make the faith of God without effect: Shall your unbelief change what the Bible says? God forbid. The answer, my brothers and sisters, is no. Your feelings mean nothing to God.
 
 
-**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[1:56:21](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6981s)]*
+**[2 Thessalonians 2:8-9](/bible/2-thessalonians/2#v8)**  *[[1:56:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=6977s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -445,7 +445,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - Even him, whose coming is after the working of Satan: So now it's telling you that this man of sin, this son of perdition, his coming is after the working of Satan, meaning everything he does is based on the workings of Satan. But it says that this particular man here, his coming is after the working of Satan.
 
 
-**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:58:50](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7130s)]*
+**[Genesis 4:7](/bible/genesis/4#v7)**  *[[1:58:55](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7135s)]*
 
 > <sup>[7](/bible/genesis/4#v7)</sup> If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him.
 
@@ -456,7 +456,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - And unto thee shall be his desire: And unto Satan shall be his desire. You're going to the desire of Satan.
 
 
-**[Matthew 4:8-9](/bible/matthew/4#v8)**  *[[1:59:53](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7193s)]*
+**[Matthew 4:8-9](/bible/matthew/4#v8)**  *[[2:00:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7217s)]*
 
 > <sup>[8](/bible/matthew/4#v8)</sup> Again, the devil taketh him up into an exceeding high mountain, and sheweth him all the kingdoms of the world, and the glory of them;
 
@@ -469,7 +469,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - All these things will I give thee: He said, Christ, I will give you these kingdoms that I've showed you in this vision, and I'll give you the wealth of them all too.
 
 
-**[Revelation 13:4](/bible/revelation/13#v4)**  *[[2:01:31](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7291s)]*
+**[Revelation 13:4](/bible/revelation/13#v4)**  *[[2:02:01](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7321s)]*
 
 > <sup>[4](/bible/revelation/13#v4)</sup> And they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to make war with him?
 
@@ -480,7 +480,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - Who is like unto the beast? who is able to make war with him: And everybody worshiped the white man, saying, who's like this white man? Who can conquer this white man? That's what this verse is saying. So what is this? Proof, brothers and sisters: this white man bowed the knee to Satan. He did it from the beginning. Now Satan has given him power. What kind of power, bishop? Nuclear power, scientific power, medical power, power like no other nation on earth. Because he created the atom bomb, and from the atom bomb they excelled in destruction.
 
 
-**[Revelation 13:13](/bible/revelation/13#v13)**  *[[2:03:28](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7408s)]*
+**[Revelation 13:13](/bible/revelation/13#v13)**  *[[2:04:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7457s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -489,7 +489,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 - so that he maketh fire come down from heaven on the earth in the sight of men: That's the dropping of the atom bomb.
 
 
-**[Matthew 24:24](/bible/matthew/24#v24)**  *[[2:04:25](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7465s)]*
+**[Matthew 24:24](/bible/matthew/24#v24)**  *[[2:05:07](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7507s)]*
 
 > <sup>[24](/bible/matthew/24#v24)</sup> For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.
 
@@ -500,7 +500,7 @@ Reading from *The Image of the Black in Western Art*  *[[1:34:36](https://www.yo
 
 <div class="reading">
 
-Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7577s)]*
+Reading from *The Image of the Black in Western Art*  *[[2:06:42](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7602s)]*
 
 > For our part, what is important here is the evocation of an organized black society
 
@@ -521,7 +521,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 </div>
 
 
-**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:10:42](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7842s)]*
+**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:11:05](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7865s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -530,7 +530,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - because they received not the love of the truth, that they might be saved: Watch this: some people are destined for death and damnation.
 
 
-**[1 Peter 2:7-8](/bible/1-peter/2#v7)**  *[[2:11:40](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7900s)]*
+**[1 Peter 2:7-8](/bible/1-peter/2#v7)**  *[[2:12:40](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=7960s)]*
 
 > <sup>[7](/bible/1-peter/2#v7)</sup> Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,
 
@@ -547,7 +547,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - whereunto also they were appointed: I want you to look at that word appointed. Some people were appointed not to understand. Some of these people, listen good to what I'm about to say, some of these people appointed to damnation is your mothers, your fathers, sisters, brothers, children. You have to understand that. This is why some of y'all get bugged out when your kids go, I don't want to keep the commandments. They were appointed that way. Got to let them go. You must let them go.
 
 
-**[Matthew 10:36-38](/bible/matthew/10#v36)**  *[[2:14:26](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8066s)]*
+**[Matthew 10:36-38](/bible/matthew/10#v36)**  *[[2:15:24](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8124s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
@@ -562,14 +562,14 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - And he that taketh not his cross, and followeth after me, is not worthy of me: If you ain't willing to put your life on the line for this truth, Christ said you're not worthy. That's what he's saying. Because the cross, remember, the cross was death. Christ carried the cross and was put to death. The same with Peter and Paul. Peter and his wife, by the way. So that goes for the women too.
 
 
-**[John 14:15](/bible/john/14#v15)**  *[[2:20:46](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8446s)]*
+**[John 14:15](/bible/john/14#v15)**  *[[2:21:34](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8494s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
 - If ye love me, keep my commandments: Remember what we just read: because they receive not the love of the truth. Christ said, if you love me, keep my commandments. Many people that were appointed to die, they say, no, I'm not doing that.
 
 
-**[Matthew 24:11-12](/bible/matthew/24#v11)**  *[[2:21:43](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8503s)]*
+**[Matthew 24:11-12](/bible/matthew/24#v11)**  *[[2:22:12](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8532s)]*
 
 > <sup>[11](/bible/matthew/24#v11)</sup> And many false prophets shall rise, and shall deceive many.
 
@@ -580,14 +580,14 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - And because iniquity shall abound: So you see it with BLM, Black Lives Matter, which is a lesbian group run by lesbians. They're pushing NAMBLA, North American Man/Boy Love Association. They introduce it through something called ageism. That's pedophilia, but they don't want to come out and say we teach pedophilia. They call it ageism. And they're using black people. Why? To get to Israelites. This whole thing is about us, our people, our race. We're the Israelites the Bible speaks of.
 
 
-**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[2:23:39](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8619s)]*
+**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[2:24:01](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8641s)]*
 
 > <sup>[2](/bible/2-esdras/5#v2)</sup> But iniquity shall be increased above that which now thou seest, or that thou hast heard long ago.
 
 - But iniquity shall be increased above that which now thou seest: Wait a minute. This is the same thing Christ said in Matthew 24:11 and 12. What we're seeing now is fulfillment of prophecy. Abortion rights, everybody fighting about that, the right to murder a baby. Judgment is coming. Same sex relations all across the world. You don't get any government help if you don't accept that thing.
 
 
-**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:25:45](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8745s)]*
+**[2 Thessalonians 2:10](/bible/2-thessalonians/2#v10)**  *[[2:26:01](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=8761s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -596,44 +596,44 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - in them that perish: Women with their little gay friends don't realize this is their extermination. Gay people, or what they call them, transgenders, are replacing the right side of the room, and they don't even see it.
 
 
-*[[2:30:19](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9019s)]* This is some of our mothers, our fathers. And the reason I could say it like that: because I brought this truth to my father. He said, don't ever talk to me about the Bible. He said, Christ, God will always be white. They will never be black. He said, when you step back in this house, don't ever mention the Bible. So bro, don't think I don't go through what y'all going through. I've been there, done that. All right, Dad, love you, I'm out.
+*[[2:30:57](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9057s)]* This is some of our mothers, our fathers. And the reason I could say it like that: because I brought this truth to my father. He said, don't ever talk to me about the Bible. He said, Christ, God will always be white. They will never be black. He said, when you step back in this house, don't ever mention the Bible. So bro, don't think I don't go through what y'all going through. I've been there, done that. All right, Dad, love you, I'm out.
 
-**[Psalms 119:142](/bible/psalms/119#v142)**  *[[2:31:08](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9068s)]*
+**[Psalms 119:142](/bible/psalms/119#v142)**  *[[2:31:31](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9091s)]*
 
 > <sup>[142](/bible/psalms/119#v142)</sup> Thy righteousness is an everlasting righteousness, and thy law is the truth.
 
 - and thy law is the truth: God's law is the truth.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:32:11](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9131s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:32:33](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9153s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - here are they that keep the commandments of God, and the faith of Jesus: You know Christians can't see that. They can't see it. Satan have got a black highlighter and just marked it out. You've got to have the faith in Christ.
 
 
-**[2 Thessalonians 2:11](/bible/2-thessalonians/2#v11)**  *[[2:32:59](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9179s)]*
+**[2 Thessalonians 2:11](/bible/2-thessalonians/2#v11)**  *[[2:33:26](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9206s)]*
 
 > <sup>[11](/bible/2-thessalonians/2#v11)</sup> And for this cause God shall send them strong delusion, that they should believe a lie:
 
 - And for this cause God shall send them strong delusion, that they should believe a lie: For this reason. When you have pleasure in unrighteousness, God said, I'ma send you a strong delusion. Why? So that you will never wake up, because the truth was brought to you, you rejected it.
 
 
-**[Job 12:16](/bible/job/12#v16)**  *[[2:33:50](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9230s)]*
+**[Job 12:16](/bible/job/12#v16)**  *[[2:34:11](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9251s)]*
 
 > <sup>[16](/bible/job/12#v16)</sup> With him is strength and wisdom: the deceived and the deceiver are his.
 
 - the deceived and the deceiver are his: Because you reject the love of the truth, he said, I'll send you strong delusion that you shall believe a lie. God said, I'm going to deceive you. That's why some of these people that go to Christian churches, they'll see one of them fake, stupid miracles, and it's etched in their brain that that is real. You can't undo that.
 
 
-**[2 Timothy 3:13](/bible/2-timothy/3#v13)**  *[[2:34:46](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9286s)]*
+**[2 Timothy 3:13](/bible/2-timothy/3#v13)**  *[[2:35:19](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9319s)]*
 
 > <sup>[13](/bible/2-timothy/3#v13)</sup> But evil men and seducers shall wax worse and worse, deceiving, and being deceived.
 
 - But evil men and seducers shall wax worse and worse, deceiving, and being deceived: The Lord is behind all that. The Lord is allowing that to happen. You can't undo that. They were appointed that way.
 
 
-**[2 Esdras 16:67-68](/bible/2-esdras/16#v67)**  *[[2:36:48](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9408s)]*
+**[2 Esdras 16:67-68](/bible/2-esdras/16#v67)**  *[[2:36:50](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9410s)]*
 
 > <sup>[67](/bible/2-esdras/16#v67)</sup> Behold, God himself is the judge, fear him: leave off from your sins, and forget your iniquities, to meddle no more with them for ever: so shall God lead you forth, and deliver you from all trouble.
 
@@ -644,7 +644,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - and feed you, being idle, with things offered unto idols: That's the idols in your heart. Whatever your lust is, only you know. You ain't got to tell me. You and God know what your main lust, your first, second and third lust is. If you can't overcome that, Satan gonna have you in his grips.
 
 
-**[Matthew 24:10](/bible/matthew/24#v10)**  *[[2:41:23](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9683s)]*
+**[Matthew 24:10](/bible/matthew/24#v10)**  *[[2:42:09](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9729s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
@@ -653,7 +653,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - and shall betray one another: Now comes the betrayal. I never liked you. I never cared for this truth. Now's the betrayal. Now you have become Judas Iscariot, male and female.
 
 
-**[2 Thessalonians 2:12](/bible/2-thessalonians/2#v12)**  *[[2:43:03](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9783s)]*
+**[2 Thessalonians 2:12](/bible/2-thessalonians/2#v12)**  *[[2:43:45](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=9825s)]*
 
 > <sup>[12](/bible/2-thessalonians/2#v12)</sup> That they all might be damned who believed not the truth, but had pleasure in unrighteousness.
 
@@ -664,7 +664,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - but had pleasure in unrighteousness: But had pleasure in sin. Who had pleasure in adultery, fornication, child molestation. Control your lust, your urges. Control it.
 
 
-**[Romans 2:8-9](/bible/romans/2#v8)**  *[[2:52:50](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10370s)]*
+**[Romans 2:8-9](/bible/romans/2#v8)**  *[[2:53:12](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10392s)]*
 
 > <sup>[8](/bible/romans/2#v8)</sup> But unto them that are contentious, and do not obey the truth, but obey unrighteousness, indignation and wrath,
 
@@ -679,7 +679,7 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - of the Jew first, and also of the Gentile: To both kingdoms, to the whole nation of Israel. If you love sin more than God's truth, you're going to get it.
 
 
-**[John 5:29](/bible/john/5#v29)**  *[[2:57:38](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10658s)]*
+**[John 5:29](/bible/john/5#v29)**  *[[2:58:05](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10685s)]*
 
 > <sup>[29](/bible/john/5#v29)</sup> And shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.
 
@@ -688,35 +688,35 @@ Reading from *The Image of the Black in Western Art*  *[[2:06:17](https://www.yo
 - and they that have done evil, unto the resurrection of damnation: But if you've done evil, you come to the resurrection of damnation. That's what Paul said in Thessalonians. It's the same thing.
 
 
-**[2 Thessalonians 2:15](/bible/2-thessalonians/2#v15)**  *[[2:58:29](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10709s)]*
+**[2 Thessalonians 2:15](/bible/2-thessalonians/2#v15)**  *[[2:59:44](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10784s)]*
 
 > <sup>[15](/bible/2-thessalonians/2#v15)</sup> Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle.
 
 - Therefore, brethren, stand fast: Now you may ask, why does he keep saying brethren? Because the Thessalonians were Israelites. When you read Christian commentaries, they don't tell you that these were Israelites.
 
 
-**[Acts 17:1](/bible/acts/17#v1)**  *[[2:59:22](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10762s)]*
+**[Acts 17:1](/bible/acts/17#v1)**  *[[3:00:01](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10801s)]*
 
 > <sup>[1](/bible/acts/17#v1)</sup> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:
 
 - where was a synagogue of the Jews: So now you see, it was the synagogue of the Jews. That's what verse one revealed. So when you read the book of Thessalonians, he's writing to those Jews. He's not writing to other races.
 
 
-**[Romans 7:12](/bible/romans/7#v12)**  *[[3:00:59](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10859s)]*
+**[Romans 7:12](/bible/romans/7#v12)**  *[[3:01:32](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10892s)]*
 
 > <sup>[12](/bible/romans/7#v12)</sup> Wherefore the law is holy, and the commandment holy, and just, and good.
 
 - Wherefore the law is holy, and the commandment holy, and just, and good: So when Paul was saying, comfort your hearts, establish you in every good word, he was talking about the commandments.
 
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[3:02:56](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10976s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[3:03:09](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10989s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
 
 ## In Closing
 
-*[[3:02:56](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=10976s)]* And with that, brothers and sisters, we say shalom.
+*[[3:03:26](https://www.youtube.com/watch?v=SkAdaj4dcp0&t=11006s)]* And with that, brothers and sisters, we say shalom.
 
 ---
 

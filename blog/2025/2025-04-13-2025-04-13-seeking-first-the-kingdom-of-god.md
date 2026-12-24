@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "money", "salvation", "sexual-pur
 
 ## Introduction
 
-*[[6:35](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=395s)]* All praise to the Most High, brothers and sisters. Happy new moon. Time be flying. It seems like was just the other day we celebrated the beginning of the month. You know time ain't waiting on no one. It seems as time is speeding up, man. So yo, time is short. When the scripture says time is short, it literally mean that time is short. So we just come out from the first month: on the 14th day of the first month at evening, which is the 15th, we celebrated the Passover. Before I get into the topic, touch on the new moon real quick.
+*[[6:46](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=406s)]* All praise to the Most High, brothers and sisters. Happy new moon. Time be flying. It seems like was just the other day we celebrated the beginning of the month. You know time ain't waiting on no one. It seems as time is speeding up, man. So yo, time is short. When the scripture says time is short, it literally mean that time is short. So we just come out from the first month: on the 14th day of the first month at evening, which is the 15th, we celebrated the Passover. Before I get into the topic, touch on the new moon real quick.
 
 ## Scriptures Opened
 
-**[1 Kings 6:1](/bible/1-kings/6#v1)**  *[[9:09](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=549s)]*
+**[1 Kings 6:1](/bible/1-kings/6#v1)**  *[[9:18](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=558s)]*
 
 > <sup>[1](/bible/1-kings/6#v1)</sup> And it came to pass in the four hundred and eightieth year after the children of Israel were come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month Zif, which is the second month, that he began to build the house of the Lord.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "money", "salvation", "sexual-pur
 - in the month Zif, which is the second month: So we are in the second month, which is called Zif. The first month is Abib. Zif, that's the second month. I think it mean light or something like that, bright light or something to that effect. I'm not too sure. But this is the second month that we are in right now.
 
 
-**[Numbers 9:6-11](/bible/numbers/9#v6)**  *[[10:14](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=614s)]*
+**[Numbers 9:6-11](/bible/numbers/9#v6)**  *[[10:39](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=639s)]*
 
 > <sup>[6](/bible/numbers/9#v6)</sup> And there were certain men, who were defiled by the dead body of a man, that they could not keep the passover on that day: and they came before Moses and before Aaron on that day:
 
@@ -57,18 +57,18 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "money", "salvation", "sexual-pur
 - The fourteenth day of the second month: So this was a stipulation that was set up back then. For whatever reason you was afar off, you couldn't make it to Jerusalem, you was unclean, you go and on the second month you keep the Passover. This was a law that was instituted when the temple was around. It's a law of uncleanness pertaining to the temple.
 
 
-**[John 15:3](/bible/john/15#v3)**  *[[16:16](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=976s)]*
+**[John 15:3](/bible/john/15#v3)**  *[[16:49](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1009s)]*
 
 > <sup>[3](/bible/john/15#v3)</sup> Now ye are clean through the word which I have spoken unto you.
 
 - Now ye are clean through the word which I have spoken unto you: So you see how you are clean. How are we clean today? The word of God. That's what cleanse us and clean us. So yes, you could still keep the Passover. The law of uncleanness was pertained to the temple.
 
 
-*[[17:01](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1021s)]* **The law of uncleanness** — So when your woman on her menstrual cycle, once you and her is in the same house, you are unclean. So if you tell her, listen, don't show up at the Passover, guess who also don't got to show up at the Passover? You. The scripture say whatever she touch is unclean, and if you touch it, you are unclean too. That's why the Lord says she had to be put apart, meaning she couldn't be in the same house with you. That was the law.
+*[[17:12](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1032s)]* **The law of uncleanness** — So when your woman on her menstrual cycle, once you and her is in the same house, you are unclean. So if you tell her, listen, don't show up at the Passover, guess who also don't got to show up at the Passover? You. The scripture say whatever she touch is unclean, and if you touch it, you are unclean too. That's why the Lord says she had to be put apart, meaning she couldn't be in the same house with you. That was the law.
 
-*[[19:26](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1166s)]* **Seeking first the kingdom of God** — Tonight I'm going to touch on seeking first the kingdom of God. I've been had this on my spirit for at least two months now. What are we on this earth here for? Why were we born on this earth? What is your purpose, brothers? What is your purpose, sisters? I know I used to ask myself, like, damn, I born on this earth, man, life is hard.
+*[[19:38](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1178s)]* **Seeking first the kingdom of God** — Tonight I'm going to touch on seeking first the kingdom of God. I've been had this on my spirit for at least two months now. What are we on this earth here for? Why were we born on this earth? What is your purpose, brothers? What is your purpose, sisters? I know I used to ask myself, like, damn, I born on this earth, man, life is hard.
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[20:12](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1212s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[20:52](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1252s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
@@ -79,9 +79,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "money", "salvation", "sexual-pur
 - for this is the whole duty of man: That's your whole duty. That's what you was born on this earth to do: to fear God and keep his commandment, to serve God. That is the duty of the Israelite man. I was always missing something. It's not until I learn this Bible and learn God laws and learn these scriptures, I understand what I was missing. This is my duty. This is what we were created for.
 
 
-*[[23:20](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1400s)]* Some of us use different things to fill that. Some sisters, they chase after men seeking love. Some of you brothers, you chase after a bunch of women, trying to fill that void, that desire, like, what am I here for? But our duty is to serve God, keep his commandments. We wasn't born on this earth to work for the rest of our life and drop dead and to serve the white men. These jobs that we do is just for us to survive. But that's not what Christ created us for.
+*[[23:18](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1398s)]* Some of us use different things to fill that. Some sisters, they chase after men seeking love. Some of you brothers, you chase after a bunch of women, trying to fill that void, that desire, like, what am I here for? But our duty is to serve God, keep his commandments. We wasn't born on this earth to work for the rest of our life and drop dead and to serve the white men. These jobs that we do is just for us to survive. But that's not what Christ created us for.
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[24:56](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1496s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[25:32](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1532s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
@@ -92,7 +92,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "money", "salvation", "sexual-pur
 
 <div class="reading">
 
-Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1606s)]*
+Reading from The definition of pilgrim  *[[26:48](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1608s)]*
 
 > A pilgrim is a person who journeys to a holy place, often religious reason.
 
@@ -105,7 +105,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 </div>
 
 
-**[Hebrews 11:13](/bible/hebrews/11#v13)**  *[[28:28](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1708s)]*
+**[Hebrews 11:13](/bible/hebrews/11#v13)**  *[[28:34](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1714s)]*
 
 > <sup>[13](/bible/hebrews/11#v13)</sup> These all died in faith, not having received the promises, but having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth.
 
@@ -120,7 +120,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - and confessed that they were strangers and pilgrims on the earth: This is what our forefathers confessed. Abraham, Jeremiah, Moses, this is what they all confessed: that we are strangers and pilgrims and we came from a far place. We don't belong here. So we are strange to this earth. So the elect will confess that they are strangers on this earth and pilgrims. We don't belong in this society.
 
 
-**[John 15:16-19](/bible/john/15#v16)**  *[[30:19](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1819s)]*
+**[John 15:16-19](/bible/john/15#v16)**  *[[30:45](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=1845s)]*
 
 > <sup>[16](/bible/john/15#v16)</sup> Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name, he may give it you.
 
@@ -143,7 +143,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - but because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you: Christ said that because you are not of this world. We are not of this society that you see set up here. That's why everyone hate you. That's why they hate us when we speak the truth. Because they hate Christ.
 
 
-**[John 18:36](/bible/john/18#v36)**  *[[34:52](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2092s)]*
+**[John 18:36](/bible/john/18#v36)**  *[[35:04](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2104s)]*
 
 > <sup>[36](/bible/john/18#v36)</sup> Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence.
 
@@ -152,7 +152,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - then would my servants fight: If my kingdom was of this world, this society, this government that you see set up, my servants will come and fight for me. Who you think is his servants?
 
 
-**[Matthew 26:52-53](/bible/matthew/26#v52)**  *[[35:52](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2152s)]*
+**[Matthew 26:52-53](/bible/matthew/26#v52)**  *[[36:00](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2160s)]*
 
 > <sup>[52](/bible/matthew/26#v52)</sup> Then said Jesus unto him, Put up again thy sword into his place: for all they that take the sword shall perish with the sword.
 
@@ -165,7 +165,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - and he shall presently give me more than twelve legions of angels: And he could send 12 legions of angels right now to fight for me. So when Christ said his servants going to fight, he's talking about the elect, and he's talking about angels. Cuz when Christ coming back, he coming back with the armies of heaven. Because this kingdom right here, which is the kingdom of darkness, which is ruled by Satan on the earth today, this is not my kingdom. Christ is going to destroy this society, this rulership, all these governments that you see on the earth today, and set up God kingdom on the earth.
 
 
-**[John 17:14-17](/bible/john/17#v14)**  *[[38:35](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2315s)]*
+**[John 17:14-17](/bible/john/17#v14)**  *[[38:47](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2327s)]*
 
 > <sup>[14](/bible/john/17#v14)</sup> I have given them thy word; and the world hath hated them, because they are not of the world, even as I am not of the world.
 
@@ -188,7 +188,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - They are not of the world, even as I am not of the world. Sanctify them through thy truth: So the same way Christ is not of this world is the same way the elect is not of this world.
 
 
-**[John 17:24-25](/bible/john/17#v24)**  *[[39:33](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2373s)]*
+**[John 17:24-25](/bible/john/17#v24)**  *[[40:19](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2419s)]*
 
 > <sup>[24](/bible/john/17#v24)</sup> Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory, which thou hast given me: for thou lovedst me before the foundation of the world.
 
@@ -201,7 +201,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 > <sup>[25](/bible/john/17#v25)</sup> O righteous Father, the world hath not known thee: but I have known thee, and these have known that thou hast sent me.
 
 
-**[2 Esdras 9:18-19](/bible/2-esdras/9#v18)**  *[[41:40](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2500s)]*
+**[2 Esdras 9:18-19](/bible/2-esdras/9#v18)**  *[[42:32](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2552s)]*
 
 > <sup>[18](/bible/2-esdras/9#v18)</sup> And now when I prepared the world, which was not yet made, even for them to dwell in that now live, no man spake against me.
 
@@ -220,7 +220,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - are corrupted by a perpetual seed: But now we are corrupted by that perpetual seed, meaning this flesh. In the beginning we obeyed Christ. But now we come in this flesh, a lot of you all in the midst of adultery. You lying. You stealing.
 
 
-**[Ephesians 1:3-4](/bible/ephesians/1#v3)**  *[[47:47](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2867s)]*
+**[Ephesians 1:3-4](/bible/ephesians/1#v3)**  *[[47:53](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=2873s)]*
 
 > <sup>[3](/bible/ephesians/1#v3)</sup> Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ:
 
@@ -233,7 +233,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - before the foundation of the world: So before the world was created, before this earth was created, that's when Christ chose us. Don't think it's now he chose you because you learning this truth that you an Israelite now. No, he chose you from the beginning. Why? Because you was with him. Before this earth was created, you was with him in heavenly places, and you obeyed him.
 
 
-**[1 John 2:15-17](/bible/1-john/2#v15)**  *[[50:44](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3044s)]*
+**[1 John 2:15-17](/bible/1-john/2#v15)**  *[[51:35](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3095s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 
@@ -264,14 +264,14 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 - but he that doeth the will of God abideth for ever: Brothers, this is what it is. You got to do the will of God. If you love this world, brothers and sisters, you ain't getting the kingdom. The love of God is not in you if you love this world. God chose me out of this world. I'm not from here. I came from the Lord and I want to go back.
 
 
-**[Proverbs 30:8](/bible/proverbs/30#v8)**  *[[1:02:06](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3726s)]*
+**[Proverbs 30:8](/bible/proverbs/30#v8)**  *[[1:02:17](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3737s)]*
 
 > <sup>[8](/bible/proverbs/30#v8)</sup> Remove far from me vanity and lies: give me neither poverty nor riches; feed me with food convenient for me:
 
 
-*[[1:02:52](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3772s)]* That's a perfect scripture that you pull right there, because I got something to go perfect with that. It says give us what is sufficient for us.
+*[[1:03:16](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3796s)]* That's a perfect scripture that you pull right there, because I got something to go perfect with that. It says give us what is sufficient for us.
 
-**[Luke 21:34](/bible/luke/21#v34)**  *[[1:03:42](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3822s)]*
+**[Luke 21:34](/bible/luke/21#v34)**  *[[1:03:39](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3819s)]*
 
 > <sup>[34](/bible/luke/21#v34)</sup> And take heed to yourselves, lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life, and so that day come upon you unawares.
 
@@ -290,7 +290,7 @@ Reading from The definition of pilgrim  *[[26:46](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3822s)]*
+Reading from The definition of surfeit  *[[1:04:14](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=3854s)]*
 
 > Cause someone to desire no more of something as a result of having consumed or done it to excess.
 
@@ -299,11 +299,11 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 </div>
 
 
-*[[1:08:54](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4134s)]* If your husband not making enough money, you complaining. Listen, sisters, the Bible says that we should not love this world nor the things in this world, because all these materialistic things, it's going to fade away.
+*[[1:09:27](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4167s)]* If your husband not making enough money, you complaining. Listen, sisters, the Bible says that we should not love this world nor the things in this world, because all these materialistic things, it's going to fade away.
 
-*[[1:14:37](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4477s)]* So the excess, when you have excess, remember what we just read: your mind could be overcharged with the cares of this life, and then the day of the Lord could come upon you unawares. That's for you all that are working all the time. You never at the school. Once in a blue moon you come out to school because you always got to work. You love this world. You trying to get rich in this world. It's not about the Lord and the Lord's work.
+*[[1:14:51](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4491s)]* So the excess, when you have excess, remember what we just read: your mind could be overcharged with the cares of this life, and then the day of the Lord could come upon you unawares. That's for you all that are working all the time. You never at the school. Once in a blue moon you come out to school because you always got to work. You love this world. You trying to get rich in this world. It's not about the Lord and the Lord's work.
 
-**[1 Corinthians 7:30-31](/bible/1-corinthians/7#v30)**  *[[1:15:22](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4522s)]*
+**[1 Corinthians 7:30-31](/bible/1-corinthians/7#v30)**  *[[1:15:35](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4535s)]*
 
 > <sup>[30](/bible/1-corinthians/7#v30)</sup> And they that weep, as though they wept not; and they that rejoice, as though they rejoiced not; and they that buy, as though they possessed not;
 
@@ -316,7 +316,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - as not abusing it: What does that mean? You got a job, you got a house, you got a car, and you doing okay, but you say, you know what, I want more. So somebody gave you a job offer to work on the Sabbath day, and you went and you took that job, and you said to yourself, self, God is going to understand. That's you abusing this world, because you did not have to get that job on the Sabbath, but because you want excess, you not satisfied with what the Lord give you. It cannot just be about me, me. We got to think about each other, and we got to think about the kingdom. Abusing it is when you want excess to add upon your lust.
 
 
-**[1 Timothy 6:19](/bible/1-timothy/6#v19)**  *[[1:19:03](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4743s)]*
+**[1 Timothy 6:19](/bible/1-timothy/6#v19)**  *[[1:19:27](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4767s)]*
 
 > <sup>[19](/bible/1-timothy/6#v19)</sup> Laying up in store for themselves a good foundation against the time to come, that they may lay hold on eternal life.
 
@@ -325,7 +325,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - that they may lay hold on eternal life: Because you want to lay hold on eternal life.
 
 
-**[1 Timothy 6:17](/bible/1-timothy/6#v17)**  *[[1:19:03](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4743s)]*
+**[1 Timothy 6:17](/bible/1-timothy/6#v17)**  *[[1:19:55](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4795s)]*
 
 > <sup>[17](/bible/1-timothy/6#v17)</sup> Charge them that are rich in this world, that they be not highminded, nor trust in uncertain riches, but in the living God, who giveth us richly all things to enjoy;
 
@@ -340,7 +340,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - who giveth us richly all things to enjoy: So the Lord God, he give us richly all things for us to enjoy. So it's okay if you have a nice house, you got a nice car. The reason you have them things is because God gave it to you to enjoy. But now you have these things, the Lord want you to do something with these things. He wants you to help build this kingdom.
 
 
-**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[1:22:39](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4959s)]*
+**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[1:22:55](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=4975s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 
@@ -359,7 +359,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - For where your treasure is, there will your heart be also: That's where your mind going to be. So if your treasure is in this world, guess where your mind going to be? In this world. If your treasures is in heaven, guess where your mind going to be. That's what we read in Hebrews early on: our forefathers seen it afar off, they believe, and they lay their treasures up in heaven, and they say, listen, I'm a pilgrim and a stranger on this earth.
 
 
-**[Matthew 13:44-46](/bible/matthew/13#v44)**  *[[1:26:03](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5163s)]*
+**[Matthew 13:44-46](/bible/matthew/13#v44)**  *[[1:26:40](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5200s)]*
 
 > <sup>[44](/bible/matthew/13#v44)</sup> Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.
 
@@ -380,14 +380,14 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - went and sold all that he had, and bought it: He sold all he have when he found that pearl, and he bought that pearl. That's how this kingdom of heaven is. You got to be willing to lose everything or give everything up, whatever riches that you have, and get that true riches, which is the kingdom of heaven. You have 50 million sitting in Esau bank. You storing riches up on the earth instead of you help us build this kingdom and store up riches in heaven. If you believe you're going to have a reward and you're going to have immortality, you telling me you ain't going to spend that 50 million to live forever? That's what the kingdom of heaven is about.
 
 
-**[Luke 18:18](/bible/luke/18#v18)**  *[[1:31:59](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5519s)]*
+**[Luke 18:18](/bible/luke/18#v18)**  *[[1:32:12](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5532s)]*
 
 > <sup>[18](/bible/luke/18#v18)</sup> And a certain ruler asked him, saying, Good Master, what shall I do to inherit eternal life?
 
 - what shall I do to inherit eternal life: So it's about eternal life. That's what the kingdom of heaven is. This man was a ruler. He was rich. He said, what can I do to live forever?
 
 
-**[Luke 18:21-24](/bible/luke/18#v21)**  *[[1:32:57](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5577s)]*
+**[Luke 18:21-24](/bible/luke/18#v21)**  *[[1:32:54](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5574s)]*
 
 > <sup>[21](/bible/luke/18#v21)</sup> And he said, All these have I kept from my youth up.
 
@@ -410,9 +410,9 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - How hardly shall they that have riches enter into the kingdom of God: It don't say they're not going to enter. It said it's going to be hard for those of you all that's rich, those of y'all that's millionaires and billionaires. Why? Because a lot of y'all love this world, and you don't want to give up this world, and you don't love your people. You keeping all them riches to yourself, storing up riches on the earth.
 
 
-*[[1:36:42](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5802s)]* Some of you all got millions of dollars in your account, and you know the work we trying to do. And let me tell you all something. This ain't no Christian church. We don't ask you all for tithes or none of that stuff. We are telling you all, where your heart is, that's where your riches going to be. If you believe you're going to have immortality, do what Christ tell this man to do.
+*[[1:37:25](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5845s)]* Some of you all got millions of dollars in your account, and you know the work we trying to do. And let me tell you all something. This ain't no Christian church. We don't ask you all for tithes or none of that stuff. We are telling you all, where your heart is, that's where your riches going to be. If you believe you're going to have immortality, do what Christ tell this man to do.
 
-**[Matthew 6:24-26](/bible/matthew/6#v24)**  *[[1:39:47](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5987s)]*
+**[Matthew 6:24-26](/bible/matthew/6#v24)**  *[[1:39:30](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=5970s)]*
 
 > <sup>[24](/bible/matthew/6#v24)</sup> No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.
 
@@ -431,7 +431,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - Are ye not much better than they: Are we not much better than birds and bees and all these animals? But you want to worry about next week. You keep stressing yourself out.
 
 
-**[Matthew 6:30-33](/bible/matthew/6#v30)**  *[[1:46:58](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6418s)]*
+**[Matthew 6:30-33](/bible/matthew/6#v30)**  *[[1:47:33](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6453s)]*
 
 > <sup>[30](/bible/matthew/6#v30)</sup> Wherefore, if God so clothe the grass of the field, which to day is, and to morrow is cast into the oven, shall he not much more clothe you, O ye of little faith?
 
@@ -452,7 +452,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - and all these things shall be added unto you: All the things that you need to survive in this world shall be added unto you. He's going to give it to you, cuz he know you need it. But you got to seek him first. Put him first. So how do you seek first the kingdom of God?
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:50:38](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6638s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[1:50:52](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6652s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -467,21 +467,21 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - behold, the kingdom of God is within you: The kingdom of God is within every last one of us. What does that mean? So how do we seek first the kingdom of God if it's within us?
 
 
-**[Acts 1:6](/bible/acts/1#v6)**  *[[1:52:29](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6749s)]*
+**[Acts 1:6](/bible/acts/1#v6)**  *[[1:52:48](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6768s)]*
 
 > <sup>[6](/bible/acts/1#v6)</sup> When they therefore were come together, they asked of him, saying, Lord, wilt thou at this time restore again the kingdom to Israel?
 
 - Lord, wilt thou at this time restore again the kingdom to Israel: So the apostles asking Christ, would you at this time restore the kingdom to Israel? The word kingdom derived from the word king. It mean rulership. At that time they thought Christ would take down Rome and set up the children of Israel to start back ruling this earth. But Christ said no. No man know the time or the hour. Only the Father know when the kingdom going to be restored to Israel.
 
 
-**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[1:53:17](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6797s)]*
+**[Isaiah 9:6](/bible/isaiah/9#v6)**  *[[1:53:56](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6836s)]*
 
 > <sup>[6](/bible/isaiah/9#v6)</sup> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
 
 - and the government shall be upon his shoulder: The kingdom of heaven is about government. A government being set up, structure, order being set up, leadership being set up. That's what the kingdom of heaven is about.
 
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[1:54:11](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6851s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[1:54:51](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6891s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -490,7 +490,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - shall the God of heaven set up a kingdom: So the kingdom going to be set up in the days while these kings is ruling, while America and Europe is ruling. So when Christ says the kingdom of heaven is within us, what is that really saying? It's saying it's up to us to put in that work to establish that kingdom.
 
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:56:23](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6983s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:56:31](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=6991s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -503,7 +503,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - before the fierce anger of the Lord come upon you: So why we got to gather ourselves before that day come, before destruction come? Remember that lesson I touched on yesterday: if the beast is going to set up a system where those of us that fear God and keep his commandments, they going to make war with us and make it where we can't buy and sell and trade in their system. God says, listen, y'all gather together before destruction come, before things get bad. Gather together and start setting my kingdom up. Set up farms, set up things to prepare for when that destruction come, that you all could survive it.
 
 
-**[2 Esdras 16:39-40](/bible/2-esdras/16#v39)**  *[[2:00:40](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7240s)]*
+**[2 Esdras 16:39-40](/bible/2-esdras/16#v39)**  *[[2:00:56](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7256s)]*
 
 > <sup>[39](/bible/2-esdras/16#v39)</sup> Even so shall not the plagues be slack to come upon the earth, and the world shall mourn, and sorrows shall come upon it on every side.
 
@@ -518,21 +518,21 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 - make you ready to the battle: Make you ready mean what? Gather together and prepare. We got to get our resources together. Some of you all have certain skill set. That skill set you have, Christ gave you that for a reason. Come to us and let us know, yo, this is what I'm thinking, this is going to help the nation of Israel. And it's a good idea, we going to help you, and everybody come together and we going to push it, because the kingdom of heaven start here, with us gathering together and preparing for what's coming. When the Lord says his servants going to eat, but everybody else is not going to eat, how is his servants going to eat? Because we prepared. But we ain't preparing.
 
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[2:04:11](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7451s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[2:04:24](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7464s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
 - Wherefore come out from among them, and be ye separate: So we coming out from amongst the nations, from amongst the sins that we have been following here in America. God want us to separate ourselves. God is for segregation. Separation means segregation. In the 60s they desegregated us. And guess what desegregation did to the black community. It destroyed us, because we stopped working together. We stopped supporting black businesses. What he did first, he dropped a bomb on us in Tulsa, Oklahoma. He said, these getting too rich over here. And that show you what happens when we work together. And that's why God tell us, gather ourselves together and prepare for what's coming, and wake my people up that is all over the earth.
 
 
-**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[2:09:51](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7791s)]*
+**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[2:10:10](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7810s)]*
 
 > <sup>[2](/bible/nehemiah/9#v2)</sup> And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
 - And the seed of Israel separated themselves from all strangers: So you all see that we always separated ourselves when we come up out of captivity and trying to get ourselves together. The same thing we did back then is the same thing we got to do again today. We need to separate ourselves and gather together and do the work.
 
 
-**[Acts 4:32](/bible/acts/4#v32)**  *[[2:09:51](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7791s)]*
+**[Acts 4:32](/bible/acts/4#v32)**  *[[2:10:51](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=7851s)]*
 
 > <sup>[32](/bible/acts/4#v32)</sup> And the multitude of them that believed were of one heart and of one soul: neither said any of them that ought of the things which he possessed was his own; but they had all things common.
 
@@ -547,7 +547,7 @@ Reading from The definition of surfeit  *[[1:03:42](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from The origin of the word community  *[[2:16:02](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8162s)]*
+Reading from The origin of the word community  *[[2:16:41](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8201s)]*
 
 > The word community originates from the Latin word communitas, which meant joint possession or use. This term in turn comes from communis, meaning common, public, shared by all or many.
 
@@ -556,9 +556,9 @@ Reading from The origin of the word community  *[[2:16:02](https://www.youtube.c
 </div>
 
 
-*[[2:16:57](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8217s)]* Meaning what? Community. So what was the apostles doing here? They were establishing the kingdom. They set up community. Now if we to set up a community, there cannot be no adulterers, no fornicators, no liars, no thief. Those of you all that get that spirit, if you come amongst us, we will kick you out. We don't want you around us, and we don't care if you donated or so forth, because sin we don't have in common. Yo, well, I gave you all 2 million to help set this up. We don't care. You are adulterer. Get the hell up out of here. Take your money back and go.
+*[[2:17:06](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8226s)]* Meaning what? Community. So what was the apostles doing here? They were establishing the kingdom. They set up community. Now if we to set up a community, there cannot be no adulterers, no fornicators, no liars, no thief. Those of you all that get that spirit, if you come amongst us, we will kick you out. We don't want you around us, and we don't care if you donated or so forth, because sin we don't have in common. Yo, well, I gave you all 2 million to help set this up. We don't care. You are adulterer. Get the hell up out of here. Take your money back and go.
 
-**[Acts 4:34-35](/bible/acts/4#v34)**  *[[2:18:46](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8326s)]*
+**[Acts 4:34-35](/bible/acts/4#v34)**  *[[2:19:05](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8345s)]*
 
 > <sup>[34](/bible/acts/4#v34)</sup> Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,
 
@@ -569,16 +569,16 @@ Reading from The origin of the word community  *[[2:16:02](https://www.youtube.c
 - and distribution was made unto every man according as he had need: And the leaders was not covetous. The apostles distributed it. They were doing the work. They were building community. They start building hideouts where they could go hide when affliction is stirring up. Distribution was made to every man according to everybody need, meaning some brothers was given more than others, because some brothers didn't need much. This is why you brothers and sisters, you all got to be satisfied with what you have.
 
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[2:23:04](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8584s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[2:23:10](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8590s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
 
-*[[2:23:50](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8630s)]* So brothers and sisters, we must separate. Segregation is good. It's one thing we learning that we Israel, but we must separate. We must start to become self-sufficient. We must become one. We got to get rid of the sin, all that crap. We have to grow spiritually. Those of you all in the midst of adultery and all type of crap, you all get rid of that, because the Lord is going to reject you. You're not going to stop this mission.
+*[[2:24:09](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8649s)]* So brothers and sisters, we must separate. Segregation is good. It's one thing we learning that we Israel, but we must separate. We must start to become self-sufficient. We must become one. We got to get rid of the sin, all that crap. We have to grow spiritually. Those of you all in the midst of adultery and all type of crap, you all get rid of that, because the Lord is going to reject you. You're not going to stop this mission.
 
 ## In Closing
 
-*[[2:28:11](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8891s)]* If your mind is in this truth, that's where your heart is, that's where your riches going to be. You ain't going to store up riches on this earth. You sitting on $10 million, you sitting on $50 million, and there so much things need to be done. Come to the leaders and say, yo, I got XYZ, I want to donate, I want to help you all, what can I do with this? And we going to tell you: do what that scripture we just read in Acts 4. All the excess they had, they kept things that they need for themselves, but the excess they sold it and laid it at the apostles' feet, and the apostles distributed it to the poor that was in Israel. That's what Christ told the rich man to do, and he didn't want to do. So brothers and sisters, help us in this truth. With that, brothers, I say shalom.
+*[[2:28:15](https://www.youtube.com/watch?v=sSuQQ4bT0H4&t=8895s)]* If your mind is in this truth, that's where your heart is, that's where your riches going to be. You ain't going to store up riches on this earth. You sitting on $10 million, you sitting on $50 million, and there so much things need to be done. Come to the leaders and say, yo, I got XYZ, I want to donate, I want to help you all, what can I do with this? And we going to tell you: do what that scripture we just read in Acts 4. All the excess they had, they kept things that they need for themselves, but the excess they sold it and laid it at the apostles' feet, and the apostles distributed it to the poor that was in Israel. That's what Christ told the rich man to do, and he didn't want to do. So brothers and sisters, help us in this truth. With that, brothers, I say shalom.
 
 ---
 

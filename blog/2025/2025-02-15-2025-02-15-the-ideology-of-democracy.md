@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "faith", "money", "prayer"]
 
 ## Introduction
 
-*[[3:06](https://www.youtube.com/watch?v=CTA8up0tnjs&t=186s)]* Shalom brothers. Shalom sisters. Happy Sabbath. Shalom to the dumb Christians. You dumb Christian, listen: Christianity is finished. You're finished. Last week we was in New Orleans. We did a blitz for that stupid Super Bowl. That's what I call it, stupid ball. And you know what, all the Christian come out there. The Christians try to blitz the Super Bowl. What the hell is this? Listen, you dumb Christians, Christianity is finished. You're done, you just didn't know it yet. Our people is waking up. Our people seen the evil of Christianity. Our people finally seeing Christianity is white supremacy. You're done. Now we got a lot to cover today. Let's jump right to it. The ideology of democracy.
+*[[3:35](https://www.youtube.com/watch?v=CTA8up0tnjs&t=215s)]* Shalom brothers. Shalom sisters. Happy Sabbath. Shalom to the dumb Christians. You dumb Christian, listen: Christianity is finished. You're finished. Last week we was in New Orleans. We did a blitz for that stupid Super Bowl. That's what I call it, stupid ball. And you know what, all the Christian come out there. The Christians try to blitz the Super Bowl. What the hell is this? Listen, you dumb Christians, Christianity is finished. You're done, you just didn't know it yet. Our people is waking up. Our people seen the evil of Christianity. Our people finally seeing Christianity is white supremacy. You're done. Now we got a lot to cover today. Let's jump right to it. The ideology of democracy.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Definitions of ideology and democracy  *[[5:14](https://www.youtube.com/watch?v=CTA8up0tnjs&t=314s)]*
+Reading from Definitions of ideology and democracy  *[[5:47](https://www.youtube.com/watch?v=CTA8up0tnjs&t=347s)]*
 
 > Ideology: a system of ideas and ideals, especially one which forms the basis of economic or political theory and policy.
 
@@ -42,13 +42,13 @@ Reading from Definitions of ideology and democracy  *[[5:14](https://www.youtube
 
 *[[8:42](https://www.youtube.com/watch?v=CTA8up0tnjs&t=522s)]* **In The News: A commentator on American politics: "Look, I don't care who you vote for in November, because power doesn't care who you vote for in November."** — Bishop been saying this for years. We've been teaching about this for years. Maybe if you guys hear it from somebody else, would believe it. He said power doesn't care who you vote for in November. Keep that in mind.
 
-*[[10:16](https://www.youtube.com/watch?v=CTA8up0tnjs&t=616s)]* **In The News: The commentator: "If you imagine that unelected power of the private sector is going to entrust the public with deciding how things are going to be run and who's going to run things, then you're living in a fantasy. It's absurd."** — I don't think some of you hear what he said. Remember what he's talking about. He's talking about the elite.
+*[[9:59](https://www.youtube.com/watch?v=CTA8up0tnjs&t=599s)]* **In The News: The commentator: "If you imagine that unelected power of the private sector is going to entrust the public with deciding how things are going to be run and who's going to run things, then you're living in a fantasy. It's absurd."** — I don't think some of you hear what he said. Remember what he's talking about. He's talking about the elite.
 
-*[[11:03](https://www.youtube.com/watch?v=CTA8up0tnjs&t=663s)]* **In The News: The commentator: "So what makes you think that they're going to trust you with that power?"** — He's telling you democracy's illusion. This is the same America who go all over the world, they kill government officials, and those are the government officials the people vote for, right? Now you actually think the same America is going to let a bunch of dumb Negroes go to the poll and vote? Not only that, the same country that made you a slave. Now you're out of slave, you got civil rights. Okay, cool. You got your voting rights. Cool. But now how is it possible that the most powerful country on the planet earth is going to entrust the people that they made slaves and benefited from for 400 years? We're going to give them the right to vote us out of power? That make no sense. Y'all, you're crazy. I'm talking to the dumb Christians, because I know we the Israelite, we ain't voting for nothing.
+*[[11:33](https://www.youtube.com/watch?v=CTA8up0tnjs&t=693s)]* **In The News: The commentator: "So what makes you think that they're going to trust you with that power?"** — He's telling you democracy's illusion. This is the same America who go all over the world, they kill government officials, and those are the government officials the people vote for, right? Now you actually think the same America is going to let a bunch of dumb Negroes go to the poll and vote? Not only that, the same country that made you a slave. Now you're out of slave, you got civil rights. Okay, cool. You got your voting rights. Cool. But now how is it possible that the most powerful country on the planet earth is going to entrust the people that they made slaves and benefited from for 400 years? We're going to give them the right to vote us out of power? That make no sense. Y'all, you're crazy. I'm talking to the dumb Christians, because I know we the Israelite, we ain't voting for nothing.
 
-*[[13:36](https://www.youtube.com/watch?v=CTA8up0tnjs&t=816s)]* **In The News: The commentator: "When you donate to a politician, you donate to a candidate, where do you think that money goes? It goes directly to business."** — I don't know how many of you know Kamala Harris raised over a billion dollars, way more than Donald Trump. Now you got to ask yourself why she didn't win. If it's true, that's what he's saying, why she didn't win? It's an illusion. That's it. It's all an illusion. They make you think you got power, but you do not have no power. You think you part of the system. The same system who enslave you. But you chose that system.
+*[[13:41](https://www.youtube.com/watch?v=CTA8up0tnjs&t=821s)]* **In The News: The commentator: "When you donate to a politician, you donate to a candidate, where do you think that money goes? It goes directly to business."** — I don't know how many of you know Kamala Harris raised over a billion dollars, way more than Donald Trump. Now you got to ask yourself why she didn't win. If it's true, that's what he's saying, why she didn't win? It's an illusion. That's it. It's all an illusion. They make you think you got power, but you do not have no power. You think you part of the system. The same system who enslave you. But you chose that system.
 
-**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[14:35](https://www.youtube.com/watch?v=CTA8up0tnjs&t=875s)]*
+**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[15:26](https://www.youtube.com/watch?v=CTA8up0tnjs&t=926s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -69,7 +69,7 @@ Reading from Definitions of ideology and democracy  *[[5:14](https://www.youtube
 
 *[[21:15](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1275s)]* **In The News: Pictures of Gaza** — I truly believe Satan is the white man. As you watching this: every single weapon that did this come from America. Every single weapon. Make no mistake about it. America give them the weapon to do this. No pastors talk about this. No churches. No so-called black leader ever talk about this. Now the same white man come and said we're going to take that land. And there's another video, he said they cannot come back, that's beachfront property. Donald Trump sit there, he pretend, he act like: I don't know what happened, all the building fall, what happened? And the devil sitting right beside him, giggling and smiling. You can't make this. The white man, boy.
 
-**[Obadiah 1:3-5](/bible/obadiah/1#v3)**  *[[23:40](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1420s)]*
+**[Obadiah 1:3-5](/bible/obadiah/1#v3)**  *[[24:02](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1442s)]*
 
 > <sup>[3](/bible/obadiah/1#v3)</sup> The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
@@ -90,42 +90,42 @@ Reading from Definitions of ideology and democracy  *[[5:14](https://www.youtube
 - would they not have stolen till they had enough: So you know what that's saying? The whole thing behind it was to take the land. Didn't Bishop say the same thing years ago when that thing start? Bishop say, listen, the purpose is to take the land. Remember, they want those biblical borders, and Gaza is a part of it. That was the whole purpose. You guys thought that war was about October 7. They make October 7 happen so they can justify taking that land. They make sure October 7 happen so they can justify killing thousands of children, thousands of women. Murder. Genocide. Total genocide. Just take them off. Take them off the land. You cannot make this stuff up.
 
 
-*[[27:48](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1668s)]* Now I know what a lot of you thinking: all these deportation start with Donald Trump. No, it does not start with Donald Trump. Today you want democracy, I'm going to give you democracy. Because some of you said Republican is bad, Democrat is good. The black women say Democrat, I can kill my babies. One way or the other you're going to get bit, and they all poisonous.
+*[[28:15](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1695s)]* Now I know what a lot of you thinking: all these deportation start with Donald Trump. No, it does not start with Donald Trump. Today you want democracy, I'm going to give you democracy. Because some of you said Republican is bad, Democrat is good. The black women say Democrat, I can kill my babies. One way or the other you're going to get bit, and they all poisonous.
 
-*[[29:04](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1744s)]* **In The News: A news report: "The truth is that the Obama Administration has deported 2.5 million undocumented immigrants from the United States over two terms."** — Obama deported 2.5 million. Now I'm going to tell you something. Trump first term, Trump didn't even deport not even half of that. Some of you think that he start with Trump. No. He does not stop with Trump.
+*[[29:44](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1784s)]* **In The News: A news report: "The truth is that the Obama Administration has deported 2.5 million undocumented immigrants from the United States over two terms."** — Obama deported 2.5 million. Now I'm going to tell you something. Trump first term, Trump didn't even deport not even half of that. Some of you think that he start with Trump. No. He does not stop with Trump.
 
-*[[30:00](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1800s)]* **In The News: The report: "That's the highest number for any president ever."** — The black man. Some of you say he was Moses. That's the nigga Christian online. Oh yeah, the dumb Christians.
+*[[30:26](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1826s)]* **In The News: The report: "That's the highest number for any president ever."** — The black man. Some of you say he was Moses. That's the nigga Christian online. Oh yeah, the dumb Christians.
 
-*[[31:01](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1861s)]* **In The News: The report: "In fact, Obama is on course to have deported more people in his 8 years in office than all of the presidents of the 20th century combined."** — I want you to look at the numbers, and I want you to look at who the president was. Both of them is Democrat. Clinton deported 870,000. Obama deported 2.5 millions. The Democrats deported more people than any presidents, and some of you thought it start with Donald Trump. It does not stop with Donald Trump. Same snakes, different heads. That's all it is. Don't get fool. Do not get fool by politicians.
+*[[31:04](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1864s)]* **In The News: The report: "In fact, Obama is on course to have deported more people in his 8 years in office than all of the presidents of the 20th century combined."** — I want you to look at the numbers, and I want you to look at who the president was. Both of them is Democrat. Clinton deported 870,000. Obama deported 2.5 millions. The Democrats deported more people than any presidents, and some of you thought it start with Donald Trump. It does not stop with Donald Trump. Same snakes, different heads. That's all it is. Don't get fool. Do not get fool by politicians.
 
-*[[31:59](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1919s)]* **In The News: The report: "His immigration enforcement budget in 2015 was a whopping $18 billion."** — You want democracy? It's a illusion.
+*[[32:31](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1951s)]* **In The News: The report: "His immigration enforcement budget in 2015 was a whopping $18 billion."** — You want democracy? It's a illusion.
 
-*[[33:11](https://www.youtube.com/watch?v=CTA8up0tnjs&t=1991s)]* I'm telling you, America, we live in a bubble. They follow after everybody else. Where is your butt? Your butt is in the back, right? That's what they're saying. They stupid as hell. 99.9% of the American people stupid. They don't know nothing what's going on. That's why they can be fool so easily.
+*[[33:58](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2038s)]* I'm telling you, America, we live in a bubble. They follow after everybody else. Where is your butt? Your butt is in the back, right? That's what they're saying. They stupid as hell. 99.9% of the American people stupid. They don't know nothing what's going on. That's why they can be fool so easily.
 
-*[[35:37](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2137s)]* **In The News: A street interview: "How much do you think undocumented immigrants pay into the tax system every year?" Then: "2022, they paid $96 billion into Social Security and Medicare."** — Undocumented, illegal, what they call them, undocumented immigrant, they pay 96 billion. How do that happen? Think about it. These people supposed to be no papers, right? Those are money they're never going to see again, because they don't have no paper. But the American government still collecting 96 billion dollar from these people. There was no Mexican in September 11. There was no Haitian involved in September 11. There was no Jamaican involved. There was no countries in the country of Africa was involved. They let tons of, not Palestinian, Afghanistan come here. Donald Trump didn't say nothing about going to return him back. They targeting us.
+*[[35:34](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2134s)]* **In The News: A street interview: "How much do you think undocumented immigrants pay into the tax system every year?" Then: "2022, they paid $96 billion into Social Security and Medicare."** — Undocumented, illegal, what they call them, undocumented immigrant, they pay 96 billion. How do that happen? Think about it. These people supposed to be no papers, right? Those are money they're never going to see again, because they don't have no paper. But the American government still collecting 96 billion dollar from these people. There was no Mexican in September 11. There was no Haitian involved in September 11. There was no Jamaican involved. There was no countries in the country of Africa was involved. They let tons of, not Palestinian, Afghanistan come here. Donald Trump didn't say nothing about going to return him back. They targeting us.
 
-**[Genesis 50:20](/bible/genesis/50#v20)**  *[[37:44](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2264s)]*
+**[Genesis 50:20](/bible/genesis/50#v20)**  *[[38:58](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2338s)]*
 
 > <sup>[20](/bible/genesis/50#v20)</sup> But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.
 
 - But as for you, ye thought evil against me: This is what our forefather Joseph said. You know, when you look at what's going on with the northern kingdom, it look bad. It is bad. But brothers and sisters, keep in mind God is in control of everything. Do not get discouraged. Never get discouraged. Those things have to happen. Some of our people, they need that to happen. Some of them think they're Esau. They're getting their negro wakeup call. Trump is going to force our people to come back to Most High.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[40:11](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2411s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[40:21](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2421s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - till they acknowledge their offence: Until we acknowledge our offense, our sin. We all know the southern kingdom and the northern kingdom, the Negro, we don't call on God until we see the fire coming. We break the law. As soon the handcuff put on: oh Jesus, help me out. Oh Lord Jesus, help me. The fire had to come. God is in control, everything. Is God who allow it to happen, that we may repent, come back to Most High.
 
 
-**[Psalms 78:34](/bible/psalms/78#v34)**  *[[41:32](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2492s)]*
+**[Psalms 78:34](/bible/psalms/78#v34)**  *[[42:27](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2547s)]*
 
 > <sup>[34](/bible/psalms/78#v34)</sup> When he slew them, then they sought him: and they returned and enquired early after God.
 
 
 <div class="reading">
 
-Reading from Israel's Ben Gurion Canal plan (article, 17 November 2023)  *[[42:41](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2561s)]*
+Reading from Israel's Ben Gurion Canal plan (article, 17 November 2023)  *[[43:36](https://www.youtube.com/watch?v=CTA8up0tnjs&t=2616s)]*
 
 > What is Israel's Ben Gurion Canal plan and why Gaza matters.
 
@@ -164,7 +164,7 @@ Reading from Israel's Ben Gurion Canal plan (article, 17 November 2023)  *[[42:4
 
 <div class="reading">
 
-Reading from Why food costs are rising; Trump's tariffs (USA Today)  *[[53:57](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3237s)]*
+Reading from Why food costs are rising; Trump's tariffs (USA Today)  *[[55:18](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3318s)]*
 
 > Food costs are rising due to a combination of factors including supply chain disruptions caused by the pandemic, extreme weather events impacting crop fields, increased labor costs, higher fertilizer prices, global conflicts disrupting food exports, and rising transportation costs.
 
@@ -177,11 +177,11 @@ Reading from Why food costs are rising; Trump's tariffs (USA Today)  *[[53:57](h
 </div>
 
 
-*[[57:31](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3451s)]* I'll give you a better example. Let's say I got a car dealership. I go to China, I buy 100 cars. I pay the company. The company is supposed to ship 100 cars to me. When the cars get here on the port, Donald Trump add another 25% tariff to those cars. He already got his money. I'm the one who's going to pay the tariff. Now the car go up, because the customer charge for the tariff. So now, instead of me going to China, I'm going to try to find a company in America who's selling the same car. But guess what happened? Let's say it's a thousand people like me who got that same dealership. That company cannot provide car for all of us. Guess what just happened? Inflation. Everything goes up. That's how it work. It's not a good thing. Eventually what's going to happen, the economy is going to collapse.
+*[[58:51](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3531s)]* I'll give you a better example. Let's say I got a car dealership. I go to China, I buy 100 cars. I pay the company. The company is supposed to ship 100 cars to me. When the cars get here on the port, Donald Trump add another 25% tariff to those cars. He already got his money. I'm the one who's going to pay the tariff. Now the car go up, because the customer charge for the tariff. So now, instead of me going to China, I'm going to try to find a company in America who's selling the same car. But guess what happened? Let's say it's a thousand people like me who got that same dealership. That company cannot provide car for all of us. Guess what just happened? Inflation. Everything goes up. That's how it work. It's not a good thing. Eventually what's going to happen, the economy is going to collapse.
 
-*[[1:01:37](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3697s)]* Hey, I'm giving you democracy. I was talking to Bishop about this. Some of our people, even in Israel, some of our people believe in Esau democracy. They actually believe nothing can happen here. Some of you do not believe this Bible. You thinking they're never going to be short of food here. You are mistaken. This is what Jesus Christ, the black Messiah, said out of his own mouth. Bishop is preparing you for what Christ said. That's what Bishop is preparing you for. That's his job. He didn't just come and have his own word and say, hey, save food. No, he's preparing you because he read the prophecies. That's how we are. We hard-headed people.
+*[[1:01:34](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3694s)]* Hey, I'm giving you democracy. I was talking to Bishop about this. Some of our people, even in Israel, some of our people believe in Esau democracy. They actually believe nothing can happen here. Some of you do not believe this Bible. You thinking they're never going to be short of food here. You are mistaken. This is what Jesus Christ, the black Messiah, said out of his own mouth. Bishop is preparing you for what Christ said. That's what Bishop is preparing you for. That's his job. He didn't just come and have his own word and say, hey, save food. No, he's preparing you because he read the prophecies. That's how we are. We hard-headed people.
 
-**[Matthew 24:7-8](/bible/matthew/24#v7)**  *[[1:03:33](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3813s)]*
+**[Matthew 24:7-8](/bible/matthew/24#v7)**  *[[1:03:40](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3820s)]*
 
 > <sup>[7](/bible/matthew/24#v7)</sup> For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places.
 
@@ -194,7 +194,7 @@ Reading from Why food costs are rising; Trump's tariffs (USA Today)  *[[53:57](h
 
 <div class="reading">
 
-Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.youtube.com/watch?v=CTA8up0tnjs&t=3986s)]*
+Reading from Definition of sorrow; the price of eggs  *[[1:06:41](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4001s)]*
 
 > Sorrow: a feeling of deep distress caused by loss, disappointment, or other misfortune.
 
@@ -215,14 +215,14 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 </div>
 
 
-**[Sirach 2:15](/bible/sirach/2#v15)**  *[[1:11:07](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4267s)]*
+**[Sirach 2:15](/bible/sirach/2#v15)**  *[[1:11:27](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4287s)]*
 
 > <sup>[15](/bible/sirach/2#v15)</sup> They that fear the Lord will not disobey his word; and they that love him will keep his ways.
 
 - They that fear the Lord will not disobey his word: So brothers, don't worry. Do not let that shake you. Do not be shaken. It's prophecy. It's prophesied that we going to get hit.
 
 
-**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:12:01](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4321s)]*
+**[Sirach 2:1-2](/bible/sirach/2#v1)**  *[[1:12:12](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4332s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -235,7 +235,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - make not haste in time of trouble: When the time of trouble coming, when you going through it, do not leave the truth. Stay in the truth. That's what he's saying. Sometime you thinking you the only one who's going through it. Listen, anybody can give you $50 to pay light bill. What about that brother, that sister who cannot pay rent? Some of you need to learn how to light a candle.
 
 
-**[Sirach 40:1](/bible/sirach/40#v1)**  *[[1:13:58](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4438s)]*
+**[Sirach 40:1](/bible/sirach/40#v1)**  *[[1:14:14](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4454s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -246,7 +246,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - till the day that they return to the mother of all things: Now I want you to think about this verse. Oh, that hurts. You've been through hell all your life, from the day you was born into the day you lay your head down on the grave, and then when you wake up, you wake up to condemnation. That sucks. Do you want to be that man? Do you want to be that sister? So guess what: no matter what, stay in the truth. Stay in the fight, especially your men. This is war, brothers. Stay in the fight no matter what.
 
 
-**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[1:17:16](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4636s)]*
+**[Jeremiah 30:7](/bible/jeremiah/30#v7)**  *[[1:17:55](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4675s)]*
 
 > <sup>[7](/bible/jeremiah/30#v7)</sup> Alas! for that day is great, so that none is like it: it is even the time of Jacob’s trouble; but he shall be saved out of it.
 
@@ -255,7 +255,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - but he shall be saved out of it: No matter what, brothers, God is going to find a way to get us out of it.
 
 
-**[Job 1:6-12](/bible/job/1#v6)**  *[[1:19:29](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4769s)]*
+**[Job 1:6-12](/bible/job/1#v6)**  *[[1:20:10](https://www.youtube.com/watch?v=CTA8up0tnjs&t=4810s)]*
 
 > <sup>[6](/bible/job/1#v6)</sup> Now there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them.
 
@@ -284,14 +284,14 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - only upon himself put not forth thine hand: Do not touch him. You guys know the history, what happened to Job next. Satan have a conversation with Most High about the servant Job, and God give Satan the power to wipe Job out of all his wealth. The question is, what if this happened to you tomorrow? What you going to do? Because we all know the history: at the end, stay faithful. Whatever power Donald Trump had, which is the devil, he's the devil, he give it to him to do whatever he's doing to our people, so we can get the hell out of here. Brothers, always remember: every revolution, there is bloodshed. Keep that in mind. There is no deliverance without revolution. There is no deliverance without bloodshed. If you want deliverance, America have to go down. You got to pick: you pick deliverance or you pick America. Or you pick Babylon. It's up to you. Don't sit here clueless. Stay in the truth.
 
 
-**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:24:02](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5042s)]*
+**[Sirach 2:5](/bible/sirach/2#v5)**  *[[1:25:06](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5106s)]*
 
 > <sup>[5](/bible/sirach/2#v5)</sup> For gold is tried in the fire, and acceptable men in the furnace of adversity.
 
 - For gold is tried in the fire: You cannot take the unpure out if you don't put on the fire. Your tribulation is that fire. We got to go through it, brothers. Some of us is going to be murder. Some of us they're going to put in jail. Some of us they're going to torture. We have to go through it. You have to go through it. If you don't go through it, you cannot be delivered. Christ go through it. You got to go through it. Remember what Christ asked the apostles: can you drink that cup? What the apostle said: yes I can. That should be the answer for all of you.
 
 
-**[James 1:1-4](/bible/james/1#v1)**  *[[1:26:05](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5165s)]*
+**[James 1:1-4](/bible/james/1#v1)**  *[[1:26:35](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5195s)]*
 
 > <sup>[1](/bible/james/1#v1)</sup> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.
 
@@ -310,7 +310,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - that ye may be perfect: When you look at your life, you examine your life before you come in the truth, some of you should have been dropped dead long time ago. Why are you still alive? Some of you, you become the men you become today because of what you go through. You have to go to things to become stronger. Judah got this thing, I was talking to Bishop about that. But Judah make you become a man. Judah push you to become a man, because some of our people are still in that kid mentality. They push you, because some of you, you have to go through it to become a man, or else you going to stay in that kid mentality. Some of you are still at your mama house, and some of you got the nerve to argue with your mama.
 
 
-**[Romans 5:3-4](/bible/romans/5#v3)**  *[[1:30:45](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5445s)]*
+**[Romans 5:3-4](/bible/romans/5#v3)**  *[[1:31:24](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5484s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -321,7 +321,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - And patience, experience: That hard time teach you experience. Some of you make mistake after mistake after mistake. Some of you never use that mistake as experience not to make it again. This class is to encourage you for what's coming. You want democracy, I'm giving you democracy, to prepare your mind what's coming. It's going to get harder and harder. But I'm trying to show you, when that tribulation come, don't run. Do not walk away. And I'm trying to tell you to expect it. Expect the unexpected. It's coming.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[1:32:46](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5566s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[1:33:38](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5618s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -330,9 +330,9 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - will with the temptation also make a way to escape: You hear that? The bird don't plant nothing. But somehow he find food every day. Somehow Most High got provide food for that bird every day. Now you said you are the Son of God. You said you are the daughters of Sarah. So which one is more important, you or the bird? The Son of God or the bird? The daughters of Sarah or the bird? So if God can provide food for the bird, are you so faithless you thinking God cannot provide food for you too?
 
 
-*[[1:35:52](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5752s)]* This part I'm about to attack right now, I'm talking to the sisters. We never got no money, we never go nowhere. You sound crazy. Why can't we go on vacation? Because you don't have no money. You want to go vacation? Why don't you go outside, put a chair outside, the backyard. Go in the backyard, sister. Walk the block. Listen, whatever your husband make, he barely can make the rent or the mortgage. He barely can put food on the table, and you got kids. He barely can put clothes in the back of these kids. It's not easy here, man.
+*[[1:36:16](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5776s)]* This part I'm about to attack right now, I'm talking to the sisters. We never got no money, we never go nowhere. You sound crazy. Why can't we go on vacation? Because you don't have no money. You want to go vacation? Why don't you go outside, put a chair outside, the backyard. Go in the backyard, sister. Walk the block. Listen, whatever your husband make, he barely can make the rent or the mortgage. He barely can put food on the table, and you got kids. He barely can put clothes in the back of these kids. It's not easy here, man.
 
-**[Sirach 29:21](/bible/sirach/29#v21)**  *[[1:38:09](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5889s)]*
+**[Sirach 29:21](/bible/sirach/29#v21)**  *[[1:38:03](https://www.youtube.com/watch?v=CTA8up0tnjs&t=5883s)]*
 
 > <sup>[21](/bible/sirach/29#v21)</sup> The chief thing for life is water, and bread, and clothing, and an house to cover shame.
 
@@ -347,44 +347,44 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - an house to cover shame: Sisters, how many of you here homeless? How many of you here sleeping in your cars? So nobody's homeless. You got food, you got water, you got clothes on your back. What's the problem? Don't worry, sister. You're going to be all right.
 
 
-*[[1:41:25](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6085s)]* This video is just to show you, eventually, sisters, this is what I see coming. It's going to be so hard here, some of us might have to move. We don't want to hear why we got to leave, why got to do this, why got to do that. Do they got Starbucks? This is a sister, she used to live in America. She end up moving to Namibia.
+*[[1:41:41](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6101s)]* This video is just to show you, eventually, sisters, this is what I see coming. It's going to be so hard here, some of us might have to move. We don't want to hear why we got to leave, why got to do this, why got to do that. Do they got Starbucks? This is a sister, she used to live in America. She end up moving to Namibia.
 
 *[[1:42:31](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6151s)]* **In The News: A Black American woman living in Namibia: "I feel like Americans stress a lot over service disruptions."** — Your guys stress a lot about service disruption: cell phone, light, internet, power. Some of you going to lose your mind if you find yourself where that sister is right now. You've been corrupt. You've been spoiled by Babylon. By the way, you understand this is a trap? America is a trap, mentally and physically.
 
-*[[1:45:20](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6320s)]* **In The News: The woman in Namibia: "You can survive. You can use a match and a candle. You can absolutely survive without internet. Life will go on."** — Some of you still believe nothing can happen here. Some of you still believe that America's going to have internet forever. America light is going to go on forever. You're dreaming.
+*[[1:45:36](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6336s)]* **In The News: The woman in Namibia: "You can survive. You can use a match and a candle. You can absolutely survive without internet. Life will go on."** — Some of you still believe nothing can happen here. Some of you still believe that America's going to have internet forever. America light is going to go on forever. You're dreaming.
 
-*[[1:46:58](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6418s)]* **In The News: The woman in Namibia: "Whenever I go back home to New York, I see how we as Americans live in a society of overconsumption, that super size culture."** — Those African countries, they don't have it over there like that. You got Burger King, McDonald. People do not eat like the people eat here. That's what she's talking about. America is the biggest consumer in the world. We consume everything. People over there is not like that, because people over there have to worry about food, about what are they going to eat tomorrow. The reason I'm playing this is: what if you find yourself in a country like that one day? How you going to survive? You got to start building your mind right now. I'm talking to the sisters. I'm really not worried about brothers. I travel with a lot of brothers. We don't give a damn. We got a place we can lay our head, we got a Bible, we can teach, we're going to push it. Keep pushing the truth, brothers, no matter where we are.
+*[[1:47:24](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6444s)]* **In The News: The woman in Namibia: "Whenever I go back home to New York, I see how we as Americans live in a society of overconsumption, that super size culture."** — Those African countries, they don't have it over there like that. You got Burger King, McDonald. People do not eat like the people eat here. That's what she's talking about. America is the biggest consumer in the world. We consume everything. People over there is not like that, because people over there have to worry about food, about what are they going to eat tomorrow. The reason I'm playing this is: what if you find yourself in a country like that one day? How you going to survive? You got to start building your mind right now. I'm talking to the sisters. I'm really not worried about brothers. I travel with a lot of brothers. We don't give a damn. We got a place we can lay our head, we got a Bible, we can teach, we're going to push it. Keep pushing the truth, brothers, no matter where we are.
 
-*[[1:50:35](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6635s)]* **In The News: The woman in Namibia: "We are a society of, I think, too many choices."** — And by the way, over there they got the natural food. Over here they got the poison on you. They're killing you.
+*[[1:50:33](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6633s)]* **In The News: The woman in Namibia: "We are a society of, I think, too many choices."** — And by the way, over there they got the natural food. Over here they got the poison on you. They're killing you.
 
-*[[1:51:21](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6681s)]* **In The News: The woman in Namibia: "In the US, students have a lot of autonomy, a lot of freedom. They can speak their mind. They know they can call the police on their parents if they want to."** — Let me tell you something. I second that. That's a fact. When you go to these African countries, the kids is different. Very respectful. You ain't going to see no kids calling police on their parents. That's disrespect.
+*[[1:51:04](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6664s)]* **In The News: The woman in Namibia: "In the US, students have a lot of autonomy, a lot of freedom. They can speak their mind. They know they can call the police on their parents if they want to."** — Let me tell you something. I second that. That's a fact. When you go to these African countries, the kids is different. Very respectful. You ain't going to see no kids calling police on their parents. That's disrespect.
 
-*[[1:52:04](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6724s)]* **In The News: The woman in Namibia: "It's not to say that American kids are worse than African kids."** — Oh yes they are. You don't want to say it. Yes they are,. I got some of them here.
+*[[1:51:56](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6716s)]* **In The News: The woman in Namibia: "It's not to say that American kids are worse than African kids."** — Oh yes they are. You don't want to say it. Yes they are,. I got some of them here.
 
-**[Isaiah 32:2](/bible/isaiah/32#v2)**  *[[1:55:22](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6922s)]*
+**[Isaiah 32:2](/bible/isaiah/32#v2)**  *[[1:55:55](https://www.youtube.com/watch?v=CTA8up0tnjs&t=6955s)]*
 
 > <sup>[2](/bible/isaiah/32#v2)</sup> And a man shall be as an hiding place from the wind, and a covert from the tempest; as rivers of water in a dry place, as the shadow of a great rock in a weary land.
 
 
-**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[1:56:45](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7005s)]*
+**[Isaiah 32:5](/bible/isaiah/32#v5)**  *[[1:56:50](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7010s)]*
 
 > <sup>[5](/bible/isaiah/32#v5)</sup> The vile person shall be no more called liberal, nor the churl said to be bountiful.
 
 
 *[[1:57:28](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7048s)]* **In The News: A woman in a podcast clip: "You the head of the household, but I'm the boss."** — She said, Malachi, you're the head of the household, but I'm the boss. I'm going to repeat that again. They're the head of the household, but their wife is the boss. Hey listen, you want democracy, you want America, go.
 
-*[[2:00:11](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7211s)]* **In The News: The podcast host: "She said if you're not doing what I tell you to do, then she doesn't want a marriage with you."** — This is America.
+*[[2:00:20](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7220s)]* **In The News: The podcast host: "She said if you're not doing what I tell you to do, then she doesn't want a marriage with you."** — This is America.
 
-*[[2:02:03](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7323s)]* I got a question. Men, do not look in that side of the room. Look right here, look at me. I'm talking to you. How many of you here married? Keep your hands up. How many of you, if you ask your wife today to move to another country, she will pick up and leave? Sisters, let's finish talk to our sisters.
+*[[2:02:19](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7339s)]* I got a question. Men, do not look in that side of the room. Look right here, look at me. I'm talking to you. How many of you here married? Keep your hands up. How many of you, if you ask your wife today to move to another country, she will pick up and leave? Sisters, let's finish talk to our sisters.
 
-**[Proverbs 31:10](/bible/proverbs/31#v10)**  *[[2:03:03](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7383s)]*
+**[Proverbs 31:10](/bible/proverbs/31#v10)**  *[[2:04:00](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7440s)]*
 
 > <sup>[10](/bible/proverbs/31#v10)</sup> Who can find a virtuous woman? for her price is far above rubies.
 
 - Who can find a virtuous woman? for her price is far above rubies: There is no price. A virtuous woman, talking about a righteous woman, a woman who is submit to a husband, woman who do what her husband said. There is no price on that sister. Very rare to find. This is why I play that video.
 
 
-**[Proverbs 31:13-15](/bible/proverbs/31#v13)**  *[[2:04:12](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7452s)]*
+**[Proverbs 31:13-15](/bible/proverbs/31#v13)**  *[[2:04:34](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7474s)]*
 
 > <sup>[13](/bible/proverbs/31#v13)</sup> She seeketh wool, and flax, and worketh willingly with her hands.
 
@@ -399,7 +399,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - She riseth also while it is yet night: She's not laying around in the bed eating bonbon. Some of your sisters, you got one kid, two kids, you complain. What about the sister who got 10? What about the sister who got nine, eight, seven, and you complain about two?
 
 
-**[Proverbs 31:24](/bible/proverbs/31#v24)**  *[[2:08:20](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7700s)]*
+**[Proverbs 31:24](/bible/proverbs/31#v24)**  *[[2:09:09](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7749s)]*
 
 > <sup>[24](/bible/proverbs/31#v24)</sup> She maketh fine linen, and selleth it; and delivereth girdles unto the merchant.
 
@@ -408,7 +408,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 
 *[[2:11:08](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7868s)]* **In The News: A post on the Congo: "Imagine having to breastfeed while carrying two children plus all of your belongings after losing your home and fleeing a war. This is the reality for women in Congo."** — That's the reality, sisters. I'm showing you how to prepare your mind. I know some of you say, oh Deacon, that can never happen here.
 
-**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[2:12:41](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7961s)]*
+**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[2:13:09](https://www.youtube.com/watch?v=CTA8up0tnjs&t=7989s)]*
 
 > <sup>[26](/bible/proverbs/31#v26)</sup> She openeth her mouth with wisdom; and in her tongue is the law of kindness.
 
@@ -417,14 +417,14 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 - in her tongue is the law of kindness: Sisters, never stop being kind. Some of you got nasty spirit, nasty attitude. Never stop being kind, especially to the men who pay the bills. Do not punch the men who pay the bills in the face. Because what's going to happen is you're going to find yourself with no heat. And guess what, do not call us to fix nothing. You going to hurt the hand that feed you. Be kind. Be nice.
 
 
-**[Romans 10:17](/bible/romans/10#v17)**  *[[2:14:52](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8092s)]*
+**[Romans 10:17](/bible/romans/10#v17)**  *[[2:15:03](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8103s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 
 - So then faith cometh by hearing: Let's talk about faith, because some of you lack of faith. That's why you don't believe, when thing gets hard, Most High can take care of you.
 
 
-**[1 Corinthians 4:2](/bible/1-corinthians/4#v2)**  *[[2:15:00](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8100s)]*
+**[1 Corinthians 4:2](/bible/1-corinthians/4#v2)**  *[[2:15:21](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8121s)]*
 
 > <sup>[2](/bible/1-corinthians/4#v2)</sup> Moreover it is required in stewards, that a man be found faithful.
 
@@ -435,7 +435,7 @@ Reading from Definition of sorrow; the price of eggs  *[[1:06:26](https://www.yo
 
 <div class="reading">
 
-Reading from Definition of stewardship  *[[2:15:38](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8138s)]*
+Reading from Definition of stewardship  *[[2:15:52](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8152s)]*
 
 > Stewardship: the job of supervising or taking care of something, such as an organization.
 
@@ -444,21 +444,21 @@ Reading from Definition of stewardship  *[[2:15:38](https://www.youtube.com/watc
 </div>
 
 
-**[1 Corinthians 13:2](/bible/1-corinthians/13#v2)**  *[[2:16:35](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8195s)]*
+**[1 Corinthians 13:2](/bible/1-corinthians/13#v2)**  *[[2:16:51](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8211s)]*
 
 > <sup>[2](/bible/1-corinthians/13#v2)</sup> And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing.
 
 - and have not charity, I am nothing: You have the gift of prophecy, you understand all mystery, even though you have all faith, you can remove mountain, but you don't have charity. Charity, the love, the brotherhood. Charity and faith go hand in hand. You have charity but you have no faith, you have faith but you have no charity, that make no sense. Go hand in hand.
 
 
-**[Psalms 37:25](/bible/psalms/37#v25)**  *[[2:17:29](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8249s)]*
+**[Psalms 37:25](/bible/psalms/37#v25)**  *[[2:18:12](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8292s)]*
 
 > <sup>[25](/bible/psalms/37#v25)</sup> I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread.
 
 - yet have I not seen the righteous forsaken: I never see the righteous forsaken. What that mean? I never see the righteous go homeless. Why? Most High God always put out brothers, out sisters to help out. There's always going to be somebody to help you out. Remember earlier we was talking about the bird. Compare the bird to the Son of God. Compare the bird to the daughter of Sarah. Who's the more important? The Son of God, right? If you say the Son of God, you have to have faith. Most find a way to feed the bird, Most going to feed you. So when thing get harder, don't worry. Some of you going to die by depression. It's serious. Depression is lack of faith. Bishop said there's two kind of fear our people have in this truth: they fear of failure and they fear of success. Some of you have the fear of success, because you know success bring more responsibility. All of you are leaders, you just don't know it yet. We trying to bring that leader out of you. All of you have greatness on you, greatness in you. We always been a great people. Over years you forgot who you are. You forgot that greatness.
 
 
-**[Psalms 146:1-3](/bible/psalms/146#v1)**  *[[2:21:53](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8513s)]*
+**[Psalms 146:1-3](/bible/psalms/146#v1)**  *[[2:22:26](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8546s)]*
 
 > <sup>[1](/bible/psalms/146#v1)</sup> Praise ye the Lord. Praise the Lord, O my soul.
 
@@ -490,7 +490,7 @@ Reading from Definition of stewardship  *[[2:15:38](https://www.youtube.com/watc
 - he shall direct thy paths: Some of us, the hard times are already start. Some of us cannot afford to live here. He's not going to direct your path if you not acknowledge him. If you're not praying.
 
 
-**[Psalms 146:4-9](/bible/psalms/146#v4)**  *[[2:25:39](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8739s)]*
+**[Psalms 146:4-9](/bible/psalms/146#v4)**  *[[2:26:03](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8763s)]*
 
 > <sup>[4](/bible/psalms/146#v4)</sup> His breath goeth forth, he returneth to his earth; in that very day his thoughts perish.
 
@@ -519,7 +519,7 @@ Reading from Definition of stewardship  *[[2:15:38](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:28:57](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8937s)]* Brothers and sisters, happy Sabbath. Bishop is coming up next. Shalom.
+*[[2:29:39](https://www.youtube.com/watch?v=CTA8up0tnjs&t=8979s)]* Brothers and sisters, happy Sabbath. Bishop is coming up next. Shalom.
 
 ---
 

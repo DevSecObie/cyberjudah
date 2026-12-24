@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 
 ## Introduction
 
-*[[4:41](https://www.youtube.com/watch?v=DR1VFckRviU&t=281s)]* Happy Sabbath. I'm gonna do 12 o'clock class today. We're going to talk about the Apostle Paul, who the Apostle Paul was, because I heard little rumors that you don't have to listen to Paul no more. Who was Paul? So we're gonna talk about the Apostle Paul, right? Who was the Apostle Paul? Because now the word is, oh, you don't have to listen to Paul, Paul was teaching his own thing. Is that right? Is that right? I don't think so. So we got a lot to go to.
+*[[5:09](https://www.youtube.com/watch?v=DR1VFckRviU&t=309s)]* Happy Sabbath. I'm gonna do 12 o'clock class today. We're going to talk about the Apostle Paul, who the Apostle Paul was, because I heard little rumors that you don't have to listen to Paul no more. Who was Paul? So we're gonna talk about the Apostle Paul, right? Who was the Apostle Paul? Because now the word is, oh, you don't have to listen to Paul, Paul was teaching his own thing. Is that right? Is that right? I don't think so. So we got a lot to go to.
 
 ## Scriptures Opened
 
-**[Romans 11:1](/bible/romans/11#v1)**  *[[7:49](https://www.youtube.com/watch?v=DR1VFckRviU&t=469s)]*
+**[Romans 11:1](/bible/romans/11#v1)**  *[[8:24](https://www.youtube.com/watch?v=DR1VFckRviU&t=504s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 - For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin: Paul is the one who wrote this. When you read the book of Paul, those are letters Paul write to those churches: the church of Rome, the church of Corinth, the church of Ephesus, the church of Galatia. But Paul is talking about himself here. Paul said, I am from the tribe of Benjamin.
 
 
-**[Philippians 3:5](/bible/philippians/3#v5)**  *[[8:58](https://www.youtube.com/watch?v=DR1VFckRviU&t=538s)]*
+**[Philippians 3:5](/bible/philippians/3#v5)**  *[[9:59](https://www.youtube.com/watch?v=DR1VFckRviU&t=599s)]*
 
 > <sup>[5](/bible/philippians/3#v5)</sup> Circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, an Hebrew of the Hebrews; as touching the law, a Pharisee;
 
@@ -39,7 +39,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 - An Hebrew of the Hebrews; as touching the law, a Pharisee: You see what he said? So you know what that mean? Paul know the law. Paul know the law. Paul didn't have an understanding about Christ, just like the Pharisees. But Paul know the law, because Paul was taught by the best teacher in Israel, born of the law.
 
 
-**[Acts 26:4-5](/bible/acts/26#v4)**  *[[11:12](https://www.youtube.com/watch?v=DR1VFckRviU&t=672s)]*
+**[Acts 26:4-5](/bible/acts/26#v4)**  *[[12:15](https://www.youtube.com/watch?v=DR1VFckRviU&t=735s)]*
 
 > <sup>[4](/bible/acts/26#v4)</sup> My manner of life from my youth, which was at the first among mine own nation at Jerusalem, know all the Jews;
 >
@@ -50,7 +50,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 - After the most straitest sect of our religion I lived a Pharisee: He's telling you he keep the law. Paul said the Pharisees was the most strict. The word religion, hear me: in the law. That's all it means. Remember what Christ said about the Pharisees? Christ said, do what they say, don't do what they do.
 
 
-**[Acts 23:6-8](/bible/acts/23#v6)**  *[[13:16](https://www.youtube.com/watch?v=DR1VFckRviU&t=796s)]*
+**[Acts 23:6-8](/bible/acts/23#v6)**  *[[14:06](https://www.youtube.com/watch?v=DR1VFckRviU&t=846s)]*
 
 > <sup>[6](/bible/acts/23#v6)</sup> But when Paul perceived that the one part were Sadducees, and the other Pharisees, he cried out in the council, Men and brethren, I am a Pharisee, the son of a Pharisee: of the hope and resurrection of the dead I am called in question.
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 - For the Sadducees say that there is no resurrection, neither angel, nor spirit: They didn't believe in resurrection, they didn't believe in angels, they didn't believe in spirit. In other words, they didn't believe in Christ really. But the Pharisees confess both. The Pharisees believe in resurrection, the Pharisees believe in what else? Angels. And they believe in spirit. They don't believe in the same thing.
 
 
-**[Matthew 23:1-3](/bible/matthew/23#v1)**  *[[16:03](https://www.youtube.com/watch?v=DR1VFckRviU&t=963s)]*
+**[Matthew 23:1-3](/bible/matthew/23#v1)**  *[[17:02](https://www.youtube.com/watch?v=DR1VFckRviU&t=1022s)]*
 
 > <sup>[1](/bible/matthew/23#v1)</sup> Then spake Jesus to the multitude, and to his disciples,
 >
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 - For they say, and do not: That's a hypocrite. They're teaching it, but they wouldn't do it. So for that reason Christ said, do not follow what they do, just follow what they say.
 
 
-**[Acts 22:3](/bible/acts/22#v3)**  *[[18:09](https://www.youtube.com/watch?v=DR1VFckRviU&t=1089s)]*
+**[Acts 22:3](/bible/acts/22#v3)**  *[[19:33](https://www.youtube.com/watch?v=DR1VFckRviU&t=1173s)]*
 
 > <sup>[3](/bible/acts/22#v3)</sup> I am verily a man which am a Jew, born in Tarsus, a city in Cilicia, yet brought up in this city at the feet of Gamaliel, and taught according to the perfect manner of the law of the fathers, and was zealous toward God, as ye all are this day.
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "persecution", "sabbath", "th
 
 <div class="reading">
 
-Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com/watch?v=DR1VFckRviU&t=1385s)]*
+Reading from Definition of zealous, on screen  *[[23:18](https://www.youtube.com/watch?v=DR1VFckRviU&t=1398s)]*
 
 > Filled with or showing a strong and energetic desire to get something done or see something succeed.
 
@@ -110,7 +110,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 </div>
 
 
-**[Acts 5:34-37](/bible/acts/5#v34)**  *[[24:53](https://www.youtube.com/watch?v=DR1VFckRviU&t=1493s)]*
+**[Acts 5:34-37](/bible/acts/5#v34)**  *[[25:39](https://www.youtube.com/watch?v=DR1VFckRviU&t=1539s)]*
 
 > <sup>[34](/bible/acts/5#v34)</sup> Then stood there up one in the council, a Pharisee, named Gamaliel, a doctor of the law, had in reputation among all the people, and commanded to put the apostles forth a little space;
 
@@ -135,9 +135,9 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - After this man rose up Judas of Galilee: There's another brother who was up. His name was Judas of Galilee. He also perished.
 
 
-*[[30:15](https://www.youtube.com/watch?v=DR1VFckRviU&t=1815s)]* **God is building a government** — You know what's wrong with all of us? We don't understand what government mean. When you talk about government, you talk about structure, you talk about order. When we come in Israel, we look at God structure, we don't look at it as a government. Just go back Moses' time: God start a government in the wilderness under Moses. Moses as the head of that government. Every single man who come against that government, God killed them. God is building a government. You don't leave and say, I'm going to start my own government. What is that guy named, Korah, in the wilderness, have a lot of men follow him. God killed each and every single one of them. When you look at IUIC, this is a government, whether you want to believe or not. And I'm telling you, brother, sister, if you don't want to follow all of the structures, here is the door. Please leave. We better off without you.
+*[[32:39](https://www.youtube.com/watch?v=DR1VFckRviU&t=1959s)]* **God is building a government** — You know what's wrong with all of us? We don't understand what government mean. When you talk about government, you talk about structure, you talk about order. When we come in Israel, we look at God structure, we don't look at it as a government. Just go back Moses' time: God start a government in the wilderness under Moses. Moses as the head of that government. Every single man who come against that government, God killed them. God is building a government. You don't leave and say, I'm going to start my own government. What is that guy named, Korah, in the wilderness, have a lot of men follow him. God killed each and every single one of them. When you look at IUIC, this is a government, whether you want to believe or not. And I'm telling you, brother, sister, if you don't want to follow all of the structures, here is the door. Please leave. We better off without you.
 
-**[Acts 5:38-40](/bible/acts/5#v38)**  *[[33:50](https://www.youtube.com/watch?v=DR1VFckRviU&t=2030s)]*
+**[Acts 5:38-40](/bible/acts/5#v38)**  *[[34:29](https://www.youtube.com/watch?v=DR1VFckRviU&t=2069s)]*
 
 > <sup>[38](/bible/acts/5#v38)</sup> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought:
 
@@ -156,7 +156,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - And when they had called the apostles, and beaten them: Let me tell you, when you go after God prophets, you're fighting against God. You ain't gonna win. Your arm is too short.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[36:32](https://www.youtube.com/watch?v=DR1VFckRviU&t=2192s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[37:23](https://www.youtube.com/watch?v=DR1VFckRviU&t=2243s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -165,7 +165,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Which had been brought up with Herod the tetrarch: So Herod also learned the law. Herod convert into the law. I'm going somewhere with that.
 
 
-**[Philippians 3:6](/bible/philippians/3#v6)**  *[[37:33](https://www.youtube.com/watch?v=DR1VFckRviU&t=2253s)]*
+**[Philippians 3:6](/bible/philippians/3#v6)**  *[[38:23](https://www.youtube.com/watch?v=DR1VFckRviU&t=2303s)]*
 
 > <sup>[6](/bible/philippians/3#v6)</sup> Concerning zeal, persecuting the church; touching the righteousness which is in the law, blameless.
 
@@ -174,7 +174,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Touching the righteousness which is in the law, blameless: He was killing the righteous. These men that was followed, they were blameless, but Paul was persecuting them. Paul did not have an understanding of Christ. Christ was actually the one that Moses was talking about, the prophet was talking about. At that time, he didn't have an understanding of it.
 
 
-**[John 16:1-2](/bible/john/16#v1)**  *[[38:42](https://www.youtube.com/watch?v=DR1VFckRviU&t=2322s)]*
+**[John 16:1-2](/bible/john/16#v1)**  *[[39:24](https://www.youtube.com/watch?v=DR1VFckRviU&t=2364s)]*
 
 > <sup>[1](/bible/john/16#v1)</sup> These things have I spoken unto you, that ye should not be offended.
 
@@ -185,7 +185,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Whosoever killeth you will think that he doeth God service: That's what Paul thought. Paul thought by killing the believers he was doing God's service. But later on Paul said, wait a minute, what I'm doing? Paul thought he was doing God's service. The Pharisees thought they were doing God service by killing the believers of Christ.
 
 
-**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[40:32](https://www.youtube.com/watch?v=DR1VFckRviU&t=2432s)]*
+**[Matthew 24:9-10](/bible/matthew/24#v9)**  *[[40:44](https://www.youtube.com/watch?v=DR1VFckRviU&t=2444s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
@@ -200,7 +200,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - And then shall many be offended, and shall betray one another: They're going to betray one another. We see that happen in IUIC: betrayed one another. That's that Judas Iscariot spirit. They're still among us today, believe it or not.
 
 
-**[Acts 7:59-60](/bible/acts/7#v59)**  *[[45:53](https://www.youtube.com/watch?v=DR1VFckRviU&t=2753s)]*
+**[Acts 7:59-60](/bible/acts/7#v59)**  *[[46:46](https://www.youtube.com/watch?v=DR1VFckRviU&t=2806s)]*
 
 > <sup>[59](/bible/acts/7#v59)</sup> And they stoned Stephen, calling upon God, and saying, Lord Jesus, receive my spirit.
 
@@ -213,14 +213,14 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - And when he had said this, he fell asleep: He died.
 
 
-**[Acts 7:58](/bible/acts/7#v58)**  *[[48:55](https://www.youtube.com/watch?v=DR1VFckRviU&t=2935s)]*
+**[Acts 7:58](/bible/acts/7#v58)**  *[[49:27](https://www.youtube.com/watch?v=DR1VFckRviU&t=2967s)]*
 
 > <sup>[58](/bible/acts/7#v58)</sup> And cast him out of the city, and stoned him: and the witnesses laid down their clothes at a young man’s feet, whose name was Saul.
 
 - The witnesses laid down their clothes at a young man's feet, whose name was Saul: So Saul, which is Paul, he was there in Stephen death. Remember what he said? Paul said, I persecuted the church because of the zeal that I have, right? So he participated in that young man death. In other words, Paul was a conspirator in the death of Stephen.
 
 
-**[Acts 9:1-2](/bible/acts/9#v1)**  *[[50:07](https://www.youtube.com/watch?v=DR1VFckRviU&t=3007s)]*
+**[Acts 9:1-2](/bible/acts/9#v1)**  *[[50:10](https://www.youtube.com/watch?v=DR1VFckRviU&t=3010s)]*
 
 > <sup>[1](/bible/acts/9#v1)</sup> And Saul, yet breathing out threatenings and slaughter against the disciples of the Lord, went unto the high priest,
 
@@ -235,7 +235,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - He might bring them bound unto Jerusalem: That's how much hate Paul had for those who was the follower of Christ. He didn't know any better, just like some of us today. But now we come to the knowledge of the truth. Now we ask for forgiveness: Lord, forgive me, I did not know, have mercy upon me. So now, Lord, I'm going to do whatever it takes to follow you.
 
 
-**[Acts 22:4](/bible/acts/22#v4)**  *[[51:55](https://www.youtube.com/watch?v=DR1VFckRviU&t=3115s)]*
+**[Acts 22:4](/bible/acts/22#v4)**  *[[52:32](https://www.youtube.com/watch?v=DR1VFckRviU&t=3152s)]*
 
 > <sup>[4](/bible/acts/22#v4)</sup> And I persecuted this way unto the death, binding and delivering into prisons both men and women.
 
@@ -244,9 +244,9 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Binding and delivering into prisons both men and women: Paul wasn't just arresting, killing the men. He was also doing that to the women, to the sisters. When the persecution coming in America, yes, it's going to be hard on the brothers, but guess what, sister, you're going to get persecuted too. When you look at the Northern Kingdom, some of them actually think that because they light skin they're going to get away. No, you're just a light-skinned. The persecution is going to come for all of us. Sisters got to get their mind right, because some sisters not gonna be able to take it. They're gonna go back in the world.
 
 
-*[[54:27](https://www.youtube.com/watch?v=DR1VFckRviU&t=3267s)]* **Have a backup plan** — You know what I would suggest for every sister in IUIC? I would suggest you sisters take a trip outside of America. Go to some place in Africa, some place in the Caribbean, and don't go to those fancy hotel either. Because there's a scripture: Christ said, when they persecute you in this city, run to the next city. He was saying eventually some of us, we're gonna have to leave America.
+*[[54:25](https://www.youtube.com/watch?v=DR1VFckRviU&t=3265s)]* **Have a backup plan** — You know what I would suggest for every sister in IUIC? I would suggest you sisters take a trip outside of America. Go to some place in Africa, some place in the Caribbean, and don't go to those fancy hotel either. Because there's a scripture: Christ said, when they persecute you in this city, run to the next city. He was saying eventually some of us, we're gonna have to leave America.
 
-**[Acts 26:9-11](/bible/acts/26#v9)**  *[[1:01:03](https://www.youtube.com/watch?v=DR1VFckRviU&t=3663s)]*
+**[Acts 26:9-11](/bible/acts/26#v9)**  *[[1:01:13](https://www.youtube.com/watch?v=DR1VFckRviU&t=3673s)]*
 
 > <sup>[9](/bible/acts/26#v9)</sup> I verily thought with myself, that I ought to do many things contrary to the name of Jesus of Nazareth.
 
@@ -269,7 +269,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - I persecuted them even unto strange cities: Paul said, I was so mad with them, I persecuted them even to strange city. He was going city to city.
 
 
-**[Proverbs 8:36](/bible/proverbs/8#v36)**  *[[1:04:41](https://www.youtube.com/watch?v=DR1VFckRviU&t=3881s)]*
+**[Proverbs 8:36](/bible/proverbs/8#v36)**  *[[1:05:29](https://www.youtube.com/watch?v=DR1VFckRviU&t=3929s)]*
 
 > <sup>[36](/bible/proverbs/8#v36)</sup> But he that sinneth against me wrongeth his own soul: all they that hate me love death.
 
@@ -278,7 +278,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - All they that hate me love death: If you hate God, you love death. Some of you have bodies, just like Paul had bodies. If you are selling drugs to people, you got bodies. You have blood in your hand, just like Paul had blood in his hand. Some of you should have been dead long time ago. Now you got a second chance to get it right. Paul start teaching the gospel. Paul used that second chance.
 
 
-**[Acts 9:3-5](/bible/acts/9#v3)**  *[[1:07:25](https://www.youtube.com/watch?v=DR1VFckRviU&t=4045s)]*
+**[Acts 9:3-5](/bible/acts/9#v3)**  *[[1:08:18](https://www.youtube.com/watch?v=DR1VFckRviU&t=4098s)]*
 
 > <sup>[3](/bible/acts/9#v3)</sup> And as he journeyed, he came near Damascus: and suddenly there shined round about him a light from heaven:
 >
@@ -293,7 +293,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - It is hard for thee to kick against the pricks: Paul, your arm is too short. So when Paul was persecuting the believers, Paul was actually persecuting Christ. Paul was fighting against Christ all this time. He didn't know. In his mind he's thinking he was doing God work, because he had a zeal for the law.
 
 
-**[1 Timothy 1:12-13](/bible/1-timothy/1#v12)**  *[[1:09:21](https://www.youtube.com/watch?v=DR1VFckRviU&t=4161s)]*
+**[1 Timothy 1:12-13](/bible/1-timothy/1#v12)**  *[[1:10:03](https://www.youtube.com/watch?v=DR1VFckRviU&t=4203s)]*
 
 > <sup>[12](/bible/1-timothy/1#v12)</sup> And I thank Christ Jesus our Lord, who hath enabled me, for that he counted me faithful, putting me into the ministry;
 
@@ -316,7 +316,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Because I did it ignorantly in unbelief: Because Paul said, I did not know any better. Those other scriptures was actually talk about Christ. He was the one. That's the black Messiah. Moses spoke about him; the prophet, King David, King Solomon, the prophets spoke about him. Christ is the one. And guess what, brothers? Paul started going hard. Guess what, brothers: try to go hard, because Paul went hard.
 
 
-**[Galatians 1:12-14](/bible/galatians/1#v12)**  *[[1:13:14](https://www.youtube.com/watch?v=DR1VFckRviU&t=4394s)]*
+**[Galatians 1:12-14](/bible/galatians/1#v12)**  *[[1:14:10](https://www.youtube.com/watch?v=DR1VFckRviU&t=4450s)]*
 
 > <sup>[12](/bible/galatians/1#v12)</sup> For I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ.
 
@@ -337,7 +337,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Of the traditions of my fathers: The tradition of the fathers: the law, the prophets, Moses, the law. That's what he's talking about.
 
 
-**[2 Corinthians 11:22-28](/bible/2-corinthians/11#v22)**  *[[1:18:21](https://www.youtube.com/watch?v=DR1VFckRviU&t=4701s)]*
+**[2 Corinthians 11:22-28](/bible/2-corinthians/11#v22)**  *[[1:18:40](https://www.youtube.com/watch?v=DR1VFckRviU&t=4720s)]*
 
 > <sup>[22](/bible/2-corinthians/11#v22)</sup> Are they Hebrews? so am I. Are they Israelites? so am I. Are they the seed of Abraham? so am I.
 
@@ -380,14 +380,14 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 > <sup>[28](/bible/2-corinthians/11#v28)</sup> Beside those things that are without, that which cometh upon me daily, the care of all the churches.
 
 
-**[Galatians 1:12](/bible/galatians/1#v12)**  *[[1:36:17](https://www.youtube.com/watch?v=DR1VFckRviU&t=5777s)]*
+**[Galatians 1:12](/bible/galatians/1#v12)**  *[[1:36:57](https://www.youtube.com/watch?v=DR1VFckRviU&t=5817s)]*
 
 > <sup>[12](/bible/galatians/1#v12)</sup> For I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ.
 
 - For I neither received it of man, neither was I taught it: The gospel I receive, I didn't receive it of men. But wait a minute, Paul didn't walk with Christ. But Paul said, this understanding of Christ I have, he taught it to me himself. I didn't get my understanding from no man. I get it from Christ himself.
 
 
-**[Galatians 1:15-18](/bible/galatians/1#v15)**  *[[1:38:04](https://www.youtube.com/watch?v=DR1VFckRviU&t=5884s)]*
+**[Galatians 1:15-18](/bible/galatians/1#v15)**  *[[1:38:30](https://www.youtube.com/watch?v=DR1VFckRviU&t=5910s)]*
 
 > <sup>[15](/bible/galatians/1#v15)</sup> But when it pleased God, who separated me from my mother’s womb, and called me by his grace,
 
@@ -404,7 +404,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Then after three years: So Paul was there for three years.
 
 
-**[Acts 9:26-27](/bible/acts/9#v26)**  *[[1:41:25](https://www.youtube.com/watch?v=DR1VFckRviU&t=6085s)]*
+**[Acts 9:26-27](/bible/acts/9#v26)**  *[[1:41:19](https://www.youtube.com/watch?v=DR1VFckRviU&t=6079s)]*
 
 > <sup>[26](/bible/acts/9#v26)</sup> And when Saul was come to Jerusalem, he assayed to join himself to the disciples: but they were all afraid of him, and believed not that he was a disciple.
 
@@ -419,7 +419,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - And how he had preached boldly at Damascus in the name of Jesus: So Barnabas said, I see how this man teach in the name of Jesus, so don't be afraid of him. He's a believer. He's one of the chosen vessels.
 
 
-**[Acts 9:11-12](/bible/acts/9#v11)**  *[[1:46:29](https://www.youtube.com/watch?v=DR1VFckRviU&t=6389s)]*
+**[Acts 9:11-12](/bible/acts/9#v11)**  *[[1:46:26](https://www.youtube.com/watch?v=DR1VFckRviU&t=6386s)]*
 
 > <sup>[11](/bible/acts/9#v11)</sup> And the Lord said unto him, Arise, and go into the street which is called Straight, and enquire in the house of Judas for one called Saul, of Tarsus: for, behold, he prayeth,
 
@@ -432,7 +432,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - That he might receive his sight: So Christ sent Ananias to lay hand on Saul so he can receive his sight, because remember, when he fall off the horse, he become blind.
 
 
-**[Acts 9:15](/bible/acts/9#v15)**  *[[1:47:25](https://www.youtube.com/watch?v=DR1VFckRviU&t=6445s)]*
+**[Acts 9:15](/bible/acts/9#v15)**  *[[1:47:43](https://www.youtube.com/watch?v=DR1VFckRviU&t=6463s)]*
 
 > <sup>[15](/bible/acts/9#v15)</sup> But the Lord said unto him, Go thy way: for he is a chosen vessel unto me, to bear my name before the Gentiles, and kings, and the children of Israel:
 
@@ -441,7 +441,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - To bear my name before the Gentiles, and kings, and the children of Israel: Christ said, I have a mission for Paul. I want him to go to the Gentile to teach. If you said the book of Paul don't matter, the word of Christ don't matter either, because Christ said he is a chosen vessel. You might as well move the whole bible. This is the foolishness of this, and they call themselves Israelite.
 
 
-**[John 7:14-15](/bible/john/7#v14)**  *[[1:49:33](https://www.youtube.com/watch?v=DR1VFckRviU&t=6573s)]*
+**[John 7:14-15](/bible/john/7#v14)**  *[[1:50:31](https://www.youtube.com/watch?v=DR1VFckRviU&t=6631s)]*
 
 > <sup>[14](/bible/john/7#v14)</sup> Now about the midst of the feast Jesus went up into the temple, and taught.
 >
@@ -450,14 +450,14 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - How knoweth this man letters, having never learned: The Jews marvel and say what to Christ? How knoweth this man letters? The letters talk about the prophets, Moses, the prophets. Because Christ never learned. Christ never went learn from the prophets. Paul said the same thing. Christ taught Paul himself. Paul make sure he said that: hey, listen, I didn't learn, I didn't sit with no man to teach me this. I sit with Christ himself. Christ taught him this himself.
 
 
-**[Acts 14:19](/bible/acts/14#v19)**  *[[1:53:08](https://www.youtube.com/watch?v=DR1VFckRviU&t=6788s)]*
+**[Acts 14:19](/bible/acts/14#v19)**  *[[1:53:48](https://www.youtube.com/watch?v=DR1VFckRviU&t=6828s)]*
 
 > <sup>[19](/bible/acts/14#v19)</sup> And there came thither certain Jews from Antioch and Iconium, who persuaded the people, and, having stoned Paul, drew him out of the city, supposing he had been dead.
 
 - Who persuaded the people, and, having stoned Paul: They persuaded people, and they stoned Saul, and Saul actually die. That's another class. That's another class. So he got stoned for the gospel.
 
 
-**[Acts 26:22](/bible/acts/26#v22)**  *[[1:55:55](https://www.youtube.com/watch?v=DR1VFckRviU&t=6955s)]*
+**[Acts 26:22](/bible/acts/26#v22)**  *[[1:56:54](https://www.youtube.com/watch?v=DR1VFckRviU&t=7014s)]*
 
 > <sup>[22](/bible/acts/26#v22)</sup> Having therefore obtained help of God, I continue unto this day, witnessing both to small and great, saying none other things than those which the prophets and Moses did say should come:
 
@@ -466,7 +466,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Saying none other things than those which the prophets and Moses did say should come: Paul said, I did not teach none other thing but what? Those which the prophets and Moses did say should come. He said, I did not come with my own doctrine. The only thing I was teaching was the law of Moses and what the prophet said. When Paul was teaching, there was nothing called New Testament. I think that's what Christians forget: there was no such thing as the New Testament.
 
 
-**[Romans 16:25-26](/bible/romans/16#v25)**  *[[1:58:31](https://www.youtube.com/watch?v=DR1VFckRviU&t=7111s)]*
+**[Romans 16:25-26](/bible/romans/16#v25)**  *[[1:59:08](https://www.youtube.com/watch?v=DR1VFckRviU&t=7148s)]*
 
 > <sup>[25](/bible/romans/16#v25)</sup> Now to him that is of power to stablish you according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret since the world began,
 
@@ -479,14 +479,14 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - And by the scriptures of the prophets: By the prophet teaching the law. We hear it, we say, this is me. If Bishop wasn't teaching, we probably would not be here today. The deacons, the captains, if it wasn't in the street teaching, you probably would not be here today. But when you were hearing it, you said, this is me. No doubt this is talking about me.
 
 
-**[Romans 15:20](/bible/romans/15#v20)**  *[[2:01:45](https://www.youtube.com/watch?v=DR1VFckRviU&t=7305s)]*
+**[Romans 15:20](/bible/romans/15#v20)**  *[[2:02:11](https://www.youtube.com/watch?v=DR1VFckRviU&t=7331s)]*
 
 > <sup>[20](/bible/romans/15#v20)</sup> Yea, so have I strived to preach the gospel, not where Christ was named, lest I should build upon another man’s foundation:
 
 - Lest I should build upon another man's foundation: So Paul said, I strive to teach the gospel, but at the same time I don't want to build another man foundation.
 
 
-**[1 Timothy 2:7](/bible/1-timothy/2#v7)**  *[[2:02:00](https://www.youtube.com/watch?v=DR1VFckRviU&t=7320s)]*
+**[1 Timothy 2:7](/bible/1-timothy/2#v7)**  *[[2:02:44](https://www.youtube.com/watch?v=DR1VFckRviU&t=7364s)]*
 
 > <sup>[7](/bible/1-timothy/2#v7)</sup> Whereunto I am ordained a preacher, and an apostle, (I speak the truth in Christ, and lie not;) a teacher of the Gentiles in faith and verity.
 
@@ -499,14 +499,14 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - A teacher of the Gentiles in faith and verity: You know why Paul was a teacher of the Gentile, the Northern Kingdom? Paul was the only apostle who speak different languages, because remember, the 12 tribes scatter. The other apostles was focused on the Southern Kingdom, but Paul was specifically sent to the Northern Kingdom, because Paul speak different language. That's why Paul keep going to all these places: the church of Corinth, Galatia, Ephesus, Thessalonica. Paul was a bad brother. Instead of criticize Paul, why don't you try to be like Paul? Paul was deep.
 
 
-**[Acts 22:25](/bible/acts/22#v25)**  *[[2:06:29](https://www.youtube.com/watch?v=DR1VFckRviU&t=7589s)]*
+**[Acts 22:25](/bible/acts/22#v25)**  *[[2:07:28](https://www.youtube.com/watch?v=DR1VFckRviU&t=7648s)]*
 
 > <sup>[25](/bible/acts/22#v25)</sup> And as they bound him with thongs, Paul said unto the centurion that stood by, Is it lawful for you to scourge a man that is a Roman, and uncondemned?
 
 - Is it lawful for you to scourge a man that is a Roman, and uncondemned: Paul was an Israelite with a Roman citizenship. He was not a Roman. Just like some of you negroes today: you are an American citizen; that does not make you an American. You are an Israelite with an American citizenship. For you to call yourself an American, you have to come here freely. You was bound and chained. You was forced to come here. You got to follow the bloodline. Paul was an Israelite with a Roman citizenship, and let me tell you, Paul used that thing wisely.
 
 
-**[2 Timothy 4:5-8](/bible/2-timothy/4#v5)**  *[[2:10:09](https://www.youtube.com/watch?v=DR1VFckRviU&t=7809s)]*
+**[2 Timothy 4:5-8](/bible/2-timothy/4#v5)**  *[[2:10:31](https://www.youtube.com/watch?v=DR1VFckRviU&t=7831s)]*
 
 > <sup>[5](/bible/2-timothy/4#v5)</sup> But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry.
 
@@ -535,7 +535,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 - Henceforth there is laid up for me a crown of righteousness: You hear what he say? Paul said, that crown is not only for me only, but for those that keep the faith. There's a crown waiting for each and every one of us.
 
 
-**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[2:14:35](https://www.youtube.com/watch?v=DR1VFckRviU&t=8075s)]*
+**[2 Peter 3:15-16](/bible/2-peter/3#v15)**  *[[2:15:15](https://www.youtube.com/watch?v=DR1VFckRviU&t=8115s)]*
 
 > <sup>[15](/bible/2-peter/3#v15)</sup> And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you;
 >
@@ -550,7 +550,7 @@ Reading from Definition of zealous, on screen  *[[23:05](https://www.youtube.com
 
 ## In Closing
 
-*[[2:16:43](https://www.youtube.com/watch?v=DR1VFckRviU&t=8203s)]* So brothers, when I say never give up, never give in. Never give up, never give in. Stay in this to the end, no matter what happen. Israel, shalom. We love you. Happy Sabbath.
+*[[2:17:09](https://www.youtube.com/watch?v=DR1VFckRviU&t=8229s)]* So brothers, when I say never give up, never give in. Never give up, never give in. Stay in this to the end, no matter what happen. Israel, shalom. We love you. Happy Sabbath.
 
 ---
 

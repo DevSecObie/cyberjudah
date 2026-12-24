@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "false-religion", "idolatry", "sexual-purity", "
 
 ## Introduction
 
-*[[12:52](https://www.youtube.com/watch?v=cvZF6nREScM&t=772s)]* Shalom, shalom. How you sisters doing this Sabbath day? Brothers, how are y'all doing this Sabbath? All praises. We say shalom to all, and to the brothers and sisters online we say shalom. Today we're gonna go over topic: understanding the Christian faith. We're going to understand the Christian faith. I would open up with the article of selection, from the Christian apologetics. So this is from the Christian apologetics website. They are discussing something they term legalism.
+*[[13:57](https://www.youtube.com/watch?v=cvZF6nREScM&t=837s)]* Shalom, shalom. How you sisters doing this Sabbath day? Brothers, how are y'all doing this Sabbath? All praises. We say shalom to all, and to the brothers and sisters online we say shalom. Today we're gonna go over topic: understanding the Christian faith. We're going to understand the Christian faith. I would open up with the article of selection, from the Christian apologetics. So this is from the Christian apologetics website. They are discussing something they term legalism.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from An article on legalism, from a Christian apologetics website  *[[14:56](https://www.youtube.com/watch?v=cvZF6nREScM&t=896s)]*
+Reading from An article on legalism, from a Christian apologetics website  *[[15:14](https://www.youtube.com/watch?v=cvZF6nREScM&t=914s)]*
 
 > Legalism is do-it-yourself religion, a sprawling system with countless permutations, all sharing one core belief: self-effort saves. This is the natural religion of the flesh.
 
@@ -40,20 +40,20 @@ Reading from An article on legalism, from a Christian apologetics website  *[[14
 </div>
 
 
-**[Genesis 4:4](/bible/genesis/4#v4)**  *[[16:44](https://www.youtube.com/watch?v=cvZF6nREScM&t=1004s)]*
+**[Genesis 4:4](/bible/genesis/4#v4)**  *[[17:23](https://www.youtube.com/watch?v=cvZF6nREScM&t=1043s)]*
 
 > <sup>[4](/bible/genesis/4#v4)</sup> And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the Lord had respect unto Abel and to his offering:
 
 - And the Lord had respect: So you notice, see, this is how they try to be slick. They said we can't use Abel as an example because we'll cut ourselves, but let's use Cain. So beware of these Christian apologetics.
 
 
-*[[17:36](https://www.youtube.com/watch?v=cvZF6nREScM&t=1056s)]* **In The News: T.D. Jakes, the first five minutes of a sermon on Galatians 4: the first-century church, the law, and the Gentiles** — I want to go to my best friend in the world, TD Jakes. I just love this brother. Well, alrighty then. So he said a whole lot of nothing. I'm gonna explain to you. So in other words, we ain't got to keep the commandments: that's number one. We're gonna deal with that. Point number one: do we have to keep the law, do we have to keep the commandments? Point two: who are the Gentiles? That's the world's confusion. Two points right there.
+*[[18:02](https://www.youtube.com/watch?v=cvZF6nREScM&t=1082s)]* **In The News: T.D. Jakes, the first five minutes of a sermon on Galatians 4: the first-century church, the law, and the Gentiles** — I want to go to my best friend in the world, TD Jakes. I just love this brother. Well, alrighty then. So he said a whole lot of nothing. I'm gonna explain to you. So in other words, we ain't got to keep the commandments: that's number one. We're gonna deal with that. Point number one: do we have to keep the law, do we have to keep the commandments? Point two: who are the Gentiles? That's the world's confusion. Two points right there.
 
-*[[23:25](https://www.youtube.com/watch?v=cvZF6nREScM&t=1405s)]* Now they like to throw the word Christianity in there. The word Christianity is not found in the Bible. This is what I'm saying: the word Christianity is not in the Bible. The word Christian is in the Bible only three times.
+*[[23:37](https://www.youtube.com/watch?v=cvZF6nREScM&t=1417s)]* Now they like to throw the word Christianity in there. The word Christianity is not found in the Bible. This is what I'm saying: the word Christianity is not in the Bible. The word Christian is in the Bible only three times.
 
 <div class="reading">
 
-Reading from The etymology of the name Christian (on screen)  *[[24:20](https://www.youtube.com/watch?v=cvZF6nREScM&t=1460s)]*
+Reading from The etymology of the name Christian (on screen)  *[[24:31](https://www.youtube.com/watch?v=cvZF6nREScM&t=1471s)]*
 
 > The name Christian. Summary meaning: of the anointment, of the anointed.
 
@@ -79,16 +79,16 @@ Strong's Hebrew and Greek dictionaries
 </div>
 
 
-*[[26:04](https://www.youtube.com/watch?v=cvZF6nREScM&t=1564s)]* So before we get to that, I want to start with Christ himself, the anointed himself, because if you notice what Christians tend to do when they don't want to keep the law: who's the first person they run to? Paul. Always. And I'mma show the origin of that goes back to Roman Catholicism.
+*[[26:07](https://www.youtube.com/watch?v=cvZF6nREScM&t=1567s)]* So before we get to that, I want to start with Christ himself, the anointed himself, because if you notice what Christians tend to do when they don't want to keep the law: who's the first person they run to? Paul. Always. And I'mma show the origin of that goes back to Roman Catholicism.
 
-**[Matthew 19:17](/bible/matthew/19#v17)**  *[[26:04](https://www.youtube.com/watch?v=cvZF6nREScM&t=1564s)]*
+**[Matthew 19:17](/bible/matthew/19#v17)**  *[[27:24](https://www.youtube.com/watch?v=cvZF6nREScM&t=1644s)]*
 
 > <sup>[17](/bible/matthew/19#v17)</sup> And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
 
 - but if thou wilt enter into life: That's why Christianity said that we don't want the gospels with Christ speaking. They said most people don't study Paul, so we can bedazzle you with our foolishness.
 
 
-**[Matthew 19:18](/bible/matthew/19#v18)**  *[[27:55](https://www.youtube.com/watch?v=cvZF6nREScM&t=1675s)]*
+**[Matthew 19:18](/bible/matthew/19#v18)**  *[[28:04](https://www.youtube.com/watch?v=cvZF6nREScM&t=1684s)]*
 
 > <sup>[18](/bible/matthew/19#v18)</sup> He saith unto him, Which? Jesus said, Thou shalt do no murder, Thou shalt not commit adultery, Thou shalt not steal, Thou shalt not bear false witness,
 
@@ -105,7 +105,7 @@ Strong's Hebrew and Greek dictionaries
     So what Christ is doing is going back to the law and showing and teaching us: these are some of the things we have to do to gain eternal life.
 
 
-**[Matthew 19:19](/bible/matthew/19#v19)**  *[[29:50](https://www.youtube.com/watch?v=cvZF6nREScM&t=1790s)]*
+**[Matthew 19:19](/bible/matthew/19#v19)**  *[[30:12](https://www.youtube.com/watch?v=cvZF6nREScM&t=1812s)]*
 
 > <sup>[19](/bible/matthew/19#v19)</sup> Honour thy father and thy mother: and, Thou shalt love thy neighbour as thyself.
 
@@ -118,7 +118,7 @@ Strong's Hebrew and Greek dictionaries
     Notice, your neighbor is the children of your people. It's not the Greco-Roman Empire, it's not the Chinese, it's not the Japanese. It's the children of your people. What was Christ teaching with that one? Solidarity. Unity amongst the race.
 
 
-**[Matthew 19:20-21](/bible/matthew/19#v20)**  *[[31:43](https://www.youtube.com/watch?v=cvZF6nREScM&t=1903s)]*
+**[Matthew 19:20-21](/bible/matthew/19#v20)**  *[[31:39](https://www.youtube.com/watch?v=cvZF6nREScM&t=1899s)]*
 
 > <sup>[20](/bible/matthew/19#v20)</sup> The young man saith unto him, All these things have I kept from my youth up: what lack I yet?
 
@@ -139,14 +139,14 @@ Strong's Hebrew and Greek dictionaries
     And a Prophet is Christ. That's what it's talking about. Not Joshua, it's talking about Christ. Meaning I will kill him. If you don't listen to him, whoever doesn't listen to Christ, I will kill you.
 
 
-**[Matthew 19:22](/bible/matthew/19#v22)**  *[[36:16](https://www.youtube.com/watch?v=cvZF6nREScM&t=2176s)]*
+**[Matthew 19:22](/bible/matthew/19#v22)**  *[[36:29](https://www.youtube.com/watch?v=cvZF6nREScM&t=2189s)]*
 
 > <sup>[22](/bible/matthew/19#v22)</sup> But when the young man heard that saying, he went away sorrowful: for he had great possessions.
 
 - he went away sorrowful: for he had great possessions: He could have helped the ministry that Christ was pushing. He didn't want to. That was not in his mind, to help the ministry that Christ was teaching.
 
 
-**[Galatians 2:14](/bible/galatians/2#v14)**  *[[37:55](https://www.youtube.com/watch?v=cvZF6nREScM&t=2275s)]*
+**[Galatians 2:14](/bible/galatians/2#v14)**  *[[39:21](https://www.youtube.com/watch?v=cvZF6nREScM&t=2361s)]*
 
 > <sup>[14](/bible/galatians/2#v14)</sup> But when I saw that they walked not uprightly according to the truth of the gospel, I said unto Peter before them all, If thou, being a Jew, livest after the manner of Gentiles, and not as do the Jews, why compellest thou the Gentiles to live as do the Jews?
 
@@ -168,14 +168,14 @@ Reading from A Bible dictionary, on Gentiles  *[[40:32](https://www.youtube.com/
 </div>
 
 
-**[2 Kings 3:14](/bible/2-kings/3#v14)**  *[[41:44](https://www.youtube.com/watch?v=cvZF6nREScM&t=2504s)]*
+**[2 Kings 3:14](/bible/2-kings/3#v14)**  *[[43:14](https://www.youtube.com/watch?v=cvZF6nREScM&t=2594s)]*
 
 > <sup>[14](/bible/2-kings/3#v14)</sup> And Elisha said, As the Lord of hosts liveth, before whom I stand, surely, were it not that I regard the presence of Jehoshaphat the king of Judah, I would not look toward thee, nor see thee.
 
 - were it not that I regard: He said if it wasn't for the king of Judah, I wouldn't even look at you. That's how much hatred there was between the two kingdoms. There was always a problem, because northern kingdom went into idolatry.
 
 
-**[Acts 10:1](/bible/acts/10#v1)**  *[[43:31](https://www.youtube.com/watch?v=cvZF6nREScM&t=2611s)]*
+**[Acts 10:1](/bible/acts/10#v1)**  *[[44:32](https://www.youtube.com/watch?v=cvZF6nREScM&t=2672s)]*
 
 > <sup>[1](/bible/acts/10#v1)</sup> There was a certain man in Cesarea called Cornelius, a centurion of the band called the Italian band,
 
@@ -190,7 +190,7 @@ Reading from A Bible dictionary, on Gentiles  *[[40:32](https://www.youtube.com/
 
 <div class="reading">
 
-Reading from A definition of centurion (on screen)  *[[46:30](https://www.youtube.com/watch?v=cvZF6nREScM&t=2790s)]*
+Reading from A definition of centurion (on screen)  *[[47:23](https://www.youtube.com/watch?v=cvZF6nREScM&t=2843s)]*
 
 > Definition of centurion: an officer commanding a Roman century.
 
@@ -199,7 +199,7 @@ Reading from A definition of centurion (on screen)  *[[46:30](https://www.youtub
 </div>
 
 
-**[Luke 3:14](/bible/luke/3#v14)**  *[[47:45](https://www.youtube.com/watch?v=cvZF6nREScM&t=2865s)]*
+**[Luke 3:14](/bible/luke/3#v14)**  *[[47:52](https://www.youtube.com/watch?v=cvZF6nREScM&t=2872s)]*
 
 > <sup>[14](/bible/luke/3#v14)</sup> And the soldiers likewise demanded of him, saying, And what shall we do? And he said unto them, Do violence to no man, neither accuse any falsely; and be content with your wages.
 
@@ -208,7 +208,7 @@ Reading from A definition of centurion (on screen)  *[[46:30](https://www.youtub
 
 <div class="reading">
 
-Reading from *Israel Redivivus*  *[[51:24](https://www.youtube.com/watch?v=cvZF6nREScM&t=3084s)]*
+Reading from *Israel Redivivus*  *[[52:40](https://www.youtube.com/watch?v=cvZF6nREScM&t=3160s)]*
 
 > Thus Saint Paul found great numbers of them in all the cities of Greece
 
@@ -233,7 +233,7 @@ Reading from *Israel Redivivus*  *[[51:24](https://www.youtube.com/watch?v=cvZF6
 
 <div class="reading">
 
-Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/watch?v=cvZF6nREScM&t=3318s)]*
+Reading from *Israel Redivivus*, continued  *[[55:15](https://www.youtube.com/watch?v=cvZF6nREScM&t=3315s)]*
 
 > It has however already been shown that this is quite antithetical to the manner in which the Greeks and Gentiles respectively are referred to in the Acts of the Apostles and in the epistles
 
@@ -246,7 +246,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 </div>
 
 
-**[Acts 13:46](/bible/acts/13#v46)**  *[[56:07](https://www.youtube.com/watch?v=cvZF6nREScM&t=3367s)]*
+**[Acts 13:46](/bible/acts/13#v46)**  *[[56:57](https://www.youtube.com/watch?v=cvZF6nREScM&t=3417s)]*
 
 > <sup>[46](/bible/acts/13#v46)</sup> Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.
 
@@ -255,14 +255,14 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - lo, we turn to the Gentiles: We turn to northern kingdom. That's what it's saying right there, and I'ma prove that thing furthermore.
 
 
-**[Acts 15:5](/bible/acts/15#v5)**  *[[57:08](https://www.youtube.com/watch?v=cvZF6nREScM&t=3428s)]*
+**[Acts 15:5](/bible/acts/15#v5)**  *[[57:59](https://www.youtube.com/watch?v=cvZF6nREScM&t=3479s)]*
 
 > <sup>[5](/bible/acts/15#v5)</sup> But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses.
 
 - That it was needful to circumcise: So the point is I'm going to show you right here that Cornelius is an Israelite and that we got to keep the commandments. So now when you read the part about the law of Moses, people get confused. They'll say, see, we don't got to do that.
 
 
-**[Acts 15:9-10](/bible/acts/15#v9)**  *[[58:56](https://www.youtube.com/watch?v=cvZF6nREScM&t=3536s)]*
+**[Acts 15:9-10](/bible/acts/15#v9)**  *[[59:03](https://www.youtube.com/watch?v=cvZF6nREScM&t=3543s)]*
 
 > <sup>[9](/bible/acts/15#v9)</sup> And put no difference between us and them, purifying their hearts by faith.
 
@@ -273,14 +273,14 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - why tempt ye God: Now you might ask what is the yoke of bondage. You might ask what is that yoke. As we keep reading it's going to be cleared up, but I don't want to interject on it yet.
 
 
-**[Acts 15:16](/bible/acts/15#v16)**  *[[59:49](https://www.youtube.com/watch?v=cvZF6nREScM&t=3589s)]*
+**[Acts 15:16](/bible/acts/15#v16)**  *[[1:00:54](https://www.youtube.com/watch?v=cvZF6nREScM&t=3654s)]*
 
 > <sup>[16](/bible/acts/15#v16)</sup> After this I will return, and will build again the tabernacle of David, which is fallen down; and I will build again the ruins thereof, and I will set it up:
 
 - the tabernacle of David: What is the tabernacle of David? The 12 tribes of Israel. What happened to it? It fell. It collapsed. There was a split. They were dispersed throughout the earth.
 
 
-**[Amos 9:11-12](/bible/amos/9#v11)**  *[[1:01:27](https://www.youtube.com/watch?v=cvZF6nREScM&t=3687s)]*
+**[Amos 9:11-12](/bible/amos/9#v11)**  *[[1:02:05](https://www.youtube.com/watch?v=cvZF6nREScM&t=3725s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
@@ -293,7 +293,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - and of all the heathen: All the nations which are called by my name, meaning what? They would adopt the names of Jews and Christians.
 
 
-**[Acts 15:17](/bible/acts/15#v17)**  *[[1:03:12](https://www.youtube.com/watch?v=cvZF6nREScM&t=3792s)]*
+**[Acts 15:17](/bible/acts/15#v17)**  *[[1:03:45](https://www.youtube.com/watch?v=cvZF6nREScM&t=3825s)]*
 
 > <sup>[17](/bible/acts/15#v17)</sup> That the residue of men might seek after the Lord, and all the Gentiles, upon whom my name is called, saith the Lord, who doeth all these things.
 
@@ -312,7 +312,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
     First off, you got to ask yourself, how are they going to learn about the feast of tabernacles? We're going to teach them. In fact, we're going to teach them all the law, statutes and commandments of God.
 
 
-**[Acts 15:18-20](/bible/acts/15#v18)**  *[[1:09:19](https://www.youtube.com/watch?v=cvZF6nREScM&t=4159s)]*
+**[Acts 15:18-20](/bible/acts/15#v18)**  *[[1:09:57](https://www.youtube.com/watch?v=cvZF6nREScM&t=4197s)]*
 
 > <sup>[18](/bible/acts/15#v18)</sup> Known unto God are all his works from the beginning of the world.
 >
@@ -327,7 +327,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - pollutions of idols: So TD Jakes, the apologetics, believe you do not have to keep any commandments for the kingdom. Then what is this pollutions of idols that they get abstained from? That's law.
 
 
-**[Exodus 20:4-5](/bible/exodus/20#v4)**  *[[1:11:49](https://www.youtube.com/watch?v=cvZF6nREScM&t=4309s)]*
+**[Exodus 20:4-5](/bible/exodus/20#v4)**  *[[1:11:53](https://www.youtube.com/watch?v=cvZF6nREScM&t=4313s)]*
 
 > <sup>[4](/bible/exodus/20#v4)</sup> Thou shalt not make unto thee any graven image, or any likeness of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth:
 
@@ -338,9 +338,9 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - Thou shalt not bow down thyself: Verse 5 is going to explain verse 4. Is anybody in here bowing down to that painting that we got of Christ? No. Are any of your children bowing down to it and burning candles? No.
 
 
-*[[1:14:19](https://www.youtube.com/watch?v=cvZF6nREScM&t=4459s)]* So remember Christ summed up all the law into: love the Lord your God with all your heart, mind and soul, and love your neighbor as you love yourself. So that first one, love the Lord your God with all your heart, mind and soul, deals with all the laws that pertain to worshiping him. That includes the sabbath, because when you worship an idol they have holy days. Valentine's Day is an idolatrous day in honor of Cupid, the god of love. So don't celebrate God's days, but celebrate the days the white man gave us in slavery?
+*[[1:14:49](https://www.youtube.com/watch?v=cvZF6nREScM&t=4489s)]* So remember Christ summed up all the law into: love the Lord your God with all your heart, mind and soul, and love your neighbor as you love yourself. So that first one, love the Lord your God with all your heart, mind and soul, deals with all the laws that pertain to worshiping him. That includes the sabbath, because when you worship an idol they have holy days. Valentine's Day is an idolatrous day in honor of Cupid, the god of love. So don't celebrate God's days, but celebrate the days the white man gave us in slavery?
 
-**[Acts 15:20](/bible/acts/15#v20)**  *[[1:16:04](https://www.youtube.com/watch?v=cvZF6nREScM&t=4564s)]*
+**[Acts 15:20](/bible/acts/15#v20)**  *[[1:16:52](https://www.youtube.com/watch?v=cvZF6nREScM&t=4612s)]*
 
 > <sup>[20](/bible/acts/15#v20)</sup> But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.
 
@@ -355,7 +355,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
     So a case of fornication came up in the church of Corinth: a man was having sex with his father's wife. So that helps us begin to understand fornication.
 
 
-**[Leviticus 18:7-8](/bible/leviticus/18#v7)**  *[[1:17:53](https://www.youtube.com/watch?v=cvZF6nREScM&t=4673s)]*
+**[Leviticus 18:7-8](/bible/leviticus/18#v7)**  *[[1:18:34](https://www.youtube.com/watch?v=cvZF6nREScM&t=4714s)]*
 
 > <sup>[7](/bible/leviticus/18#v7)</sup> The nakedness of thy father, or the nakedness of thy mother, shalt thou not uncover: she is thy mother; thou shalt not uncover her nakedness.
 
@@ -366,7 +366,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - The nakedness of thy father’s wife: But verse 8 deals with not your mother, but your father's wife. That is what we call today your stepmother. So that helps us understand fornication. It goes back to the law.
 
 
-**[Acts 15:20](/bible/acts/15#v20)**  *[[1:23:08](https://www.youtube.com/watch?v=cvZF6nREScM&t=4988s)]*
+**[Acts 15:20](/bible/acts/15#v20)**  *[[1:23:31](https://www.youtube.com/watch?v=cvZF6nREScM&t=5011s)]*
 
 > <sup>[20](/bible/acts/15#v20)</sup> But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.
 
@@ -387,7 +387,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
     Don't eat the blood. You gotta pour the blood out like water.
 
 
-**[Acts 15:20-21](/bible/acts/15#v20)**  *[[1:25:47](https://www.youtube.com/watch?v=cvZF6nREScM&t=5147s)]*
+**[Acts 15:20-21](/bible/acts/15#v20)**  *[[1:26:06](https://www.youtube.com/watch?v=cvZF6nREScM&t=5166s)]*
 
 > <sup>[20](/bible/acts/15#v20)</sup> But that we write unto them, that they abstain from pollutions of idols, and from fornication, and from things strangled, and from blood.
 
@@ -398,7 +398,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - For Moses of old time hath: Why they say that? So if there was anything else they had to learn in detail, on the sabbath they're being taught. Every sabbath they were fellowshipping and they were reading the laws, to keep reminding the brothers and sisters to keep the laws.
 
 
-**[Acts 21:21](/bible/acts/21#v21)**  *[[1:27:27](https://www.youtube.com/watch?v=cvZF6nREScM&t=5247s)]*
+**[Acts 21:21](/bible/acts/21#v21)**  *[[1:28:43](https://www.youtube.com/watch?v=cvZF6nREScM&t=5323s)]*
 
 > <sup>[21](/bible/acts/21#v21)</sup> And they are informed of thee, that thou teachest all the Jews which are among the Gentiles to forsake Moses, saying that they ought not to circumcise their children, neither to walk after the customs.
 
@@ -415,7 +415,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
     Let him not become uncircumcised: don't become uncircumcised, meaning don't stop doing the law. But he's talking about don't circumcise yourselves like the Jews did, meaning you don't got to follow the exact or explicit strictness of the laws of sacrifice. Circumcision is nothing, and uncircumcision is nothing: meaning you Jews that are circumcised is nothing, and you Gentile Israelites is nothing either. But the keeping of the commandments of God: is circumcision a commandment? Yes. He's never saying don't keep the commandments.
 
 
-**[Acts 21:24](/bible/acts/21#v24)**  *[[1:31:13](https://www.youtube.com/watch?v=cvZF6nREScM&t=5473s)]*
+**[Acts 21:24](/bible/acts/21#v24)**  *[[1:32:10](https://www.youtube.com/watch?v=cvZF6nREScM&t=5530s)]*
 
 > <sup>[24](/bible/acts/21#v24)</sup> Them take, and purify thyself with them, and be at charges with them, that they may shave their heads: and all may know that those things, whereof they were informed concerning thee, are nothing; but that thou thyself also walkest orderly, and keepest the law.
 
@@ -424,7 +424,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - that they may shave their heads: So James, their plan was, they said, look, Paul, we need the people to see you keeping the law, the strictness of the law of Moses.
 
 
-**[Acts 21:25](/bible/acts/21#v25)**  *[[1:34:39](https://www.youtube.com/watch?v=cvZF6nREScM&t=5679s)]*
+**[Acts 21:25](/bible/acts/21#v25)**  *[[1:35:02](https://www.youtube.com/watch?v=cvZF6nREScM&t=5702s)]*
 
 > <sup>[25](/bible/acts/21#v25)</sup> As touching the Gentiles which believe, we have written and concluded that they observe no such thing, save only that they keep themselves from things offered to idols, and from blood, and from strangled, and from fornication.
 
@@ -433,7 +433,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - save only that they keep themselves: Now we read that earlier. Goes into all the laws that pertain to idolatry. And from blood: that's the dietary law. And from strangled: that's dietary law. And from fornication: that's sexual sins. Again, it's an abbreviated message.
 
 
-**[Galatians 5:1](/bible/galatians/5#v1)**  *[[1:36:06](https://www.youtube.com/watch?v=cvZF6nREScM&t=5766s)]*
+**[Galatians 5:1](/bible/galatians/5#v1)**  *[[1:37:05](https://www.youtube.com/watch?v=cvZF6nREScM&t=5825s)]*
 
 > <sup>[1](/bible/galatians/5#v1)</sup> Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.
 
@@ -448,7 +448,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - the yoke of bondage: The yoke of bondage that is making reference to is the law of sacrifice. Why? Because the law of sacrifice could not make anyone perfect. You can read it, write this down: Hebrews 10 verse 1 through 8.
 
 
-**[Galatians 5:2-4](/bible/galatians/5#v2)**  *[[1:38:05](https://www.youtube.com/watch?v=cvZF6nREScM&t=5885s)]*
+**[Galatians 5:2-4](/bible/galatians/5#v2)**  *[[1:38:31](https://www.youtube.com/watch?v=cvZF6nREScM&t=5911s)]*
 
 > <sup>[2](/bible/galatians/5#v2)</sup> Behold, I Paul say unto you, that if ye be circumcised, Christ shall profit you nothing.
 
@@ -465,7 +465,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - ye are fallen from grace: You're falling from Christ.
 
 
-**[Galatians 5:6](/bible/galatians/5#v6)**  *[[1:39:33](https://www.youtube.com/watch?v=cvZF6nREScM&t=5973s)]*
+**[Galatians 5:6](/bible/galatians/5#v6)**  *[[1:39:43](https://www.youtube.com/watch?v=cvZF6nREScM&t=5983s)]*
 
 > <sup>[6](/bible/galatians/5#v6)</sup> For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love.
 
@@ -480,7 +480,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 - but faith which worketh by love: But faith, with faith in Christ, which worketh by keeping the commandments. Everyone understand that?
 
 
-**[Galatians 5:19](/bible/galatians/5#v19)**  *[[1:40:31](https://www.youtube.com/watch?v=cvZF6nREScM&t=6031s)]*
+**[Galatians 5:19](/bible/galatians/5#v19)**  *[[1:40:55](https://www.youtube.com/watch?v=cvZF6nREScM&t=6055s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -515,7 +515,7 @@ Reading from *Israel Redivivus*, continued  *[[55:18](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from A definition of lascivious (on screen)  *[[1:44:52](https://www.youtube.com/watch?v=cvZF6nREScM&t=6292s)]*
+Reading from A definition of lascivious (on screen)  *[[1:45:35](https://www.youtube.com/watch?v=cvZF6nREScM&t=6335s)]*
 
 > Lascivious: inclined to lustfulness.
 >
@@ -526,7 +526,7 @@ Reading from A definition of lascivious (on screen)  *[[1:44:52](https://www.you
 </div>
 
 
-**[Susanna 1:8-9](/bible/susanna/1#v8)**  *[[1:46:10](https://www.youtube.com/watch?v=cvZF6nREScM&t=6370s)]*
+**[Susanna 1:8-9](/bible/susanna/1#v8)**  *[[1:46:19](https://www.youtube.com/watch?v=cvZF6nREScM&t=6379s)]*
 
 > <sup>[8](/bible/susanna/1#v8)</sup> And the two elders saw her going in every day, and walking; so that their lust was inflamed toward her.
 
@@ -566,7 +566,7 @@ Reading from A definition of lascivious (on screen)  *[[1:44:52](https://www.you
     So the question is, who is your neighbor? You have a black people always told the white man, say, brother in Christ. Your brother, your neighbor, is the children of your people. Solidarity, Negro. Learn it.
 
 
-**[Galatians 5:20](/bible/galatians/5#v20)**  *[[1:57:40](https://www.youtube.com/watch?v=cvZF6nREScM&t=7060s)]*
+**[Galatians 5:20](/bible/galatians/5#v20)**  *[[1:58:00](https://www.youtube.com/watch?v=cvZF6nREScM&t=7080s)]*
 
 > <sup>[20](/bible/galatians/5#v20)</sup> Idolatry, witchcraft, hatred, variance, emulations, wrath, strife, seditions, heresies,
 
@@ -623,7 +623,7 @@ Reading from A definition of lascivious (on screen)  *[[1:44:52](https://www.you
 - and such like: of the which I tell you before: So Paul says if you do, do what things? Break these laws that I just gave you: you will not inherit the kingdom of God. So it's a grievous mistake on this part of Christians to think Paul did not teach us to keep the commandments.
 
 
-**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[2:10:03](https://www.youtube.com/watch?v=cvZF6nREScM&t=7803s)]*
+**[1 Timothy 1:9-11](/bible/1-timothy/1#v9)**  *[[2:10:42](https://www.youtube.com/watch?v=cvZF6nREScM&t=7842s)]*
 
 > <sup>[9](/bible/1-timothy/1#v9)</sup> Knowing this, that the law is not made for a righteous man, but for the lawless and disobedient, for the ungodly and for sinners, for unholy and profane, for murderers of fathers and murderers of mothers, for manslayers,
 
@@ -680,7 +680,7 @@ Reading from A definition of lascivious (on screen)  *[[1:44:52](https://www.you
 
 <div class="reading">
 
-Reading from *A Treatise on Physical Geography* by A. Barrington (1850), p. 331  *[[2:20:33](https://www.youtube.com/watch?v=cvZF6nREScM&t=8433s)]*
+Reading from *A Treatise on Physical Geography* by A. Barrington (1850), p. 331  *[[2:21:27](https://www.youtube.com/watch?v=cvZF6nREScM&t=8487s)]*
 
 > Rome received the intellectual treasures of Greece, added to the store, exhibited a new phase of law, government and public policy, and spread civilization to the Atlantic Ocean
 
@@ -697,7 +697,7 @@ Reading from *A Treatise on Physical Geography* by A. Barrington (1850), p. 331 
 </div>
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:22:25](https://www.youtube.com/watch?v=cvZF6nREScM&t=8545s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:23:42](https://www.youtube.com/watch?v=cvZF6nREScM&t=8622s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -726,7 +726,7 @@ Reading from *A Treatise on Physical Geography* by A. Barrington (1850), p. 331 
     So that's what Paul is talking about: the law, for those that believe and know the law.
 
 
-**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[2:25:48](https://www.youtube.com/watch?v=cvZF6nREScM&t=8748s)]*
+**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[2:25:53](https://www.youtube.com/watch?v=cvZF6nREScM&t=8753s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 >
@@ -735,11 +735,11 @@ Reading from *A Treatise on Physical Geography* by A. Barrington (1850), p. 331 
 - For many shall come in my name: He's talking about the observance of a new religion in the earth. He said a new religion is going to come, cover the face of the whole earth, and they're going to say that they're the Christ.
 
 
-*[[2:26:00](https://www.youtube.com/watch?v=cvZF6nREScM&t=8760s)]* Leonardo da Vinci was hired to paint Cesare Borgia as the new model for Jesus Christ. They said we don't want that black image. We want a white god with a white Christ.
+*[[2:26:29](https://www.youtube.com/watch?v=cvZF6nREScM&t=8789s)]* Leonardo da Vinci was hired to paint Cesare Borgia as the new model for Jesus Christ. They said we don't want that black image. We want a white god with a white Christ.
 
 <div class="reading">
 
-Reading from *The Borgias* by Marion Johnson  *[[2:26:45](https://www.youtube.com/watch?v=cvZF6nREScM&t=8805s)]*
+Reading from *The Borgias* by Marion Johnson  *[[2:27:07](https://www.youtube.com/watch?v=cvZF6nREScM&t=8827s)]*
 
 > Portrait sketches of Cesare by Leonardo da Vinci.
 
@@ -754,7 +754,7 @@ Reading from *The Borgias* by Marion Johnson  *[[2:26:45](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *A Treatise on Physical Geography* by A. Barrington, p. 297  *[[2:27:43](https://www.youtube.com/watch?v=cvZF6nREScM&t=8863s)]*
+Reading from *A Treatise on Physical Geography* by A. Barrington, p. 297  *[[2:28:29](https://www.youtube.com/watch?v=cvZF6nREScM&t=8909s)]*
 
 > Thus the Jews are a people who have ever, according to the prophecy, dwelt alone
 
@@ -781,7 +781,7 @@ Reading from *A Treatise on Physical Geography* by A. Barrington, p. 297  *[[2:2
 
 <div class="reading">
 
-Reading from *America: being the latest and most accurate description of the New World*  *[[2:30:24](https://www.youtube.com/watch?v=cvZF6nREScM&t=9024s)]*
+Reading from *America: being the latest and most accurate description of the New World*  *[[2:31:54](https://www.youtube.com/watch?v=cvZF6nREScM&t=9114s)]*
 
 > yet notwithstanding the great gain tempted them to tarry, several of them having two or three hundred Negroes that worked in the sugar mills.
 
@@ -804,7 +804,7 @@ Reading from *America: being the latest and most accurate description of the New
 
 <div class="reading">
 
-Reading from An article, *Pope Nicholas V and the Portuguese Slave Trade*  *[[2:34:35](https://www.youtube.com/watch?v=cvZF6nREScM&t=9275s)]*
+Reading from An article, *Pope Nicholas V and the Portuguese Slave Trade*  *[[2:36:43](https://www.youtube.com/watch?v=cvZF6nREScM&t=9403s)]*
 
 > Legal and philosophical arguments to address began to evolve during the second half of the 15th century, once Portuguese mariners began to return to Iberia with captives acquired in West Africa and West Central Africa.
 
@@ -825,7 +825,7 @@ Reading from An article, *Pope Nicholas V and the Portuguese Slave Trade*  *[[2:
 </div>
 
 
-**[Revelation 13:5-7](/bible/revelation/13#v5)**  *[[2:39:01](https://www.youtube.com/watch?v=cvZF6nREScM&t=9541s)]*
+**[Revelation 13:5-7](/bible/revelation/13#v5)**  *[[2:39:05](https://www.youtube.com/watch?v=cvZF6nREScM&t=9545s)]*
 
 > <sup>[5](/bible/revelation/13#v5)</sup> And there was given unto him a mouth speaking great things and blasphemies; and power was given unto him to continue forty and two months.
 
@@ -850,14 +850,14 @@ Reading from An article, *Pope Nicholas V and the Portuguese Slave Trade*  *[[2:
 - and power was given him over all kindreds: In fact they have Christianity go throughout the earth with this white Jesus garbage.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:42:24](https://www.youtube.com/watch?v=cvZF6nREScM&t=9744s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[2:42:48](https://www.youtube.com/watch?v=cvZF6nREScM&t=9768s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
 - Come out of her, my people: Why doesn't he want us to take part in their sins? Like their religious sins of Christmas and New Year's Eve and Mother's Day and Father's Day and baby day and dog day and goddamn day. He don't want us in their religions. He don't want us in their political system at all.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:43:17](https://www.youtube.com/watch?v=cvZF6nREScM&t=9797s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[2:43:54](https://www.youtube.com/watch?v=cvZF6nREScM&t=9834s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
@@ -866,7 +866,7 @@ Reading from An article, *Pope Nicholas V and the Portuguese Slave Trade*  *[[2:
 - here are they that keep the commandments of God: Here are they that keep the commandments of God, like Paul taught us, like Christ taught us, and the faith of Jesus.
 
 
-**[Revelation 22:14-15](/bible/revelation/22#v14)**  *[[2:44:08](https://www.youtube.com/watch?v=cvZF6nREScM&t=9848s)]*
+**[Revelation 22:14-15](/bible/revelation/22#v14)**  *[[2:44:20](https://www.youtube.com/watch?v=cvZF6nREScM&t=9860s)]*
 
 > <sup>[14](/bible/revelation/22#v14)</sup> Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.
 
@@ -887,7 +887,7 @@ Reading from An article, *Pope Nicholas V and the Portuguese Slave Trade*  *[[2:
 
 ## In Closing
 
-*[[2:45:52](https://www.youtube.com/watch?v=cvZF6nREScM&t=9952s)]* You don't want to keep the commandments, you're a dog, you're a sorcerer, you're an idolater. Stay outside the kingdom of heaven. And with that, brothers and sisters, I say shalom.
+*[[2:46:02](https://www.youtube.com/watch?v=cvZF6nREScM&t=9962s)]* You don't want to keep the commandments, you're a dog, you're a sorcerer, you're an idolater. Stay outside the kingdom of heaven. And with that, brothers and sisters, I say shalom.
 
 ---
 

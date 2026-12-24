@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath", "the-body", "women"]
 
 ## Introduction
 
-*[[13:11](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=791s)]* Shalom, shalom, brothers and sisters. Happy new moon and happy Sabbath day. As you guys know, today we're in Tallahassee, Florida for another grand opening, and as we traveling to these states, to these cities, to these schools, I notice a pattern. There are three type of leaders. I thought there was two, but I had to add one more. I had to add another one: the leader that got punched in the face by his wife. Yep, three type of leaders. Today is about the brothers, because at the end of the day the nation of Israel start with the men first. If you live the right way, the woman will follow. She's not gonna have no choice but to follow. So as we travel this camp, I notice a pattern, and what I notice is some of you brothers, you are not ready to be leaders. Some of you brothers are not willing to be leaders, and some of you, you almost there; you're not there yet. I gotta talk about these brothers. Some of you brothers need to be embarrassing so you can get your stuff right, man, and that's exactly what I'm gonna do today.
+*[[13:19](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=799s)]* Shalom, shalom, brothers and sisters. Happy new moon and happy Sabbath day. As you guys know, today we're in Tallahassee, Florida for another grand opening, and as we traveling to these states, to these cities, to these schools, I notice a pattern. There are three type of leaders. I thought there was two, but I had to add one more. I had to add another one: the leader that got punched in the face by his wife. Yep, three type of leaders. Today is about the brothers, because at the end of the day the nation of Israel start with the men first. If you live the right way, the woman will follow. She's not gonna have no choice but to follow. So as we travel this camp, I notice a pattern, and what I notice is some of you brothers, you are not ready to be leaders. Some of you brothers are not willing to be leaders, and some of you, you almost there; you're not there yet. I gotta talk about these brothers. Some of you brothers need to be embarrassing so you can get your stuff right, man, and that's exactly what I'm gonna do today.
 
 ## Scriptures Opened
 
-*[[16:38](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=998s)]* Leadership, leadership, leadership. Everybody want to be a leader, but nobody want the heat that's come with being a leader. Everybody look at us: I can do it, I can do better than him, I can do it better than this guy. But as soon you get in that position, nobody want the heat. It is what it is. I know you look at Bishop, you look at the deacons, you look at the captains, hierarchical officers: I can do a better job. No, you cannot. Believe me, if you could have done better, Most High would have put you in that position.
+*[[16:48](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1008s)]* Leadership, leadership, leadership. Everybody want to be a leader, but nobody want the heat that's come with being a leader. Everybody look at us: I can do it, I can do better than him, I can do it better than this guy. But as soon you get in that position, nobody want the heat. It is what it is. I know you look at Bishop, you look at the deacons, you look at the captains, hierarchical officers: I can do a better job. No, you cannot. Believe me, if you could have done better, Most High would have put you in that position.
 
-**[Luke 19:22](/bible/luke/19#v22)**  *[[17:28](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1048s)]*
+**[Luke 19:22](/bible/luke/19#v22)**  *[[18:33](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1113s)]*
 
 > <sup>[22](/bible/luke/19#v22)</sup> And he saith unto him, Out of thine own mouth will I judge thee, thou wicked servant. Thou knewest that I was an austere man, taking up that I laid not down, and reaping that I did not sow:
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath", "the-body", "women"]
 
 <div class="reading">
 
-Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1118s)]*
+Reading from Definition of austere  *[[19:18](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1158s)]*
 
 > Severe or strict in manner, attitude, or appearance.
 
@@ -41,7 +41,7 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 </div>
 
 
-**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[20:36](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1236s)]*
+**[1 Corinthians 13:11](/bible/1-corinthians/13#v11)**  *[[20:52](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1252s)]*
 
 > <sup>[11](/bible/1-corinthians/13#v11)</sup> When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things.
 
@@ -54,7 +54,7 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 - But when I became a man, I put away childish things: Now that I become a man, I put away the thing that I used to do when I was a little boy, because now I'm a man, now I'm a leader, now people look up to me, now I lead a congregation. Some of you, you have no idea what it means to grow up. Grow the hell up, brother, or else you cannot lead nobody.
 
 
-**[Mark 10:44-45](/bible/mark/10#v44)**  *[[21:36](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1296s)]*
+**[Mark 10:44-45](/bible/mark/10#v44)**  *[[22:33](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1353s)]*
 
 > <sup>[44](/bible/mark/10#v44)</sup> And whosoever of you will be the chiefest, shall be servant of all.
 
@@ -65,7 +65,7 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 - And to give his life a ransom for many: What I see last week, I don't see no man ready to give his life for his own brother, because all I see is hatred. You have no idea what you're into. You have no idea what's about to happen in this place, because you're still a little boy. You still playing them game.
 
 
-**[1 Kings 16:30-33](/bible/1-kings/16#v30)**  *[[23:45](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1425s)]*
+**[1 Kings 16:30-33](/bible/1-kings/16#v30)**  *[[24:58](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1498s)]*
 
 > <sup>[30](/bible/1-kings/16#v30)</sup> And Ahab the son of Omri did evil in the sight of the Lord above all that were before him.
 
@@ -86,7 +86,7 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 - And Ahab did more to provoke the Lord God of Israel to anger: This man, it was like something in him that's take a pleasure of provoking God. That's how he was. That's how wicked this dude was. And you know one thing about him too: he act like he didn't know what Jezebel was doing. He turned a blind eye. See no evil. That's some of you. Everybody cannot be wrong about your wife. People keep complaining about your wife, you keep cover. Brother, something is wrong with you. Something is wrong with your household. Stop cover for your wickedness wife because you're weak. You cannot control her. You got enough to go in the street, try to control Israel, but you cannot control your wife.
 
 
-**[1 Kings 18:4](/bible/1-kings/18#v4)**  *[[29:33](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1773s)]*
+**[1 Kings 18:4](/bible/1-kings/18#v4)**  *[[30:33](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=1833s)]*
 
 > <sup>[4](/bible/1-kings/18#v4)</sup> For it was so, when Jezebel cut off the prophets of the Lord, that Obadiah took an hundred prophets, and hid them by fifty in a cave, and fed them with bread and water.)
 
@@ -95,7 +95,7 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 - That Obadiah took an hundred prophets, and hid them by fifty in a cave: This brother Obadiah, he start taking the prophet and hide him in caves so that witch won't be able to kill them. Some of your wife is killing that prophet right now. Yes, it's spiritually. Your wife is killing the prophet right now, and you turn a blind eye like you don't see it.
 
 
-**[1 Kings 21:4-15](/bible/1-kings/21#v4)**  *[[33:21](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=2001s)]*
+**[1 Kings 21:4-15](/bible/1-kings/21#v4)**  *[[34:08](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=2048s)]*
 
 > <sup>[4](/bible/1-kings/21#v4)</sup> And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him: for he had said, I will not give thee the inheritance of my fathers. And he laid him down upon his bed, and turned away his face, and would eat no bread.
 
@@ -142,23 +142,23 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 - Arise, take possession of the vineyard of Naboth the Jezreelite: When you keep reading, Ahab is going to pretend that he don't know what just happened. His wife killed a innocent man. He didn't even ask no question: how did you get it? Nothing. He pretend he have no idea what his wife, the wicked woman, just did. Same thing with brothers today. Nobody know your wife better than you. We are not stupid. We see it. Everybody can see your wife got the devil on her, but this is what you do: you continue defending her, defending her, defending her, and then she embarrassed the hell out of you.
 
 
-*[[47:04](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=2824s)]* Your wife is living through your name. The only reason they know your wife is because of you, because you got a good reputation in Israel, and you so stupid, you're gonna let her destroy that name. You spend years building that name, and you know what? Your wife only gonna spend five minutes to destroy that name. I've seen it happen over and over again. The reason people know your wife is because of you. Without you, nobody in Israel know who the hell that sister is. I'm just telling you straight: your wife is a reflection of you. You're not the reflection of your wife. She carry your freaking name. You ain't carry her name. There is no woman leader in Israel. Sister, you're not a leader. You will never be a leader in Israel.
+*[[47:32](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=2852s)]* Your wife is living through your name. The only reason they know your wife is because of you, because you got a good reputation in Israel, and you so stupid, you're gonna let her destroy that name. You spend years building that name, and you know what? Your wife only gonna spend five minutes to destroy that name. I've seen it happen over and over again. The reason people know your wife is because of you. Without you, nobody in Israel know who the hell that sister is. I'm just telling you straight: your wife is a reflection of you. You're not the reflection of your wife. She carry your freaking name. You ain't carry her name. There is no woman leader in Israel. Sister, you're not a leader. You will never be a leader in Israel.
 
-**[Proverbs 19:24](/bible/proverbs/19#v24)**  *[[49:07](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=2947s)]*
+**[Proverbs 19:24](/bible/proverbs/19#v24)**  *[[50:07](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3007s)]*
 
 > <sup>[24](/bible/proverbs/19#v24)</sup> A slothful man hideth his hand in his bosom, and will not so much as bring it to his mouth again.
 
 - A slothful man hideth his hand in his bosom: A slothful leader. They're looking at your wife, they're looking at you family, they're looking at you children. Everybody is out of freaking order because of you. When you see the other man out of order, all you have to do is look at that man. I can almost guarantee you he's out of order too.
 
 
-*[[51:56](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3116s)]* Some of you want to be leader. You want to run the congregation, but you didn't know you come with heat. Oh, you didn't know that he comes with headache, he comes with gray hair, he come with stress. Some of you got that mindset it's about quoting scriptures. You can know the whole damn Bible if you want to. Your wife is out of order, brother. But you want to know the big deep precept. How the hell that's going to help you? No, brother. What you want to know is you want to know the scripture to help you build the men under you. Bishop, what scripture can you give me so I can help the men that's under me to be better leader than myself? That's the question you should ask. You should never ever raise leader to be like you. If the leader that's under you is not better than you, you fail. He should be better than you. Brother, you're a servant. That's who you are. You ain't nobody.
+*[[51:15](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3075s)]* Some of you want to be leader. You want to run the congregation, but you didn't know you come with heat. Oh, you didn't know that he comes with headache, he comes with gray hair, he come with stress. Some of you got that mindset it's about quoting scriptures. You can know the whole damn Bible if you want to. Your wife is out of order, brother. But you want to know the big deep precept. How the hell that's going to help you? No, brother. What you want to know is you want to know the scripture to help you build the men under you. Bishop, what scripture can you give me so I can help the men that's under me to be better leader than myself? That's the question you should ask. You should never ever raise leader to be like you. If the leader that's under you is not better than you, you fail. He should be better than you. Brother, you're a servant. That's who you are. You ain't nobody.
 
-**[Sirach 10:1](/bible/sirach/10#v1)**  *[[53:53](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3233s)]*
+**[Sirach 10:1](/bible/sirach/10#v1)**  *[[55:34](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3334s)]*
 
 > <sup>[1](/bible/sirach/10#v1)</sup> A wise judge will instruct his people; and the government of a prudent man is well ordered.
 
 
-**[Sirach 10:2](/bible/sirach/10#v2)**  *[[56:20](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3380s)]*
+**[Sirach 10:2](/bible/sirach/10#v2)**  *[[56:22](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3382s)]*
 
 > <sup>[2](/bible/sirach/10#v2)</sup> As the judge of the people is himself, so are his officers; and what manner of man the ruler of the city is, such are all they that dwell therein.
 
@@ -167,29 +167,29 @@ Reading from Definition of austere  *[[18:38](https://www.youtube.com/watch?v=sG
 - And what manner of man the ruler of the city is, such are all they that dwell therein: The top man is weak, the man under him is also weak. The top man wife is out of order, the man under him wife is also out of order.
 
 
-**[Sirach 8:8](/bible/sirach/8#v8)**  *[[59:14](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3554s)]*
+**[Sirach 8:8](/bible/sirach/8#v8)**  *[[59:41](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3581s)]*
 
 > <sup>[8](/bible/sirach/8#v8)</sup> Despise not the discourse of the wise, but acquaint thyself with their proverbs: for of them thou shalt learn instruction, and how to serve great men with ease.
 
 - Despise not the discourse of the wise, but acquaint thyself with their proverbs: The wise right here is talking about the bishops, the deacons, the captains. Didn't I just say earlier, when Bishop, deacon, captain, when they visit these camps, your leaders supposed to be around them? How to make everything better, not asking about deep breakdown. That's not going to help you, bro. Bishop, how do I deal with my wife? My wife is doing this, my wife is doing that. How do I deal with her? How do I put her in check? But blood is saying, Bishop, my wife pushed me in the face, what you think I should do? You lost your freaking mind. One thing you're not gonna hear me say: brother, you gotta endure to the end. If you call yourself a judge in Israel and your wife is abusing you, and you gotta ask another man what you should do, brother, you are a little boy. You are not a man. You are not a leader. You are not a judge.
 
 
-*[[1:01:17](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3677s)]* It's a new day in Israel. We're gonna start kicking the sisters out just how we kick brothers out for abusing their wife. Stay home. Don't come to the congregation, because that spirit is going to jump on other sisters. They're going to start punching their husband too. Yes, your wife got balls. You're married to another man, brother.
+*[[1:02:03](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3723s)]* It's a new day in Israel. We're gonna start kicking the sisters out just how we kick brothers out for abusing their wife. Stay home. Don't come to the congregation, because that spirit is going to jump on other sisters. They're going to start punching their husband too. Yes, your wife got balls. You're married to another man, brother.
 
-**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[1:03:05](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3785s)]*
+**[Ecclesiastes 7:1](/bible/ecclesiastes/7#v1)**  *[[1:04:17](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=3857s)]*
 
 > <sup>[1](/bible/ecclesiastes/7#v1)</sup> A good name is better than precious ointment; and the day of death than the day of one’s birth.
 
 - A good name is better than precious ointment: I met a lot of brothers in Israel got good name. When you hear that brother name, there's nothing but good thing to say about that brother. Good report all around. But when you mention his wife, oh boy, we all look at each other: bro, why he still keep her around? That sister is very disrespectful. She been disrespecting him for years. Brothers, let me tell you something: stop defending these sisters. As a leader, you should have that reputation: do not mess with me. Your wife should know that about you. I'm not saying you have the reputation you're a woman beater. That's not what I'm saying to you. Nobody know you better than your wife. But when it comes to your wife, oh no, no, no, this is my boo. Brother, you're weak. Everybody's complaining about that sister. You're the only one defending her.
 
 
-*[[1:08:11](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4091s)]* They tolerate you, because they know deep down they know you're weak. At home you're a pussycat. You're a big teddy bear. Inside that house though, you a whole different man. I truly believe some of your wife got gold in that coochie, maybe diamond, because the brothers don't want to check her.
+*[[1:08:37](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4117s)]* They tolerate you, because they know deep down they know you're weak. At home you're a pussycat. You're a big teddy bear. Inside that house though, you a whole different man. I truly believe some of your wife got gold in that coochie, maybe diamond, because the brothers don't want to check her.
 
-*[[1:10:35](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4235s)]* The name of the class is three type of leaders. You got the austere leader, which is that leader that's serious. You got the passive leader, that's the weak leader. And then you got the leader that get punched in the face by his wife.
+*[[1:11:34](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4294s)]* The name of the class is three type of leaders. You got the austere leader, which is that leader that's serious. You got the passive leader, that's the weak leader. And then you got the leader that get punched in the face by his wife.
 
 <div class="reading">
 
-Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4308s)]*
+Reading from Definitions of passive and confrontation  *[[1:12:11](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4331s)]*
 
 > Accepting or allowing what happens or what others do, without active response or resistance.
 
@@ -208,7 +208,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 </div>
 
 
-**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[1:19:44](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4784s)]*
+**[Jeremiah 1:10](/bible/jeremiah/1#v10)**  *[[1:20:39](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4839s)]*
 
 > <sup>[10](/bible/jeremiah/1#v10)</sup> See, I have this day set thee over the nations and over the kingdoms, to root out, and to pull down, and to destroy, and to throw down, to build, and to plant.
 
@@ -217,7 +217,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - To build, and to plant: That's what Most High God call men to do, not the woman. Man, man, man, not your wife.
 
 
-**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[1:22:19](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4939s)]*
+**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[1:22:49](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=4969s)]*
 
 > <sup>[3](/bible/revelation/7#v3)</sup> Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.
 >
@@ -226,7 +226,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - And there were sealed an hundred and forty and four thousand: A hundred forty four thousand leaders. Those hundred forty four thousand men, I guarantee you their wife is not going to punch him in the face. I can guarantee you 100. You know how I know? I'm going to show you how I know.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[1:23:20](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5000s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[1:23:41](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5021s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -237,7 +237,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - These were redeemed from among men: Those are the leaders in Israel. They're not afraid to tell the sister, hey sis, you need to shut the hell up and sit down. It's up to you as the man to check her. No, sister, shut the hell up. We don't want your opinion. I don't want your ideas how to run the congregation. No, you are not the leader in Israel.
 
 
-**[Ephesians 4:23-24](/bible/ephesians/4#v23)**  *[[1:25:21](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5121s)]*
+**[Ephesians 4:23-24](/bible/ephesians/4#v23)**  *[[1:26:15](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5175s)]*
 
 > <sup>[23](/bible/ephesians/4#v23)</sup> And be renewed in the spirit of your mind;
 
@@ -250,16 +250,16 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - Which after God is created in righteousness: You hear what they say? The new man is created after God and righteousness. We must see a change in you. As a leader, you always have to have a reputation in Israel. Nobody can build that reputation for you except you. Your kids should know that about you. Your kids is not your friends. I'm not saying be a lion inside the house. But you must be like Christ: an austere man, a serious man.
 
 
-**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[1:31:17](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5477s)]*
+**[Ezekiel 34:31](/bible/ezekiel/34#v31)**  *[[1:31:56](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5516s)]*
 
 > <sup>[31](/bible/ezekiel/34#v31)</sup> And ye my flock, the flock of my pasture, are men, and I am your God, saith the Lord God.
 
 - And ye my flock, the flock of my pasture, are men: The other day I was at Clubhouse. A sister called herself prophetess, got mad at me when I read this scripture. No, sister, you're a prophetess at your house. Nothing here. Go be a prophetess at your house. We're going to shut you down. The prophets of God are men, not women. Men, men, men. God called men because we are the leaders of Israel. We are the judges. There is no woman judges in Israel. Your wife is not no prophetess, brother.
 
 
-*[[1:33:03](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5583s)]* **Matthew 18** — I heard the brother wife come and tell them something about another sister. The brother told his wife to use Matthew 18. Matthew 18 is not talking about any little foolishness. If you use Matthew 18, the scripture said one on one. Not you sit right there while the sister is telling. After the sister and your wife fix things, and then you go make a class, bro, you a weak leader. Your wife's problem with another sister have nothing to do with you. You're not supposed to be involved in that at all. If they fix it, leave it alone. Do not bring it up. And by the way, you're not supposed to be a witness. That's your wife. You are partial. And your wife not supposed to go tell other sisters what the sister did to her. That's evil. You pretend you don't know. Brother, you married to Jezebel. Now the hatred starts spreading. That's what Matthew is talking about. He's not talking about you gonna make class, start blasting their sister.
+*[[1:33:28](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5608s)]* **Matthew 18** — I heard the brother wife come and tell them something about another sister. The brother told his wife to use Matthew 18. Matthew 18 is not talking about any little foolishness. If you use Matthew 18, the scripture said one on one. Not you sit right there while the sister is telling. After the sister and your wife fix things, and then you go make a class, bro, you a weak leader. Your wife's problem with another sister have nothing to do with you. You're not supposed to be involved in that at all. If they fix it, leave it alone. Do not bring it up. And by the way, you're not supposed to be a witness. That's your wife. You are partial. And your wife not supposed to go tell other sisters what the sister did to her. That's evil. You pretend you don't know. Brother, you married to Jezebel. Now the hatred starts spreading. That's what Matthew is talking about. He's not talking about you gonna make class, start blasting their sister.
 
-**[Philippians 2:2-3](/bible/philippians/2#v2)**  *[[1:37:03](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5823s)]*
+**[Philippians 2:2-3](/bible/philippians/2#v2)**  *[[1:38:17](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=5897s)]*
 
 > <sup>[2](/bible/philippians/2#v2)</sup> Fulfil ye my joy, that ye be likeminded, having the same love, being of one accord, of one mind.
 
@@ -274,7 +274,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - Let nothing be done through strife or vainglory: That's a evil spirit. That's not of Messiah. A man of Most High, you know what he would do? You would have called the office of 20. You say, hey, guess what? Bishop just gave me this big breakdown. This is what Bishop said. That a man of Most High, that's what he would do. Not flexing.
 
 
-**[Sirach 33:17](/bible/sirach/33#v17)**  *[[1:44:33](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6273s)]*
+**[Sirach 33:17](/bible/sirach/33#v17)**  *[[1:44:48](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6288s)]*
 
 > <sup>[17](/bible/sirach/33#v17)</sup> Consider that I laboured not for myself only, but for all them that seek learning.
 
@@ -283,7 +283,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - But for all them that seek learning: Every time a new spirit walk to these doors, you're responsible for them. A lot of you don't think like that. Once you repented, you become a leader in Israel. You responsible for every single spirit, every single soul that walk through that door after you. Remember what Christ said about that? Christ said, do not offend the little one. That's the heavy responsibility. This is for you who want to be leader in Israel. Israel is the most hardest people to deal with. Israel cost Moses the promised land. That's how crazy it is. And Moses, you know how many times Most High God want to put them to death? Moses said, no, no, no, kill me instead. How many of you will say that? Today some of you be like, oh yeah, kill that right there. Moses said, no, no, don't do that. That nation's gonna hear what you did. Guess what? That's what a leader do. A leader put himself in harm way.
 
 
-**[Sirach 37:19](/bible/sirach/37#v19)**  *[[1:47:26](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6446s)]*
+**[Sirach 37:19](/bible/sirach/37#v19)**  *[[1:47:44](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6464s)]*
 
 > <sup>[19](/bible/sirach/37#v19)</sup> There is one that is wise and teacheth many, and yet is unprofitable to himself.
 
@@ -292,14 +292,14 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - And yet is unprofitable to himself: All this soul come because they hear you teach. But now these men get here, now they look at your wife. Now they notice you let your wife get away with murder. Your wife cannot do no wrong. So you're a mighty man in the street, but when it comes to your wife, you're a pussycat. Some of these men that's under you, they're afraid to say anything to you. You know why they're afraid? Because they're afraid you might kick them out, because you got the power to do it. But remember what the scripture said, brothers: everything in dark must come to light. Most High God will embarrassing you one day. That's some scary stuff.
 
 
-**[1 Timothy 4:15-16](/bible/1-timothy/4#v15)**  *[[1:50:49](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6649s)]*
+**[1 Timothy 4:15-16](/bible/1-timothy/4#v15)**  *[[1:51:23](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6683s)]*
 
 > <sup>[15](/bible/1-timothy/4#v15)</sup> Meditate upon these things; give thyself wholly to them; that thy profiting may appear to all.
 >
 > <sup>[16](/bible/1-timothy/4#v16)</sup> Take heed unto thyself, and unto the doctrine; continue in them: for in doing this thou shalt both save thyself, and them that hear thee.
 
 
-**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[1:52:31](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6751s)]*
+**[1 Corinthians 8:1-2](/bible/1-corinthians/8#v1)**  *[[1:52:54](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6774s)]*
 
 > <sup>[1](/bible/1-corinthians/8#v1)</sup> Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.
 
@@ -310,14 +310,14 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - And if any man think that he knoweth any thing, he knoweth nothing yet as he ought to know: This is for those of you, you know this, you know that, but the congregation is destroying under you. If you're going to camp every Saturday, the congregation's been open for 10 years and he's not growing, something is wrong. As a leader, you should sit and find out what is going on. That's what the leader do.
 
 
-**[Proverbs 27:23](/bible/proverbs/27#v23)**  *[[1:55:25](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6925s)]*
+**[Proverbs 27:23](/bible/proverbs/27#v23)**  *[[1:55:57](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=6957s)]*
 
 > <sup>[23](/bible/proverbs/27#v23)</sup> Be thou diligent to know the state of thy flocks, and look well to thy herds.
 
 - Be thou diligent to know the state of thy flocks: You cannot be everywhere at the same time. You have to have meeting. You have to talk with the men that's under you. Your guys have to spend time outside of the congregation. On a Sunday, go bowling, go check a movie, invite each other to the house for a barbecue. It's not about the movie. It's about, spend time around each other. When you come here every Saturday, you can be fake if you wanted to, but when you were around each other outside of here, it's a little hard. You have a chance to be yourself. You know how I can defend that brother? Because I know him. I spent time on that brother. I know his wife. I know his children.
 
 
-**[Deuteronomy 1:12-17](/bible/deuteronomy/1#v12)**  *[[1:59:23](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=7163s)]*
+**[Deuteronomy 1:12-17](/bible/deuteronomy/1#v12)**  *[[1:59:51](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=7191s)]*
 
 > <sup>[12](/bible/deuteronomy/1#v12)</sup> How can I myself alone bear your cumbrance, and your burden, and your strife?
 
@@ -354,7 +354,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - Ye shall not be afraid of the face of man; for the judgment is God's: I heard the brother said, oh, you want to talk about my wife? I'm taking the gloves off. That's the emotional brother. That's a weak leader.
 
 
-**[1 Thessalonians 5:14-15](/bible/1-thessalonians/5#v14)**  *[[2:14:46](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8086s)]*
+**[1 Thessalonians 5:14-15](/bible/1-thessalonians/5#v14)**  *[[2:15:38](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8138s)]*
 
 > <sup>[14](/bible/1-thessalonians/5#v14)</sup> Now we exhort you, brethren, warn them that are unruly, comfort the feebleminded, support the weak, be patient toward all men.
 
@@ -367,7 +367,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - See that none render evil for evil unto any man: Because brothers, no matter how you want to think about it, we on the same side. We all here for one reason, is to get the kingdom. Never lose sight of that. You here for one purpose, one purpose only: to get the kingdom. Sisters, you here for one reason, one reason only: to get the kingdom.
 
 
-**[1 Timothy 3:3-4](/bible/1-timothy/3#v3)**  *[[2:17:10](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8230s)]*
+**[1 Timothy 3:3-4](/bible/1-timothy/3#v3)**  *[[2:17:44](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8264s)]*
 
 > <sup>[3](/bible/1-timothy/3#v3)</sup> Not given to wine, no striker, not greedy of filthy lucre; but patient, not a brawler, not covetous;
 
@@ -382,14 +382,14 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 - One that ruleth well his own house: Your wife gotta be in check. Your children gotta be in check, because if you're not checking your wife and your children, listen, we're gonna check them for you, and you're not going to like that. If I check them, they're going to stay home. I'm just telling you straight.
 
 
-**[Sirach 24:34](/bible/sirach/24#v34)**  *[[2:20:07](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8407s)]*
+**[Sirach 24:34](/bible/sirach/24#v34)**  *[[2:20:24](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8424s)]*
 
 > <sup>[34](/bible/sirach/24#v34)</sup> Behold that I have not laboured for myself only, but for all them that seek wisdom.
 
 - But for all them that seek wisdom: That's your job to build them up. That's your job to get them right where they're supposed to be. Brothers, we're not building little boys in here. We're building leaders. Don't get it twisted. We are building leaders. In here, we are men. We are leaders. That's what we are, brothers. So don't come in here with that little boy spirit. We're going to cast you out. We're building leaders they're better than ourselves. That's the spirit we all should be. This is not you against him. That's not what this is about. We're building leaders. We're building men, not little boys.
 
 
-**[Numbers 12:7](/bible/numbers/12#v7)**  *[[2:21:58](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8518s)]*
+**[Numbers 12:7](/bible/numbers/12#v7)**  *[[2:22:38](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8558s)]*
 
 > <sup>[7](/bible/numbers/12#v7)</sup> My servant Moses is not so, who is faithful in all mine house.
 
@@ -398,7 +398,7 @@ Reading from Definitions of passive and confrontation  *[[1:11:48](https://www.y
 
 <div class="reading">
 
-Reading from Is austere positive or negative?  *[[2:23:22](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8602s)]*
+Reading from Is austere positive or negative?  *[[2:24:06](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8646s)]*
 
 > The adjective austere is used to describe something or someone's stern or without any decoration.
 >
@@ -409,7 +409,7 @@ Reading from Is austere positive or negative?  *[[2:23:22](https://www.youtube.c
 </div>
 
 
-**[James 3:1](/bible/james/3#v1)**  *[[2:25:25](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8725s)]*
+**[James 3:1](/bible/james/3#v1)**  *[[2:25:44](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8744s)]*
 
 > <sup>[1](/bible/james/3#v1)</sup> My brethren, be not many masters, knowing that we shall receive the greater condemnation.
 
@@ -418,7 +418,7 @@ Reading from Is austere positive or negative?  *[[2:23:22](https://www.youtube.c
 
 ## In Closing
 
-*[[2:26:41](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8801s)]* So brothers, we pray you got something out of this. Sisters, we pray got something out of that too. Most High God call us to be leaders, not to be pussycat running after your wife. If your brother tell you something your wife is doing is wrong, check your wife. None of you should have that spirit. With that, shalom. Happy new moon, happy Sabbath to you. Love you.
+*[[2:27:14](https://www.youtube.com/watch?v=sGDHT7RK-AM&t=8834s)]* So brothers, we pray you got something out of this. Sisters, we pray got something out of that too. Most High God call us to be leaders, not to be pussycat running after your wife. If your brother tell you something your wife is doing is wrong, check your wife. None of you should have that spirit. With that, shalom. Happy new moon, happy Sabbath to you. Love you.
 
 ---
 

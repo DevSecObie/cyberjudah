@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "edom-esau"]
 
 ## Introduction
 
-*[[6:40](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=400s)]* So I'm going to jump right in. Okay, so what's the title of the class? Is Payton right? That was a murderer that killed 10 people on Sunday. His name is Payton; I don't care what his last name is. Is Payton right about replacement theory? How many of you believe that? First we got to explain what replacement theory is, so let me get that video. Name of his show is Indisputable. He gets a lot of news breaking things that the media, the police, the government tries to hide from us as a people.
+*[[7:32](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=452s)]* So I'm going to jump right in. Okay, so what's the title of the class? Is Payton right? That was a murderer that killed 10 people on Sunday. His name is Payton; I don't care what his last name is. Is Payton right about replacement theory? How many of you believe that? First we got to explain what replacement theory is, so let me get that video. Name of his show is Indisputable. He gets a lot of news breaking things that the media, the police, the government tries to hide from us as a people.
 
 ## Scriptures Opened
 
-*[[13:05](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=785s)]* **In The News: Rashad Richey on *Indisputable*: "According to white supremacist the great replacement is a conspiracy that says basically that Democrats and black people and brown people are in a massive conspiracy to simply replace white people in America, and white people must fight back through violence in order to stop this grand conspiracy."** — Is Payton's belief system true, or something he made up in his head? Good, you people been reading the Bible. The answer is yes: he's 100 percent right about white people being replaced, but it's not the way he thinks. The government and black people on earth are not going to rise up and replace them; they're going to be replaced at the hand of God. Okay, and that's the crazy thing, that they know in their spirit that something is not right. If you knew that you were ruling over this earth in righteousness and fair and decency, you wouldn't have that fear of one day thinking, hey, these black people are gonna rise up against us, so let's kill them. Okay, that's guilt eating away at them.
+*[[14:55](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=895s)]* **In The News: Rashad Richey on *Indisputable*: "According to white supremacist the great replacement is a conspiracy that says basically that Democrats and black people and brown people are in a massive conspiracy to simply replace white people in America, and white people must fight back through violence in order to stop this grand conspiracy."** — Is Payton's belief system true, or something he made up in his head? Good, you people been reading the Bible. The answer is yes: he's 100 percent right about white people being replaced, but it's not the way he thinks. The government and black people on earth are not going to rise up and replace them; they're going to be replaced at the hand of God. Okay, and that's the crazy thing, that they know in their spirit that something is not right. If you knew that you were ruling over this earth in righteousness and fair and decency, you wouldn't have that fear of one day thinking, hey, these black people are gonna rise up against us, so let's kill them. Okay, that's guilt eating away at them.
 
-*[[17:24](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=1044s)]* It's not the way you think, Mr. White Man; it's not nothing that you even see coming. So the fear that you have of black people attacking you is something you made up in your head because of guilt, not because of anything black people are doing to you. There's always something in place at Payton and his people's hands to always watch what we're doing. Okay, remember Black Wall Street: who destroyed it? Payton's people. We're not looking at you with the hatred the way that you look at us with hatred. Okay, so we got to keep it real. But you are right, Payton: there is a replacement coming at us, at the hand of God.
+*[[17:33](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=1053s)]* It's not the way you think, Mr. White Man; it's not nothing that you even see coming. So the fear that you have of black people attacking you is something you made up in your head because of guilt, not because of anything black people are doing to you. There's always something in place at Payton and his people's hands to always watch what we're doing. Okay, remember Black Wall Street: who destroyed it? Payton's people. We're not looking at you with the hatred the way that you look at us with hatred. Okay, so we got to keep it real. But you are right, Payton: there is a replacement coming at us, at the hand of God.
 
-**[2 Corinthians 10:1-5](/bible/2-corinthians/10#v1)**  *[[20:33](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=1233s)]*
+**[2 Corinthians 10:1-5](/bible/2-corinthians/10#v1)**  *[[20:57](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=1257s)]*
 
 > <sup>[1](/bible/2-corinthians/10#v1)</sup> Now I Paul myself beseech you by the meekness and gentleness of Christ, who in presence am base among you, but being absent am bold toward you:
 
@@ -58,13 +58,13 @@ tags: ["IUIC in the ClassRoom", "edom-esau"]
 
 *[[32:14](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=1934s)]* **In The News: A news report on the families of the victims: "Families left with one less seat filled at the table."** — His father's gone. He just went shopping to buy food for the house, and because of the color of his skin he's dead. How do you wrap your mind around that in this day and age, when they're telling you we've made accomplishments, we've come far? Okay, who can explain to that little boy why his father was killed for the color of his skin? What are your churches doing? What are you ministers doing?
 
-*[[39:03](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=2343s)]* **In The News: The news report: "Both Reverend Al Sharpton and attorney Ben Crump called for action to be taken for not only the suspect but to hold those who enabled him."** — What action? Let's be honest here: what action? Not a damn thing. Just a whole bunch of words and singing and flower bringing. What action? That's why God says vengeance is mine. That's why it says in Revelation that the souls of the slain cry out to the Lord, saying, how long, how long, how long, O Lord, will you revenge our blood? Why they never read that in church? That's what Al Sharpton should be telling them people: that there's a God, and vengeance will be executed on this earth at his hand. Because we're not as evil as they are, to go out and kill innocent white people that we don't know.
+*[[39:46](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=2386s)]* **In The News: The news report: "Both Reverend Al Sharpton and attorney Ben Crump called for action to be taken for not only the suspect but to hold those who enabled him."** — What action? Let's be honest here: what action? Not a damn thing. Just a whole bunch of words and singing and flower bringing. What action? That's why God says vengeance is mine. That's why it says in Revelation that the souls of the slain cry out to the Lord, saying, how long, how long, how long, O Lord, will you revenge our blood? Why they never read that in church? That's what Al Sharpton should be telling them people: that there's a God, and vengeance will be executed on this earth at his hand. Because we're not as evil as they are, to go out and kill innocent white people that we don't know.
 
 *[[42:56](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=2576s)]* **In The News: Rashad Richey on *Indisputable*: "You know why conservatives will not aggressively denounce this kind of action and behavior? Because they depend on racist scumbags to remain in power."** — That's why I like this brother. How could you get justice from people in suits who are racists themselves? How? But you black people, you want to go out and vote, you want to march, you want to sit down with them. It's time for y'all to wake up. It's time for you to see things through God's eyes. They hate you because they ain't you.
 
-*[[1:00:32](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=3632s)]* **In The News: The victim's family: "Every day she went there to care for him."** — A loving wife went to the nursing home every day to go be with her husband she'd been with for 68 years. This is the I'm talking about. This is the stuff that money can't fix, no amount of money. And y'all gotta understand how far this hatred reverberates. Whoever's not moved by this, you the devil that the Bible speaks of, you evil as hell.
+*[[1:02:46](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=3766s)]* **In The News: The victim's family: "Every day she went there to care for him."** — A loving wife went to the nursing home every day to go be with her husband she'd been with for 68 years. This is the I'm talking about. This is the stuff that money can't fix, no amount of money. And y'all gotta understand how far this hatred reverberates. Whoever's not moved by this, you the devil that the Bible speaks of, you evil as hell.
 
-**[Genesis 25:21-34](/bible/genesis/25#v21)**  *[[1:05:47](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=3947s)]*
+**[Genesis 25:21-34](/bible/genesis/25#v21)**  *[[1:07:21](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=4041s)]*
 
 > <sup>[21](/bible/genesis/25#v21)</sup> And Isaac intreated the Lord for his wife, because she was barren: and the Lord was intreated of him, and Rebekah his wife conceived.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau"]
 - thus Esau despised his birthright: Now he hated the fact that he gave up his birthright.
 
 
-**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[1:15:42](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=4542s)]*
+**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[1:16:54](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=4614s)]*
 
 > <sup>[15](/bible/hebrews/12#v15)</sup> Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;
 
@@ -175,7 +175,7 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 </div>
 
 
-**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:25:35](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5135s)]*
+**[Malachi 1:1-4](/bible/malachi/1#v1)**  *[[1:25:47](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5147s)]*
 
 > <sup>[1](/bible/malachi/1#v1)</sup> The burden of the word of the Lord to Israel by Malachi.
 
@@ -202,9 +202,9 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - but I will throw down: God says he's going to throw down. That is when true justice is going to come. The replacement theory is going to happen, but it will be at the hand of God, not at the hand of man. You're not going to get justice from this government, you're not going to get justice from these politicians, you're not going to get justice from your president. You're going to get justice when God throws down whatever they build, because God says vengeance is mine. There's no religion in this Bible; it's prophecy in history, and your job is to see if it's true.
 
 
-*[[1:32:18](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5538s)]* So you don't mind a few blacks being killed and shot down. Y'all get mad for a little bit, but your attitude is just what that woman said in the last clip that Rashad Richey was playing: it's only for the moment, and as long as it's not my wife, as long as it's not my kids, as long as it's not me. That's the mindset of black people. You don't care about each other. You won't come together, as it says in Zephaniah.
+*[[1:33:20](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5600s)]* So you don't mind a few blacks being killed and shot down. Y'all get mad for a little bit, but your attitude is just what that woman said in the last clip that Rashad Richey was playing: it's only for the moment, and as long as it's not my wife, as long as it's not my kids, as long as it's not me. That's the mindset of black people. You don't care about each other. You won't come together, as it says in Zephaniah.
 
-**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:33:20](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5600s)]*
+**[Zephaniah 2:1-2](/bible/zephaniah/2#v1)**  *[[1:34:16](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5656s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -217,7 +217,7 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - before the fierce anger of the Lord come upon you: God is angry. He's angry at you, 12 tribes of Israel, for your disobedience, and he's angry at the nations on this earth for the evil and the disregard that they have for his people and for simple human life.
 
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:37:07](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5827s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[1:37:33](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=5853s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -236,7 +236,7 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - The people against whom the Lord hath indignation for ever: For how long? For ever. God says he's gonna have indignation against them forever. So don't let no lying pastor come and tell you something different. What do we have to gain from twisting the scriptures up? Do I ever ask you for anything? Do I have a Cash App? What am I getting for showing you this? Nothing.
 
 
-**[Matthew 10:5-6](/bible/matthew/10#v5)**  *[[1:42:43](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6163s)]*
+**[Matthew 10:5-6](/bible/matthew/10#v5)**  *[[1:43:47](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6227s)]*
 
 > <sup>[5](/bible/matthew/10#v5)</sup> These twelve Jesus sent forth, and commanded them, saying, Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:
 
@@ -249,14 +249,14 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - But go rather to the lost sheep of the house of Israel: How did we become lost? Through slavery. We went in and out of a series of captivities, and when they enslaved us they changed us and renamed us. They called us black, they called us Negro, they called us African. We are the twelve tribes of Israel, and the other nations hate us for our connection to God.
 
 
-**[John 8:32](/bible/john/8#v32)**  *[[1:44:38](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6278s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[1:45:44](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6344s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - And ye shall know the truth, and the truth shall make you free: We got to be free together. I can't be free by myself, especially when I feel the pain of those families that were shot down, and they were asking for answers. They need to know the truth, so the truth shall set them free and give them hope, and let them see that all is not lost, and their loved ones didn't die in vain, and that there's a divine plan from God to bring vengeance to this earth and right the wrongs.
 
 
-**[1 Maccabees 1:1-9](/bible/1-maccabees/1#v1)**  *[[1:46:34](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6394s)]*
+**[1 Maccabees 1:1-9](/bible/1-maccabees/1#v1)**  *[[1:48:00](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6480s)]*
 
 - The word Apocrypha means hidden. And when they enslaved us, they hid these records, and they say these are the lost books. No, these books were never lost; they were hidden. When did they ban them? When we were in slavery, because they didn't want us to read these historical writings and connect it to our history and rise up and look at them differently. Malachi chapter 1 names their first, Payton's first leader, by name: Alexander the Great.
 
@@ -289,7 +289,7 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - evils were multiplied in the earth: Okay, because these were wicked people, and evil multiplied at their hand, the same way now Payton's people are multiplying evil now in this day and age. We read about it in Malachi chapter one: it's Esau and the children that come from him, the nation of Edom, who God says that he hates.
 
 
-**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[1:52:08](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6728s)]*
+**[Deuteronomy 28:1](/bible/deuteronomy/28#v1)**  *[[1:53:03](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6783s)]*
 
 > <sup>[1](/bible/deuteronomy/28#v1)</sup> And it shall come to pass, if thou shalt hearken diligently unto the voice of the Lord thy God, to observe and to do all his commandments which I command thee this day, that the Lord thy God will set thee on high above all nations of the earth:
 
@@ -300,14 +300,14 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - will set thee on high above all nations of the earth: So he never put us here to be equal and to work deals out with them. He put us here as his people to be on high above all the nations of the earth, and establish governments everywhere. The same way Alexander the Great did it, through wickedness, through violence, through bloodshed, and evils were multiplied throughout the earth, we were going to do it in righteousness, with the law, statutes and commandments of God. That's in the writings of the Apocrypha. That's what they hid from us, the atrocities.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:54:42](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6882s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:55:31](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=6931s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - that all these curses shall come upon thee: We are a cursed people, because we disobey God, and we're asking the wrong people for help. They play a pivotal role in this curse. They are the key players; they are the ones that's executing this curse upon us. So we can't ask them for help. You're asking the devil to stop being the devil.
 
 
-**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[1:57:52](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=7072s)]*
+**[Deuteronomy 28:30-32](/bible/deuteronomy/28#v30)**  *[[1:58:14](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=7094s)]*
 
 > <sup>[30](/bible/deuteronomy/28#v30)</sup> Thou shalt betroth a wife, and another man shall lie with her: thou shalt build an house, and thou shalt not dwell therein: thou shalt plant a vineyard, and shalt not gather the grapes thereof.
 
@@ -367,7 +367,7 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 - because thou hearkenedst not unto the voice of the Lord thy God: Your answers: we didn't listen to God, and this why these conditions exist. We need to come back to God in righteousness. How many more got to die before you say enough?
 
 
-**[Ezekiel 35:1-5](/bible/ezekiel/35#v1)**  *[[2:12:35](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=7955s)]*
+**[Ezekiel 35:1-5](/bible/ezekiel/35#v1)**  *[[2:13:15](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=7995s)]*
 
 > <sup>[1](/bible/ezekiel/35#v1)</sup> Moreover the word of the Lord came unto me, saying,
 >
@@ -394,7 +394,7 @@ Reading from *Zondervan Bible Dictionary*, on Edom  *[[1:20:47](https://www.yout
 
 <div class="reading">
 
-Reading from The word *perpetual*, shown on screen  *[[2:17:58](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8278s)]*
+Reading from The word *perpetual*, shown on screen  *[[2:18:18](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8298s)]*
 
 > Perpetual: never ending or changing; everlasting, eternal, permanent, unending, endless, without end, lasting, long-lasting, constant, abiding, timeless, deathless, undying, immortal, unfailing, unchanging, never changing.
 
@@ -403,7 +403,7 @@ Reading from The word *perpetual*, shown on screen  *[[2:17:58](https://www.yout
 </div>
 
 
-**[Ezekiel 35:6-8](/bible/ezekiel/35#v6)**  *[[2:22:46](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8566s)]*
+**[Ezekiel 35:6-8](/bible/ezekiel/35#v6)**  *[[2:22:43](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8563s)]*
 
 > <sup>[6](/bible/ezekiel/35#v6)</sup> Therefore, as I live, saith the Lord God, I will prepare thee unto blood, and blood shall pursue thee: sith thou hast not hated blood, even blood shall pursue thee.
 
@@ -420,7 +420,7 @@ Reading from The word *perpetual*, shown on screen  *[[2:17:58](https://www.yout
 - shall they fall that are slain with the sword: God has a sword prepared for you. It's nuclear fire. A war is coming to this earth. And you evil black people that won't listen to what the Bible says, you're gonna die right along with them. This is not a black and white thing; this is a right and wrong thing.
 
 
-**[Amos 9:10-12](/bible/amos/9#v10)**  *[[2:24:41](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8681s)]*
+**[Amos 9:10-12](/bible/amos/9#v10)**  *[[2:25:24](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8724s)]*
 
 > <sup>[10](/bible/amos/9#v10)</sup> All the sinners of my people shall die by the sword, which say, The evil shall not overtake nor prevent us.
 
@@ -441,7 +441,7 @@ Reading from The word *perpetual*, shown on screen  *[[2:17:58](https://www.yout
 - and of all the heathen, which are called by my name: And everybody else that wakes up to what this Bible says and come to learn. God is going to replace these people, just like Payton thinks.
 
 
-**[Revelation 18:4-6](/bible/revelation/18#v4)**  *[[2:28:12](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8892s)]*
+**[Revelation 18:4-6](/bible/revelation/18#v4)**  *[[2:28:35](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=8915s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -460,7 +460,7 @@ Reading from The word *perpetual*, shown on screen  *[[2:17:58](https://www.yout
 - and double unto her double according to her works: You shot 10 and killed 10; 20 is gonna pay according to the hand of God. That's what double means. Yes, you will be replaced, because it's in prophecy, and all the kingdoms of the earth have fell according to the word of God. What makes you think your kingdom is not gonna fall? That's that pride.
 
 
-**[Obadiah 1:1-18](/bible/obadiah/1#v1)**  *[[2:31:04](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=9064s)]*
+**[Obadiah 1:1-18](/bible/obadiah/1#v1)**  *[[2:32:08](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=9128s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -559,7 +559,7 @@ Reading from The word *perpetual*, shown on screen  *[[2:17:58](https://www.yout
 
 ## In Closing
 
-*[[2:53:00](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=10380s)]* So enjoy the freedom you have while the time comes. Eventually God is going to judge you. I'm going to end it there, out of respect for the families and for everybody else who watch this video. That's the only message I want to go out, nothing else. Most High in Christ bless to you all, you believers, you followers, you lovers of God. Just be patient. As Christ said, in your patience he possesses your souls. Shalom.
+*[[2:53:22](https://www.youtube.com/watch?v=jv1V_lBcHIk&t=10402s)]* So enjoy the freedom you have while the time comes. Eventually God is going to judge you. I'm going to end it there, out of respect for the families and for everybody else who watch this video. That's the only message I want to go out, nothing else. Most High in Christ bless to you all, you believers, you followers, you lovers of God. Just be patient. As Christ said, in your patience he possesses your souls. Shalom.
 
 ---
 

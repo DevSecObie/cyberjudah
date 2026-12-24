@@ -17,16 +17,16 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-word"]
 
 ## Introduction
 
-*[[4:14](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=254s)]* Brothers and sisters up in here, happy Sabbath. Yeah, you're gonna have some silver bullet today. All right, because a lot of times what we're facing right now is just we're going to the trouble time, Jacob's trouble, you understand. Then I noticed a lot of brothers, a lot of sisters, they still had the doubt what's going on, or maybe they're clueless to what's going on in this system. You understand, man, but this is a serious time you're into, bro. Yeah, I mean, where you can have a job for, like the brothers say earlier, you can have a job for 20 years, now they give you a chance to say, hey, either you're going to take this, you lost your 20 years. I mean, now the world starts to see how evil the white man really is. He's an evil, evil man. Yeah, I mean, a lot of times he been hiding the evil behind Christianity, behind Islam, behind whatever religion he established, but today that our eyes is open.
+*[[4:15](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=255s)]* Brothers and sisters up in here, happy Sabbath. Yeah, you're gonna have some silver bullet today. All right, because a lot of times what we're facing right now is just we're going to the trouble time, Jacob's trouble, you understand. Then I noticed a lot of brothers, a lot of sisters, they still had the doubt what's going on, or maybe they're clueless to what's going on in this system. You understand, man, but this is a serious time you're into, bro. Yeah, I mean, where you can have a job for, like the brothers say earlier, you can have a job for 20 years, now they give you a chance to say, hey, either you're going to take this, you lost your 20 years. I mean, now the world starts to see how evil the white man really is. He's an evil, evil man. Yeah, I mean, a lot of times he been hiding the evil behind Christianity, behind Islam, behind whatever religion he established, but today that our eyes is open.
 
 ## Scriptures Opened
 
-**[2 Samuel 23:10](/bible/2-samuel/23#v10)**  *[[5:04](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=304s)]*
+**[2 Samuel 23:10](/bible/2-samuel/23#v10)**  *[[5:42](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=342s)]*
 
 > <sup>[10](/bible/2-samuel/23#v10)</sup> He arose, and smote the Philistines until his hand was weary, and his hand clave unto the sword: and the Lord wrought a great victory that day; and the people returned after him only to spoil.
 
 
-**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[6:01](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=361s)]*
+**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[6:09](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=369s)]*
 
 > <sup>[31](/bible/2-samuel/22#v31)</sup> As for God, his way is perfect; the word of the Lord is tried: he is a buckler to all them that trust in him.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "the-word"]
 
 <div class="reading">
 
-Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=516s)]*
+Reading from Definition of buckler  *[[9:18](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=558s)]*
 
 > A small round shield
 
@@ -54,7 +54,7 @@ Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vSt
 </div>
 
 
-**[Psalms 18:30](/bible/psalms/18#v30)**  *[[9:38](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=578s)]*
+**[Psalms 18:30](/bible/psalms/18#v30)**  *[[9:59](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=599s)]*
 
 > <sup>[30](/bible/psalms/18#v30)</sup> As for God, his way is perfect: the word of the Lord is tried: he is a buckler to all those that trust in him.
 
@@ -65,7 +65,7 @@ Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vSt
 - he is a buckler to all those that trust in him: You see that? You have to trust in him like there is no way out with the Lord, you understand. There's only one way in, you understand. You cannot turn back now when you already lay down many years serving that man. But now your temptation will come, your trial will come. What you gonna do when this trial come? This is a trouble time we in right now. We're living in a time of evil, you understand, a time of trouble.
 
 
-**[Sirach 40:1](/bible/sirach/40#v1)**  *[[10:36](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=636s)]*
+**[Sirach 40:1](/bible/sirach/40#v1)**  *[[11:31](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=691s)]*
 
 > <sup>[1](/bible/sirach/40#v1)</sup> Great travail is created for every man, and an heavy yoke is upon the sons of Adam, from the day that they go out of their mother’s womb, till the day that they return to the mother of all things.
 
@@ -78,9 +78,9 @@ Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vSt
 - till the day that they return to the mother of all things: You see, there is gonna be trial, brothers, you understand. So sometimes when you do have a little peaceful time, you understand, it just for a moment. For that moment, enjoy it, you understand. You wanna cherish the little time you do have, because that brother might go out one Sabbath, he don't make it back home. You never acknowledged he was a man of God. You never give him the respect he deserves inside his own home, you understand.
 
 
-*[[15:54](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=954s)]* Like you just said, where the first offense is, is to lie. You say, brother, you good? Yeah, I'm good. A lot of your brothers, your first defense is to lie. Sister be the same way too. Nobody call you up front because they want to see your face. Somebody call you to see what you're going through. As leaders, we want you to be honest with us. There's a reason I'm telling you this, to please stay in the spirit, because I see something in your spirit, you understand. I'm not just saying that.
+*[[16:12](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=972s)]* Like you just said, where the first offense is, is to lie. You say, brother, you good? Yeah, I'm good. A lot of your brothers, your first defense is to lie. Sister be the same way too. Nobody call you up front because they want to see your face. Somebody call you to see what you're going through. As leaders, we want you to be honest with us. There's a reason I'm telling you this, to please stay in the spirit, because I see something in your spirit, you understand. I'm not just saying that.
 
-**[Psalms 18:30](/bible/psalms/18#v30)**  *[[16:40](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1000s)]*
+**[Psalms 18:30](/bible/psalms/18#v30)**  *[[17:29](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1049s)]*
 
 > <sup>[30](/bible/psalms/18#v30)</sup> As for God, his way is perfect: the word of the Lord is tried: he is a buckler to all those that trust in him.
 
@@ -100,7 +100,7 @@ Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vSt
 - hath he recompensed me: You see that? He's gonna pay you back according to the work you've done. Same thing, if you do things of evil, he's gonna repay you back the same way. That's why you have to make sure you understand what is judgment. Judgment happened for us to fear God, you understand. When you see judgment in the front right there, it's for us to feel what kind of God we're dealing with. When you see sister pictures being put on the screen right here, is to make other sister fear. So when you do have that dumb spirit you call gossiping, that dumb spirit you call complaints, so now you will know that, yo, I have to overcome that dumb spirit, then I cannot listen to sisters or brothers that all about complain.
 
 
-**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[24:29](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1469s)]*
+**[Leviticus 19:17](/bible/leviticus/19#v17)**  *[[25:51](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1551s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -111,7 +111,7 @@ Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vSt
 - and not suffer sin upon him: You see that? We're not supposed to suffer sin upon each other, man, when we love each other, you understand. I'm the type of brother, you offend me, I'll let you know straight to your face. I'm not that type of brother I'll let you walk away if you offend me. I don't hold nothing. You do something, I'm gonna check you in your face.
 
 
-**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[27:04](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1624s)]*
+**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[27:56](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1676s)]*
 
 > <sup>[18](/bible/leviticus/19#v18)</sup> Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the Lord.
 
@@ -120,7 +120,7 @@ Reading from Definition of buckler  *[[8:36](https://www.youtube.com/watch?v=vSt
 
 <div class="reading">
 
-Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1663s)]*
+Reading from Definition of grudge  *[[28:23](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1703s)]*
 
 > A persistent feeling of ill will or resentment resulting from a past insult or injury
 
@@ -129,18 +129,18 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 </div>
 
 
-*[[30:28](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1828s)]* You see how easy that thing is? People don't realize, you know what I mean, the gospel is easy, the good news is easy. We are sick people, you understand. You see a lot of these brothers on YouTube that's just talking negative, it's because they don't apply what is written here. They never apply Leviticus 5 and 1, never apply Leviticus 19 and 17, never apply Matthew 18 and 15.
+*[[30:34](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1834s)]* You see how easy that thing is? People don't realize, you know what I mean, the gospel is easy, the good news is easy. We are sick people, you understand. You see a lot of these brothers on YouTube that's just talking negative, it's because they don't apply what is written here. They never apply Leviticus 5 and 1, never apply Leviticus 19 and 17, never apply Matthew 18 and 15.
 
-*[[32:00](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1920s)]* There is no bailout. There is no bailout. Soon you enter to these doors, the only bailout, that's when Satan grabs you up. That's the only way you bail out. You can say, you know, I used to be a part of IUIC for five years, I decided to leave IUIC. That's the work of Satan, brother. That thought is of Satan, period. You have to find something good in us for the Lord to lead you here. You got to shake the thought. I have to learn me, I got to know me. That's why you'll notice the things that I put out here is to make you think, because that's the same thing I'm doing, I'm thinking. You got to learn you, you got to know you, you have to examine you, you understand. You have to search out you. You cannot search out somebody else. Then that thing that is in each one of us, we have to acknowledge it and get it out. Don't be afraid of that. If you're a little feminine, get that damn feminine out of you, of your bloodstream, man.
+*[[32:10](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=1930s)]* There is no bailout. There is no bailout. Soon you enter to these doors, the only bailout, that's when Satan grabs you up. That's the only way you bail out. You can say, you know, I used to be a part of IUIC for five years, I decided to leave IUIC. That's the work of Satan, brother. That thought is of Satan, period. You have to find something good in us for the Lord to lead you here. You got to shake the thought. I have to learn me, I got to know me. That's why you'll notice the things that I put out here is to make you think, because that's the same thing I'm doing, I'm thinking. You got to learn you, you got to know you, you have to examine you, you understand. You have to search out you. You cannot search out somebody else. Then that thing that is in each one of us, we have to acknowledge it and get it out. Don't be afraid of that. If you're a little feminine, get that damn feminine out of you, of your bloodstream, man.
 
-**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[34:22](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2062s)]*
+**[Leviticus 19:18](/bible/leviticus/19#v18)**  *[[34:39](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2079s)]*
 
 > <sup>[18](/bible/leviticus/19#v18)</sup> Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the Lord.
 
 - Thou shalt not avenge, nor bear any grudge against the children of thy people: Because by you apply Leviticus 19:17, you're not going to bear no grudge. The sister that do security says, sis, don't wear that no more. Who the hell she thinks she is, trying to tell me what to do? But when you rolling with that type of spirit, you like a self-willed demon, you understand. You know I like to talk straight. You're self-willed demon, you understand. You want to just take the correction and keep it moving: thank you brother, thank you sister, appreciate you. That's what God trying to tell you. There's gonna be a grudge against your brother and your sister because you just got checked.
 
 
-**[Psalms 18:20](/bible/psalms/18#v20)**  *[[35:55](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2155s)]*
+**[Psalms 18:20](/bible/psalms/18#v20)**  *[[36:24](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2184s)]*
 
 > <sup>[20](/bible/psalms/18#v20)</sup> The Lord rewarded me according to my righteousness; according to the cleanness of my hands hath he recompensed me.
 
@@ -151,21 +151,21 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - according to the cleanness of my hands: At the end of the day, is out of love, man. We have to build a love so strong for our people where the love become untouchable, you understand. Sometimes you got to know your brother, you understand. You got to know that there is a relationship there, there is love there.
 
 
-**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[40:33](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2433s)]*
+**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[41:10](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2470s)]*
 
 > <sup>[31](/bible/2-samuel/22#v31)</sup> As for God, his way is perfect; the word of the Lord is tried: he is a buckler to all them that trust in him.
 
 - the word of the Lord is tried: You see that? I want all your brothers to understand that the word of the Lord gonna be tried. It's not easy, you understand. It's a training. You have to continue. You cannot give up on this training. Let me show you how sick Satan really is. When you get to the Bible, five minutes later, I'm quite tired, maybe tomorrow I finish it up. That's the way of Satan.
 
 
-**[Sirach 2:1](/bible/sirach/2#v1)**  *[[43:33](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2613s)]*
+**[Sirach 2:1](/bible/sirach/2#v1)**  *[[43:55](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2635s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
 - My son, if thou come to serve the Lord, prepare thy soul for temptation: You see that? Anytime you come to serve the Lord. The trial is on and popping. It's a everyday trial, brothers and sisters. Their trial does not stop. So when you feel like, you understand, to lean back, don't lean back too long, you understand. You start to come forward, man. Face your demon, face your demon. The Lord said, my son, when you come to serve me, prepare your soul for temptation.
 
 
-**[James 1:12](/bible/james/1#v12)**  *[[44:22](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2662s)]*
+**[James 1:12](/bible/james/1#v12)**  *[[45:11](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2711s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -174,7 +174,7 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - for when he is tried, he shall receive the crown of life: You see that? When he tried, he's gonna receive the crown of life, you understand, cause you endured that thing and you've been tried.
 
 
-**[Hebrews 11:17-19](/bible/hebrews/11#v17)**  *[[46:12](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2772s)]*
+**[Hebrews 11:17-19](/bible/hebrews/11#v17)**  *[[46:32](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2792s)]*
 
 > <sup>[17](/bible/hebrews/11#v17)</sup> By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son,
 
@@ -191,11 +191,11 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - from whence also he received him in a figure: You see that? It's telling you something deeper. I'm going to leave it like this, all right. But I want you to understand what kind of man Abraham was when he was tried. We all going to be tried, brothers.
 
 
-*[[49:46](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=2986s)]* Your trial might come through your wife, your trial might come to your kids. Like a lot of you, y'all got kids before you come in this truth. Now you want to come in the truth, she rejected. She said, I'm not about this. That's a trial. Did you count the cost, you understand? Or did you prefer to just live with the demon? As a man, you have to air the witch out. I'm sorry, man, you got to air the witch. She's a witch. Come on, brothers, be men, you understand. Don't care about the child support. Just pay your child support, that's it.
+*[[50:11](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3011s)]* Your trial might come through your wife, your trial might come to your kids. Like a lot of you, y'all got kids before you come in this truth. Now you want to come in the truth, she rejected. She said, I'm not about this. That's a trial. Did you count the cost, you understand? Or did you prefer to just live with the demon? As a man, you have to air the witch out. I'm sorry, man, you got to air the witch. She's a witch. Come on, brothers, be men, you understand. Don't care about the child support. Just pay your child support, that's it.
 
-*[[54:41](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3281s)]* I want you to understand these truths. Christ already set it up for you. All you have to do just listen, you understand. Christ already give you a new family, because he know what the gospel gonna bring inside your house. A spiritual family that can encourage you, that can strengthen you. At the end of the day, man, you got to stand up, staying strong, stiff for the word of the Lord.
+*[[55:01](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3301s)]* I want you to understand these truths. Christ already set it up for you. All you have to do just listen, you understand. Christ already give you a new family, because he know what the gospel gonna bring inside your house. A spiritual family that can encourage you, that can strengthen you. At the end of the day, man, you got to stand up, staying strong, stiff for the word of the Lord.
 
-**[Matthew 19:29-30](/bible/matthew/19#v29)**  *[[55:25](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3325s)]*
+**[Matthew 19:29-30](/bible/matthew/19#v29)**  *[[55:43](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3343s)]*
 
 > <sup>[29](/bible/matthew/19#v29)</sup> And every one that hath forsaken houses, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, shall receive an hundredfold, and shall inherit everlasting life.
 
@@ -204,7 +204,7 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 > <sup>[30](/bible/matthew/19#v30)</sup> But many that are first shall be last; and the last shall be first.
 
 
-**[Mark 10:29-30](/bible/mark/10#v29)**  *[[56:24](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3384s)]*
+**[Mark 10:29-30](/bible/mark/10#v29)**  *[[56:41](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3401s)]*
 
 > <sup>[29](/bible/mark/10#v29)</sup> And Jesus answered and said, Verily I say unto you, There is no man that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my sake, and the gospel’s,
 >
@@ -219,14 +219,14 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - and in the world to come eternal life: You see that? The Lord already prepared you a family, man. But that person isn't living with you, cut these people off, man, you understand. Cut them off. Ma, you have to show respect to this house, same way I shall respect your house. I love you, but when you get to the Lord, when you get to God's laws, I love God's laws more than you. I love God more than you, ma. Stay stiff for the laws of God, man. Just focus, man, focus. You're so worried about a earthly family. God said he's giving you a spiritual family. There is a spiritual family, there is a carnal family. Which one you're gonna walk with?
 
 
-**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[1:05:29](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3929s)]*
+**[2 Samuel 22:31](/bible/2-samuel/22#v31)**  *[[1:06:16](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3976s)]*
 
 > <sup>[31](/bible/2-samuel/22#v31)</sup> As for God, his way is perfect; the word of the Lord is tried: he is a buckler to all them that trust in him.
 
 - he is a buckler to all them that trust in him: You see, there is a shield to all them that trust in him. We have to trust in him, man. It's easy to doubt. It's easy to have fear come over you, man. That's what God keeps saying: fear not, fear not. Why do you think God is telling you that, I am your God, fear not? Because he know in this flesh you're able to fail. Am I be able to provide for my family? God know that.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[1:06:34](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=3994s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[1:07:30](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=4050s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 
@@ -255,9 +255,9 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - for the abundance of all things: You see? We have to depend on God for abundant of all things. But when we decide to go in our own, you're gonna suffer, man. You're gonna go through things. Everything belonged to him, include you. God said, be wise, bro. Have plan A, plan B and plan C.
 
 
-*[[1:29:27](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=5367s)]* I need to know that what I'm capable of doing, what I'm not capable of do. I'm a very patient brother, man. I look things before I make things happen. I believe everybody in their own way is a genius. In this world it's all about learning. You have to learn things. When you learn in this experience, that becomes spirit, because you know it, you understand.
+*[[1:29:31](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=5371s)]* I need to know that what I'm capable of doing, what I'm not capable of do. I'm a very patient brother, man. I look things before I make things happen. I believe everybody in their own way is a genius. In this world it's all about learning. You have to learn things. When you learn in this experience, that becomes spirit, because you know it, you understand.
 
-**[Psalms 66:10-18](/bible/psalms/66#v10)**  *[[1:30:09](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=5409s)]*
+**[Psalms 66:10-18](/bible/psalms/66#v10)**  *[[1:31:10](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=5470s)]*
 
 > <sup>[10](/bible/psalms/66#v10)</sup> For thou, O God, hast proved us: thou hast tried us, as silver is tried.
 
@@ -306,7 +306,7 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - If I regard iniquity in my heart, the Lord will not hear me: If you know the power of voodoo, you go to Haiti. Why would Haiti be like that? You better just repent and keep the commandment and come back stronger, you understand.
 
 
-**[Numbers 23:23](/bible/numbers/23#v23)**  *[[1:52:56](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=6776s)]*
+**[Numbers 23:23](/bible/numbers/23#v23)**  *[[1:53:40](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=6820s)]*
 
 > <sup>[23](/bible/numbers/23#v23)</sup> Surely there is no enchantment against Jacob, neither is there any divination against Israel: according to this time it shall be said of Jacob and of Israel, What hath God wrought!
 
@@ -315,7 +315,7 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - What hath God wrought: You see, a lot of time we're not focused, man. If the Lord say it, it's done. If the Lord bless you, nobody can stop it, man. You cannot stop this mission. You will not stop it. You cannot stop it. He show you the witchcraft doesn't work. The white man is the devil.
 
 
-**[Psalms 66:18-20](/bible/psalms/66#v18)**  *[[1:58:50](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7130s)]*
+**[Psalms 66:18-20](/bible/psalms/66#v18)**  *[[1:59:30](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7170s)]*
 
 > <sup>[18](/bible/psalms/66#v18)</sup> If I regard iniquity in my heart, the Lord will not hear me:
 >
@@ -330,7 +330,7 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 - nor his mercy from me: You see that? The Lord hath not turned his mercy from you because you turn back to him.
 
 
-**[Psalms 67:1](/bible/psalms/67#v1)**  *[[1:59:35](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7175s)]*
+**[Psalms 67:1](/bible/psalms/67#v1)**  *[[2:00:21](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7221s)]*
 
 > <sup>[1](/bible/psalms/67#v1)</sup> God be merciful unto us, and bless us; and cause his face to shine upon us; Selah.
 
@@ -343,7 +343,7 @@ Reading from Definition of grudge  *[[27:43](https://www.youtube.com/watch?v=vSt
 
 <div class="reading">
 
-Reading from Definition of vision  *[[2:04:43](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7483s)]*
+Reading from Definition of vision  *[[2:05:01](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7501s)]*
 
 > The faculty or state of being able to see
 
@@ -356,9 +356,9 @@ Reading from Definition of vision  *[[2:04:43](https://www.youtube.com/watch?v=v
 </div>
 
 
-*[[2:07:12](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7632s)]* There's a lot of good sisters that have kids in IUIC. These scriptures is able to change their mind. They acknowledge their mistake and they're willing to move on, to build a house with a brother, you understand. But there's a lot of you that do have kids that do have the spirit of Satan in you, man. You need to shake that thing off.
+*[[2:07:44](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7664s)]* There's a lot of good sisters that have kids in IUIC. These scriptures is able to change their mind. They acknowledge their mistake and they're willing to move on, to build a house with a brother, you understand. But there's a lot of you that do have kids that do have the spirit of Satan in you, man. You need to shake that thing off.
 
-**[Psalms 67:2-3](/bible/psalms/67#v2)**  *[[2:07:56](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7676s)]*
+**[Psalms 67:2-3](/bible/psalms/67#v2)**  *[[2:08:21](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7701s)]*
 
 > <sup>[2](/bible/psalms/67#v2)</sup> That thy way may be known upon earth, thy saving health among all nations.
 
@@ -369,7 +369,7 @@ Reading from Definition of vision  *[[2:04:43](https://www.youtube.com/watch?v=v
 - Let the people praise thee, O God: I want all your brothers, your sisters, always praise the Lord, no matter what difficulty you find yourself, no matter what lower state you find yourself. Always praise the Lord. While you're sitting in a hospital, praise the Lord, you understand. And your last breath, praise the Lord, because he's behind everything. Praise him while you're sitting in a hospital bed. Praise him while you're losing your job. Praise him while you're losing your children. Praise him, because he's behind everything. I want you to always remember that you're not alone. You have to continue praising. You get up in the morning, praise him. Afternoon, praise him. Night, praise him.
 
 
-**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[2:10:38](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7838s)]*
+**[Isaiah 62:6-7](/bible/isaiah/62#v6)**  *[[2:10:50](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7850s)]*
 
 > <sup>[6](/bible/isaiah/62#v6)</sup> I have set watchmen upon thy walls, O Jerusalem, which shall never hold their peace day nor night: ye that make mention of the Lord, keep not silence,
 
@@ -393,7 +393,7 @@ Reading from Definition of vision  *[[2:04:43](https://www.youtube.com/watch?v=v
 
 ## In Closing
 
-*[[2:12:25](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7945s)]* Spare your people, spare your people in the process of destroying our enemy. Spare your people, have mercy on your people, have compassion in your people. That's our prayer for today, that's our prayer every day. With that we say shalom, Israel.
+*[[2:13:15](https://www.youtube.com/watch?v=vStJkxU-Gz8&t=7995s)]* Spare your people, spare your people in the process of destroying our enemy. Spare your people, have mercy on your people, have compassion in your people. That's our prayer for today, that's our prayer every day. With that we say shalom, Israel.
 
 ---
 

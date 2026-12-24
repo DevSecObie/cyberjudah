@@ -17,25 +17,25 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 
 ## Introduction
 
-*[[13:08](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=788s)]* Shalom. We're in the building. We're in Boston with the captain. The Lord open your eyes, let me open your ears to receive what you have for you today. We're just only a messenger.
+*[[13:25](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=805s)]* Shalom. We're in the building. We're in Boston with the captain. The Lord open your eyes, let me open your ears to receive what you have for you today. We're just only a messenger.
 
 ## Scriptures Opened
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[13:08](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=788s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[14:11](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=851s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - and he shall put a yoke of iron upon thy neck, until he have destroyed thee: You see that? When you become destroyed, you understand, the enemy is not there to tell you the truth, because God gonna show you another precept. So the enemy is not there to tell you the truth about yourself, to tell you your identity, to tell you who you are as a people. That's not his job, you understand. It's not his job.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[15:02](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=902s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[15:07](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=907s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
 - and thine enemies shall be found liars unto thee: You see that? It's precept there. You're thinking it in a lowest level. Your enemy, when your enemy feeds you with food, clothing, whatever you want, right, is also going to feed you with whatever he worship on, you understand. So whatever god my enemies serve, that's the god I'm gonna serve. But I don't think our people wake up to that yet. You have to repent as an Israelite. Christ only died for the nation of Israel.
 
 
-**[Wisdom of Solomon 13:9-10](/bible/wisdom-of-solomon/13#v9)**  *[[16:36](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=996s)]*
+**[Wisdom of Solomon 13:9-10](/bible/wisdom-of-solomon/13#v9)**  *[[17:02](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1022s)]*
 
 > <sup>[9](/bible/wisdom-of-solomon/13#v9)</sup> For if they were able to know so much, that they could aim at the world; how did they not sooner find out the Lord thereof?
 
@@ -50,21 +50,21 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - and in dead things is their hope: You see that? Dead things is gonna be our hope, because we refuse to seek the Lord to see what is the light, what is the bright light we supposed to follow. Because men can talk, you understand. That's why we're in the captivity. Man can talk, women can talk. That's why we're here today in captivity, because we refuse to following God.
 
 
-**[Romans 8:16](/bible/romans/8#v16)**  *[[20:53](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1253s)]*
+**[Romans 8:16](/bible/romans/8#v16)**  *[[21:24](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1284s)]*
 
 > <sup>[16](/bible/romans/8#v16)</sup> The Spirit itself beareth witness with our spirit, that we are the children of God:
 
 - The Spirit itself beareth witness with our spirit, that we are the children of God: You see that? The Spirit of God, that's gonna be witness with our spirit, because we are spiritual being. The Spirit of God gonna be a witness with his children's spirit, and saying that, yo, listen, you are my children. Because the white men call himself the Jew. He don't need no salvation. He earned everything. Who needs salvation? We need salvation, because we're still in captivity. The white man is not in captivity. They conquered the world. They got the best place of the world. How the hell they're looking for deliverance? It's because your mind is destroyed. Your mind is destroyed. That's how it's hard for you to get it, man.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[22:21](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1341s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[23:00](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1380s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
 - the words that I speak unto you, they are spirit, and they are life: That's the spirit that bear witness with our spirit, because God's spirit bear witness with our spirit. Where we was in darkness, we didn't have no light, but the Lord wants you to know that his spirit is life. His spirit gave life to our soul. That's why it is hard when you don't know the Lord. You got to know the Lord, because his word is life in it, because it's connected to your soul. The word of God is life in it, because it's a spirit. A lot of us have dead soul, you understand. Our soul is chained, you understand. But when the spirit of God come to you, you have a life. There's a life in it, is waking you up of who you are, you understand.
 
 
-**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[24:36](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1476s)]*
+**[Proverbs 19:2](/bible/proverbs/19#v2)**  *[[25:23](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1523s)]*
 
 > <sup>[2](/bible/proverbs/19#v2)</sup> Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - it is not good: You see that? When a soul don't have no knowledge, you are no good to the Most High. The Most High cannot use you. There's no knowledge in there. Perfect example, you would see Moses coming out of Egypt. You would think Moses got life in him? No. The soul of Moses was without knowledge. So when Moses acknowledged, he said, you know what, I prefer to give everything off just to have that life in me. I'm gonna suffer with the people of God just to have that life in me. Because when you have that life in you, you understand, that's the beginning of eternal life. The word of God is the beginning of eternal life, you understand. But our people don't understand that.
 
 
-**[Romans 8:16](/bible/romans/8#v16)**  *[[27:34](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1654s)]*
+**[Romans 8:16](/bible/romans/8#v16)**  *[[28:01](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1681s)]*
 
 > <sup>[16](/bible/romans/8#v16)</sup> The Spirit itself beareth witness with our spirit, that we are the children of God:
 
@@ -82,9 +82,9 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - the children of God: Why, when we used to say we Islam, everything was good? Why, when we used to say we Buddha, everything is good? Now we say we are the chosen people of the Most High, the world is upside down. Why? Because they pay billions of dollars for us never to find out who we are.
 
 
-*[[30:39](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1839s)]* **What you believe in** — That's why you have to know what you believe in. A lot of you don't understand what you believe in. What you believe in gonna bring you death. What you believe in gonna bring you affliction. What you believe in, people gonna fire you at your job. What you believe in, your wife gonna bounce on you. What you believe in, your husband will bounce on you. What you believe in, your kids will leave you. So that got to be what I'm doing is good.
+*[[31:33](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1893s)]* **What you believe in** — That's why you have to know what you believe in. A lot of you don't understand what you believe in. What you believe in gonna bring you death. What you believe in gonna bring you affliction. What you believe in, people gonna fire you at your job. What you believe in, your wife gonna bounce on you. What you believe in, your husband will bounce on you. What you believe in, your kids will leave you. So that got to be what I'm doing is good.
 
-**[Hebrews 11:24-25](/bible/hebrews/11#v24)**  *[[31:33](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1893s)]*
+**[Hebrews 11:24-25](/bible/hebrews/11#v24)**  *[[32:11](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=1931s)]*
 
 > <sup>[24](/bible/hebrews/11#v24)</sup> By faith Moses, when he was come to years, refused to be called the son of Pharaoh’s daughter;
 
@@ -101,7 +101,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - than to enjoy the pleasures of sin for a season: Because that's what the nation is, brothers. They are the pleasure of sin. That's why you see America set up everything, it's sinful to live. This place is very sinful.
 
 
-**[Wisdom of Solomon 14:22-26](/bible/wisdom-of-solomon/14#v22)**  *[[36:58](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2218s)]*
+**[Wisdom of Solomon 14:22-26](/bible/wisdom-of-solomon/14#v22)**  *[[37:13](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2233s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
@@ -116,14 +116,14 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 > <sup>[26](/bible/wisdom-of-solomon/14#v26)</sup> Disquieting of good men, forgetfulness of good turns, defiling of souls, changing of kind, disorder in marriages, adultery, and shameless uncleanness.
 
 
-**[Hebrews 10:9](/bible/hebrews/10#v9)**  *[[44:28](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2668s)]*
+**[Hebrews 10:9](/bible/hebrews/10#v9)**  *[[44:48](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2688s)]*
 
 > <sup>[9](/bible/hebrews/10#v9)</sup> Then said he, Lo, I come to do thy will, O God. He taketh away the first, that he may establish the second.
 
 - Then said he, Lo, I come to do thy will, O God: The reason I want you to focus on that, I want to take you to John 6:38 right quick. Christ say he come to do the will. So all of us here, we come to do the will of the Father. Until we acknowledge that, we're going to live a miserable life. You have to stand for something. When you stand for nothing, guess what, anybody can come take you up. When you stand for something, nobody can move you, man. This is your belief. This is what you believe in. But you're gonna have people come to challenge you. You're gonna have wife come to challenge, your children, your family gonna come to challenge you. They're the opposite side of you.
 
 
-**[John 6:38](/bible/john/6#v38)**  *[[45:28](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2728s)]*
+**[John 6:38](/bible/john/6#v38)**  *[[45:46](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2746s)]*
 
 > <sup>[38](/bible/john/6#v38)</sup> For I came down from heaven, not to do mine own will, but the will of him that sent me.
 
@@ -132,7 +132,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - but the will of him that sent me: Let's see what is the will of God, because a lot of people said the will of God is me do what the hell I want to do. God says Sabbath day to worship. I love the Lord, I'm just going to do every day worship. That's your own mind. Humble yourself, man.
 
 
-**[Psalms 40:8](/bible/psalms/40#v8)**  *[[47:40](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2860s)]*
+**[Psalms 40:8](/bible/psalms/40#v8)**  *[[48:17](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=2897s)]*
 
 > <sup>[8](/bible/psalms/40#v8)</sup> I delight to do thy will, O my God: yea, thy law is within my heart.
 
@@ -141,7 +141,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - yea, thy law is within my heart: You see that, brothers? God's will is God's laws. That's why Christians despise the law, because, guess what, if they're learning the law, they have to do God's will upon this earth. Thanksgiving, Mother's Day, Father's Day, Halloween, Valentine, that's not of God, you understand. So they're saying that, you know what, I have a choice. Your choice gonna bring you to the lake of fire. You're gonna die. You have a chance. Every day you get up as a chance given to you to get it together, man.
 
 
-**[Psalms 119:59-60](/bible/psalms/119#v59)**  *[[50:08](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=3008s)]*
+**[Psalms 119:59-60](/bible/psalms/119#v59)**  *[[51:28](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=3088s)]*
 
 > <sup>[59](/bible/psalms/119#v59)</sup> I thought on my ways, and turned my feet unto thy testimonies.
 >
@@ -156,7 +156,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - and turned my feet unto thy testimonies: If you love somebody, you understand, you ain't trying to hurt that person. If you love the sister, you ain't gonna try to hurt her. You're gonna try to build her up. If you love the brother, you ain't gonna hurt. You're gonna try to build him up, to win him to the next level. If a friend can show you what is in you, that's a friend that loves you, you understand. He's a friend that see great in you. But a lot of you don't want to go to the trial. Why you think class after class, leadership is pushing class after class? It's because they love us. They want us to be right. They want us to act right, because we are the children of the Most High. We have to act right, you understand.
 
 
-**[Deuteronomy 4:6](/bible/deuteronomy/4#v6)**  *[[56:26](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=3386s)]*
+**[Deuteronomy 4:6](/bible/deuteronomy/4#v6)**  *[[57:10](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=3430s)]*
 
 > <sup>[6](/bible/deuteronomy/4#v6)</sup> Keep therefore and do them; for this is your wisdom and your understanding in the sight of the nations, which shall hear all these statutes, and say, Surely this great nation is a wise and understanding people.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - the sight of the nations: From the garden, who was the first liar in the garden? Cain was. The white man is the spirit of Cain, you understand. Cain was a liar. Your father was a murderer from the beginning. You cannot hide your nature. That's an impossible, white man, to do. Your nature is to be evil. You was born for evil. So wherever you see white folks, there gonna be evil involved, you understand.
 
 
-**[Matthew 5:14-15](/bible/matthew/5#v14)**  *[[1:04:50](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=3890s)]*
+**[Matthew 5:14-15](/bible/matthew/5#v14)**  *[[1:05:05](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=3905s)]*
 
 > <sup>[14](/bible/matthew/5#v14)</sup> Ye are the light of the world. A city that is set on an hill cannot be hid.
 
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - Neither do men light a candle, and put it under a bushel: You see that? He's giving you an example about a candle. You're thinking that the white men can block the light. They can never do that. That's not their thing. That thing is to be in darkness. As long you're in darkness, you will never see the evil the white man has done. But when you're in the light, you're able to read and understand: this is a demon we're dealing with right now. That's not a regular man. This is a demon we're dealing with right now.
 
 
-**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:07:24](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4044s)]*
+**[Psalms 19:7](/bible/psalms/19#v7)**  *[[1:07:35](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4055s)]*
 
 > <sup>[7](/bible/psalms/19#v7)</sup> The law of the Lord is perfect, converting the soul: the testimony of the Lord is sure, making wise the simple.
 
@@ -200,7 +200,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - and reproofs of instruction are the way of life: You see that? It's to reproof and instruction, given instruction. That's the way of life. God give you the way to live life, how your life should be, what you should keep to live life, to have life. But the world of darkness is not teaching us that.
 
 
-**[Proverbs 1:20-22](/bible/proverbs/1#v20)**  *[[1:09:22](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4162s)]*
+**[Proverbs 1:20-22](/bible/proverbs/1#v20)**  *[[1:09:37](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4177s)]*
 
 > <sup>[20](/bible/proverbs/1#v20)</sup> Wisdom crieth without; she uttereth her voice in the streets:
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - and fools hate knowledge?: You see what God said? The knowledge that's supposed to give you life, you hate it. That means that make you a fool. God say you're a fool. That's why men think they can escape whatever coming to this earth. You ain't gonna escape it, man. God call you out. They call you a fool without knowledge. You're a fool, man.
 
 
-**[Sirach 19:19](/bible/sirach/19#v19)**  *[[1:14:09](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4449s)]*
+**[Sirach 19:19](/bible/sirach/19#v19)**  *[[1:14:29](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4469s)]*
 
 > <sup>[19](/bible/sirach/19#v19)</sup> The knowledge of the commandments of the Lord is the doctrine of life: and they that do things that please him shall receive the fruit of the tree of immortality.
 
@@ -228,7 +228,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 - the doctrine of life: That's how we live by. That's why Paul make the statement, he said we live by faith, not by sight. If you're living by your sight, you see the power of the white man: no way we can conquer that. No, brothers and sisters. We will conquer evil through here, you understand. Always remember that, man. We got power to stop him. You don't need no guns to fight. All you need is the word of God, will do the job for you, bro.
 
 
-**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[1:18:25](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4705s)]*
+**[Ephesians 6:10-12](/bible/ephesians/6#v10)**  *[[1:19:06](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4746s)]*
 
 > <sup>[10](/bible/ephesians/6#v10)</sup> Finally, my brethren, be strong in the Lord, and in the power of his might.
 
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "faith", "sabbath", "the-word", "wisdom", "women
 
 <div class="reading">
 
-Reading from The definition of principality  *[[1:21:28](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4888s)]*
+Reading from The definition of principality  *[[1:22:09](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=4929s)]*
 
 > Principality: a state ruled by a prince.
 >
@@ -270,7 +270,7 @@ Reading from The definition of principality  *[[1:21:28](https://www.youtube.com
 </div>
 
 
-**[Ephesians 6:12-13](/bible/ephesians/6#v12)**  *[[1:25:42](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5142s)]*
+**[Ephesians 6:12-13](/bible/ephesians/6#v12)**  *[[1:23:41](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5021s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 >
@@ -283,7 +283,7 @@ Reading from The definition of principality  *[[1:21:28](https://www.youtube.com
 
 *[[1:26:29](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5189s)]* **In The News: Louis Farrakhan, in an interview the class played after Ephesians 6: "There's another power behind these people, and the powers that are dug in the whole world are the international bankers that finance both sides of a conflict."** — Let's get this scripture. I'm going to show you guys what you say is true. I'm gonna assure you there's a power structure behind these dudes. The president counsel with this witch in the morning. I want you guys to see it. You're thinking he's a regular kingdom. This is not a regular kingdom. Satan is behind that force, you understand.
 
-**[Isaiah 47:13](/bible/isaiah/47#v13)**  *[[1:30:10](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5410s)]*
+**[Isaiah 47:13](/bible/isaiah/47#v13)**  *[[1:31:24](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5484s)]*
 
 > <sup>[13](/bible/isaiah/47#v13)</sup> Thou art wearied in the multitude of thy counsels. Let now the astrologers, the stargazers, the monthly prognosticators, stand up, and save thee from these things that shall come upon thee.
 
@@ -292,7 +292,7 @@ Reading from The definition of principality  *[[1:21:28](https://www.youtube.com
 
 <div class="reading">
 
-Reading from The definition of astrologer  *[[1:31:00](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5460s)]*
+Reading from The definition of astrologer  *[[1:32:01](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5521s)]*
 
 > Astrologer: a person who uses astrology to tell others about their character or to predict their future.
 
@@ -301,7 +301,7 @@ Reading from The definition of astrologer  *[[1:31:00](https://www.youtube.com/w
 </div>
 
 
-**[Isaiah 47:13-15](/bible/isaiah/47#v13)**  *[[1:32:16](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5536s)]*
+**[Isaiah 47:13-15](/bible/isaiah/47#v13)**  *[[1:32:18](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5538s)]*
 
 > <sup>[13](/bible/isaiah/47#v13)</sup> Thou art wearied in the multitude of thy counsels. Let now the astrologers, the stargazers, the monthly prognosticators, stand up, and save thee from these things that shall come upon thee.
 
@@ -322,7 +322,7 @@ Reading from The definition of astrologer  *[[1:31:00](https://www.youtube.com/w
 - none shall save thee: You see that? You can unite with every nation. You notice that America have base everywhere. The Lord said that day none of them will help you, you understand. Whatever you think you join to, to fight against the force that Christ is going to win in this earth. The scripture also tell you that Christ have to hold his power, because if he would unleash his power, he would destroy the whole thing. That's how powerful he is.
 
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:35:23](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5723s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[1:35:32](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5732s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -331,7 +331,7 @@ Reading from The definition of astrologer  *[[1:31:00](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Willie Lynch, The Breaking Process of the African Woman  *[[1:36:11](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5771s)]*
+Reading from Willie Lynch, The Breaking Process of the African Woman  *[[1:37:07](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=5827s)]*
 
 > Then take the female and run a series of tests on her to see if she will submit to your desire willingly.
 
@@ -348,14 +348,14 @@ Reading from Willie Lynch, The Breaking Process of the African Woman  *[[1:36:11
 </div>
 
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[1:42:09](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6129s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[1:42:35](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6155s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
 
 <div class="reading">
 
-Reading from Willie Lynch, The Breaking Process of the African Woman (continued)  *[[1:43:01](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6181s)]*
+Reading from Willie Lynch, The Breaking Process of the African Woman (continued)  *[[1:43:42](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6222s)]*
 
 > If she shows any sign of resistance
 
@@ -374,7 +374,7 @@ Reading from Willie Lynch, The Breaking Process of the African Woman (continued)
 </div>
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:52:36](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6756s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:53:00](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6780s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -383,7 +383,7 @@ Reading from Willie Lynch, The Breaking Process of the African Woman (continued)
 
 <div class="reading">
 
-Reading from The definition of desire  *[[1:53:27](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6807s)]*
+Reading from The definition of desire  *[[1:53:30](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6810s)]*
 
 > Desire: a strong feeling of wanting to have something or wishing for something to happen.
 >
@@ -394,9 +394,9 @@ Reading from The definition of desire  *[[1:53:27](https://www.youtube.com/watch
 </div>
 
 
-*[[1:56:07](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6967s)]* I wanna take you to the scripture. I want you to focus to that, her desire. Your brothers, man, you're married. You have to pay attention. Then when she's talk smart, you have to check right away. Check right away, because there's a spirit in that woman. Some of them don't know that until they acknowledge it. When you acknowledge that, you can be fixed. When she said, I don't see nothing wrong with that, the reason I'm questioning, because I see something wrong with it. But she don't see. She's so lost in her mind. That means she lost her senses, man.
+*[[1:56:23](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=6983s)]* I wanna take you to the scripture. I want you to focus to that, her desire. Your brothers, man, you're married. You have to pay attention. Then when she's talk smart, you have to check right away. Check right away, because there's a spirit in that woman. Some of them don't know that until they acknowledge it. When you acknowledge that, you can be fixed. When she said, I don't see nothing wrong with that, the reason I'm questioning, because I see something wrong with it. But she don't see. She's so lost in her mind. That means she lost her senses, man.
 
-**[Sirach 36:24](/bible/sirach/36#v24)**  *[[1:58:33](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7113s)]*
+**[Sirach 36:24](/bible/sirach/36#v24)**  *[[1:58:53](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7133s)]*
 
 > <sup>[24](/bible/sirach/36#v24)</sup> He that getteth a wife beginneth a possession, a help like unto himself, and a pillar of rest.
 
@@ -405,7 +405,7 @@ Reading from The definition of desire  *[[1:53:27](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from The definition of help  *[[1:59:20](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7160s)]*
+Reading from The definition of help  *[[1:59:37](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7177s)]*
 
 > Help: make it easier for someone to do something by offering one's services or resources.
 
@@ -418,14 +418,14 @@ Reading from The definition of help  *[[1:59:20](https://www.youtube.com/watch?v
 
 *[[2:02:00](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7320s)]* **In The News: A short video on epigenetics, played after the Willie Lynch letter: "I want you to know that there is stuff inside of you that has been inherited."** — That's why our people don't understand, man. When they get to the scripture, we need that thing in us, because we got legion of things we fighting with every day. The black woman can say that I'm not like that. It's because she's good in denial. But a sister, they understand what God trying to show her about her, then she gonna humble herself. So why, when I'm looking now in a black community, I'm looking at the black community: lack of marriage, abortion clinic, a bunch of dumb churches, you understand. They prepped the black woman to remove the money from the black men, man. It's a fact. But she turned around, she called you broke, though.
 
-**[Sirach 36:24](/bible/sirach/36#v24)**  *[[2:09:37](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7777s)]*
+**[Sirach 36:24](/bible/sirach/36#v24)**  *[[2:10:20](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=7820s)]*
 
 > <sup>[24](/bible/sirach/36#v24)</sup> He that getteth a wife beginneth a possession, a help like unto himself, and a pillar of rest.
 
 - a help like unto himself, and a pillar of rest: You see that? She gonna be your help. That's your nature, sister: to help, to make the men life better. That man hardly can come home. Then you wonder why you don't come home on time. A lot of time, your sisters, you're not in your nature. That's why it is hard for you to understand. When you respect yourself, when you know what you need in life, you're gonna work at it to get it better. Nobody gonna do it overnight.
 
 
-**[Philippians 3:21](/bible/philippians/3#v21)**  *[[2:13:34](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=8014s)]*
+**[Philippians 3:21](/bible/philippians/3#v21)**  *[[2:13:50](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=8030s)]*
 
 > <sup>[21](/bible/philippians/3#v21)</sup> Who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself.
 
@@ -434,7 +434,7 @@ Reading from The definition of help  *[[1:59:20](https://www.youtube.com/watch?v
 - that it may be fashioned like unto his glorious body: You see that? That pain, that stress, when she was made for rest. We don't have to go there no more. This body produce sin. Without no laws, that's impossible. Look at how our people is in the street, man, how they kill each other left and right. Without the laws, you already see what we become. Then you are here teaching people do not keep the law in the faith of Christ? You deserve death. I'm telling you straight: when you teaching people do not keep the law in the faith of Christ, you deserve death. Because that's the only way we're gonna get rid of this body, man: by us obeying what God said.
 
 
-**[Romans 12:1-2](/bible/romans/12#v1)**  *[[2:17:07](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=8227s)]*
+**[Romans 12:1-2](/bible/romans/12#v1)**  *[[2:17:48](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=8268s)]*
 
 > <sup>[1](/bible/romans/12#v1)</sup> I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.
 
@@ -447,7 +447,7 @@ Reading from The definition of help  *[[1:59:20](https://www.youtube.com/watch?v
 
 ## In Closing
 
-*[[2:18:37](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=8317s)]* At the end of the day, why we say? Do we say it out of bitterness or do we say it out of love? If you have an evil heart, you're gonna see it as a bitterness. But if you have a good mind, you're gonna see it like, these brothers love me, man. They want me to last. They want me to do right. At the end of the day, brother, we salute all your brothers and sisters, and stay in the spirit. Most High bless you.
+*[[2:18:46](https://www.youtube.com/watch?v=7Rrn7TyG1fw&t=8326s)]* At the end of the day, why we say? Do we say it out of bitterness or do we say it out of love? If you have an evil heart, you're gonna see it as a bitterness. But if you have a good mind, you're gonna see it like, these brothers love me, man. They want me to last. They want me to do right. At the end of the day, brother, we salute all your brothers and sisters, and stay in the spirit. Most High bless you.
 
 ---
 

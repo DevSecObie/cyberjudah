@@ -21,11 +21,11 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 
 ## Scriptures Opened
 
-*[[18:01](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1081s)]* Kyrie Irving, he said, listen, I got an army with me. I guess they think he was joking. So now they are finding out that he do got an army with him. Right now I've seen damage control: they trying to break him, they suspending him. When I saw that brother stand strong and didn't break, felt good. I said that's a strong brother right there. To have the whole society, to have the Anti-Defamation of Lies come at you, that's a new term for them, Antichrist Defamation of Lies, when you get them coming at you, the ADL and the Southern Poverty Law and the whole Jewish community and your own people coming on you so hard, and you take all of that whooping and beating and you stand strong, that tell me a lot about that person.
+*[[18:05](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1085s)]* Kyrie Irving, he said, listen, I got an army with me. I guess they think he was joking. So now they are finding out that he do got an army with him. Right now I've seen damage control: they trying to break him, they suspending him. When I saw that brother stand strong and didn't break, felt good. I said that's a strong brother right there. To have the whole society, to have the Anti-Defamation of Lies come at you, that's a new term for them, Antichrist Defamation of Lies, when you get them coming at you, the ADL and the Southern Poverty Law and the whole Jewish community and your own people coming on you so hard, and you take all of that whooping and beating and you stand strong, that tell me a lot about that person.
 
-*[[19:49](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1189s)]* That's why I like when the Lord is doing his thing. Everything that happened to Ye and everything that's happening to Kyrie Irving, the people that is whooping and beating him, belittling him, I'm talking about our own people: you see who are the sellouts amongst our own people. You got Shaq calling him an idiot, you got Charles Barkley calling him an idiot. You got a lot of these Negroes siding with the enemy and is attacking their own brother. But let me tell you all some: I'm gonna go into the scriptures and show you all the final outcome for all Uncle Tom Negroes, for all sellouts. You sell out your own people, you turn against your own people, guess what, there's a judgment in this book written for you. You don't turn on your people. If your brother is doing wrong, you don't get the whip for master and beat him in front of master.
+*[[20:25](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1225s)]* That's why I like when the Lord is doing his thing. Everything that happened to Ye and everything that's happening to Kyrie Irving, the people that is whooping and beating him, belittling him, I'm talking about our own people: you see who are the sellouts amongst our own people. You got Shaq calling him an idiot, you got Charles Barkley calling him an idiot. You got a lot of these Negroes siding with the enemy and is attacking their own brother. But let me tell you all some: I'm gonna go into the scriptures and show you all the final outcome for all Uncle Tom Negroes, for all sellouts. You sell out your own people, you turn against your own people, guess what, there's a judgment in this book written for you. You don't turn on your people. If your brother is doing wrong, you don't get the whip for master and beat him in front of master.
 
-*[[21:47](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1307s)]* So now everybody is seeing what's being done to Kyrie Irving, and people is like, yo, why are they doing this to him? And people are speaking up. So Esau trying to play damage control. They're trying to do damage control. Everybody like, damn, all he did was just put something on his Twitter, he didn't even advertise it. The reason why it got so much publicity is from them making it more bigger than it is. Now everybody is hearing, is talking about who the real Israelites are, who the real Jews are. People is looking up who are the real Israelites. Everybody's looking it up, because the Most High put the spirit on them to blow it out of proportion. They're like, damn, we should have just left them alone. Yeah, you all should have just left him alone, when he tell you all he got an army with him. You all thought he was joking.
+*[[21:52](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1312s)]* So now everybody is seeing what's being done to Kyrie Irving, and people is like, yo, why are they doing this to him? And people are speaking up. So Esau trying to play damage control. They're trying to do damage control. Everybody like, damn, all he did was just put something on his Twitter, he didn't even advertise it. The reason why it got so much publicity is from them making it more bigger than it is. Now everybody is hearing, is talking about who the real Israelites are, who the real Jews are. People is looking up who are the real Israelites. Everybody's looking it up, because the Most High put the spirit on them to blow it out of proportion. They're like, damn, we should have just left them alone. Yeah, you all should have just left him alone, when he tell you all he got an army with him. You all thought he was joking.
 
 **[2 Timothy 3:1-3](/bible/2-timothy/3#v1)**  *[[23:26](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1406s)]*
 
@@ -57,9 +57,9 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 - Traitors: So what is a traitor? When you look on television or social media, just go out there and look: every one of these bourgeoisie Negroes that is speaking evil against Kyrie Irving, they all are traitors today, people. Every last one, our brothers and sisters are there and they're supporting the Jewish community in the chastisement of their own brother. You are showing who you all are right now.
 
 
-*[[27:12](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1632s)]* **What is a sellout** — This is what I want you all to understand, in dealing with our sellout. What is a sellout? Someone who compromised their moral values for financial gain. That's what sellout is: you're gonna compromise your moral values for financial gain. You're gonna turn on your own people for position or fame or status. When you turn on your own people for fame or money or status, you are a sellout. Why? You are selling out your people. You making money and profiting over your people demise, or for your people suffering. So that's what a sellout is. I'm going to give you an example of a sellout.
+*[[27:46](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1666s)]* **What is a sellout** — This is what I want you all to understand, in dealing with our sellout. What is a sellout? Someone who compromised their moral values for financial gain. That's what sellout is: you're gonna compromise your moral values for financial gain. You're gonna turn on your own people for position or fame or status. When you turn on your own people for fame or money or status, you are a sellout. Why? You are selling out your people. You making money and profiting over your people demise, or for your people suffering. So that's what a sellout is. I'm going to give you an example of a sellout.
 
-**[2 Maccabees 10:19-23](/bible/2-maccabees/10#v19)**  *[[28:18](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1698s)]*
+**[2 Maccabees 10:19-23](/bible/2-maccabees/10#v19)**  *[[28:48](https://www.youtube.com/watch?v=jBz9or2gtoY&t=1728s)]*
 
 > <sup>[19](/bible/2-maccabees/10#v19)</sup> Maccabeus left Simon and Joseph, and Zaccheus also, and them that were with him, who were enough to besiege them, and departed himself unto those places which more needed his help.
 >
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 - He slew in the two holds more than twenty thousand: So Judah Maccabeus was bad, because you cannot leave brothers like that around you, because they're not brothers no more. They're just white folks with dark skin. A sellout is somebody that gonna turn on their own people for money. And we see that happen many times in the scriptures, where you had brothers turn on their people for money, or status, or notoriety, or fame.
 
 
-**[John 13:34](/bible/john/13#v34)**  *[[35:10](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2110s)]*
+**[John 13:34](/bible/john/13#v34)**  *[[36:03](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2163s)]*
 
 > <sup>[34](/bible/john/13#v34)</sup> A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 - Imagine if the black community come together and say, we're not using these people no more, we're going to use our own resources, we're going to open our own factory, we're gonna have our own banks, we're going to open grocery stores in our community. Imagine if these millionaires do that, these billionaires do that. But guess what, we dreaming to think like that. Why? Because our people doesn't have the real love for each other.
 
 
-**[Colossians 3:5-6](/bible/colossians/3#v5)**  *[[40:42](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2442s)]*
+**[Colossians 3:5-6](/bible/colossians/3#v5)**  *[[41:19](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2479s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -104,7 +104,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 - The wrath of God cometh on the children of disobedience: So the wrath of God is going to come on the children of disobedience, those that is covetous.
 
 
-**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[42:30](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2550s)]*
+**[1 Timothy 6:10](/bible/1-timothy/6#v10)**  *[[43:20](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2600s)]*
 
 > <sup>[10](/bible/1-timothy/6#v10)</sup> For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 - When you love the money, you gonna do anything for that money. Money ain't evil, but the love of it, where you gonna break God laws to obtain that money, you're gonna turn against your brothers for that money: the Bible says that's evil.
 
 
-**[Matthew 6:24](/bible/matthew/6#v24)**  *[[45:03](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2703s)]*
+**[Matthew 6:24](/bible/matthew/6#v24)**  *[[45:18](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2718s)]*
 
 > <sup>[24](/bible/matthew/6#v24)</sup> No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "betrayal", "media", "money"]
 
 <div class="reading">
 
-Reading from Sharpton paid to keep quiet about lack of black TV programming  *[[47:01](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2821s)]*
+Reading from Sharpton paid to keep quiet about lack of black TV programming  *[[47:48](https://www.youtube.com/watch?v=jBz9or2gtoY&t=2868s)]*
 
 > Sharpton paid to keep quiet about lack of black TV programming
 
@@ -151,7 +151,7 @@ Reading from Sharpton paid to keep quiet about lack of black TV programming  *[[
 
 <div class="reading">
 
-Reading from Black Lives Matter executive accused of siphoning 10 million dollars from Black Lives Matter donors, suit says  *[[52:48](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3168s)]*
+Reading from Black Lives Matter executive accused of siphoning 10 million dollars from Black Lives Matter donors, suit says  *[[53:48](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3228s)]*
 
 > Black Lives Matter executive accused of siphoning 10 million dollars from Black Lives Matter donors, suit says
 
@@ -162,11 +162,11 @@ Reading from Black Lives Matter executive accused of siphoning 10 million dollar
 </div>
 
 
-*[[57:23](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3443s)]* This is your Black Lives Matter right here. Do you all know that she is a lesbian? Now how can you advocate for black lives and say black lives matter when, guess what, you're a lesbian? Because what does the Bible say concerning black lives? It says be fruitful and multiply. God command us to be fruitful and multiply. How can you care about black lives when you are a lesbian? It make no sense. These people raise a lot of money and they did not do anything for the people with that money. That money, they all line their pockets with it.
+*[[58:11](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3491s)]* This is your Black Lives Matter right here. Do you all know that she is a lesbian? Now how can you advocate for black lives and say black lives matter when, guess what, you're a lesbian? Because what does the Bible say concerning black lives? It says be fruitful and multiply. God command us to be fruitful and multiply. How can you care about black lives when you are a lesbian? It make no sense. These people raise a lot of money and they did not do anything for the people with that money. That money, they all line their pockets with it.
 
-*[[59:33](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3573s)]* Charles Barkley, this dude called Kyrie Irving an idiot too. I want you to see who is married to. He's married to a white woman. Now let me tell you all some: you cannot be pro-black, you cannot be talking on issues in the black community or talking about you love your people, and you are married to someone that's not of your people. A lot of these black activists and a lot of these leaders, you brothers gonna find out that a lot of them ain't real. A lot of them is fake, a lot of them hate their people. Candace Owens, the things she say concerning the condition of our people in the black community, the thing she's saying is right. A lot of the things she's saying is right, but why are she saying these things? Is she coming up with a solution to fix these things, or is she just saying it to antagonize, or to just get a pat on her back by her white husband? Good job, good job, baby, you be my mouthpiece for me. You cannot be talking about the problems in the black community and want to fix the problem in the black community and you are married to someone of another nation. That's hatred. You got hatred towards your people. You hate your own people when you marry outside your people. You hate your people when you are a lesbian, when you do not want to have kids and raise up nice young black kids. You hate your people when you are homosexual, men having sex with men. That's hatred. The Bible says be fruitful and multiply.
+*[[1:00:21](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3621s)]* Charles Barkley, this dude called Kyrie Irving an idiot too. I want you to see who is married to. He's married to a white woman. Now let me tell you all some: you cannot be pro-black, you cannot be talking on issues in the black community or talking about you love your people, and you are married to someone that's not of your people. A lot of these black activists and a lot of these leaders, you brothers gonna find out that a lot of them ain't real. A lot of them is fake, a lot of them hate their people. Candace Owens, the things she say concerning the condition of our people in the black community, the thing she's saying is right. A lot of the things she's saying is right, but why are she saying these things? Is she coming up with a solution to fix these things, or is she just saying it to antagonize, or to just get a pat on her back by her white husband? Good job, good job, baby, you be my mouthpiece for me. You cannot be talking about the problems in the black community and want to fix the problem in the black community and you are married to someone of another nation. That's hatred. You got hatred towards your people. You hate your own people when you marry outside your people. You hate your people when you are a lesbian, when you do not want to have kids and raise up nice young black kids. You hate your people when you are homosexual, men having sex with men. That's hatred. The Bible says be fruitful and multiply.
 
-**[Tobit 4:12-13](/bible/tobit/4#v12)**  *[[1:03:46](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3826s)]*
+**[Tobit 4:12-13](/bible/tobit/4#v12)**  *[[1:03:42](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3822s)]*
 
 > <sup>[12](/bible/tobit/4#v12)</sup> Beware of all whoredom, my son, and chiefly take a wife of the seed of thy fathers, and take not a strange woman to wife, which is not of thy father’s tribe: for we are the children of the prophets, Noe, Abraham, Isaac, and Jacob: remember, my son, that our fathers from the beginning, even that they all married wives of their own kindred, and were blessed in their children, and their seed shall inherit the land.
 
@@ -187,7 +187,7 @@ Reading from Black Lives Matter executive accused of siphoning 10 million dollar
 - In not taking a wife of them: So when you don't take a wife of your own people, when you don't marry a man of your own people, God says that's hatred. The reason a brother, when he get money, gonna leave and marry a white woman is why? It's because he hate the black woman. The reason why a sister gonna go marry a white man is because she hate her brothers, she hate her people. But what they like to say: no, it's just love, is who you fall in love with. No, it's hatred. That's what it is, it's hatred.
 
 
-**[Deuteronomy 7:3-4](/bible/deuteronomy/7#v3)**  *[[1:05:33](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3933s)]*
+**[Deuteronomy 7:3-4](/bible/deuteronomy/7#v3)**  *[[1:06:29](https://www.youtube.com/watch?v=jBz9or2gtoY&t=3989s)]*
 
 > <sup>[3](/bible/deuteronomy/7#v3)</sup> Neither shalt thou make marriages with them; thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.
 
@@ -198,11 +198,11 @@ Reading from Black Lives Matter executive accused of siphoning 10 million dollar
 - For they will turn away thy son from following me: So God was always against interracial marriage. He was always against it. God is against interracial marriages. When the Israelite man go out of his nation, when you Negroes go out of your nation and you go marry a white woman or a Chinese woman, the Bible says that's hatred. That's you showing your hatred for your people. I want my babies to have light skin: when you read the scripture, it says Christ's skin was like fine brass burned in a furnace. So you sisters need to get your mind right. And some brothers too, brothers be like, I want my wife to have straight long hair.
 
 
-*[[1:11:06](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4266s)]* So Charles Barkley, married to a white woman: oh, I love her, it's all about love. You hate your people.
+*[[1:11:53](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4313s)]* So Charles Barkley, married to a white woman: oh, I love her, it's all about love. You hate your people.
 
 <div class="reading">
 
-Reading from Dwyane Wade's ex-wife claims he is exploiting transgender daughter  *[[1:12:54](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4374s)]*
+Reading from Dwyane Wade's ex-wife claims he is exploiting transgender daughter  *[[1:13:30](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4410s)]*
 
 > Dwyane Wade's ex-wife claims he is exploiting the transgender daughter Zaya, 15, for financial gain
 
@@ -229,7 +229,7 @@ Reading from Dwyane Wade's ex-wife claims he is exploiting transgender daughter 
 </div>
 
 
-**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:20:21](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4821s)]*
+**[Isaiah 5:20](/bible/isaiah/5#v20)**  *[[1:21:03](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4863s)]*
 
 > <sup>[20](/bible/isaiah/5#v20)</sup> Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
 
@@ -242,11 +242,11 @@ Reading from Dwyane Wade's ex-wife claims he is exploiting transgender daughter 
 - And light for darkness: They say you Israelites is a hate group, you all are militant, you all are violent, because we say this is wrong, because we say God says that is wrong.
 
 
-*[[1:22:20](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4940s)]* **In The News: Shaq in drag on the Dennis Scott show** — So Shaq, he was saying that Kyrie is an idiot. Let's see who is the idiot. That's an idiot. That's an idiot right there.
+*[[1:23:04](https://www.youtube.com/watch?v=jBz9or2gtoY&t=4984s)]* **In The News: Shaq in drag on the Dennis Scott show** — So Shaq, he was saying that Kyrie is an idiot. Let's see who is the idiot. That's an idiot. That's an idiot right there.
 
-*[[1:23:29](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5009s)]* He might say, I was just doing it for fun, it was just a joke. But guess what: you portraying yourself like that on national television, what imagery are you sending to the young men in the black community? How much they paid you to do that? You want to be liked. I was listening to him talking about Kyrie Irving: he said you have to be responsible with your action on Twitter. That's why I'm telling you, these leaders, these celebrity, they have sold the people out and they are still selling us out till this day.
+*[[1:23:37](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5017s)]* He might say, I was just doing it for fun, it was just a joke. But guess what: you portraying yourself like that on national television, what imagery are you sending to the young men in the black community? How much they paid you to do that? You want to be liked. I was listening to him talking about Kyrie Irving: he said you have to be responsible with your action on Twitter. That's why I'm telling you, these leaders, these celebrity, they have sold the people out and they are still selling us out till this day.
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:24:19](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5059s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[1:24:46](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5086s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -255,7 +255,7 @@ Reading from Dwyane Wade's ex-wife claims he is exploiting transgender daughter 
 
 <div class="reading">
 
-Reading from NYPD cop allegedly confessed to aiding in Malcolm X's assassination, his daughter says his letter is fake  *[[1:25:15](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5115s)]*
+Reading from NYPD cop allegedly confessed to aiding in Malcolm X's assassination, his daughter says his letter is fake  *[[1:25:32](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5132s)]*
 
 > NYPD cop allegedly confessed to aiding in Malcolm X's assassination, his daughter says his letter is fake.
 >
@@ -268,9 +268,9 @@ Reading from NYPD cop allegedly confessed to aiding in Malcolm X's assassination
 </div>
 
 
-*[[1:28:06](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5286s)]* **A warning** — If we have any brothers talk like that, we're going to get you outside these doors. That's not a play game. Any one of y'all come up in here talking about let's do this crime, let's do that: I want you all to understand there is FBI agents inside here, straight up. There's police officers inside here that was sent to spy on us, that was sent to see what they could see, to take back to their superiors. So any of you brothers get caught up in any foolishness, you all talk about breaking any laws or anything like that with the wrong person, that could happen to you. So be very mindful. We here in IUIC, we teach you to obey the laws that be. The scripture says, if it's possible, be at peace with all men. The same way how you saw what happened with Malcolm X: they got his two top security guard arrested. The FBI, they knew what was about to happen to Malcolm X and they facilitated in it.
+*[[1:28:23](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5303s)]* **A warning** — If we have any brothers talk like that, we're going to get you outside these doors. That's not a play game. Any one of y'all come up in here talking about let's do this crime, let's do that: I want you all to understand there is FBI agents inside here, straight up. There's police officers inside here that was sent to spy on us, that was sent to see what they could see, to take back to their superiors. So any of you brothers get caught up in any foolishness, you all talk about breaking any laws or anything like that with the wrong person, that could happen to you. So be very mindful. We here in IUIC, we teach you to obey the laws that be. The scripture says, if it's possible, be at peace with all men. The same way how you saw what happened with Malcolm X: they got his two top security guard arrested. The FBI, they knew what was about to happen to Malcolm X and they facilitated in it.
 
-**[Matthew 26:14-15](/bible/matthew/26#v14)**  *[[1:30:50](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5450s)]*
+**[Matthew 26:14-15](/bible/matthew/26#v14)**  *[[1:31:01](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5461s)]*
 
 > <sup>[14](/bible/matthew/26#v14)</sup> Then one of the twelve, called Judas Iscariot, went unto the chief priests,
 >
@@ -283,7 +283,7 @@ Reading from NYPD cop allegedly confessed to aiding in Malcolm X's assassination
 - They covenanted with him for thirty pieces of silver: So 30 pieces of silver, he got 30 pieces of silver, and this is the same Judas that was working miracles. Some of you are going to take 30 piece of silver to betray your brother. The same way how you see these celebrities out there, they taking that fame, that money, to betray their brother, to take the whip and destroy their brother publicly. That's what you see Shaq, that's what you see Charles Barkley, that's what you see all these bourgeoisie Negroes doing to Ye and to Kyrie Irving.
 
 
-**[Matthew 27:3-5](/bible/matthew/27#v3)**  *[[1:34:11](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5651s)]*
+**[Matthew 27:3-5](/bible/matthew/27#v3)**  *[[1:34:17](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5657s)]*
 
 > <sup>[3](/bible/matthew/27#v3)</sup> Then Judas, which had betrayed him, when he saw that he was condemned, repented himself, and brought again the thirty pieces of silver to the chief priests and elders,
 
@@ -302,7 +302,7 @@ Reading from NYPD cop allegedly confessed to aiding in Malcolm X's assassination
 - And went and hanged himself: So he went and killed himself because of that guilt, for betraying your brother, for being a sellout. He took money to deliver up his brothers to get killed, so he went and killed himself over that guilt.
 
 
-**[Matthew 26:24](/bible/matthew/26#v24)**  *[[1:37:01](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5821s)]*
+**[Matthew 26:24](/bible/matthew/26#v24)**  *[[1:37:26](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5846s)]*
 
 > <sup>[24](/bible/matthew/26#v24)</sup> The Son of man goeth as it is written of him: but woe unto that man by whom the Son of man is betrayed! it had been good for that man if he had not been born.
 
@@ -311,13 +311,13 @@ Reading from NYPD cop allegedly confessed to aiding in Malcolm X's assassination
 
 *[[1:38:56](https://www.youtube.com/watch?v=jBz9or2gtoY&t=5936s)]* **In The News: The guest on Nick Cannon's show: "I can wholeheartedly say I know Kyrie Irving is not anti-semitic."** — Now this dude right here, he was all over the social media, he coming on hard on Kyrie Irving. And the things these brothers saying is true, because if it wasn't true, guess what? They said that they own social media and most of these platforms, he said they control everything, and then after he say that they shut him off for everything, proving that what he say was true.
 
-*[[1:40:47](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6047s)]* **In The News: In the clip: "The slave masters would bring the buck, the one that gets out of line, so all the other slaves would see."** — This is damage control, because our people is getting mad. The Antichrist Defamation League. Go on social media, see how much people is speaking against the ADL. So much black people is rising up and saying what they doing is wrong. They have done start a war.
+*[[1:41:07](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6067s)]* **In The News: In the clip: "The slave masters would bring the buck, the one that gets out of line, so all the other slaves would see."** — This is damage control, because our people is getting mad. The Antichrist Defamation League. Go on social media, see how much people is speaking against the ADL. So much black people is rising up and saying what they doing is wrong. They have done start a war.
 
 *[[1:42:27](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6147s)]* Nick Cannon, he's trying to be nice, but Nick Cannon, he was broken. He stood up the same way how Kyrie stood up, and they broke him. They broke him all the way down. For him to get it back he had to go to Jewish counseling, meet with a rabbi, give thousands and thousands of dollars to the Jewish community. That's the only way he got back that show, and he had to bow down. So they tried doing the same thing to Kyrie Irving, and he ain't bowed down to them. They tried to take away the brother dignity, and he ain't bow down to them. And I feel so proud when that brother did not bow down. I thought they would have break him, but the brother stood strong. He like, listen, I'm not bowing down to nobody.
 
 <div class="reading">
 
-Reading from Nets have delivered Kyrie Irving six items  *[[1:44:05](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6245s)]*
+Reading from Nets have delivered Kyrie Irving six items  *[[1:44:39](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6279s)]*
 
 > Sources: Nets have delivered Kyrie Irving six items
 
@@ -346,9 +346,9 @@ Reading from Nets have delivered Kyrie Irving six items  *[[1:44:05](https://www
 </div>
 
 
-*[[1:50:59](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6659s)]* **In The News: Ye, in the clip: "Tupac told me back in the days, you got to get your money right and then you go to war. So I'm going to war."** — You know what he said? He said he going to war. As I said, this war that we've been fighting, good against evil, truth against lies, we've been fighting this war for decades.
+*[[1:52:02](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6722s)]* **In The News: Ye, in the clip: "Tupac told me back in the days, you got to get your money right and then you go to war. So I'm going to war."** — You know what he said? He said he going to war. As I said, this war that we've been fighting, good against evil, truth against lies, we've been fighting this war for decades.
 
-*[[1:52:16](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6736s)]* So they are fighting against Kyrie Irving. These six demands that they telling him that they want him to do: listen, it's warfare, man. It's war. Are we going to stand with our brother? Once you stand for righteousness, you stand for God, Lord, you stand for truth, we gonna stand with you.
+*[[1:52:40](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6760s)]* So they are fighting against Kyrie Irving. These six demands that they telling him that they want him to do: listen, it's warfare, man. It's war. Are we going to stand with our brother? Once you stand for righteousness, you stand for God, Lord, you stand for truth, we gonna stand with you.
 
 **[Numbers 32:6](/bible/numbers/32#v6)**  *[[1:53:06](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6786s)]*
 
@@ -357,21 +357,21 @@ Reading from Nets have delivered Kyrie Irving six items  *[[1:44:05](https://www
 - Shall your brethren go to war, and shall ye sit here: So brothers, shall your brothers go to war and you sit here? We ain't sitting down and see none of our brothers that stand for righteousness go to war and we sit here.
 
 
-**[Numbers 32:23](/bible/numbers/32#v23)**  *[[1:54:00](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6840s)]*
+**[Numbers 32:23](/bible/numbers/32#v23)**  *[[1:54:14](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6854s)]*
 
 > <sup>[23](/bible/numbers/32#v23)</sup> But if ye will not do so, behold, ye have sinned against the Lord: and be sure your sin will find you out.
 
 - Ye have sinned against the Lord: If you will not go to war with your brothers, ye have sinned.
 
 
-**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:54:54](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6894s)]*
+**[Ezekiel 37:10](/bible/ezekiel/37#v10)**  *[[1:54:14](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6854s)]*
 
 > <sup>[10](/bible/ezekiel/37#v10)</sup> So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
 
 
 ## In Closing
 
-*[[1:54:00](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6840s)]* You sin against God if you see your brothers going to war and you sit there and you don't help your brothers in that war, especially when that war is pertaining truth. The Lord says you are sinned.
+*[[1:54:26](https://www.youtube.com/watch?v=jBz9or2gtoY&t=6866s)]* You sin against God if you see your brothers going to war and you sit there and you don't help your brothers in that war, especially when that war is pertaining truth. The Lord says you are sinned.
 
 ---
 

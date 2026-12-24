@@ -23,9 +23,9 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 
 *[[8:01](https://www.youtube.com/watch?v=LRoItw7WIWc&t=481s)]* You see this picture? This is how I see. On the right, the one with no leaves, nothing. What is that? Two years ago. Two years ago. And this is IUIC Austin on the left today. Some of us, we want to take those dead leaves, tape them back into the tree. You know what happened when you do that? You actually killed the whole tree. This is what you see today: the patient of Bishop Kani, the patient of these officers here in Austin, the patient of us, Bishop Nathanyel, Bishop Yawasap, us the deacon, the captains, the officers. Our patient is what bring back. Most High God give us the spirit to bring back Austin today. Make no mistake about it, can it happen again? Absolutely. He might not happen here. Make no mistake about it, is going to happen again, and he's going to keep happening, keep happening.
 
-*[[9:04](https://www.youtube.com/watch?v=LRoItw7WIWc&t=544s)]* Go to the book of Nehemiah right quick. I don't know how many of you read the book of Nehemiah. That was us. That's us. We are that burning wall. Sometime, brothers, you have to kill the whole tree. If it's what it takes, that's what you got to do. That's what a leader must do. You have to burn the whole damn tree sometime. That's what Bishop always said: do not believe, don't believe in numbers. That's what it is. That's what it take as leaders. What I'm telling you, sometime is good to start all over again.
+*[[9:36](https://www.youtube.com/watch?v=LRoItw7WIWc&t=576s)]* Go to the book of Nehemiah right quick. I don't know how many of you read the book of Nehemiah. That was us. That's us. We are that burning wall. Sometime, brothers, you have to kill the whole tree. If it's what it takes, that's what you got to do. That's what a leader must do. You have to burn the whole damn tree sometime. That's what Bishop always said: do not believe, don't believe in numbers. That's what it is. That's what it take as leaders. What I'm telling you, sometime is good to start all over again.
 
-**[Nehemiah 1:4-11](/bible/nehemiah/1#v4)**  *[[11:53](https://www.youtube.com/watch?v=LRoItw7WIWc&t=713s)]*
+**[Nehemiah 1:4-11](/bible/nehemiah/1#v4)**  *[[12:08](https://www.youtube.com/watch?v=LRoItw7WIWc&t=728s)]*
 
 > <sup>[4](/bible/nehemiah/1#v4)</sup> And it came to pass, when I heard these words, that I sat down and wept, and mourned certain days, and fasted, and prayed before the God of heaven,
 >
@@ -63,12 +63,12 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - and that the breaches began to be stopped: You see that? The began to be stopped. Somebody closed the gap, they got mad. What do you think happened today? Some of you sit here, you think you have no enemy. Some of you actually think you have no enemy. If you will follow up Christ, death is at your door. Believe that. Forget what happened to the other apostles? They kill all of them. So what is gonna happen to you?
 
 
-**[Matthew 18:17](/bible/matthew/18#v17)**  *[[21:53](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1313s)]*
+**[Matthew 18:17](/bible/matthew/18#v17)**  *[[22:34](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1354s)]*
 
 > <sup>[17](/bible/matthew/18#v17)</sup> And if he shall neglect to hear them, tell it unto the church: but if he neglect to hear the church, let him be unto thee as an heathen man and a publican.
 
 
-**[Nehemiah 4:7-8](/bible/nehemiah/4#v7)**  *[[27:05](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1625s)]*
+**[Nehemiah 4:7-8](/bible/nehemiah/4#v7)**  *[[27:29](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1649s)]*
 
 > <sup>[7](/bible/nehemiah/4#v7)</sup> But it came to pass, that when Sanballat, and Tobiah, and the Arabians, and the Ammonites, and the Ashdodites, heard that the walls of Jerusalem were made up, and that the breaches began to be stopped, then they were very wroth,
 >
@@ -82,16 +82,16 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
 
-**[Nehemiah 9:26](/bible/nehemiah/9#v26)**  *[[30:55](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1855s)]*
+**[Nehemiah 9:26](/bible/nehemiah/9#v26)**  *[[31:31](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1891s)]*
 
 > <sup>[26](/bible/nehemiah/9#v26)</sup> Nevertheless they were disobedient, and rebelled against thee, and cast thy law behind their backs, and slew thy prophets which testified against them to turn them to thee, and they wrought great provocations.
 
 - and slew thy prophets which testified against them: The prophets always got killed, and guess what, you are the prophets. They're going to do the same thing to you. A couple of years ago, if they could have killed Bishop Kani and get away with it, they would do it. Oh yeah. Listen, man, never underestimate a.
 
 
-*[[32:32](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1952s)]* Some of you, the seat you are in right now, you just wait. You wait, you wait, you wait until something happened. The reason you, you're still here is because you thinking, if I just get up and leave, they're gonna say I'm wicked. Let me wait for something to happen.
+*[[32:45](https://www.youtube.com/watch?v=LRoItw7WIWc&t=1965s)]* Some of you, the seat you are in right now, you just wait. You wait, you wait, you wait until something happened. The reason you, you're still here is because you thinking, if I just get up and leave, they're gonna say I'm wicked. Let me wait for something to happen.
 
-**[Matthew 21:33-36](/bible/matthew/21#v33)**  *[[33:24](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2004s)]*
+**[Matthew 21:33-36](/bible/matthew/21#v33)**  *[[34:02](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2042s)]*
 
 > <sup>[33](/bible/matthew/21#v33)</sup> Hear another parable: There was a certain householder, which planted a vineyard, and hedged it round about, and digged a winepress in it, and built a tower, and let it out to husbandmen, and went into a far country:
 
@@ -112,12 +112,12 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - Kids play is over. Kids play is over. We try to prepare you for death. Yes, I said it. You know when you look at the Italian mafia, they never tell you when you're gonna kill you. They're joking with you and somebody coming by you and pop you. That's not what we're trying to do. We actually try to prepare you, prepare your mind. In other words, somebody can pop you anytime for this gospel sake. Oh yeah, I get my fringes, I read my four chapters, I did this. That's why Christ said many are called but few are chosen. The chosen one, yes, some of them will get killed. I'm just telling you right now, some of them are already appointed for death. Just keep that in mind.
 
 
-**[2 Timothy 2:2](/bible/2-timothy/2#v2)**  *[[38:45](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2325s)]*
+**[2 Timothy 2:2](/bible/2-timothy/2#v2)**  *[[39:03](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2343s)]*
 
 > <sup>[2](/bible/2-timothy/2#v2)</sup> And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.
 
 
-**[Matthew 21:36-41](/bible/matthew/21#v36)**  *[[40:16](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2416s)]*
+**[Matthew 21:36-41](/bible/matthew/21#v36)**  *[[41:03](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2463s)]*
 
 > <sup>[36](/bible/matthew/21#v36)</sup> Again, he sent other servants more than the first: and they did unto them likewise.
 
@@ -142,7 +142,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 > <sup>[41](/bible/matthew/21#v41)</sup> They say unto him, He will miserably destroy those wicked men, and will let out his vineyard unto other husbandmen, which shall render him the fruits in their seasons.
 
 
-**[Matthew 18:6-7](/bible/matthew/18#v6)**  *[[45:42](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2742s)]*
+**[Matthew 18:6-7](/bible/matthew/18#v6)**  *[[46:11](https://www.youtube.com/watch?v=LRoItw7WIWc&t=2771s)]*
 
 > <sup>[6](/bible/matthew/18#v6)</sup> But whoso shall offend one of these little ones which believe in me, it were better for him that a millstone were hanged about his neck, and that he were drowned in the depth of the sea.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - Woe unto the world because of offences: Christ basically said just, just kill yourself. That's what Christ is saying.
 
 
-**[Matthew 7:21-27](/bible/matthew/7#v21)**  *[[50:17](https://www.youtube.com/watch?v=LRoItw7WIWc&t=3017s)]*
+**[Matthew 7:21-27](/bible/matthew/7#v21)**  *[[50:29](https://www.youtube.com/watch?v=LRoItw7WIWc&t=3029s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -218,19 +218,19 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 > <sup>[27](/bible/matthew/7#v27)</sup> And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell: and great was the fall of it.
 
 
-**[Psalms 141:5](/bible/psalms/141#v5)**  *[[1:12:04](https://www.youtube.com/watch?v=LRoItw7WIWc&t=4324s)]*
+**[Psalms 141:5](/bible/psalms/141#v5)**  *[[1:12:34](https://www.youtube.com/watch?v=LRoItw7WIWc&t=4354s)]*
 
 > <sup>[5](/bible/psalms/141#v5)</sup> Let the righteous smite me; it shall be a kindness: and let him reprove me; it shall be an excellent oil, which shall not break my head: for yet my prayer also shall be in their calamities.
 
 
-**[Sirach 16:1-2](/bible/sirach/16#v1)**  *[[1:19:39](https://www.youtube.com/watch?v=LRoItw7WIWc&t=4779s)]*
+**[Sirach 16:1-2](/bible/sirach/16#v1)**  *[[1:19:57](https://www.youtube.com/watch?v=LRoItw7WIWc&t=4797s)]*
 
 > <sup>[1](/bible/sirach/16#v1)</sup> Desire not a multitude of unprofitable children, neither delight in ungodly sons.
 >
 > <sup>[2](/bible/sirach/16#v2)</sup> Though they multiply, rejoice not in them, except the fear of the Lord be with them.
 
 
-**[1 Thessalonians 2:14-15](/bible/1-thessalonians/2#v14)**  *[[1:20:26](https://www.youtube.com/watch?v=LRoItw7WIWc&t=4826s)]*
+**[1 Thessalonians 2:14-15](/bible/1-thessalonians/2#v14)**  *[[1:20:47](https://www.youtube.com/watch?v=LRoItw7WIWc&t=4847s)]*
 
 > <sup>[14](/bible/1-thessalonians/2#v14)</sup> For ye, brethren, became followers of the churches of God which in Judea are in Christ Jesus: for ye also have suffered like things of your own countrymen, even as they have of the Jews:
 
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - and they please not God, and are contrary to all men: See, this is what I always say: you don't have to agree with me. You don't even have to agree with what we teach you in IUIC, but what I'm asking you to do: please do better. Listen, we are not your enemy. You know what I hate, Cap? I hate people that's criticize us but not doing a damn thing. You said you want us to stop teaching, but you're not teaching. These same people, they love America. They want us to stay here and die. That's what they're saying. And those of you who follow that, you stupid as hell. You said IUIC don't have the Sabbath right. The Sabbath is not sundown Friday to sundown Saturday, that's what you say. You say it's morning to morning.
 
 
-**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[1:31:10](https://www.youtube.com/watch?v=LRoItw7WIWc&t=5470s)]*
+**[Matthew 10:34-36](/bible/matthew/10#v34)**  *[[1:31:28](https://www.youtube.com/watch?v=LRoItw7WIWc&t=5488s)]*
 
 > <sup>[34](/bible/matthew/10#v34)</sup> Think not that I am come to send peace on earth: I came not to send peace, but a sword.
 
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - Some of you, your wife have something against another sister, you go, you make a class, teach a class and curse those sisters out that have something against your wife. Any of you did that, you are not a real leader. When you hear your wife bring something to you, you should say, stop, I don't hear it, go back to the sister and fix it. That's not what some of you do. Some of you actually sit down, make a class and start cursing these sisters out. The man that's under you, I'm telling right now, they do not respect you. That's what weak men do. You defending a wicked woman. You was not even there when that happened. You just take her word for it.
 
 
-**[Psalms 119:60-61](/bible/psalms/119#v60)**  *[[1:35:43](https://www.youtube.com/watch?v=LRoItw7WIWc&t=5743s)]*
+**[Psalms 119:60-61](/bible/psalms/119#v60)**  *[[1:36:28](https://www.youtube.com/watch?v=LRoItw7WIWc&t=5788s)]*
 
 > <sup>[60](/bible/psalms/119#v60)</sup> I made haste, and delayed not to keep thy commandments.
 
@@ -273,7 +273,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 > <sup>[61](/bible/psalms/119#v61)</sup> The bands of the wicked have robbed me: but I have not forgotten thy law.
 
 
-**[1 Peter 2:1-5](/bible/1-peter/2#v1)**  *[[1:36:46](https://www.youtube.com/watch?v=LRoItw7WIWc&t=5806s)]*
+**[1 Peter 2:1-5](/bible/1-peter/2#v1)**  *[[1:37:19](https://www.youtube.com/watch?v=LRoItw7WIWc&t=5839s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -292,7 +292,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - to offer up spiritual sacrifices: Who know what that spiritual sacrifice is? I'm trying not to go into the depth of this. Is yourself. Yeah. It's a spiritual sacrifice, acceptable, acceptable, the same way Christ offer himself. Guess what, brothers: that's the only sacrifice Messiah is going to accept from you, is death. I know some of you are shaking right now. That's your destiny. That's your destiny. That's why you have to prepare. Your destiny is to die for this truth. That's the only thing Most High God will accept. All these coming to Sabbath every Saturday, you got you long ass fringes, your Bible in your hand. Some of you think this is a game. Some of you walk away like is nothing.
 
 
-**[Nehemiah 13:19](/bible/nehemiah/13#v19)**  *[[1:47:21](https://www.youtube.com/watch?v=LRoItw7WIWc&t=6441s)]*
+**[Nehemiah 13:19](/bible/nehemiah/13#v19)**  *[[1:48:34](https://www.youtube.com/watch?v=LRoItw7WIWc&t=6514s)]*
 
 > <sup>[19](/bible/nehemiah/13#v19)</sup> And it came to pass, that when the gates of Jerusalem began to be dark before the sabbath, I commanded that the gates should be shut, and charged that they should not be opened till after the sabbath: and some of my servants set I at the gates, that there should no burden be brought in on the sabbath day.
 
@@ -303,12 +303,12 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - I commanded that the gates should be shut: He didn't say when is morning. Began to be dark: sun down. Five years old can understand this.
 
 
-**[Nehemiah 8:8](/bible/nehemiah/8#v8)**  *[[1:50:58](https://www.youtube.com/watch?v=LRoItw7WIWc&t=6658s)]*
+**[Nehemiah 8:8](/bible/nehemiah/8#v8)**  *[[1:51:09](https://www.youtube.com/watch?v=LRoItw7WIWc&t=6669s)]*
 
 > <sup>[8](/bible/nehemiah/8#v8)</sup> So they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading.
 
 
-**[2 Timothy 2:19-20](/bible/2-timothy/2#v19)**  *[[1:52:37](https://www.youtube.com/watch?v=LRoItw7WIWc&t=6757s)]*
+**[2 Timothy 2:19-20](/bible/2-timothy/2#v19)**  *[[1:53:12](https://www.youtube.com/watch?v=LRoItw7WIWc&t=6792s)]*
 
 > <sup>[19](/bible/2-timothy/2#v19)</sup> Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.
 
@@ -325,7 +325,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 
 *[[1:57:07](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7027s)]* **In The News: A news report from New York: "Multiple protesters against mandate were just arrested at Applebee's in Queens, New York."** — This is for some of you think America, the great Babylon the Great, is gonna get better. Listen, this place will never be the same again. You know what this is? This is that scripture that's talking about the woman that's about to give birth. A little bit, a little bit, a little bit. Stuff like that cause a civil war. It's not only here. I don't know how many of you've been watching the news. It's all over. Some place they actually shut the grocery down. If you don't have it, you cannot even go grocery shop. Okay. So I know some of you thinking, oh, that would never happen in America. All I'm gonna say is, whatever it is they try to do is not going to come to pass. I'm just telling you: there is a God. There is a God.
 
-**[2 Timothy 2:20-21](/bible/2-timothy/2#v20)**  *[[2:00:44](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7244s)]*
+**[2 Timothy 2:20-21](/bible/2-timothy/2#v20)**  *[[2:01:12](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7272s)]*
 
 > <sup>[20](/bible/2-timothy/2#v20)</sup> But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 - If a man therefore purge himself from these: Now remember, that great house is talking about the house of Israel. That's what that's talking about. In that great house, that house is the nation of Israel. From the wood and the earth.
 
 
-*[[2:04:30](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7470s)]* The work is not over. The work just began. The work just began. There is greater challenge ahead. Always keep your guards up. What happened can still happen again. But when you see those things happen, those things supposed to strengthen your spirit. That's what those thing is. Most High God is showing us in the last day he's not playing no game. We got a lot of brothers and sisters have been passed away. This is not a game. There is no time to play game. This congregation here in Austin can be bigger than ever. Stay in the fight. Stay in the fight.
+*[[2:04:26](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7466s)]* The work is not over. The work just began. The work just began. There is greater challenge ahead. Always keep your guards up. What happened can still happen again. But when you see those things happen, those things supposed to strengthen your spirit. That's what those thing is. Most High God is showing us in the last day he's not playing no game. We got a lot of brothers and sisters have been passed away. This is not a game. There is no time to play game. This congregation here in Austin can be bigger than ever. Stay in the fight. Stay in the fight.
 
 **[Philippians 2:25](/bible/philippians/2#v25)**  *[[2:05:28](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7528s)]*
 
@@ -351,7 +351,7 @@ tags: ["IUIC in the ClassRoom", "leadership", "sabbath"]
 
 ## In Closing
 
-*[[2:06:34](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7594s)]* I just want to tell you, brothers and sisters: never give in, never give up. Never give in, never give up. Greater challenge is at hand. Don't give up, don't give in to it. Stay in the spirit.
+*[[2:06:58](https://www.youtube.com/watch?v=LRoItw7WIWc&t=7618s)]* I just want to tell you, brothers and sisters: never give in, never give up. Never give in, never give up. Greater challenge is at hand. Don't give up, don't give in to it. Stay in the spirit.
 
 ---
 

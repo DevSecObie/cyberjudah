@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 
 ## Introduction
 
-*[[7:27](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=447s)]* Shalom Israel. Shalom from the West Coast. Our apologies with the delay. Deac Malachi was supposed to get it in tonight; I'm sure he has some fire that he's going to bring out. He gave me a call, he needed me to hit this up. Brothers are still trying to make their way in from traffic and work and things like that, so all praises, I was able to get some brothers situated so we can get this moving for you and give y'all the closing Passover class. Definitely always an honor to be able to broadcast and teach our people, so I appreciate y'all tuning in in the spirit of the closing of the Feast of Unleavened Bread. I threw this together really quick. It was just something that's been in my spirit. Typically when we close Passover, at least here in Phoenix, by the time we are able to get together on the West Coast, East Coast class is over already, so we kind of do our own little class here, and then we move on to feasting.
+*[[7:31](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=451s)]* Shalom Israel. Shalom from the West Coast. Our apologies with the delay. Deac Malachi was supposed to get it in tonight; I'm sure he has some fire that he's going to bring out. He gave me a call, he needed me to hit this up. Brothers are still trying to make their way in from traffic and work and things like that, so all praises, I was able to get some brothers situated so we can get this moving for you and give y'all the closing Passover class. Definitely always an honor to be able to broadcast and teach our people, so I appreciate y'all tuning in in the spirit of the closing of the Feast of Unleavened Bread. I threw this together really quick. It was just something that's been in my spirit. Typically when we close Passover, at least here in Phoenix, by the time we are able to get together on the West Coast, East Coast class is over already, so we kind of do our own little class here, and then we move on to feasting.
 
 ## Scriptures Opened
 
-*[[10:27](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=627s)]* To me Passover is another one of those days that reminds me of atonement. Deac Malachi gave a beautiful breakdown on the leaven, like we know leaven represents sin, but he went in giving the sense with detail for the opening of Passover on that. And I always like to reflect for the closing on: now that all the hype of Passover, the feeling that we have of rejoicing in it, the partying, the reveling in the spirit of the Lord, what are we going to do now that it's over? The scripture reminds us of that leaven and what it represents, and still Passover come and go and brothers and sisters still sit amongst the midst with grudges, evil surmisings, malice, wickedness in your heart.
+*[[10:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=634s)]* To me Passover is another one of those days that reminds me of atonement. Deac Malachi gave a beautiful breakdown on the leaven, like we know leaven represents sin, but he went in giving the sense with detail for the opening of Passover on that. And I always like to reflect for the closing on: now that all the hype of Passover, the feeling that we have of rejoicing in it, the partying, the reveling in the spirit of the Lord, what are we going to do now that it's over? The scripture reminds us of that leaven and what it represents, and still Passover come and go and brothers and sisters still sit amongst the midst with grudges, evil surmisings, malice, wickedness in your heart.
 
-*[[12:10](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=730s)]* You do your best to clean out the house, but sometimes you find something middle of the week, you find something later, you get back from traveling the Passover and you find some leaven. And to me that's spiritual. That's reminding you how easy it is to miss a corner of your soul or miss a corner of your spirit and have leaven in that thing. I love a lot of introspection, because I believe if we don't understand ourselves we're never going to be able to fully purge ourselves out.
+*[[12:36](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=756s)]* You do your best to clean out the house, but sometimes you find something middle of the week, you find something later, you get back from traveling the Passover and you find some leaven. And to me that's spiritual. That's reminding you how easy it is to miss a corner of your soul or miss a corner of your spirit and have leaven in that thing. I love a lot of introspection, because I believe if we don't understand ourselves we're never going to be able to fully purge ourselves out.
 
 *[[13:39](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=819s)]* **The topic** — The topic tonight is called Fellowship of the Spirit: Spots in Our Feast. Let's take this opportunity with this class to examine each and every one of ourselves and make sure that now that we've kept the Passover unleavened symbolically, that we continue to live the rest of this new year unleavened in the spirit: free of sin, devoid of sin, doing our best to fight it back and perfecting ourselves.
 
-**[1 Corinthians 5:6-7](/bible/1-corinthians/5#v6)**  *[[13:39](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=819s)]*
+**[1 Corinthians 5:6-7](/bible/1-corinthians/5#v6)**  *[[14:22](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=862s)]*
 
 > <sup>[6](/bible/1-corinthians/5#v6)</sup> Your glorying is not good. Know ye not that a little leaven leaveneth the whole lump?
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - For even Christ our passover is sacrificed for us: He's trying to get you into the frame of mind of the parallels of Christ in his sacrifice, his crucifixion, and the opportunity that that gives us as that Passover. But every holy day, every captivity, every tribulation that the prophets individually and our people as a whole have been through was done as a representation of our struggle as individual Israelites in this walk and as a people.
 
 
-**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[20:26](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1226s)]*
+**[Hebrews 12:1](/bible/hebrews/12#v1)**  *[[21:12](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1272s)]*
 
 > <sup>[1](/bible/hebrews/12#v1)</sup> Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,
 
@@ -57,16 +57,16 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - let us run with patience the race that is set before us: Because we haven't won anything yet. What you did was get conscripted into an army, what you did was get recruited into a race. Repenting and race are like synonymous: we must run that race, we must continue repenting until we finish our course.
 
 
-*[[22:24](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1344s)]* **Fellowship of the spirit** — The class is called Fellowship of the Spirit because there's a confusion in fellowship, which really just means a gathering together, a collective, and real fellowship is in the spirit of the Most High. We keep these feast days letting the understanding of them resonate within us, from the new moon to the Passover to Tabernacles to Pentecost, and the weekly Sabbath included, because we're fickle, we're tossed about with diverse doctrines, we yearn for things that other nations do, and there's a temptation that draws us away from our heritage. Oh, we kicked their ass and kicked them out, look at us. But not so with the Lord's holidays.
+*[[22:56](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1376s)]* **Fellowship of the spirit** — The class is called Fellowship of the Spirit because there's a confusion in fellowship, which really just means a gathering together, a collective, and real fellowship is in the spirit of the Most High. We keep these feast days letting the understanding of them resonate within us, from the new moon to the Passover to Tabernacles to Pentecost, and the weekly Sabbath included, because we're fickle, we're tossed about with diverse doctrines, we yearn for things that other nations do, and there's a temptation that draws us away from our heritage. Oh, we kicked their ass and kicked them out, look at us. But not so with the Lord's holidays.
 
-**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[26:16](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1576s)]*
+**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[27:02](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1622s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 
 - for even Christ our passover is sacrificed for us: He's making the correlation between leaven and sin. The sacrifice of Christ was not for us to reign in sin, but rather for us to be able to be free from the judgment of sin, so that we can serve him without the fear of that reprisal, because the sin so easily besets us. So rather than death we get the opportunity to repent because of that once and for all sacrifice.
 
 
-**[Isaiah 53:5-7](/bible/isaiah/53#v5)**  *[[27:59](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1679s)]*
+**[Isaiah 53:5-7](/bible/isaiah/53#v5)**  *[[28:27](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1707s)]*
 
 > <sup>[5](/bible/isaiah/53#v5)</sup> But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.
 
@@ -87,9 +87,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - he is brought as a lamb to the slaughter: Here it is, Christ our Passover sacrificed for us. He is brought as a lamb, letting you know that the symbolism of the lamb represented the blood that would eventually be spilled by Christ. That's why he is called the Lamb.
 
 
-*[[30:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1834s)]* **The Passover meal** — There was a doctrine once upon a time that creeped up in here that said you don't got to do lamb, you can do chicken or anything else. That goes to show how you don't understand what the Passover represents. Even the meal represents something: bitter herbs for the bitterness, the lamb for Christ, the bread also represents him, but it's sweetness. There's sweet, there's bitter, there's wine, which is his blood. The whole meal is symbolic of the King.
+*[[30:50](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1850s)]* **The Passover meal** — There was a doctrine once upon a time that creeped up in here that said you don't got to do lamb, you can do chicken or anything else. That goes to show how you don't understand what the Passover represents. Even the meal represents something: bitter herbs for the bitterness, the lamb for Christ, the bread also represents him, but it's sweetness. There's sweet, there's bitter, there's wine, which is his blood. The whole meal is symbolic of the King.
 
-**[Romans 6:6](/bible/romans/6#v6)**  *[[32:53](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=1973s)]*
+**[Romans 6:6](/bible/romans/6#v6)**  *[[33:22](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2002s)]*
 
 > <sup>[6](/bible/romans/6#v6)</sup> Knowing this, that our old man is crucified with him, that the body of sin might be destroyed, that henceforth we should not serve sin.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - that the body of sin might be destroyed, that henceforth we should not serve sin: It so plainly articulates what that means. People say sin is destroyed and they think they mean that there is no sin anymore. What it means is that we would not serve sin anymore with that sacrifice, but now we've become in bondage to Christ the King. That's the key.
 
 
-**[Romans 6:1-3](/bible/romans/6#v1)**  *[[35:16](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2116s)]*
+**[Romans 6:1-3](/bible/romans/6#v1)**  *[[35:22](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2122s)]*
 
 > <sup>[1](/bible/romans/6#v1)</sup> What shall we say then? Shall we continue in sin, that grace may abound?
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - were baptized into his death: Now I have to pause there, because now he's saying something else. He says Christ our Passover, and now he says you're baptized into his death. What the heck does that mean?
 
 
-**[Matthew 20:22](/bible/matthew/20#v22)**  *[[37:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2254s)]*
+**[Matthew 20:22](/bible/matthew/20#v22)**  *[[37:42](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2262s)]*
 
 > <sup>[22](/bible/matthew/20#v22)</sup> But Jesus answered and said, Ye know not what ye ask. Are ye able to drink of the cup that I shall drink of, and to be baptized with the baptism that I am baptized with? They say unto him, We are able.
 
@@ -124,21 +124,21 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - Are ye able to drink of the cup that I shall drink of: That's when we say we eat the bread and we drink the cup. The cup goes into the same thing as the baptism. His baptism was to be crucified; our baptism in the end will be to die in Christ as well, to suffer for his name, and to die in Christ, some of us very horribly, like many of the apostles did.
 
 
-**[Mark 14:36](/bible/mark/14#v36)**  *[[40:01](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2401s)]*
+**[Mark 14:36](/bible/mark/14#v36)**  *[[40:32](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2432s)]*
 
 > <sup>[36](/bible/mark/14#v36)</sup> And he said, Abba, Father, all things are possible unto thee; take away this cup from me: nevertheless not what I will, but what thou wilt.
 
 - take away this cup from me: nevertheless not what I will, but what thou wilt: The cup that he wanted to take from him was what he must suffer in that moment. He was having a moment where he said, listen, at the end of the day I'm going to do your will, Father, but if it's possible that it don't got to be the way it got to be, take this cup from me. But nevertheless, meaning if you decide not to, I'm down, I'm ready.
 
 
-**[John 18:11](/bible/john/18#v11)**  *[[40:59](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2459s)]*
+**[John 18:11](/bible/john/18#v11)**  *[[41:32](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2492s)]*
 
 > <sup>[11](/bible/john/18#v11)</sup> Then said Jesus unto Peter, Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?
 
 - the cup which my Father hath given me, shall I not drink it: My Father gave this to me, this is my purpose; should I not fulfill my purpose? So much like us we must consider that as we go back to Romans, and it says when we're dead with him we need to live with him.
 
 
-**[Romans 6:3-4](/bible/romans/6#v3)**  *[[41:56](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2516s)]*
+**[Romans 6:3-4](/bible/romans/6#v3)**  *[[42:07](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2527s)]*
 
 > <sup>[3](/bible/romans/6#v3)</sup> Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death?
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - even so we also should walk in newness of life: The old man is dead. The newness of life, the newness of the Passover, is a renewal in spirit for us to double down. I'm all in. And all in means all that he says we must do, all that he says that we must be, the way we must be with each other, must be fulfilled.
 
 
-**[Romans 6:23](/bible/romans/6#v23)**  *[[44:28](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2668s)]*
+**[Romans 6:23](/bible/romans/6#v23)**  *[[44:57](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2697s)]*
 
 > <sup>[23](/bible/romans/6#v23)</sup> For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.
 
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - but the gift of God is eternal life through Jesus Christ our Lord: Because of his blood being spilled we have that chance to keep these laws without the fear of the reprisal, so long as we die in this truth. Fall down but don't lay down, get back up. All manner of sin can be forgiven. Don't willfully sin. Do better, perfect yourselves.
 
 
-**[Romans 6:20-22](/bible/romans/6#v20)**  *[[45:15](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2715s)]*
+**[Romans 6:20-22](/bible/romans/6#v20)**  *[[45:41](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2741s)]*
 
 > <sup>[20](/bible/romans/6#v20)</sup> For when ye were the servants of sin, ye were free from righteousness.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 - ye have your fruit unto holiness: Now your works. Remember it says what fruit had ye in that? There was no fruit in that, but now you have your fruits unto God.
 
 
-**[Romans 6:6-7](/bible/romans/6#v6)**  *[[48:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2914s)]*
+**[Romans 6:6-7](/bible/romans/6#v6)**  *[[49:42](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=2982s)]*
 
 > <sup>[6](/bible/romans/6#v6)</sup> Knowing this, that our old man is crucified with him, that the body of sin might be destroyed, that henceforth we should not serve sin.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 > <sup>[7](/bible/romans/6#v7)</sup> For he that is dead is freed from sin.
 
 
-**[1 Corinthians 15:29-31](/bible/1-corinthians/15#v29)**  *[[50:17](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3017s)]*
+**[1 Corinthians 15:29-31](/bible/1-corinthians/15#v29)**  *[[50:54](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3054s)]*
 
 > <sup>[29](/bible/1-corinthians/15#v29)</sup> Else what shall they do which are baptized for the dead, if the dead rise not at all? why are they then baptized for the dead?
 
@@ -211,7 +211,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "gossip", "passover-feasts", "purp
 
 <div class="reading">
 
-Reading from The definition of jeopardy  *[[52:52](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3172s)]*
+Reading from The definition of jeopardy  *[[52:59](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3179s)]*
 
 > Danger of loss, harm, or failure.
 >
@@ -224,7 +224,7 @@ Reading from The definition of jeopardy  *[[52:52](https://www.youtube.com/watch
 </div>
 
 
-**[1 Corinthians 15:34](/bible/1-corinthians/15#v34)**  *[[54:42](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3282s)]*
+**[1 Corinthians 15:34](/bible/1-corinthians/15#v34)**  *[[55:17](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3317s)]*
 
 > <sup>[34](/bible/1-corinthians/15#v34)</sup> Awake to righteousness, and sin not; for some have not the knowledge of God: I speak this to your shame.
 
@@ -242,7 +242,7 @@ Reading from The definition of jeopardy  *[[52:52](https://www.youtube.com/watch
 - and so death passed upon all men, for that all have sinned: So he's talking about Adam in the garden.
 
 
-**[2 Esdras 7:11-13](/bible/2-esdras/7#v11)**  *[[58:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3514s)]*
+**[2 Esdras 7:11-13](/bible/2-esdras/7#v11)**  *[[59:20](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3560s)]*
 
 > <sup>[11](/bible/2-esdras/7#v11)</sup> Because for their sakes I made the world: and when Adam transgressed my statutes, then was decreed that now is done.
 
@@ -259,7 +259,7 @@ Reading from The definition of jeopardy  *[[52:52](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from The definition of impute  *[[1:01:03](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3663s)]*
+Reading from The definition of impute  *[[1:01:33](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3693s)]*
 
 > To attribute or ascribe.
 
@@ -268,7 +268,7 @@ Reading from The definition of impute  *[[1:01:03](https://www.youtube.com/watch
 </div>
 
 
-**[Romans 4:15](/bible/romans/4#v15)**  *[[1:02:02](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3722s)]*
+**[Romans 4:15](/bible/romans/4#v15)**  *[[1:02:31](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3751s)]*
 
 > <sup>[15](/bible/romans/4#v15)</sup> Because the law worketh wrath: for where no law is, there is no transgression.
 
@@ -277,7 +277,7 @@ Reading from The definition of impute  *[[1:01:03](https://www.youtube.com/watch
 - for where no law is, there is no transgression: That's what he says. There's no transgression, you don't feel guilty. Once upon a time it wasn't shameful for you to be a homosexual. Some of you have that spirit. Now you're here not living in that; why would you go back to that? Because you're getting yourself comfortable with it and you don't find it shameful.
 
 
-**[1 John 3:4](/bible/1-john/3#v4)**  *[[1:04:28](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3868s)]*
+**[1 John 3:4](/bible/1-john/3#v4)**  *[[1:05:09](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3909s)]*
 
 > <sup>[4](/bible/1-john/3#v4)</sup> Whosoever committeth sin transgresseth also the law: for sin is the transgression of the law.
 
@@ -286,7 +286,7 @@ Reading from The definition of impute  *[[1:01:03](https://www.youtube.com/watch
 - for sin is the transgression of the law: It's that simple. So where there is no law there is no sin, and you're free from any type of conscience of wrongdoing with it.
 
 
-**[Romans 6:9-10](/bible/romans/6#v9)**  *[[1:05:57](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3957s)]*
+**[Romans 6:9-10](/bible/romans/6#v9)**  *[[1:06:17](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=3977s)]*
 
 > <sup>[9](/bible/romans/6#v9)</sup> Knowing that Christ being raised from the dead dieth no more; death hath no more dominion over him.
 >
@@ -295,7 +295,7 @@ Reading from The definition of impute  *[[1:01:03](https://www.youtube.com/watch
 - but in that he liveth, he liveth unto God: And that's the way we should be. You think after dealing with the crucifixion and everything that he will go back to sin? We likewise should have that same mentality. A little leaven will bring us back into that. Don't entertain any type of sin as you come out of this feast and you continue in the fellowship of the spirit. Leaven could also be called the root of bitterness. And then at the end of seven days there's rest. That's why it ends in a Sabbath.
 
 
-**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[1:07:48](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4068s)]*
+**[1 Corinthians 5:7-8](/bible/1-corinthians/5#v7)**  *[[1:08:33](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4113s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 
@@ -310,7 +310,7 @@ Reading from The definition of impute  *[[1:01:03](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from The definition of malice, and its synonyms  *[[1:10:15](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4215s)]*
+Reading from The definition of malice, and its synonyms  *[[1:10:31](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4231s)]*
 
 > Desire to inflict injury, harm, or suffering on another, either because of a hostile impulse or out of a deep-seated meanness.
 
@@ -325,7 +325,7 @@ Reading from The definition of malice, and its synonyms  *[[1:10:15](https://www
 </div>
 
 
-**[John 2:23-25](/bible/john/2#v23)**  *[[1:13:20](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4400s)]*
+**[John 2:23-25](/bible/john/2#v23)**  *[[1:13:40](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4420s)]*
 
 > <sup>[23](/bible/john/2#v23)</sup> Now when he was in Jerusalem at the passover, in the feast day, many believed in his name, when they saw the miracles which he did.
 >
@@ -334,11 +334,11 @@ Reading from The definition of malice, and its synonyms  *[[1:10:15](https://www
 > <sup>[25](/bible/john/2#v25)</sup> And needed not that any should testify of man: for he knew what was in man.
 
 
-*[[1:14:58](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4498s)]* **He knew what was in man** — Thank you, that's good, you biblically explained why I don't like people. I appreciate that, because some people are like, damn, Deac, you don't like me, that's evil. Some people think, oh, of course you're going to find unity easy. No, it's just that I know what the cost is and I understand what's at stake, and you're not going to get the Kingdom of Heaven alone. We have to get there collectively as a people. Every man must seek his own salvation with fear and trembling, but at the same time we have to also get there as a body. If 12,000 from each tribe are not sealed, then it don't matter. 143,999 ain't going to do it. It's 144,000.
+*[[1:15:20](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4520s)]* **He knew what was in man** — Thank you, that's good, you biblically explained why I don't like people. I appreciate that, because some people are like, damn, Deac, you don't like me, that's evil. Some people think, oh, of course you're going to find unity easy. No, it's just that I know what the cost is and I understand what's at stake, and you're not going to get the Kingdom of Heaven alone. We have to get there collectively as a people. Every man must seek his own salvation with fear and trembling, but at the same time we have to also get there as a body. If 12,000 from each tribe are not sealed, then it don't matter. 143,999 ain't going to do it. It's 144,000.
 
 <div class="reading">
 
-Reading from The definition of wicked: having a bad disposition; and of disposition  *[[1:16:25](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4585s)]*
+Reading from The definition of wicked: having a bad disposition; and of disposition  *[[1:17:38](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4658s)]*
 
 > Having a bad disposition.
 
@@ -357,21 +357,21 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 </div>
 
 
-**[1 Corinthians 5:8](/bible/1-corinthians/5#v8)**  *[[1:20:39](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4839s)]*
+**[1 Corinthians 5:8](/bible/1-corinthians/5#v8)**  *[[1:21:06](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4866s)]*
 
 > <sup>[8](/bible/1-corinthians/5#v8)</sup> Therefore let us keep the feast, not with old leaven, neither with the leaven of malice and wickedness; but with the unleavened bread of sincerity and truth.
 
 - but with the unleavened bread of sincerity and truth: So not with the evil intent and stuff that you have inside of you, not with the bad disposition and the tendency. That's the old leaven: your prevailing or predominant spirits that you have inside of you, and you do nothing to beat that spirit down.
 
 
-**[Sirach 25:17](/bible/sirach/25#v17)**  *[[1:21:27](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4887s)]*
+**[Sirach 25:17](/bible/sirach/25#v17)**  *[[1:22:08](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4928s)]*
 
 > <sup>[17](/bible/sirach/25#v17)</sup> The wickedness of a woman changeth her face, and darkeneth her countenance like sackcloth.
 
 - The wickedness of a woman changeth her face: We just went over what wickedness is: it's the disposition, her predominant tendency, the spirits that she has.
 
 
-**[Jude 1:3-5](/bible/jude/1#v3)**  *[[1:23:03](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=4983s)]*
+**[Jude 1:3-5](/bible/jude/1#v3)**  *[[1:23:46](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5026s)]*
 
 > <sup>[3](/bible/jude/1#v3)</sup> Beloved, when I gave all diligence to write unto you of the common salvation, it was needful for me to write unto you, and exhort you that ye should earnestly contend for the faith which was once delivered unto the saints.
 
@@ -388,7 +388,7 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 - afterward destroyed them that believed not: After he redeemed them, he destroyed them. Don't think because Christ redeemed us that he won't destroy you. Romans 6:23 said the wages of sin is death. We have the chance to go back to the way it was in the beginning, when the entrances of that elder world were wide and sure. But if you continue in your sin, the grace has a limit for each and every brother and sister, and you don't know when that is.
 
 
-**[Romans 1:28](/bible/romans/1#v28)**  *[[1:27:07](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5227s)]*
+**[Romans 1:28](/bible/romans/1#v28)**  *[[1:27:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5254s)]*
 
 > <sup>[28](/bible/romans/1#v28)</sup> And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;
 
@@ -397,7 +397,7 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 - God gave them over to a reprobate mind: There will come a point where, just like once you didn't understand or could see, he'll put you back and cover your eyes again. You want to be reprobate, you want to be double-minded and rebellious, he will put you back into that estate. That's why the scripture says you're like the dog returned to his vomit, and your second estate is worse than the first, because now you won't see the light again.
 
 
-**[Numbers 14:27-31](/bible/numbers/14#v27)**  *[[1:29:15](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5355s)]*
+**[Numbers 14:27-31](/bible/numbers/14#v27)**  *[[1:30:03](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5403s)]*
 
 > <sup>[27](/bible/numbers/14#v27)</sup> How long shall I bear with this evil congregation, which murmur against me? I have heard the murmurings of the children of Israel, which they murmur against me.
 
@@ -420,7 +420,7 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 - But your little ones, which ye said should be a prey, them will I bring in: He destroyed everybody, save Caleb and Joshua, that he redeemed from Egypt. Do you understand that? With a mighty hand and a stretched out arm, God killed a whole generation of Israelites, made them walk 40 years around the mountain.
 
 
-**[Jude 1:10-13](/bible/jude/1#v10)**  *[[1:34:56](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5696s)]*
+**[Jude 1:10-13](/bible/jude/1#v10)**  *[[1:35:10](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=5710s)]*
 
 > <sup>[10](/bible/jude/1#v10)</sup> But these speak evil of those things which they know not: but what they know naturally, as brute beasts, in those things they corrupt themselves.
 
@@ -445,21 +445,21 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 - to whom is reserved the blackness of darkness for ever: I don't know about y'all, but that scares the heck out of me, and that's what drives me to resolve issues according to what the scriptures say, to examine myself.
 
 
-**[Jude 1:19](/bible/jude/1#v19)**  *[[1:40:26](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6026s)]*
+**[Jude 1:19](/bible/jude/1#v19)**  *[[1:40:59](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6059s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
 - These be they who separate themselves, sensual, having not the Spirit: You'll give people like this every opportunity to come into the fold, to take on more responsibility, to be a more thorough part of the body, but they're in their feelings, they're sensual, and so they start to separate themselves, and they don't have the spirit.
 
 
-**[Hebrews 10:38](/bible/hebrews/10#v38)**  *[[1:41:13](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6073s)]*
+**[Hebrews 10:38](/bible/hebrews/10#v38)**  *[[1:41:55](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6115s)]*
 
 > <sup>[38](/bible/hebrews/10#v38)</sup> Now the just shall live by faith: but if any man draw back, my soul shall have no pleasure in him.
 
 - but if any man draw back, my soul shall have no pleasure in him: If any man separate himself. Like we're not going to have pleasure in those Jude 19s, and yes, that's biblical. Remember I said I really don't like people; this is what I really mean. Christ said his family, his mother, are those that do his will. By actions are we weighed.
 
 
-**[Jude 1:19-23](/bible/jude/1#v19)**  *[[1:42:58](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6178s)]*
+**[Jude 1:19-23](/bible/jude/1#v19)**  *[[1:43:08](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6188s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -484,7 +484,7 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 - hating even the garment spotted by the flesh: That's not a light thing, that's a heavy thing, when you bring that type of thing, but it's still done in love up until that point, because remember at the end of the day none of us can condemn anybody. The fight's not with each other, brothers and sisters. It's with yourself, and Satan antagonizing what you have inside of you.
 
 
-**[1 Peter 4:17-18](/bible/1-peter/4#v17)**  *[[1:45:18](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6318s)]*
+**[1 Peter 4:17-18](/bible/1-peter/4#v17)**  *[[1:45:50](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6350s)]*
 
 > <sup>[17](/bible/1-peter/4#v17)</sup> For the time is come that judgment must begin at the house of God: and if it first begin at us, what shall the end be of them that obey not the gospel of God?
 
@@ -495,7 +495,7 @@ Reading from The definition of wicked: having a bad disposition; and of disposit
 - And if the righteous scarcely be saved, where shall the ungodly and the sinner appear: A lot of times we look past that, and we don't realize to be scarcely saved means that there's going to be so many stumbles, so many pitfalls that we experience, and that it's not going to be so easy as just coming to the Sabbath, wearing your fringes, having a good time, or just trying to check off the list and then not having any fellowship of the spirit, and think that you're going to obtain the Kingdom of Heaven. It won't happen.
 
 
-**[Philippians 2:1-3](/bible/philippians/2#v1)**  *[[1:47:04](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6424s)]*
+**[Philippians 2:1-3](/bible/philippians/2#v1)**  *[[1:47:23](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6443s)]*
 
 > <sup>[1](/bible/philippians/2#v1)</sup> If there be therefore any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any bowels and mercies,
 
@@ -540,7 +540,7 @@ Reading from The definition of endeavor  *[[1:53:28](https://www.youtube.com/wat
 </div>
 
 
-**[Ephesians 4:4-7](/bible/ephesians/4#v4)**  *[[1:55:10](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6910s)]*
+**[Ephesians 4:4-7](/bible/ephesians/4#v4)**  *[[1:55:24](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=6924s)]*
 
 > <sup>[4](/bible/ephesians/4#v4)</sup> There is one body, and one Spirit, even as ye are called in one hope of your calling;
 
@@ -557,7 +557,7 @@ Reading from The definition of endeavor  *[[1:53:28](https://www.youtube.com/wat
 - But unto every one of us is given grace according to the measure of the gift of Christ: Not all can manage. Some are more rooted than others; others need more building, like we read in Jude, build up yourselves, to avoid those type of things that you're going to see from those that have crept in unawares. Some of us are just built different and you got to accept that; that's what it means to esteem others better than yourself. Some of us can weather things better than others, but it does not mean that we are unfazed. All of you have a measure of grace to deal with it.
 
 
-**[Galatians 5:19-24](/bible/galatians/5#v19)**  *[[1:57:34](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=7054s)]*
+**[Galatians 5:19-24](/bible/galatians/5#v19)**  *[[1:57:40](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=7060s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 
@@ -586,7 +586,7 @@ Reading from The definition of endeavor  *[[1:53:28](https://www.youtube.com/wat
 - And they that are Christ's have crucified the flesh with the affections and lusts: It goes back to what we said in the beginning: Christ your Passover sacrificed for you. It goes into what we did in Romans 6, and what that means, to be dead to sin but live in the newness of life. It all circles back full circle to that.
 
 
-**[Ephesians 4:11-13](/bible/ephesians/4#v11)**  *[[2:00:52](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=7252s)]*
+**[Ephesians 4:11-13](/bible/ephesians/4#v11)**  *[[2:01:15](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=7275s)]*
 
 > <sup>[11](/bible/ephesians/4#v11)</sup> And he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers;
 >
@@ -605,7 +605,7 @@ Reading from The definition of endeavor  *[[1:53:28](https://www.youtube.com/wat
 
 ## In Closing
 
-*[[2:02:35](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=7355s)]* And I pray that y'all keep the feast. We got this last night. If you didn't get it right, you got tonight to get it right. If not, you're in danger of the judgment, and not from us, I'm talking about from the Lord, and you are to fear God rather than men. I'm going to stop there. I did cut out a big chunk in the middle, but it'll come out in another iteration, I'm sure.
+*[[2:03:13](https://www.youtube.com/watch?v=SfEFAPi_LAY&t=7393s)]* And I pray that y'all keep the feast. We got this last night. If you didn't get it right, you got tonight to get it right. If not, you're in danger of the judgment, and not from us, I'm talking about from the Lord, and you are to fear God rather than men. I'm going to stop there. I did cut out a big chunk in the middle, but it'll come out in another iteration, I'm sure.
 
 ---
 

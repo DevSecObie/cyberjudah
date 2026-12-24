@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "money", "passover-feasts", "sabbath"]
 
 ## Introduction
 
-*[[9:02](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=542s)]* Happy Feast of First Fruit, happy Feast of First Fruit, Israel. Today is a joyous day. We are the light of the world, we got to shine. So we going to turn it up today, man. I feel like prophesying today. I'm going to go into the first fruits. I'm going to reveal some things that haven't been revealed about close to 2,000 years ago. So it's the first fruits. The name of the topic is First Fruits, the Tenth Part of Israel. A lot of times we celebrate first fruit and we don't fully understand. You think, just bringing in the first of our crops, the best of our crops, but I'm going to take it to another level for you all today.
+*[[9:22](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=562s)]* Happy Feast of First Fruit, happy Feast of First Fruit, Israel. Today is a joyous day. We are the light of the world, we got to shine. So we going to turn it up today, man. I feel like prophesying today. I'm going to go into the first fruits. I'm going to reveal some things that haven't been revealed about close to 2,000 years ago. So it's the first fruits. The name of the topic is First Fruits, the Tenth Part of Israel. A lot of times we celebrate first fruit and we don't fully understand. You think, just bringing in the first of our crops, the best of our crops, but I'm going to take it to another level for you all today.
 
 ## Scriptures Opened
 
-**[Deuteronomy 16:16-17](/bible/deuteronomy/16#v16)**  *[[11:31](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=691s)]*
+**[Deuteronomy 16:16-17](/bible/deuteronomy/16#v16)**  *[[12:13](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=733s)]*
 
 > <sup>[16](/bible/deuteronomy/16#v16)</sup> Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose; in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles: and they shall not appear before the Lord empty:
 
@@ -42,14 +42,14 @@ tags: ["IUIC in the ClassRoom", "money", "passover-feasts", "sabbath"]
 - according to the blessing of the Lord thy God: Sometime God bless some of us with a lot, and some of us is not blessed with a lot, like myself. You all give according to how much the Most High God bless you with.
 
 
-**[Exodus 34:22](/bible/exodus/34#v22)**  *[[15:53](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=953s)]*
+**[Exodus 34:22](/bible/exodus/34#v22)**  *[[16:13](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=973s)]*
 
 > <sup>[22](/bible/exodus/34#v22)</sup> And thou shalt observe the feast of weeks, of the firstfruits of wheat harvest, and the feast of ingathering at the year’s end.
 
 - the firstfruits of wheat harvest: The first fruits is talking about harvest. Why is today the first fruits? Because this was when we bringed in our first fruits. For the Passover, in the month of Abib, we start planting. We were farmers, we were shepherds and so forth. So the Feast of First Fruits is the first crops that we get.
 
 
-**[Leviticus 23:10-11](/bible/leviticus/23#v10)**  *[[16:46](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1006s)]*
+**[Leviticus 23:10-11](/bible/leviticus/23#v10)**  *[[17:30](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1050s)]*
 
 > <sup>[10](/bible/leviticus/23#v10)</sup> Speak unto the children of Israel, and say unto them, When ye be come into the land which I give unto you, and shall reap the harvest thereof, then ye shall bring a sheaf of the firstfruits of your harvest unto the priest:
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "money", "passover-feasts", "sabbath"]
 - On the morrow after the sabbath: The Sabbath was last night. Today is the morning, tomorrow after the Sabbath, meaning it's on so-called Sunday.
 
 
-**[Leviticus 23:15-16](/bible/leviticus/23#v15)**  *[[19:29](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1169s)]*
+**[Leviticus 23:15-16](/bible/leviticus/23#v15)**  *[[20:15](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1215s)]*
 
 > <sup>[15](/bible/leviticus/23#v15)</sup> And ye shall count unto you from the morrow after the sabbath, from the day that ye brought the sheaf of the wave offering; seven sabbaths shall be complete:
 
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "money", "passover-feasts", "sabbath"]
 
 <div class="reading">
 
-Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1294s)]*
+Reading from Definition of Pentecost  *[[21:50](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1310s)]*
 
 > Pentecost, Old English, Pentecost, via ecclesiastical Latin, from Greek, 50th day.
 
@@ -84,9 +84,9 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 </div>
 
 
-*[[22:35](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1355s)]* **Counting the fifty days** — So now I'm going to show you all how to check for the Pentecost when it comes in. The Passover was on a Monday. Now the Sabbath after the Passover was the 13th, so we got to start checking from the 14th. So we got 17 days in April. So May the 31st was 48. Yesterday was the 49. The 50 today, which is our Sunday. Y'all see how easy that is? So I'm teaching you all because soon you brothers going to have to be able to count these things on your own. We not going to be around. We going to be on the run, hiding, some of us dead, some of us in prison. If you use the new moon to dictate when the seventh day Sabbath falls, there's no way you going to be able to get 50 days from the Sabbath. Make it make sense to me, because it don't make no sense. The scripture say you got to check seven sabbaths in, and it must be 50 days after the Passover.
+*[[23:03](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1383s)]* **Counting the fifty days** — So now I'm going to show you all how to check for the Pentecost when it comes in. The Passover was on a Monday. Now the Sabbath after the Passover was the 13th, so we got to start checking from the 14th. So we got 17 days in April. So May the 31st was 48. Yesterday was the 49. The 50 today, which is our Sunday. Y'all see how easy that is? So I'm teaching you all because soon you brothers going to have to be able to count these things on your own. We not going to be around. We going to be on the run, hiding, some of us dead, some of us in prison. If you use the new moon to dictate when the seventh day Sabbath falls, there's no way you going to be able to get 50 days from the Sabbath. Make it make sense to me, because it don't make no sense. The scripture say you got to check seven sabbaths in, and it must be 50 days after the Passover.
 
-**[Acts 2:1-4](/bible/acts/2#v1)**  *[[29:19](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1759s)]*
+**[Acts 2:1-4](/bible/acts/2#v1)**  *[[29:35](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1775s)]*
 
 > <sup>[1](/bible/acts/2#v1)</sup> And when the day of Pentecost was fully come, they were all with one accord in one place.
 
@@ -101,9 +101,9 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - and began to speak with other tongues: And they start to speak in other languages. You all know these Pentecostal pastors, they run around and talking all kind of crazy stuff out of their mouth. That's not what speaking in tongues is. When it says they speaking in another tongue, it's talking about another language. They were speaking languages that they never went to school and learned. It's not talking about you running your mouth, talking some language that nobody understand. That is not a language.
 
 
-*[[31:12](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1872s)]* **The Pentecostal religion** — Nowhere in the Bible it tell you to be a Pentecostal, but the Bible do tell you to celebrate the Feast of Pentecost, or the Feast of First Fruit. Pentecostal religion was created by Charles Parham. So Pentecost came about in 1901. That's when the Pentecostal religion came about. That's something new on the earth. Pentecostal religion is an off branch of white supremacy. Pentecostal religion is part of the false beast and the false prophet system. They created a new religion which is called Christianity. Christianity is something new. It started in the 1400s. The white men start whitewashing the history of who Christ is and who the people of God is, and start teaching lies, and God look like them and so forth.
+*[[31:44](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1904s)]* **The Pentecostal religion** — Nowhere in the Bible it tell you to be a Pentecostal, but the Bible do tell you to celebrate the Feast of Pentecost, or the Feast of First Fruit. Pentecostal religion was created by Charles Parham. So Pentecost came about in 1901. That's when the Pentecostal religion came about. That's something new on the earth. Pentecostal religion is an off branch of white supremacy. Pentecostal religion is part of the false beast and the false prophet system. They created a new religion which is called Christianity. Christianity is something new. It started in the 1400s. The white men start whitewashing the history of who Christ is and who the people of God is, and start teaching lies, and God look like them and so forth.
 
-**[Acts 2:5-6](/bible/acts/2#v5)**  *[[33:06](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=1986s)]*
+**[Acts 2:5-6](/bible/acts/2#v5)**  *[[34:37](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2077s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
@@ -114,7 +114,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - because that every man heard them speak in his own language: So every man that came from all these nations under heaven, for you dumb Christians, they heard the apostles speak in their languages. Speaking in tongue is about speaking different languages.
 
 
-**[Acts 20:16](/bible/acts/20#v16)**  *[[39:41](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2381s)]*
+**[Acts 20:16](/bible/acts/20#v16)**  *[[40:19](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2419s)]*
 
 - Now should we be celebrating the Feast of First Fruit, or Pentecost, today? You have some people saying, oh, you don't supposed to be keeping God holidays no more. Let the scripture speak.
 
@@ -123,14 +123,14 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - to be at Jerusalem the day of Pentecost: So you see, Paul was trying to be at Jerusalem for Pentecost. Why? Because Paul celebrated Pentecost. You remember what Paul said: be ye follower of me as I am of Christ. Why? Because Christ celebrated Pentecost also.
 
 
-**[1 Corinthians 16:8](/bible/1-corinthians/16#v8)**  *[[40:28](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2428s)]*
+**[1 Corinthians 16:8](/bible/1-corinthians/16#v8)**  *[[41:07](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2467s)]*
 
 > <sup>[8](/bible/1-corinthians/16#v8)</sup> But I will tarry at Ephesus until Pentecost.
 
 - But I will tarry at Ephesus until Pentecost: So this is Paul speaking here.
 
 
-**[Tobit 2:1-2](/bible/tobit/2#v1)**  *[[41:33](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2493s)]*
+**[Tobit 2:1-2](/bible/tobit/2#v1)**  *[[41:40](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2500s)]*
 
 > <sup>[1](/bible/tobit/2#v1)</sup> Now when I was come home again, and my wife Anna was restored unto me, with my son Tobias, in the feast of Pentecost, which is the holy feast of the seven weeks, there was a good dinner prepared me, in the which I sat down to eat.
 
@@ -145,7 +145,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - who is mindful of the Lord: You don't want to sit down and eat with anybody. That person must be mindful of the Lord.
 
 
-**[Tobit 2:6](/bible/tobit/2#v6)**  *[[45:26](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2726s)]*
+**[Tobit 2:6](/bible/tobit/2#v6)**  *[[46:08](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2768s)]*
 
 > <sup>[6](/bible/tobit/2#v6)</sup> Remembering that prophecy of Amos, as he said, Your feasts shall be turned into mourning, and all your mirth into lamentation.
 
@@ -154,7 +154,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - Tobit said all his people was being murdered and killed under the Assyrians, and our feast turned into mourning. But guess what? He still kept the feast. He had a dinner, he and his family, and they kept the feast and honored the Feast of Pentecost.
 
 
-**[Deuteronomy 26:5](/bible/deuteronomy/26#v5)**  *[[49:41](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2981s)]*
+**[Deuteronomy 26:5](/bible/deuteronomy/26#v5)**  *[[49:52](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=2992s)]*
 
 > <sup>[5](/bible/deuteronomy/26#v5)</sup> And thou shalt speak and say before the Lord thy God, A Syrian ready to perish was my father, and he went down into Egypt, and sojourned there with a few, and became there a nation, great, mighty, and populous:
 
@@ -163,7 +163,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - and he went down into Egypt, and sojourned there with a few: Who went down there into Egypt? Jacob and his 12 sons.
 
 
-**[Deuteronomy 26:10-11](/bible/deuteronomy/26#v10)**  *[[51:28](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3088s)]*
+**[Deuteronomy 26:10-11](/bible/deuteronomy/26#v10)**  *[[51:39](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3099s)]*
 
 > <sup>[10](/bible/deuteronomy/26#v10)</sup> And now, behold, I have brought the firstfruits of the land, which thou, O Lord, hast given me. And thou shalt set it before the Lord thy God, and worship before the Lord thy God:
 
@@ -174,7 +174,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - And thou shalt rejoice in every good thing: So the Lord said, I'm going to bless you, I'm going to give you good things, I'm going to give you crops and all of that. And guess what? Give me 10% of it. Give me the best of it, the first fruit of it, and I'm going to bless you.
 
 
-**[Malachi 1:7-8](/bible/malachi/1#v7)**  *[[52:21](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3141s)]*
+**[Malachi 1:7-8](/bible/malachi/1#v7)**  *[[53:22](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3202s)]*
 
 > <sup>[7](/bible/malachi/1#v7)</sup> Ye offer polluted bread upon mine altar; and ye say, Wherein have we polluted thee? In that ye say, The table of the Lord is contemptible.
 
@@ -189,7 +189,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - offer it now unto thy governor: Offer it to Zerubbabel. He's not going to be pleased. But they offering it to the Lord.
 
 
-**[Malachi 3:8-10](/bible/malachi/3#v8)**  *[[55:14](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3314s)]*
+**[Malachi 3:8-10](/bible/malachi/3#v8)**  *[[56:12](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3372s)]*
 
 > <sup>[8](/bible/malachi/3#v8)</sup> Will a man rob God? Yet ye have robbed me. But ye say, Wherein have we robbed thee? In tithes and offerings.
 
@@ -208,7 +208,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - if I will not open you the windows of heaven: Meaning what? I'm going to make it start raining, because you need rain in order for your crops to grow.
 
 
-**[Numbers 18:12](/bible/numbers/18#v12)**  *[[1:01:38](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3698s)]*
+**[Numbers 18:12](/bible/numbers/18#v12)**  *[[1:02:06](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3726s)]*
 
 > <sup>[12](/bible/numbers/18#v12)</sup> All the best of the oil, and all the best of the wine, and of the wheat, the firstfruits of them which they shall offer unto the Lord, them have I given thee.
 
@@ -217,7 +217,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - them have I given thee: Them did I give to the Levites. So when we read in Malachi, when the Lord said, have you robbed me, who are we giving that to? The Levites, the priests. We wasn't dealing right with them.
 
 
-**[Numbers 18:15-16](/bible/numbers/18#v15)**  *[[1:03:14](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3794s)]*
+**[Numbers 18:15-16](/bible/numbers/18#v15)**  *[[1:03:33](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3813s)]*
 
 > <sup>[15](/bible/numbers/18#v15)</sup> Every thing that openeth the matrix in all flesh, which they bring unto the Lord, whether it be of men or beasts, shall be thine: nevertheless the firstborn of man shalt thou surely redeem, and the firstling of unclean beasts shalt thou redeem.
 
@@ -230,7 +230,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - for the money of five shekels: I want you all pay attention. So what is this going into? Now I'm going to take it up a little for y'all.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:06:04](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3964s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:06:06](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=3966s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -241,7 +241,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - Which are a shadow of things to come: The Sabbath day represents something. Memorial of blowing of the trumpets represent something. The new moon represents something. Animal sacrifice represents something. Pentecost represents something. You all know what the Sabbath represent, right? It represent paradise rest. It's a shadow of something that's going to take place.
 
 
-**[Hebrews 10:1](/bible/hebrews/10#v1)**  *[[1:09:17](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4157s)]*
+**[Hebrews 10:1](/bible/hebrews/10#v1)**  *[[1:09:51](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4191s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
@@ -250,9 +250,9 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - and not the very image of the things: In us killing lambs and goats, it was a shadow of Christ coming and die for our sins. Christ was the real lamb that came and died for our sins.
 
 
-*[[1:14:24](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4464s)]* **The firstborn redeemed** — So the firstborn, a price had to be paid for the firstborn, because the firstborn belongs to who? There's another scripture where God says the firstborn is mine. This law we reading is a shadow of something. It's just a shadow, but it really signify and represent something else.
+*[[1:14:58](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4498s)]* **The firstborn redeemed** — So the firstborn, a price had to be paid for the firstborn, because the firstborn belongs to who? There's another scripture where God says the firstborn is mine. This law we reading is a shadow of something. It's just a shadow, but it really signify and represent something else.
 
-**[Isaiah 52:2-3](/bible/isaiah/52#v2)**  *[[1:15:18](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4518s)]*
+**[Isaiah 52:2-3](/bible/isaiah/52#v2)**  *[[1:15:52](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4552s)]*
 
 > <sup>[2](/bible/isaiah/52#v2)</sup> Shake thyself from the dust; arise, and sit down, O Jerusalem: loose thyself from the bands of thy neck, O captive daughter of Zion.
 
@@ -267,7 +267,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - and ye shall be redeemed without money: What money is going into? That same money we pay the priest to redeem the firstborn.
 
 
-**[1 Peter 1:18-20](/bible/1-peter/1#v18)**  *[[1:16:25](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4585s)]*
+**[1 Peter 1:18-20](/bible/1-peter/1#v18)**  *[[1:17:21](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4641s)]*
 
 > <sup>[18](/bible/1-peter/1#v18)</sup> Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers;
 
@@ -284,9 +284,9 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - but was manifest in these last times for you: He was manifest in these last times for us, to redeem us without money. So you all see the shadow of things to come.
 
 
-*[[1:20:13](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4813s)]* **A shadow of Christ redeeming us** — So you all understand that we just read there is a shadow of Christ redeeming us. Christ dying on the cross and shedding his blood to redeem us, us being redeemed without money. The money is his blood. So Pentecost is a shadow of something else. What is it a shadow of? What does it really represent? It's about the best of the oil. That's what first fruit is about: the best of the crops, the best of everything.
+*[[1:21:28](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=4888s)]* **A shadow of Christ redeeming us** — So you all understand that we just read there is a shadow of Christ redeeming us. Christ dying on the cross and shedding his blood to redeem us, us being redeemed without money. The money is his blood. So Pentecost is a shadow of something else. What is it a shadow of? What does it really represent? It's about the best of the oil. That's what first fruit is about: the best of the crops, the best of everything.
 
-**[1 Corinthians 15:20-23](/bible/1-corinthians/15#v20)**  *[[1:23:23](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5003s)]*
+**[1 Corinthians 15:20-23](/bible/1-corinthians/15#v20)**  *[[1:24:13](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5053s)]*
 
 > <sup>[20](/bible/1-corinthians/15#v20)</sup> But now is Christ risen from the dead, and become the firstfruits of them that slept.
 
@@ -303,14 +303,14 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - afterward they that are Christ's at his coming: Meaning not just Christ is the first fruit, but it also represent those of us that is with Christ, those of us that keep the commandments. The best of all of us, the cream of the crop, those of you brothers and sisters that fight and keep these commandments in the faith of Christ. The first fruit represent the best, the best that was always offered to the priest. That represent the best of Israel. That represent the elect.
 
 
-**[James 1:18](/bible/james/1#v18)**  *[[1:27:25](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5245s)]*
+**[James 1:18](/bible/james/1#v18)**  *[[1:27:32](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5252s)]*
 
 > <sup>[18](/bible/james/1#v18)</sup> Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures.
 
 - that we should be a kind of firstfruits: Not just Christ is the first fruit, but it says that we are a kind of first fruit. Why? Because we did not walk perfect like Christ. We made mistakes before we came into this truth, but guess what? We changed, we repented. Christ is the first fruit. He never sinned. But guess what? We are a kind of first fruits, because we kept the commandments to the best of our ability. You made a mistake, you repent and you fix it and you got it right.
 
 
-**[Revelation 14:3-4](/bible/revelation/14#v3)**  *[[1:29:37](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5377s)]*
+**[Revelation 14:3-4](/bible/revelation/14#v3)**  *[[1:29:50](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5390s)]*
 
 > <sup>[3](/bible/revelation/14#v3)</sup> And they sung as it were a new song before the throne, and before the four beasts, and the elders: and no man could learn that song but the hundred and forty and four thousand, which were redeemed from the earth.
 
@@ -327,7 +327,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - being the firstfruits: When we offer up the 10% of our first fruits to the Lord, it represent the elect. It represent those of us that going to be redeemed from the earth, from amongst men.
 
 
-**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[1:35:44](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5744s)]*
+**[Revelation 7:3-4](/bible/revelation/7#v3)**  *[[1:36:04](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=5764s)]*
 
 > <sup>[3](/bible/revelation/7#v3)</sup> Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.
 
@@ -351,7 +351,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - but what is for to come I know not: Remember what I said: we ain't waiting for 144 to be sealed today. It might be 10, might be 20, might be 30, might be 100, or even a 1,000 or 2,000, but we are not waiting on 144 to be sealed today.
 
 
-**[2 Esdras 4:50](/bible/2-esdras/4#v50)**  *[[1:43:21](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6201s)]*
+**[2 Esdras 4:50](/bible/2-esdras/4#v50)**  *[[1:43:40](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6220s)]*
 
 > <sup>[50](/bible/2-esdras/4#v50)</sup> Then said he unto me, Consider with thyself; as the rain is more than the drops, and as the fire is greater than the smoke; but the drops and the smoke remain behind: so the quantity which is past did more exceed.
 
@@ -360,9 +360,9 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - so the quantity which is past did more exceed: More brothers already been sealed in the past. We are waiting on drops and little smoke.
 
 
-*[[1:44:26](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6266s)]* **Sealed over time** — So they were sealed over time. In these last days, it's not 144,000, from each tribe, going to be sealed today. There is little drops and little smoke left over to be sealed.
+*[[1:45:03](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6303s)]* **Sealed over time** — So they were sealed over time. In these last days, it's not 144,000, from each tribe, going to be sealed today. There is little drops and little smoke left over to be sealed.
 
-**[Jeremiah 2:3](/bible/jeremiah/2#v3)**  *[[1:47:46](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6466s)]*
+**[Jeremiah 2:3](/bible/jeremiah/2#v3)**  *[[1:47:52](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6472s)]*
 
 > <sup>[3](/bible/jeremiah/2#v3)</sup> Israel was holiness unto the Lord, and the firstfruits of his increase: all that devour him shall offend; evil shall come upon them, saith the Lord.
 
@@ -373,7 +373,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - evil shall come upon them: So we know in Revelation 7, when he say all nations, tongues and people, it's not talking about the nations. Why? Because God says evil going to come upon them.
 
 
-**[Ezekiel 20:40-41](/bible/ezekiel/20#v40)**  *[[1:48:50](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6530s)]*
+**[Ezekiel 20:40-41](/bible/ezekiel/20#v40)**  *[[1:49:37](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6577s)]*
 
 > <sup>[40](/bible/ezekiel/20#v40)</sup> For in mine holy mountain, in the mountain of the height of Israel, saith the Lord God, there shall all the house of Israel, all of them in the land, serve me: there will I accept them, and there will I require your offerings, and the firstfruits of your oblations, with all your holy things.
 
@@ -388,16 +388,16 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - when I bring you out from the people: First fruit is talking about the best of Israel. Those of you brothers and sisters that shed that evil and you keep the commandment to the best of your ability, you fall, you get back up, you love the Lord, that's you. Those of you all that make it up out of here, you all are the first fruit. So understand what you are celebrating today.
 
 
-*[[1:53:16](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6796s)]* **The shadow of good things** — So who is the first fruit? Beginning with Christ, he is the first, and we got Israel, is the kind of first fruit. The good things is our King and us, the best of the best.
+*[[1:54:05](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6845s)]* **The shadow of good things** — So who is the first fruit? Beginning with Christ, he is the first, and we got Israel, is the kind of first fruit. The good things is our King and us, the best of the best.
 
-**[Tobit 1:6](/bible/tobit/1#v6)**  *[[1:54:16](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6856s)]*
+**[Tobit 1:6](/bible/tobit/1#v6)**  *[[1:54:30](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6870s)]*
 
 > <sup>[6](/bible/tobit/1#v6)</sup> But I alone went often to Jerusalem at the feasts, as it was ordained unto all the people of Israel by an everlasting decree, having the firstfruits and tenths of increase, with that which was first shorn; and them gave I at the altar to the priests the children of Aaron.
 
 - having the firstfruits and tenths of increase: So the first fruit is the tenth of the increase. That letting you know what you had to sacrifice to the priest: the 10%, the tenth part, the best of what you have.
 
 
-**[Isaiah 6:10](/bible/isaiah/6#v10)**  *[[1:55:23](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6923s)]*
+**[Isaiah 6:10](/bible/isaiah/6#v10)**  *[[1:55:49](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=6949s)]*
 
 > <sup>[10](/bible/isaiah/6#v10)</sup> Make the heart of this people fat, and make their ears heavy, and shut their eyes; lest they see with their eyes, and hear with their ears, and understand with their heart, and convert, and be healed.
 
@@ -423,7 +423,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - so the holy seed shall be the substance thereof: Who is the holy seed? Everybody is not the holy seed. The holy seed is those brothers that were chosen, those sisters that were chosen. Not those that were called, but those that were chosen. That tenth part going to return to the land.
 
 
-**[2 Esdras 7:62-64](/bible/2-esdras/7#v62)**  *[[2:04:38](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7478s)]*
+**[2 Esdras 7:62-64](/bible/2-esdras/7#v62)**  *[[2:05:15](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7515s)]*
 
 > <sup>[62](/bible/2-esdras/7#v62)</sup> I answered then, and said, I know, Lord, that the most High is called merciful, in that he hath mercy upon them which are not yet come into the world,
 
@@ -438,7 +438,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - And that he is patient: A lot of you brothers and sisters, you all new to the truth, some of you have been here a while, and you all got things inside you that you dealing with, that you fighting. But God, he's patient. He giving you time to fix it.
 
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[2:07:27](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7647s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[2:07:56](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7676s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 >
@@ -447,7 +447,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - And he shall turn the heart of the fathers to the children: When did this happen? It's happening right now. We are remembering that we are the children of Israel. We are remembering that Moses is our father. How are we remembering these things? Because Elijah came. I know Elijah was not the Bishop. The Bishop taught us years ago that Elijah might be Abba Bivens. I got to say might, because we cannot say this person is this spirit, because we not Christ. But he might be Abba Bivens, because that's where the truth started with him. I'm talking about two tribes, him teaching that southern kingdom and northern kingdom is Israel.
 
 
-**[2 Esdras 7:67-68](/bible/2-esdras/7#v67)**  *[[2:09:18](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7758s)]*
+**[2 Esdras 7:67-68](/bible/2-esdras/7#v67)**  *[[2:10:04](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7804s)]*
 
 > <sup>[67](/bible/2-esdras/7#v67)</sup> For if he shall not multiply his mercies, the world would not continue with them that inherit therein.
 
@@ -460,14 +460,14 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - the ten thousandth part of men should not remain living: What is the 10,000 part of men? The elect, the tenth part. The 10,000 part of men is the innumerable multitude. But God had mercy upon us. That's why, guess what? There will be an innumerable multitude of us that no man could number, which is the 10,000 part, or the tenth part.
 
 
-**[2 Esdras 7:70](/bible/2-esdras/7#v70)**  *[[2:12:18](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7938s)]*
+**[2 Esdras 7:70](/bible/2-esdras/7#v70)**  *[[2:13:05](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=7985s)]*
 
 > <sup>[70](/bible/2-esdras/7#v70)</sup> There should be very few left peradventure in an innumerable multitude.
 
 - There should be very few left: So the Lord said, if he didn't show mercy, it would just be a few of us left. It would just be a few of us going to inherit the kingdom, and not an innumerable multitude. The first fruit would not have been 10%. Probably would have been 1%.
 
 
-**[2 Esdras 2:42-45](/bible/2-esdras/2#v42)**  *[[2:16:18](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8178s)]*
+**[2 Esdras 2:42-45](/bible/2-esdras/2#v42)**  *[[2:17:02](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8222s)]*
 
 > <sup>[42](/bible/2-esdras/2#v42)</sup> I Esdras saw upon the mount Sion a great people, whom I could not number, and they all praised the Lord with songs.
 
@@ -488,14 +488,14 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - These be they that have put off the mortal clothing: They got rid of their regular earthly body.
 
 
-**[2 Esdras 2:47](/bible/2-esdras/2#v47)**  *[[2:19:27](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8367s)]*
+**[2 Esdras 2:47](/bible/2-esdras/2#v47)**  *[[2:19:57](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8397s)]*
 
 > <sup>[47](/bible/2-esdras/2#v47)</sup> So he answered and said unto me, It is the Son of God, whom they have confessed in the world. Then began I greatly to commend them that stood so stiffly for the name of the Lord.
 
 - Then began I greatly to commend them that stood so stiffly for the name of the Lord: Ezra was like, well done, brothers. Y'all stood stiffly for the word of God. Ezra is a father to the nation. He was always worrying about us. But when he saw the future, and he saw us make it, he commended us. Some of you brothers and sisters here in IUIC, you going to stand for the word of God. You all will stand stiffly, and some of you all will not. It is what it is.
 
 
-**[Sirach 47:22](/bible/sirach/47#v22)**  *[[2:21:21](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8481s)]*
+**[Sirach 47:22](/bible/sirach/47#v22)**  *[[2:21:30](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8490s)]*
 
 > <sup>[22](/bible/sirach/47#v22)</sup> But the Lord will never leave off his mercy, neither shall any of his works perish, neither will he abolish the posterity of his elect, and the seed of him that loveth him he will not take away: wherefore he gave a remnant unto Jacob, and out of him a root unto David.
 
@@ -517,7 +517,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - But when he seeth his children: His children is who? Is the first fruit, the tenth part. Because Jacob have a lot of kids, but it's talking about that tenth part. It's talking about the righteous seed.
 
 
-**[Romans 9:6-8](/bible/romans/9#v6)**  *[[2:25:45](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8745s)]*
+**[Romans 9:6-8](/bible/romans/9#v6)**  *[[2:26:18](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8778s)]*
 
 > <sup>[6](/bible/romans/9#v6)</sup> Not as though the word of God hath taken none effect. For they are not all Israel, which are of Israel:
 
@@ -532,7 +532,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - but the children of the promise are counted for the seed: The children of the promise is that tenth part. There is a seed of us, a remnant of us, the tenth part that was chosen from the beginning, that will repent and get it right. The Lord called you. Whether you called or chosen is your decision to make. You will be chosen according to your actions: whether you stand stiffly for the word of God, whether you fight and overcome the things you dealing with inside.
 
 
-**[Job 19:25-26](/bible/job/19#v25)**  *[[2:28:44](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8924s)]*
+**[Job 19:25-26](/bible/job/19#v25)**  *[[2:29:36](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=8976s)]*
 
 > <sup>[25](/bible/job/19#v25)</sup> For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:
 
@@ -543,7 +543,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - yet in my flesh shall I see God: He going to see God. Guess what? Job is one of them first fruits. Job is one of the elect.
 
 
-**[1 Thessalonians 4:16-17](/bible/1-thessalonians/4#v16)**  *[[2:32:12](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9132s)]*
+**[1 Thessalonians 4:16-17](/bible/1-thessalonians/4#v16)**  *[[2:32:16](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9136s)]*
 
 > <sup>[16](/bible/1-thessalonians/4#v16)</sup> For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:
 
@@ -554,14 +554,14 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - Then we which are alive and remain shall be caught up together with them in the clouds: So we going to be caught up together with them in the chariots. That's what it mean by in the clouds.
 
 
-**[Jude 1:14](/bible/jude/1#v14)**  *[[2:33:07](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9187s)]*
+**[Jude 1:14](/bible/jude/1#v14)**  *[[2:33:37](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9217s)]*
 
 > <sup>[14](/bible/jude/1#v14)</sup> And Enoch also, the seventh from Adam, prophesied of these, saying, Behold, the Lord cometh with ten thousands of his saints,
 
 - Behold, the Lord cometh with ten thousands of his saints: What is the 10,000 of his saints? The tenth part, that innumerable multitude. When we come in with him, we not going to look like saints. They are immortals. They have changed. They are angels. We coming back to execute judgment upon all the heathens. This is war.
 
 
-**[Numbers 18:26](/bible/numbers/18#v26)**  *[[2:35:20](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9320s)]*
+**[Numbers 18:26](/bible/numbers/18#v26)**  *[[2:36:08](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9368s)]*
 
 > <sup>[26](/bible/numbers/18#v26)</sup> Thus speak unto the Levites, and say unto them, When ye take of the children of Israel the tithes which I have given you from them for your inheritance, then ye shall offer up an heave offering of it for the Lord, even a tenth part of the tithe.
 
@@ -570,7 +570,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - even a tenth part of the tithe: The priest had to offer it up to the Lord.
 
 
-**[Hebrews 7:1-2](/bible/hebrews/7#v1)**  *[[2:37:33](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9453s)]*
+**[Hebrews 7:1-2](/bible/hebrews/7#v1)**  *[[2:38:12](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9492s)]*
 
 > <sup>[1](/bible/hebrews/7#v1)</sup> For this Melchisedec, king of Salem, priest of the most high God, who met Abraham returning from the slaughter of the kings, and blessed him;
 
@@ -581,7 +581,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - To whom also Abraham gave a tenth part of all: It's something symbolic to that tenth part. The tenth part represent the best of the best, the first fruit. It represent the elect. It represent that righteous seed that going to come from Abraham. We are his first fruits. Now I'm going to show you all what Christ, our King, our High Priest, is going to do with us.
 
 
-**[1 Corinthians 15:24-26](/bible/1-corinthians/15#v24)**  *[[2:39:37](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9577s)]*
+**[1 Corinthians 15:24-26](/bible/1-corinthians/15#v24)**  *[[2:40:27](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9627s)]*
 
 > <sup>[24](/bible/1-corinthians/15#v24)</sup> Then cometh the end, when he shall have delivered up the kingdom to God, even the Father; when he shall have put down all rule and all authority and power.
 
@@ -596,7 +596,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - The last enemy that shall be destroyed is death: Everybody going to keep the commandments on the earth. Nobody dying on earth. Why? Because the nations going to be wiped out. They all got to go.
 
 
-**[Revelation 21:3](/bible/revelation/21#v3)**  *[[2:43:41](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9821s)]*
+**[Revelation 21:3](/bible/revelation/21#v3)**  *[[2:44:04](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9844s)]*
 
 > <sup>[3](/bible/revelation/21#v3)</sup> And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God.
 
@@ -605,7 +605,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - and God himself shall be with them, and be their God: And this God is the Father. Before he was Christ's God, but now he's going to be our God, because our God offer us up to his God.
 
 
-**[Revelation 7:9-11](/bible/revelation/7#v9)**  *[[2:45:37](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9937s)]*
+**[Revelation 7:9-11](/bible/revelation/7#v9)**  *[[2:45:35](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=9935s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
@@ -622,7 +622,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 - and about the elders: The elders is the top. Them elders is also angels.
 
 
-**[Luke 20:35-36](/bible/luke/20#v35)**  *[[2:51:33](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=10293s)]*
+**[Luke 20:35-36](/bible/luke/20#v35)**  *[[2:52:13](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=10333s)]*
 
 - For some of you all that might be like, what, Deacon saying the angels is the elect? Let's read that real quick.
 
@@ -637,7 +637,7 @@ Reading from Definition of Pentecost  *[[21:34](https://www.youtube.com/watch?v=
 
 ## In Closing
 
-*[[2:52:25](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=10345s)]* Happy Feast of First Fruit to all of you elect out there. Keep maintaining, never give up. So Israel, I hope you all enjoy that lesson. We are the first fruits, those of us that make it up out of here. You're not going to know you are the elect. Guess when you're going to know? When you die. Nobody know who is the elect. But you keep the commandments. When you die, you're going to know you the elect, because guess what? When you die, you're going to be with Christ. So now you all understand what Feast of First Fruit is about really, what is the shadow of. Now you all fully understand what that 10% is about, what the best of the best is about.
+*[[2:52:55](https://www.youtube.com/watch?v=n3Qx1aV3mYU&t=10375s)]* Happy Feast of First Fruit to all of you elect out there. Keep maintaining, never give up. So Israel, I hope you all enjoy that lesson. We are the first fruits, those of us that make it up out of here. You're not going to know you are the elect. Guess when you're going to know? When you die. Nobody know who is the elect. But you keep the commandments. When you die, you're going to know you the elect, because guess what? When you die, you're going to be with Christ. So now you all understand what Feast of First Fruit is about really, what is the shadow of. Now you all fully understand what that 10% is about, what the best of the best is about.
 
 ---
 

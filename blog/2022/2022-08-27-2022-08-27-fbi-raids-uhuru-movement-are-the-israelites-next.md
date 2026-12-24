@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 
 ## Introduction
 
-*[[8:00](https://www.youtube.com/watch?v=96dc3n4sMnY&t=480s)]* Most High in Christ bless, happy Sabbath. As you all know, the last Friday of every month, what do we do? Last Friday of every month we fast. So as of sundown we started the fast, okay, for blessings, for strength, for hope, for protection, for guidance, for wisdom, for understanding, for our health. We fast, we afflict our souls and we don't eat for 24 hours. It is a voluntary fast; it is not a mandatory fast. Christ explained that upon his departure we would have to fast.
+*[[8:27](https://www.youtube.com/watch?v=96dc3n4sMnY&t=507s)]* Most High in Christ bless, happy Sabbath. As you all know, the last Friday of every month, what do we do? Last Friday of every month we fast. So as of sundown we started the fast, okay, for blessings, for strength, for hope, for protection, for guidance, for wisdom, for understanding, for our health. We fast, we afflict our souls and we don't eat for 24 hours. It is a voluntary fast; it is not a mandatory fast. Christ explained that upon his departure we would have to fast.
 
 ## Scriptures Opened
 
-**[Luke 5:33-35](/bible/luke/5#v33)**  *[[10:30](https://www.youtube.com/watch?v=96dc3n4sMnY&t=630s)]*
+**[Luke 5:33-35](/bible/luke/5#v33)**  *[[11:08](https://www.youtube.com/watch?v=96dc3n4sMnY&t=668s)]*
 
 > <sup>[33](/bible/luke/5#v33)</sup> And they said unto him, Why do the disciples of John fast often, and make prayers, and likewise the disciples of the Pharisees; but thine eat and drink?
 
@@ -38,9 +38,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - and then shall they fast in those days: And then they would have to fast, because without Christ life is hard. So what we do now, to keep in accordance with what Christ said and to fast, every last Friday of the month we do a voluntary fast, which we don't eat or drink or taste anything for 24 hours, because when you fast you are to afflict your soul. You afflict your soul and you connect closer to God; that's what the purpose of the fast is.
 
 
-*[[28:43](https://www.youtube.com/watch?v=96dc3n4sMnY&t=1723s)]* The fact that I answered him the way I answered him is going to make him think twice before listening to someone else's line of questioning and bringing it here. The same way with me: when I first came and I was asking questions that didn't make any sense, it forced me to think before I open my mouth, and that's what the Bible says.
+*[[31:01](https://www.youtube.com/watch?v=96dc3n4sMnY&t=1861s)]* The fact that I answered him the way I answered him is going to make him think twice before listening to someone else's line of questioning and bringing it here. The same way with me: when I first came and I was asking questions that didn't make any sense, it forced me to think before I open my mouth, and that's what the Bible says.
 
-**[Ecclesiastes 5:1](/bible/ecclesiastes/5#v1)**  *[[31:35](https://www.youtube.com/watch?v=96dc3n4sMnY&t=1895s)]*
+**[Ecclesiastes 5:1](/bible/ecclesiastes/5#v1)**  *[[31:50](https://www.youtube.com/watch?v=96dc3n4sMnY&t=1910s)]*
 
 > <sup>[1](/bible/ecclesiastes/5#v1)</sup> Keep thy foot when thou goest to the house of God, and be more ready to hear, than to give the sacrifice of fools: for they consider not that they do evil.
 
@@ -76,11 +76,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - apt to teach, patient: Which is what I'm doing. So I'm not going to be patient with a question like that. I'm going to answer it in a way so that when you go to your next question to try and find contradictions, you're going to think twice.
 
 
-*[[38:18](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2298s)]* **Can you exercise during the Sabbath?** — You cannot exercise on the Sabbath day; it's a day of rest. The custom of exercising on the Sabbath came from the Greeks. You read that in the book of Maccabees: they deliberately set up sports activities on the Sabbath day to get the people to break the Sabbath.
+*[[38:26](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2306s)]* **Can you exercise during the Sabbath?** — You cannot exercise on the Sabbath day; it's a day of rest. The custom of exercising on the Sabbath came from the Greeks. You read that in the book of Maccabees: they deliberately set up sports activities on the Sabbath day to get the people to break the Sabbath.
 
-*[[38:18](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2298s)]* **Is the ark of the covenant in Ethiopia?** — The Bible tells you that the ark of the covenant was hid and nobody knows where it is. When they tried to find it they couldn't find it. They're lying, they've been misinformed. The Rastafarian movement is another fake religious denomination that has nothing to do with God.
+*[[38:57](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2337s)]* **Is the ark of the covenant in Ethiopia?** — The Bible tells you that the ark of the covenant was hid and nobody knows where it is. When they tried to find it they couldn't find it. They're lying, they've been misinformed. The Rastafarian movement is another fake religious denomination that has nothing to do with God.
 
-**[Exodus 35:2](/bible/exodus/35#v2)**  *[[39:16](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2356s)]*
+**[Exodus 35:2](/bible/exodus/35#v2)**  *[[39:52](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2392s)]*
 
 > <sup>[2](/bible/exodus/35#v2)</sup> Six days shall work be done, but on the seventh day there shall be to you an holy day, a sabbath of rest to the Lord: whosoever doeth work therein shall be put to death.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - shall be put to death: God says that you're supposed to be put to death. So we do not exercise on the Sabbath day.
 
 
-**[2 Maccabees 2:4-6](/bible/2-maccabees/2#v4)**  *[[40:08](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2408s)]*
+**[2 Maccabees 2:4-6](/bible/2-maccabees/2#v4)**  *[[40:47](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2447s)]*
 
 > <sup>[4](/bible/2-maccabees/2#v4)</sup> It was also contained in the same writing, that the prophet, being warned of God, commanded the tabernacle and the ark to go with him, as he went forth into the mountain, where Moses climbed up, and saw the heritage of God.
 
@@ -114,9 +114,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - but they could not find it: But not a Rastafarian; six thousand years later they say they found it. Does that make any sense to you, Israel? The Bible says that men at that time, when Jeremiah hid it, couldn't find it.
 
 
-*[[42:54](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2574s)]* **How to pray** — Scripture say if we want anything we ask in Jesus' name and God will honor it, because Jesus laid down his life for us.
+*[[43:00](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2580s)]* **How to pray** — Scripture say if we want anything we ask in Jesus' name and God will honor it, because Jesus laid down his life for us.
 
-**[Matthew 6:7-13](/bible/matthew/6#v7)**  *[[42:54](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2574s)]*
+**[Matthew 6:7-13](/bible/matthew/6#v7)**  *[[43:24](https://www.youtube.com/watch?v=96dc3n4sMnY&t=2604s)]*
 
 > <sup>[7](/bible/matthew/6#v7)</sup> But when ye pray, use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking.
 
@@ -149,9 +149,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - and the power, and the glory: And the power comes from God, and the glory comes from God. So that's what we should say in prayer, and we should pray to the east. Our forefathers lifted up their hands and prayed to the east.
 
 
-*[[56:00](https://www.youtube.com/watch?v=96dc3n4sMnY&t=3360s)]* **It's hard to trust people because of the hurt done to me** — If I live my life based on the stuff that people did to me, I will not be here on Friday.
+*[[56:11](https://www.youtube.com/watch?v=96dc3n4sMnY&t=3371s)]* **It's hard to trust people because of the hurt done to me** — If I live my life based on the stuff that people did to me, I will not be here on Friday.
 
-**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[57:03](https://www.youtube.com/watch?v=96dc3n4sMnY&t=3423s)]*
+**[2 Corinthians 5:17](/bible/2-corinthians/5#v17)**  *[[57:31](https://www.youtube.com/watch?v=96dc3n4sMnY&t=3451s)]*
 
 > <sup>[17](/bible/2-corinthians/5#v17)</sup> Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.
 
@@ -164,7 +164,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - behold, all things are become new: So you deal with your new self, with new people who believe in Christ; then you don't have to worry about old hurt. Become your new self with new people in Christ so you don't have to worry about old hurt.
 
 
-**[Revelation 19:7-9](/bible/revelation/19#v7)**  *[[1:00:21](https://www.youtube.com/watch?v=96dc3n4sMnY&t=3621s)]*
+**[Revelation 19:7-9](/bible/revelation/19#v7)**  *[[1:00:55](https://www.youtube.com/watch?v=96dc3n4sMnY&t=3655s)]*
 
 > <sup>[7](/bible/revelation/19#v7)</sup> Let us be glad and rejoice, and give honour to him: for the marriage of the Lamb is come, and his wife hath made herself ready.
 
@@ -183,9 +183,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - Blessed are they which are called unto the marriage supper of the Lamb: Blessed are they that is called to the union of Christ. So you're blessed if you're called to this union.
 
 
-*[[1:09:35](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4175s)]* **Am I in sin if I lusted after a woman who was not married?** — You see someone, you're gonna like them. Sin comes with what you do after that thought comes to your head. We cannot immediately go straight to, I want to have sex with the person. That's why Job said this.
+*[[1:09:32](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4172s)]* **Am I in sin if I lusted after a woman who was not married?** — You see someone, you're gonna like them. Sin comes with what you do after that thought comes to your head. We cannot immediately go straight to, I want to have sex with the person. That's why Job said this.
 
-**[Job 31:1-2](/bible/job/31#v1)**  *[[1:10:58](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4258s)]*
+**[Job 31:1-2](/bible/job/31#v1)**  *[[1:11:12](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4272s)]*
 
 > <sup>[1](/bible/job/31#v1)</sup> I made a covenant with mine eyes; why then should I think upon a maid?
 
@@ -200,9 +200,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - and what inheritance of the Almighty from on high?: So what should make you control your lust is your inheritance from the Almighty from on high. God can read your thoughts. It's that simple.
 
 
-*[[1:17:58](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4678s)]* **Envy means to hate** — Envy means to hate. When you have envy for someone, you hate that person, and some of you hate yourselves. When the Bible uses the word envy, it is synonymous to hate.
+*[[1:18:08](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4688s)]* **Envy means to hate** — Envy means to hate. When you have envy for someone, you hate that person, and some of you hate yourselves. When the Bible uses the word envy, it is synonymous to hate.
 
-**[Sirach 14:5-6](/bible/sirach/14#v5)**  *[[1:18:57](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4737s)]*
+**[Sirach 14:5-6](/bible/sirach/14#v5)**  *[[1:19:04](https://www.youtube.com/watch?v=96dc3n4sMnY&t=4744s)]*
 
 > <sup>[5](/bible/sirach/14#v5)</sup> He that is evil to himself, to whom will he be good? he shall not take pleasure in his goods.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - and this is a recompence of his wickedness: That's wickedness, when you can't even get your own self together. No one can use you, and then you'll point fingers at everybody else.
 
 
-**[Sirach 12:1-5](/bible/sirach/12#v1)**  *[[1:42:12](https://www.youtube.com/watch?v=96dc3n4sMnY&t=6132s)]*
+**[Sirach 12:1-5](/bible/sirach/12#v1)**  *[[1:43:07](https://www.youtube.com/watch?v=96dc3n4sMnY&t=6187s)]*
 
 > <sup>[1](/bible/sirach/12#v1)</sup> When thou wilt do good, know to whom thou doest it; so shalt thou be thanked for thy benefits.
 
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - for else thou shalt receive twice as much evil: If you give money to the wrong person, God says I'm gonna double the evil in your life.
 
 
-**[2 Corinthians 9:7](/bible/2-corinthians/9#v7)**  *[[1:51:55](https://www.youtube.com/watch?v=96dc3n4sMnY&t=6715s)]*
+**[2 Corinthians 9:7](/bible/2-corinthians/9#v7)**  *[[1:52:22](https://www.youtube.com/watch?v=96dc3n4sMnY&t=6742s)]*
 
 > <sup>[7](/bible/2-corinthians/9#v7)</sup> Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.
 
@@ -257,27 +257,27 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - for God loveth a cheerful giver: You should be happy to support the ministry of God.
 
 
-*[[2:04:51](https://www.youtube.com/watch?v=96dc3n4sMnY&t=7491s)]* **The march** — Let's start the class. I was going to bring this up the week before I left, because this was a big deal and we missed it. First I want to show you why we were not here last week. This is why we were not here last week: we were making history.
+*[[2:05:45](https://www.youtube.com/watch?v=96dc3n4sMnY&t=7545s)]* **The march** — Let's start the class. I was going to bring this up the week before I left, because this was a big deal and we missed it. First I want to show you why we were not here last week. This is why we were not here last week: we were making history.
 
 *[[2:07:41](https://www.youtube.com/watch?v=96dc3n4sMnY&t=7661s)]* **In The News: A woman on the street, in the video of the march: "It's wonderful to see all, all our black men together getting along, loving each other. It's amazing."** — That's what it took for us to march: love. People ask why are you marching. We're showing that men can unify without a basketball game, without a football, without a concert, without Jay-Z tickets. Every man that was there was because of their belief in God the Almighty, and that's what love your brother means. It took years for the bishop to sit down and teach us that once we connect with the words of God we can connect with each other. People saw us come through, they just started crying, because they cannot believe that black men could come together with one mind, one understanding, one unity, one belief in God. That gives people hope.
 
-*[[2:17:54](https://www.youtube.com/watch?v=96dc3n4sMnY&t=8274s)]* **Uhuru** — So the title of the class is the FBI raids the Uhuru movement: are the Israelites next? When I first heard of the word U-H-U-R-U was in the 70s. I was young, and there was a group called Black Uhuru. So when I first heard the word Uhuru it was with reggae music. They were talking about the scriptures in their music when the scriptures wasn't even that popular, and this song right here, they talking about Esau coming out of caves, them taking us in captivity, requiring from us a song. They were in the spirit when they were trying to bring this stuff out, but they just didn't have the right direction.
+*[[2:18:31](https://www.youtube.com/watch?v=96dc3n4sMnY&t=8311s)]* **Uhuru** — So the title of the class is the FBI raids the Uhuru movement: are the Israelites next? When I first heard of the word U-H-U-R-U was in the 70s. I was young, and there was a group called Black Uhuru. So when I first heard the word Uhuru it was with reggae music. They were talking about the scriptures in their music when the scriptures wasn't even that popular, and this song right here, they talking about Esau coming out of caves, them taking us in captivity, requiring from us a song. They were in the spirit when they were trying to bring this stuff out, but they just didn't have the right direction.
 
 *[[2:23:29](https://www.youtube.com/watch?v=96dc3n4sMnY&t=8609s)]* **In The News: Amy Goodman on Democracy Now!: "...the FBI raiding several properties in late July in Saint Louis, Missouri and Saint Petersburg, Florida tied to the African People's Socialist Party, which leads the Uhuru Movement."** — That's why I played the music, because that's what the music was on: reparations. This is where things go wrong, and this is why we got to use the Bible as our guide. The Bible says that in the last days there shall be wars and rumors of wars, nations shall rise against nation and kingdom against kingdom. Yes, you want the right thing, yes, you want liberation, yes, you want reparation, but you're aligning yourself with the wrong thing and the wrong people. We don't care about what's going on in Russia, because the Bible has it prophesied that Russia is a key player in the war that God has orchestrated to set forth on this earth.
 
-*[[2:26:11](https://www.youtube.com/watch?v=96dc3n4sMnY&t=8771s)]* **In The News: Amy Goodman: "One of the FBI raids targeted the home of Omali Yeshitela, the founder of the African People's Socialist Party."** — This guy, he's 81 years old, and look at the force that they used to come into his house for him and his old wife. To me they were trying to make an example and to show people, look, you in opposition to the government, you're gonna pay. I think that's why they gave that level of force. But what they're doing goes against what God's plan is. God wants the nations to war. This is stuff we don't get involved with.
+*[[2:26:39](https://www.youtube.com/watch?v=96dc3n4sMnY&t=8799s)]* **In The News: Amy Goodman: "One of the FBI raids targeted the home of Omali Yeshitela, the founder of the African People's Socialist Party."** — This guy, he's 81 years old, and look at the force that they used to come into his house for him and his old wife. To me they were trying to make an example and to show people, look, you in opposition to the government, you're gonna pay. I think that's why they gave that level of force. But what they're doing goes against what God's plan is. God wants the nations to war. This is stuff we don't get involved with.
 
-*[[2:32:20](https://www.youtube.com/watch?v=96dc3n4sMnY&t=9140s)]* **In The News: Omali Yeshitela: "...they refused to charge the guy with anything except some kind of misdemeanor mischief, they refused to characterize it as arson."** — He called the cops after arsonists tried to burn up their property, and the cops were refusing to take it serious. And that's why I say a lot of times y'all thinking you're dialing 9-1-1, getting help: don't expect, if they deem you a threat, that they're going to help you according to the tax-paying dollars that you paid for their salary.
+*[[2:33:02](https://www.youtube.com/watch?v=96dc3n4sMnY&t=9182s)]* **In The News: Omali Yeshitela: "...they refused to charge the guy with anything except some kind of misdemeanor mischief, they refused to characterize it as arson."** — He called the cops after arsonists tried to burn up their property, and the cops were refusing to take it serious. And that's why I say a lot of times y'all thinking you're dialing 9-1-1, getting help: don't expect, if they deem you a threat, that they're going to help you according to the tax-paying dollars that you paid for their salary.
 
 *[[2:37:51](https://www.youtube.com/watch?v=96dc3n4sMnY&t=9471s)]* **In The News: Akilé Anai: "My name is Akilé Anai and I'm the director of agitation and propaganda for the African People's Socialist Party."** — It's sad, because I understand they have the right idea. We do want liberation, we do want reparation, but this is what happens when we step outside of the demographic of the Bible in God: we align ourselves with the wrong people to help us. And what I'm showing y'all here is, if they attack them, yeah, they gonna come for us.
 
-*[[2:46:33](https://www.youtube.com/watch?v=96dc3n4sMnY&t=9993s)]* **In The News: Akilé Anai: "They are attempting to attack this organization. They're attempting to isolate the black power movement."** — Imagine if she put that energy into assisting with this truth. She's very articulate, very knowledgeable. The bottom line is she's fighting with the wrong people for the wrong cause. She believes that because the United States is at war with Russia and the United States has a history of oppression with black people, that she can unify with Russia to get reparations and liberations for the black community, and that is not what the Bible says. America and Russia are the same animal. Russia got missiles pointed at the United States of America; when they go off they're gonna burn up black people too.
+*[[2:46:48](https://www.youtube.com/watch?v=96dc3n4sMnY&t=10008s)]* **In The News: Akilé Anai: "They are attempting to attack this organization. They're attempting to isolate the black power movement."** — Imagine if she put that energy into assisting with this truth. She's very articulate, very knowledgeable. The bottom line is she's fighting with the wrong people for the wrong cause. She believes that because the United States is at war with Russia and the United States has a history of oppression with black people, that she can unify with Russia to get reparations and liberations for the black community, and that is not what the Bible says. America and Russia are the same animal. Russia got missiles pointed at the United States of America; when they go off they're gonna burn up black people too.
 
-*[[2:56:19](https://www.youtube.com/watch?v=96dc3n4sMnY&t=10579s)]* **In The News: Akilé Anai: "A couple years ago they labeled Africans who would struggle in their own interests as black identity extremists."** — This is crazy, because we saw when they were labeling the black identity extremists, and they put us under that same banner as them. The only difference is we ain't helping no damn Russians. We moving with the power of God and the word of God. Yes, the United States of America has to be held accountable for the evil and the atrocities that they've done to us, but the Bible says that only God can take them down. God has America to go down by fire, and God is gonna make a nuclear war come to take them down.
+*[[2:56:41](https://www.youtube.com/watch?v=96dc3n4sMnY&t=10601s)]* **In The News: Akilé Anai: "A couple years ago they labeled Africans who would struggle in their own interests as black identity extremists."** — This is crazy, because we saw when they were labeling the black identity extremists, and they put us under that same banner as them. The only difference is we ain't helping no damn Russians. We moving with the power of God and the word of God. Yes, the United States of America has to be held accountable for the evil and the atrocities that they've done to us, but the Bible says that only God can take them down. God has America to go down by fire, and God is gonna make a nuclear war come to take them down.
 
-*[[3:06:35](https://www.youtube.com/watch?v=96dc3n4sMnY&t=11195s)]* **In The News: A reporter: "Do you think, is Russia, are they the good guys in the war against Ukraine?" Akilé Anai: "We are in support of Russia."** — I just wanted y'all to hear that they support Russia, because at first I was like, why would the United States government come with such a level of force to those old people? She openly said before the greatest threat to the United States of America that she is in support of their enemy. That's madness. The Bible has it written that what she wants to take place is going to take place, but a lot of people are gonna die being on the wrong side.
+*[[3:06:46](https://www.youtube.com/watch?v=96dc3n4sMnY&t=11206s)]* **In The News: A reporter: "Do you think, is Russia, are they the good guys in the war against Ukraine?" Akilé Anai: "We are in support of Russia."** — I just wanted y'all to hear that they support Russia, because at first I was like, why would the United States government come with such a level of force to those old people? She openly said before the greatest threat to the United States of America that she is in support of their enemy. That's madness. The Bible has it written that what she wants to take place is going to take place, but a lot of people are gonna die being on the wrong side.
 
-**[Lamentations 4:1-22](/bible/lamentations/4#v1)**  *[[3:10:23](https://www.youtube.com/watch?v=96dc3n4sMnY&t=11423s)]*
+**[Lamentations 4:1-22](/bible/lamentations/4#v1)**  *[[3:11:23](https://www.youtube.com/watch?v=96dc3n4sMnY&t=11483s)]*
 
 > <sup>[1](/bible/lamentations/4#v1)</sup> How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street.
 
@@ -372,9 +372,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - he will visit thine iniquity, O daughter of Edom: And he gonna come after the people that enslaved us. The daughter of Edom are the people who enslaved us, changed us and renamed us. God got a cup to give back to you, and that's what our people need to know.
 
 
-*[[3:32:09](https://www.youtube.com/watch?v=96dc3n4sMnY&t=12729s)]* Like I said, I admired our sister, very powerful, but that's not God's playbook. We don't put no woman to go and speak to the media like that, and they made her target. And this is what happens when you got men leading you that don't know God.
+*[[3:32:55](https://www.youtube.com/watch?v=96dc3n4sMnY&t=12775s)]* Like I said, I admired our sister, very powerful, but that's not God's playbook. We don't put no woman to go and speak to the media like that, and they made her target. And this is what happens when you got men leading you that don't know God.
 
-**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[3:33:11](https://www.youtube.com/watch?v=96dc3n4sMnY&t=12791s)]*
+**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[3:33:25](https://www.youtube.com/watch?v=96dc3n4sMnY&t=12805s)]*
 
 > <sup>[34](/bible/1-corinthians/14#v34)</sup> Let your women keep silence in the churches: for it is not permitted unto them to speak; but they are commanded to be under obedience, as also saith the law.
 
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - for it is a shame for women to speak in the church: That was shameful, what she did in speaking up to the government to put herself in harm's way.
 
 
-**[1 Timothy 2:11-14](/bible/1-timothy/2#v11)**  *[[3:36:00](https://www.youtube.com/watch?v=96dc3n4sMnY&t=12960s)]*
+**[1 Timothy 2:11-14](/bible/1-timothy/2#v11)**  *[[3:36:46](https://www.youtube.com/watch?v=96dc3n4sMnY&t=13006s)]*
 
 > <sup>[11](/bible/1-timothy/2#v11)</sup> Let the woman learn in silence with all subjection.
 
@@ -412,7 +412,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - but the woman being deceived was in the transgression: And it's the same thing with her. She got a lot of passion, but she's being deceived into thinking that she could stand up to the greatest enemy on the face of the planet and be successful with putting them in their place. It ain't gonna happen.
 
 
-**[Titus 2:1-4](/bible/titus/2#v1)**  *[[3:45:15](https://www.youtube.com/watch?v=96dc3n4sMnY&t=13515s)]*
+**[Titus 2:1-4](/bible/titus/2#v1)**  *[[3:45:21](https://www.youtube.com/watch?v=96dc3n4sMnY&t=13521s)]*
 
 > <sup>[1](/bible/titus/2#v1)</sup> But speak thou the things which become sound doctrine:
 
@@ -431,7 +431,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - That they may teach the young women: Your job is to guide the young women, not to be at the forefront of an organization where you're putting your life in harm's way.
 
 
-**[Luke 11:14-23](/bible/luke/11#v14)**  *[[3:50:42](https://www.youtube.com/watch?v=96dc3n4sMnY&t=13842s)]*
+**[Luke 11:14-23](/bible/luke/11#v14)**  *[[3:51:01](https://www.youtube.com/watch?v=96dc3n4sMnY&t=13861s)]*
 
 > <sup>[14](/bible/luke/11#v14)</sup> And he was casting out a devil, and it was dumb. And it came to pass, when the devil was gone out, the dumb spake; and the people wondered.
 >
@@ -464,9 +464,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - He that is not with me is against me: That's what God says. If you're not working with the plan of the Most High God, you are against him. And their movement that they're doing, although it's honorable, it's against what God says, and that's how they align themselves with the enemy that God is ready to take down.
 
 
-*[[3:58:37](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14317s)]* So they got that young girl speaking like this at a press conference, supporting the United States government's biggest enemy on the face of the planet, and that's sad, because it shows that the men in that organization are weak or ignorant.
+*[[3:59:08](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14348s)]* So they got that young girl speaking like this at a press conference, supporting the United States government's biggest enemy on the face of the planet, and that's sad, because it shows that the men in that organization are weak or ignorant.
 
-**[Sirach 27:3-6](/bible/sirach/27#v3)**  *[[3:59:43](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14383s)]*
+**[Sirach 27:3-6](/bible/sirach/27#v3)**  *[[4:00:59](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14459s)]*
 
 > <sup>[3](/bible/sirach/27#v3)</sup> Unless a man hold himself diligently in the fear of the Lord, his house shall soon be overthrown.
 
@@ -485,7 +485,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - The fruit declareth if the tree have been dressed: And the fruit will declare if the tree has been dressed. Their tree has not been dressed with the word of God, because they're putting a woman to speak, which goes against what the Bible says, and she's a young woman, and the Bible says for the age woman to teach the younger woman. I understand their pain, and I understand the stance that they're taking, but it goes against God's divine order.
 
 
-**[Psalms 22:27-29](/bible/psalms/22#v27)**  *[[4:03:27](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14607s)]*
+**[Psalms 22:27-29](/bible/psalms/22#v27)**  *[[4:03:37](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14617s)]*
 
 > <sup>[27](/bible/psalms/22#v27)</sup> All the ends of the world shall remember and turn unto the Lord: and all the kindreds of the nations shall worship before thee.
 
@@ -506,7 +506,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 - and none can keep alive his own soul: And none is going to be able to save their own souls. So there ain't no allegiance with no nation on this earth that's going to go against God's divine plan. God is the governor, God is the king.
 
 
-**[Isaiah 9:1-7](/bible/isaiah/9#v1)**  *[[4:05:20](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14720s)]*
+**[Isaiah 9:1-7](/bible/isaiah/9#v1)**  *[[4:05:16](https://www.youtube.com/watch?v=96dc3n4sMnY&t=14716s)]*
 
 > <sup>[1](/bible/isaiah/9#v1)</sup> Nevertheless the dimness shall not be such as was in her vexation, when at the first he lightly afflicted the land of Zebulun and the land of Naphtali, and afterward did more grievously afflict her by the way of the sea, beyond Jordan, in Galilee of the nations.
 >
@@ -558,7 +558,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "prayer", "sabbath", "unity",
 
 ## In Closing
 
-*[[4:12:20](https://www.youtube.com/watch?v=96dc3n4sMnY&t=15140s)]* So I just wanted to make y'all aware of that movement and what was taking place, because I didn't know. I did research, I found out about the girl. So y'all know about it now. Keep your eye on it, but understand that's not for us. We gotta turn to the one that smite at us, which is God, and he's gonna deliver us. He created this beast and this enemy, and he's gonna take it down. So Most High Christ bless to you, happy Sabbath. It was a pleasure. Shalom.
+*[[4:12:56](https://www.youtube.com/watch?v=96dc3n4sMnY&t=15176s)]* So I just wanted to make y'all aware of that movement and what was taking place, because I didn't know. I did research, I found out about the girl. So y'all know about it now. Keep your eye on it, but understand that's not for us. We gotta turn to the one that smite at us, which is God, and he's gonna deliver us. He created this beast and this enemy, and he's gonna take it down. So Most High Christ bless to you, happy Sabbath. It was a pleasure. Shalom.
 
 ---
 

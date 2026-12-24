@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "deceit", "endurance",
 
 ## Introduction
 
-*[[10:29](https://www.youtube.com/watch?v=BJiadUJH8I4&t=629s)]* Brothers, how are y'all doing? Good. Hey, I spoke with Deacon Abbayael this morning. Y'all get ready for the new blitz. We gonna raise heaven on earth. I was gonna say hell, but it's heaven. We're gonna raise heaven on earth. Today's class is entitled Overcoming the Sin of Slavery and the Mark of the Beast. Obviously I must open up with Revelation 12 and 11. We're going to start there.
+*[[10:44](https://www.youtube.com/watch?v=BJiadUJH8I4&t=644s)]* Brothers, how are y'all doing? Good. Hey, I spoke with Deacon Abbayael this morning. Y'all get ready for the new blitz. We gonna raise heaven on earth. I was gonna say hell, but it's heaven. We're gonna raise heaven on earth. Today's class is entitled Overcoming the Sin of Slavery and the Mark of the Beast. Obviously I must open up with Revelation 12 and 11. We're going to start there.
 
 ## Scriptures Opened
 
-**[Revelation 12:9-11](/bible/revelation/12#v9)**  *[[11:22](https://www.youtube.com/watch?v=BJiadUJH8I4&t=682s)]*
+**[Revelation 12:9-11](/bible/revelation/12#v9)**  *[[12:07](https://www.youtube.com/watch?v=BJiadUJH8I4&t=727s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "deceit", "endurance",
 - and by the word: The word of their testimony, brothers, is not your testimony. Many of you other camps are watching, and you like to tell your own personal testimony and think that's how you're going to overcome. Nope, it's not.
 
 
-**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[13:09](https://www.youtube.com/watch?v=BJiadUJH8I4&t=789s)]*
+**[Psalms 132:11-12](/bible/psalms/132#v11)**  *[[13:57](https://www.youtube.com/watch?v=BJiadUJH8I4&t=837s)]*
 
 > <sup>[11](/bible/psalms/132#v11)</sup> The Lord hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne.
 
@@ -49,19 +49,19 @@ tags: ["IUIC in the ClassRoom", "adversity", "captivity", "deceit", "endurance",
 - If thy children will keep: That's the testimony that we got to keep. It's talking about the testimony of Christ.
 
 
-**[Acts 2:30](/bible/acts/2#v30)**  *[[14:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=892s)]*
+**[Acts 2:30](/bible/acts/2#v30)**  *[[15:32](https://www.youtube.com/watch?v=BJiadUJH8I4&t=932s)]*
 
 > <sup>[30](/bible/acts/2#v30)</sup> Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne;
 
 - that of the fruit: According to what? The flesh. That's sex, brothers and sisters.
 
 
-**[Matthew 1:1](/bible/matthew/1#v1)**  *[[16:28](https://www.youtube.com/watch?v=BJiadUJH8I4&t=988s)]*
+**[Matthew 1:1](/bible/matthew/1#v1)**  *[[16:42](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1002s)]*
 
 > <sup>[1](/bible/matthew/1#v1)</sup> The book of the generation of Jesus Christ, the son of David, the son of Abraham.
 
 
-**[Matthew 1:16](/bible/matthew/1#v16)**  *[[17:28](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1048s)]*
+**[Matthew 1:16](/bible/matthew/1#v16)**  *[[17:42](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1062s)]*
 
 > <sup>[16](/bible/matthew/1#v16)</sup> And Jacob begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ.
 
@@ -87,14 +87,14 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 </div>
 
 
-**[Exodus 19:6](/bible/exodus/19#v6)**  *[[28:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1732s)]*
+**[Exodus 19:6](/bible/exodus/19#v6)**  *[[28:56](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1736s)]*
 
 > <sup>[6](/bible/exodus/19#v6)</sup> And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.
 
 - And ye shall be unto me a kingdom: Now this is a prophecy. During this time, who are the priests, brothers? The Levites. But it says, ye shall be unto me a kingdom of priests, meaning he's letting you know this is future tense.
 
 
-**[Hosea 4:6](/bible/hosea/4#v6)**  *[[29:48](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1788s)]*
+**[Hosea 4:6](/bible/hosea/4#v6)**  *[[29:45](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1785s)]*
 
 > <sup>[6](/bible/hosea/4#v6)</sup> My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
 
@@ -111,14 +111,14 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - I will also forget: God said, I will forget your kids.
 
 
-**[Revelation 1:6](/bible/revelation/1#v6)**  *[[31:32](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1892s)]*
+**[Revelation 1:6](/bible/revelation/1#v6)**  *[[31:46](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1906s)]*
 
 > <sup>[6](/bible/revelation/1#v6)</sup> And hath made us kings and priests unto God and his Father; to him be glory and dominion for ever and ever. Amen.
 
 - And hath made us: So for breaking God's law we would not be priests, but a remnant would return. That's a fulfillment of Exodus chapter 19 verse 6. So right now we're at the Hosea 4 stage, our people. We want to get to this Revelation 1:6 stage, but this time has not come yet, because we're still in Babylon.
 
 
-**[2 Corinthians 4:8-11](/bible/2-corinthians/4#v8)**  *[[33:18](https://www.youtube.com/watch?v=BJiadUJH8I4&t=1998s)]*
+**[2 Corinthians 4:8-11](/bible/2-corinthians/4#v8)**  *[[33:38](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2018s)]*
 
 > <sup>[8](/bible/2-corinthians/4#v8)</sup> We are troubled on every side, yet not distressed; we are perplexed, but not in despair;
 
@@ -137,14 +137,14 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - For we which live: Nobody want that part right there, but that is to become a king on this earth. This is the rules of engagement. That's why when we go to these other countries, don't think it's a walk in the park.
 
 
-**[Acts 20:4](/bible/acts/20#v4)**  *[[36:27](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2187s)]*
+**[Acts 20:4](/bible/acts/20#v4)**  *[[37:11](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2231s)]*
 
 > <sup>[4](/bible/acts/20#v4)</sup> And there accompanied him into Asia Sopater of Berea; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timotheus; and of Asia, Tychicus and Trophimus.
 
 - And there accompanied him: It wasn't just him. He had a crew of brothers that was down for the cause. That's why we look for those diligent brothers that's well studied. We trying to see who's real and who's fake.
 
 
-**[2 Corinthians 4:16-18](/bible/2-corinthians/4#v16)**  *[[39:40](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2380s)]*
+**[2 Corinthians 4:16-18](/bible/2-corinthians/4#v16)**  *[[39:43](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2383s)]*
 
 > <sup>[16](/bible/2-corinthians/4#v16)</sup> For which cause we faint not; but though our outward man perish, yet the inward man is renewed day by day.
 
@@ -159,14 +159,14 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - for the things which are seen: Meaning temporary. It's all going to pass away. Even that woman with a big butt and a smile, she's temporary.
 
 
-**[Isaiah 64:4](/bible/isaiah/64#v4)**  *[[41:10](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2470s)]*
+**[Isaiah 64:4](/bible/isaiah/64#v4)**  *[[41:19](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2479s)]*
 
 > <sup>[4](/bible/isaiah/64#v4)</sup> For since the beginning of the world men have not heard, nor perceived by the ear, neither hath the eye seen, O God, beside thee, what he hath prepared for him that waiteth for him.
 
 - what he hath prepared: So he says nobody can see or understand what God has prepared for those that wait for him. Paul said the same thing in First Corinthians 2:9. He had to quote that thing to exhort Israel not to give up.
 
 
-**[1 Corinthians 2:12-14](/bible/1-corinthians/2#v12)**  *[[43:05](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2585s)]*
+**[1 Corinthians 2:12-14](/bible/1-corinthians/2#v12)**  *[[43:13](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2593s)]*
 
 > <sup>[12](/bible/1-corinthians/2#v12)</sup> Now we have received, not the spirit of the world, but the spirit which is of God; that we might know the things that are freely given to us of God.
 
@@ -183,7 +183,7 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - But the natural man: The natural man, brothers and sisters, if they can't see Deuteronomy 28. You know what's odd? Christians can understand verse 1 through 13, the blessings, but for some reason the curses, I'm confused. No, you got the devil on you.
 
 
-**[1 Corinthians 9:24-25](/bible/1-corinthians/9#v24)**  *[[48:44](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2924s)]*
+**[1 Corinthians 9:24-25](/bible/1-corinthians/9#v24)**  *[[49:22](https://www.youtube.com/watch?v=BJiadUJH8I4&t=2962s)]*
 
 > <sup>[24](/bible/1-corinthians/9#v24)</sup> Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.
 
@@ -194,14 +194,14 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - Now they do it to obtain: People have won a race, they won a corruptible crown. But we want an incorruptible crown.
 
 
-**[2 Timothy 2:5](/bible/2-timothy/2#v5)**  *[[50:20](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3020s)]*
+**[2 Timothy 2:5](/bible/2-timothy/2#v5)**  *[[50:29](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3029s)]*
 
 > <sup>[5](/bible/2-timothy/2#v5)</sup> And if a man also strive for masteries, yet is he not crowned, except he strive lawfully.
 
 - yet is he not crowned: None of you men will be crowned except you strive lawfully. I've seen brothers in our schools try to snake brothers, try to pull a rug from under brothers, to take their seat, to take their position. The Lord sees it first.
 
 
-**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[52:53](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3173s)]*
+**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[53:19](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3199s)]*
 
 > <sup>[5](/bible/1-corinthians/7#v5)</sup> Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
 
@@ -212,7 +212,7 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - that Satan tempt you not for your: For your lack of self-control, cause men want sex. And she knows that.
 
 
-**[2 Timothy 4:5-7](/bible/2-timothy/4#v5)**  *[[55:11](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3311s)]*
+**[2 Timothy 4:5-7](/bible/2-timothy/4#v5)**  *[[55:47](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3347s)]*
 
 > <sup>[5](/bible/2-timothy/4#v5)</sup> But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry.
 
@@ -231,7 +231,7 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - I have fought a good: Every day we wake up it's a fight. There's a spiritual war going on every time you wake up. It is war when you wake up.
 
 
-**[James 1:12](/bible/james/1#v12)**  *[[58:13](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3493s)]*
+**[James 1:12](/bible/james/1#v12)**  *[[58:30](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3510s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -240,21 +240,21 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 - he shall receive the crown: That's what we all want. That's the crown Paul been talking about. That's the crown James is talking about.
 
 
-**[1 Peter 5:4](/bible/1-peter/5#v4)**  *[[59:02](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3542s)]*
+**[1 Peter 5:4](/bible/1-peter/5#v4)**  *[[59:13](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3553s)]*
 
 > <sup>[4](/bible/1-peter/5#v4)</sup> And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away.
 
 - ye shall receive a crown: That's what we all want, that crown that does not fade. That was based upon the promises of Exodus 19:6: a promise of being a nation of kings and priests. What happened? Like we read in Hosea 4:6, we sinned.
 
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:00:07](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3607s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:00:12](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3612s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
 - that all these curses: So he named a whole bunch of curses that will come upon us and overtake us.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:00:07](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3607s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:00:34](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3634s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
@@ -267,14 +267,14 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
     These are not the names that God gave our people at all. These are modern day slave names, and many of them have stupid meanings.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:04:15](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3855s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:04:06](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3846s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
 - Neither was it lawful: It was against the law to be called a Jew. We had to go by Gentile names, and we took on Greek names, followed Greek customs. This is the missing history when you get to the New Testament, that Paul had to deal with.
 
 
-**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:04:58](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3898s)]*
+**[Isaiah 5:13-14](/bible/isaiah/5#v13)**  *[[1:05:35](https://www.youtube.com/watch?v=BJiadUJH8I4&t=3935s)]*
 
 > <sup>[13](/bible/isaiah/5#v13)</sup> Therefore my people are gone into captivity, because they have no knowledge: and their honourable men are famished, and their multitude dried up with thirst.
 
@@ -289,7 +289,7 @@ Reading from a book on the Jewish diaspora, read from the screen  *[[19:05](http
 
 <div class="reading">
 
-Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and Modern*, for Africa (published 1714)  *[[1:06:41](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4001s)]*
+Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and Modern*, for Africa (published 1714)  *[[1:07:28](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4048s)]*
 
 > There are other kingdoms on the south frontiers of this country, which are inhabited by a rich, industrious and just sort of people. Judaism was the religion of the ancient Africans for a long time,
 
@@ -302,14 +302,14 @@ Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and M
 </div>
 
 
-**[1 Maccabees 1:56](/bible/1-maccabees/1#v56)**  *[[1:09:31](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4171s)]*
+**[1 Maccabees 1:56](/bible/1-maccabees/1#v56)**  *[[1:10:10](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4210s)]*
 
 > <sup>[56](/bible/1-maccabees/1#v56)</sup> And when they had rent in pieces the books of the law which they found, they burnt them with fire.
 
 - And when they had: That's what the Greeks did.
 
 
-**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:11:08](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4268s)]*
+**[Psalms 83:3-4](/bible/psalms/83#v3)**  *[[1:11:29](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4289s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -324,7 +324,7 @@ Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and M
 
 <div class="reading">
 
-Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4316s)]*
+Reading from *Atlas Geographus* (continued)  *[[1:13:17](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4397s)]*
 
 > But some of the Jews who inhabit both sides of the Niger derive themselves from Abraham; others fled hither from Asia when Vespasian destroyed Jerusalem,
 
@@ -335,7 +335,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 
 *[[1:17:32](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4652s)]* **In The News: A report on human zoos: "This photo was taken in Brussels in 1958. It's a picture of a human zoo, and it was not unique to Brussels. They had been hosted earlier in the century in London, Paris, New York, Oslo and Hamburg."** — Now, in talking about proverbs and bywords, another way they made us into proverbs, meaning they made mockery: here's another example of how they mocked us, humiliated us. You saw what it said? New York. The Bronx Zoo, for you women that like going to the zoo, was our people. Blacks and Puerto Ricans and Native American Indians was in the zoos in the Bronx.
 
-*[[1:18:23](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4703s)]* **In The News: The report: "Local Congolese spent their days in enclosures imitating village life."** — Who were the people of the Congo? Jews. Did we just read that? We just read it. So now you're looking at the Congolese going, Africans. No, there's Jews.
+*[[1:18:58](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4738s)]* **In The News: The report: "Local Congolese spent their days in enclosures imitating village life."** — Who were the people of the Congo? Jews. Did we just read that? We just read it. So now you're looking at the Congolese going, Africans. No, there's Jews.
 
 **[Deuteronomy 31:8](/bible/deuteronomy/31#v8)**  *[[1:21:07](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4867s)]*
 
@@ -344,7 +344,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - he will not fail: fear not, neither be dismayed: They want to erase this history. So that's a message to the Israelites. Fear not, brothers and sisters. The Lord will be with us. He will not fail us, he will not forsake us.
 
 
-**[Hebrews 13:5-6](/bible/hebrews/13#v5)**  *[[1:21:57](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4917s)]*
+**[Hebrews 13:5-6](/bible/hebrews/13#v5)**  *[[1:22:06](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4926s)]*
 
 > <sup>[5](/bible/hebrews/13#v5)</sup> Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee.
 
@@ -355,7 +355,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - and I will not fear: Why does he say that? Because there is a cause and effect. You keep God's commandments, Satan and his minions, Satan and his children, will rise up against you, whether at home or at work or on the street.
 
 
-**[Sirach 33:14-15](/bible/sirach/33#v14)**  *[[1:22:42](https://www.youtube.com/watch?v=BJiadUJH8I4&t=4962s)]*
+**[Sirach 33:14-15](/bible/sirach/33#v14)**  *[[1:23:32](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5012s)]*
 
 > <sup>[14](/bible/sirach/33#v14)</sup> Good is set against evil, and life against death: so is the godly against the sinner, and the sinner against the godly.
 
@@ -366,7 +366,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - and there are two: Good is always set against evil. It's all spiritual, brothers. Your mother got the devil, plain and simple, and the devil is speaking through her, or your wife, or your son, or your daughter.
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:26:01](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5161s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:26:16](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5176s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 
@@ -383,7 +383,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - lest I come and smite: So he promised to wake us up again. So when Elijah came, he would teach us: you're not African-American, you're not Puerto Ricans or Haitians or Jamaicans. You're the Israelites the Bible speaks of, and you must keep the commandments, the law of Moses.
 
 
-**[Isaiah 10:21-22](/bible/isaiah/10#v21)**  *[[1:27:46](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5266s)]*
+**[Isaiah 10:21-22](/bible/isaiah/10#v21)**  *[[1:28:24](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5304s)]*
 
 > <sup>[21](/bible/isaiah/10#v21)</sup> The remnant shall return, even the remnant of Jacob, unto the mighty God.
 >
@@ -402,14 +402,14 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - the consumption decreed shall overflow: The destruction is not coming because the Lord is evil. He's cleansing the earth in righteousness.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[1:31:48](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5508s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[1:32:12](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5532s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
 - But the Comforter, which is the Holy: So all of you who are believing, who are studying, praying, applying, have the Holy Ghost. The Holy Ghost within you, bringing all things to your remembrance.
 
 
-**[Deuteronomy 4:27-28](/bible/deuteronomy/4#v27)**  *[[1:32:40](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5560s)]*
+**[Deuteronomy 4:27-28](/bible/deuteronomy/4#v27)**  *[[1:32:53](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5573s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -420,14 +420,14 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - And there ye shall serve: Judaism, Christianity and Islam, the three world famous religions. That's wood right there, the wooden cross. The stone in the center, that's the Kaaba stone. Then you got the Talmud and Kabbalah under Judaism. Them three garbage religions.
 
 
-**[Matthew 22:40](/bible/matthew/22#v40)**  *[[1:35:27](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5727s)]*
+**[Matthew 22:40](/bible/matthew/22#v40)**  *[[1:35:57](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5757s)]*
 
 > <sup>[40](/bible/matthew/22#v40)</sup> On these two commandments hang all the law and the prophets.
 
 - On these two commandments: All the laws are based upon those two things. And guess what else, that we never think about? Everything the prophets prophesied about was based upon those two commandments.
 
 
-**[Amos 1:6-8](/bible/amos/1#v6)**  *[[1:36:20](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5780s)]*
+**[Amos 1:6-8](/bible/amos/1#v6)**  *[[1:37:04](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5824s)]*
 
 > <sup>[6](/bible/amos/1#v6)</sup> Thus saith the Lord; For three transgressions of Gaza, and for four, I will not turn away the punishment thereof; because they carried away captive the whole captivity, to deliver them up to Edom:
 
@@ -442,7 +442,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - the remnant of the Philistines: These are the Palestinians. Palestine and Philistines, the same word.
 
 
-**[Amos 1:11-12](/bible/amos/1#v11)**  *[[1:39:04](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5944s)]*
+**[Amos 1:11-12](/bible/amos/1#v11)**  *[[1:39:24](https://www.youtube.com/watch?v=BJiadUJH8I4&t=5964s)]*
 
 > <sup>[11](/bible/amos/1#v11)</sup> Thus saith the Lord; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever:
 
@@ -453,7 +453,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - But I will send: So that goes with America, Germany, NATO. Christ said everything the prophets said is on those two commandments. They've all broken it. Under each law there are finite or sub laws that you can be more specific with. That's what you have to do as a teacher.
 
 
-**[Exodus 21:16](/bible/exodus/21#v16)**  *[[1:40:45](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6045s)]*
+**[Exodus 21:16](/bible/exodus/21#v16)**  *[[1:41:10](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6070s)]*
 
 > <sup>[16](/bible/exodus/21#v16)</sup> And he that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death.
 
@@ -462,7 +462,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - he shall surely be put: When you talk about sex trafficking, for example, which is big. They snatch these little black girls off the streets.
 
 
-**[Deuteronomy 24:7](/bible/deuteronomy/24#v7)**  *[[1:41:43](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6103s)]*
+**[Deuteronomy 24:7](/bible/deuteronomy/24#v7)**  *[[1:42:33](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6153s)]*
 
 > <sup>[7](/bible/deuteronomy/24#v7)</sup> If a man be found stealing any of his brethren of the children of Israel, and maketh merchandise of him, or selleth him; then that thief shall die; and thou shalt put evil away from among you.
 
@@ -473,7 +473,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 
 *[[1:45:45](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6345s)]* **In The News: A witness testifying before a House committee: "My goal is to inspire action to safeguard the lives of migrant children, including the staggering 85,000 that are missing today."** — That's some heavy stuff. So it is a big deal. When that movie came out, Sound of Freedom, which is based upon a true story, now they're trying to say that it's a conspiracy theory.
 
-**[Deuteronomy 4:30-31](/bible/deuteronomy/4#v30)**  *[[1:53:14](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6794s)]*
+**[Deuteronomy 4:30-31](/bible/deuteronomy/4#v30)**  *[[1:53:53](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6833s)]*
 
 > <sup>[30](/bible/deuteronomy/4#v30)</sup> When thou art in tribulation, and all these things are come upon thee, even in the latter days, if thou turn to the Lord thy God, and shalt be obedient unto his voice;
 
@@ -486,21 +486,21 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - he will not forsake: That's why we got to constantly teach.
 
 
-**[2 Esdras 2:16](/bible/2-esdras/2#v16)**  *[[1:54:43](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6883s)]*
+**[2 Esdras 2:16](/bible/2-esdras/2#v16)**  *[[1:55:02](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6902s)]*
 
 > <sup>[16](/bible/2-esdras/2#v16)</sup> And those that be dead will I raise up again from their places, and bring them out of the graves: for I have known my name in Israel.
 
 - And those that be dead: What about the faithful brothers and sisters who passed away already? Don't worry about them. That should give us hope. That should give us courage. That should give us zeal.
 
 
-**[1 Thessalonians 4:16](/bible/1-thessalonians/4#v16)**  *[[1:55:34](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6934s)]*
+**[1 Thessalonians 4:16](/bible/1-thessalonians/4#v16)**  *[[1:55:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6952s)]*
 
 > <sup>[16](/bible/1-thessalonians/4#v16)</sup> For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:
 
 - and the dead in Christ: So don't worry, brothers, don't worry, sisters, about anyone who passes away, because we gonna see them again. It's not talking about rise from the ground.
 
 
-**[Ecclesiastes 3:20-21](/bible/ecclesiastes/3#v20)**  *[[1:56:25](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6985s)]*
+**[Ecclesiastes 3:20-21](/bible/ecclesiastes/3#v20)**  *[[1:56:34](https://www.youtube.com/watch?v=BJiadUJH8I4&t=6994s)]*
 
 > <sup>[20](/bible/ecclesiastes/3#v20)</sup> All go unto one place; all are of the dust, and all turn to dust again.
 
@@ -511,21 +511,21 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - Who knoweth the spirit: That's why I want to say the dead in Christ shall rise first. Rising from the chambers in heaven, not from the ground.
 
 
-**[1 Thessalonians 4:14](/bible/1-thessalonians/4#v14)**  *[[1:57:24](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7044s)]*
+**[1 Thessalonians 4:14](/bible/1-thessalonians/4#v14)**  *[[1:57:36](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7056s)]*
 
 > <sup>[14](/bible/1-thessalonians/4#v14)</sup> For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.
 
 - even so them also which sleep: So they coming from the heavens, the chambers in the heaven. They are coming with Christ.
 
 
-**[1 Samuel 28:13](/bible/1-samuel/28#v13)**  *[[1:58:18](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7098s)]*
+**[1 Samuel 28:13](/bible/1-samuel/28#v13)**  *[[1:58:55](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7135s)]*
 
 > <sup>[13](/bible/1-samuel/28#v13)</sup> And the king said unto her, Be not afraid: for what sawest thou? And the woman said unto Saul, I saw gods ascending out of the earth.
 
 - I saw gods ascending: So the spirits all go upwards. We're rising from the chambers in the heavens, not from the soil on the earth.
 
 
-**[Revelation 3:11](/bible/revelation/3#v11)**  *[[2:00:09](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7209s)]*
+**[Revelation 3:11](/bible/revelation/3#v11)**  *[[2:00:49](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7249s)]*
 
 > <sup>[11](/bible/revelation/3#v11)</sup> Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.
 
@@ -540,14 +540,14 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
     Kings and priests unto God. There's a crown promise to us. I'm gonna give you a few examples, because some of you are here today, you'll be gone tomorrow. You'll let some man take your crown.
 
 
-**[Matthew 24:4](/bible/matthew/24#v4)**  *[[2:02:00](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7320s)]*
+**[Matthew 24:4](/bible/matthew/24#v4)**  *[[2:02:24](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7344s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 
 - Take heed that no man: The first one is deception. World deception.
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:02:55](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7375s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[2:03:02](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7382s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -568,7 +568,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 - That's how some of your mothers' and fathers' minds are seared. They don't see slave ships. All they understand is white Jesus.
 
 
-**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:05:07](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7507s)]*
+**[Matthew 24:5](/bible/matthew/24#v5)**  *[[2:05:55](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7555s)]*
 
 > <sup>[5](/bible/matthew/24#v5)</sup> For many shall come in my name, saying, I am Christ; and shall deceive many.
 
@@ -577,7 +577,7 @@ Reading from *Atlas Geographus* (continued)  *[[1:11:56](https://www.youtube.com
 
 <div class="reading">
 
-Reading from the words under a bust, read from the screen  *[[2:05:59](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7559s)]*
+Reading from the words under a bust, read from the screen  *[[2:06:49](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7609s)]*
 
 > It is an open secret that Cesare Borgia, the son of Pope Alexander, had posed for it.
 
@@ -586,7 +586,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 </div>
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:07:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7672s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:07:55](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7675s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -595,7 +595,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - after the rudiments of the world: After the lies of the world.
 
 
-**[Deuteronomy 13:1-3](/bible/deuteronomy/13#v1)**  *[[2:07:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7672s)]*
+**[Deuteronomy 13:1-3](/bible/deuteronomy/13#v1)**  *[[2:08:30](https://www.youtube.com/watch?v=BJiadUJH8I4&t=7710s)]*
 
 > <sup>[1](/bible/deuteronomy/13#v1)</sup> If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder,
 
@@ -610,7 +610,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - for the Lord your: That's the test, brothers and sisters. To prove you means to test you. Here comes Juanita Bynum, giving you a word of knowledge, a dream or a vision, and it comes to pass, and they'll say, come on back to Jesus, and you go, okay. You have failed the test.
 
 
-**[Matthew 18:8](/bible/matthew/18#v8)**  *[[2:17:25](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8245s)]*
+**[Matthew 18:8](/bible/matthew/18#v8)**  *[[2:17:36](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8256s)]*
 
 > <sup>[8](/bible/matthew/18#v8)</sup> Wherefore if thy hand or thy foot offend thee, cut them off, and cast them from thee: it is better for thee to enter into life halt or maimed, rather than having two hands or two feet to be cast into everlasting fire.
 
@@ -619,7 +619,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - it is better for thee: It's better to enter the kingdom without your wife. It's better to enter the kingdom without your son. So Matthew 18:8 is the precept for what Moses was talking about.
 
 
-**[Romans 16:18](/bible/romans/16#v18)**  *[[2:18:16](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8296s)]*
+**[Romans 16:18](/bible/romans/16#v18)**  *[[2:18:43](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8323s)]*
 
 > <sup>[18](/bible/romans/16#v18)</sup> For they that are such serve not our Lord Jesus Christ, but their own belly; and by good words and fair speeches deceive the hearts of the simple.
 
@@ -635,7 +635,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - For what is a man: Christ is trying to save your soul. They're trying to show you how to thrive in a world that's about to be destroyed. It makes absolutely no sense.
 
 
-**[1 Timothy 1:19-20](/bible/1-timothy/1#v19)**  *[[2:28:27](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8907s)]*
+**[1 Timothy 1:19-20](/bible/1-timothy/1#v19)**  *[[2:28:45](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8925s)]*
 
 > <sup>[19](/bible/1-timothy/1#v19)</sup> Holding faith, and a good conscience; which some having put away concerning faith have made shipwreck:
 
@@ -646,7 +646,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - Of whom is Hymeneus: Paul had to kick these two dudes out, because they started to blaspheme and deceive people.
 
 
-**[2 Timothy 2:15-18](/bible/2-timothy/2#v15)**  *[[2:29:16](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8956s)]*
+**[2 Timothy 2:15-18](/bible/2-timothy/2#v15)**  *[[2:29:38](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8978s)]*
 
 > <sup>[15](/bible/2-timothy/2#v15)</sup> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
 
@@ -665,28 +665,28 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and overthrow the faith: So what we experienced in 2018 is nothing new. The apostles went through that. But a lot of people, they left. They fell out this truth.
 
 
-**[Colossians 4:14](/bible/colossians/4#v14)**  *[[2:33:56](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9236s)]*
+**[Colossians 4:14](/bible/colossians/4#v14)**  *[[2:29:38](https://www.youtube.com/watch?v=BJiadUJH8I4&t=8978s)]*
 
 > <sup>[14](/bible/colossians/4#v14)</sup> Luke, the beloved physician, and Demas, greet you.
 
 - Luke, the beloved physician: So Demas was obviously still with Paul at this time.
 
 
-**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[2:33:56](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9236s)]*
+**[2 Timothy 4:10](/bible/2-timothy/4#v10)**  *[[2:32:54](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9174s)]*
 
 > <sup>[10](/bible/2-timothy/4#v10)</sup> For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.
 
 - For Demas hath forsaken: So that same Demas that Paul said greets you forsook the gospel. I'll tell you men, the two greatest things I see men fall is sex and money. If you can't discipline yourself, you're gone. You here today and gone tomorrow.
 
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[2:35:40](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9340s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[2:35:45](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9345s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
 - For there must be also heresies: Why does it say there must be also heresies? Because right now you all sitting here, you all say you love the Lord. Let a heresy come in here, and let's see. You're gonna see who's approved and who's been faking it all this time.
 
 
-**[2 Peter 2:17-19](/bible/2-peter/2#v17)**  *[[2:37:12](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9432s)]*
+**[2 Peter 2:17-19](/bible/2-peter/2#v17)**  *[[2:37:44](https://www.youtube.com/watch?v=BJiadUJH8I4&t=9464s)]*
 
 > <sup>[17](/bible/2-peter/2#v17)</sup> These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever.
 
@@ -705,7 +705,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - of the same is he brought: Brought back in bondage to sin.
 
 
-**[1 Esdras 4:26-27](/bible/1-esdras/4#v26)**  *[[2:57:20](https://www.youtube.com/watch?v=BJiadUJH8I4&t=10640s)]*
+**[1 Esdras 4:26-27](/bible/1-esdras/4#v26)**  *[[2:57:17](https://www.youtube.com/watch?v=BJiadUJH8I4&t=10637s)]*
 
 > <sup>[26](/bible/1-esdras/4#v26)</sup> Yea, many there be that have run out of their wits for women, and become servants for their sakes.
 
@@ -716,7 +716,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - Many also have perished: Some brothers have gone to jail for women. Some brothers have left the truth for the woman, brothers we thought were strong in the Lord and the power of his might.
 
 
-**[1 Esdras 4:30-32](/bible/1-esdras/4#v30)**  *[[3:03:09](https://www.youtube.com/watch?v=BJiadUJH8I4&t=10989s)]*
+**[1 Esdras 4:30-32](/bible/1-esdras/4#v30)**  *[[3:03:28](https://www.youtube.com/watch?v=BJiadUJH8I4&t=11008s)]*
 
 > <sup>[30](/bible/1-esdras/4#v30)</sup> And taking the crown from the king’s head, and setting it upon her own head; she also struck the king with her left hand.
 
@@ -740,7 +740,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and a man loveth: You want your wife to be in shape.
 
 
-**[Esther 1:11-12](/bible/esther/1#v11)**  *[[3:13:46](https://www.youtube.com/watch?v=BJiadUJH8I4&t=11626s)]*
+**[Esther 1:11-12](/bible/esther/1#v11)**  *[[3:13:38](https://www.youtube.com/watch?v=BJiadUJH8I4&t=11618s)]*
 
 > <sup>[11](/bible/esther/1#v11)</sup> To bring Vashti the queen before the king with the crown royal, to shew the people and the princes her beauty: for she was fair to look on.
 
@@ -751,21 +751,21 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - But the queen Vashti: She said, hell no, I won't go.
 
 
-**[Esther 1:20](/bible/esther/1#v20)**  *[[3:15:26](https://www.youtube.com/watch?v=BJiadUJH8I4&t=11726s)]*
+**[Esther 1:20](/bible/esther/1#v20)**  *[[3:15:55](https://www.youtube.com/watch?v=BJiadUJH8I4&t=11755s)]*
 
 > <sup>[20](/bible/esther/1#v20)</sup> And when the king’s decree which he shall make shall be published throughout all his empire, (for it is great,) all the wives shall give to their husbands honour, both to great and small.
 
 - all the wives shall give: But if you were simp, you're confused by what we just read. So men like you can have no rank amongst us. You could be in a congregation, but you're not leadership material.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[3:19:50](https://www.youtube.com/watch?v=BJiadUJH8I4&t=11990s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[3:20:06](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12006s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
 - And I find more: Whose heart, her mind, is snares and nets.
 
 
-**[Revelation 13:15](/bible/revelation/13#v15)**  *[[3:22:17](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12137s)]*
+**[Revelation 13:15](/bible/revelation/13#v15)**  *[[3:22:46](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12166s)]*
 
 > <sup>[15](/bible/revelation/13#v15)</sup> And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.
 
@@ -774,7 +774,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 
 *[[3:24:19](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12259s)]* **In The News: A scene from the movie Son of God: "I am not come to destroy, but to fulfill."** — That's all I wanted. This is how they got the image to speak.
 
-**[Revelation 17:1-3](/bible/revelation/17#v1)**  *[[3:25:42](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12342s)]*
+**[Revelation 17:1-3](/bible/revelation/17#v1)**  *[[3:26:21](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12381s)]*
 
 > <sup>[1](/bible/revelation/17#v1)</sup> And there came one of the seven angels which had the seven vials, and talked with me, saying unto me, Come hither; I will shew unto thee the judgment of the great whore that sitteth upon many waters:
 
@@ -791,7 +791,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and I saw a woman: A scarlet coloured beast is NATO in the EU.
 
 
-**[Revelation 17:5](/bible/revelation/17#v5)**  *[[3:28:15](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12495s)]*
+**[Revelation 17:5](/bible/revelation/17#v5)**  *[[3:28:29](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12509s)]*
 
 > <sup>[5](/bible/revelation/17#v5)</sup> And upon her forehead was a name written, MYSTERY, BABYLON THE GREAT, THE MOTHER OF HARLOTS AND ABOMINATIONS OF THE EARTH.
 
@@ -800,7 +800,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - THE MOTHER OF HARLOTS: That's why America is pushing same sex, transgender, as a world. Why they're pushing it everywhere.
 
 
-**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[3:29:04](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12544s)]*
+**[Revelation 13:16-17](/bible/revelation/13#v16)**  *[[3:29:10](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12550s)]*
 
 > <sup>[16](/bible/revelation/13#v16)</sup> And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads:
 
@@ -813,14 +813,14 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - save he that had: So you've got to accept sin. They're going to try to use that to force us to break God's commandments. It might work on some of y'all, but it ain't gonna work on the rest of us.
 
 
-**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[3:31:24](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12684s)]*
+**[Ecclesiastes 1:9](/bible/ecclesiastes/1#v9)**  *[[3:31:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12712s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
 - and there is no new: The first transgression was with Adam and Eve. It was sin. Where in history, in the Bible, where they said, if you don't break God's law, we're going to kill you? Book of Maccabees, with the Greeks. Daniel chapter 3. So what we read in Revelation is not new. God is testing us again.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[3:32:20](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12740s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[3:33:15](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12795s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -831,14 +831,14 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and I will give: That's the same crown he promised us in Exodus 19:6.
 
 
-**[Revelation 3:10](/bible/revelation/3#v10)**  *[[3:34:06](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12846s)]*
+**[Revelation 3:10](/bible/revelation/3#v10)**  *[[3:34:16](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12856s)]*
 
 > <sup>[10](/bible/revelation/3#v10)</sup> Because thou hast kept the word of my patience, I also will keep thee from the hour of temptation, which shall come upon all the world, to try them that dwell upon the earth.
 
 - I also will keep: So the hour of temptation is that time of tribulation, which leads to destruction.
 
 
-**[Wisdom of Solomon 6:8-9](/bible/wisdom-of-solomon/6#v8)**  *[[3:34:06](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12846s)]*
+**[Wisdom of Solomon 6:8-9](/bible/wisdom-of-solomon/6#v8)**  *[[3:34:54](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12894s)]*
 
 > <sup>[8](/bible/wisdom-of-solomon/6#v8)</sup> But a sore trial shall come upon the mighty.
 >
@@ -849,7 +849,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - that ye may learn: So he wants us to learn wisdom and not fall away.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[3:35:00](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12900s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[3:35:48](https://www.youtube.com/watch?v=BJiadUJH8I4&t=12948s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -866,7 +866,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and they shall be tried: To be tried means to be proven. God is going to prove who's for him and who's against him.
 
 
-**[Revelation 11:13](/bible/revelation/11#v13)**  *[[3:36:41](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13001s)]*
+**[Revelation 11:13](/bible/revelation/11#v13)**  *[[3:37:09](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13029s)]*
 
 > <sup>[13](/bible/revelation/11#v13)</sup> And the same hour was there a great earthquake, and the tenth part of the city fell, and in the earthquake were slain of men seven thousand: and the remnant were affrighted, and gave glory to the God of heaven.
 
@@ -875,7 +875,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and the remnant were: The remnant, that's those men and women that believe, are going to be afraid.
 
 
-**[Revelation 14:7-8](/bible/revelation/14#v7)**  *[[3:37:33](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13053s)]*
+**[Revelation 14:7-8](/bible/revelation/14#v7)**  *[[3:38:06](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13086s)]*
 
 > <sup>[7](/bible/revelation/14#v7)</sup> Saying with a loud voice, Fear God, and give glory to him; for the hour of his judgment is come: and worship him that made heaven, and earth, and the sea, and the fountains of waters.
 
@@ -886,7 +886,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - because she made all nations: She made all nations accept her policies.
 
 
-**[Revelation 18:3-4](/bible/revelation/18#v3)**  *[[3:38:22](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13102s)]*
+**[Revelation 18:3-4](/bible/revelation/18#v3)**  *[[3:39:19](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13159s)]*
 
 > <sup>[3](/bible/revelation/18#v3)</sup> For all nations have drunk of the wine of the wrath of her fornication, and the kings of the earth have committed fornication with her, and the merchants of the earth are waxed rich through the abundance of her delicacies.
 
@@ -899,7 +899,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - that ye be not partakers: It's all about sins, brothers and sisters. God does not want us to be partakers of her sins.
 
 
-**[Revelation 18:17-18](/bible/revelation/18#v17)**  *[[3:40:02](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13202s)]*
+**[Revelation 18:17-18](/bible/revelation/18#v17)**  *[[3:40:14](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13214s)]*
 
 > <sup>[17](/bible/revelation/18#v17)</sup> For in one hour so great riches is come to nought. And every shipmaster, and all the company in ships, and sailors, and as many as trade by sea, stood afar off,
 
@@ -910,7 +910,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - And cried when they saw: So they're gonna see America burning. Because America is the greatest nation on earth, believe it or not.
 
 
-**[2 Esdras 2:45](/bible/2-esdras/2#v45)**  *[[3:41:52](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13312s)]*
+**[2 Esdras 2:45](/bible/2-esdras/2#v45)**  *[[3:43:07](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13387s)]*
 
 > <sup>[45](/bible/2-esdras/2#v45)</sup> He answered and said unto me, These be they that have put off the mortal clothing, and put on the immortal, and have confessed the name of God: now are they crowned, and receive palms.
 
@@ -921,7 +921,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - now are they crowned: That's what Revelation 1:6 is saying. That's what Exodus 19:6 promised us. That's what Isaiah 4:6 warned us about.
 
 
-**[Wisdom of Solomon 5:16-17](/bible/wisdom-of-solomon/5#v16)**  *[[3:44:27](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13467s)]*
+**[Wisdom of Solomon 5:16-17](/bible/wisdom-of-solomon/5#v16)**  *[[3:44:48](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13488s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/5#v16)</sup> Therefore shall they receive a glorious kingdom, and a beautiful crown from the Lord’s hand: for with his right hand shall he cover them, and with his arm shall he protect them.
 
@@ -932,14 +932,14 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 - and make the creature: I'm telling y'all right now, he will make the creature his weapon.
 
 
-**[Jeremiah 51:20](/bible/jeremiah/51#v20)**  *[[3:45:12](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13512s)]*
+**[Jeremiah 51:20](/bible/jeremiah/51#v20)**  *[[3:45:51](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13551s)]*
 
 > <sup>[20](/bible/jeremiah/51#v20)</sup> Thou art my battle axe and weapons of war: for with thee will I break in pieces the nations, and with thee will I destroy kingdoms;
 
 - Thou art my battle: He gonna make us into his weapons of war.
 
 
-**[Wisdom of Solomon 5:20-21](/bible/wisdom-of-solomon/5#v20)**  *[[3:46:04](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13564s)]*
+**[Wisdom of Solomon 5:20-21](/bible/wisdom-of-solomon/5#v20)**  *[[3:46:54](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13614s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/5#v20)</sup> His severe wrath shall he sharpen for a sword, and the world shall fight with him against the unwise.
 
@@ -952,7 +952,7 @@ Reading from the words under a bust, read from the screen  *[[2:05:59](https://w
 
 ## In Closing
 
-*[[3:47:42](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13662s)]* Twelve tribes worldwide. Who's the king? Who's the king? And with that, we say shalom.
+*[[3:47:49](https://www.youtube.com/watch?v=BJiadUJH8I4&t=13669s)]* Twelve tribes worldwide. Who's the king? Who's the king? And with that, we say shalom.
 
 ---
 

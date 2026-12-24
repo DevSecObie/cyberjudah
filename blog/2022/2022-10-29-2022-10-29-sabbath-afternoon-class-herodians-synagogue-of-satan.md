@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "greece", "satan", "so-ca
 
 ## Introduction
 
-*[[3:37](https://www.youtube.com/watch?v=zS6HjdvkLto&t=217s)]* All right brothers, sisters, I hope everybody doing fine. Today I'm gonna touch on the Herodians, the synagogues of Satan. You all see what's going on right now in the news media, right? A lot of you all might think is Kanye, is Ye, that they're attacking. It's not. They attacking really is us. Because who teach that the Jews are black, the Israelites? We teach that. So the attacks that you will see coming at Ye, it's not just him, but is all of us that teach that the children of Israel is the so-called blacks and Hispanics. And Ye don't give a damn, right? He's like, yo, y'all could take my millions, I don't care, do what you all got to do. So I'm going to touch on the synagogues of Satan today. So who are these people that call themselves Jews today? That's what I'm going to touch on. I'm going to go into a little history and show you all these people in the Bible.
+*[[3:41](https://www.youtube.com/watch?v=zS6HjdvkLto&t=221s)]* All right brothers, sisters, I hope everybody doing fine. Today I'm gonna touch on the Herodians, the synagogues of Satan. You all see what's going on right now in the news media, right? A lot of you all might think is Kanye, is Ye, that they're attacking. It's not. They attacking really is us. Because who teach that the Jews are black, the Israelites? We teach that. So the attacks that you will see coming at Ye, it's not just him, but is all of us that teach that the children of Israel is the so-called blacks and Hispanics. And Ye don't give a damn, right? He's like, yo, y'all could take my millions, I don't care, do what you all got to do. So I'm going to touch on the synagogues of Satan today. So who are these people that call themselves Jews today? That's what I'm going to touch on. I'm going to go into a little history and show you all these people in the Bible.
 
 ## Scriptures Opened
 
-**[Revelation 2:8-9](/bible/revelation/2#v8)**  *[[5:31](https://www.youtube.com/watch?v=zS6HjdvkLto&t=331s)]*
+**[Revelation 2:8-9](/bible/revelation/2#v8)**  *[[5:42](https://www.youtube.com/watch?v=zS6HjdvkLto&t=342s)]*
 
 > <sup>[8](/bible/revelation/2#v8)</sup> And unto the angel of the church in Smyrna write; These things saith the first and the last, which was dead, and is alive;
 >
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "greece", "satan", "so-ca
     This explains the church is only Israel. So the church in the wilderness was who? Israel, was the 12 tribes of Israel. That's who the church is.
 
 
-**[Matthew 2:1](/bible/matthew/2#v1)**  *[[13:39](https://www.youtube.com/watch?v=zS6HjdvkLto&t=819s)]*
+**[Matthew 2:1](/bible/matthew/2#v1)**  *[[14:21](https://www.youtube.com/watch?v=zS6HjdvkLto&t=861s)]*
 
 > <sup>[1](/bible/matthew/2#v1)</sup> Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "edom-esau", "greece", "satan", "so-ca
 
 <div class="reading">
 
-Reading from An article called Antipater (on screen)  *[[17:37](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1057s)]*
+Reading from An article called Antipater (on screen)  *[[19:01](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1141s)]*
 
 > Antipater the First, the Idumaean
 
@@ -104,7 +104,7 @@ Reading from An article called Antipater (on screen)  *[[17:37](https://www.yout
 
 <div class="reading">
 
-Reading from An article called Edom (on screen)  *[[25:21](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1521s)]*
+Reading from An article called Edom (on screen)  *[[25:42](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1542s)]*
 
 > Edom was an ancient kingdom in Transjordan, located between Moab to the northeast, the Arabah to the west and the Arabian Desert to the south and east.
 
@@ -115,7 +115,7 @@ Reading from An article called Edom (on screen)  *[[25:21](https://www.youtube.c
 
 <div class="reading">
 
-Reading from An article called Herodians (on screen)  *[[25:21](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1521s)]*
+Reading from An article called Herodians (on screen)  *[[26:39](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1599s)]*
 
 > The Herodians were a sect of Hellenistic Jews mentioned in the New Testament on two occasions.
 
@@ -126,7 +126,7 @@ Reading from An article called Herodians (on screen)  *[[25:21](https://www.yout
 
 <div class="reading">
 
-Reading from The article called Antipater, read on (on screen)  *[[28:09](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1689s)]*
+Reading from The article called Antipater, read on (on screen)  *[[28:03](https://www.youtube.com/watch?v=zS6HjdvkLto&t=1683s)]*
 
 > The diplomacy and artful politics of Antipater, as well as his insinuation into the Hasmonean court, paved the way for the rise of his son Herod the Great
 
@@ -155,9 +155,9 @@ Reading from The article called Antipater, read on (on screen)  *[[28:09](https:
 </div>
 
 
-*[[37:22](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2242s)]* **Herod's family tree** — So what I'm showing you all is that there is many different times you had that converted to being Jews. The Khazars, they converted around six, seven hundred, in them times. But before they converted, we had the Herodians, we had those that John Hyrcanus forced to convert to Judaism and to be circumcised and to keep the laws and so forth. So this is the family tree for Herod. You see Herod the Great, King of Judea. That Herod the Great, King of Judea, that's the Herod that sought to kill Christ. All these Herods, all these people is what you call so-called Jews.
+*[[37:35](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2255s)]* **Herod's family tree** — So what I'm showing you all is that there is many different times you had that converted to being Jews. The Khazars, they converted around six, seven hundred, in them times. But before they converted, we had the Herodians, we had those that John Hyrcanus forced to convert to Judaism and to be circumcised and to keep the laws and so forth. So this is the family tree for Herod. You see Herod the Great, King of Judea. That Herod the Great, King of Judea, that's the Herod that sought to kill Christ. All these Herods, all these people is what you call so-called Jews.
 
-**[Matthew 2:16](/bible/matthew/2#v16)**  *[[41:18](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2478s)]*
+**[Matthew 2:16](/bible/matthew/2#v16)**  *[[41:52](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2512s)]*
 
 > <sup>[16](/bible/matthew/2#v16)</sup> Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.
 
@@ -166,14 +166,14 @@ Reading from The article called Antipater, read on (on screen)  *[[28:09](https:
 - from two years old and under: So that's what they did to our people. I'm showing you all that these Jewish people that was ruling over us in the time of Christ, yes, it was Jewish people ruling over us in the time of Christ. Rome put Jewish people to rule over Judea in the time of Christ, and they were evil and a racist as hell, and they afflict the hell out of us.
 
 
-**[Luke 13:1](/bible/luke/13#v1)**  *[[44:07](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2647s)]*
+**[Luke 13:1](/bible/luke/13#v1)**  *[[44:34](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2674s)]*
 
 > <sup>[1](/bible/luke/13#v1)</sup> There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.
 
 - whose blood Pilate had mingled with their sacrifices: So while he was sacrificing, doing animal sacrifice. They murdered us. I want to even go more into the history. It tell you about when Herod put a statue of Zeus or eagle on top of the temple. I'm not too sure, but Herod did that. They went down, pulled that thing down, and Herod killed a lot of brothers behind that, man. So what I'm showing you all is that the Jewish people was once put over us to rule over us. Herod was a Hellenist. He converted to Judaism.
 
 
-**[Acts 26:2-3](/bible/acts/26#v2)**  *[[45:13](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2713s)]*
+**[Acts 26:2-3](/bible/acts/26#v2)**  *[[46:08](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2768s)]*
 
 > <sup>[2](/bible/acts/26#v2)</sup> I think myself happy, king Agrippa, because I shall answer for myself this day before thee touching all the things whereof I am accused of the Jews:
 >
@@ -184,7 +184,7 @@ Reading from The article called Antipater, read on (on screen)  *[[28:09](https:
 - Especially because I know thee to be expert in all customs: So you had the white man Agrippa. He was one of the descendants of Herod. He was an expert in whatever pertain to the Jew.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[47:20](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2840s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[47:44](https://www.youtube.com/watch?v=zS6HjdvkLto&t=2864s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -195,7 +195,7 @@ Reading from The article called Antipater, read on (on screen)  *[[28:09](https:
 - which had been brought up with Herod the tetrarch, and Saul: So Saul is who? Paul. So he tell you that Saul and Herod, they both was brought up together. What is that going into? They went to the same school together, the same institution of learning. These Jewish people went there and learned our laws and customs in this institution of learning. And anytime any one of us say that we are the Jews, they are offended, and they destroy any celebrity that mentioned that the so-called Negroes is the Jews.
 
 
-**[Matthew 22:15-16](/bible/matthew/22#v15)**  *[[51:03](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3063s)]*
+**[Matthew 22:15-16](/bible/matthew/22#v15)**  *[[51:06](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3066s)]*
 
 > <sup>[15](/bible/matthew/22#v15)</sup> Then went the Pharisees, and took counsel how they might entangle him in his talk.
 
@@ -208,7 +208,7 @@ Reading from The article called Antipater, read on (on screen)  *[[28:09](https:
 - with the Herodians: The Herodians, they supported Herod. There was a political party to keep Herod in power. A lot of them was converts, and then you had those of our people that was supporting for benefits and money and riches and so forth. You had the Uncle Tom sellouts amongst them.
 
 
-**[Revelation 11:1-2](/bible/revelation/11#v1)**  *[[52:57](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3177s)]*
+**[Revelation 11:1-2](/bible/revelation/11#v1)**  *[[53:36](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3216s)]*
 
 > <sup>[1](/bible/revelation/11#v1)</sup> And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein.
 
@@ -223,7 +223,7 @@ Reading from The article called Antipater, read on (on screen)  *[[28:09](https:
 
 <div class="reading">
 
-Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3373s)]*
+Reading from On Herod's Temple: archaeology (on screen)  *[[56:55](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3415s)]*
 
 > Various remains of Herod's stately ruined Temple have been brought to light by archaeologists. It had two courts, one intended for the Israelites only
 
@@ -234,14 +234,14 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 </div>
 
 
-**[Revelation 11:2](/bible/revelation/11#v2)**  *[[57:53](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3473s)]*
+**[Revelation 11:2](/bible/revelation/11#v2)**  *[[58:21](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3501s)]*
 
 > <sup>[2](/bible/revelation/11#v2)</sup> But the court which is without the temple leave out, and measure it not; for it is given unto the Gentiles: and the holy city shall they tread under foot forty and two months.
 
 - for it is given unto the Gentiles: That's the court that Herod built. That's where the Jewish people used to go to worship, and that's where they're still going to worship today. That's the Wailing Wall. You see with these white people, they go and they be shaking, putting notes in the hole. That little wall right there, that's all that left. That's where they used to worship in the time of Christ. They was not permitted to go into the temple itself. And the temple that's over there, that's not the real temple. According to the prophecy, it says not one stone gonna be left of the temple. That's where these Jewish people go and they pray. It's called the Wailing Wall, and is given unto the Gentiles.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[59:42](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3582s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[1:00:13](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3613s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -252,7 +252,7 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 - and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled: That's why you got these converts over there worshiping, bowing down to that thing today. So who is occupying Jerusalem today? Who is occupying that land today? Gentiles. What kind of Gentiles? Red Gentiles, Edomite Gentiles. These people that running around calling themselves the Jews today, there's two set of them. There's the Khazarians, and there's some of them that descended from these people right here.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:02:36](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3756s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:03:30](https://www.youtube.com/watch?v=zS6HjdvkLto&t=3810s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -265,11 +265,11 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 - but do lie: But they lying. Christ say there are somebody on this earth that calling themselves Jews, and they are not the real Jews. Christ said that they are lying. So my challenge for all you rabbis, for the whole Jewish community: bring out the records and prove to us that you are the Jew. Have a sit down with us. We're not going to put hands on nobody or hurt nobody. So bring forth your proof, every last one of you people, you that call yourself a Jew, that say you Jewish. Prove to me that you are the Jew. Prove to me true historical facts that you are the Jews. The time gonna come, they're gonna have to deal with us. They can't run from it.
 
 
-*[[1:11:40](https://www.youtube.com/watch?v=zS6HjdvkLto&t=4300s)]* The dude from ADL, he looked like Professor X. He said it's more than money. Adidas and all these company need to drop Kanye, need to drop Ye, is bigger than money. That's what he said. But what really got them upset is when he said that we are the Jews. You all are not the people of God. You all are not the Jews. This is why they're gonna try everything in their power to shut us down. You see what they did to Kanye. We're gonna destroy every last lie these Jewish people and these Christians been pushing on the earth, because guess what, if these Caucasians is not the Jews, that means Christianity is a lie. They got to do that to keep Christianity going. You stole it from us, now we taking it back, and we got the proof, historical proof, biblical proof, all of that to prove that we are the Jews. And then our King gonna return from the lineage of David.
+*[[1:11:45](https://www.youtube.com/watch?v=zS6HjdvkLto&t=4305s)]* The dude from ADL, he looked like Professor X. He said it's more than money. Adidas and all these company need to drop Kanye, need to drop Ye, is bigger than money. That's what he said. But what really got them upset is when he said that we are the Jews. You all are not the people of God. You all are not the Jews. This is why they're gonna try everything in their power to shut us down. You see what they did to Kanye. We're gonna destroy every last lie these Jewish people and these Christians been pushing on the earth, because guess what, if these Caucasians is not the Jews, that means Christianity is a lie. They got to do that to keep Christianity going. You stole it from us, now we taking it back, and we got the proof, historical proof, biblical proof, all of that to prove that we are the Jews. And then our King gonna return from the lineage of David.
 
 *[[1:16:29](https://www.youtube.com/watch?v=zS6HjdvkLto&t=4589s)]* **In The News: A video of a man in Israel asking people for proof that they descend from the biblical Israelites. One answers: "I am a Jew and my family has a Jewish heritage, so I believe it."** — Yeah, you are Israeli.
 
-**[Revelation 13:1-4](/bible/revelation/13#v1)**  *[[1:20:17](https://www.youtube.com/watch?v=zS6HjdvkLto&t=4817s)]*
+**[Revelation 13:1-4](/bible/revelation/13#v1)**  *[[1:20:31](https://www.youtube.com/watch?v=zS6HjdvkLto&t=4831s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -302,9 +302,9 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 
 *[[1:23:59](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5039s)]* **In The News: A video from the Mike Brown protests: a young brother tells a man who says he is Jewish, "You're not Jewish. You see these black people out here? We are real Jews."** — Let me tell you all something: the sons of God is rising up. Once this word start going out, you're gonna have young brothers that are going to challenge these damn lies that these people been telling. The word of God does not go void, brothers. Sometimes that brother was right across the street listening and none of you all even know, and everything you are saying, it's soaking into your spirit. That's how you deal with him, son. You check them and dismiss them. This conversation is done, man. You not a Jew.
 
-*[[1:27:23](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5243s)]* Let me tell you something, for you stupid Christians. They said that we are a hate group. We anti this and we anti that. Can any one of you all go up in these fake Jews synagogues and say, I want to pray to God, I want to worship? Hell no. None of you Negroes could go up in a Jewish synagogue and worship. They gonna say, this is not for you. So the Jewish community is some of the biggest separatists. They got their own schools, they got their own police, they got their own hospitals. They said, we ain't messing with you all. And when we tell you to separate yourself, they turn around and say, oh, you all are racist, you all a hate group. But they are the biggest hate group. Go to one of these synagogues and tell them you want to worship El Shaddai, you want to serve the God of Israel. They're going to tell you you're not allowed inside here. You Christian, stop being stupid, willfully stupid.
+*[[1:27:55](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5275s)]* Let me tell you something, for you stupid Christians. They said that we are a hate group. We anti this and we anti that. Can any one of you all go up in these fake Jews synagogues and say, I want to pray to God, I want to worship? Hell no. None of you Negroes could go up in a Jewish synagogue and worship. They gonna say, this is not for you. So the Jewish community is some of the biggest separatists. They got their own schools, they got their own police, they got their own hospitals. They said, we ain't messing with you all. And when we tell you to separate yourself, they turn around and say, oh, you all are racist, you all a hate group. But they are the biggest hate group. Go to one of these synagogues and tell them you want to worship El Shaddai, you want to serve the God of Israel. They're going to tell you you're not allowed inside here. You Christian, stop being stupid, willfully stupid.
 
-**[Revelation 13:6](/bible/revelation/13#v6)**  *[[1:29:17](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5357s)]*
+**[Revelation 13:6](/bible/revelation/13#v6)**  *[[1:29:56](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5396s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -333,7 +333,7 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
     So you know how Christians say that God and Christ is the same. Unto the Father of our Lord Jesus Christ: showing that Jesus Christ got a father, showing that they are not the same person. So the whole family in heaven and in earth is named after God.
 
 
-**[Amos 9:12](/bible/amos/9#v12)**  *[[1:32:42](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5562s)]*
+**[Amos 9:12](/bible/amos/9#v12)**  *[[1:33:45](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5625s)]*
 
 > <sup>[12](/bible/amos/9#v12)</sup> That they may possess the remnant of Edom, and of all the heathen, which are called by my name, saith the Lord that doeth this.
 
@@ -352,7 +352,7 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 - saith the Lord: So the Bible says we're going to possess them. Revelation says they gonna bow down. It's saying the same thing, brothers. These fake Jews, these people that converted to being Jews, they are blaspheming God when they call themselves Israelite. When you call yourself an Israelite, you are blaspheming the name of God when you are not the real people.
 
 
-**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[1:37:45](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5865s)]*
+**[Revelation 13:6-8](/bible/revelation/13#v6)**  *[[1:38:07](https://www.youtube.com/watch?v=zS6HjdvkLto&t=5887s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 
@@ -379,7 +379,7 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 - And he opened his mouth in blasphemy against God: So when it says he opened his mouth, what is that going into, brothers? His media. Ye said that the Jewish people control the media, and what he say is not a lie. What he say is true. Because what they did, they shut him off, shut him down from all media platform. All his endorsement they took from him. They took billions of dollars from him, just like that, within one week. All their news channels, guess what, they all work together. They all come together to keep you thinking that you are a. And because our brother Ye speak on these things, they want to cancel him. Because what they doing to him, guess what, they already start doing it to us.
 
 
-**[Ezekiel 35:2-5](/bible/ezekiel/35#v2)**  *[[1:45:28](https://www.youtube.com/watch?v=zS6HjdvkLto&t=6328s)]*
+**[Ezekiel 35:2-5](/bible/ezekiel/35#v2)**  *[[1:46:18](https://www.youtube.com/watch?v=zS6HjdvkLto&t=6378s)]*
 
 > <sup>[2](/bible/ezekiel/35#v2)</sup> Son of man, set thy face against mount Seir, and prophesy against it,
 
@@ -406,9 +406,9 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 
 *[[1:56:20](https://www.youtube.com/watch?v=zS6HjdvkLto&t=6980s)]* **In The News: A woman in the documentary: "I'm proud to be a racist, and it's our right to be racist."** — She said black people want to murder her. That's how all Jewish people look at us, as murderers. She said, I could see it in the eyes. You don't hear about black people murdering Jewish people in the land of Israel, but this is the image that they paint. This is the views of a Jewish woman. Nobody put this over social media. Nobody's reported on this. So these are the same people that want to do business with us, though, right? To hell with that.
 
-*[[1:58:34](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7114s)]* **In The News: Deputy Prime Minister Eli Yishai, in the documentary: "If they grant me all the tools..."** — You telling me you got black people here in America feeling sympathy for these Jewish people? This is how they think. This is the leader of the land of Israel. This is the hatred that we read about in Ezekiel. He said, I'll go make sure not one left here in the land of Israel. The nice word for it is infiltrator. You black Jews are leaving Ethiopia and leaving Nigeria and going back to the land of Israel because that is your land. They have stole my identity. They are robbers, they are thieves. They are no different from the Caucasian brother.
+*[[1:58:45](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7125s)]* **In The News: Deputy Prime Minister Eli Yishai, in the documentary: "If they grant me all the tools..."** — You telling me you got black people here in America feeling sympathy for these Jewish people? This is how they think. This is the leader of the land of Israel. This is the hatred that we read about in Ezekiel. He said, I'll go make sure not one left here in the land of Israel. The nice word for it is infiltrator. You black Jews are leaving Ethiopia and leaving Nigeria and going back to the land of Israel because that is your land. They have stole my identity. They are robbers, they are thieves. They are no different from the Caucasian brother.
 
-*[[2:00:44](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7244s)]* **In The News: The documentary: "Families who dare to protest like this woman were met with a harsh backlash." A woman: "You should be ashamed of yourself."** — This is how the Jewish people think about us, the people in the state of Israel. That's how they think about us, and you brothers wanna be sympathizers. Listen to the evil that the Jewish people talking about us. Listen, you black people, wake up, man. They say we racist, right? Does the Jewish woman marry outside her people? Does the Jewish man marry outside his people? But we racist, right?
+*[[2:01:32](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7292s)]* **In The News: The documentary: "Families who dare to protest like this woman were met with a harsh backlash." A woman: "You should be ashamed of yourself."** — This is how the Jewish people think about us, the people in the state of Israel. That's how they think about us, and you brothers wanna be sympathizers. Listen to the evil that the Jewish people talking about us. Listen, you black people, wake up, man. They say we racist, right? Does the Jewish woman marry outside her people? Does the Jewish man marry outside his people? But we racist, right?
 
 *[[2:04:12](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7452s)]* **In The News: A man in the documentary: "Go back to Sudan... you disgust me."** — That's your Jewish people. That's the real Jewish people.
 
@@ -416,7 +416,7 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 
 *[[2:10:58](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7858s)]* All the politicians, and I'm talking about getting rid of, kick the out of the land of Israel. Don't worry, our King gonna return. Read that in Revelation 3 and 9 for these fake Jews. This is what our King Christ said about them.
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[2:10:58](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7858s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[2:11:26](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7886s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -427,9 +427,9 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 - behold, I will make them to come and worship before thy feet: Right now you see how they treating our people in the land of Israel, you see how they treat in the world, and this is hiding the media here in America, and when Kanye speak of it, you got your coons gonna turn against your brother. You're gonna cancel your brother. You're gonna turn against him. Well, our job is to shed a light to all the evil that's going on. We gonna bring it out, man. We're gonna show you all the real Jewish people, the real Jewish Caucasian race.
 
 
-*[[2:12:43](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7963s)]* **In The News: The documentary: "Minutes after the rally, a thousand Israelis rioted, attacking African homes."** — They attacking our people. Right after the rally they attacked us. You telling me to love these people? Come on, man. So they want to put the brothers and sisters over there in Israel in prison camps. There's a lot of evil stuff that goes on, and they hide it in the media. They hide it from us.
+*[[2:12:53](https://www.youtube.com/watch?v=zS6HjdvkLto&t=7973s)]* **In The News: The documentary: "Minutes after the rally, a thousand Israelis rioted, attacking African homes."** — They attacking our people. Right after the rally they attacked us. You telling me to love these people? Come on, man. So they want to put the brothers and sisters over there in Israel in prison camps. There's a lot of evil stuff that goes on, and they hide it in the media. They hide it from us.
 
-**[Ezekiel 35:5-10](/bible/ezekiel/35#v5)**  *[[2:14:41](https://www.youtube.com/watch?v=zS6HjdvkLto&t=8081s)]*
+**[Ezekiel 35:5-10](/bible/ezekiel/35#v5)**  *[[2:14:53](https://www.youtube.com/watch?v=zS6HjdvkLto&t=8093s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -458,7 +458,7 @@ Reading from On Herod's Temple: archaeology (on screen)  *[[56:13](https://www.y
 - and we will possess it: What did Edom, the white man, did? He enslaved these two nations. He enslaved the two nations, the kingdom of Judah and the kingdom of Ephraim. He enslaved us and destroyed us. That's why he said these two nations gonna be mine. After he enslaved us and destroys, what he also did, he took our nationality.
 
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[2:18:26](https://www.youtube.com/watch?v=zS6HjdvkLto&t=8306s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[2:19:04](https://www.youtube.com/watch?v=zS6HjdvkLto&t=8344s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 

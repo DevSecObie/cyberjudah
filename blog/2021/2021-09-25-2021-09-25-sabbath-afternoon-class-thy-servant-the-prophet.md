@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 
 ## Introduction
 
-*[[4:37](https://www.youtube.com/watch?v=itWVpokSkDo&t=277s)]* Shalom, shalom, shalom, brothers; shalom, sisters. Happy Sabbath. I know the topic of the class is gonna be a little confusing, but it's okay; I think you guys gonna catch it at the end. The name of the class is Thy Servants the Prophets. Thy Servants the Prophets. I had to add a little bit in this class, as you guys can see what's going on. I know some of you don't even watch the news; some of you have no clue what's going on, so let me fill you in.
+*[[5:20](https://www.youtube.com/watch?v=itWVpokSkDo&t=320s)]* Shalom, shalom, shalom, brothers; shalom, sisters. Happy Sabbath. I know the topic of the class is gonna be a little confusing, but it's okay; I think you guys gonna catch it at the end. The name of the class is Thy Servants the Prophets. Thy Servants the Prophets. I had to add a little bit in this class, as you guys can see what's going on. I know some of you don't even watch the news; some of you have no clue what's going on, so let me fill you in.
 
 ## Scriptures Opened
 
-*[[5:41](https://www.youtube.com/watch?v=itWVpokSkDo&t=341s)]* I don't know how many of you see what's been going on with the Levi down in Mexico, and they've been sending them, a lot of them, back to Haiti. Most High God is bringing us to a point right now where you and me, we're not gonna have no choice but to depend on him.
+*[[6:04](https://www.youtube.com/watch?v=itWVpokSkDo&t=364s)]* I don't know how many of you see what's been going on with the Levi down in Mexico, and they've been sending them, a lot of them, back to Haiti. Most High God is bringing us to a point right now where you and me, we're not gonna have no choice but to depend on him.
 
-*[[7:36](https://www.youtube.com/watch?v=itWVpokSkDo&t=456s)]* The attack is coming from everywhere. Your salvation is not going to come without the destruction. We are the Israelites; everybody hate our guts.
+*[[7:33](https://www.youtube.com/watch?v=itWVpokSkDo&t=453s)]* The attack is coming from everywhere. Your salvation is not going to come without the destruction. We are the Israelites; everybody hate our guts.
 
-**[Isaiah 61:1-3](/bible/isaiah/61#v1)**  *[[8:36](https://www.youtube.com/watch?v=itWVpokSkDo&t=516s)]*
+**[Isaiah 61:1-3](/bible/isaiah/61#v1)**  *[[9:07](https://www.youtube.com/watch?v=itWVpokSkDo&t=547s)]*
 
 > <sup>[1](/bible/isaiah/61#v1)</sup> The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - that they might be called trees of righteousness: There's going to be a time we're going to be called trees of righteousness. Right now we look like something in the bottom of a shoe, because everybody hate us. One day, we all know, it's gonna be over with.
 
 
-**[Luke 4:16-22](/bible/luke/4#v16)**  *[[15:36](https://www.youtube.com/watch?v=itWVpokSkDo&t=936s)]*
+**[Luke 4:16-22](/bible/luke/4#v16)**  *[[16:15](https://www.youtube.com/watch?v=itWVpokSkDo&t=975s)]*
 
 > <sup>[16](/bible/luke/4#v16)</sup> And he came to Nazareth, where he had been brought up: and, as his custom was, he went into the synagogue on the sabbath day, and stood up for to read.
 
@@ -89,14 +89,14 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - Is not this Joseph's son?: So they're looking at him, said, is this not Joseph's son? Isn't that the same thing they said today? Man, you used to be a drug dealer, I used to buy weight from you; you think you want to come here teach me the Bible? Come on, get out of here. Same thing.
 
 
-**[Isaiah 14:32](/bible/isaiah/14#v32)**  *[[22:40](https://www.youtube.com/watch?v=itWVpokSkDo&t=1360s)]*
+**[Isaiah 14:32](/bible/isaiah/14#v32)**  *[[23:01](https://www.youtube.com/watch?v=itWVpokSkDo&t=1381s)]*
 
 > <sup>[32](/bible/isaiah/14#v32)</sup> What shall one then answer the messengers of the nation? That the Lord hath founded Zion, and the poor of his people shall trust in it.
 
 - the poor of his people shall trust in it: The poor, listen, we are the poor. You're looking at the poor. We shall trust in Christ. It's coming to a point right now we have no choice but to depend on Christ. You have to be worthy. The kingdom not just going to give it to you; you have to be worthy, you have to fight for it. Never give up. For those of you who build your house on sand, you will fall. The flood is coming.
 
 
-**[Isaiah 43:1](/bible/isaiah/43#v1)**  *[[24:42](https://www.youtube.com/watch?v=itWVpokSkDo&t=1482s)]*
+**[Isaiah 43:1](/bible/isaiah/43#v1)**  *[[25:39](https://www.youtube.com/watch?v=itWVpokSkDo&t=1539s)]*
 
 > <sup>[1](/bible/isaiah/43#v1)</sup> But now thus saith the Lord that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.
 
@@ -109,7 +109,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - thou art mine: Thou art mine. He was called by Messiah.
 
 
-**[Isaiah 43:10](/bible/isaiah/43#v10)**  *[[27:44](https://www.youtube.com/watch?v=itWVpokSkDo&t=1664s)]*
+**[Isaiah 43:10](/bible/isaiah/43#v10)**  *[[27:51](https://www.youtube.com/watch?v=itWVpokSkDo&t=1671s)]*
 
 > <sup>[10](/bible/isaiah/43#v10)</sup> Ye are my witnesses, saith the Lord, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me.
 
@@ -122,7 +122,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - that ye may know and believe me, and understand that I am he: Before the God of Israel there was no God. After God there's only one God, the God of Israel, and guess what? He's black. Get ready. Judgment is coming, judgment is coming for what you do to his people.
 
 
-**[Baruch 3:8](/bible/baruch/3#v8)**  *[[34:23](https://www.youtube.com/watch?v=itWVpokSkDo&t=2063s)]*
+**[Baruch 3:8](/bible/baruch/3#v8)**  *[[34:34](https://www.youtube.com/watch?v=itWVpokSkDo&t=2074s)]*
 
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
@@ -135,7 +135,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - according to all the iniquities of our fathers: We are where we are today, Levi where they are today, because of sin, period. Because of sin. That's what sin done to us. More than 400 years we've been going through this same thing. Some of you, I heard some of you say, oh, we're making progress. You lost your freaking mind. Our turn is coming, brothers and sisters. All you have to do is hold on to the end.
 
 
-**[Romans 8:29](/bible/romans/8#v29)**  *[[39:53](https://www.youtube.com/watch?v=itWVpokSkDo&t=2393s)]*
+**[Romans 8:29](/bible/romans/8#v29)**  *[[40:08](https://www.youtube.com/watch?v=itWVpokSkDo&t=2408s)]*
 
 > <sup>[29](/bible/romans/8#v29)</sup> For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren.
 
@@ -173,7 +173,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - that I might gain the more: Your job is to be example. You know how you gain them over? By your example, because they're looking at you. You used to be that drug dealer; now that you say you change, is this an overnight thing? You must be that example. I seen it happen. I seen sister come in this truth for years without the husband. Now the husband come, he don't want to leave. It can be done.
 
 
-**[1 Corinthians 1:21](/bible/1-corinthians/1#v21)**  *[[49:41](https://www.youtube.com/watch?v=itWVpokSkDo&t=2981s)]*
+**[1 Corinthians 1:21](/bible/1-corinthians/1#v21)**  *[[50:21](https://www.youtube.com/watch?v=itWVpokSkDo&t=3021s)]*
 
 > <sup>[21](/bible/1-corinthians/1#v21)</sup> For after that in the wisdom of God the world by wisdom knew not God, it pleased God by the foolishness of preaching to save them that believe.
 
@@ -186,9 +186,9 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 
 *[[55:12](https://www.youtube.com/watch?v=itWVpokSkDo&t=3312s)]* **In The News: A woman in a video from England, about her son, a chef cooking for Afghans put up in a hotel: "They are given prepaid cards, they are given mobile phones." And: "They won't sit with anybody that's black from the council."** — I know some of you don't look at the big picture. I'm kind of glad this is happening.
 
-*[[59:05](https://www.youtube.com/watch?v=itWVpokSkDo&t=3545s)]* Remember, Christ said, the black Messiah said, the scripture cannot be broken. What does that mean? The prophecy that's written down, it must come to pass. The prophecy must be fulfilled, and I'm going to show why I say I like what's happening. I love this. There should be more of them here.
+*[[1:00:09](https://www.youtube.com/watch?v=itWVpokSkDo&t=3609s)]* Remember, Christ said, the black Messiah said, the scripture cannot be broken. What does that mean? The prophecy that's written down, it must come to pass. The prophecy must be fulfilled, and I'm going to show why I say I like what's happening. I love this. There should be more of them here.
 
-**[Jeremiah 51:14](/bible/jeremiah/51#v14)**  *[[1:00:09](https://www.youtube.com/watch?v=itWVpokSkDo&t=3609s)]*
+**[Jeremiah 51:14](/bible/jeremiah/51#v14)**  *[[1:01:02](https://www.youtube.com/watch?v=itWVpokSkDo&t=3662s)]*
 
 > <sup>[14](/bible/jeremiah/51#v14)</sup> The Lord of hosts hath sworn by himself, saying, Surely I will fill thee with men, as with caterpillers; and they shall lift up a shout against thee.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - and they shall lift up a shout against thee: They're gonna lift up a shout against this place. And what is that shout? Allahu Akbar. That's the shout. So guess what, brothers? That right here must come to pass. That verse must come to pass. They make you believe they're fighting terrorists, and now they voluntarily bring them here. The prophecy must fulfill.
 
 
-**[2 Maccabees 1:27-28](/bible/2-maccabees/1#v27)**  *[[1:03:30](https://www.youtube.com/watch?v=itWVpokSkDo&t=3810s)]*
+**[2 Maccabees 1:27-28](/bible/2-maccabees/1#v27)**  *[[1:03:37](https://www.youtube.com/watch?v=itWVpokSkDo&t=3817s)]*
 
 > <sup>[27](/bible/2-maccabees/1#v27)</sup> Gather those together that are scattered from us, deliver them that serve among the heathen, look upon them that are despised and abhorred, and let the heathen know that thou art our God.
 >
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 
 *[[1:05:22](https://www.youtube.com/watch?v=itWVpokSkDo&t=3922s)]* Brothers, what we're doing is we're strengthening each other with those scriptures. We're in the last days. I'm not gonna tell you, oh, he's gonna be all right. No, it's not gonna be all right.
 
-**[Jeremiah 1:4-5](/bible/jeremiah/1#v4)**  *[[1:08:36](https://www.youtube.com/watch?v=itWVpokSkDo&t=4116s)]*
+**[Jeremiah 1:4-5](/bible/jeremiah/1#v4)**  *[[1:09:19](https://www.youtube.com/watch?v=itWVpokSkDo&t=4159s)]*
 
 > <sup>[4](/bible/jeremiah/1#v4)</sup> Then the word of the Lord came unto me, saying,
 >
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - and I ordained thee a prophet unto the nations: So we was ordained to be a prophet to the nation of Israel. You are the prophet, you are the judges, you are the leaders of the nation of Israel; you really start acting like it. That's you. It's time to get ready.
 
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:10:29](https://www.youtube.com/watch?v=itWVpokSkDo&t=4229s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:11:40](https://www.youtube.com/watch?v=itWVpokSkDo&t=4300s)]*
 
 - Most High, whatever happened to Levi, Levi deserve it. Some of us, Most High God need to put their foot in that behind, because we rebellious as hell. You better open your eyes and see it.
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - and of pestilence: Pestilence, that's disease. That's your coronavirus, that's your Delta. And guess what? They're gonna have more coming in now. They're going to have more.
 
 
-**[Deuteronomy 7:6-8](/bible/deuteronomy/7#v6)**  *[[1:15:52](https://www.youtube.com/watch?v=itWVpokSkDo&t=4552s)]*
+**[Deuteronomy 7:6-8](/bible/deuteronomy/7#v6)**  *[[1:16:35](https://www.youtube.com/watch?v=itWVpokSkDo&t=4595s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -259,7 +259,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - from the hand of Pharaoh king of Egypt: This is the new Pharaoh. America is the new Pharaoh. Joe Biden is the new Pharaoh, Donald Trump is the new Pharaoh. Some black people say, oh, the Democrat is better. You're crazy. Both of them is the devil. Two head and the same snake. They are the same devil.
 
 
-**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[1:26:13](https://www.youtube.com/watch?v=itWVpokSkDo&t=5173s)]*
+**[Genesis 49:1-2](/bible/genesis/49#v1)**  *[[1:26:26](https://www.youtube.com/watch?v=itWVpokSkDo&t=5186s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
@@ -272,7 +272,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - Gather yourselves together, and hear, ye sons of Jacob; and hearken unto Israel your father: He said, gather yourself together, and hear, you sons of Jacob, and listen what I'm about to say to you.
 
 
-**[Genesis 49:5-6](/bible/genesis/49#v5)**  *[[1:27:05](https://www.youtube.com/watch?v=itWVpokSkDo&t=5225s)]*
+**[Genesis 49:5-6](/bible/genesis/49#v5)**  *[[1:27:22](https://www.youtube.com/watch?v=itWVpokSkDo&t=5242s)]*
 
 > <sup>[5](/bible/genesis/49#v5)</sup> Simeon and Levi are brethren; instruments of cruelty are in their habitations.
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - for in their anger they slew a man: That's what happened with Dinah. I just want to show you the so-called Haitians, they are Levi.
 
 
-**[Ezra 9:1](/bible/ezra/9#v1)**  *[[1:31:31](https://www.youtube.com/watch?v=itWVpokSkDo&t=5491s)]*
+**[Ezra 9:1](/bible/ezra/9#v1)**  *[[1:31:37](https://www.youtube.com/watch?v=itWVpokSkDo&t=5497s)]*
 
 > <sup>[1](/bible/ezra/9#v1)</sup> Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - the Egyptians, and the Amorites: They were not doing what Most High God said. What I'm showing you: what you see the Levi going through, it's called judgment. Most High bring judgment on them, and it's going to continue. They have to get themselves right. The scriptures say all the twelve tribes is evil. We all wicked as hell, and Most High is putting judgment on all of us until we repent.
 
 
-**[Numbers 3:12](/bible/numbers/3#v12)**  *[[1:35:32](https://www.youtube.com/watch?v=itWVpokSkDo&t=5732s)]*
+**[Numbers 3:12](/bible/numbers/3#v12)**  *[[1:36:29](https://www.youtube.com/watch?v=itWVpokSkDo&t=5789s)]*
 
 > <sup>[12](/bible/numbers/3#v12)</sup> And I, behold, I have taken the Levites from among the children of Israel instead of all the firstborn that openeth the matrix among the children of Israel: therefore the Levites shall be mine;
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - therefore the Levites shall be mine: So God said the Levi shall be his. I know you look at the Levite today, they might be evil, yes, but there was a time they used to be the most righteous. But today, yeah, the evil is hell, killing each other like it's nothing. That's why they're going through what they're going through. Sin. S-I-N.
 
 
-**[Numbers 8:6-24](/bible/numbers/8#v6)**  *[[1:37:30](https://www.youtube.com/watch?v=itWVpokSkDo&t=5850s)]*
+**[Numbers 8:6-24](/bible/numbers/8#v6)**  *[[1:38:09](https://www.youtube.com/watch?v=itWVpokSkDo&t=5889s)]*
 
 > <sup>[6](/bible/numbers/8#v6)</sup> Take the Levites from among the children of Israel, and cleanse them.
 
@@ -370,7 +370,7 @@ tags: ["IUIC in the ClassRoom", "justice", "prophecy", "sabbath"]
 - from twenty and five years old and upward they shall go in to wait upon the service of the tabernacle of the congregation: So God said the Levite from 25 years and up should serve me, doing the people work.
 
 
-**[Malachi 2:1-8](/bible/malachi/2#v1)**  *[[1:45:31](https://www.youtube.com/watch?v=itWVpokSkDo&t=6331s)]*
+**[Malachi 2:1-8](/bible/malachi/2#v1)**  *[[1:46:32](https://www.youtube.com/watch?v=itWVpokSkDo&t=6392s)]*
 
 - There was a time the Levi was righteous. Yep, there was. But they become the wickedest of all wicked, because they separate themselves from God laws. The reason Levi got it worse is because Levi was actually the one supposed to be an example for the others. Levi caused the others to sin. So God said, okay, I got something for you.
 
@@ -430,7 +430,7 @@ Reading from A dictionary definition of contemptible, shown on screen  *[[1:58:3
 </div>
 
 
-**[Malachi 2:9](/bible/malachi/2#v9)**  *[[1:59:42](https://www.youtube.com/watch?v=itWVpokSkDo&t=7182s)]*
+**[Malachi 2:9](/bible/malachi/2#v9)**  *[[1:59:39](https://www.youtube.com/watch?v=itWVpokSkDo&t=7179s)]*
 
 > <sup>[9](/bible/malachi/2#v9)</sup> Therefore have I also made you contemptible and base before all the people, according as ye have not kept my ways, but have been partial in the law.
 
@@ -443,7 +443,7 @@ Reading from A dictionary definition of contemptible, shown on screen  *[[1:58:3
 - but have been partial in the law: You see what Levi was doing? They were showing partial in the law. Being partial is a sin. They were showing partial in the law, so God bring them down to the lowest. Some people look down Levi; that's what God did. God did that to them.
 
 
-**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[2:01:43](https://www.youtube.com/watch?v=itWVpokSkDo&t=7303s)]*
+**[Isaiah 13:1-3](/bible/isaiah/13#v1)**  *[[2:02:28](https://www.youtube.com/watch?v=itWVpokSkDo&t=7348s)]*
 
 > <sup>[1](/bible/isaiah/13#v1)</sup> The burden of Babylon, which Isaiah the son of Amoz did see.
 
@@ -460,7 +460,7 @@ Reading from A dictionary definition of contemptible, shown on screen  *[[1:58:3
 > <sup>[3](/bible/isaiah/13#v3)</sup> I have commanded my sanctified ones, I have also called my mighty ones for mine anger, even them that rejoice in my highness.
 
 
-**[Acts 4:25-27](/bible/acts/4#v25)**  *[[2:04:25](https://www.youtube.com/watch?v=itWVpokSkDo&t=7465s)]*
+**[Acts 4:25-27](/bible/acts/4#v25)**  *[[2:04:38](https://www.youtube.com/watch?v=itWVpokSkDo&t=7478s)]*
 
 > <sup>[25](/bible/acts/4#v25)</sup> Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things?
 
@@ -475,7 +475,7 @@ Reading from A dictionary definition of contemptible, shown on screen  *[[1:58:3
 
 <div class="reading">
 
-Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:12](https://www.youtube.com/watch?v=itWVpokSkDo&t=7632s)]*
+Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:24](https://www.youtube.com/watch?v=itWVpokSkDo&t=7644s)]*
 
 > Afghan refugees in the U.S.: how they're vetted, where they're going and how to help.
 >
@@ -486,7 +486,7 @@ Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:12](http
 </div>
 
 
-**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[2:09:20](https://www.youtube.com/watch?v=itWVpokSkDo&t=7760s)]*
+**[Ezekiel 3:17](/bible/ezekiel/3#v17)**  *[[2:10:16](https://www.youtube.com/watch?v=itWVpokSkDo&t=7816s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -495,7 +495,7 @@ Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:12](http
 - and give them warning from me: Give the Israelite warning, warning from God, that danger is coming, destruction is coming. Our salvation is coming. Get ready.
 
 
-**[Matthew 24:13-14](/bible/matthew/24#v13)**  *[[2:12:15](https://www.youtube.com/watch?v=itWVpokSkDo&t=7935s)]*
+**[Matthew 24:13-14](/bible/matthew/24#v13)**  *[[2:12:46](https://www.youtube.com/watch?v=itWVpokSkDo&t=7966s)]*
 
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
@@ -506,14 +506,14 @@ Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:12](http
 - And this gospel of the kingdom shall be preached in all the world: And then shall the end come. It's not gonna come by you just sit there. You gotta go out there and teach it. That's how they're gonna hear the word. Don't be scared, and if you're scared, please don't come, because you're going to put fear.
 
 
-**[Hebrews 6:10](/bible/hebrews/6#v10)**  *[[2:13:29](https://www.youtube.com/watch?v=itWVpokSkDo&t=8009s)]*
+**[Hebrews 6:10](/bible/hebrews/6#v10)**  *[[2:14:36](https://www.youtube.com/watch?v=itWVpokSkDo&t=8076s)]*
 
 > <sup>[10](/bible/hebrews/6#v10)</sup> For God is not unrighteous to forget your work and labour of love, which ye have shewed toward his name, in that ye have ministered to the saints, and do minister.
 
 - For God is not unrighteous to forget your work and labour of love: So God is not unrighteous to forget the work you put in this truth. If you sweep the floor, brothers, that's work. If you sweep the floor, sisters, that's work. You clean the bathroom, that's work. Some of us is not going to be teachers. It's a fact.
 
 
-**[1 Corinthians 12:28](/bible/1-corinthians/12#v28)**  *[[2:14:41](https://www.youtube.com/watch?v=itWVpokSkDo&t=8081s)]*
+**[1 Corinthians 12:28](/bible/1-corinthians/12#v28)**  *[[2:15:49](https://www.youtube.com/watch?v=itWVpokSkDo&t=8149s)]*
 
 > <sup>[28](/bible/1-corinthians/12#v28)</sup> And God hath set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues.
 
@@ -526,7 +526,7 @@ Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:12](http
 - helps: Some help. That's what I'm looking for: help. Listen, nobody want to be the help. I'm talking to you, brothers, because some of you got that mindset the sisters is not part of this body. Some brothers, they're not going to be teachers. We got officers in IUIC, they're not teachers, but they play a major, major part in the body. They actually do more than a teacher. Never have that mentality. That's not your place. That's between him and Most High.
 
 
-**[2 Corinthians 5:20](/bible/2-corinthians/5#v20)**  *[[2:18:35](https://www.youtube.com/watch?v=itWVpokSkDo&t=8315s)]*
+**[2 Corinthians 5:20](/bible/2-corinthians/5#v20)**  *[[2:18:56](https://www.youtube.com/watch?v=itWVpokSkDo&t=8336s)]*
 
 > <sup>[20](/bible/2-corinthians/5#v20)</sup> Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God.
 
@@ -537,7 +537,7 @@ Reading from A headline on screen: Afghan refugees in the U.S.  *[[2:07:12](http
 
 ## In Closing
 
-*[[2:21:17](https://www.youtube.com/watch?v=itWVpokSkDo&t=8477s)]* Brothers and sisters, we love you. Happy Sabbath. I think I'm teaching next week, if I'm not mistaken, 12 o'clock class next week, Lord willing. We're going to talk about Paul, part 2. We're going to show you how deep the Benjaminite was. All right, we love you. Shalom.
+*[[2:21:46](https://www.youtube.com/watch?v=itWVpokSkDo&t=8506s)]* Brothers and sisters, we love you. Happy Sabbath. I think I'm teaching next week, if I'm not mistaken, 12 o'clock class next week, Lord willing. We're going to talk about Paul, part 2. We're going to show you how deep the Benjaminite was. All right, we love you. Shalom.
 
 ---
 

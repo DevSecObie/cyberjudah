@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "lead
 
 ## Introduction
 
-*[[11:15](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=675s)]* Sisters, how are you doing? Happy Sabbath. Brothers, how are you all doing? Today's topic is Islam and Christianity: The Valley of Dry Bones. Write that down. I'm not going to let up on Islam, and I'm not going to let up off of Christianity. Both of those religions I'm familiar with. I ventured in them, through them and out of them, and I give all praises to the Most High. Today we're going to discuss two of the greatest orators of our people of all time: Martin Luther King Jr. and Malcolm X. No matter what their religious beliefs, when you examine them, you did see the love they had for our people, and you can't take that away from them, and how the Lord did use them to give us the little liberties we have today. We're going to do a lot of historical reading today, so whatever you all see in the books I'm going to reference, write down the name of the book, the page and what the book said.
+*[[11:50](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=710s)]* Sisters, how are you doing? Happy Sabbath. Brothers, how are you all doing? Today's topic is Islam and Christianity: The Valley of Dry Bones. Write that down. I'm not going to let up on Islam, and I'm not going to let up off of Christianity. Both of those religions I'm familiar with. I ventured in them, through them and out of them, and I give all praises to the Most High. Today we're going to discuss two of the greatest orators of our people of all time: Martin Luther King Jr. and Malcolm X. No matter what their religious beliefs, when you examine them, you did see the love they had for our people, and you can't take that away from them, and how the Lord did use them to give us the little liberties we have today. We're going to do a lot of historical reading today, so whatever you all see in the books I'm going to reference, write down the name of the book, the page and what the book said.
 
 ## Scriptures Opened
 
-**[Luke 12:1-5](/bible/luke/12#v1)**  *[[14:46](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=886s)]*
+**[Luke 12:1-5](/bible/luke/12#v1)**  *[[14:59](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=899s)]*
 
 > <sup>[1](/bible/luke/12#v1)</sup> In the mean time, when there were gathered together an innumerable multitude of people, insomuch that they trode one upon another, he began to say unto his disciples first of all, Beware ye of the leaven of the Pharisees, which is hypocrisy.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "lead
 
 <div class="reading">
 
-Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and Modern*, for Africa (1714)  *[[19:54](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1194s)]*
+Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and Modern*, for Africa (1714)  *[[20:58](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1258s)]*
 
 > Judaism was the religion of the ancient Africans for a long time, and succeeded by Christianity, but Muhammadanism prevailed in the 208th year of the Hegira, when all the Jews, Christians and professors of the African religion that could be found were put to death.
 
@@ -73,7 +73,7 @@ Reading from *Atlas Geographus, or a Complete System of Geography, Ancient and M
 
 <div class="reading">
 
-Reading from *West African Countries and Peoples, British and Native ... and a Vindication of the African Race* (1868), p. 187  *[[27:20](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1640s)]*
+Reading from *West African Countries and Peoples, British and Native ... and a Vindication of the African Race* (1868), p. 187  *[[28:07](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1687s)]*
 
 > If we take for instance the race under consideration, I will go still further and assert that the more we study them in all their various relationships, the more shall we be convinced that they form a portion of those lost tribes who disobeyed the commandment of God, and were dispersed, but are now mingled with the original inhabitants of the country, and so degenerate in the form in which they now appear.
 
@@ -82,7 +82,7 @@ Reading from *West African Countries and Peoples, British and Native ... and a V
 </div>
 
 
-**[Isaiah 2:5-6](/bible/isaiah/2#v5)**  *[[29:50](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1790s)]*
+**[Isaiah 2:5-6](/bible/isaiah/2#v5)**  *[[30:22](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1822s)]*
 
 > <sup>[5](/bible/isaiah/2#v5)</sup> O house of Jacob, come ye, and let us walk in the light of the Lord.
 
@@ -99,7 +99,7 @@ Reading from *West African Countries and Peoples, British and Native ... and a V
 
 <div class="reading">
 
-Reading from *West African Countries and Peoples* (1868), the next page  *[[32:17](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1937s)]*
+Reading from *West African Countries and Peoples* (1868), the next page  *[[33:06](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=1986s)]*
 
 > The ten tribes of Israel, after they were left to follow the dictates of their own mind, and during the commotion and destructive warfare which ensued, to escape utter extermination, migrated, according to the usage of the times, in vast numbers into various countries, but principally into Northern Africa, as it then presented the safest and easiest route.
 
@@ -108,9 +108,9 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 </div>
 
 
-*[[36:34](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2194s)]* So now, brothers, sisters, the Bible is the only ancient book that prophesies about our people and what would happen to us, and what those nations would do and what would happen to those nations. I'm not giving Islam a pass. They ain't get no pass.
+*[[37:05](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2225s)]* So now, brothers, sisters, the Bible is the only ancient book that prophesies about our people and what would happen to us, and what those nations would do and what would happen to those nations. I'm not giving Islam a pass. They ain't get no pass.
 
-**[Jeremiah 3:2](/bible/jeremiah/3#v2)**  *[[37:22](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2242s)]*
+**[Jeremiah 3:2](/bible/jeremiah/3#v2)**  *[[37:34](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2254s)]*
 
 > <sup>[2](/bible/jeremiah/3#v2)</sup> Lift up thine eyes unto the high places, and see where thou hast not been lien with. In the ways hast thou sat for them, as the Arabian in the wilderness; and thou hast polluted the land with thy whoredoms and with thy wickedness.
 
@@ -119,7 +119,7 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 - and thou hast polluted the land with thy whoredoms and with thy wickedness: By us learning Islam, we've polluted the land. So it's telling you the religions of the Arabs are whorish and it's wicked. That's what the Bible say. I didn't say it.
 
 
-**[Deuteronomy 32:2](/bible/deuteronomy/32#v2)**  *[[39:09](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2349s)]*
+**[Deuteronomy 32:2](/bible/deuteronomy/32#v2)**  *[[39:38](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2378s)]*
 
 > <sup>[2](/bible/deuteronomy/32#v2)</sup> My doctrine shall drop as the rain, my speech shall distil as the dew, as the small rain upon the tender herb, and as the showers upon the grass:
 
@@ -134,7 +134,7 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 - as the showers upon the grass: So what is the Lord saying? He's saying that what he speaks in this book is going to cover heaven and earth. It's already in heaven; now it has to be covered on the entire earth.
 
 
-**[Deuteronomy 32:16-17](/bible/deuteronomy/32#v16)**  *[[40:56](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2456s)]*
+**[Deuteronomy 32:16-17](/bible/deuteronomy/32#v16)**  *[[41:03](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2463s)]*
 
 > <sup>[16](/bible/deuteronomy/32#v16)</sup> They provoked him to jealousy with strange gods, with abominations provoked they him to anger.
 
@@ -147,7 +147,7 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 - whom your fathers feared not: This is the cobblestone in Mecca. When you make your Hajj, the word Hajj is Arabic for pilgrimage, you must go there and kiss this rock, lick the stone. That's idolatry. And this came 610 years after the birth of Christ.
 
 
-**[Jeremiah 2:27](/bible/jeremiah/2#v27)**  *[[42:44](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2564s)]*
+**[Jeremiah 2:27](/bible/jeremiah/2#v27)**  *[[43:01](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2581s)]*
 
 > <sup>[27](/bible/jeremiah/2#v27)</sup> Saying to a stock, Thou art my father; and to a stone, Thou hast brought me forth: for they have turned their back unto me, and not their face: but in the time of their trouble they will say, Arise, and save us.
 
@@ -158,14 +158,14 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 - for they have turned their back unto me: For us, the Israelites, we've turned our back against the Lord.
 
 
-**[Psalms 96:5](/bible/psalms/96#v5)**  *[[44:25](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2665s)]*
+**[Psalms 96:5](/bible/psalms/96#v5)**  *[[44:35](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2675s)]*
 
 > <sup>[5](/bible/psalms/96#v5)</sup> For all the gods of the nations are idols: but the Lord made the heavens.
 
 - For all the gods of the nations are idols: That includes Arabia, that includes America, that includes China, Japan, Africa, Britain. I didn't say it, that's what the Bible says. So the devils Moses was talking about are the idols our people serve today.
 
 
-**[Luke 18:1-3](/bible/luke/18#v1)**  *[[45:40](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2740s)]*
+**[Luke 18:1-3](/bible/luke/18#v1)**  *[[46:13](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2773s)]*
 
 > <sup>[1](/bible/luke/18#v1)</sup> And he spake a parable unto them to this end, that men ought always to pray, and not to faint;
 
@@ -180,7 +180,7 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 - Avenge me of mine adversary: This widow said to the unjust judge, avenge me of my adversary, meaning my enemy. I want vengeance.
 
 
-**[Luke 18:7-8](/bible/luke/18#v7)**  *[[47:24](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2844s)]*
+**[Luke 18:7-8](/bible/luke/18#v7)**  *[[47:55](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2875s)]*
 
 > <sup>[7](/bible/luke/18#v7)</sup> And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them?
 
@@ -199,9 +199,9 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 - shall he find faith on the earth: Now why he ask that? Because nobody's teaching that, nobody's doing that. Preachers ain't doing it, our people in Islam ain't doing that. Now as we're waking up, our eyes have been opened up: pray for vengeance against our enemies. We supposed to pray for that and not faint, not give up.
 
 
-*[[49:56](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=2996s)]* The churches are supposed to be praying for vengeance against the people that did this to Angela Carr, Jerrald Gallion, AJ Laguerre Jr. And this is in Florida, when the governor said take black history out of the schools. That's code, I'm going to tell you straight, it's code for black lives don't matter. That's open season on our people. I want you all to see the injustice. This is evil. We are supposed to pray for vengeance. That's what Christ commanded us to do in this dark parable. The ministers came there to pray for the people. I guarantee you they weren't praying for vengeance. I know they're praying about the love of Jesus, forgive and forget, cuz I've been there, done that, and it's evil. It's disobedient to the words of God.
+*[[50:03](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=3003s)]* The churches are supposed to be praying for vengeance against the people that did this to Angela Carr, Jerrald Gallion, AJ Laguerre Jr. And this is in Florida, when the governor said take black history out of the schools. That's code, I'm going to tell you straight, it's code for black lives don't matter. That's open season on our people. I want you all to see the injustice. This is evil. We are supposed to pray for vengeance. That's what Christ commanded us to do in this dark parable. The ministers came there to pray for the people. I guarantee you they weren't praying for vengeance. I know they're praying about the love of Jesus, forgive and forget, cuz I've been there, done that, and it's evil. It's disobedient to the words of God.
 
-**[Psalms 83:1-6](/bible/psalms/83#v1)**  *[[52:59](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=3179s)]*
+**[Psalms 83:1-6](/bible/psalms/83#v1)**  *[[53:57](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=3237s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -232,11 +232,11 @@ Reading from *West African Countries and Peoples* (1868), the next page  *[[32:1
 
 *[[1:01:58](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=3718s)]* **In The News: Malcolm X, on his pilgrimage to Mecca in 1964: "America needs to understand Islam, because this is the one religion that erases from its society the race problem."** — So his Hajj to Mecca changed his mind about the race problems. He said Islam didn't have the race issue; it was universal, it accepted all people, religion of love. Remember, I'm going to just say this, and I'm not mean to be offensive: Malcolm's mind was broken when he split from the Nation of Islam, and I say that for a reason.
 
-*[[1:10:01](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4201s)]* Malcolm and Martin came together. Remember, Martin had realized that he had integrated his people into a burning house, and that all his efforts were futile. He joined with Malcolm, and this is what white society did not want to happen. And shortly after this Malcolm was assassinated, followed behind King being assassinated.
+*[[1:10:05](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4205s)]* Malcolm and Martin came together. Remember, Martin had realized that he had integrated his people into a burning house, and that all his efforts were futile. He joined with Malcolm, and this is what white society did not want to happen. And shortly after this Malcolm was assassinated, followed behind King being assassinated.
 
 <div class="reading">
 
-Reading from *The History of the Jews, from the Destruction of Jerusalem to the Present Time* (1818)  *[[1:10:59](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4259s)]*
+Reading from *The History of the Jews, from the Destruction of Jerusalem to the Present Time* (1818)  *[[1:11:25](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4285s)]*
 
 > Many of the Jews, after the destruction of their country, had fled to Arabia. Their number and respectability induced Muhammad at first to treat them with great attention; he ordered his followers, when they prayed, to turn towards the temple of Jerusalem.
 
@@ -245,7 +245,7 @@ Reading from *The History of the Jews, from the Destruction of Jerusalem to the 
 </div>
 
 
-**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[1:11:52](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4312s)]*
+**[1 Kings 8:47-48](/bible/1-kings/8#v47)**  *[[1:12:29](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4349s)]*
 
 > <sup>[47](/bible/1-kings/8#v47)</sup> Yet if they shall bethink themselves in the land whither they were carried captives, and repent, and make supplication unto thee in the land of them that carried them captives, saying, We have sinned, and have done perversely, we have committed wickedness;
 
@@ -264,7 +264,7 @@ Reading from *The History of the Jews, from the Destruction of Jerusalem to the 
 
 <div class="reading">
 
-Reading from *The History of the Jews* (1818), the next page  *[[1:17:39](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4659s)]*
+Reading from *The History of the Jews* (1818), the next page  *[[1:18:17](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4697s)]*
 
 > The Arabian writers assert that this nation sent twelve of their doctors to assist him in compiling the Quran.
 
@@ -279,7 +279,7 @@ Reading from *The History of the Jews* (1818), the next page  *[[1:17:39](https:
 
 <div class="reading">
 
-Reading from *Slavery in the Arab World* by Murray Gordon  *[[1:19:36](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4776s)]*
+Reading from *Slavery in the Arab World* by Murray Gordon  *[[1:20:01](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=4801s)]*
 
 > In decades after the last ship sailed westward toward the Americas and the West Indies, where slavery had been abolished by the early 1870s, Arab dhows were furtively moving out of Zanzibar, Mombasa and other East African ports, following the familiar Indian Ocean routes, for the consignment of ebony.
 
@@ -311,9 +311,9 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 </div>
 
 
-*[[1:49:03](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6543s)]* So modern Christianity, as we know, has failed our people, and we're finding out more and more that Islam has failed us. They have assassinated our leaders, Malcolm and Martin. This is what they did to the real leader of our people.
+*[[1:49:36](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6576s)]* So modern Christianity, as we know, has failed our people, and we're finding out more and more that Islam has failed us. They have assassinated our leaders, Malcolm and Martin. This is what they did to the real leader of our people.
 
-**[Zechariah 13:7](/bible/zechariah/13#v7)**  *[[1:50:02](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6602s)]*
+**[Zechariah 13:7](/bible/zechariah/13#v7)**  *[[1:50:11](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6611s)]*
 
 > <sup>[7](/bible/zechariah/13#v7)</sup> Awake, O sword, against my shepherd, and against the man that is my fellow, saith the Lord of hosts: smite the shepherd, and the sheep shall be scattered: and I will turn mine hand upon the little ones.
 
@@ -328,9 +328,9 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
     So Christ let them know that prophecy was about them killing me.
 
 
-*[[1:51:02](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6662s)]* At that time, both Rome and the wicked Israelites thought that by killing Christ, that would stop the teaching. They said when you kill a leader of a movement, it usually ends the movement. That's where they get it from, with COINTELPRO. You killed Marcus Garvey: what happened? The UNIA fell apart. Nation of Islam: Malcolm was the main guy. They killed him. Even King: kill him, look what happened. But now you got the Israelites.
+*[[1:51:23](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6683s)]* At that time, both Rome and the wicked Israelites thought that by killing Christ, that would stop the teaching. They said when you kill a leader of a movement, it usually ends the movement. That's where they get it from, with COINTELPRO. You killed Marcus Garvey: what happened? The UNIA fell apart. Nation of Islam: Malcolm was the main guy. They killed him. Even King: kill him, look what happened. But now you got the Israelites.
 
-**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[1:51:52](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6712s)]*
+**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[1:52:20](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6740s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
@@ -339,35 +339,35 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - as it were appointed to death: You must know what we are involved in now. But listen, brothers: just as Christ rose, he promised, you shall rise again.
 
 
-**[Acts 2:41](/bible/acts/2#v41)**  *[[1:53:32](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6812s)]*
+**[Acts 2:41](/bible/acts/2#v41)**  *[[1:53:50](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6830s)]*
 
 > <sup>[41](/bible/acts/2#v41)</sup> Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.
 
 - Then they that gladly received his word were baptized: They thought that by killing Christ it would end. No, it didn't. Christ rose, and when the Holy Spirit came on the disciples, the doctrine grew and grew. Deuteronomy 32: he said, my doctrine shall drop like the rain. So when the disciples got the spirit of the Lord, they went out teaching, and 3,000 souls repented in one day.
 
 
-**[Acts 8:1](/bible/acts/8#v1)**  *[[1:55:24](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6924s)]*
+**[Acts 8:1](/bible/acts/8#v1)**  *[[1:56:19](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=6979s)]*
 
 > <sup>[1](/bible/acts/8#v1)</sup> And Saul was consenting unto his death. And at that time there was a great persecution against the church which was at Jerusalem; and they were all scattered abroad throughout the regions of Judea and Samaria, except the apostles.
 
 - And at that time there was a great persecution against the church which was at Jerusalem: I don't want to make it seem sugarcoated to you. With all those men and women being converted to the true and proper teachings of Christ, people got mad, religious leaders got mad, Rome got mad. Guess what, brothers, guess what, sisters: it's going to come our way. Religious leaders are mad, and the white man's getting mad too.
 
 
-**[1 Thessalonians 4:8](/bible/1-thessalonians/4#v8)**  *[[1:58:03](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7083s)]*
+**[1 Thessalonians 4:8](/bible/1-thessalonians/4#v8)**  *[[1:58:37](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7117s)]*
 
 > <sup>[8](/bible/1-thessalonians/4#v8)</sup> He therefore that despiseth, despiseth not man, but God, who hath also given unto us his holy Spirit.
 
 - He therefore that despiseth, despiseth not man, but God: So the hatred the white man got is not so much personal. It's the Holy Spirit within you men, within you women, that they see, that they hate, that they despise. Because the people that hate us, we don't know them, we've never met them.
 
 
-**[1 John 4:20](/bible/1-john/4#v20)**  *[[1:59:03](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7143s)]*
+**[1 John 4:20](/bible/1-john/4#v20)**  *[[1:59:32](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7172s)]*
 
 > <sup>[20](/bible/1-john/4#v20)</sup> If a man say, I love God, and hateth his brother, he is a liar: for he that loveth not his brother whom he hath seen, how can he love God whom he hath not seen?
 
 - If a man say, I love God, and hateth his brother, he is a liar: Many Israelites say, I love God, I love Yahawah Bahasham Yahawashi, but they hate their brother. You can't say you love God and hate your people. You a liar.
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[2:00:01](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7201s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[2:00:24](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7224s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -376,7 +376,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and shall be led away captive into all nations: Shall be made slaves in all nations.
 
 
-**[Deuteronomy 28:64-65](/bible/deuteronomy/28#v64)**  *[[2:01:40](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7300s)]*
+**[Deuteronomy 28:64-65](/bible/deuteronomy/28#v64)**  *[[2:01:51](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7311s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -389,7 +389,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - And among these nations shalt thou find no ease: Whether we are Christians or Muslims, we would find no ease.
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[2:03:21](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7401s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[2:04:19](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7459s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
@@ -398,11 +398,11 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - for ye are all one in Christ Jesus: This doesn't look like we're all one in Christ Jesus. For God so loved the world: it did not apply. It never apply to us from Christianity. Get mad if you want. I don't give a damn.
 
 
-*[[2:10:18](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7818s)]* **In The News: A report on the 16th Street Baptist Church bombing in Birmingham, Alabama: "Four young black girls aged 11 to 14 were killed when a bomb exploded."** — They knew who they were back then. Understand that. That's the trick they always do.
+*[[2:10:49](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7849s)]* **In The News: A report on the 16th Street Baptist Church bombing in Birmingham, Alabama: "Four young black girls aged 11 to 14 were killed when a bomb exploded."** — They knew who they were back then. Understand that. That's the trick they always do.
 
-*[[2:12:23](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7943s)]* A Christian right now is saying, that's old, that ain't today. South Carolina church got shot up by that little Edomite white boy, Dylann Roof, and they took him to Burger King. Where was John 3:16 then? Where was Galatians 3:28 then? They gave him a bulletproof vest. Don't tell me this was a long time ago. That was a few days ago. It's only going to escalate, brothers and sisters. You all keep playing with these churches.
+*[[2:12:24](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=7944s)]* A Christian right now is saying, that's old, that ain't today. South Carolina church got shot up by that little Edomite white boy, Dylann Roof, and they took him to Burger King. Where was John 3:16 then? Where was Galatians 3:28 then? They gave him a bulletproof vest. Don't tell me this was a long time ago. That was a few days ago. It's only going to escalate, brothers and sisters. You all keep playing with these churches.
 
-**[Isaiah 29:14-15](/bible/isaiah/29#v14)**  *[[2:17:34](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8254s)]*
+**[Isaiah 29:14-15](/bible/isaiah/29#v14)**  *[[2:17:51](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8271s)]*
 
 > <sup>[14](/bible/isaiah/29#v14)</sup> Therefore, behold, I will proceed to do a marvellous work among this people, even a marvellous work and a wonder: for the wisdom of their wise men shall perish, and the understanding of their prudent men shall be hid.
 
@@ -415,7 +415,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and their works are in the dark: So they have secret meetings. This is the World Council of Churches, and they all fall under the Pope, the Roman Catholic. They're the ones that have manipulated our book, manipulated John 3:16, manipulated Galatians 3:28. They're the ones that dictate what Bible verses mean. And then you get all black pastors that follow behind them.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:21:20](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8480s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[2:21:23](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8483s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -424,7 +424,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and not after Christ: And nothing they teach is after Christ. Well, when did this garbage start? What year did that Baptist religion garbage start? 1608. We was in slavery in 1608. And when did the damn Jehovah Witness start? 1872. He was under Jim Crow and Black Codes. And that next one, the Pentecost, when that start? 1901. He was under Jim Crow laws. So what the hell you Christians talking about? None of these religions pertain to our people. The reason why they gave us these religions is to tranquilize our brain to accept slavery: to make you hate reality, hate truth, and embrace white man Jesus, embrace slavery, and embrace a servitude position.
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[2:23:11](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8591s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[2:23:48](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8628s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -435,9 +435,9 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and their fear toward me is taught by the precept of men: Their fear towards God is taught by the precepts of the white man. You got John Smyth, Joseph Smith, William Miller, Charles T. Russell, Charles Parham. Everything black Christians knows come from their oppressors.
 
 
-*[[2:25:57](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8757s)]* So in this parable, in this dark saying, in this metaphor that we are about to read, Ezekiel is representing the prophets of the Lord. Ezekiel would first and foremost be representing Elijah.
+*[[2:26:20](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8780s)]* So in this parable, in this dark saying, in this metaphor that we are about to read, Ezekiel is representing the prophets of the Lord. Ezekiel would first and foremost be representing Elijah.
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[2:26:03](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8763s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[2:27:11](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8831s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -450,7 +450,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - lest I come and smite the earth with a curse: He said if I don't do that, I'd have to smite this earth with a curse.
 
 
-**[Ezekiel 37:1-2](/bible/ezekiel/37#v1)**  *[[2:27:49](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8869s)]*
+**[Ezekiel 37:1-2](/bible/ezekiel/37#v1)**  *[[2:28:18](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8898s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 
@@ -467,7 +467,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and, lo, they were very dry: Meaning they've been dead a long time, for centuries.
 
 
-**[Ezekiel 37:4-7](/bible/ezekiel/37#v4)**  *[[2:29:31](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8971s)]*
+**[Ezekiel 37:4-7](/bible/ezekiel/37#v4)**  *[[2:29:55](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=8995s)]*
 
 > <sup>[4](/bible/ezekiel/37#v4)</sup> Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the Lord.
 
@@ -494,7 +494,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and the bones came together, bone to his bone: The dead started to lift themselves up.
 
 
-**[Ezekiel 37:8](/bible/ezekiel/37#v8)**  *[[2:32:13](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9133s)]*
+**[Ezekiel 37:8](/bible/ezekiel/37#v8)**  *[[2:32:07](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9127s)]*
 
 > <sup>[8](/bible/ezekiel/37#v8)</sup> And when I beheld, lo, the sinews and the flesh came up upon them, and the skin covered them above: but there was no breath in them.
 
@@ -511,7 +511,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
     Hear now the prayers of the dead Israelites. That proves that we the dead. We're in the valley. That's us.
 
 
-**[Matthew 3:9-10](/bible/matthew/3#v9)**  *[[2:35:33](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9333s)]*
+**[Matthew 3:9-10](/bible/matthew/3#v9)**  *[[2:35:38](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9338s)]*
 
 > <sup>[9](/bible/matthew/3#v9)</sup> And think not to say within yourselves, We have Abraham to our father: for I say unto you, that God is able of these stones to raise up children unto Abraham.
 
@@ -536,7 +536,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - is hewn down, and cast into the fire: So any Israelite that does not have the fruits of the spirit shall be thrown into the fire. That's the lake of fire. And not having the fruit of the spirit means what? You have no breath in you.
 
 
-**[John 8:37](/bible/john/8#v37)**  *[[2:37:24](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9444s)]*
+**[John 8:37](/bible/john/8#v37)**  *[[2:38:16](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9496s)]*
 
 > <sup>[37](/bible/john/8#v37)</sup> I know that ye are Abraham’s seed; but ye seek to kill me, because my word hath no place in you.
 
@@ -545,21 +545,21 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - because my word hath no place in you: What does that mean? They had no breath in them.
 
 
-**[Mark 15:10](/bible/mark/15#v10)**  *[[2:39:16](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9556s)]*
+**[Mark 15:10](/bible/mark/15#v10)**  *[[2:39:32](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9572s)]*
 
 > <sup>[10](/bible/mark/15#v10)</sup> For he knew that the chief priests had delivered him for envy.
 
 - For he knew that the chief priests had delivered him for envy: These religious leaders delivered Christ out of envy. They couldn't preach properly, they couldn't teach properly, so what did they have to do? Kill him, fight him, slander him. When you can't preach, when you can't teach, then you get violent, then you get slanderous. If you ain't got the breath, cuz that's really the Holy Spirit, then you slander, then you hate, then you want to lay hands on people.
 
 
-**[Acts 23:12](/bible/acts/23#v12)**  *[[2:40:15](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9615s)]*
+**[Acts 23:12](/bible/acts/23#v12)**  *[[2:40:30](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9630s)]*
 
 > <sup>[12](/bible/acts/23#v12)</sup> And when it was day, certain of the Jews banded together, and bound themselves under a curse, saying that they would neither eat nor drink till they had killed Paul.
 
 - that they would neither eat nor drink till they had killed Paul: That's how deep the hatred was back then. That's how deep the hatred is now, when you have men saying we're going to kill you in the name of Yahawah Bahasham Yahawashi. That's what you hear today: evil black Hebrew Israelites.
 
 
-**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[2:42:01](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9721s)]*
+**[Matthew 12:43-45](/bible/matthew/12#v43)**  *[[2:42:16](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9736s)]*
 
 > <sup>[43](/bible/matthew/12#v43)</sup> When the unclean spirit is gone out of a man, he walketh through dry places, seeking rest, and findeth none.
 
@@ -584,14 +584,14 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - Even so shall it be also unto this wicked generation: That generation back then is this generation today.
 
 
-**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[2:44:45](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9885s)]*
+**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[2:45:02](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9902s)]*
 
 > <sup>[14](/bible/1-samuel/16#v14)</sup> But the Spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him.
 
 - and an evil spirit from the Lord troubled him: That's the same thing Christ warned us about. You're not going to sin and there be no repercussions. You're not going to not repent and there be no repercussions. An evil spirit from the Lord will trouble you, filled with hate and malice and slander and all manner of adultery, and you don't know where that spirit came from.
 
 
-**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[2:45:37](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9937s)]*
+**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[2:46:16](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=9976s)]*
 
 > <sup>[9](/bible/ezekiel/37#v9)</sup> Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord God; Come from the four winds, O breath, and breathe upon these slain, that they may live.
 
@@ -606,7 +606,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - an exceeding great army: Don't tell me it ain't about us. If it ain't us, then who? Is it the Christians? I don't see no Christians do this. Is it the Muslims? I don't see the Muslims doing this.
 
 
-**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:48:19](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10099s)]*
+**[Revelation 11:11-12](/bible/revelation/11#v11)**  *[[2:48:39](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10119s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -619,7 +619,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - And they heard a great voice from heaven saying unto them, Come up hither: Years have gone by from the time the breath entered into us and that voice come. I'm going to show you what happens between these years.
 
 
-**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:53:26](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10406s)]*
+**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[2:53:51](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10431s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -638,7 +638,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and went to make war with the remnant of her seed: He's going to lay hands on us, physically lay hands on us.
 
 
-**[2 Esdras 16:67-69](/bible/2-esdras/16#v67)**  *[[2:54:20](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10460s)]*
+**[2 Esdras 16:67-69](/bible/2-esdras/16#v67)**  *[[2:55:09](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10509s)]*
 
 > <sup>[67](/bible/2-esdras/16#v67)</sup> Behold, God himself is the judge, fear him: leave off from your sins, and forget your iniquities, to meddle no more with them for ever: so shall God lead you forth, and deliver you from all trouble.
 
@@ -672,7 +672,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and let not your iniquities lift up themselves: Don't let the sins that you struggling with lift themselves up. You better hold that thing, discipline that thing, push it down. Kill that sin within you.
 
 
-**[Isaiah 63:7-9](/bible/isaiah/63#v7)**  *[[3:01:52](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10912s)]*
+**[Isaiah 63:7-9](/bible/isaiah/63#v7)**  *[[3:02:37](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=10957s)]*
 
 > <sup>[7](/bible/isaiah/63#v7)</sup> I will mention the lovingkindnesses of the Lord, and the praises of the Lord, according to all that the Lord hath bestowed on us, and the great goodness toward the house of Israel, which he hath bestowed on them according to his mercies, and according to the multitude of his lovingkindnesses.
 
@@ -691,14 +691,14 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - and he bare them, and carried them all the days of old: And he will carry us.
 
 
-**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[3:04:24](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11064s)]*
+**[Wisdom of Solomon 18:7](/bible/wisdom-of-solomon/18#v7)**  *[[3:05:14](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11114s)]*
 
 > <sup>[7](/bible/wisdom-of-solomon/18#v7)</sup> So of thy people was accepted both the salvation of the righteous, and destruction of the enemies.
 
 - So of thy people was accepted both the salvation of the righteous, and destruction of the enemies: Churches ain't going to teach you that. So we got to accept the salvation of the righteous and the destruction of our enemies.
 
 
-**[Romans 8:28-30](/bible/romans/8#v28)**  *[[3:05:17](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11117s)]*
+**[Romans 8:28-30](/bible/romans/8#v28)**  *[[3:05:43](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11143s)]*
 
 > <sup>[28](/bible/romans/8#v28)</sup> And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 
@@ -713,7 +713,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 - Moreover whom he did predestinate, them he also called: That's you, and that's you all in here. He called us.
 
 
-**[Romans 8:35-37](/bible/romans/8#v35)**  *[[3:08:25](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11305s)]*
+**[Romans 8:35-37](/bible/romans/8#v35)**  *[[3:08:45](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11325s)]*
 
 > <sup>[35](/bible/romans/8#v35)</sup> Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?
 
@@ -734,7 +734,7 @@ Reading from *Race and Slavery in the Middle East: An Historical Inquiry* by Ber
 
 ## In Closing
 
-*[[3:09:57](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11397s)]* And with that, 12 tribes, 12 tribes, 12 tribes, with that we say shalom.
+*[[3:10:36](https://www.youtube.com/watch?v=Ffurf8Sx7Bg&t=11436s)]* And with that, 12 tribes, 12 tribes, 12 tribes, with that we say shalom.
 
 ---
 

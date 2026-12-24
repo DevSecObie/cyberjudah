@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "egypt", "war"]
 
 ## Scriptures Opened
 
-**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[13:09](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=789s)]*
+**[Isaiah 46:10](/bible/isaiah/46#v10)**  *[[13:13](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=793s)]*
 
 > <sup>[10](/bible/isaiah/46#v10)</sup> Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "egypt", "war"]
 - Whom they shall serve, will I judge: So God end up judging the Egyptians for enslaving his people.
 
 
-**[Exodus 1:11-14](/bible/exodus/1#v11)**  *[[16:18](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=978s)]*
+**[Exodus 1:11-14](/bible/exodus/1#v11)**  *[[17:19](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1039s)]*
 
 > <sup>[11](/bible/exodus/1#v11)</sup> Therefore they did set over them taskmasters to afflict them with their burdens. And they built for Pharaoh treasure cities, Pithom and Raamses.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "egypt", "war"]
 
 <div class="reading">
 
-Reading from The definition of Egypt  *[[26:31](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1591s)]*
+Reading from The definition of Egypt  *[[26:40](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1600s)]*
 
 > Coptic land, from the Hebrew name Misraim, which means shut in, restraint, misery, tribulation, distress.
 
@@ -112,7 +112,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[28:04](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1684s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[27:58](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1678s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -123,7 +123,7 @@ Strong's Hebrew dictionary
 - No man shall buy you: No man was able to redeem us or come and purchase us back. The person that was able to redeem us is Christ. He's the one that purchased us back with his blood.
 
 
-**[Jeremiah 16:13-15](/bible/jeremiah/16#v13)**  *[[31:38](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1898s)]*
+**[Jeremiah 16:13-15](/bible/jeremiah/16#v13)**  *[[31:44](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=1904s)]*
 
 > <sup>[13](/bible/jeremiah/16#v13)</sup> Therefore will I cast you out of this land into a land that ye know not, neither ye nor your fathers; and there shall ye serve other gods day and night; where I will not shew you favour.
 
@@ -140,7 +140,7 @@ Strong's Hebrew dictionary
 - The land of the north: The land of the north is talking about North America. Why is North America referred to as Egypt? Because it's the place of oppression. That's what America was built on, on slavery. Not just any regular slavery, but the enslavement of the children of Israel. So it's no longer going to be said that God delivered the children of Israel from ancient Egypt, but the Lord liveth that deliver the children of Israel from modern day Egypt.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[34:38](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2078s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[34:46](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2086s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -161,9 +161,9 @@ Strong's Hebrew dictionary
 - Sodom and Egypt: This place is also spiritually called Egypt. So when Moses said they going to go into Egypt again with ships, he's talking about a land of captivity that is spiritual Egypt.
 
 
-*[[40:37](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2437s)]* **The eye on the dollar** — Now when you look at Egypt, that's the all-seeing eye of Ra. America got the same thing. In the back of the dollar you got the pyramid, and you got the all-seeing eye of Ra above the pyramid. This is not coincidence. It's something symbolic behind everything he does.
+*[[40:28](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2428s)]* **The eye on the dollar** — Now when you look at Egypt, that's the all-seeing eye of Ra. America got the same thing. In the back of the dollar you got the pyramid, and you got the all-seeing eye of Ra above the pyramid. This is not coincidence. It's something symbolic behind everything he does.
 
-**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[41:58](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2518s)]*
+**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[42:00](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2520s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -191,23 +191,23 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 </div>
 
 
-*[[46:33](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2793s)]* **The obelisk** — That right there is a literal obelisk. It represents power. In Washington DC they got the obelisk. So this place is spiritually Egypt. This is the new Egypt, modern day Egypt that we are living in.
+*[[47:03](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2823s)]* **The obelisk** — That right there is a literal obelisk. It represents power. In Washington DC they got the obelisk. So this place is spiritually Egypt. This is the new Egypt, modern day Egypt that we are living in.
 
-**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[48:34](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2914s)]*
+**[Deuteronomy 28:29](/bible/deuteronomy/28#v29)**  *[[48:38](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2918s)]*
 
 > <sup>[29](/bible/deuteronomy/28#v29)</sup> And thou shalt grope at noonday, as the blind gropeth in darkness, and thou shalt not prosper in thy ways: and thou shalt be only oppressed and spoiled evermore, and no man shall save thee.
 
 - Only oppressed and spoiled evermore: The Bible says that we going to always be oppressed, because Egypt is about oppression. So my question is this: are we being oppressed today? Do our people think they are being oppressed today? They don't.
 
 
-**[Isaiah 59:13](/bible/isaiah/59#v13)**  *[[49:39](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=2979s)]*
+**[Isaiah 59:13](/bible/isaiah/59#v13)**  *[[50:34](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3034s)]*
 
 > <sup>[13](/bible/isaiah/59#v13)</sup> In transgressing and lying against the Lord, and departing away from our God, speaking oppression and revolt, conceiving and uttering from the heart words of falsehood.
 
 - Speaking oppression and revolt: This is what we do. We speak in oppression and revolt.
 
 
-**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[51:44](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3104s)]*
+**[Leviticus 26:17](/bible/leviticus/26#v17)**  *[[51:49](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3109s)]*
 
 > <sup>[17](/bible/leviticus/26#v17)</sup> And I will set my face against you, and ye shall be slain before your enemies: they that hate you shall reign over you; and ye shall flee when none pursueth you.
 
@@ -216,7 +216,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 
 *[[53:20](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3200s)]* **When was America great?** — When was America great for the slaves? Was it when they wrote the Constitution and they said all men is created equal? We were three fifths of a man. We were slaves. The Constitution that was written was for Europeans. That's why they had civil rights, because you had to fight for rights. They signed the Emancipation Proclamation, but then they put a clause inside there saying, we could still make you a slave if you break any law. So were we really free? We were never really free.
 
-*[[56:57](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3417s)]* What Lyndon B. Johnson did with them trinkets that he gave black people, it helped destroy the so-called black community, because it broke up the household. They say in order for you to collect Section 8, help from us, you cannot have a man in the house. Well, guess what, Trump taking away all of that.
+*[[57:05](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3425s)]* What Lyndon B. Johnson did with them trinkets that he gave black people, it helped destroy the so-called black community, because it broke up the household. They say in order for you to collect Section 8, help from us, you cannot have a man in the house. Well, guess what, Trump taking away all of that.
 
 **[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[58:06](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3486s)]*
 
@@ -225,7 +225,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - Trust in oppression: The reason why a lot of our people don't see the oppression is because oppression have become a norm. It's normal to grow up in the hood and live in them conditions. You don't see nothing wrong with brothers leaving school and going straight to prison. The oppression that you trust in is America. America is the oppressor.
 
 
-**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[1:00:40](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3640s)]*
+**[Isaiah 14:4](/bible/isaiah/14#v4)**  *[[1:00:44](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3644s)]*
 
 > <sup>[4](/bible/isaiah/14#v4)</sup> That thou shalt take up this proverb against the king of Babylon, and say, How hath the oppressor ceased! the golden city ceased!
 
@@ -236,7 +236,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - The golden city ceased: The golden city is the great city, is America.
 
 
-**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[1:02:59](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3779s)]*
+**[Isaiah 30:12](/bible/isaiah/30#v12)**  *[[1:03:00](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3780s)]*
 
 > <sup>[12](/bible/isaiah/30#v12)</sup> Wherefore thus saith the Holy One of Israel, Because ye despise this word, and trust in oppression and perverseness, and stay thereon:
 
@@ -245,7 +245,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - And perverseness: Our people trust in perverseness. Perverseness is the culture that we call black culture, that we call hip-hop culture. It's all built on sex, murder, perverseness.
 
 
-**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[1:05:58](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3958s)]*
+**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[1:06:01](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=3961s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -260,14 +260,14 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - The shadow of Egypt: So what the shadow of Egypt is called? Oppression. We trust in oppression, which is the shadow of Egypt, which is America.
 
 
-**[Isaiah 30:27](/bible/isaiah/30#v27)**  *[[1:09:14](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4154s)]*
+**[Isaiah 30:27](/bible/isaiah/30#v27)**  *[[1:09:22](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4162s)]*
 
 > <sup>[27](/bible/isaiah/30#v27)</sup> Behold, the name of the Lord cometh from far, burning with his anger, and the burden thereof is heavy: his lips are full of indignation, and his tongue as a devouring fire:
 
 - The name of the Lord cometh from far: This is talking about Christ. So this is a future prophecy, let you know this is talking about the future Egypt also, not just ancient Egypt.
 
 
-*[[1:09:55](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4195s)]* To serve a religion of the people that oppress you and enslave you, guess what, you trusting in oppression. The people that enslave you and murder you, they set up your God. They tell you what to worship.
+*[[1:09:58](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4198s)]* To serve a religion of the people that oppress you and enslave you, guess what, you trusting in oppression. The people that enslave you and murder you, they set up your God. They tell you what to worship.
 
 **[Isaiah 19:13](/bible/isaiah/19#v13)**  *[[1:11:29](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4289s)]*
 
@@ -278,7 +278,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - The stay of the tribes thereof: Even the 12 tribes that live in here in America. You have been deceived to trust in oppression.
 
 
-**[Wisdom of Solomon 14:21-22](/bible/wisdom-of-solomon/14#v21)**  *[[1:12:23](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4343s)]*
+**[Wisdom of Solomon 14:21-22](/bible/wisdom-of-solomon/14#v21)**  *[[1:12:27](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4347s)]*
 
 > <sup>[21](/bible/wisdom-of-solomon/14#v21)</sup> And this was an occasion to deceive the world: for men, serving either calamity or tyranny, did ascribe unto stones and stocks the incommunicable name.
 
@@ -306,7 +306,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - To be subject to payments: If you got to make payments, guess what, that's a curse. You got to pay the light bill, the water bill, all that stuff, rent, taxes. You are in captivity.
 
 
-**[Wisdom of Solomon 14:23-27](/bible/wisdom-of-solomon/14#v23)**  *[[1:20:09](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4809s)]*
+**[Wisdom of Solomon 14:23-27](/bible/wisdom-of-solomon/14#v23)**  *[[1:21:02](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=4862s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/14#v23)</sup> For whilst they slew their children in sacrifices, or used secret ceremonies, or made revellings of strange rites;
 
@@ -331,7 +331,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - The worshipping of idols: What idol we worship today? Christianity. All the plagues and all the stuff that happened from worshiping idols, the homosexuality, the woman ruling over men, the disorder in marriages, all of that come from worshiping idols.
 
 
-**[Isaiah 28:14-15](/bible/isaiah/28#v14)**  *[[1:24:54](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5094s)]*
+**[Isaiah 28:14-15](/bible/isaiah/28#v14)**  *[[1:24:56](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5096s)]*
 
 > <sup>[14](/bible/isaiah/28#v14)</sup> Wherefore hear the word of the Lord, ye scornful men, that rule this people which is in Jerusalem.
 
@@ -344,7 +344,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 - It shall not come unto us: That's what these leaders think.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:27:35](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5255s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:27:39](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5259s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -353,7 +353,7 @@ Reading from An article about the eye of Ra  *[[44:58](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5331s)]*
+Reading from The Fourth Part of the World  *[[1:28:48](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5328s)]*
 
 > An astonishing epic of global discovery, imperial ambition, and the birth of America. The Fourth Part of the World.
 
@@ -362,7 +362,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 </div>
 
 
-**[Habakkuk 2:5](/bible/habakkuk/2#v5)**  *[[1:29:56](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5396s)]*
+**[Habakkuk 2:5](/bible/habakkuk/2#v5)**  *[[1:29:59](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5399s)]*
 
 > <sup>[5](/bible/habakkuk/2#v5)</sup> Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:
 
@@ -371,7 +371,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Neither keepeth at home: He don't stay in his own country.
 
 
-**[Wisdom of Solomon 1:13-16](/bible/wisdom-of-solomon/1#v13)**  *[[1:32:01](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5521s)]*
+**[Wisdom of Solomon 1:13-16](/bible/wisdom-of-solomon/1#v13)**  *[[1:32:14](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5534s)]*
 
 > <sup>[13](/bible/wisdom-of-solomon/1#v13)</sup> For God made not death: neither hath he pleasure in the destruction of the living.
 
@@ -392,23 +392,23 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Made a covenant with it: All of us that make a covenant with death and trust in oppression, you going to come to nought.
 
 
-*[[1:37:13](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5833s)]* **The covenant with death** — It all started in the 60s, 65, when they gave us certain rights and so forth. That's when we made that covenant with them. Our leaders went and made a covenant with them for these bull crap rights that you got today. It's only been 60 years, and look at the condition of our people. Have anything changed? No. The Bible says we will always be oppressed. The oppression never stop. Just that you turn your eyes away from it.
+*[[1:37:34](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=5854s)]* **The covenant with death** — It all started in the 60s, 65, when they gave us certain rights and so forth. That's when we made that covenant with them. Our leaders went and made a covenant with them for these bull crap rights that you got today. It's only been 60 years, and look at the condition of our people. Have anything changed? No. The Bible says we will always be oppressed. The oppression never stop. Just that you turn your eyes away from it.
 
-**[Micah 2:10](/bible/micah/2#v10)**  *[[1:41:26](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6086s)]*
+**[Micah 2:10](/bible/micah/2#v10)**  *[[1:41:29](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6089s)]*
 
 > <sup>[10](/bible/micah/2#v10)</sup> Arise ye, and depart; for this is not your rest: because it is polluted, it shall destroy you, even with a sore destruction.
 
 - This is not your rest: For the last 60 years you was under the illusion of inclusion. This place is not a place for you to rest. This place is built on oppression.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:42:15](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6135s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:42:18](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6138s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - In their affliction they will seek me early: So God is turning up affliction. He put a wolf in office. Before, we was dealing with foxes. The foxes is here to destroy us too. That's the Democrats. They hate us too, but they not vocal with it. God want us to wake up and understand that this is the land of oppression.
 
 
-**[Isaiah 32:6-7](/bible/isaiah/32#v6)**  *[[1:43:42](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6222s)]*
+**[Isaiah 32:6-7](/bible/isaiah/32#v6)**  *[[1:43:53](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6233s)]*
 
 > <sup>[6](/bible/isaiah/32#v6)</sup> For the vile person will speak villany, and his heart will work iniquity, to practise hypocrisy, and to utter error against the Lord, to make empty the soul of the hungry, and he will cause the drink of the thirsty to fail.
 
@@ -421,7 +421,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - He deviseth wicked devices: The Section 8 where they kick the father out of the house. That's evil. It was meant to destroy black people.
 
 
-**[Isaiah 32:9-10](/bible/isaiah/32#v9)**  *[[1:46:27](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6387s)]*
+**[Isaiah 32:9-10](/bible/isaiah/32#v9)**  *[[1:46:51](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6411s)]*
 
 > <sup>[9](/bible/isaiah/32#v9)</sup> Rise up, ye women that are at ease; hear my voice, ye careless daughters; give ear unto my speech.
 
@@ -445,7 +445,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - I will reprove thee: How God going to correct the so-called white man? He's sending plagues here to America. So he said, I'm going to reprove you by sending plagues, and I'm going to raise up my sons and set them in order. You see them storms, them tornadoes. What you think that is?
 
 
-**[Isaiah 19:22](/bible/isaiah/19#v22)**  *[[1:54:41](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6881s)]*
+**[Isaiah 19:22](/bible/isaiah/19#v22)**  *[[1:54:45](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6885s)]*
 
 > <sup>[22](/bible/isaiah/19#v22)</sup> And the Lord shall smite Egypt: he shall smite and heal it: and they shall return even to the Lord, and he shall be intreated of them, and shall heal them.
 
@@ -454,14 +454,14 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - He shall smite and heal it: Why is he going to heal it? Because as Egypt being smitten, who is here also in Egypt? The Israelites. The it that he healing here is the 12 tribes.
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:56:33](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6993s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:56:38](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=6998s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - In their affliction they will seek me early: So God is going to allow bad things to happen here in America, and it's going to happen for us to turn to him. Christ said, listen, you got to be willing to suffer for his teachings. You just got to pray, brothers and sisters, that you overcome. You don't give up.
 
 
-*[[1:59:15](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7155s)]* **The American dream** — The American dream is a nightmare. I thinking I come in here for the American dream. The Lord said, nah, I'm sending you to America to learn this gospel and to tear down Babylon. The Most High sent a prophet from a little island to Babylon to tear this place down. I understand my calling. All you men got to understand your calling.
+*[[1:59:58](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7198s)]* **The American dream** — The American dream is a nightmare. I thinking I come in here for the American dream. The Lord said, nah, I'm sending you to America to learn this gospel and to tear down Babylon. The Most High sent a prophet from a little island to Babylon to tear this place down. I understand my calling. All you men got to understand your calling.
 
 **[2 Esdras 15:10-12](/bible/2-esdras/15#v10)**  *[[2:01:32](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7292s)]*
 
@@ -478,7 +478,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - With the plague and punishment: The American dream is over. Them 60 years of you thinking the illusion of inclusion is over. America is the oppressor.
 
 
-**[2 Esdras 15:5-6](/bible/2-esdras/15#v5)**  *[[2:07:52](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7672s)]*
+**[2 Esdras 15:5-6](/bible/2-esdras/15#v5)**  *[[2:07:57](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7677s)]*
 
 > <sup>[5](/bible/2-esdras/15#v5)</sup> Behold, saith the Lord, I will bring plagues upon the world; the sword, famine, death, and destruction.
 
@@ -489,7 +489,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Their hurtful works are fulfilled: The hurtful works of America is fulfilled.
 
 
-**[2 Esdras 15:8](/bible/2-esdras/15#v8)**  *[[2:08:19](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7699s)]*
+**[2 Esdras 15:8](/bible/2-esdras/15#v8)**  *[[2:08:59](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7739s)]*
 
 > <sup>[8](/bible/2-esdras/15#v8)</sup> I will hold my tongue no more as touching their wickedness, which they profanely commit, neither will I suffer them in those things, in which they wickedly exercise themselves: behold, the innocent and righteous blood crieth unto me, and the souls of the just complain continually.
 
@@ -498,7 +498,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - The innocent and righteous blood crieth unto me: A climate is being created for them to murder us here in America, in Egypt.
 
 
-**[Revelation 6:9-11](/bible/revelation/6#v9)**  *[[2:10:10](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7810s)]*
+**[Revelation 6:9-11](/bible/revelation/6#v9)**  *[[2:10:14](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7814s)]*
 
 > <sup>[9](/bible/revelation/6#v9)</sup> And when he had opened the fifth seal, I saw under the altar the souls of them that were slain for the word of God, and for the testimony which they held:
 
@@ -515,7 +515,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Should be fulfilled: There's a number of brothers got to die here in Babylon. Once that number is fulfilled, it's a wrap.
 
 
-**[Revelation 18:24](/bible/revelation/18#v24)**  *[[2:13:02](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7982s)]*
+**[Revelation 18:24](/bible/revelation/18#v24)**  *[[2:13:08](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=7988s)]*
 
 > <sup>[24](/bible/revelation/18#v24)</sup> And in her was found the blood of prophets, and of saints, and of all that were slain upon the earth.
 
@@ -529,7 +529,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Ye holy apostles and prophets: The apostles and prophets, they are here in spiritual Egypt. Those of you all I say, yes, that's me, I'm a prophet, that's you.
 
 
-**[2 Esdras 15:11](/bible/2-esdras/15#v11)**  *[[2:16:06](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8166s)]*
+**[2 Esdras 15:11](/bible/2-esdras/15#v11)**  *[[2:16:20](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8180s)]*
 
 > <sup>[11](/bible/2-esdras/15#v11)</sup> But I will bring them with a mighty hand and a stretched out arm, and smite Egypt with plagues, as before, and will destroy all the land thereof.
 
@@ -547,7 +547,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Your destruction is at hand: Destruction coming to every last one of them.
 
 
-**[2 Esdras 16:5](/bible/2-esdras/16#v5)**  *[[2:18:36](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8316s)]*
+**[2 Esdras 16:5](/bible/2-esdras/16#v5)**  *[[2:18:55](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8335s)]*
 
 > <sup>[5](/bible/2-esdras/16#v5)</sup> Plagues are sent unto you, and what is he that may drive them away?
 
@@ -561,14 +561,14 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - The mighty Lord sendeth the plagues: Christ sent the plagues on the earth. What is them plagues? War, destruction, all these things you see taking place in the world today.
 
 
-**[2 Esdras 16:13](/bible/2-esdras/16#v13)**  *[[2:21:26](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8486s)]*
+**[2 Esdras 16:13](/bible/2-esdras/16#v13)**  *[[2:21:23](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8483s)]*
 
 > <sup>[13](/bible/2-esdras/16#v13)</sup> For strong is his right hand that bendeth the bow, his arrows that he shooteth are sharp, and shall not miss, when they begin to be shot into the ends of the world.
 
 - His arrows that he shooteth are sharp: That's the plagues.
 
 
-**[Matthew 24:6-8](/bible/matthew/24#v6)**  *[[2:22:31](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8551s)]*
+**[Matthew 24:6-8](/bible/matthew/24#v6)**  *[[2:22:37](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=8557s)]*
 
 > <sup>[6](/bible/matthew/24#v6)</sup> And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet.
 
@@ -618,7 +618,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Partly strong, and partly broken: Because they have mixed themselves with all nations here, and that's going to cause civil war. It's going to happen again.
 
 
-**[Revelation 16:10-11](/bible/revelation/16#v10)**  *[[2:31:21](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9081s)]*
+**[Revelation 16:10-11](/bible/revelation/16#v10)**  *[[2:31:27](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9087s)]*
 
   Precepts:
   - **[Revelation 16:1](/bible/revelation/16#v1)**
@@ -672,14 +672,14 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - To slay the third part of men: To bring into destruction of America.
 
 
-**[Revelation 7:3](/bible/revelation/7#v3)**  *[[2:39:52](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9592s)]*
+**[Revelation 7:3](/bible/revelation/7#v3)**  *[[2:40:27](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9627s)]*
 
 > <sup>[3](/bible/revelation/7#v3)</sup> Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads.
 
 - Till we have sealed the servants of our God: That's us here in America. The elect have to be sealed. This is the top G's, them 144,000. You want to be a leader, you going to suffer.
 
 
-**[2 Esdras 15:13](/bible/2-esdras/15#v13)**  *[[2:41:59](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9719s)]*
+**[2 Esdras 15:13](/bible/2-esdras/15#v13)**  *[[2:42:02](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9722s)]*
 
 > <sup>[13](/bible/2-esdras/15#v13)</sup> They that till the ground shall mourn: for their seeds shall fail through the blasting and hail, and with a fearful constellation.
 
@@ -688,7 +688,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - A fearful constellation: So what is that fearful constellation?
 
 
-**[Matthew 24:29](/bible/matthew/24#v29)**  *[[2:42:44](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9764s)]*
+**[Matthew 24:29](/bible/matthew/24#v29)**  *[[2:42:54](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9774s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -697,7 +697,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - The powers of the heavens shall be shaken: The governments going to be shaken.
 
 
-**[Revelation 16:2-4](/bible/revelation/16#v2)**  *[[2:44:00](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9840s)]*
+**[Revelation 16:2-4](/bible/revelation/16#v2)**  *[[2:44:32](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=9872s)]*
 
 > <sup>[2](/bible/revelation/16#v2)</sup> And the first went, and poured out his vial upon the earth; and there fell a noisome and grievous sore upon the men which had the mark of the beast, and upon them which worshipped his image.
 
@@ -712,7 +712,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - And they became blood: All these plagues is the plagues that God put on Egypt.
 
 
-**[Revelation 8:7-11](/bible/revelation/8#v7)**  *[[2:47:10](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10030s)]*
+**[Revelation 8:7-11](/bible/revelation/8#v7)**  *[[2:49:34](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10174s)]*
 
 > <sup>[7](/bible/revelation/8#v7)</sup> The first angel sounded, and there followed hail and fire mingled with blood, and they were cast upon the earth: and the third part of trees was burnt up, and all green grass was burnt up.
 
@@ -737,7 +737,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - Many men died of the waters: These is plagues that God brought on Egypt, and he's bringing on modern day Egypt today.
 
 
-**[Isaiah 19:5-6](/bible/isaiah/19#v5)**  *[[2:51:35](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10295s)]*
+**[Isaiah 19:5-6](/bible/isaiah/19#v5)**  *[[2:51:56](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10316s)]*
 
 > <sup>[5](/bible/isaiah/19#v5)</sup> And the waters shall fail from the sea, and the river shall be wasted and dried up.
 
@@ -748,28 +748,28 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 - The brooks of defence shall be emptied: Them reservoirs that they store their water.
 
 
-**[Isaiah 19:8](/bible/isaiah/19#v8)**  *[[2:53:04](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10384s)]*
+**[Isaiah 19:8](/bible/isaiah/19#v8)**  *[[2:53:34](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10414s)]*
 
 > <sup>[8](/bible/isaiah/19#v8)</sup> The fishers also shall mourn, and all they that cast angle into the brooks shall lament, and they that spread nets upon the waters shall languish.
 
 - The fishers also shall mourn: All the fishes in the sea shall die. He's bringing the same plagues that he put on ancient Egypt to modern day Egypt also.
 
 
-**[2 Esdras 5:7](/bible/2-esdras/5#v7)**  *[[2:54:24](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10464s)]*
+**[2 Esdras 5:7](/bible/2-esdras/5#v7)**  *[[2:54:58](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10498s)]*
 
 > <sup>[7](/bible/2-esdras/5#v7)</sup> And the Sodomitish sea shall cast out fish, and make a noise in the night, which many have not known: but they shall all hear the voice thereof.
 
 - The Sodomitish sea shall cast out fish: It's talking about America, which spiritually is called Sodom. There will be nuclear bombs that will fall on the waters, and the waters will become polluted.
 
 
-**[2 Esdras 15:11](/bible/2-esdras/15#v11)**  *[[2:55:54](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10554s)]*
+**[2 Esdras 15:11](/bible/2-esdras/15#v11)**  *[[2:55:59](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10559s)]*
 
 > <sup>[11](/bible/2-esdras/15#v11)</sup> But I will bring them with a mighty hand and a stretched out arm, and smite Egypt with plagues, as before, and will destroy all the land thereof.
 
 - Smite Egypt with plagues, as before: There will be war, there will be famine, there will be civil war, there will be sicknesses. He going to smite this place, and he's going to heal it, heal us. A lot of you all comfortable. This is not your rest. This is the place of oppression.
 
 
-**[Baruch 4:30-32](/bible/baruch/4#v30)**  *[[2:57:16](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10636s)]*
+**[Baruch 4:30-32](/bible/baruch/4#v30)**  *[[2:57:27](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10647s)]*
 
 > <sup>[30](/bible/baruch/4#v30)</sup> Take a good heart, O Jerusalem: for he that gave thee that name will comfort thee.
 
@@ -797,7 +797,7 @@ Reading from The Fourth Part of the World  *[[1:28:51](https://www.youtube.com/w
 
 ## In Closing
 
-*[[3:02:41](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10961s)]* Brothers and sisters, I shut it down. Shalom. Most High and Christ blessed.
+*[[3:02:37](https://www.youtube.com/watch?v=9FCZx9l8S-Q&t=10957s)]* Brothers and sisters, I shut it down. Shalom. Most High and Christ blessed.
 
 ---
 

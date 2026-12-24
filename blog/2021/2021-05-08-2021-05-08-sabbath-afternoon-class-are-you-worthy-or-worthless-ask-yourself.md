@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 
 ## Introduction
 
-*[[6:01](https://www.youtube.com/watch?v=0GcNu40hXSw&t=361s)]* Shalom Israel. Most High Christ bless you all. Happy Sabbath. All praises to be here in Dallas once again. Get an opportunity to keep the Sabbath with you all. I pray the Most High's blessing you all mightily. Stay strong in the Lord and the power. So, today's class is entitled worthy or worthless. Yeah, or ask yourself. Right, ask yourself. Are you worthy of the kingdom or are you worthless? Are you of no use to God? Here's a saying, if you can't be used, you're useless. God is going to use you. You're going to be used as an example on what to do or what not to do. But know for certain you're going to be used, all right? Let's begin.
+*[[6:48](https://www.youtube.com/watch?v=0GcNu40hXSw&t=408s)]* Shalom Israel. Most High Christ bless you all. Happy Sabbath. All praises to be here in Dallas once again. Get an opportunity to keep the Sabbath with you all. I pray the Most High's blessing you all mightily. Stay strong in the Lord and the power. So, today's class is entitled worthy or worthless. Yeah, or ask yourself. Right, ask yourself. Are you worthy of the kingdom or are you worthless? Are you of no use to God? Here's a saying, if you can't be used, you're useless. God is going to use you. You're going to be used as an example on what to do or what not to do. But know for certain you're going to be used, all right? Let's begin.
 
 ## Scriptures Opened
 
-**[1 John 3:1](/bible/1-john/3#v1)**  *[[7:10](https://www.youtube.com/watch?v=0GcNu40hXSw&t=430s)]*
+**[1 John 3:1](/bible/1-john/3#v1)**  *[[7:46](https://www.youtube.com/watch?v=0GcNu40hXSw&t=466s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 
 - Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: Well, first of there's only one and true God. He's our God. To hell with the other nations. They don't have anything. We got the God that parted the sea for us, that killed the firstborn of Egypt for us. That redeemed us out of this captivity. And guess what? We're his sons. In being called the son of God, we inherit everything that goes along with it.
 
 
-**[Deuteronomy 7:6-8](/bible/deuteronomy/7#v6)**  *[[8:48](https://www.youtube.com/watch?v=0GcNu40hXSw&t=528s)]*
+**[Deuteronomy 7:6-8](/bible/deuteronomy/7#v6)**  *[[9:02](https://www.youtube.com/watch?v=0GcNu40hXSw&t=542s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 - he would keep the oath which he had sworn unto your fathers: He made a promise. He made a oath. God don't have to make no oath for nobody. We are the greatest thing God ever created on Earth to be on this Earth right now. The Israelite man. Outside of his son Jesus the Christ. And this Earth is only standing because of us. This Earth exists only for us.
 
 
-**[1 John 3:1-3](/bible/1-john/3#v1)**  *[[12:12](https://www.youtube.com/watch?v=0GcNu40hXSw&t=732s)]*
+**[1 John 3:1-3](/bible/1-john/3#v1)**  *[[12:57](https://www.youtube.com/watch?v=0GcNu40hXSw&t=777s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 
@@ -66,7 +66,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 - every man that hath this hope in him purifieth himself: So every man that have this hope in him will purify himself. He'll get right, will start applying his commandments. Then purify yourself, plain and simple. This Bible's not hard.
 
 
-**[John 1:12](/bible/john/1#v12)**  *[[18:38](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1118s)]*
+**[John 1:12](/bible/john/1#v12)**  *[[18:42](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1122s)]*
 
 > <sup>[12](/bible/john/1#v12)</sup> But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
     The love of Christ will constrain us. Constrain means to what? We become a prisoner of him. The love of Christ will constrain us that we no longer live to our will. God said, "I'm going to send my son to die for you that you don't have to die for yourself. Because I'm looking for a death to appease my wrath. So, I'm going to send my son who didn't do anything to die so you have a chance to live." But in that now what you have to do is do what he tells you to do. But if you don't want that the next death is you. You got to die for yourself. They that live shall henceforth not live unto themselves. You don't have free will. But if you want to be called a son of God, there's no free will. One mind, one accord, as it is written.
 
 
-**[John 1:12-13](/bible/john/1#v12)**  *[[21:10](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1270s)]*
+**[John 1:12-13](/bible/john/1#v12)**  *[[21:58](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1318s)]*
 
 > <sup>[12](/bible/john/1#v12)</sup> But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 - He's already given it to you. God want us to have the kingdom. He gave it to us. You just got to do it. He that endureth to the end, the same shall be saved. You just got to endure. But of God, by God's will you was born.
 
 
-**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[25:34](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1534s)]*
+**[Jeremiah 1:5](/bible/jeremiah/1#v5)**  *[[25:56](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1556s)]*
 
 > <sup>[5](/bible/jeremiah/1#v5)</sup> Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.
 
@@ -103,14 +103,14 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 - I ordained thee a prophet unto the nations: He ordained him to be a prophet unto the nations. That was by God's will he was here.
 
 
-**[Jeremiah 1:7](/bible/jeremiah/1#v7)**  *[[26:25](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1585s)]*
+**[Jeremiah 1:7](/bible/jeremiah/1#v7)**  *[[27:08](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1628s)]*
 
 > <sup>[7](/bible/jeremiah/1#v7)</sup> But the Lord said unto me, Say not, I am a child: for thou shalt go to all that I shall send thee, and whatsoever I command thee thou shalt speak.
 
 - Say not, I am a child: Listen, I chose you. And then man's mind come back and said, "Oh, but I'm a child." He said, "Man, I told you, I just ordained you. Before you was born, I knew you. I already told you, I picked you. You're here by my will." What is he telling him to do? Now that I chose you to be a son of God, go to work. I don't care if you fold flyers, if you sweep a floor, if you sew a fringe, if you make a garment, whatever you do, put your brick in. He didn't hire you so you do nothing. Cuz if you can't be used, he will discard any one of us. Do something to bring about this kingdom. But you better not sit here stagnant. I could be the least of them, but I'm still a son of God. I want to be his son. Or you could be a bastard.
 
 
-**[Jeremiah 1:9-10](/bible/jeremiah/1#v9)**  *[[28:47](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1727s)]*
+**[Jeremiah 1:9-10](/bible/jeremiah/1#v9)**  *[[29:04](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1744s)]*
 
 > <sup>[9](/bible/jeremiah/1#v9)</sup> Then the Lord put forth his hand, and touched my mouth. And the Lord said unto me, Behold, I have put my words in thy mouth.
 
@@ -123,7 +123,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 - to root out, and to pull down, and to destroy: He said, "That's why I made you my son, because I want you to destroy. I want you to pull down." We're going to pull down doctrines and lies, Christianity and Catholicism and politics and rap and all the crap out there. And we're going to plant God's seed on this earth. Bring back his kingdom. That's our job. So, to be called the sons of God, this is what he's calling us to do.
 
 
-**[Hebrews 3:1-4](/bible/hebrews/3#v1)**  *[[30:31](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1831s)]*
+**[Hebrews 3:1-4](/bible/hebrews/3#v1)**  *[[31:33](https://www.youtube.com/watch?v=0GcNu40hXSw&t=1893s)]*
 
 > <sup>[1](/bible/hebrews/3#v1)</sup> Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;
 
@@ -144,9 +144,9 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 - he that built all things is God: But we all give always honor and glory to the most high God. So in this time period we're set for a job. Our job is to build Christ's kingdom. If we understand the calling that we have that we're here to build, the one thing you don't want to do is be counterproductive to this building. You don't want to be in here breaking bread and in your mind you have ulterior motives. You're full of strife, envy, hatred, sowing discord. Man, you're breaking bread, you're eating damnation to yourself, not discerning the Lord's body.
 
 
-*[[35:28](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2128s)]* **Breaking bread** — People don't understand what that breaking of bread really means. What you're saying when you break bread and drink wine you're putting remembrance that Christ died. Christ died for what purpose? For the sins of the people and to gather together the 12 tribes of Israel. So every time you break bread you're saying that you signed up for the same thing. But if you sit here and you break bread but internally you have another plan or something's going around your mind that's contrary to what he's building you're a heretic.
+*[[35:24](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2124s)]* **Breaking bread** — People don't understand what that breaking of bread really means. What you're saying when you break bread and drink wine you're putting remembrance that Christ died. Christ died for what purpose? For the sins of the people and to gather together the 12 tribes of Israel. So every time you break bread you're saying that you signed up for the same thing. But if you sit here and you break bread but internally you have another plan or something's going around your mind that's contrary to what he's building you're a heretic.
 
-**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[36:15](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2175s)]*
+**[1 Corinthians 11:19](/bible/1-corinthians/11#v19)**  *[[36:31](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2191s)]*
 
 > <sup>[19](/bible/1-corinthians/11#v19)</sup> For there must be also heresies among you, that they which are approved may be made manifest among you.
 
@@ -155,7 +155,7 @@ tags: ["IUIC in the ClassRoom", "heaven-hell", "purpose", "sabbath"]
 
 <div class="reading">
 
-Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2175s)]*
+Reading from The word heresy, looked up on Google  *[[36:56](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2216s)]*
 
 > Heresy. Belief or opinion profoundly at odds with what is generally accepted.
 
@@ -168,14 +168,14 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 </div>
 
 
-**[Hebrews 3:4](/bible/hebrews/3#v4)**  *[[39:45](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2385s)]*
+**[Hebrews 3:4](/bible/hebrews/3#v4)**  *[[40:18](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2418s)]*
 
 > <sup>[4](/bible/hebrews/3#v4)</sup> For every house is builded by some man; but he that built all things is God.
 
 - he that built all things is God: And we always understand that God the true and only power who's our power. He's a God of Israel and none else.
 
 
-**[Joel 2:27](/bible/joel/2#v27)**  *[[40:27](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2427s)]*
+**[Joel 2:27](/bible/joel/2#v27)**  *[[41:05](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2465s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 
@@ -184,7 +184,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - I'm a son of God. This earth belongs to me under Christ. You guys are freaking mouse and tell me you're going to take over the nations. Man, you ain't taking over. You can't even put your foot down. You're afraid that she'll get upset. Esau want to kill us off and you worried about is her feelings are hurt. The Most High is not going to be able to use you. No. You're useless. You're worthless to him. He told Ezekiel don't even cry when she die. Now, mind you, I'm not telling you deal with your wife ill. Don't be stupid now. God will judge you.
 
 
-**[Matthew 16:16-19](/bible/matthew/16#v16)**  *[[44:47](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2687s)]*
+**[Matthew 16:16-19](/bible/matthew/16#v16)**  *[[45:04](https://www.youtube.com/watch?v=0GcNu40hXSw&t=2704s)]*
 
 > <sup>[16](/bible/matthew/16#v16)</sup> And Simon Peter answered and said, Thou art the Christ, the Son of the living God.
 >
@@ -207,7 +207,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - whatsoever thou shalt loose on earth shall be loosed in heaven: He's giving us authority.
 
 
-**[Luke 17:20-21](/bible/luke/17#v20)**  *[[50:09](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3009s)]*
+**[Luke 17:20-21](/bible/luke/17#v20)**  *[[51:05](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3065s)]*
 
 > <sup>[20](/bible/luke/17#v20)</sup> And when he was demanded of the Pharisees, when the kingdom of God should come, he answered them and said, The kingdom of God cometh not with observation:
 
@@ -220,7 +220,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - We get out of here as soon as we raise up 144,000 men. So it would behoove us to every chance you get to pass out a flyer, every chance you get to give the website, you'll bring it about. Our job is to hit that key number, 12,000 for every tribe. Whenever you sick and tired of this captivity, that's when you guys get out of here. So don't ask when it's a coming, ask what are you doing to bring it about. If we don't have the sense of urgency about this, we bring it about. We bring about our deliverance.
 
 
-**[Luke 9:1-3](/bible/luke/9#v1)**  *[[55:13](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3313s)]*
+**[Luke 9:1-3](/bible/luke/9#v1)**  *[[55:41](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3341s)]*
 
 > <sup>[1](/bible/luke/9#v1)</sup> Then he called his twelve disciples together, and gave them power and authority over all devils, and to cure diseases.
 
@@ -235,7 +235,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - Take nothing for your journey: He said he gave them power and authority. And then he says, "Don't worry about taking no scrip or journeys or staves or two coats a piece." You know, when you move with power and authority, you don't have to worry about those things. You're not going to move timid or afraid. He's telling you, "Believe that you're a son of God, and walk with that authority. Speak with that authority. Command with that authority. You're not going to deal ill with the people. You're not going to take advantage of them because you're a son of God, and you have no need to do that."
 
 
-**[Luke 9:6-7](/bible/luke/9#v6)**  *[[59:35](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3575s)]*
+**[Luke 9:6-7](/bible/luke/9#v6)**  *[[59:54](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3594s)]*
 
 > <sup>[6](/bible/luke/9#v6)</sup> And they departed, and went through the towns, preaching the gospel, and healing every where.
 
@@ -246,14 +246,14 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - Herod the tetrarch heard of all that was done by him: Herod heard all that Christ has did. What are some of the things Christ did? One in particular, he raised up the 12. He instructed them and sent them out to do the work. He sealed the word in these men and said, "Now, you got the power, too. You got the juice. Now, go out." We're making Bible prophecy come to life. Each woman cuz I keep on going to men. We had women.
 
 
-**[Acts 9:36](/bible/acts/9#v36)**  *[[1:01:14](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3674s)]*
+**[Acts 9:36](/bible/acts/9#v36)**  *[[1:01:52](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3712s)]*
 
 > <sup>[36](/bible/acts/9#v36)</sup> Now there was at Joppa a certain disciple named Tabitha, which by interpretation is called Dorcas: this woman was full of good works and almsdeeds which she did.
 
 - full of good works and almsdeeds which she did: So, you think the sisters wasn't laboring? She was full of good works. And she also did alms deeds. So, she was doing the work, giving back to helping what? Build.
 
 
-**[Acts 9:39-40](/bible/acts/9#v39)**  *[[1:02:13](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3733s)]*
+**[Acts 9:39-40](/bible/acts/9#v39)**  *[[1:02:48](https://www.youtube.com/watch?v=0GcNu40hXSw&t=3768s)]*
 
 > <sup>[39](/bible/acts/9#v39)</sup> Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and shewing the coats and garments which Dorcas made, while she was with them.
 
@@ -266,7 +266,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - Tabitha, arise. And she opened her eyes: In my mind, if I'm sitting there, I'm like, damn, she was really special. Peter came and if she wasn't all that, she wasn't worthy of being brought back. That's why it tells you about be careful of how you offend one of the little ones. Be careful. That person is chosen of God. It's better you have a millstone hung about your neck than you go to offend one of God's little ones.
 
 
-**[Luke 9:58-60](/bible/luke/9#v58)**  *[[1:08:25](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4105s)]*
+**[Luke 9:58-60](/bible/luke/9#v58)**  *[[1:08:45](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4125s)]*
 
 > <sup>[58](/bible/luke/9#v58)</sup> And Jesus said unto him, Foxes have holes, and birds of the air have nests; but the Son of man hath not where to lay his head.
 
@@ -281,7 +281,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - Let the dead bury their dead: He said, "Listen, the more urgent message or situation is go preach the kingdom. He's dead. He's gone. Let the dead bury the dead. But go do the work." Here's the point. It's not that if you have a family member, you don't bury them. That's not what it's alluding. It's stop making excuses for not doing the work. Go do the work.
 
 
-**[Acts 9:13-16](/bible/acts/9#v13)**  *[[1:13:39](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4419s)]*
+**[Acts 9:13-16](/bible/acts/9#v13)**  *[[1:14:02](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4442s)]*
 
 > <sup>[13](/bible/acts/9#v13)</sup> Then Ananias answered, Lord, I have heard by many of this man, how much evil he hath done to thy saints at Jerusalem:
 >
@@ -296,7 +296,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - For I will shew him how great things he must suffer for my name's sake: "I'mma show him. Listen, for all Paul you did, I'mma show him he going to suffer great things for this work." God said, "Listen, go thy way. Do what I said, I chose him."
 
 
-**[Luke 9:61-62](/bible/luke/9#v61)**  *[[1:15:21](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4521s)]*
+**[Luke 9:61-62](/bible/luke/9#v61)**  *[[1:15:31](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4531s)]*
 
 > <sup>[61](/bible/luke/9#v61)</sup> And another also said, Lord, I will follow thee; but let me first go bid them farewell, which are at home at my house.
 >
@@ -305,7 +305,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - No man, having put his hand to the plough, and looking back, is fit for the kingdom of God: Understand that. The minute you were given this understanding of who you are, that you are the sons of God, that you understand the will of God, that you are ordained of God, the day you understood that, do you understand you put your hand to that plow, right? I'm an Israelite and I got to keep the commandments. That's the day you put your hand to the plow. Now you start making excuses. God said, "You know what? You're worthless. I called you for a mission."
 
 
-**[Luke 10:1-2](/bible/luke/10#v1)**  *[[1:17:11](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4631s)]*
+**[Luke 10:1-2](/bible/luke/10#v1)**  *[[1:17:29](https://www.youtube.com/watch?v=0GcNu40hXSw&t=4649s)]*
 
 > <sup>[1](/bible/luke/10#v1)</sup> After these things the Lord appointed other seventy also, and sent them two and two before his face into every city and place, whither he himself would come.
 
@@ -320,7 +320,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - The harvest truly is great, but the labourers are few: The harvest is truly great. There's a great work, but there's only a few of us to do it. When I read few, what I read is there's no time to waste. As long as we in this captivity, there's no break. So, stop looking for rest. It's few, but guess what? We're special. For whatever reason, God in this time in this place chose us to do this great work. Some of us are meant to sit as the judges of the earth.
 
 
-**[Sirach 33:17-18](/bible/sirach/33#v17)**  *[[1:24:13](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5053s)]*
+**[Sirach 33:17-18](/bible/sirach/33#v17)**  *[[1:24:38](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5078s)]*
 
 > <sup>[17](/bible/sirach/33#v17)</sup> Consider that I laboured not for myself only, but for all them that seek learning.
 
@@ -335,7 +335,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - Consider that I laboured not for myself only: It says, "Consider you great men that you don't labor for yourself only but for all them that seek learning." So, there's no rest. There's no excuses. A sinful man always got an excuse. They're trying every chance to shut us down on every platform. But we know that they're kicking against the pricks. You can't stop this. We will hit the streets more. We will flood every city in every country. We are a cancer to you crackers. And we're metastasizing on your ass. Get you upset, you little red devil you. And all the rest of you mongrels.
 
 
-**[Acts 20:18](/bible/acts/20#v18)**  *[[1:28:03](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5283s)]*
+**[Acts 20:18](/bible/acts/20#v18)**  *[[1:29:07](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5347s)]*
 
 > <sup>[18](/bible/acts/20#v18)</sup> And when they were come to him, he said unto them, Ye know, from the first day that I came into Asia, after what manner I have been with you at all seasons,
 
@@ -346,7 +346,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
     That's the all seasons. So he says, "Preach the word. Be instant, ready, quick. In season, out of season. Whenever, wherever, you can get it." Reprove them, correct them. Rebuke them sharply, and then know how to exhort, how to raise them up. It's very easy to correct. They do something, find a precept on it, and go to it. But after you break them down, are you skilled enough to build them up? How to know when enough correction is done, now it's time to bring them back and help build them up. That's a skill. With all long-suffering and doctrine. With all long-suffering, being patient. But you're doing it according to the word of God, according to the laws of God. That's what the doctrine.
 
 
-**[Acts 20:20](/bible/acts/20#v20)**  *[[1:31:51](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5511s)]*
+**[Acts 20:20](/bible/acts/20#v20)**  *[[1:32:04](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5524s)]*
 
 > <sup>[20](/bible/acts/20#v20)</sup> And how I kept back nothing that was profitable unto you, but have shewed you, and have taught you publickly, and from house to house,
 
@@ -355,7 +355,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - have taught you publickly, and from house to house: "I taught you in the public openly before them. I wasn't ashamed of this thing." I'm not ashamed of who I am. You can't shame me. Oh, you're a black Hebrew. I'm an Israelite, damn it. Christ only died for me. Why you mad at me? I'm not going to be ashamed of that. I don't give a damn what you say, what you think.
 
 
-**[Acts 20:22-24](/bible/acts/20#v22)**  *[[1:33:23](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5603s)]*
+**[Acts 20:22-24](/bible/acts/20#v22)**  *[[1:33:21](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5601s)]*
 
 > <sup>[22](/bible/acts/20#v22)</sup> And now, behold, I go bound in the spirit unto Jerusalem, not knowing the things that shall befall me there:
 
@@ -370,14 +370,14 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - But none of these things move me: Paul was fire. I love this scripture. He said, "None of these things move me. Whatever." He said, "My life mean nothing to this ministry." He's a son of God.
 
 
-**[Acts 20:26](/bible/acts/20#v26)**  *[[1:36:52](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5812s)]*
+**[Acts 20:26](/bible/acts/20#v26)**  *[[1:37:37](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5857s)]*
 
 > <sup>[26](/bible/acts/20#v26)</sup> Wherefore I take you to record this day, that I am pure from the blood of all men.
 
 - I am pure from the blood of all men: "I take you to record to this day that I'm pure from the blood of all men. I'm not held guilty of nothing."
 
 
-**[Acts 20:28](/bible/acts/20#v28)**  *[[1:37:46](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5866s)]*
+**[Acts 20:28](/bible/acts/20#v28)**  *[[1:38:00](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5880s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -386,7 +386,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - which he hath purchased with his own blood: Which Christ has purchased with his blood. We are all purchased for a purpose. Do not let Christ have to say, "You wasn't worth it. You was not worth my purchase." There'll be weeping and gnashing of teeth in that day. He going to say, "I died and this is what I get? You worthless piece of nothing. Man, you a salt that lost its savor. You need to be trodden under foot." Either you going to be worthy or you going to be worthless.
 
 
-**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[1:38:36](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5916s)]*
+**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[1:39:25](https://www.youtube.com/watch?v=0GcNu40hXSw&t=5965s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 >
@@ -395,7 +395,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - I will spue thee out of my mouth: Right on point. He said, "Man, you're double-minded." He said, "If you're going to be cold, just be cold, damn it. But don't be that wishy-washy. I'm going to kill you anyway, but damn, at least be bold in your sin." How you playing the game for? Who are you fooling? You're not fooling nobody. You're crazy to walk around like that.
 
 
-**[Job 22:2-3](/bible/job/22#v2)**  *[[1:40:53](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6053s)]*
+**[Job 22:2-3](/bible/job/22#v2)**  *[[1:41:17](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6077s)]*
 
 > <sup>[2](/bible/job/22#v2)</sup> Can a man be profitable unto God, as he that is wise may be profitable unto himself?
 
@@ -406,7 +406,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - is it gain to him, that thou makest thy ways perfect: You're damn right it's gain to him that you make yourself righteous. It's gain to him because he sent you out to go do the work. He said, "I reap where I have not sown. What do you think this is, a free ride? You think I lent you a life so you don't do nothing? Kill him. Kill her." "I gave you life a purpose. I ordained you and you're giving me nothing back in return. Shame on you. Die." God said, "I'm not giving away the kingdom for nothing cuz you say you believe what you a Christian church." "Believe on Jesus and you get the kingdom." I'm saying Christianity is a hell of a drug. You think you could believe God and not keep the commandments? What manner of witchcraft is that? There's nothing worse than Christianity voodoo. That is the top white man voodoo.
 
 
-**[2 Timothy 4:7-8](/bible/2-timothy/4#v7)**  *[[1:44:47](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6287s)]*
+**[2 Timothy 4:7-8](/bible/2-timothy/4#v7)**  *[[1:45:27](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6327s)]*
 
 > <sup>[7](/bible/2-timothy/4#v7)</sup> I have fought a good fight, I have finished my course, I have kept the faith:
 
@@ -417,7 +417,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - Henceforth there is laid up for me a crown of righteousness: Listen to me. Y'all trust Esau. Cuz y'all will go to work and then on Friday, you expect him to give you a check. And you know he the biggest thief on Earth. But y'all trust that check is going to be there. You're going to tell him, "It's a black man that's going to come down from the sky and we're going to live forever?" Man, you stupid. If you don't believe that, but you believe Esau that has time and time again proven that he is the devil on Earth. Like he said, "I fought the fight. I kept the course. Henceforth, there's a crown."
 
 
-**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[1:46:55](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6415s)]*
+**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[1:47:43](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6463s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -426,7 +426,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - for instruction in righteousness: There's gain in you being righteous. That's the trade-off. Do what I'm saying so you guys don't have to do what the white man is saying. Because we do not love the most high God with all heart, mind, and soul. Therefore, you're going to go serve your enemies. He said, "Serve me. Be my son, son of God. You get all the authority, all the privileges, and all the perks. Or you stay in captivity."
 
 
-**[Matthew 7:16-19](/bible/matthew/7#v16)**  *[[1:48:45](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6525s)]*
+**[Matthew 7:16-19](/bible/matthew/7#v16)**  *[[1:49:29](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6569s)]*
 
 > <sup>[16](/bible/matthew/7#v16)</sup> Ye shall know them by their fruits. Do men gather grapes of thorns, or figs of thistles?
 >
@@ -441,21 +441,21 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - is hewn down, and cast into the fire: Why? Because it's unprofitable. It's unprofitable to him. Now, how do you become unprofitable?
 
 
-**[Matthew 7:15](/bible/matthew/7#v15)**  *[[1:50:41](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6641s)]*
+**[Matthew 7:15](/bible/matthew/7#v15)**  *[[1:51:05](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6665s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
 - Beware of false prophets: Beware of false prophets that come amongst you and give you a evil communication and corrupt your good manners. If you a son of God, you will have a spirit discernment. It says beware false prophets that will come amongst you and tell you, guess what, I got a new understanding. You can eat brisket on Passover. And you like, word, that's deep. It was a trick, dummy. You fell for it. So just look at his works.
 
 
-**[Matthew 3:10](/bible/matthew/3#v10)**  *[[1:52:15](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6735s)]*
+**[Matthew 3:10](/bible/matthew/3#v10)**  *[[1:53:11](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6791s)]*
 
 > <sup>[10](/bible/matthew/3#v10)</sup> And now also the axe is laid unto the root of the trees: therefore every tree which bringeth not forth good fruit is hewn down, and cast into the fire.
 
 - every tree which bringeth not forth good fruit is hewn down: So, we better make sure we bring forth good fruit. What's that good fruit again? The fruit of righteousness.
 
 
-**[Proverbs 12:12](/bible/proverbs/12#v12)**  *[[1:53:15](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6795s)]*
+**[Proverbs 12:12](/bible/proverbs/12#v12)**  *[[1:54:13](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6853s)]*
 
 > <sup>[12](/bible/proverbs/12#v12)</sup> The wicked desireth the net of evil men: but the root of the righteous yieldeth fruit.
 
@@ -464,21 +464,21 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 - the root of the righteous yieldeth fruit: But the root of the righteous will yield fruit.
 
 
-**[2 Timothy 4:3-4](/bible/2-timothy/4#v3)**  *[[1:54:16](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6856s)]*
+**[2 Timothy 4:3-4](/bible/2-timothy/4#v3)**  *[[1:55:14](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6914s)]*
 
 > <sup>[3](/bible/2-timothy/4#v3)</sup> For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;
 >
 > <sup>[4](/bible/2-timothy/4#v4)</sup> And they shall turn away their ears from the truth, and shall be turned unto fables.
 
 
-**[2 Timothy 3:1-2](/bible/2-timothy/3#v1)**  *[[1:55:11](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6911s)]*
+**[2 Timothy 3:1-2](/bible/2-timothy/3#v1)**  *[[1:56:01](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6961s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 >
 > <sup>[2](/bible/2-timothy/3#v2)</sup> For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,
 
 
-**[2 Timothy 3:5](/bible/2-timothy/3#v5)**  *[[1:56:08](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6968s)]*
+**[2 Timothy 3:5](/bible/2-timothy/3#v5)**  *[[1:56:18](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6978s)]*
 
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 
@@ -489,7 +489,7 @@ Reading from The word heresy, looked up on Google  *[[36:15](https://www.youtube
 
 ## In Closing
 
-*[[1:56:08](https://www.youtube.com/watch?v=0GcNu40hXSw&t=6968s)]* You know what? On that I say shalom. Hey, all praises to the most high. Pray you all received something from today's class.
+*[[1:56:53](https://www.youtube.com/watch?v=0GcNu40hXSw&t=7013s)]* You know what? On that I say shalom. Hey, all praises to the most high. Pray you all received something from today's class.
 
 ---
 

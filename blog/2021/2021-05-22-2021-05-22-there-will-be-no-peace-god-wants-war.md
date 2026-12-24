@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 
 ## Introduction
 
-*[[30:34](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=1834s)]* So let's jump right in. The reason why I'm going over this is because a lot of people are watching us. I even had a woman call and leave a long voicemail saying we need to pray for the people in the Middle East, we need to pray so that the war stops, because that's the Holy Land. And I'm like, sis, you need to watch more videos. You're lost, you're confused. God wants war. There's nothing, no one can do to stop this war. Nothing.
+*[[31:04](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=1864s)]* So let's jump right in. The reason why I'm going over this is because a lot of people are watching us. I even had a woman call and leave a long voicemail saying we need to pray for the people in the Middle East, we need to pray so that the war stops, because that's the Holy Land. And I'm like, sis, you need to watch more videos. You're lost, you're confused. God wants war. There's nothing, no one can do to stop this war. Nothing.
 
 ## Scriptures Opened
 
-*[[34:38](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2078s)]* **The bombing of Gaza, shown on screen** — What the news reporter was saying is they're destroying, they're making it so that they control the news. What news goes out is what they, the Israelis, want you to see. Because if you bomb the Palestinian news media, they can't tell you what's going on, and that's what you're seeing now: you're seeing controlled media reports. There's no prayer that you can do to stop this. This is what God wants. This is written in the Bible. This is how God operates. A lot of you come from Christianity, a lot of you come from religion, and there's no religion in the Bible. The Bible consists of prophecy, history and prophecy.
+*[[34:41](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2081s)]* **The bombing of Gaza, shown on screen** — What the news reporter was saying is they're destroying, they're making it so that they control the news. What news goes out is what they, the Israelis, want you to see. Because if you bomb the Palestinian news media, they can't tell you what's going on, and that's what you're seeing now: you're seeing controlled media reports. There's no prayer that you can do to stop this. This is what God wants. This is written in the Bible. This is how God operates. A lot of you come from Christianity, a lot of you come from religion, and there's no religion in the Bible. The Bible consists of prophecy, history and prophecy.
 
-*[[36:03](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2163s)]* They're leveling it because they don't want the media to broadcast and let you see that women and children are being killed. Now, is it far-fetched that the Arabs used their women and children as human shields? Listen, it's possible. The scriptures tell you that they're wild men, and they will attack and then say, look, don't hit us back, there's women and children here. Not far-fetched. I don't know what's going on, I don't really care. I only care about what God wants.
+*[[36:38](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2198s)]* They're leveling it because they don't want the media to broadcast and let you see that women and children are being killed. Now, is it far-fetched that the Arabs used their women and children as human shields? Listen, it's possible. The scriptures tell you that they're wild men, and they will attack and then say, look, don't hit us back, there's women and children here. Not far-fetched. I don't know what's going on, I don't really care. I only care about what God wants.
 
-*[[38:41](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2321s)]* Now a lot of you may be thinking, what does this war have to do with me? I don't care. No, this is God's plan, for this war to spill out of control and go nuclear. And these terrorist organizations, they want a ground war, but the Israelis are like, no, we're not going to do a ground war. We have the military capability to bomb you from the sky and we're going to do it. We're just going to level your whole block, level your whole community. Even if you get away and you get injured, they're destroying the hospitals. People are rushing to the hospital and there is no hospital. Anybody who's praying for this to stop is going against the will of God.
+*[[38:40](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2320s)]* Now a lot of you may be thinking, what does this war have to do with me? I don't care. No, this is God's plan, for this war to spill out of control and go nuclear. And these terrorist organizations, they want a ground war, but the Israelis are like, no, we're not going to do a ground war. We have the military capability to bomb you from the sky and we're going to do it. We're just going to level your whole block, level your whole community. Even if you get away and you get injured, they're destroying the hospitals. People are rushing to the hospital and there is no hospital. Anybody who's praying for this to stop is going against the will of God.
 
-**[Exodus 15:1-2](/bible/exodus/15#v1)**  *[[48:09](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2889s)]*
+**[Exodus 15:1-2](/bible/exodus/15#v1)**  *[[49:54](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=2994s)]*
 
 > <sup>[1](/bible/exodus/15#v1)</sup> Then sang Moses and the children of Israel this song unto the Lord, and spake, saying, I will sing unto the Lord, for he hath triumphed gloriously: the horse and his rider hath he thrown into the sea.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 - and I will prepare him an habitation: Habitation is where you dwell. You have to prepare your environment, a habitation for God. Let me show you why he said I will prepare him a habitation.
 
 
-**[Deuteronomy 23:12-14](/bible/deuteronomy/23#v12)**  *[[55:36](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=3336s)]*
+**[Deuteronomy 23:12-14](/bible/deuteronomy/23#v12)**  *[[55:55](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=3355s)]*
 
 > <sup>[12](/bible/deuteronomy/23#v12)</sup> Thou shalt have a place also without the camp, whither thou shalt go forth abroad:
 
@@ -114,9 +114,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 - unto thy holy habitation: We're delivering you now by first covering you with the word of God, and then the angels are going to help with assisting you to be delivered from here, if your habitation is right, if your dwelling is right. And you're in a holy habitation now, because now you're putting your fringes on, you men, you sisters, you're covering your bodies up, you got your head wrapped. You're honoring your bodies now. That's what puts you in a holy habitation. That's what puts you in the right mindset to be delivered. If you don't understand anything in this Bible: a war is coming. There's nothing you can do to stop it. Billions of people are gonna die violently, a horrific death, something that mankind has never seen before.
 
 
-*[[1:19:47](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=4787s)]* The people shall hear and be afraid. Are the people around you now afraid? People are rejoicing that they don't have to wear the mask no more. They can't wait for Yankee Stadium to open so you could play ball again, the movie theater to open, the restaurants. This is the type of environment where everybody, they want to go right back to rejoicing. Nobody's moving like they're afraid. And y'all don't understand, this is Bible prophecy. That's why Christ said:
+*[[1:20:03](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=4803s)]* The people shall hear and be afraid. Are the people around you now afraid? People are rejoicing that they don't have to wear the mask no more. They can't wait for Yankee Stadium to open so you could play ball again, the movie theater to open, the restaurants. This is the type of environment where everybody, they want to go right back to rejoicing. Nobody's moving like they're afraid. And y'all don't understand, this is Bible prophecy. That's why Christ said:
 
-**[Matthew 24:38-39](/bible/matthew/24#v38)**  *[[1:21:58](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=4918s)]*
+**[Matthew 24:38-39](/bible/matthew/24#v38)**  *[[1:22:19](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=4939s)]*
 
 > <sup>[38](/bible/matthew/24#v38)</sup> For as in the days that were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noe entered into the ark,
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 > <sup>[39](/bible/matthew/24#v39)</sup> And knew not until the flood came, and took them all away; so shall also the coming of the Son of man be.
 
 
-**[Exodus 15:14-15](/bible/exodus/15#v14)**  *[[1:23:54](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5034s)]*
+**[Exodus 15:14-15](/bible/exodus/15#v14)**  *[[1:23:57](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5037s)]*
 
 > <sup>[14](/bible/exodus/15#v14)</sup> The people shall hear, and be afraid: sorrow shall take hold on the inhabitants of Palestina.
 
@@ -140,7 +140,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 > <sup>[15](/bible/exodus/15#v15)</sup> Then the dukes of Edom shall be amazed; the mighty men of Moab, trembling shall take hold upon them; all the inhabitants of Canaan shall melt away.
 
 
-**[Genesis 16:10-12](/bible/genesis/16#v10)**  *[[1:24:53](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5093s)]*
+**[Genesis 16:10-12](/bible/genesis/16#v10)**  *[[1:26:06](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5166s)]*
 
 > <sup>[10](/bible/genesis/16#v10)</sup> And the angel of the Lord said unto her, I will multiply thy seed exceedingly, that it shall not be numbered for multitude.
 
@@ -159,7 +159,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 - and every man's hand against him: That's why the Israelis is saying, look, we're gonna annihilate them, these people are crazy, there's no negotiation with them. They could exterminate them off the map if they wanted to, but they have to be careful, because the nature of them is to be wild. To them, a victory, they don't mind dying for their cause. Everybody else that fight them, they want to go home to a parade. Ishmael is a wild man. His hand is against everybody. He does not care who he destroys, according to the word of God.
 
 
-**[Exodus 15:15-21](/bible/exodus/15#v15)**  *[[1:28:54](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5334s)]*
+**[Exodus 15:15-21](/bible/exodus/15#v15)**  *[[1:29:09](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5349s)]*
 
 > <sup>[15](/bible/exodus/15#v15)</sup> Then the dukes of Edom shall be amazed; the mighty men of Moab, trembling shall take hold upon them; all the inhabitants of Canaan shall melt away.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 - Sing ye to the Lord, for he hath triumphed gloriously; the horse and his rider hath he thrown into the sea: When a woman is in the right spirit, she's praising God for destroying the enemy and preserving her men. She's on board. They're both thinking with one mind, one body, one spirit. This is how far our women have been destroyed.
 
 
-**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[1:36:18](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5778s)]*
+**[Ezekiel 11:16](/bible/ezekiel/11#v16)**  *[[1:36:36](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5796s)]*
 
 > <sup>[16](/bible/ezekiel/11#v16)</sup> Therefore say, Thus saith the Lord God; Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 - yet will I be to them as a little sanctuary in the countries where they shall come: We're setting up little sanctuaries so that you could be delivered. Every week you see we open in new schools, new locations everywhere, because the Most High said in prophecy. So that's why we're doing our best to set up locations everywhere where our people are waking up, and that's why Moses sang about it. Your mind now is to want what God wants, and God wants war.
 
 
-**[Luke 21:1-11](/bible/luke/21#v1)**  *[[1:37:56](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5876s)]*
+**[Luke 21:1-11](/bible/luke/21#v1)**  *[[1:38:31](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=5911s)]*
 
 > <sup>[1](/bible/luke/21#v1)</sup> And he looked up, and saw the rich men casting their gifts into the treasury.
 >
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "war"]
 
 <div class="reading">
 
-Reading from A news report on the coming UAP report to Congress, shown on screen  *[[1:55:41](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=6941s)]*
+Reading from A news report on the coming UAP report to Congress, shown on screen  *[[1:55:50](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=6950s)]*
 
 > U.S. intelligence agencies are expected to deliver a report on unidentified aerial phenomenon to Congress next month, sparking renewed interest and speculation into how the government has handled the sighting of mysterious flying objects, and if there's any worldly explanation for them.
 
@@ -304,7 +304,7 @@ Reading from A news report on the coming UAP report to Congress, shown on screen
 - For I will give you a mouth and wisdom, which all your adversaries shall not be able to gainsay nor resist: That's why I'm so cocky when I come on here and I speak. The clowns that have been attacking us have been a joke. But when the real enemy comes, God is going to be like, you don't talk no more, I got this. Could you imagine that the Lord is preparing men that he's going to put a spirit on them where they're going to talk, and you're going to be like, who is this guy? The hostility, the attacks against us, the anger against us is gonna get so great, God is gonna tell us, I've been waiting for this moment, it's time for me to speak. You know what it is: that God is speaking to you so strong that all they could do is bow down. They're not gonna have no comeback.
 
 
-**[Sirach 38:23](/bible/sirach/38#v23)**  *[[2:12:38](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=7958s)]*
+**[Sirach 38:23](/bible/sirach/38#v23)**  *[[2:12:50](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=7970s)]*
 
 > <sup>[23](/bible/sirach/38#v23)</sup> When the dead is at rest, let his remembrance rest; and be comforted for him, when his spirit is departed from him.
 
@@ -315,7 +315,7 @@ Reading from A news report on the coming UAP report to Congress, shown on screen
 - and be comforted for him, when his Spirit is departed from him: Don't say take a t-shirt and put him on and keep telling everybody, you know about this girl who died, to keep the remembrance of her going. You are doing that because the Lord ain't working with you, and you're fulfilling prophecy in the last days, of how black and evil you are, because you think that that's the way you can stop the men of the Lord.
 
 
-**[Luke 21:16-19](/bible/luke/21#v16)**  *[[2:14:10](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8050s)]*
+**[Luke 21:16-19](/bible/luke/21#v16)**  *[[2:14:48](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8088s)]*
 
 > <sup>[16](/bible/luke/21#v16)</sup> And ye shall be betrayed both by parents, and brethren, and kinsfolks, and friends; and some of you shall they cause to be put to death.
 
@@ -338,9 +338,9 @@ Reading from A news report on the coming UAP report to Congress, shown on screen
 - In your patience possess ye your souls: A lot of you are gonna lose patience as you see things coming close, as you see the war unfolding. You're gonna destroy your souls because you've lost patience. They call Satan that old serpent. He's very patient. He don't come with new tactics. Use the same tactics he used, and he knows that black people, Israelite people, are impatient. You want everything right now.
 
 
-*[[2:18:31](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8311s)]* Here's what y'all don't understand: why the war is inevitable and nobody can stop it. Israel, after they said Monday they're not gonna stop bombing, world pressure came, the pictures came that I showed y'all here, the destruction of the TV station, apartment complexes, women and children dead. So those pictures are being shown throughout the earth, now everybody's feeling sorry, so now the Israelis are like, you know what, let's talk about peace. But look how God works. I'm gonna show y'all something here, why this war cannot be stopped. I wanna show y'all how God has a foolproof plan to make sure that no man can deviate from what he wants.
+*[[2:19:13](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8353s)]* Here's what y'all don't understand: why the war is inevitable and nobody can stop it. Israel, after they said Monday they're not gonna stop bombing, world pressure came, the pictures came that I showed y'all here, the destruction of the TV station, apartment complexes, women and children dead. So those pictures are being shown throughout the earth, now everybody's feeling sorry, so now the Israelis are like, you know what, let's talk about peace. But look how God works. I'm gonna show y'all something here, why this war cannot be stopped. I wanna show y'all how God has a foolproof plan to make sure that no man can deviate from what he wants.
 
-**[Exodus 9:7-12](/bible/exodus/9#v7)**  *[[2:19:34](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8374s)]*
+**[Exodus 9:7-12](/bible/exodus/9#v7)**  *[[2:20:13](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8413s)]*
 
 > <sup>[7](/bible/exodus/9#v7)</sup> And Pharaoh sent, and, behold, there was not one of the cattle of the Israelites dead. And the heart of Pharaoh was hardened, and he did not let the people go.
 
@@ -365,7 +365,7 @@ Reading from A news report on the coming UAP report to Congress, shown on screen
 - And the Lord hardened the heart of Pharaoh: The Lord took the Pharaoh's heart where he would have said, look, okay, Moses, enough, stop it. No. God says I'm to make one man's heart so hard that I have to continue to bring destruction on them, and that's what you're seeing going back and forth with these nations.
 
 
-**[Exodus 10:1-4](/bible/exodus/10#v1)**  *[[2:24:49](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8689s)]*
+**[Exodus 10:1-4](/bible/exodus/10#v1)**  *[[2:25:27](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=8727s)]*
 
 > <sup>[1](/bible/exodus/10#v1)</sup> And the Lord said unto Moses, Go in unto Pharaoh: for I have hardened his heart, and the heart of his servants, that I might shew these my signs before him:
 
@@ -386,7 +386,7 @@ Reading from A news report on the coming UAP report to Congress, shown on screen
 - Else, if thou refuse to let my people go, behold, to morrow will I bring the locusts into thy coast: And it's the same thing happening now, as people are oppressing the Israelites. That's why the cops gotta shoot us down, they gotta create inflation, they gotta do racism. Because the Lord put it on their spirits, with this level of hatred, so that God could bring strong judgment on them. There's no way to stop it. You're marching, you're protesting: no justice, no peace. No, God does not want peace. In the very beginning of the Bible, God showed you how he toyed with the leaders who are afflicting his people, then destroyed them. The same thing is going to happen right now again. Ask for justice all you want. That's God.
 
 
-**[Exodus 14:7-9](/bible/exodus/14#v7)**  *[[2:30:23](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=9023s)]*
+**[Exodus 14:7-9](/bible/exodus/14#v7)**  *[[2:30:39](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=9039s)]*
 
 > <sup>[7](/bible/exodus/14#v7)</sup> And he took six hundred chosen chariots, and all the chariots of Egypt, and captains over every one of them.
 >
@@ -399,7 +399,7 @@ Reading from A news report on the coming UAP report to Congress, shown on screen
 - and overtook them encamping by the sea: And we know what happened. The Lord put the spirit on the Pharaoh, after the firstborn of all the Egyptians was killed, to chase him to the sea, just to kill him. It's the same thing right now. The Lord is setting up the stage of war, because he wants billions of people dead. There's no way to stop this.
 
 
-**[1 Chronicles 5:18-22](/bible/1-chronicles/5#v18)**  *[[2:31:24](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=9084s)]*
+**[1 Chronicles 5:18-22](/bible/1-chronicles/5#v18)**  *[[2:32:16](https://www.youtube.com/watch?v=HABi5C6Pzu4&t=9136s)]*
 
 > <sup>[18](/bible/1-chronicles/5#v18)</sup> The sons of Reuben, and the Gadites, and half the tribe of Manasseh, of valiant men, men able to bear buckler and sword, and to shoot with bow, and skilful in war, were four and forty thousand seven hundred and threescore, that went out to the war.
 

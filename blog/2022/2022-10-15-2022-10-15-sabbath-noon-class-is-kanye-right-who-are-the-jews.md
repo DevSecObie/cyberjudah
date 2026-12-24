@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "egypt", "sabbat
 
 ## Introduction
 
-*[[3:00](https://www.youtube.com/watch?v=kE8pmngUoYY&t=180s)]* Happy Sabbath to all you brothers and sisters here in New York, happy Sabbath to those of you all online throughout the four corners of the earth that tune into the class today. Today I got a lot on my mind that I'm gonna go into today. As you all saw, all week there have been an attack on whether we are the Jews or not. Kanye West, he made some statement concerning the Israelites, concerning the 12 tribes of Israel, and they're saying he's crazy. So my thing is this: I'm going to touch on it today. The statement that Kanye made, was he right or was he wrong? We're gonna let the Bible prove. We're gonna go to the Bible and see if he was right or he was wrong in the statements that he made. The thing that mattered to me is that what he said was true. And this whole week we got the damn devil been attacking Israel, not him, I hope you all understand, and them saying that black people is not the Jews, and what he's saying is anti-Semitic, and what he's saying is rhetoric. They're saying Kanye confused, Kanye is crazy. So let's go into the scriptures.
+*[[4:07](https://www.youtube.com/watch?v=kE8pmngUoYY&t=247s)]* Happy Sabbath to all you brothers and sisters here in New York, happy Sabbath to those of you all online throughout the four corners of the earth that tune into the class today. Today I got a lot on my mind that I'm gonna go into today. As you all saw, all week there have been an attack on whether we are the Jews or not. Kanye West, he made some statement concerning the Israelites, concerning the 12 tribes of Israel, and they're saying he's crazy. So my thing is this: I'm going to touch on it today. The statement that Kanye made, was he right or was he wrong? We're gonna let the Bible prove. We're gonna go to the Bible and see if he was right or he was wrong in the statements that he made. The thing that mattered to me is that what he said was true. And this whole week we got the damn devil been attacking Israel, not him, I hope you all understand, and them saying that black people is not the Jews, and what he's saying is anti-Semitic, and what he's saying is rhetoric. They're saying Kanye confused, Kanye is crazy. So let's go into the scriptures.
 
 ## Scriptures Opened
 
 *[[7:27](https://www.youtube.com/watch?v=kE8pmngUoYY&t=447s)]* **In The News: Kanye West, in the clip: "The answer to why I wrote White Lives Matter on a shirt is because they do. It's the obvious."** — White lives matter, okay. White people is not the ones being gunned down by police officers. Why? Because White lives matter. So what he's saying is true.
 
-**[Zechariah 11:5](/bible/zechariah/11#v5)**  *[[10:14](https://www.youtube.com/watch?v=kE8pmngUoYY&t=614s)]*
+**[Zechariah 11:5](/bible/zechariah/11#v5)**  *[[11:21](https://www.youtube.com/watch?v=kE8pmngUoYY&t=681s)]*
 
 > <sup>[5](/bible/zechariah/11#v5)</sup> Whose possessors slay them, and hold themselves not guilty: and they that sell them say, Blessed be the Lord; for I am rich: and their own shepherds pity them not.
 
@@ -36,9 +36,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "egypt", "sabbat
 - and they that sell them say, Blessed be the Lord: They say God bless us, we enslaved the Negroes, and God bless us, God bless America. That's what they say. I remember Trump said, listen, we ain't apologizing for slavery or none of that no more.
 
 
-*[[13:44](https://www.youtube.com/watch?v=kE8pmngUoYY&t=824s)]* Basically, what is Kanye West saying? He's saying white supremacy. We are living in a world of white supremacy, thus White lives matter. Black lives does not matter, but White lives matter. You had Candace Owens there rocking the, don't even realize she was being used.
+*[[14:09](https://www.youtube.com/watch?v=kE8pmngUoYY&t=849s)]* Basically, what is Kanye West saying? He's saying white supremacy. We are living in a world of white supremacy, thus White lives matter. Black lives does not matter, but White lives matter. You had Candace Owens there rocking the, don't even realize she was being used.
 
-**[Deuteronomy 28:66](/bible/deuteronomy/28#v66)**  *[[14:40](https://www.youtube.com/watch?v=kE8pmngUoYY&t=880s)]*
+**[Deuteronomy 28:66](/bible/deuteronomy/28#v66)**  *[[15:18](https://www.youtube.com/watch?v=kE8pmngUoYY&t=918s)]*
 
 > <sup>[66](/bible/deuteronomy/28#v66)</sup> And thy life shall hang in doubt before thee; and thou shalt fear day and night, and shalt have none assurance of thy life:
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "egypt", "sabbat
 
 <div class="reading">
 
-Reading from Kanye West's tweet, on screen  *[[17:30](https://www.youtube.com/watch?v=kE8pmngUoYY&t=1050s)]*
+Reading from Kanye West's tweet, on screen  *[[18:00](https://www.youtube.com/watch?v=kE8pmngUoYY&t=1080s)]*
 
 > I'm a bit sleepy tonight but when I wake up I'm going death con 3 on Jewish people
 
@@ -83,7 +83,7 @@ Reading from Kanye West's tweet, read again  *[[26:57](https://www.youtube.com/w
 </div>
 
 
-**[Isaiah 34:2-8](/bible/isaiah/34#v2)**  *[[29:22](https://www.youtube.com/watch?v=kE8pmngUoYY&t=1762s)]*
+**[Isaiah 34:2-8](/bible/isaiah/34#v2)**  *[[30:24](https://www.youtube.com/watch?v=kE8pmngUoYY&t=1824s)]*
 
 > <sup>[2](/bible/isaiah/34#v2)</sup> For the indignation of the Lord is upon all nations, and his fury upon all their armies: he hath utterly destroyed them, he hath delivered them to the slaughter.
 
@@ -149,7 +149,7 @@ Reading from An article on the Balfour Declaration  *[[38:07](https://www.youtub
 
 <div class="reading">
 
-Reading from The Declaration of the Establishment of the State of Israel  *[[40:18](https://www.youtube.com/watch?v=kE8pmngUoYY&t=2418s)]*
+Reading from The Declaration of the Establishment of the State of Israel  *[[40:33](https://www.youtube.com/watch?v=kE8pmngUoYY&t=2433s)]*
 
 > David Ben-Gurion reading the Declaration of Independence of the State of Israel
 >
@@ -166,7 +166,7 @@ Reading from The Declaration of the Establishment of the State of Israel  *[[40:
 </div>
 
 
-*[[42:16](https://www.youtube.com/watch?v=kE8pmngUoYY&t=2536s)]* For instance, if I said my shirt is bluish, it means that my shirt, it looked blue, but it's not blue. They say they are Jewish, and they say their religion is Judaism. Does you find Judaism in the Bible? No. In history they are different times where converted to being Jews. John Hyrcanus has forced a lot of to convert to Judaism or to leave the land, and that's where you had Herod descendants, such as Antipater and Herod and the Herodians. They forcibly was converted to Jews, but they were white Jews. Those people that was converted to Jews in the time of Christ, like Herod and Agrippa, Felix, all these people were white people, and Rome put them over us because they were the same people. Now when you go back to the 9th, 10th century, you're gonna read about the Khazarians. They were in the region of Russia, Germany, in them area over there. A lot of white people that was living in that area, which were the Khazarians or the Khazars, a lot of them also converted to Judaism.
+*[[42:46](https://www.youtube.com/watch?v=kE8pmngUoYY&t=2566s)]* For instance, if I said my shirt is bluish, it means that my shirt, it looked blue, but it's not blue. They say they are Jewish, and they say their religion is Judaism. Does you find Judaism in the Bible? No. In history they are different times where converted to being Jews. John Hyrcanus has forced a lot of to convert to Judaism or to leave the land, and that's where you had Herod descendants, such as Antipater and Herod and the Herodians. They forcibly was converted to Jews, but they were white Jews. Those people that was converted to Jews in the time of Christ, like Herod and Agrippa, Felix, all these people were white people, and Rome put them over us because they were the same people. Now when you go back to the 9th, 10th century, you're gonna read about the Khazarians. They were in the region of Russia, Germany, in them area over there. A lot of white people that was living in that area, which were the Khazarians or the Khazars, a lot of them also converted to Judaism.
 
 <div class="reading">
 
@@ -191,7 +191,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 </div>
 
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[48:06](https://www.youtube.com/watch?v=kE8pmngUoYY&t=2886s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[48:59](https://www.youtube.com/watch?v=kE8pmngUoYY&t=2939s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 
@@ -206,7 +206,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - how are his hidden things sought up: What is he hiding? What is the white man hiding?
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[50:02](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3002s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[50:23](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3023s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -219,9 +219,9 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - to establish the vision: And the vision that they have established is that they are the children of Israel.
 
 
-*[[53:44](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3224s)]* A lot of you take it for granted, but the biggest secret on this planet Earth is that you are the Israelites. That's the biggest secret that they hiding from us, brothers and sisters. That's the biggest hidden secret on this earth, that your so-called Negroes of the slave trade, you are the real Israelites. You are the descendants of Abraham, Isaac, Jacob. That is the biggest hidden secret. In them hiding the truth that you are the Israelite, they are able to change history. They are able to push Christianity. In order for Christianity to be true, they have to push that narrative, that lie. Right after World War II, when the state of Israel was established in 1948, guess what, they also set up the World Council of Churches, the same time, 1948. So as I said, when you change the people of Christ, you change the message of Christ.
+*[[54:35](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3275s)]* A lot of you take it for granted, but the biggest secret on this planet Earth is that you are the Israelites. That's the biggest secret that they hiding from us, brothers and sisters. That's the biggest hidden secret on this earth, that your so-called Negroes of the slave trade, you are the real Israelites. You are the descendants of Abraham, Isaac, Jacob. That is the biggest hidden secret. In them hiding the truth that you are the Israelite, they are able to change history. They are able to push Christianity. In order for Christianity to be true, they have to push that narrative, that lie. Right after World War II, when the state of Israel was established in 1948, guess what, they also set up the World Council of Churches, the same time, 1948. So as I said, when you change the people of Christ, you change the message of Christ.
 
-**[Luke 1:71](/bible/luke/1#v71)**  *[[55:47](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3347s)]*
+**[Luke 1:71](/bible/luke/1#v71)**  *[[56:39](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3399s)]*
 
 > <sup>[71](/bible/luke/1#v71)</sup> That we should be saved from our enemies, and from the hand of all that hate us;
 
@@ -232,7 +232,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and from the hand of all that hate us: That's the message of Christ. Christ came from the Negroes. They changed Christ's message, and they changing who the real Jews are. Because imagine they left it up that you all are the real Jews, could Christianity be established? No, it could not have been established. So you'll see how detriment and dangerous the words that Kanye West is saying is, because he's influentials.
 
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:00:25](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3625s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[1:00:39](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3639s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -241,7 +241,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - but they shall fall: You don't want the easy way out, y'all want it easy: Christ come and destroy the lies that the white man pushing on the earth. No, brothers, is up to you all. We gonna destroy them lies, and then they're gonna kill us. They're gonna kill some of us. Some of us gonna go to jail, some of us gonna be put to death for teaching this truth. This truth is going to destroy this society. It's going to destroy Christianity. It's going to destroy all them lies as they've been pushed on earth.
 
 
-**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[1:03:06](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3786s)]*
+**[2 Thessalonians 2:8](/bible/2-thessalonians/2#v8)**  *[[1:03:23](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3803s)]*
 
 > <sup>[8](/bible/2-thessalonians/2#v8)</sup> And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:
 
@@ -260,7 +260,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and shall destroy with the brightness of his coming: And ultimately, after we destroy all their lies and their doctrine, they gonna kill some of us, and then Christ's gonna come and destroy them. That's the prophecy.
 
 
-**[Ezekiel 35:7-10](/bible/ezekiel/35#v7)**  *[[1:06:30](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3990s)]*
+**[Ezekiel 35:7-10](/bible/ezekiel/35#v7)**  *[[1:06:38](https://www.youtube.com/watch?v=kE8pmngUoYY&t=3998s)]*
 
 > <sup>[7](/bible/ezekiel/35#v7)</sup> Thus will I make mount Seir most desolate, and cut off from it him that passeth out and him that returneth.
 
@@ -275,9 +275,9 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - These two nations and these two countries shall be mine: That's what the white man said, that these two countries and these two nations shall be mine. When it's talking about these two countries, it's talking about, guess what, this side of the world, and it's also talking about the land of Israel. They want the land for themselves. The so-called Caucasian race, they always wanted the land of Israel. And in 1948 they established the state of Israel, the new state of the Jewish people, of the converts, white people that convert to Judaism.
 
 
-*[[1:08:15](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4095s)]* Some people might say, no, is the Lord brought them back in the land. No, the devil put them back in that. America and Britain put them back. That was not the Lord. Let's see what the prophecy said concerning the land of Israel today.
+*[[1:08:54](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4134s)]* Some people might say, no, is the Lord brought them back in the land. No, the devil put them back in that. America and Britain put them back. That was not the Lord. Let's see what the prophecy said concerning the land of Israel today.
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[1:09:15](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4155s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[1:09:20](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4160s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -290,7 +290,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - until the times of the Gentiles be fulfilled: What is the time of the Gentiles? We are living in it right now. Have Christ returned us yet? When the Kingdom of Heaven is set upon this earth, that is the end of the time of the Gentiles. So who is occupying the land of Israel today? You see how easy that is?
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:12:59](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4379s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[1:13:40](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4420s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -299,7 +299,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - but are the synagogue of Satan: Christ said, listen, they are the synagogues of Satan, meaning Satan control him, Satan is ruling over them. At this time you had the Herodians on them that was calling themselves Jews, but they were not, and they are the synagogues of Satan, meaning they white people. But Christ is also speaking in a prophetic way also.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:14:55](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4495s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:15:30](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4530s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -308,7 +308,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - behold, I will make them to come and worship before thy feet: That's a future prophecy right there. Christ said when he returned, he's gonna make them of the synagogues of Satan, which say they are Jews and are not, but they are liars. He said I'll make them bow before thy feet. They gonna bow down before your feet.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:17:45](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4665s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:17:50](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4670s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -323,7 +323,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - even as I received of my Father: So Christ received that of his father. He gonna be breaking people.
 
 
-**[Amos 9:11-12](/bible/amos/9#v11)**  *[[1:18:39](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4719s)]*
+**[Amos 9:11-12](/bible/amos/9#v11)**  *[[1:19:34](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4774s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 
@@ -338,9 +338,9 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and of all the heathen, which are called by my name: That is called by God name, that call himself what? Israel. That say that they are the sons of God. We're gonna possess them that are called by God name. You got these people in the land saying that they are the Jews, that they are Israel.
 
 
-*[[1:22:19](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4939s)]* As I said, you got dumb apologetics talking about Revelation 2 and 9, it's talking about Jewish people that is born Jews, that Christ said they not keeping the law. I'm like, yo, you're bugging, man. Y'all don't know the Bible. This is a future prophecy, man. Now what happened to the real Jews? What happened to the so-called Negroes that living here in America, which are the real Jews? Does the Bible explain what happened to the real Jews?
+*[[1:22:28](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4948s)]* As I said, you got dumb apologetics talking about Revelation 2 and 9, it's talking about Jewish people that is born Jews, that Christ said they not keeping the law. I'm like, yo, you're bugging, man. Y'all don't know the Bible. This is a future prophecy, man. Now what happened to the real Jews? What happened to the so-called Negroes that living here in America, which are the real Jews? Does the Bible explain what happened to the real Jews?
 
-**[Amos 9:8-9](/bible/amos/9#v8)**  *[[1:23:19](https://www.youtube.com/watch?v=kE8pmngUoYY&t=4999s)]*
+**[Amos 9:8-9](/bible/amos/9#v8)**  *[[1:23:45](https://www.youtube.com/watch?v=kE8pmngUoYY&t=5025s)]*
 
 > <sup>[8](/bible/amos/9#v8)</sup> Behold, the eyes of the Lord God are upon the sinful kingdom, and I will destroy it from off the face of the earth; saving that I will not utterly destroy the house of Jacob, saith the Lord.
 
@@ -355,7 +355,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - yet shall not the least grain fall upon the earth: That's what happened to us. We have been scattered amongst all nations.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:24:55](https://www.youtube.com/watch?v=kE8pmngUoYY&t=5095s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:25:36](https://www.youtube.com/watch?v=kE8pmngUoYY&t=5136s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
@@ -364,7 +364,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - I would make the remembrance of them to cease from among men: And guess what, the remembrance that we are the Israelites, it have been ceased from amongst men. What they do, they point at the people in the land over there, the converts, the Jewish people, and they said those are God people, those are the Israelites.
 
 
-**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[1:28:22](https://www.youtube.com/watch?v=kE8pmngUoYY&t=5302s)]*
+**[Psalms 83:2-4](/bible/psalms/83#v2)**  *[[1:28:36](https://www.youtube.com/watch?v=kE8pmngUoYY&t=5316s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -395,14 +395,14 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 
 *[[1:41:29](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6089s)]* **In The News: Kanye West, in the clip: "Told us what it means to be black."** — And then they tell us what it mean to be black. They taught you culture, Black Culture. That's what they taught you. The church taught you Christianity, their form of Christianity, which is love your enemies, love your slave master, don't rebel, be a nice Christian. And the culture here in America, the Black Culture, is a dead culture. Hip-hop music, drugs.
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[1:43:15](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6195s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[1:43:33](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6213s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
 - and shall be led away captive into all nations: We fell by the edge of the sword, and then what happened? We went into Africa, we went into some Arabian countries, we went into different parts of the world. We developed communities over there. You had Babylon to Timbuktu, you had Levite cities. We had many places that we set up communities and build cities and had kings and so forth in Africa. Even till this day you go in Nigeria, millions of Jews is living in Nigeria. And the white men go over there and trying to convert them. He went over in Africa and he colonized Africa and pushed his lies over the same way. But in Africa you got some tribe that still retain a little form of their nationality.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:46:34](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6394s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:46:48](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6408s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -419,7 +419,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - And the Lord shall bring thee into Egypt again with ships: So he says that the Lord shall bring thee, the Israelites, into Egypt again. We just read Moses said that you are not going to go back into Egypt again. Let's see which Egypt is talking about.
 
 
-**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:51:34](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6694s)]*
+**[Revelation 11:8](/bible/revelation/11#v8)**  *[[1:51:47](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6707s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -430,7 +430,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and Egypt: Why this place spiritually called Egypt? Because this place had the Israelites as slaves. So America is spiritually called Egypt also. It's not talking about ancient Egypt. It's talking about where? It's talking about here in America.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:54:16](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6856s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[1:54:19](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6859s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -439,7 +439,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - that ye receive not of her plagues: His plagues coming here to America. Plague, destruction, all these things is coming here to America.
 
 
-**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[1:55:08](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6908s)]*
+**[Isaiah 30:1-2](/bible/isaiah/30#v1)**  *[[1:55:52](https://www.youtube.com/watch?v=kE8pmngUoYY&t=6952s)]*
 
 > <sup>[1](/bible/isaiah/30#v1)</sup> Woe to the rebellious children, saith the Lord, that take counsel, but not of me; and that cover with a covering, but not of my spirit, that they may add sin to sin:
 
@@ -454,7 +454,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and to trust in the shadow of Egypt: So here it's talking about the shadow of Egypt, which is where? America. Now when you go to Deuteronomy 28, it's going into the shadow of Egypt, or what he said in Revelation, spiritual Egypt, that we trust in, which is America.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:58:10](https://www.youtube.com/watch?v=kE8pmngUoYY&t=7090s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:58:51](https://www.youtube.com/watch?v=kE8pmngUoYY&t=7131s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -467,7 +467,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and no man shall buy you: Nobody was able to redeem us when we were sold into slavery. There was no power in our hand to be redeemed.
 
 
-**[Joel 3:1-8](/bible/joel/3#v1)**  *[[2:01:04](https://www.youtube.com/watch?v=kE8pmngUoYY&t=7264s)]*
+**[Joel 3:1-8](/bible/joel/3#v1)**  *[[2:01:14](https://www.youtube.com/watch?v=kE8pmngUoYY&t=7274s)]*
 
 > <sup>[1](/bible/joel/3#v1)</sup> For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem,
 
@@ -518,7 +518,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and they shall sell them to the Sabeans: And Judah will say, we don't want these dirty nasty sellers, you Sabeans, you all could have them. Our history have been erased. The white men have erased our history. He have took our history.
 
 
-**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:23:45](https://www.youtube.com/watch?v=kE8pmngUoYY&t=8625s)]*
+**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[2:24:31](https://www.youtube.com/watch?v=kE8pmngUoYY&t=8671s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -535,7 +535,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - for great shall be the day of Jezreel: Great shall be that day when the Lord delivers all of these land that we was made slaves. The prophecy is that the Lord is going to deliver us out of these lands that we was made slaves. That's what Christ came to do, to save us from the hands of all that hate us.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:28:49](https://www.youtube.com/watch?v=kE8pmngUoYY&t=8929s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[2:29:26](https://www.youtube.com/watch?v=kE8pmngUoYY&t=8966s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -554,7 +554,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and they shall rule over their oppressors: We gonna rule over the people that oppress us. Who is your oppressor? The so-called white man. That's your oppressor. I want to rule over the people that oppress me. I don't want a 40 acre and a mule. You could hold that. I want this right here. That's what Christ promises us.
 
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[2:33:16](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9196s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[2:33:54](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9234s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -565,9 +565,9 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 - and thine enemies shall be found liars unto thee: Who is the enemy, and who is lying? The so-called white man. You are not Afro-American, you are not a gentile, you are not American. You are the children of God. You are an Israelite. The white men have lied to you. You believe him, or what the Bible say? You could and and and, yes master, we don't care. You're gonna die with him when Christ return.
 
 
-*[[2:37:10](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9430s)]* I don't know if you all understand what time we're living in, but the time we're living in is the greatest time on the planet Earth. This is the greatest time in history. We're living in the greatest time, the most evilest time. And the reason why I say greatest time, because in this time we gonna be delivered. But things is going to get very bad on this earth. The white man is not gonna allow us to keep teaching what the Bible say. This truth right here is detrimental to his society. We have been lied to concerning who we are as a nation of people. We have been lied to by who? By the so-called white men and the other nations, because they know, the elites of the other nations, they know, and they kept that secret too. The Egyptian king, when the people was bought in that land in 1948, he said the Jews left black and they came back white. When you read the Bible concerning the Jews, the Jews is people of color.
+*[[2:37:27](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9447s)]* I don't know if you all understand what time we're living in, but the time we're living in is the greatest time on the planet Earth. This is the greatest time in history. We're living in the greatest time, the most evilest time. And the reason why I say greatest time, because in this time we gonna be delivered. But things is going to get very bad on this earth. The white man is not gonna allow us to keep teaching what the Bible say. This truth right here is detrimental to his society. We have been lied to concerning who we are as a nation of people. We have been lied to by who? By the so-called white men and the other nations, because they know, the elites of the other nations, they know, and they kept that secret too. The Egyptian king, when the people was bought in that land in 1948, he said the Jews left black and they came back white. When you read the Bible concerning the Jews, the Jews is people of color.
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[2:40:21](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9621s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[2:41:26](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9686s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -580,7 +580,7 @@ Reading from An article on Donald Trump's executive order  *[[45:59](https://www
 
 ## In Closing
 
-*[[2:42:10](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9730s)]* So I'm gonna close it off, dear brothers and sisters. I hope you all get some out of that class. Our brothers and sisters out there that's out there in the celebrity world, listen, you all need to be built up before you all say certain things. We need secret weapons, man. Because as I said, if you're in this battle and you want to be like, the hell with it, I don't mind losing everything for Christ's namesake, okay. But you ain't got that state of mind, be very careful of what you say. In this wicked world, you got to be wise as a serpent. So Kanye, he was right. We are the Jews. We are the lost tribes of Israel. I said I'm gonna go heavy, man, I'm gonna go into some heavy stuff, but the spirit said, nah, keep it plain. So with that, brothers and sisters, you all have a blessed rest of the Sabbath.
+*[[2:43:10](https://www.youtube.com/watch?v=kE8pmngUoYY&t=9790s)]* So I'm gonna close it off, dear brothers and sisters. I hope you all get some out of that class. Our brothers and sisters out there that's out there in the celebrity world, listen, you all need to be built up before you all say certain things. We need secret weapons, man. Because as I said, if you're in this battle and you want to be like, the hell with it, I don't mind losing everything for Christ's namesake, okay. But you ain't got that state of mind, be very careful of what you say. In this wicked world, you got to be wise as a serpent. So Kanye, he was right. We are the Jews. We are the lost tribes of Israel. I said I'm gonna go heavy, man, I'm gonna go into some heavy stuff, but the spirit said, nah, keep it plain. So with that, brothers and sisters, you all have a blessed rest of the Sabbath.
 
 ---
 

@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "angels", "edom-esau", "false-religion", "repent
 
 ## Introduction
 
-*[[12:05](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=725s)]* To the honorable mothers and daughters of Sarah, we say shalom. Shalom, shalom, Israel. Most High in Christ bless you. Happy Sabbath. All right, I'm gonna jump right in. Today's topic is titled True Religion, Pure Repentance. I think I was having a conversation with how some of us don't necessarily understand, like, you tend to lose the urgency of what we have in this walk. But more importantly, when Bishop Nathanyel gave his Passover class as well as the Sabbath class, it kind of sparked a little something more in me to bring this out. So I have a question: what is religion?
+*[[12:37](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=757s)]* To the honorable mothers and daughters of Sarah, we say shalom. Shalom, shalom, Israel. Most High in Christ bless you. Happy Sabbath. All right, I'm gonna jump right in. Today's topic is titled True Religion, Pure Repentance. I think I was having a conversation with how some of us don't necessarily understand, like, you tend to lose the urgency of what we have in this walk. But more importantly, when Bishop Nathanyel gave his Passover class as well as the Sabbath class, it kind of sparked a little something more in me to bring this out. So I have a question: what is religion?
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from Definitions of religion, Webster  *[[17:07](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=1027s)]*
+Reading from Definitions of religion, Webster  *[[17:33](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=1053s)]*
 
 > a personal set or institutionalized system of religious attitudes, beliefs, and practice
 
@@ -40,7 +40,7 @@ Reading from Definitions of religion, Webster  *[[17:07](https://www.youtube.com
 </div>
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[18:50](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=1130s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[20:34](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=1234s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -61,7 +61,7 @@ Reading from Definitions of religion, Webster  *[[17:07](https://www.youtube.com
 
 <div class="reading">
 
-Reading from The wiki on religion  *[[24:52](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=1492s)]*
+Reading from The wiki on religion  *[[25:30](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=1530s)]*
 
 > Religion is usually defined as a social-cultural system of designated behaviors and practices, morals, beliefs, world views, text, sanctified places, prophecies, ethics, or organizations that generally relates humanity to supernatural, transcendental, and spiritual elements. However, there is no scholarly consensus over what precisely constitutes a religion.
 
@@ -107,7 +107,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Acts 26:3-5](/bible/acts/26#v3)**  *[[41:41](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=2501s)]*
+**[Acts 26:3-5](/bible/acts/26#v3)**  *[[42:21](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=2541s)]*
 
 > <sup>[3](/bible/acts/26#v3)</sup> Especially because I know thee to be expert in all customs and questions which are among the Jews: wherefore I beseech thee to hear me patiently.
 
@@ -122,7 +122,7 @@ Strong's Greek dictionary
 - after the most straitest sect of our religion I lived a Pharisee: Letting you know that custom, heritage, for us is religion. That culture's death. Our culture is life.
 
 
-**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[46:23](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=2783s)]*
+**[1 Maccabees 2:19-22](/bible/1-maccabees/2#v19)**  *[[47:39](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=2859s)]*
 
 > <sup>[19](/bible/1-maccabees/2#v19)</sup> Then Mattathias answered and spake with a loud voice, Though all the nations that are under the king’s dominion obey him, and fall away every one from the religion of their fathers, and give consent to his commandments:
 
@@ -143,7 +143,7 @@ Strong's Greek dictionary
 - We will not hearken to the king's words, to go from our religion: He said, "We're not going to lose our identity. We are going to hold on to that." That's what the religion is according to the scriptures.
 
 
-**[Deuteronomy 4:15-16](/bible/deuteronomy/4#v15)**  *[[51:03](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=3063s)]*
+**[Deuteronomy 4:15-16](/bible/deuteronomy/4#v15)**  *[[52:05](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=3125s)]*
 
 > <sup>[15](/bible/deuteronomy/4#v15)</sup> Take ye therefore good heed unto yourselves; for ye saw no manner of similitude on the day that the Lord spake unto you in Horeb out of the midst of the fire:
 
@@ -152,7 +152,7 @@ Strong's Greek dictionary
 > <sup>[16](/bible/deuteronomy/4#v16)</sup> Lest ye corrupt yourselves, and make you a graven image, the similitude of any figure, the likeness of male or female,
 
 
-**[Deuteronomy 4:19-20](/bible/deuteronomy/4#v19)**  *[[52:43](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=3163s)]*
+**[Deuteronomy 4:19-20](/bible/deuteronomy/4#v19)**  *[[53:23](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=3203s)]*
 
 > <sup>[19](/bible/deuteronomy/4#v19)</sup> And lest thou lift up thine eyes unto heaven, and when thou seest the sun, and the moon, and the stars, even all the host of heaven, shouldest be driven to worship them, and serve them, which the Lord thy God hath divided unto all nations under the whole heaven.
 
@@ -169,7 +169,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from Major religions of the world  *[[59:29](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=3569s)]*
+Reading from Major religions of the world  *[[59:48](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=3588s)]*
 
 > The world's faithful account for 83 percent of the global population.
 
@@ -194,7 +194,7 @@ Reading from Major religions of the world  *[[59:29](https://www.youtube.com/wat
 </div>
 
 
-**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:12:05](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4325s)]*
+**[1 Maccabees 1:41-43](/bible/1-maccabees/1#v41)**  *[[1:13:03](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4383s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 
@@ -209,7 +209,7 @@ Reading from Major religions of the world  *[[59:29](https://www.youtube.com/wat
 - many also of the Israelites consented to his religion: They say the Greeks were the founders of modern democracy, and he's saying they called it his religion.
 
 
-**[1 Maccabees 1:48-50](/bible/1-maccabees/1#v48)**  *[[1:14:34](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4474s)]*
+**[1 Maccabees 1:48-50](/bible/1-maccabees/1#v48)**  *[[1:14:48](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4488s)]*
 
 > <sup>[48](/bible/1-maccabees/1#v48)</sup> That they should also leave their children uncircumcised, and make their souls abominable with all manner of uncleanness and profanation:
 
@@ -224,7 +224,7 @@ Reading from Major religions of the world  *[[59:29](https://www.youtube.com/wat
 - whosoever would not do according to the commandment of the king, he said, he should die: And they have that today here in America. It's called treason. It's called treason if you go against your country. This is why Paul had to make provision when he wrote, because that also comes from Rome, in Romans 13, and he says what? Obey the powers that be. God set that up for now. We know our warfare is spiritual. But in this time they wanted a total wipeout so that they could set up that abomination of desolation.
 
 
-**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:18:10](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4690s)]*
+**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[1:18:58](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4738s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -241,7 +241,7 @@ Reading from Major religions of the world  *[[59:29](https://www.youtube.com/wat
 - Then might a man have seen the present misery: So it was upon pain of death that these things were done. So they started to push these religions on us to take us away from ours, because you can't just tell somebody, "Leave your customs and leave your heritage," and not fill in with something to replace it. And that agenda followed through from the Greek times even into modern times.
 
 
-**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:21:05](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4865s)]*
+**[Revelation 13:7-8](/bible/revelation/13#v7)**  *[[1:22:54](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=4974s)]*
 
 > <sup>[7](/bible/revelation/13#v7)</sup> And it was given unto him to make war with the saints, and to overcome them: and power was given him over all kindreds, and tongues, and nations.
 
@@ -254,7 +254,7 @@ Reading from Major religions of the world  *[[59:29](https://www.youtube.com/wat
 - whose names are not written in the book of life: It's like that scripture where it says, if it were possible, they would deceive the very elect. The elect won't be deceived by this, meaning you will overcome it. You will repent, and you won't stay in those ways.
 
 
-**[Revelation 13:11-15](/bible/revelation/13#v11)**  *[[1:24:40](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=5080s)]*
+**[Revelation 13:11-15](/bible/revelation/13#v11)**  *[[1:24:54](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=5094s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -281,7 +281,7 @@ Reading from Major religions of the world  *[[59:29](https://www.youtube.com/wat
 
 <div class="reading">
 
-Reading from Article: America Without God  *[[1:31:35](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=5495s)]*
+Reading from Article: America Without God  *[[1:32:25](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=5545s)]*
 
 > America Without God. As religious faith has declined, ideological intensity has risen.
 
@@ -310,7 +310,7 @@ Reading from Article: America Without God  *[[1:31:35](https://www.youtube.com/w
 </div>
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:45:47](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6347s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[1:46:18](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6378s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -319,7 +319,7 @@ Reading from Article: America Without God  *[[1:31:35](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6401s)]*
+Reading from Definitions of heritage and birthright, Webster  *[[1:47:09](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6429s)]*
 
 > something possessed as a result of one's natural situation or birth
 
@@ -334,7 +334,7 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
 </div>
 
 
-**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[1:48:36](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6516s)]*
+**[Psalms 147:19-20](/bible/psalms/147#v19)**  *[[1:49:06](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6546s)]*
 
 > <sup>[19](/bible/psalms/147#v19)</sup> He sheweth his word unto Jacob, his statutes and his judgments unto Israel.
 
@@ -345,7 +345,7 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
 - He hath not dealt so with any nation: It's our birthright. He gave that to us only. It don't matter that you profess to be an Israelite. You're not walking like one. You're not moving like one.
 
 
-**[Sirach 17:5-11](/bible/sirach/17#v5)**  *[[1:49:22](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6562s)]*
+**[Sirach 17:5-11](/bible/sirach/17#v5)**  *[[1:50:49](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6649s)]*
 
 > <sup>[5](/bible/sirach/17#v5)</sup> They received the use of the five operations of the Lord, and in the sixth place he imparted them understanding, and in the seventh speech, an interpreter of the cogitations thereof.
 
@@ -374,14 +374,14 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
 - the law of life for an heritage: The knowledge is the laws. So our heritage is that law of life. It's our ways. It's our birthright.
 
 
-**[Wisdom of Solomon 9:3](/bible/wisdom-of-solomon/9#v3)**  *[[1:54:22](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6862s)]*
+**[Wisdom of Solomon 9:3](/bible/wisdom-of-solomon/9#v3)**  *[[1:54:54](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6894s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/9#v3)</sup> And order the world according to equity and righteousness, and execute judgment with an upright heart:
 
 - And order the world according to equity and righteousness, and execute judgment with an upright heart: The reason he did that, and why he dealt with us so particularly and gave us that law of life for our heritage, he made it our birthright, is because we are to order the world. And not just order it in politics. When it says gather yourself together, nation not desire, gather yourself in what? You got to gather yourself in this, in our birthright, in our heritage. Because right now the world doesn't have that. When he says upright heart, he means with a right mind. So our job is to order the earth and execute judgment. That's our heritage. That's our religion.
 
 
-**[1 Corinthians 6:2-3](/bible/1-corinthians/6#v2)**  *[[1:56:01](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=6961s)]*
+**[1 Corinthians 6:2-3](/bible/1-corinthians/6#v2)**  *[[1:56:40](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7000s)]*
 
 > <sup>[2](/bible/1-corinthians/6#v2)</sup> Do ye not know that the saints shall judge the world? and if the world shall be judged by you, are ye unworthy to judge the smallest matters?
 
@@ -398,7 +398,7 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
     First Timothy 4:1 talks about those doctrines of devils. Satan means an adversary. Anything that tries to oppose what the proper agenda is, the way something is supposed to work, that's a devil.
 
 
-**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:58:27](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7107s)]*
+**[Micah 2:1-2](/bible/micah/2#v1)**  *[[1:58:46](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7126s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -409,7 +409,7 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
 - even a man and his heritage: They didn't just want the land. They said, "We need to oppress his heritage." This is why Judaism still remains so popular, because they push it out, to try to make it seem like they're the holy people. They want us caught up in the confusion of religion, and not in our true religion, which is the ways of our fathers.
 
 
-**[James 1:26](/bible/james/1#v26)**  *[[2:00:02](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7202s)]*
+**[James 1:26](/bible/james/1#v26)**  *[[2:00:42](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7242s)]*
 
 > <sup>[26](/bible/james/1#v26)</sup> If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain.
 
@@ -420,14 +420,14 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
 - but deceiveth his own heart: Meaning you don't hold diligently to this heritage. You take it for granted.
 
 
-**[1 Samuel 2:3](/bible/1-samuel/2#v3)**  *[[2:01:47](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7307s)]*
+**[1 Samuel 2:3](/bible/1-samuel/2#v3)**  *[[2:02:07](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7327s)]*
 
 > <sup>[3](/bible/1-samuel/2#v3)</sup> Talk no more so exceeding proudly; let not arrogancy come out of your mouth: for the Lord is a God of knowledge, and by him actions are weighed.
 
 - and by him actions are weighed: Don't just talk about it, be about it. So much talk, but where's the action behind that stuff?
 
 
-**[James 1:27](/bible/james/1#v27)**  *[[2:02:41](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7361s)]*
+**[James 1:27](/bible/james/1#v27)**  *[[2:03:14](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7394s)]*
 
 > <sup>[27](/bible/james/1#v27)</sup> Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep himself unspotted from the world.
 
@@ -436,7 +436,7 @@ Reading from Definitions of heritage and birthright, Webster  *[[1:46:41](https:
 
 <div class="reading">
 
-Reading from Definitions of pure and true  *[[2:03:27](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7407s)]*
+Reading from Definitions of pure and true  *[[2:03:54](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7434s)]*
 
 > Pure: not mixed or adulterated with any other substance or material
 
@@ -449,14 +449,14 @@ Reading from Definitions of pure and true  *[[2:03:27](https://www.youtube.com/w
 </div>
 
 
-**[Psalms 119:111](/bible/psalms/119#v111)**  *[[2:05:18](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7518s)]*
+**[Psalms 119:111](/bible/psalms/119#v111)**  *[[2:05:36](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7536s)]*
 
 > <sup>[111](/bible/psalms/119#v111)</sup> Thy testimonies have I taken as an heritage for ever: for they are the rejoicing of my heart.
 
 - Thy testimonies have I taken as an heritage for ever: Those testimonies, that's our heritage.
 
 
-**[Psalms 119:106-112](/bible/psalms/119#v106)**  *[[2:05:18](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7518s)]*
+**[Psalms 119:106-112](/bible/psalms/119#v106)**  *[[2:06:04](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7564s)]*
 
 > <sup>[106](/bible/psalms/119#v106)</sup> I have sworn, and I will perform it, that I will keep thy righteous judgments.
 
@@ -483,7 +483,7 @@ Reading from Definitions of pure and true  *[[2:03:27](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7738s)]*
+Reading from Definitions of scrupulous  *[[2:09:49](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7789s)]*
 
 > diligent, thorough, and extremely attentive to details; very concerned to avoid doing wrong
 
@@ -492,7 +492,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 </div>
 
 
-**[Romans 12:2](/bible/romans/12#v2)**  *[[2:10:03](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7803s)]*
+**[Romans 12:2](/bible/romans/12#v2)**  *[[2:10:23](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7823s)]*
 
 > <sup>[2](/bible/romans/12#v2)</sup> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.
 
@@ -501,21 +501,21 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - that ye may prove what is that good, and acceptable, and perfect, will of God: You may prove it because of the seven operations that he gave us. You should be able to discern and prove what is right in the sight of God. If your mind is transformed, some of those things won't even be a question to you.
 
 
-**[Exodus 15:26](/bible/exodus/15#v26)**  *[[2:12:23](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=7943s)]*
+**[Exodus 15:26](/bible/exodus/15#v26)**  *[[2:13:25](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8005s)]*
 
 > <sup>[26](/bible/exodus/15#v26)</sup> And said, If thou wilt diligently hearken to the voice of the Lord thy God, and wilt do that which is right in his sight, and wilt give ear to his commandments, and keep all his statutes, I will put none of these diseases upon thee, which I have brought upon the Egyptians: for I am the Lord that healeth thee.
 
 - If thou wilt diligently hearken to the voice of the Lord thy God: All around us there's counter programming. We must program, upload God's laws into our mind. You will, with scrupulous conformity, hearken unto the voice of the Lord thy God, because scrupulous also means diligently.
 
 
-**[Deuteronomy 4:3](/bible/deuteronomy/4#v3)**  *[[2:13:58](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8038s)]*
+**[Deuteronomy 4:3](/bible/deuteronomy/4#v3)**  *[[2:14:34](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8074s)]*
 
 > <sup>[3](/bible/deuteronomy/4#v3)</sup> Your eyes have seen what the Lord did because of Baal–peor: for all the men that followed Baal–peor, the Lord thy God hath destroyed them from among you.
 
 - for all the men that followed Baal–peor: They followed after other religions. They went into the land of Moab.
 
 
-**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[2:14:47](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8087s)]*
+**[Numbers 25:1-3](/bible/numbers/25#v1)**  *[[2:15:19](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8119s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 >
@@ -526,7 +526,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 > <sup>[3](/bible/numbers/25#v3)</sup> And Israel joined himself unto Baal–peor: and the anger of the Lord was kindled against Israel.
 
 
-**[Deuteronomy 4:6-9](/bible/deuteronomy/4#v6)**  *[[2:16:20](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8180s)]*
+**[Deuteronomy 4:6-9](/bible/deuteronomy/4#v6)**  *[[2:17:15](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8235s)]*
 
 > <sup>[6](/bible/deuteronomy/4#v6)</sup> Keep therefore and do them; for this is your wisdom and your understanding in the sight of the nations, which shall hear all these statutes, and say, Surely this great nation is a wise and understanding people.
 
@@ -547,7 +547,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - but teach them thy sons, and thy sons' sons: This is the conformity that God wants in Israel.
 
 
-**[Deuteronomy 6:5-8](/bible/deuteronomy/6#v5)**  *[[2:20:15](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8415s)]*
+**[Deuteronomy 6:5-8](/bible/deuteronomy/6#v5)**  *[[2:20:27](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8427s)]*
 
 > <sup>[5](/bible/deuteronomy/6#v5)</sup> And thou shalt love the Lord thy God with all thine heart, and with all thy soul, and with all thy might.
 
@@ -564,7 +564,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - they shall be as frontlets between thine eyes: Meaning it should always be present. It should always be in front of your eyes.
 
 
-**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[2:24:50](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8690s)]*
+**[Hebrews 12:15-17](/bible/hebrews/12#v15)**  *[[2:25:09](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8709s)]*
 
 > <sup>[15](/bible/hebrews/12#v15)</sup> Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;
 
@@ -579,14 +579,14 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - for he found no place of repentance: So he said there was no place of repentance for him afterward. We don't want to be that way.
 
 
-**[Matthew 22:37](/bible/matthew/22#v37)**  *[[2:26:23](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8783s)]*
+**[Matthew 22:37](/bible/matthew/22#v37)**  *[[2:27:06](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8826s)]*
 
 > <sup>[37](/bible/matthew/22#v37)</sup> Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.
 
 - Thou shalt love the Lord thy God: How do you live an unspotted life? What keeps you clean is keeping our heritage, keeping our birthright.
 
 
-**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[2:27:19](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8839s)]*
+**[Matthew 7:21-23](/bible/matthew/7#v21)**  *[[2:27:45](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8865s)]*
 
 > <sup>[21](/bible/matthew/7#v21)</sup> Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -599,14 +599,14 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - depart from me, ye that work iniquity: You don't want to hear those words. That's where you're headed if you don't recover yourself, when you're cavalier with your birthright.
 
 
-**[James 2:8](/bible/james/2#v8)**  *[[2:29:39](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8979s)]*
+**[James 2:8](/bible/james/2#v8)**  *[[2:29:48](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8988s)]*
 
 > <sup>[8](/bible/james/2#v8)</sup> If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well:
 
 - If ye fulfil the royal law according to the scripture: Not the way seducing spirits tell you to fulfill the royal law, not the way religion will tell you to fulfill the royal law.
 
 
-**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[2:29:39](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=8979s)]*
+**[Leviticus 19:17-18](/bible/leviticus/19#v17)**  *[[2:30:17](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9017s)]*
 
 > <sup>[17](/bible/leviticus/19#v17)</sup> Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
 
@@ -617,7 +617,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - nor bear any grudge against the children of thy people: That grudge is dealing with that root of bitterness.
 
 
-**[Romans 13:8-10](/bible/romans/13#v8)**  *[[2:31:06](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9066s)]*
+**[Romans 13:8-10](/bible/romans/13#v8)**  *[[2:31:40](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9100s)]*
 
 > <sup>[8](/bible/romans/13#v8)</sup> Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law.
 >
@@ -630,7 +630,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - therefore love is the fulfilling of the law: There cannot be love for your neighbor without the law. That's true religion. That is pure repentance.
 
 
-**[James 5:14-15](/bible/james/5#v14)**  *[[2:33:31](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9211s)]*
+**[James 5:14-15](/bible/james/5#v14)**  *[[2:34:03](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9243s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -641,7 +641,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - and if he have committed sins, they shall be forgiven him: So sin is a sickness as well, yet we don't think upon that in that pure repentance, in that true religion. Brothers and sisters, we'll ask for prayers real quick if we're going to the hospital and whatnot, or you think something's wrong with you physically, but we'll get the, after you mess up, the confession, and not ask for an anointing to deal with the sickness of the spirits that you're battling prior to that.
 
 
-**[Isaiah 1:3-5](/bible/isaiah/1#v3)**  *[[2:35:05](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9305s)]*
+**[Isaiah 1:3-5](/bible/isaiah/1#v3)**  *[[2:35:53](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9353s)]*
 
 > <sup>[3](/bible/isaiah/1#v3)</sup> The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider.
 
@@ -656,14 +656,14 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - Why should ye be stricken any more: Stricken is another way to say sick. He's dealing with sin.
 
 
-**[Isaiah 33:24](/bible/isaiah/33#v24)**  *[[2:37:35](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9455s)]*
+**[Isaiah 33:24](/bible/isaiah/33#v24)**  *[[2:38:10](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9490s)]*
 
 > <sup>[24](/bible/isaiah/33#v24)</sup> And the inhabitant shall not say, I am sick: the people that dwell therein shall be forgiven their iniquity.
 
 - the people that dwell therein shall be forgiven their iniquity: So he calls iniquity, sin, sickness.
 
 
-**[James 5:16](/bible/james/5#v16)**  *[[2:38:27](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9507s)]*
+**[James 5:16](/bible/james/5#v16)**  *[[2:39:35](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9575s)]*
 
 > <sup>[16](/bible/james/5#v16)</sup> Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
 
@@ -672,7 +672,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 - The effectual fervent prayer of a righteous man availeth much: But those of you who don't do that, it's because your religion's not true. Your repentance is not pure. So many of you don't ask for that because you're afraid of the actual change that you'll have to make behind it.
 
 
-**[Romans 13:11-14](/bible/romans/13#v11)**  *[[2:40:32](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9632s)]*
+**[Romans 13:11-14](/bible/romans/13#v11)**  *[[2:42:12](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9732s)]*
 
 > <sup>[11](/bible/romans/13#v11)</sup> And that, knowing the time, that now it is high time to awake out of sleep: for now is our salvation nearer than when we believed.
 
@@ -698,7 +698,7 @@ Reading from Definitions of scrupulous  *[[2:08:58](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[2:44:14](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9854s)]* Build yourselves up. The time, I'm telling you, the time is short. All right, I pray y'all get some understanding from that. And with that I say shalom.
+*[[2:44:28](https://www.youtube.com/watch?v=6JhV-2cO0L8&t=9868s)]* Build yourselves up. The time, I'm telling you, the time is short. All right, I pray y'all get some understanding from that. And with that I say shalom.
 
 ---
 

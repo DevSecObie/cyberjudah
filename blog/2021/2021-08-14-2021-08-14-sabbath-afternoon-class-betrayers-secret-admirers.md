@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 
 ## Introduction
 
-*[[10:13](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=613s)]* Shalom Israel, Most High Christ bless you all, happy Sabbath, and to those out there listening online, happy Sabbath. Today's class is entitled Betrayers and Secret Admirers. The class spawned off a class I was watching that Bishop Nathanyel did some time ago concerning people with the spirit of envy. A lot of times you have people that are envious because they are not capable of doing what you're doing. Loosely, I'm saying what he said, but that's the point. So it struck a thought in my mind concerning that topic. There's people with that spirit that walk around and they build a spirit of animosity and hatred, because either you can do something or you have something, and because they're not able to do it or get it, they will hate you and even try to destroy you, that neither one of you can have it.
+*[[11:00](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=660s)]* Shalom Israel, Most High Christ bless you all, happy Sabbath, and to those out there listening online, happy Sabbath. Today's class is entitled Betrayers and Secret Admirers. The class spawned off a class I was watching that Bishop Nathanyel did some time ago concerning people with the spirit of envy. A lot of times you have people that are envious because they are not capable of doing what you're doing. Loosely, I'm saying what he said, but that's the point. So it struck a thought in my mind concerning that topic. There's people with that spirit that walk around and they build a spirit of animosity and hatred, because either you can do something or you have something, and because they're not able to do it or get it, they will hate you and even try to destroy you, that neither one of you can have it.
 
 ## Scriptures Opened
 
-**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[12:15](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=735s)]*
+**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[12:45](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=765s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/2#v23)</sup> For God created man to be immortal, and made him to be an image of his own eternity.
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - What strikes me when I read that is that he says that he made us to be immortal after his express image. So if we're all made after the image of God, what is it to envy against each other? Each and every one of us has that dispensation, that spirit put upon us. Then how can you envy each other? We're made after the image of the greatest entity, the creator of all things. Nevertheless, there goes that wicked mind. Something had to happen, for you to be made after his image and then you allow envy to step in.
 
 
-**[Genesis 3:1-6](/bible/genesis/3#v1)**  *[[14:30](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=870s)]*
+**[Genesis 3:1-6](/bible/genesis/3#v1)**  *[[14:38](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=878s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -67,7 +67,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - You can have a wife that you love, that you home with, or supposedly love, allegedly, and you go take your last dollar and go in a strip club and watch a woman take off her bra and pay her for that, when you got two of those at home that you can go look at. You go broke to give your money away to watch a girl take off her clothes? That's insanity, that's madness.
 
 
-**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[23:00](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=1380s)]*
+**[Galatians 5:19-21](/bible/galatians/5#v19)**  *[[23:33](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=1413s)]*
 
 > <sup>[19](/bible/galatians/5#v19)</sup> Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness,
 >
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - Some people just not happy with being made after the image of God. God said, I made you after my image. Bingo, you hit lotto. But in that image I have different people for different reasons, and you're not happy with the course that you're called into. That's not good enough for you, and then you plot and scheme and find ways trying to be something that God did not make you to be, at least not at that point of your life.
 
 
-**[Numbers 16:1-2](/bible/numbers/16#v1)**  *[[26:07](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=1567s)]*
+**[Numbers 16:1-2](/bible/numbers/16#v1)**  *[[26:51](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=1611s)]*
 
 > <sup>[1](/bible/numbers/16#v1)</sup> Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took men:
 >
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - Two hundred and fifty princes of the assembly, famous in the congregation, men of renown: He was able to gather together over 250 men that were princes. These weren't regular men; these were men that were renowned, that had a name, all this to go up against Moses. Didn't the Lord just bring us out of Egypt? We escaped and we get in the wilderness. I could imagine what Moses was going through. How the hell was you able to gather 250 renowned men to come up against Moses, and why would you do that? What was the purpose behind doing it?
 
 
-**[Romans 16:17-19](/bible/romans/16#v17)**  *[[29:00](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=1740s)]*
+**[Romans 16:17-19](/bible/romans/16#v17)**  *[[29:52](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=1792s)]*
 
 > <sup>[17](/bible/romans/16#v17)</sup> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
 >
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - For your obedience is come abroad unto all men: I don't need no more.
 
 
-**[Numbers 16:3](/bible/numbers/16#v3)**  *[[35:10](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2110s)]*
+**[Numbers 16:3](/bible/numbers/16#v3)**  *[[35:31](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2131s)]*
 
 > <sup>[3](/bible/numbers/16#v3)</sup> And they gathered themselves together against Moses and against Aaron, and said unto them, Ye take too much upon you, seeing all the congregation are holy, every one of them, and the Lord is among them: wherefore then lift ye up yourselves above the congregation of the Lord?
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
     Where do you think they got that from? Exodus 19, when they came out of Egypt: this is what God told them, and this is why they felt like that. He told them, listen, you're going to be a kingdom of priests. But still there's a hierarchy in it. So when they said to Moses, yeah Moses, we priests too, you ain't the only one, all the 250 was like, word, that makes sense, God did say that. Meanwhile the ringleaders, Dathan and Korah, got them. And we have many men and women around here that would do the same thing. Betrayers.
 
 
-**[Romans 12:4-8](/bible/romans/12#v4)**  *[[39:06](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2346s)]*
+**[Romans 12:4-8](/bible/romans/12#v4)**  *[[40:03](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2403s)]*
 
 - When Moses heard it, he fell upon his face (Numbers 16:4): He said damn, that's what you think of me? They put the analogy that Moses was trying to act like he was better than anybody else. Here comes the smear campaign, trying to destroy his name. You ain't better than all of us. He never said he was. Did he not say, I wish you all were priests? This is what these men struggled with.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 > <sup>[8](/bible/romans/12#v8)</sup> Or he that exhorteth, on exhortation: he that giveth, let him do it with simplicity; he that ruleth, with diligence; he that sheweth mercy, with cheerfulness.
 
 
-**[Numbers 16:5-11](/bible/numbers/16#v5)**  *[[41:59](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2519s)]*
+**[Numbers 16:5-11](/bible/numbers/16#v5)**  *[[42:21](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2541s)]*
 
 > <sup>[5](/bible/numbers/16#v5)</sup> And he spake unto Korah and unto all his company, saying, Even to morrow the Lord will shew who are his, and who is holy; and will cause him to come near unto him: even him whom he hath chosen will he cause to come near unto him.
 >
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - For which cause both thou and all thy company are gathered together against the Lord: He said, listen, do you understand that you ain't really coming against me, you come against God? The Lord set this up. And what is Aaron? Aaron is nearest of kin to you, and you come against him, the ones who God chose. You only found the machine moving already. God chose me for whatever reason, and chose Aaron, and through us it's where we're at. None of you was here when it happened; that's how God chose it. I'm the one who went before Pharaoh. Aaron had the staff in his hand that budded. It wasn't you, Korah or Dathan. You're fighting against God. Those men were betrayers; those men were evil as hell.
 
 
-**[Numbers 16:12-22](/bible/numbers/16#v12)**  *[[45:45](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2745s)]*
+**[Numbers 16:12-22](/bible/numbers/16#v12)**  *[[46:09](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=2769s)]*
 
 > <sup>[12](/bible/numbers/16#v12)</sup> And Moses sent to call Dathan and Abiram, the sons of Eliab: which said, We will not come up:
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 > <sup>[22](/bible/numbers/16#v22)</sup> And they fell upon their faces, and said, O God, the God of the spirits of all flesh, shall one man sin, and wilt thou be wroth with all the congregation?
 
 
-**[Numbers 16:23-35](/bible/numbers/16#v23)**  *[[50:04](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3004s)]*
+**[Numbers 16:23-35](/bible/numbers/16#v23)**  *[[50:50](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3050s)]*
 
 > <sup>[23](/bible/numbers/16#v23)</sup> And the Lord spake unto Moses, saying,
 >
@@ -259,14 +259,14 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
     Moses said, I wish they all were prophets. Moses wasn't acting like he was the only one; those men were trying to stop them from prophesying, and he said, don't envy for my sake, I wish they all were prophets. So Moses wasn't trying to keep it to himself; it's just what God chose. But these men conspired an evil conspiracy, betrayers, and found themselves dead.
 
 
-**[Song of Solomon 8:1](/bible/song-of-solomon/8#v1)**  *[[54:39](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3279s)]*
+**[Song of Solomon 8:1](/bible/song-of-solomon/8#v1)**  *[[55:36](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3336s)]*
 
 > <sup>[1](/bible/song-of-solomon/8#v1)</sup> O that thou wert as my brother, that sucked the breasts of my mother! when I should find thee without, I would kiss thee; yea, I should not be despised.
 
 - O that thou wert as my brother, that sucked the breasts of my mother!: This is an allegory. He's saying that's how close you were to me, that we both fed off our mother's breast. When I should find thee without, I would kiss thee: when you lacked, I was always there for you. Yea, I should not be despised: there's no reason why you should despise me, because we're supposed to be this close.
 
 
-**[Song of Solomon 8:6](/bible/song-of-solomon/8#v6)**  *[[55:34](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3334s)]*
+**[Song of Solomon 8:6](/bible/song-of-solomon/8#v6)**  *[[56:24](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3384s)]*
 
 > <sup>[6](/bible/song-of-solomon/8#v6)</sup> Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave: the coals thereof are coals of fire, which hath a most vehement flame.
 
@@ -279,7 +279,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - The coals thereof are coals of fire, which hath a most vehement flame: You know coal, when it burn, it burn long and hot, it just keep on going. That's that jealousy that's in that spirit. It just slowly begins to suck all the righteousness out of your spirit. You was made after his image, but because of envy it took whatever thing that was good in you, it sucked it out of you and left you lacking. That is a sad existence of a life.
 
 
-**[Genesis 4:1-5](/bible/genesis/4#v1)**  *[[59:10](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3550s)]*
+**[Genesis 4:1-5](/bible/genesis/4#v1)**  *[[59:47](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3587s)]*
 
 > <sup>[1](/bible/genesis/4#v1)</sup> And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the Lord.
 >
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
     You're not supposed to redeem it, because they are holy; they go to the Lord. He did not honor God with the first of his fruits of the ground, the feast of firstfruits. He brought him whatever he wanted to bring him. When God blesses us with money or whatever we have, you just re-up with God and God keeps on giving; you keep the flow. But you draw from the well and then you don't put nothing back in it? That's not how it works with God. God ain't giving nothing for nothing; it ain't a freebie. I'm giving you so you can help build my thing.
 
 
-**[Genesis 4:5-8](/bible/genesis/4#v5)**  *[[1:06:38](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=3998s)]*
+**[Genesis 4:5-8](/bible/genesis/4#v5)**  *[[1:07:15](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4035s)]*
 
 > <sup>[5](/bible/genesis/4#v5)</sup> But unto Cain and to his offering he had not respect. And Cain was very wroth, and his countenance fell.
 
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 - And Cain talked with Abel his brother: You think he was talking reckless? No, he's talking peaceable: hey, what's up. He was angry, but secretly angry, and when he had the opportunity he fell upon him and killed him. He kept that hatred in his spirit, smiled in his face, but when he had opportunity, he's alone, he said I'm gonna take his life, because I didn't do what I was supposed to do.
 
 
-**[2 Esdras 16:49](/bible/2-esdras/16#v49)**  *[[1:10:01](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4201s)]*
+**[2 Esdras 16:49](/bible/2-esdras/16#v49)**  *[[1:11:08](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4268s)]*
 
 > <sup>[49](/bible/2-esdras/16#v49)</sup> Like as a whore envieth a right honest and virtuous woman:
 
@@ -344,7 +344,7 @@ tags: ["IUIC in the ClassRoom", "anger", "betrayal", "sabbath"]
 
 <div class="reading">
 
-Reading from A definition of envy, read from online  *[[1:11:47](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4307s)]*
+Reading from A definition of envy, read from online  *[[1:11:55](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4315s)]*
 
 > Envy is an emotion which occurs when a person lacks another's superior quality, achievement, or possession and either desires it or wishes that the other lacked it.
 
@@ -353,7 +353,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 </div>
 
 
-**[Wisdom of Solomon 2:1](/bible/wisdom-of-solomon/2#v1)**  *[[1:13:31](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4411s)]*
+**[Wisdom of Solomon 2:1](/bible/wisdom-of-solomon/2#v1)**  *[[1:13:45](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4425s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/2#v1)</sup> For the ungodly said, reasoning with themselves, but not aright, Our life is short and tedious, and in the death of a man there is no remedy: neither was there any man known to have returned from the grave.
 
@@ -362,7 +362,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - Our life is short and tedious, and in the death of a man there is no remedy: Many times people live for this present time. You can live this life and die; this ain't the end, buddy. They said, yo, we're going to live life up right now. You're not reasoning aright.
 
 
-**[Wisdom of Solomon 2:11](/bible/wisdom-of-solomon/2#v11)**  *[[1:14:42](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4482s)]*
+**[Wisdom of Solomon 2:11](/bible/wisdom-of-solomon/2#v11)**  *[[1:14:36](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4476s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/2#v11)</sup> Let our strength be the law of justice: for that which is feeble is found to be nothing worth.
 
@@ -371,7 +371,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - For that which is feeble is found to be nothing worth: They can't do nothing.
 
 
-**[Wisdom of Solomon 2:16-24](/bible/wisdom-of-solomon/2#v16)**  *[[1:14:42](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4482s)]*
+**[Wisdom of Solomon 2:16-24](/bible/wisdom-of-solomon/2#v16)**  *[[1:14:59](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4499s)]*
 
 > <sup>[16](/bible/wisdom-of-solomon/2#v16)</sup> We are esteemed of him as counterfeits: he abstaineth from our ways as from filthiness: he pronounceth the end of the just to be blessed, and maketh his boast that God is his father.
 >
@@ -406,14 +406,14 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - Nevertheless through envy of the devil came death into the world: I made you to be immortal; you are the sons of God, and what do you turn into? A jealous, hateful demon. You have no use to God. That wasn't enough, to be called the son of God and made after this image. All you could think about is, we only got one life to live, YOLO. It's so bad, envy is so bad, to where brothers will make music videos standing outside of the school with the IUIC logo right there. That's that envy; that's a rottenness to the bone. Simpletons. At the end you shall know them by their fruits. Clowns.
 
 
-**[1 John 3:15](/bible/1-john/3#v15)**  *[[1:21:36](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4896s)]*
+**[1 John 3:15](/bible/1-john/3#v15)**  *[[1:21:57](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4917s)]*
 
 > <sup>[15](/bible/1-john/3#v15)</sup> Whosoever hateth his brother is a murderer: and ye know that no murderer hath eternal life abiding in him.
 
 - Whosoever hateth his brother is a murderer: You hate your brother so much that you want to murder them. What happened? Did he not say he made us in his image to be immortal?
 
 
-**[1 John 3:1-14](/bible/1-john/3#v1)**  *[[1:22:33](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4953s)]*
+**[1 John 3:1-14](/bible/1-john/3#v1)**  *[[1:22:21](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=4941s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 
@@ -460,7 +460,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 > <sup>[14](/bible/1-john/3#v14)</sup> We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death.
 
 
-**[James 4:5-6](/bible/james/4#v5)**  *[[1:29:32](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5372s)]*
+**[James 4:5-6](/bible/james/4#v5)**  *[[1:30:09](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5409s)]*
 
 > <sup>[5](/bible/james/4#v5)</sup> Do ye think that the scripture saith in vain, The spirit that dwelleth in us lusteth to envy?
 
@@ -471,7 +471,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - But he giveth more grace: He gives us grace to get over that spirit of envy and hatred. He's given us space to fix it. This is what this class is for. I guarantee this class is for somebody in here right now. It's for all of us, but there's someone who's battling that right now.
 
 
-**[James 4:8](/bible/james/4#v8)**  *[[1:31:14](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5474s)]*
+**[James 4:8](/bible/james/4#v8)**  *[[1:31:26](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5486s)]*
 
 > <sup>[8](/bible/james/4#v8)</sup> Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double minded.
 
@@ -486,7 +486,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
     We just read that in First John: every man that hath this hope in him purifieth himself.
 
 
-**[James 3:14-15](/bible/james/3#v14)**  *[[1:32:19](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5539s)]*
+**[James 3:14-15](/bible/james/3#v14)**  *[[1:33:07](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5587s)]*
 
 > <sup>[14](/bible/james/3#v14)</sup> But if ye have bitter envying and strife in your hearts, glory not, and lie not against the truth.
 
@@ -497,7 +497,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - This wisdom descendeth not from above, but is earthly, sensual, devilish: It's devilish. It will convince you; it's sensual, it feels good, it'll make you justify your actions. But the base behind it, it's envy.
 
 
-**[1 Samuel 18:6-8](/bible/1-samuel/18#v6)**  *[[1:35:03](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5703s)]*
+**[1 Samuel 18:6-8](/bible/1-samuel/18#v6)**  *[[1:35:52](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=5752s)]*
 
 > <sup>[6](/bible/1-samuel/18#v6)</sup> And it came to pass as they came, when David was returned from the slaughter of the Philistine, that the women came out of all cities of Israel, singing and dancing, to meet king Saul, with tabrets, with joy, and with instruments of musick.
 >
@@ -512,21 +512,21 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - Saul got angry because the sisters was praising David. You're the king, you can have what you want; you old, and he's a young dude, let him live. Here come that jealousy. You killed a thousand people, that's not enough? Whatever, you still the king.
 
 
-**[1 Samuel 18:1](/bible/1-samuel/18#v1)**  *[[1:40:45](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6045s)]*
+**[1 Samuel 18:1](/bible/1-samuel/18#v1)**  *[[1:40:57](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6057s)]*
 
 > <sup>[1](/bible/1-samuel/18#v1)</sup> And it came to pass, when he had made an end of speaking unto Saul, that the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul.
 
 - The soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul: Try to imagine Saul seeing Jonathan and David: my son, that's his partner, they're really close.
 
 
-**[1 Samuel 17:50](/bible/1-samuel/17#v50)**  *[[1:41:32](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6092s)]*
+**[1 Samuel 17:50](/bible/1-samuel/17#v50)**  *[[1:41:37](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6097s)]*
 
 > <sup>[50](/bible/1-samuel/17#v50)</sup> So David prevailed over the Philistine with a sling and with a stone, and smote the Philistine, and slew him; but there was no sword in the hand of David.
 
 - So David prevailed over the Philistine with a sling and with a stone: What helped bring upon that, of them being knit.
 
 
-**[1 Samuel 17:54](/bible/1-samuel/17#v54)**  *[[1:41:32](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6092s)]*
+**[1 Samuel 17:54](/bible/1-samuel/17#v54)**  *[[1:41:48](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6108s)]*
 
 > <sup>[54](/bible/1-samuel/17#v54)</sup> And David took the head of the Philistine, and brought it to Jerusalem; but he put his armour in his tent.
 
@@ -535,7 +535,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - A brother in the class: They both had the same enemy; both of them were fighting against the Philistines, but Saul couldn't see it. Bishop: He was simple as hell; he could not see it. Today we all fight against our enemies, and then we're going to be in here jealous against each other trying to destroy? Don't we have a bigger enemy to fight?
 
 
-**[1 Samuel 18:8-9](/bible/1-samuel/18#v8)**  *[[1:43:11](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6191s)]*
+**[1 Samuel 18:8-9](/bible/1-samuel/18#v8)**  *[[1:43:24](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6204s)]*
 
 > <sup>[8](/bible/1-samuel/18#v8)</sup> And Saul was very wroth, and the saying displeased him; and he said, They have ascribed unto David ten thousands, and to me they have ascribed but thousands: and what can he have more but the kingdom?
 >
@@ -544,7 +544,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - And what can he have more but the kingdom? And Saul eyed David from that day and forward: Remember we talked about jealousy and envy: what had been playing in that person prior to that sin? There's something that was in him that was sinning, for him to not have a discerning spirit. That was with Cain: he was sinning, and then all that other stuff came about.
 
 
-**[1 Samuel 15:1-9](/bible/1-samuel/15#v1)**  *[[1:44:05](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6245s)]*
+**[1 Samuel 15:1-9](/bible/1-samuel/15#v1)**  *[[1:44:31](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6271s)]*
 
 > <sup>[1](/bible/1-samuel/15#v1)</sup> Samuel also said unto Saul, The Lord sent me to anoint thee to be king over his people, over Israel: now therefore hearken thou unto the voice of the words of the Lord.
 >
@@ -569,7 +569,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - But Saul and the people spared Agag, and the best of the sheep: They kept the king and what was good and destroyed everything else. What did God tell him to do? Destroy everything.
 
 
-**[1 Samuel 15:23](/bible/1-samuel/15#v23)**  *[[1:45:53](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6353s)]*
+**[1 Samuel 15:23](/bible/1-samuel/15#v23)**  *[[1:46:21](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6381s)]*
 
 > <sup>[23](/bible/1-samuel/15#v23)</sup> For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry. Because thou hast rejected the word of the Lord, he hath also rejected thee from being king.
 
@@ -578,21 +578,21 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - I'm trying to build the thought process of why he was behaving the way he behaved, and jealousy jumped on him. He sinned against God, his spirit wasn't right, and now he directs his anger towards a godly man.
 
 
-**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[1:47:46](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6466s)]*
+**[1 Samuel 16:14](/bible/1-samuel/16#v14)**  *[[1:47:42](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6462s)]*
 
 > <sup>[14](/bible/1-samuel/16#v14)</sup> But the Spirit of the Lord departed from Saul, and an evil spirit from the Lord troubled him.
 
 - And an evil spirit from the Lord troubled him.
 
 
-**[1 Samuel 16:23](/bible/1-samuel/16#v23)**  *[[1:47:46](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6466s)]*
+**[1 Samuel 16:23](/bible/1-samuel/16#v23)**  *[[1:47:55](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6475s)]*
 
 > <sup>[23](/bible/1-samuel/16#v23)</sup> And it came to pass, when the evil spirit from God was upon Saul, that David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him.
 
 - David took an harp, and played with his hand: so Saul was refreshed: David was amongst him, and at times he would play the harp to subdue that evil spirit. But that evil spirit was deep in him.
 
 
-**[1 Samuel 18:10-21](/bible/1-samuel/18#v10)**  *[[1:48:40](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6520s)]*
+**[1 Samuel 18:10-21](/bible/1-samuel/18#v10)**  *[[1:48:57](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6537s)]*
 
 - And Saul eyed David from that day and forward (verse 9): So now his evil spirit is directed to David. David was fighting a war for him, over all his enemies, the men he killed being his armourbearer, protecting him. But with all that energy, he betrayed David and turned against him.
 
@@ -637,14 +637,14 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - I will give him her, that she may be a snare to him: I got my other daughter, I know how my daughter Michal is, she gonna be a snare to him. That's some hatred. You know your daughter's a full-blown demon. In other words, she gonna make his life so miserable that his head is not gonna be in the fight, because he got a fight at home to deal with. When you get a chance, read the rest of it; it's incredible.
 
 
-**[Jeremiah 9:4](/bible/jeremiah/9#v4)**  *[[1:54:14](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6854s)]*
+**[Jeremiah 9:4](/bible/jeremiah/9#v4)**  *[[1:55:15](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6915s)]*
 
 > <sup>[4](/bible/jeremiah/9#v4)</sup> Take ye heed every one of his neighbour, and trust ye not in any brother: for every brother will utterly supplant, and every neighbour will walk with slanders.
 
 - For every brother will utterly supplant: Supplant: to supersede and replace; to usurp; to displace. Every brother will try to displace you, to undermine you, to usurp, to topple. It'll be the ones closest to you that will try to topple you, try to destroy you. Either you're gonna listen to the Bible, this is what God is saying, or you go ahead and do it your way and see how it works out for you. It doesn't work.
 
 
-**[2 Maccabees 3:1-13](/bible/2-maccabees/3#v1)**  *[[1:56:20](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=6980s)]*
+**[2 Maccabees 3:1-13](/bible/2-maccabees/3#v1)**  *[[1:57:03](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7023s)]*
 
 > <sup>[1](/bible/2-maccabees/3#v1)</sup> Now when the holy city was inhabited with all peace, and the laws were kept very well, because of the godliness of Onias the high priest, and his hatred of wickedness,
 >
@@ -675,7 +675,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 > <sup>[13](/bible/2-maccabees/3#v13)</sup> But Heliodorus, because of the king’s commandment given him, said, That in any wise it must be brought into the king’s treasury.
 
 
-**[2 Maccabees 3:23-27](/bible/2-maccabees/3#v23)**  *[[2:00:40](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7240s)]*
+**[2 Maccabees 3:23-27](/bible/2-maccabees/3#v23)**  *[[2:00:42](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7242s)]*
 
 > <sup>[23](/bible/2-maccabees/3#v23)</sup> Nevertheless Heliodorus executed that which was decreed.
 >
@@ -701,7 +701,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - Offered a sacrifice for the health of the man: So Onias: we're gonna pray for him, so they don't think that we had a treachery.
 
 
-**[2 Maccabees 4:1-2](/bible/2-maccabees/4#v1)**  *[[2:02:15](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7335s)]*
+**[2 Maccabees 4:1-2](/bible/2-maccabees/4#v1)**  *[[2:02:28](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7348s)]*
 
 - This Simon now, of whom we spake afore, having been a bewrayer of the money, and of his country, slandered Onias: This man now with his hatred began to slander Onias. He's a betrayer of his own country; to destroy Onias he's willing to destroy his own people.
 
@@ -712,7 +712,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 > <sup>[2](/bible/2-maccabees/4#v2)</sup> Thus was he bold to call him a traitor, that had deserved well of the city, and tendered his own nation, and was so zealous of the laws.
 
 
-**[2 Maccabees 4:7-9](/bible/2-maccabees/4#v7)**  *[[2:03:04](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7384s)]*
+**[2 Maccabees 4:7-9](/bible/2-maccabees/4#v7)**  *[[2:03:17](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7397s)]*
 
 > <sup>[7](/bible/2-maccabees/4#v7)</sup> But after the death of Seleucus, when Antiochus, called Epiphanes, took the kingdom, Jason the brother of Onias laboured underhand to be high priest,
 
@@ -725,7 +725,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 - For the training up of youth in the fashions of the heathen: He said, I'm gonna give you money and I'm gonna turn these people into Greeks, make them become heathens. Give me the high priesthood and I'll be the spokesperson, and I'mma teach them to sin against God. Allow me to speak and be heard and I'll have you eating brisket at Passover. Lead you to sin.
 
 
-**[2 Maccabees 4:23-27](/bible/2-maccabees/4#v23)**  *[[2:04:43](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7483s)]*
+**[2 Maccabees 4:23-27](/bible/2-maccabees/4#v23)**  *[[2:05:35](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7535s)]*
 
 > <sup>[23](/bible/2-maccabees/4#v23)</sup> Three years afterward Jason sent Menelaus, the aforesaid Simon’s brother, to bear the money unto the king, and to put him in mind of certain necessary matters.
 
@@ -744,7 +744,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 > <sup>[27](/bible/2-maccabees/4#v27)</sup> So Menelaus got the principality: but as for the money that he had promised unto the king, he took no good order for it, albeit Sostratus the ruler of the castle required it:
 
 
-**[Matthew 10:36](/bible/matthew/10#v36)**  *[[2:06:43](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7603s)]*
+**[Matthew 10:36](/bible/matthew/10#v36)**  *[[2:07:20](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7640s)]*
 
 > <sup>[36](/bible/matthew/10#v36)</sup> And a man’s foes shall be they of his own household.
 
@@ -759,7 +759,7 @@ Reading from A definition of envy, read from online  *[[1:11:47](https://www.you
 
 ## In Closing
 
-*[[2:07:10](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7630s)]* I'm sorry I didn't get to finish it; maybe next week I'll finish it. I hope you all receive something from the class. You all stay strong in the Lord.
+*[[2:07:29](https://www.youtube.com/watch?v=qe6mEXTfkPc&t=7649s)]* I'm sorry I didn't get to finish it; maybe next week I'll finish it. I hope you all receive something from the class. You all stay strong in the Lord.
 
 ---
 

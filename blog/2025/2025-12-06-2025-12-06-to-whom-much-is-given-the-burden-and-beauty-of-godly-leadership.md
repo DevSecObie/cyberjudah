@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 
 ## Scriptures Opened
 
-**[James 3:1](/bible/james/3#v1)**  *[[18:19](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1099s)]*
+**[James 3:1](/bible/james/3#v1)**  *[[19:07](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1147s)]*
 
 > <sup>[1](/bible/james/3#v1)</sup> My brethren, be not many masters, knowing that we shall receive the greater condemnation.
 
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - The greater condemnation falls on the men out front, not on the congregation.
 
 
-**[Luke 12:48](/bible/luke/12#v48)**  *[[20:04](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1204s)]*
+**[Luke 12:48](/bible/luke/12#v48)**  *[[20:38](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1238s)]*
 
 > <sup>[48](/bible/luke/12#v48)</sup> But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Authority demands righteous discernment and it is not optional. Not only knowing which precept says what — the sign left unchanged out front for two months while people think it is a different church, and knowing the SOPs for every office you hold.
 
 
-**[James 3:3](/bible/james/3#v3)**  *[[21:29](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1289s)]*
+**[James 3:3](/bible/james/3#v3)**  *[[21:55](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1315s)]*
 
 > <sup>[3](/bible/james/3#v3)</sup> Behold, we put bits in the horses’ mouths, that they may obey us; and we turn about their whole body.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - The wide gate is the status quo and it is easy. Standing stiffly for Christ against whatever the world is saying is the strait one.
 
 
-**[Galatians 6:1](/bible/galatians/6#v1)**  *[[28:27](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1707s)]*
+**[Galatians 6:1](/bible/galatians/6#v1)**  *[[29:00](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1740s)]*
 
 > <sup>[1](/bible/galatians/6#v1)</sup> Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness; considering thyself, lest thou also be tempted.
 
@@ -65,7 +65,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Nothing comes on us but such as is common to man, so the man judging has to see himself in the man judged.
 
 
-**[Revelation 2:9](/bible/revelation/2#v9)**  *[[31:50](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1910s)]*
+**[Revelation 2:9](/bible/revelation/2#v9)**  *[[32:23](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=1943s)]*
 
 > <sup>[9](/bible/revelation/2#v9)</sup> I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Every forefather was refined and you can watch the maturation — Moses, David, Paul, Samuel from a child, Joshua. Saul had the same refinement in front of him and it went the other way.
 
 
-**[Wisdom of Solomon 6:1-4](/bible/wisdom-of-solomon/6#v1)**  *[[33:57](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=2037s)]*
+**[Wisdom of Solomon 6:1-4](/bible/wisdom-of-solomon/6#v1)**  *[[34:05](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=2045s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/6#v1)</sup> Hear therefore, O ye kings, and understand; learn, ye that be judges of the ends of the earth.
 >
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     Let days speak: let God speak. There is a spirit in man, which is why God tries it, and why a leader stops to ask whether this is godly counsel or just him talking.
 
 
-**[Ecclesiastes 1:18](/bible/ecclesiastes/1#v18)**  *[[43:29](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=2609s)]*
+**[Ecclesiastes 1:18](/bible/ecclesiastes/1#v18)**  *[[43:58](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=2638s)]*
 
 > <sup>[18](/bible/ecclesiastes/1#v18)</sup> For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.
 
@@ -128,7 +128,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Some of you hold a willful ignorance so you never face what is in front of you. That is Cipher asking to be plugged back in, and leaders do not have that luxury.
 
 
-**[Sirach 10:1-3](/bible/sirach/10#v1)**  *[[48:20](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=2900s)]*
+**[Sirach 10:1-3](/bible/sirach/10#v1)**  *[[48:28](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=2908s)]*
 
 > <sup>[1](/bible/sirach/10#v1)</sup> A wise judge will instruct his people; and the government of a prudent man is well ordered.
 >
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     Elders were ordained in every city to set in order the things that are wanting. The structure, the rank and the processes behind them are what make a government well ordered.
 
 
-**[Numbers 11:13-17](/bible/numbers/11#v13)**  *[[57:50](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=3470s)]*
+**[Numbers 11:13-17](/bible/numbers/11#v13)**  *[[58:48](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=3528s)]*
 
 > <sup>[13](/bible/numbers/11#v13)</sup> Whence should I have flesh to give unto all this people? for they weep unto me, saying, Give us flesh, that we may eat.
 >
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Even Moses reached his limit, and God's answer was delegation. This great work cannot be done by one man.
 
 
-**[Acts 6:2-4,7](/bible/acts/6#v2)**  *[[1:04:27](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=3867s)]*
+**[Acts 6:2-4,7](/bible/acts/6#v2)**  *[[1:04:34](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=3874s)]*
 
 > <sup>[2](/bible/acts/6#v2)</sup> Then the twelve called the multitude of the disciples unto them, and said, It is not reason that we should leave the word of God, and serve tables.
 >
@@ -191,7 +191,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Then the word of God increased and the disciples multiplied greatly. That is the fruit of not bearing it alone.
 
 
-**[1 Kings 3:7-12](/bible/1-kings/3#v7)**  *[[1:08:08](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4088s)]*
+**[1 Kings 3:7-12](/bible/1-kings/3#v7)**  *[[1:08:35](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4115s)]*
 
 > <sup>[7](/bible/1-kings/3#v7)</sup> And now, O Lord my God, thou hast made thy servant king instead of David my father: and I am but a little child: I know not how to go out or come in.
 >
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     David felt his own iniquities as a burden too heavy and leaned on the Lord — show me where I am wrong. A lot of you take correction and then pray the Lord judge the man who corrected you.
 
 
-**[Joshua 1:5-9](/bible/joshua/1#v5)**  *[[1:13:16](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4396s)]*
+**[Joshua 1:5-9](/bible/joshua/1#v5)**  *[[1:13:18](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4398s)]*
 
 > <sup>[5](/bible/joshua/1#v5)</sup> There shall not any man be able to stand before thee all the days of thy life: as I was with Moses, so I will be with thee: I will not fail thee, nor forsake thee.
 >
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - "The Lord thy God is with thee whithersoever thou goest" was enough for him. Read the history after that and he was rocking and rolling.
 
 
-**[Ezekiel 9:4-5](/bible/ezekiel/9#v4)**  *[[1:16:20](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4580s)]*
+**[Ezekiel 9:4-5](/bible/ezekiel/9#v4)**  *[[1:17:12](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4632s)]*
 
 > <sup>[4](/bible/ezekiel/9#v4)</sup> And the Lord said unto him, Go through the midst of the city, through the midst of Jerusalem, and set a mark upon the foreheads of the men that sigh and that cry for all the abominations that be done in the midst thereof.
 >
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - We read it for the anger in it, and the anger is there. But it is a man looking at the state of his people and hurting over them.
 
 
-**[Matthew 9:36-38](/bible/matthew/9#v36)**  *[[1:18:04](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4684s)]*
+**[Matthew 9:36-38](/bible/matthew/9#v36)**  *[[1:18:16](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=4696s)]*
 
 > <sup>[36](/bible/matthew/9#v36)</sup> But when he saw the multitudes, he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd.
 >
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - To lead is to carry other people's struggles in silence and anticipate a need before it is spoken: food pantries because famine is on the brink, a prison ministry, real support for the sisters on what never gets addressed.
 
 
-**[John 19:1-3](/bible/john/19#v1)**  *[[1:25:13](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5113s)]*
+**[John 19:1-3](/bible/john/19#v1)**  *[[1:25:48](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5148s)]*
 
 > <sup>[1](/bible/john/19#v1)</sup> Then Pilate therefore took Jesus, and scourged him.
 >
@@ -301,7 +301,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Leadership is not a ladder, not applause, not visibility. The hierarchy is reversed: he who will be great will be a servant.
 
 
-**[Psalms 75:6-7](/bible/psalms/75#v6)**  *[[1:29:00](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5340s)]*
+**[Psalms 75:6-7](/bible/psalms/75#v6)**  *[[1:29:16](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5356s)]*
 
 > <sup>[6](/bible/psalms/75#v6)</sup> For promotion cometh neither from the east, nor from the west, nor from the south.
 >
@@ -316,7 +316,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Do the work expecting nothing in return. Let your works and the men around you speak for you. If you were where you needed to be, don't you believe God would have put you there?
 
 
-**[Luke 7:31-32](/bible/luke/7#v31)**  *[[1:31:34](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5494s)]*
+**[Luke 7:31-32](/bible/luke/7#v31)**  *[[1:32:12](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5532s)]*
 
 > <sup>[31](/bible/luke/7#v31)</sup> And the Lord said, Whereunto then shall I liken the men of this generation? and to what are they like?
 >
@@ -331,7 +331,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - That is why brothers yell and curse their wives and children into subjection instead of being refined into leadership.
 
 
-**[1 Timothy 3:4-5](/bible/1-timothy/3#v4)**  *[[1:32:23](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5543s)]*
+**[1 Timothy 3:4-5](/bible/1-timothy/3#v4)**  *[[1:33:07](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=5587s)]*
 
 > <sup>[4](/bible/1-timothy/3#v4)</sup> One that ruleth well his own house, having his children in subjection with all gravity;
 >
@@ -362,7 +362,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     The order is God, Christ, man, woman. There is a leadership structure and a rank in the home before there is ever one in the church.
 
 
-**[Ephesians 5:23-24,27-28,32](/bible/ephesians/5#v23)**  *[[1:43:51](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=6231s)]*
+**[Ephesians 5:23-24,27-28,32](/bible/ephesians/5#v23)**  *[[1:43:53](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=6233s)]*
 
 > <sup>[23](/bible/ephesians/5#v23)</sup> For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body.
 >
@@ -385,7 +385,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - The man who thinks authority is dominance is in his feelings when we are firm with him, and gives his own house no mercy over trivial things. That is a hypocrite and it is two-faced.
 
 
-**[Deuteronomy 6:6-9](/bible/deuteronomy/6#v6)**  *[[1:49:09](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=6549s)]*
+**[Deuteronomy 6:6-9](/bible/deuteronomy/6#v6)**  *[[1:49:28](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=6568s)]*
 
 > <sup>[6](/bible/deuteronomy/6#v6)</sup> And these words, which I command thee this day, shall be in thine heart:
 >
@@ -416,7 +416,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     A house is built through wisdom and established by understanding. Wisdom and understanding fill a house; force does not.
 
 
-**[Psalms 127:1-5](/bible/psalms/127#v1)**  *[[1:53:48](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=6828s)]*
+**[Psalms 127:1-5](/bible/psalms/127#v1)**  *[[1:54:32](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=6872s)]*
 
 > <sup>[1](/bible/psalms/127#v1)</sup> Except the Lord build the house, they labour in vain that build it: except the Lord keep the city, the watchman waketh but in vain.
 >
@@ -437,7 +437,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - They shall speak with the enemies in the gates because you raised them in the way they should go. Or they cannot wait to get out, because they saw how you moved with their mother.
 
 
-**[2 Esdras 14:10-13](/bible/2-esdras/14#v10)**  *[[1:59:51](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=7191s)]*
+**[2 Esdras 14:10-13](/bible/2-esdras/14#v10)**  *[[2:00:22](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=7222s)]*
 
 > <sup>[10](/bible/2-esdras/14#v10)</sup> For the world hath lost his youth, and the times begin to wax old.
 >
@@ -456,7 +456,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Your people start in the house. Leadership is stewardship under God, and the home is your first congregation.
 
 
-**[Proverbs 16:32](/bible/proverbs/16#v32)**  *[[2:05:57](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=7557s)]*
+**[Proverbs 16:32](/bible/proverbs/16#v32)**  *[[2:06:48](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=7608s)]*
 
 > <sup>[32](/bible/proverbs/16#v32)</sup> He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.
 
@@ -485,7 +485,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     Anger resting in the bosom of fools means it is always ready to pop out. You wear it on your chest and that is your default, and it is a childish reaction.
 
 
-**[Sirach 32:7-9](/bible/sirach/32#v7)**  *[[2:10:52](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=7852s)]*
+**[Sirach 32:7-9](/bible/sirach/32#v7)**  *[[2:11:16](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=7876s)]*
 
 > <sup>[7](/bible/sirach/32#v7)</sup> Speak, young man, if there be need of thee: and yet scarcely when thou art twice asked.
 >
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Two ears and one mouth: listen twice as much as you speak and you will get a lot more done.
 
 
-**[Sirach 4:30](/bible/sirach/4#v30)**  *[[2:15:06](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8106s)]*
+**[Sirach 4:30](/bible/sirach/4#v30)**  *[[2:15:36](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8136s)]*
 
 > <sup>[30](/bible/sirach/4#v30)</sup> Be not as a lion in thy house, nor frantick among thy servants.
 
@@ -523,7 +523,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     Set over nations to root out, pull down and throw down — and to build and to plant. Breaking down the spirit a man carries is part of it, but the building has to come behind it, and that authority must be wielded justly.
 
 
-**[Colossians 3:19-21](/bible/colossians/3#v19)**  *[[2:18:26](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8306s)]*
+**[Colossians 3:19-21](/bible/colossians/3#v19)**  *[[2:19:10](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8350s)]*
 
 > <sup>[19](/bible/colossians/3#v19)</sup> Husbands, love your wives, and be not bitter against them.
 >
@@ -546,7 +546,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     Notice the admonition; nothing in it says soft or not firm. Provoking them to wrath is what sends them into the world, so build the foundation while they are young.
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:23:37](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8617s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[2:24:15](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8655s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -559,7 +559,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 - Most men understand authority and very few understand cultivation, but God's model is cultivation: planting is instruction, watering is time, pruning is discipline, sheltering is protection.
 
 
-**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[2:27:10](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8830s)]*
+**[Proverbs 22:6](/bible/proverbs/22#v6)**  *[[2:27:23](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8843s)]*
 
 > <sup>[6](/bible/proverbs/22#v6)</sup> Train up a child in the way he should go: and when he is old, he will not depart from it.
 
@@ -578,7 +578,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     The rod and reproof give wisdom, so there is a structure to discipline in the home. And "where there is no vision the people perish" is not only the body — as the man of the house you dictate the vision, and some of you have to ask whether you ever set one.
 
 
-**[1 Timothy 5:8](/bible/1-timothy/5#v8)**  *[[2:29:36](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=8976s)]*
+**[1 Timothy 5:8](/bible/1-timothy/5#v8)**  *[[2:30:03](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9003s)]*
 
 > <sup>[8](/bible/1-timothy/5#v8)</sup> But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
 
@@ -597,7 +597,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     We used to bring this out only for the dead beat who would not work. But a man who leaves everything else unfilled makes her maintain that role too, and she was never constructed for it.
 
 
-**[1 Timothy 3:1-6](/bible/1-timothy/3#v1)**  *[[2:36:11](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9371s)]*
+**[1 Timothy 3:1-6](/bible/1-timothy/3#v1)**  *[[2:36:58](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9418s)]*
 
 > <sup>[1](/bible/1-timothy/3#v1)</sup> This is a true saying, If a man desire the office of a bishop, he desireth a good work.
 >
@@ -628,7 +628,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
     He gives the desires of your heart, but they have to be aligned with what he wants — not a Corvette or fifteen pounds of muscle. Commit thy way unto the Lord and he shall bring it to pass.
 
 
-**[Genesis 4:6-7](/bible/genesis/4#v6)**  *[[2:42:08](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9728s)]*
+**[Genesis 4:6-7](/bible/genesis/4#v6)**  *[[2:42:31](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9751s)]*
 
 > <sup>[6](/bible/genesis/4#v6)</sup> And the Lord said unto Cain, Why art thou wroth? and why is thy countenance fallen?
 >
@@ -660,7 +660,7 @@ tags: ["IUIC in the ClassRoom", "anger", "false-religion", "leadership", "marria
 
 ## In Closing
 
-*[[2:43:46](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9826s)]* That is what it really means to be in leadership. Heavy is that head that has to be in that role, and all the knowledge and the awareness that come with it cannot be put back in the bottle. Meditate on the burdens you have to go through and the labours that are there, and on how beautiful that is in the end, and how glorious an honour it is to be called into that work. I pray you get some understanding, and more importantly application, to move with urgency on these things.
+*[[2:44:30](https://www.youtube.com/watch?v=xIzsjL7PUx8&t=9870s)]* That is what it really means to be in leadership. Heavy is that head that has to be in that role, and all the knowledge and the awareness that come with it cannot be put back in the bottle. Meditate on the burdens you have to go through and the labours that are there, and on how beautiful that is in the end, and how glorious an honour it is to be called into that work. I pray you get some understanding, and more importantly application, to move with urgency on these things.
 
 ## Announcements & References
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "angels", "false-religion", "sat
 
 ## Scriptures Opened
 
-**[Luke 8:17-18](/bible/luke/8#v17)**  *[[2:14](https://www.youtube.com/watch?v=389yudB92Ps&t=134s)]*
+**[Luke 8:17-18](/bible/luke/8#v17)**  *[[2:32](https://www.youtube.com/watch?v=389yudB92Ps&t=152s)]*
 
 > <sup>[17](/bible/luke/8#v17)</sup> For nothing is secret, that shall not be made manifest; neither any thing hid, that shall not be known and come abroad.
 >
@@ -32,14 +32,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "angels", "false-religion", "sat
 - and whosoever hath not, from him shall be taken even that which he seemeth to have: If you hear truth in this understanding of God's word and you don't grasp it, you're going to lose what little bit you think you even have.
 
 
-**[1 Maccabees 10:33](/bible/1-maccabees/10#v33)**  *[[3:33](https://www.youtube.com/watch?v=389yudB92Ps&t=213s)]*
+**[1 Maccabees 10:33](/bible/1-maccabees/10#v33)**  *[[3:48](https://www.youtube.com/watch?v=389yudB92Ps&t=228s)]*
 
 > <sup>[33](/bible/1-maccabees/10#v33)</sup> Moreover I freely set at liberty every one of the Jews, that were carried captives out of the land of Judea into any part of my kingdom, and I will that all my officers remit the tributes even of their cattle.
 
 - Moreover I freely set at liberty every one of the Jews: So this was King Demetrius. So he made a oath, I'd say that word lightly, that he would set at liberty the Israelites to have been scattered throughout the realm of his, and that was under his reign.
 
 
-**[1 Maccabees 11:1](/bible/1-maccabees/11#v1)**  *[[4:22](https://www.youtube.com/watch?v=389yudB92Ps&t=262s)]*
+**[1 Maccabees 11:1](/bible/1-maccabees/11#v1)**  *[[4:28](https://www.youtube.com/watch?v=389yudB92Ps&t=268s)]*
 
 > <sup>[1](/bible/1-maccabees/11#v1)</sup> And the king of Egypt gathered together a great host, like the sand that lieth upon the sea shore, and many ships, and went about through deceit to get Alexander’s kingdom, and join it to his own.
 
@@ -48,14 +48,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "angels", "false-religion", "sat
 
 *[[5:26](https://www.youtube.com/watch?v=389yudB92Ps&t=326s)]* So remember the Seleucid dynasty, and we know Ptolemy dealt with Greece, I mean Egypt, and now you have the Seleucids, which dealt around Asia. Now watch this. We get to the New Testament.
 
-**[Romans 15:24](/bible/romans/15#v24)**  *[[5:43](https://www.youtube.com/watch?v=389yudB92Ps&t=343s)]*
+**[Romans 15:24](/bible/romans/15#v24)**  *[[5:50](https://www.youtube.com/watch?v=389yudB92Ps&t=350s)]*
 
 > <sup>[24](/bible/romans/15#v24)</sup> Whensoever I take my journey into Spain, I will come to you: for I trust to see you in my journey, and to be brought on my way thitherward by you, if first I be somewhat filled with your company.
 
 - Whensoever I take my journey into Spain: So Paul took his journey into Spain. Why? Because you have Israelite colonies in Spain.
 
 
-**[Romans 15:28](/bible/romans/15#v28)**  *[[5:43](https://www.youtube.com/watch?v=389yudB92Ps&t=343s)]*
+**[Romans 15:28](/bible/romans/15#v28)**  *[[6:09](https://www.youtube.com/watch?v=389yudB92Ps&t=369s)]*
 
 > <sup>[28](/bible/romans/15#v28)</sup> When therefore I have performed this, and have sealed to them this fruit, I will come by you into Spain.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "angels", "false-religion", "sat
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu*, "The Black Jews", p. 124, shown on screen  *[[6:37](https://www.youtube.com/watch?v=389yudB92Ps&t=397s)]*
+Reading from *From Babylon to Timbuktu*, "The Black Jews", p. 124, shown on screen  *[[7:05](https://www.youtube.com/watch?v=389yudB92Ps&t=425s)]*
 
 > The island of São Tomé near Nigeria and the Cameroon was discovered by the Portuguese in 1471.
 >
@@ -75,11 +75,11 @@ Reading from *From Babylon to Timbuktu*, "The Black Jews", p. 124, shown on scre
 </div>
 
 
-*[[7:32](https://www.youtube.com/watch?v=389yudB92Ps&t=452s)]* All right, this is by Joseph Krauskopf. This book was written in the late 1800s, so it's better to get to old books.
+*[[7:47](https://www.youtube.com/watch?v=389yudB92Ps&t=467s)]* All right, this is by Joseph Krauskopf. This book was written in the late 1800s, so it's better to get to old books.
 
 <div class="reading">
 
-Reading from *The Jews and Moors in Spain* by Joseph Krauskopf, pp. 90-102, shown on screen  *[[8:29](https://www.youtube.com/watch?v=389yudB92Ps&t=509s)]*
+Reading from *The Jews and Moors in Spain* by Joseph Krauskopf, pp. 90-102, shown on screen  *[[8:21](https://www.youtube.com/watch?v=389yudB92Ps&t=501s)]*
 
 > In the year 1492, in the year in which Columbus discovered a new world,
 >
@@ -224,7 +224,7 @@ Reading from *The Jews and Moors in Spain* by Joseph Krauskopf, pp. 90-102, show
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu*, "The Black Jews", pp. 124-125, shown on screen  *[[21:15](https://www.youtube.com/watch?v=389yudB92Ps&t=1275s)]*
+Reading from *From Babylon to Timbuktu*, "The Black Jews", pp. 124-125, shown on screen  *[[22:03](https://www.youtube.com/watch?v=389yudB92Ps&t=1323s)]*
 
 > The island of São Tomé near Nigeria and the Cameroon was discovered by the Portuguese in 1471, and it was established as a penal colony.
 
@@ -283,7 +283,7 @@ Reading from *From Babylon to Timbuktu*, "The Black Jews", pp. 124-125, shown on
 
 <div class="reading">
 
-Reading from "Black Death", an online encyclopedia article shown on screen  *[[29:50](https://www.youtube.com/watch?v=389yudB92Ps&t=1790s)]*
+Reading from "Black Death", an online encyclopedia article shown on screen  *[[31:13](https://www.youtube.com/watch?v=389yudB92Ps&t=1873s)]*
 
 > The Black Death, also known as the Pestilence, the Great Mortality or the Plague, was the deadliest pandemic recorded in human history. The Black Death resulted in the deaths of up to 75 to 200 million people in Eurasia and North Africa, peaking in Europe from 1347 to 1351.
 
@@ -298,14 +298,14 @@ Reading from "Black Death", an online encyclopedia article shown on screen  *[[2
 </div>
 
 
-**[Leviticus 26:16](/bible/leviticus/26#v16)**  *[[33:58](https://www.youtube.com/watch?v=389yudB92Ps&t=2038s)]*
+**[Leviticus 26:16](/bible/leviticus/26#v16)**  *[[34:17](https://www.youtube.com/watch?v=389yudB92Ps&t=2057s)]*
 
 > <sup>[16](/bible/leviticus/26#v16)</sup> I also will do this unto you; I will even appoint over you terror, consumption, and the burning ague, that shall consume the eyes, and cause sorrow of heart: and ye shall sow your seed in vain, for your enemies shall eat it.
 
 
 <div class="reading">
 
-Reading from A Bible dictionary entry for "consumption", shown on screen  *[[35:21](https://www.youtube.com/watch?v=389yudB92Ps&t=2121s)]*
+Reading from A Bible dictionary entry for "consumption", shown on screen  *[[35:24](https://www.youtube.com/watch?v=389yudB92Ps&t=2124s)]*
 
 > In medicine, a wasting of flesh;
 >
@@ -318,11 +318,11 @@ Reading from A Bible dictionary entry for "consumption", shown on screen  *[[35:
 </div>
 
 
-*[[36:52](https://www.youtube.com/watch?v=389yudB92Ps&t=2212s)]* In Portugal and Spain, the Moors and the Jews lived at peace with each other, and they were both black. It's when the white man would enter the picture.
+*[[36:55](https://www.youtube.com/watch?v=389yudB92Ps&t=2215s)]* In Portugal and Spain, the Moors and the Jews lived at peace with each other, and they were both black. It's when the white man would enter the picture.
 
 <div class="reading">
 
-Reading from A mural shown in a book on the Second World War, shown on screen  *[[36:52](https://www.youtube.com/watch?v=389yudB92Ps&t=2212s)]*
+Reading from A mural shown in a book on the Second World War, shown on screen  *[[38:09](https://www.youtube.com/watch?v=389yudB92Ps&t=2289s)]*
 
 > This mural depicting Israel's bondage in Egypt was found in the Theban tomb of Rekhmire, governor and vizier at the time of Thutmose III, about 1450 BCE.
 
@@ -331,18 +331,18 @@ Reading from A mural shown in a book on the Second World War, shown on screen  *
 </div>
 
 
-**[Exodus 1:13-14](/bible/exodus/1#v13)**  *[[38:22](https://www.youtube.com/watch?v=389yudB92Ps&t=2302s)]*
+**[Exodus 1:13-14](/bible/exodus/1#v13)**  *[[38:34](https://www.youtube.com/watch?v=389yudB92Ps&t=2314s)]*
 
 > <sup>[13](/bible/exodus/1#v13)</sup> And the Egyptians made the children of Israel to serve with rigour:
 >
 > <sup>[14](/bible/exodus/1#v14)</sup> And they made their lives bitter with hard bondage, in morter, and in brick, and in all manner of service in the field: all their service, wherein they made them serve, was with rigour.
 
 
-*[[38:22](https://www.youtube.com/watch?v=389yudB92Ps&t=2302s)]* So now let's go back to the image of the Moors. These are the Moors, which include, yes, the Muslims as well as the Christians. They were black. This is when the white man began to conquer us in Spain, in Portugal. You see, he got the sword to the black man's head, probably cut his neck off right there.
+*[[38:45](https://www.youtube.com/watch?v=389yudB92Ps&t=2325s)]* So now let's go back to the image of the Moors. These are the Moors, which include, yes, the Muslims as well as the Christians. They were black. This is when the white man began to conquer us in Spain, in Portugal. You see, he got the sword to the black man's head, probably cut his neck off right there.
 
 <div class="reading">
 
-Reading from "Alhambra Decree", an online encyclopedia article shown on screen  *[[39:24](https://www.youtube.com/watch?v=389yudB92Ps&t=2364s)]*
+Reading from "Alhambra Decree", an online encyclopedia article shown on screen  *[[40:00](https://www.youtube.com/watch?v=389yudB92Ps&t=2400s)]*
 
 > The Alhambra Decree, also known as the Edict of Expulsion,
 >
@@ -371,7 +371,7 @@ Reading from "Alhambra Decree", an online encyclopedia article shown on screen  
 
 <div class="reading">
 
-Reading from "Converso", an online encyclopedia article shown on screen  *[[41:28](https://www.youtube.com/watch?v=389yudB92Ps&t=2488s)]*
+Reading from "Converso", an online encyclopedia article shown on screen  *[[42:02](https://www.youtube.com/watch?v=389yudB92Ps&t=2522s)]*
 
 > meaning converted, turned around, was a Jew who converted to Catholicism
 
@@ -408,7 +408,7 @@ Reading from "Converso", an online encyclopedia article shown on screen  *[[41:2
 
 <div class="reading">
 
-Reading from "Capirote", an online encyclopedia article shown on screen  *[[46:23](https://www.youtube.com/watch?v=389yudB92Ps&t=2783s)]*
+Reading from "Capirote", an online encyclopedia article shown on screen  *[[46:35](https://www.youtube.com/watch?v=389yudB92Ps&t=2795s)]*
 
 > A capirote is a pointed hat of conical form that is used in Spain.
 
@@ -417,13 +417,13 @@ Reading from "Capirote", an online encyclopedia article shown on screen  *[[46:2
 </div>
 
 
-*[[47:19](https://www.youtube.com/watch?v=389yudB92Ps&t=2839s)]* This is when it was burning us in Spain. This is what they did in Spain and Portugal. It's the same thing: one continuous event. This is the same uniform in Spain, the same cross that Spain had. Okay, look at this: there's no difference. These are our torturers.
+*[[47:56](https://www.youtube.com/watch?v=389yudB92Ps&t=2876s)]* This is when it was burning us in Spain. This is what they did in Spain and Portugal. It's the same thing: one continuous event. This is the same uniform in Spain, the same cross that Spain had. Okay, look at this: there's no difference. These are our torturers.
 
-*[[48:30](https://www.youtube.com/watch?v=389yudB92Ps&t=2910s)]* I want you to see what they did to us. I don't think your Christianity is real, right? I'm gonna test. That's why the guy said he couldn't write it. He said it was too torturous to even write. This was how they inquired whether our faith was sincere to the cross.
+*[[49:05](https://www.youtube.com/watch?v=389yudB92Ps&t=2945s)]* I want you to see what they did to us. I don't think your Christianity is real, right? I'm gonna test. That's why the guy said he couldn't write it. He said it was too torturous to even write. This was how they inquired whether our faith was sincere to the cross.
 
 <div class="reading">
 
-Reading from "Slavery in colonial Spanish America", an online encyclopedia article shown on screen  *[[57:45](https://www.youtube.com/watch?v=389yudB92Ps&t=3465s)]*
+Reading from "Slavery in colonial Spanish America", an online encyclopedia article shown on screen  *[[58:13](https://www.youtube.com/watch?v=389yudB92Ps&t=3493s)]*
 
 > When Spain first enslaved Native Americans on Hispaniola and then replaced them with captive Africans
 
@@ -448,7 +448,7 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 </div>
 
 
-**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[1:00:49](https://www.youtube.com/watch?v=389yudB92Ps&t=3649s)]*
+**[1 Timothy 4:1-3](/bible/1-timothy/4#v1)**  *[[1:01:23](https://www.youtube.com/watch?v=389yudB92Ps&t=3683s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
@@ -465,7 +465,7 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - which God hath created to be received with thanksgiving of them which believe and know the truth: So now we can see one part of the history. It's clear that Paul in the spirit saw an event where many of our people would depart from the scriptures and give heed to doctrines of devils, seducing spirits and doctrines of devils. That's what happened during the Spanish Inquisition, where a lot of us, thousands upon thousands of us, gave up the scriptures to follow the Catholic Church, worship white Jesus, go to church on Sundays. They call them what? Marranos and conversos. That's what's going on here.
 
 
-**[1 Timothy 4:4-5](/bible/1-timothy/4#v4)**  *[[1:02:28](https://www.youtube.com/watch?v=389yudB92Ps&t=3748s)]*
+**[1 Timothy 4:4-5](/bible/1-timothy/4#v4)**  *[[1:03:01](https://www.youtube.com/watch?v=389yudB92Ps&t=3781s)]*
 
 > <sup>[4](/bible/1-timothy/4#v4)</sup> For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:
 
@@ -485,14 +485,14 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - ye shall therefore sanctify yourselves: The same word we just read about: for it is sanctified by the word of God and prayer.
 
 
-**[Leviticus 11:46-47](/bible/leviticus/11#v46)**  *[[1:04:19](https://www.youtube.com/watch?v=389yudB92Ps&t=3859s)]*
+**[Leviticus 11:46-47](/bible/leviticus/11#v46)**  *[[1:03:20](https://www.youtube.com/watch?v=389yudB92Ps&t=3800s)]*
 
 > <sup>[46](/bible/leviticus/11#v46)</sup> This is the law of the beasts, and of the fowl, and of every living creature that moveth in the waters, and of every creature that creepeth upon the earth:
 >
 > <sup>[47](/bible/leviticus/11#v47)</sup> To make a difference between the unclean and the clean, and between the beast that may be eaten and the beast that may not be eaten.
 
 
-**[1 Timothy 4:4-5](/bible/1-timothy/4#v4)**  *[[1:04:19](https://www.youtube.com/watch?v=389yudB92Ps&t=3859s)]*
+**[1 Timothy 4:4-5](/bible/1-timothy/4#v4)**  *[[1:03:46](https://www.youtube.com/watch?v=389yudB92Ps&t=3826s)]*
 
 > <sup>[4](/bible/1-timothy/4#v4)</sup> For every creature of God is good, and nothing to be refused, if it be received with thanksgiving:
 >
@@ -514,21 +514,21 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
     It's going back to the law.
 
 
-**[Acts 11:26](/bible/acts/11#v26)**  *[[1:05:57](https://www.youtube.com/watch?v=389yudB92Ps&t=3957s)]*
+**[Acts 11:26](/bible/acts/11#v26)**  *[[1:06:45](https://www.youtube.com/watch?v=389yudB92Ps&t=4005s)]*
 
 > <sup>[26](/bible/acts/11#v26)</sup> And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch.
 
 - the disciples were called Christians first in Antioch: It does say that, but guess what: they followed a black Messiah and they kept the commandments. Did your mama church do that? No. Your mother church worship the devil, the white man, break every law in the Bible.
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[1:06:45](https://www.youtube.com/watch?v=389yudB92Ps&t=4005s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[1:07:17](https://www.youtube.com/watch?v=389yudB92Ps&t=4037s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - here are they that keep the commandments of God, and the faith of Jesus: That's why they were called Christians. That's what they were doing: they kept the commandments of God and had the faith of Jesus, who's a black man. Your mama church don't do that.
 
 
-**[1 Timothy 4:5-6](/bible/1-timothy/4#v5)**  *[[1:07:34](https://www.youtube.com/watch?v=389yudB92Ps&t=4054s)]*
+**[1 Timothy 4:5-6](/bible/1-timothy/4#v5)**  *[[1:07:55](https://www.youtube.com/watch?v=389yudB92Ps&t=4075s)]*
 
 > <sup>[5](/bible/1-timothy/4#v5)</sup> For it is sanctified by the word of God and prayer.
 >
@@ -552,7 +552,7 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - But refuse profane and old wives’ fables: What is he talking about in verse seven? He's referring back to verse one.
 
 
-**[1 Timothy 4:1-2](/bible/1-timothy/4#v1)**  *[[1:09:21](https://www.youtube.com/watch?v=389yudB92Ps&t=4161s)]*
+**[1 Timothy 4:1-2](/bible/1-timothy/4#v1)**  *[[1:09:24](https://www.youtube.com/watch?v=389yudB92Ps&t=4164s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 >
@@ -563,7 +563,7 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - having their conscience seared with a hot iron: 'Cause you can't change them. There's no magic scripture.
 
 
-**[1 Timothy 4:7-9](/bible/1-timothy/4#v7)**  *[[1:10:12](https://www.youtube.com/watch?v=389yudB92Ps&t=4212s)]*
+**[1 Timothy 4:7-9](/bible/1-timothy/4#v7)**  *[[1:11:02](https://www.youtube.com/watch?v=389yudB92Ps&t=4262s)]*
 
 > <sup>[7](/bible/1-timothy/4#v7)</sup> But refuse profane and old wives’ fables, and exercise thyself rather unto godliness.
 
@@ -582,9 +582,9 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - This is a faithful saying and worthy of all acceptation: All your Israelites should accept what I'm saying.
 
 
-*[[1:13:50](https://www.youtube.com/watch?v=389yudB92Ps&t=4430s)]* So the Christian religion has been an oppressive religion. It has oppressed us from the truth of God. I say it before, but I'm going to hit you on something. During the Spanish Inquisition, you're taught in school, like from Spain to here, that they were looking for witches, burning witches. The witches they were looking for: you're keeping the commandments, you're a witch.
+*[[1:14:30](https://www.youtube.com/watch?v=389yudB92Ps&t=4470s)]* So the Christian religion has been an oppressive religion. It has oppressed us from the truth of God. I say it before, but I'm going to hit you on something. During the Spanish Inquisition, you're taught in school, like from Spain to here, that they were looking for witches, burning witches. The witches they were looking for: you're keeping the commandments, you're a witch.
 
-**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:13:50](https://www.youtube.com/watch?v=389yudB92Ps&t=4430s)]*
+**[Ecclesiastes 4:1](/bible/ecclesiastes/4#v1)**  *[[1:15:06](https://www.youtube.com/watch?v=389yudB92Ps&t=4506s)]*
 
 > <sup>[1](/bible/ecclesiastes/4#v1)</sup> So I returned, and considered all the oppressions that are done under the sun: and behold the tears of such as were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter.
 
@@ -595,7 +595,7 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - and they had no comforter: Christ said he's going to give me that in John 18.
 
 
-**[John 14:16-18](/bible/john/14#v16)**  *[[1:16:39](https://www.youtube.com/watch?v=389yudB92Ps&t=4599s)]*
+**[John 14:16-18](/bible/john/14#v16)**  *[[1:17:55](https://www.youtube.com/watch?v=389yudB92Ps&t=4675s)]*
 
 > <sup>[16](/bible/john/14#v16)</sup> And I will pray the Father, and he shall give you another Comforter, that he may abide with you for ever;
 >
@@ -617,14 +617,14 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 - I would make the remembrance of them to cease from among men: This is the reason behind separating the children from the parents: so that their children will not be educated in the history of Spain, Portugal, and the history of God and the Jews.
 
 
-**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[1:19:22](https://www.youtube.com/watch?v=389yudB92Ps&t=4762s)]*
+**[Deuteronomy 28:32](/bible/deuteronomy/28#v32)**  *[[1:19:43](https://www.youtube.com/watch?v=389yudB92Ps&t=4783s)]*
 
 > <sup>[32](/bible/deuteronomy/28#v32)</sup> Thy sons and thy daughters shall be given unto another people, and thine eyes shall look, and fail with longing for them all the day long: and there shall be no might in thine hand.
 
 - Thy sons and thy daughters shall be given unto another people: The mothers perished in the waters as the ships took their children away. You can't make this stuff up.
 
 
-**[Psalms 83:2-6](/bible/psalms/83#v2)**  *[[1:21:59](https://www.youtube.com/watch?v=389yudB92Ps&t=4919s)]*
+**[Psalms 83:2-6](/bible/psalms/83#v2)**  *[[1:22:19](https://www.youtube.com/watch?v=389yudB92Ps&t=4939s)]*
 
 > <sup>[2](/bible/psalms/83#v2)</sup> For, lo, thine enemies make a tumult: and they that hate thee have lifted up the head.
 
@@ -653,7 +653,7 @@ Reading from "Slavery in colonial Spanish America", an online encyclopedia artic
 
 <div class="reading">
 
-Reading from An article on the Ladinos, the Moors of the Iberian Peninsula, shown on screen  *[[1:24:48](https://www.youtube.com/watch?v=389yudB92Ps&t=5088s)]*
+Reading from An article on the Ladinos, the Moors of the Iberian Peninsula, shown on screen  *[[1:25:12](https://www.youtube.com/watch?v=389yudB92Ps&t=5112s)]*
 
 > beginning from that same 1492 in Spain and 1497 in Portugal, the exile of the original dark sons was inaugurated. The conquering European armies were filled with a strange bloodlust and an incurable pathological jealousy of the Moors.
 >
@@ -696,11 +696,11 @@ Reading from An article on the Ladinos, the Moors of the Iberian Peninsula, show
 </div>
 
 
-*[[1:34:05](https://www.youtube.com/watch?v=389yudB92Ps&t=5645s)]* Give me the article, SDA church suspends. Watch this. So SDA is Seventh-day Adventists. You know, some of y'all mother's Seventh-day Adventists. Let's see what's wrong.
+*[[1:34:27](https://www.youtube.com/watch?v=389yudB92Ps&t=5667s)]* Give me the article, SDA church suspends. Watch this. So SDA is Seventh-day Adventists. You know, some of y'all mother's Seventh-day Adventists. Let's see what's wrong.
 
 <div class="reading">
 
-Reading from An article, "SDA church suspends famous pastor Joshua Maponga from preaching", shown on screen  *[[1:35:13](https://www.youtube.com/watch?v=389yudB92Ps&t=5713s)]*
+Reading from An article, "SDA church suspends famous pastor Joshua Maponga from preaching", shown on screen  *[[1:36:57](https://www.youtube.com/watch?v=389yudB92Ps&t=5817s)]*
 
 > The Seventh-day Adventist Church has suspended the preaching activities to its congregations of its famous and controversial pastor, Pastor Joshua Maponga.
 >
@@ -717,12 +717,12 @@ Reading from An article, "SDA church suspends famous pastor Joshua Maponga from 
 </div>
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[1:41:24](https://www.youtube.com/watch?v=389yudB92Ps&t=6084s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[1:42:14](https://www.youtube.com/watch?v=389yudB92Ps&t=6134s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:42:36](https://www.youtube.com/watch?v=389yudB92Ps&t=6156s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:42:33](https://www.youtube.com/watch?v=389yudB92Ps&t=6153s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 
@@ -741,7 +741,7 @@ Reading from An article, "SDA church suspends famous pastor Joshua Maponga from 
 
 ## In Closing
 
-*[[1:43:24](https://www.youtube.com/watch?v=389yudB92Ps&t=6204s)]* So we're living in the greatest time on earth. Things that have been kept secret, the Lord is bringing it out, and we're going to use it to God's advantage. I pray everybody understands. I hope y'all gleans up from today's lesson.
+*[[1:43:31](https://www.youtube.com/watch?v=389yudB92Ps&t=6211s)]* So we're living in the greatest time on earth. Things that have been kept secret, the Lord is bringing it out, and we're going to use it to God's advantage. I pray everybody understands. I hope y'all gleans up from today's lesson.
 
 ---
 

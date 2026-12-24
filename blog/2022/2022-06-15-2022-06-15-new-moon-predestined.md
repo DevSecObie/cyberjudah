@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "nations", "purpose"]
 
 ## Introduction
 
-*[[22:15](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1335s)]* A happy new moon, brothers and sisters. I'm going to do a quick short topic just to uplift you brothers and sisters' spirit. Topic I'm going to go over is predestination or predestined. I don't think there's a word called predestination. Predestined. Now, a lot of time we think it's coincidence we all here and we all met each other and we doing the things that we doing today or in this truth. But, when you examine the scriptures, everything we did, everything we are doing, all of us coming together, it was all predestined by God. If you brothers and sisters learning this truth that you all are the children of Israel, that was predestined by God. You waking up here in America in Babylon, you learning these laws, statutes, and commandments, everything we doing it's predestined and preordained by God. So, that's what I'm going to touch on a little tonight.
+*[[22:37](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1357s)]* A happy new moon, brothers and sisters. I'm going to do a quick short topic just to uplift you brothers and sisters' spirit. Topic I'm going to go over is predestination or predestined. I don't think there's a word called predestination. Predestined. Now, a lot of time we think it's coincidence we all here and we all met each other and we doing the things that we doing today or in this truth. But, when you examine the scriptures, everything we did, everything we are doing, all of us coming together, it was all predestined by God. If you brothers and sisters learning this truth that you all are the children of Israel, that was predestined by God. You waking up here in America in Babylon, you learning these laws, statutes, and commandments, everything we doing it's predestined and preordained by God. So, that's what I'm going to touch on a little tonight.
 
 ## Scriptures Opened
 
-**[Romans 8:28-29](/bible/romans/8#v28)**  *[[24:05](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1445s)]*
+**[Romans 8:28-29](/bible/romans/8#v28)**  *[[24:29](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1469s)]*
 
 > <sup>[28](/bible/romans/8#v28)</sup> And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 
@@ -36,11 +36,11 @@ tags: ["IUIC in the ClassRoom", "christ", "nations", "purpose"]
 - to be conformed to the image of his Son: To be conformed to Christ. So, who he foreknew he predestined to follow after Christ and to change into his son image. What is that going into? Walking righteous, keeping the commandments. But, the key thing I want all today is who he foreknew he also predestined. As I said earlier on, the reason why we all are here is because we were predestined. We were called and we were predestined to be in this truth. And that foreknew, I'm going to touch on that a little. That's a double meaning right there.
 
 
-*[[28:33](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1713s)]* Predestinate, it goes into destiny. You know, like you all ever had a feeling you was young you was destined for great things? Most of us had that feeling young growing up. Yo, they doing this, doing that. You like, "Damn, I know it's something better in life than what I'm doing."
+*[[28:41](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1721s)]* Predestinate, it goes into destiny. You know, like you all ever had a feeling you was young you was destined for great things? Most of us had that feeling young growing up. Yo, they doing this, doing that. You like, "Damn, I know it's something better in life than what I'm doing."
 
 <div class="reading">
 
-Reading from the definition of predestined, on screen  *[[29:41](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1781s)]*
+Reading from the definition of predestined, on screen  *[[29:48](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1788s)]*
 
 > Predestined, of an outcome or course of events determined in advance by divine will or fate.
 
@@ -51,7 +51,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 </div>
 
 
-**[Romans 8:30-31](/bible/romans/8#v30)**  *[[31:24](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1884s)]*
+**[Romans 8:30-31](/bible/romans/8#v30)**  *[[31:41](https://www.youtube.com/watch?v=9W4ZU508ou0&t=1901s)]*
 
 > <sup>[30](/bible/romans/8#v30)</sup> Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified.
 
@@ -74,7 +74,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - If God be for us, who can be against us: That's what you got to understand, brothers. If God is for us, who could be against us, man? Always remember that. If God is for you, you keeping these commandments and you doing what's right, to hell with what anybody say, man. That's how you got to think. That's the state of mind you got to have.
 
 
-**[Romans 11:2](/bible/romans/11#v2)**  *[[33:56](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2036s)]*
+**[Romans 11:2](/bible/romans/11#v2)**  *[[34:25](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2065s)]*
 
 > <sup>[2](/bible/romans/11#v2)</sup> God hath not cast away his people which he foreknew. Wot ye not what the scripture saith of Elias? how he maketh intercession to God against Israel, saying,
 
@@ -89,7 +89,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - God hath not cast away his people which he foreknew: So, who is his people that he foreknew? The Israelite. Did God cast them away? No, he did not.
 
 
-**[Romans 8:28-29](/bible/romans/8#v28)**  *[[34:52](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2092s)]*
+**[Romans 8:28-29](/bible/romans/8#v28)**  *[[35:54](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2154s)]*
 
 > <sup>[28](/bible/romans/8#v28)</sup> And we know that all things work together for good to them that love God, to them who are the called according to his purpose.
 >
@@ -100,7 +100,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - he also did predestinate: And that's who he predestinate. So, when it says who he foreknew, it's talking about who? Israel. That's who it's talking about. That's one understanding. It's talking about Israel.
 
 
-**[Romans 11:1-5](/bible/romans/11#v1)**  *[[36:57](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2217s)]*
+**[Romans 11:1-5](/bible/romans/11#v1)**  *[[37:08](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2228s)]*
 
 > <sup>[1](/bible/romans/11#v1)</sup> I say then, Hath God cast away his people? God forbid. For I also am an Israelite, of the seed of Abraham, of the tribe of Benjamin.
 
@@ -121,7 +121,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - a remnant according to the election of grace: So, what you all got to understand, in every time period in history, there's always an election according to grace. There's always an election according to grace. Even today, at this time, we're going to have brothers and sisters that going to wake up and going to come into this truth and they're going to do what's right and they're going to get the kingdom.
 
 
-**[Romans 8:30](/bible/romans/8#v30)**  *[[40:10](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2410s)]*
+**[Romans 8:30](/bible/romans/8#v30)**  *[[40:40](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2440s)]*
 
 > <sup>[30](/bible/romans/8#v30)</sup> Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified.
 
@@ -130,14 +130,14 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - them he also called: Who God is calling? Cuz you got Chinese running around that they were talking about they were called by Jesus. You got white people running around talking about they were called by Jesus. You got a bunch of people running around saying that they were called by Jesus. I could say that we was called by the Lord. I could say that with a 100% assuredy. I could say that these other nations were not called by God with a 100% assuredy.
 
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[41:53](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2513s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[42:31](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2551s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
 - I am not sent but unto the lost sheep of the house of Israel: So Christ said he was not sent, but unto who? But unto the lost sheep of the house of Israel. So the sheep that he was sent to is the house of Israel. That's who Christ was sent to. He was not sent to all nations. So when we read early on that who he predestined he called, who did the Lord call? He called the sheep of the house of Israel. That's who he called.
 
 
-**[John 10:16](/bible/john/10#v16)**  *[[42:46](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2566s)]*
+**[John 10:16](/bible/john/10#v16)**  *[[43:28](https://www.youtube.com/watch?v=9W4ZU508ou0&t=2608s)]*
 
 > <sup>[16](/bible/john/10#v16)</sup> And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd.
 
@@ -154,9 +154,9 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - and they shall hear my voice: That's why Christ said they will hear his voice. We are a representation of Christ. When we speak the word of Christ, we are not speaking our own words when we teach this Bible. It's Christ speaking through us. Hope all you brothers understand that. It's Christ speaking through you when you teach this word. And the people they will hear Christ's voice. Don't think it's because I'm such a good teacher, I speak so well the people is listening. No, they are hearing Christ in you. That's what they are hearing.
 
 
-*[[52:01](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3121s)]* A lot of time people forgot about the northern kingdom of Israel. All they read about is the Jews, the Jews, the Jews. But what happened to all other tribes? What happened to Ephraim? What happened to Manasseh? What happened to Reuben? What happened to all these other tribes?
+*[[52:30](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3150s)]* A lot of time people forgot about the northern kingdom of Israel. All they read about is the Jews, the Jews, the Jews. But what happened to all other tribes? What happened to Ephraim? What happened to Manasseh? What happened to Reuben? What happened to all these other tribes?
 
-**[John 10:16](/bible/john/10#v16)**  *[[53:27](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3207s)]*
+**[John 10:16](/bible/john/10#v16)**  *[[53:33](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3213s)]*
 
 > <sup>[16](/bible/john/10#v16)</sup> And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd.
 
@@ -165,7 +165,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - and they shall hear my voice: And they will hear his voice. They're going to hear this gospel. They're going to hear Christ teachings.
 
 
-**[Ezekiel 37:21-22](/bible/ezekiel/37#v21)**  *[[54:33](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3273s)]*
+**[Ezekiel 37:21-22](/bible/ezekiel/37#v21)**  *[[55:17](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3317s)]*
 
 > <sup>[21](/bible/ezekiel/37#v21)</sup> And say unto them, Thus saith the Lord God; Behold, I will take the children of Israel from among the heathen, whither they be gone, and will gather them on every side, and bring them into their own land:
 
@@ -184,7 +184,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - neither shall they be divided into two kingdoms any more at all: Let me ask you all something. When you read the New Testament, does you read about northern kingdom of Israel? No, you don't. You don't read about the northern kingdom of Israel. You rarely read about Ephraim, Reuben, and the other tribes. You don't read about them. Why? Because in the New Testament, they are referred to as what? Gentiles.
 
 
-**[Romans 9:24](/bible/romans/9#v24)**  *[[59:23](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3563s)]*
+**[Romans 9:24](/bible/romans/9#v24)**  *[[59:41](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3581s)]*
 
 > <sup>[24](/bible/romans/9#v24)</sup> Even us, whom he hath called, not of the Jews only, but also of the Gentiles?
 
@@ -201,7 +201,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
     So, that's the other sheep. The other sheep he is talking about who? He's talking about the northern kingdom of Israel. But when we read Romans 9 and 24, they are referred to as what? As Gentiles.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[1:02:57](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3777s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[1:02:59](https://www.youtube.com/watch?v=9W4ZU508ou0&t=3779s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
@@ -220,7 +220,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - among the Gentiles: The Gentiles there is all the other nations. It's literally talking about Gentiles, meaning nation outside of the nation of Israel. So the scattered Israelites that's living amongst the Gentiles. Why? Because the prophecies that Israel would be scattered amongst all nations.
 
 
-**[Ezekiel 36:17-21](/bible/ezekiel/36#v17)**  *[[1:08:47](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4127s)]*
+**[Ezekiel 36:17-21](/bible/ezekiel/36#v17)**  *[[1:09:25](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4165s)]*
 
 > <sup>[17](/bible/ezekiel/36#v17)</sup> Son of man, when the house of Israel dwelt in their own land, they defiled it by their own way and by their doings: their way was before me as the uncleanness of a removed woman.
 >
@@ -233,7 +233,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 > <sup>[21](/bible/ezekiel/36#v21)</sup> But I had pity for mine holy name, which the house of Israel had profaned among the heathen, whither they went.
 
 
-**[Ezekiel 36:19](/bible/ezekiel/36#v19)**  *[[1:11:17](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4277s)]*
+**[Ezekiel 36:19](/bible/ezekiel/36#v19)**  *[[1:10:52](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4252s)]*
 
 > <sup>[19](/bible/ezekiel/36#v19)</sup> And I scattered them among the heathen, and they were dispersed through the countries: according to their way and according to their doings I judged them.
 
@@ -242,7 +242,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - and they were dispersed through the countries: And they were dispersed amongst the other nations.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[1:12:02](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4322s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[1:12:23](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4343s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
@@ -251,7 +251,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 - among the Gentiles, and teach the Gentiles: In the time of the Greeks, when you go into the history, tell you a lot of our people was following after them Greekish fashion and conformed to Greekish fashions. That's the people that he's talking about. That's the people that were called Gentiles.
 
 
-**[Romans 9:24](/bible/romans/9#v24)**  *[[1:12:54](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4374s)]*
+**[Romans 9:24](/bible/romans/9#v24)**  *[[1:13:26](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4406s)]*
 
 > <sup>[24](/bible/romans/9#v24)</sup> Even us, whom he hath called, not of the Jews only, but also of the Gentiles?
 
@@ -264,7 +264,7 @@ Reading from the definition of predestined, on screen  *[[29:41](https://www.you
 
 <div class="reading">
 
-Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4431s)]*
+Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:14:37](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4477s)]*
 
 > Gentiles, usually it means a non-Israelite people.
 
@@ -273,7 +273,7 @@ Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://w
 </div>
 
 
-**[1 Corinthians 1:26-27](/bible/1-corinthians/1#v26)**  *[[1:18:46](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4726s)]*
+**[1 Corinthians 1:26-27](/bible/1-corinthians/1#v26)**  *[[1:19:32](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4772s)]*
 
 > <sup>[26](/bible/1-corinthians/1#v26)</sup> For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:
 
@@ -288,7 +288,7 @@ Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://w
 - But God hath chosen the foolish things of the world to confound the wise: You know what's the foolish things of this world that God have chosen? It's you, brothers and sisters. You brothers and sisters that was called here. You are the foolish things of this world that God have called and have chosen to confound the wise. The wise in this world is these people that go to the so-called theology schools. They are the wise in today society. All these people that have their higher education and so forth. God says he have chosen you to confound them. So, y'all are the ones that's God going to use to confound the wise.
 
 
-**[1 Corinthians 4:10](/bible/1-corinthians/4#v10)**  *[[1:22:21](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4941s)]*
+**[1 Corinthians 4:10](/bible/1-corinthians/4#v10)**  *[[1:22:43](https://www.youtube.com/watch?v=9W4ZU508ou0&t=4963s)]*
 
 > <sup>[10](/bible/1-corinthians/4#v10)</sup> We are fools for Christ’s sake, but ye are wise in Christ; we are weak, but ye are strong; ye are honourable, but we are despised.
 
@@ -301,7 +301,7 @@ Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://w
 - ye are honourable, but we are despised: Ye are honorable. It says, "Ye." Meaning they are honorable. And we going to be despised. The followers of Christ will be despised. Meaning we going to be hated. Christ said, "You shall be hated by all nations for my name's sake." So, understand that, brothers and sisters. If you are true follower of Christ, you going to be hated.
 
 
-**[1 Corinthians 1:28-29](/bible/1-corinthians/1#v28)**  *[[1:26:28](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5188s)]*
+**[1 Corinthians 1:28-29](/bible/1-corinthians/1#v28)**  *[[1:26:54](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5214s)]*
 
 > <sup>[28](/bible/1-corinthians/1#v28)</sup> And base things of the world, and things which are despised, hath God chosen, yea, and things which are not, to bring to nought things that are:
 
@@ -318,23 +318,23 @@ Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://w
 - And base things of the world: I'm that base thing of the world that God is going to use to bring to naught the things that are. We all are that base thing. And the reason why the Lord do that, it says that no man should glory in themselves. I'm thinking because you know what? I was a wise man on the earth. That's why God chose me. I was a physicist. That's why God chose me. I was a ball player. I was a superstar. That's why God chose me. No. I got 10 million people follow me on YouTube. That's why God use me. You know how much people I wake up? No, the Lord say he going to use the base things. The things that are despised. That's what he's going to use. Not the things that is loved by everybody in this world. That's us.
 
 
-*[[1:30:45](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5445s)]* Y'all know it's a new moon, man. Yo, I'm going to do a part two on this class, all right?
+*[[1:30:56](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5456s)]* Y'all know it's a new moon, man. Yo, I'm going to do a part two on this class, all right?
 
-**[2 Esdras 9:20-21](/bible/2-esdras/9#v20)**  *[[1:30:45](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5445s)]*
+**[2 Esdras 9:20-21](/bible/2-esdras/9#v20)**  *[[1:31:32](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5492s)]*
 
 > <sup>[20](/bible/2-esdras/9#v20)</sup> So I considered the world, and, behold, there was peril because of the devices that were come into it.
 >
 > <sup>[21](/bible/2-esdras/9#v21)</sup> And I saw, and spared it greatly, and have kept me a grape of the cluster, and a plant of a great people.
 
 
-**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:32:30](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5550s)]*
+**[Genesis 6:5](/bible/genesis/6#v5)**  *[[1:33:01](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5581s)]*
 
 > <sup>[5](/bible/genesis/6#v5)</sup> And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.
 
 
-*[[1:34:07](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5647s)]* That's why I'm going to continue this another time, probably next new moon Lord will, or another time, but we all are predestined. Some of us is predestined to be evil, to cause confusion, to bring heresies. To just to murmur, to backbite, and some of us is predestined to get the kingdom. We all have been predestined. Who he predestined, he called. But what I want you all to understand, some people was predestined and called not to get the kingdom. Some people was predestined and they were called into this truth not so they could get the kingdom, but to be made of an example of.
+*[[1:33:58](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5638s)]* That's why I'm going to continue this another time, probably next new moon Lord will, or another time, but we all are predestined. Some of us is predestined to be evil, to cause confusion, to bring heresies. To just to murmur, to backbite, and some of us is predestined to get the kingdom. We all have been predestined. Who he predestined, he called. But what I want you all to understand, some people was predestined and called not to get the kingdom. Some people was predestined and they were called into this truth not so they could get the kingdom, but to be made of an example of.
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[1:36:09](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5769s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[1:36:58](https://www.youtube.com/watch?v=9W4ZU508ou0&t=5818s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -343,9 +343,9 @@ Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://w
 - For many are called, but few are chosen: This is letting us know they're going to have millions of people that going to wake up to the truth that they Israel. And the work that the Lord is using us here in IUIC to do, we are waking up a lot of people. Some of them still online and learned from us and doing their own thing. And some of them left from us and doing their own thing. But the scripture says many are called, but few going to be chosen.
 
 
-*[[1:40:52](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6052s)]* **The question he put to the class** — How you going to know you was chosen? This was part of my topic. How would you know that you are preordained and you are chosen? How would you know that?
+*[[1:40:59](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6059s)]* **The question he put to the class** — How you going to know you was chosen? This was part of my topic. How would you know that you are preordained and you are chosen? How would you know that?
 
-**[Sirach 2:1-3](/bible/sirach/2#v1)**  *[[1:40:52](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6052s)]*
+**[Sirach 2:1-3](/bible/sirach/2#v1)**  *[[1:41:49](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6109s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 >
@@ -356,9 +356,9 @@ Reading from *Zondervan Bible Dictionary*, “Gentiles”  *[[1:13:51](https://w
 > <sup>[3](/bible/sirach/2#v3)</sup> Cleave unto him, and depart not away, that thou mayest be increased at thy last end.
 
 
-*[[1:42:01](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6121s)]* Now, let me tell you all something. How you going to know that you are chosen? You will never know. When you about to die, that's how we going to know if you are chosen. When you on your deathbed and you like, "Yo, I did everything right. And I repented for that."
+*[[1:42:27](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6147s)]* Now, let me tell you all something. How you going to know that you are chosen? You will never know. When you about to die, that's how we going to know if you are chosen. When you on your deathbed and you like, "Yo, I did everything right. And I repented for that."
 
-**[2 Timothy 4:6-8](/bible/2-timothy/4#v6)**  *[[1:42:54](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6174s)]*
+**[2 Timothy 4:6-8](/bible/2-timothy/4#v6)**  *[[1:43:26](https://www.youtube.com/watch?v=9W4ZU508ou0&t=6206s)]*
 
 > <sup>[6](/bible/2-timothy/4#v6)</sup> For I am now ready to be offered, and the time of my departure is at hand.
 

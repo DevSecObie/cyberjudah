@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "health", "leadership", "love", "mental-health",
 
 ## Scriptures Opened
 
-**[Isaiah 55:4](/bible/isaiah/55#v4)**  *[[0:35](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=35s)]*
+**[Isaiah 55:4](/bible/isaiah/55#v4)**  *[[0:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=47s)]*
 
 > <sup>[4](/bible/isaiah/55#v4)</sup> Behold, I have given him for a witness to the people, a leader and commander to the people.
 
@@ -30,18 +30,18 @@ tags: ["IUIC in the ClassRoom", "health", "leadership", "love", "mental-health",
 - a leader and commander to the people: So the true leader and commander is not a dude in Harlem or Philly. The true leader and commander is the one the world calls Jesus the Christ. I don't care if you go into the Hebrew, Yeshua, Yahshua, Yahushua. I don't care. The Bible saying he's the witness and he's the commander and leader, and we all must follow in his footsteps.
 
 
-**[2 Chronicles 34:12](/bible/2-chronicles/34#v12)**  *[[1:32](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=92s)]*
+**[2 Chronicles 34:12](/bible/2-chronicles/34#v12)**  *[[1:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=107s)]*
 
 > <sup>[12](/bible/2-chronicles/34#v12)</sup> And the men did the work faithfully: and the overseers of them were Jahath and Obadiah, the Levites, of the sons of Merari; and Zechariah and Meshullam, of the sons of the Kohathites, to set it forward; and other of the Levites, all that could skill of instruments of musick.
 
 - And the men did the work faithfully: That's a key thing, the men did the work faithful. You brothers listen good, and you sisters, you can clean off this as well. And this truth, we must do the work faithfully. And you are captains, listen good. You got these young men, these soldiers and officers, who you gotta beg. Don't beg them. Put their name down and let's remove their rank, cuz we got people who want rank who are undeserving.
 
 
-*[[2:26](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=146s)]* Can we look up the word overseers? Can we look that word up? I want to look that word overseers, put it on a screen please. That's not an average word, so I need to look it up. What does it mean? Some of them were overseers.
+*[[2:54](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=174s)]* Can we look up the word overseers? Can we look that word up? I want to look that word overseers, put it on a screen please. That's not an average word, so I need to look it up. What does it mean? Some of them were overseers.
 
 <div class="reading">
 
-Reading from The definition of overseer, put on the screen  *[[2:26](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=146s)]*
+Reading from The definition of overseer, put on the screen  *[[3:13](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=193s)]*
 
 > Overseer: a person who supervises others. Supervisor, foreman, team leader, controller, manager, head, superintendent, captain.
 
@@ -50,19 +50,19 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 </div>
 
 
-**[2 Chronicles 34:13](/bible/2-chronicles/34#v13)**  *[[3:24](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=204s)]*
+**[2 Chronicles 34:13](/bible/2-chronicles/34#v13)**  *[[3:51](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=231s)]*
 
 > <sup>[13](/bible/2-chronicles/34#v13)</sup> Also they were over the bearers of burdens, and were overseers of all that wrought the work in any manner of service: and of the Levites there were scribes, and officers, and porters.
 
 
-**[2 Chronicles 34:17](/bible/2-chronicles/34#v17)**  *[[3:24](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=204s)]*
+**[2 Chronicles 34:17](/bible/2-chronicles/34#v17)**  *[[4:07](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=247s)]*
 
 > <sup>[17](/bible/2-chronicles/34#v17)</sup> And they have gathered together the money that was found in the house of the Lord, and have delivered it into the hand of the overseers, and to the hand of the workmen.
 
 - and have delivered it into the hand of the overseers: So what I want you to see, that the overseers were faithful men. They delivered the money. And verse 12, highlight there: and the men did the work faithfully. That's what you want to highlight. So the overseers were men in positions of authority, no matter how high or great, and they oversaw the work of the Lord.
 
 
-**[Acts 20:28-30](/bible/acts/20#v28)**  *[[4:16](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=256s)]*
+**[Acts 20:28-30](/bible/acts/20#v28)**  *[[4:43](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=283s)]*
 
 > <sup>[28](/bible/acts/20#v28)</sup> Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood.
 
@@ -81,7 +81,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - Also of your own selves shall men arise, speaking perverse things, to draw away disciples after them: Now who can give me an example of that in the New Testament? Raise your hand. Give me an example of that in the New Testament, an overseer who drew away disciples after himself.
 
 
-**[3 John 1:9-10](/bible/3-john/1#v9)**  *[[6:00](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=360s)]*
+**[3 John 1:9-10](/bible/3-john/1#v9)**  *[[6:41](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=401s)]*
 
 > <sup>[9](/bible/3-john/1#v9)</sup> I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not.
 
@@ -102,7 +102,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - and casteth them out of the church: This dude would throw them out of the church.
 
 
-**[Deuteronomy 1:15](/bible/deuteronomy/1#v15)**  *[[10:58](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=658s)]*
+**[Deuteronomy 1:15](/bible/deuteronomy/1#v15)**  *[[11:33](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=693s)]*
 
 > <sup>[15](/bible/deuteronomy/1#v15)</sup> So I took the chief of your tribes, wise men, and known, and made them heads over you, captains over thousands, and captains over hundreds, and captains over fifties, and captains over tens, and officers among your tribes.
 
@@ -111,7 +111,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - wise men, and known: And notice it says, I took the chief of your tribes, wise men and known. So they were already doing the work before they were given the position. That's what I need young men understanding. You are busy, occupied in the work, and men observe and see you and say, you know what, this brother right here, he should be raised up. That's how it goes. It's not you sitting around with your bottom lip stuck out, why did I get a raise? Cuz you don't do nothing. How about that? We gotta beg you to do something? We ain't begging you to do nothing.
 
 
-**[Titus 1:5](/bible/titus/1#v5)**  *[[12:31](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=751s)]*
+**[Titus 1:5](/bible/titus/1#v5)**  *[[12:50](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=770s)]*
 
 > <sup>[5](/bible/titus/1#v5)</sup> For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:
 
@@ -122,7 +122,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - and ordain elders in every city, as I had appointed thee: You see that term elders? That term elders goes back to what we just read in Deuteronomy 1:15. These terms that we're reading in a New Testament, just Greek terms, elders, bishops, deacons, it's all goes back to what we read in Deuteronomy 1 in 15.
 
 
-**[Isaiah 1:26](/bible/isaiah/1#v26)**  *[[13:20](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=800s)]*
+**[Isaiah 1:26](/bible/isaiah/1#v26)**  *[[14:01](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=841s)]*
 
 > <sup>[26](/bible/isaiah/1#v26)</sup> And I will restore thy judges as at the first, and thy counsellors as at the beginning: afterward thou shalt be called, The city of righteousness, the faithful city.
 
@@ -131,11 +131,11 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - afterward thou shalt be called, The city of righteousness, the faithful city: So don't ever think that we're making things up. What we're doing is scriptural, okay? It's meant to set the nation of Israel in order. And without law you have no order. There must be law, there must be order, okay?
 
 
-*[[14:04](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=844s)]* Let's say your life ain't right. Some of you might have a wife of another nation. That's okay. Just be a member. Just sit there and listen and learn until you build your spirit up, okay? There's no time limit. We never put a time limit. You just sit in, be a member. You could be a member for a year for all I care, three years, okay? Let's be a member till you get yourself right.
+*[[15:03](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=903s)]* Let's say your life ain't right. Some of you might have a wife of another nation. That's okay. Just be a member. Just sit there and listen and learn until you build your spirit up, okay? There's no time limit. We never put a time limit. You just sit in, be a member. You could be a member for a year for all I care, three years, okay? Let's be a member till you get yourself right.
 
 *[[15:43](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=943s)]* A leader must be able to obey the scriptures beyond his emotional threshold. I'ma say it again: a leader must be able to lead beyond his emotional threshold, meaning stay in the scriptures regardless. We all got a different emotional threshold. Captains, listen good: if you got an emotional brother, he should not be of rank. Emotional meaning anything you said, he goes off. You can't correct this dude about nothing.
 
-**[Jude 1:19](/bible/jude/1#v19)**  *[[16:37](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=997s)]*
+**[Jude 1:19](/bible/jude/1#v19)**  *[[16:56](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1016s)]*
 
 > <sup>[19](/bible/jude/1#v19)</sup> These be they who separate themselves, sensual, having not the Spirit.
 
@@ -144,9 +144,9 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - having not the Spirit: They don't have the Spirit of the Lord. Anything you say to this brother: what'd you say that for? What do you mean by that? Brother, get over it, okay? A leader must be able to obey the scriptures outside of his feelings.
 
 
-*[[16:37](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=997s)]* How many of y'all saw the video, wicked women hate the truth? I get cursed out all the time. You might want to punch somebody in the mouth, but don't do that. Stay in the spirit. Watch what Christ said about that.
+*[[17:27](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1047s)]* How many of y'all saw the video, wicked women hate the truth? I get cursed out all the time. You might want to punch somebody in the mouth, but don't do that. Stay in the spirit. Watch what Christ said about that.
 
-**[Matthew 10:25](/bible/matthew/10#v25)**  *[[17:35](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1055s)]*
+**[Matthew 10:25](/bible/matthew/10#v25)**  *[[17:51](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1071s)]*
 
 > <sup>[25](/bible/matthew/10#v25)</sup> It is enough for the disciple that he be as his master, and the servant as his lord. If they have called the master of the house Beelzebub, how much more shall they call them of his household?
 
@@ -157,9 +157,9 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - how much more shall they call them of his household: We're of his household. So how much more they gonna call us names, okay? To be a teacher, leader, you have to have thick skin. You can't be on an emotional tirade soon as somebody says something about you, you go off.
 
 
-*[[19:12](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1152s)]* And you sisters, some of y'all make the mistake of marrying emotional brothers. Soon as you correct him about anything, he goes off. Don't marry that dude. Now you call him crying like a crazy woman. We warned you. You have a good day sister, goodbye, click. That's gonna be our answer to you, because we warned you, but you don't listen. You got a lot of mama boys up in here, a lot of mama boys online. You marrying him, you married to his mama too. You get an argument with him, she giving you a call. So all we could do is warn you. So we as leaders, we got to remember we're dealing with sick and traumatized people.
+*[[19:05](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1145s)]* And you sisters, some of y'all make the mistake of marrying emotional brothers. Soon as you correct him about anything, he goes off. Don't marry that dude. Now you call him crying like a crazy woman. We warned you. You have a good day sister, goodbye, click. That's gonna be our answer to you, because we warned you, but you don't listen. You got a lot of mama boys up in here, a lot of mama boys online. You marrying him, you married to his mama too. You get an argument with him, she giving you a call. So all we could do is warn you. So we as leaders, we got to remember we're dealing with sick and traumatized people.
 
-**[1 Peter 5:2-3](/bible/1-peter/5#v2)**  *[[20:08](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1208s)]*
+**[1 Peter 5:2-3](/bible/1-peter/5#v2)**  *[[21:07](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1267s)]*
 
 > <sup>[2](/bible/1-peter/5#v2)</sup> Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind;
 
@@ -178,13 +178,13 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - Neither as being lords over God's heritage: You know what it means to be a lord of a God's heritage? You abused brothers and sisters because of your rank. You abuse people.
 
 
-*[[24:44](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1484s)]* You might have that position right now, Negro, but sooner or later we're gonna snatch the rug from beneath your feet. We're gonna find you. We're gonna snatch that madness out of your hands. And we tell y'all, what's the thing we got hanging up in every school? The complaint form. And that complaint form is available. We have instructions on how to use it, but it is there. You don't have to go to the leadership up front. The information is on the form. My point is you do not have to go through anybody.
+*[[24:39](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1479s)]* You might have that position right now, Negro, but sooner or later we're gonna snatch the rug from beneath your feet. We're gonna find you. We're gonna snatch that madness out of your hands. And we tell y'all, what's the thing we got hanging up in every school? The complaint form. And that complaint form is available. We have instructions on how to use it, but it is there. You don't have to go to the leadership up front. The information is on the form. My point is you do not have to go through anybody.
 
 *[[25:28](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1528s)]* That's why we put that form in a bathroom. You know, sometimes people come in, they don't want others to see them writing down the number. Put it in the bathroom. Now if it's stupid, we're gonna ignore it. That complaint form is like, like they say in certain occupations, like having security cameras all over the place, keeping them honest. You know how you straighten up when you see that camera? You ready to do some evil. That's what that complaint form is like. You never know who's watching.
 
-*[[26:11](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1571s)]* A lot of us, they got mental hang-ups, okay? Mental hang-ups and psychological disorders. But black people, we've gone through such trauma from the time of slave up until today, we have never no therapy. So now that's how a lot of us ain't right. We're not right in the head.
+*[[26:34](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1594s)]* A lot of us, they got mental hang-ups, okay? Mental hang-ups and psychological disorders. But black people, we've gone through such trauma from the time of slave up until today, we have never no therapy. So now that's how a lot of us ain't right. We're not right in the head.
 
-**[Isaiah 1:4-6](/bible/isaiah/1#v4)**  *[[26:58](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1618s)]*
+**[Isaiah 1:4-6](/bible/isaiah/1#v4)**  *[[27:17](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1637s)]*
 
 > <sup>[4](/bible/isaiah/1#v4)</sup> Ah sinful nation, a people laden with iniquity, a seed of evildoers, children that are corrupters: they have forsaken the Lord, they have provoked the Holy One of Israel unto anger, they are gone away backward.
 
@@ -207,18 +207,18 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - From the sole of the foot even unto the head: From Naphtali, even unto Judah. From the bottom tribe all the way to the top, Israel is a sick, deranged people.
 
 
-*[[28:42](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1722s)]* So as a leader, being an overseer, you have to consider that a lot of us got mental hang-ups. We went through traumatic experiences. You better get over that thing. That's why Paul said, forgetting those things which are behind. Now after you console them, leave it alone. We need to be able to overcome our psychological disorders, and the Scriptures is the healing factor. If you've been with us for a few years and you are still hung up on what happened 30 years ago, don't put that brother over nobody. Let him sit there.
+*[[28:28](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1708s)]* So as a leader, being an overseer, you have to consider that a lot of us got mental hang-ups. We went through traumatic experiences. You better get over that thing. That's why Paul said, forgetting those things which are behind. Now after you console them, leave it alone. We need to be able to overcome our psychological disorders, and the Scriptures is the healing factor. If you've been with us for a few years and you are still hung up on what happened 30 years ago, don't put that brother over nobody. Let him sit there.
 
-**[2 Esdras 7:69](/bible/2-esdras/7#v69)**  *[[31:11](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1871s)]*
+**[2 Esdras 7:69](/bible/2-esdras/7#v69)**  *[[31:15](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1875s)]*
 
 > <sup>[69](/bible/2-esdras/7#v69)</sup> And being judge, if he should not forgive them that are cured with his word, and put out the multitude of contentions,
 
 - if he should not forgive them that are cured with his word: That's what I wanted. The Lord will forgive us that are cured by his word. The curing, whatever your psychological disorder, it can be cured with the Word of God, and it comes through prayer and application, prayer and application of what you have read. You can't just read scripture and then wait for divine healing. No, it comes through practice too, okay? This is what the scriptures say, now put it into practice, do what it says. But I don't want to do it? It says, then don't be healed, don't be cured, you stay with your crazy self. You better do what the scriptures say.
 
 
-*[[31:11](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1871s)]* A leader must be held accountable, and as a leader we must be responsible for our words.
+*[[32:00](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1920s)]* A leader must be held accountable, and as a leader we must be responsible for our words.
 
-**[James 3:1-2](/bible/james/3#v1)**  *[[32:01](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1921s)]*
+**[James 3:1-2](/bible/james/3#v1)**  *[[32:49](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=1969s)]*
 
 > <sup>[1](/bible/james/3#v1)</sup> My brethren, be not many masters, knowing that we shall receive the greater condemnation.
 
@@ -233,9 +233,9 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - If any man offend not in word, the same is a perfect man: Is anybody here perfect? No. So we do offend, okay? It happens. I probably got an email now. There's a sister right back there typing right now, she's offended of what I said, right?
 
 
-*[[37:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2267s)]* So a leader must not be easily frustrated to the point of having a mental meltdown.
+*[[38:13](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2293s)]* So a leader must not be easily frustrated to the point of having a mental meltdown.
 
-**[1 Corinthians 13:4-5](/bible/1-corinthians/13#v4)**  *[[37:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2267s)]*
+**[1 Corinthians 13:4-5](/bible/1-corinthians/13#v4)**  *[[38:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2327s)]*
 
 > <sup>[4](/bible/1-corinthians/13#v4)</sup> Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,
 
@@ -254,18 +254,18 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 
 *[[39:46](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2386s)]* We were in camp, this was in Atlanta, when we were first setting out to set up camp in Atlanta. It was Bishop Kani. I said, how are you planning on getting us shut down? He says, see there brother right there, that's a very emotional brother. It's amazing that people in the outside can spot your emotionalism. See, people will spot that emotional brother quick.
 
-*[[40:34](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2434s)]* You should not be rolling in that spirit, cause as a leader you get into a fight there on the street, you know what could happen? People could get hurt, number one. That's real money, that's lawyer money. As leaders, we got to control our spirit. You should not let people pull us out of the spirit where you want to lay hands on them and stuff like that.
+*[[41:13](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2473s)]* You should not be rolling in that spirit, cause as a leader you get into a fight there on the street, you know what could happen? People could get hurt, number one. That's real money, that's lawyer money. As leaders, we got to control our spirit. You should not let people pull us out of the spirit where you want to lay hands on them and stuff like that.
 
-*[[42:59](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2579s)]* We are called in this truth because the Most High sees something within us, that spirit of repentance, that great spirit that we have, that we've had from the beginning. The Most High knows that within us is a spirit of greatness, okay? And we must hold ourselves to be greater. So like Michelle Obama made a statement, and it's stuck in my head. She said, when they go low, we go, anybody know what she said? She said high. And it took me a few seconds to understand what she was saying, because people were putting up pictures of her as a monkey, and as president and she's the first lady, they had to hold themselves to a certain standard. So likewise us, we're on the street as ambassadors for the Lord. We can't be able to get down and dirty, calling names, dropping f-bombs. We can't be doing that, okay?
+*[[43:09](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2589s)]* We are called in this truth because the Most High sees something within us, that spirit of repentance, that great spirit that we have, that we've had from the beginning. The Most High knows that within us is a spirit of greatness, okay? And we must hold ourselves to be greater. So like Michelle Obama made a statement, and it's stuck in my head. She said, when they go low, we go, anybody know what she said? She said high. And it took me a few seconds to understand what she was saying, because people were putting up pictures of her as a monkey, and as president and she's the first lady, they had to hold themselves to a certain standard. So likewise us, we're on the street as ambassadors for the Lord. We can't be able to get down and dirty, calling names, dropping f-bombs. We can't be doing that, okay?
 
-*[[43:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2627s)]* As y'all can see, the Most High was using our camp to take the truth globally. It's known we're beyond the street corner. He's taking it beyond the streets of the city.
+*[[44:06](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2646s)]* As y'all can see, the Most High was using our camp to take the truth globally. It's known we're beyond the street corner. He's taking it beyond the streets of the city.
 
-**[Acts 17:1](/bible/acts/17#v1)**  *[[43:47](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2627s)]*
+**[Acts 17:1](/bible/acts/17#v1)**  *[[44:32](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2672s)]*
 
 > <sup>[1](/bible/acts/17#v1)</sup> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews:
 
 
-**[Acts 17:5-6](/bible/acts/17#v5)**  *[[44:38](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2678s)]*
+**[Acts 17:5-6](/bible/acts/17#v5)**  *[[44:44](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2684s)]*
 
 > <sup>[5](/bible/acts/17#v5)</sup> But the Jews which believed not, moved with envy, took unto them certain lewd fellows of the baser sort, and gathered a company, and set all the city on an uproar, and assaulted the house of Jason, and sought to bring them out to the people.
 
@@ -278,7 +278,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - These that have turned the world upside down are come hither also: So the truth wasn't just in the land of Israel and of Jerusalem. The gospel went beyond that. And these Israelites today have turned the whole world upside down, and that's what we doing also. Believe it or not, the Most High has us on a mission.
 
 
-**[Acts 24:5](/bible/acts/24#v5)**  *[[45:27](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2727s)]*
+**[Acts 24:5](/bible/acts/24#v5)**  *[[46:02](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2762s)]*
 
 > <sup>[5](/bible/acts/24#v5)</sup> For we have found this man a pestilent fellow, and a mover of sedition among all the Jews throughout the world, and a ringleader of the sect of the Nazarenes:
 
@@ -287,7 +287,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - and a ringleader of the sect of the Nazarenes: And those that follow Christ. So when it says they turned the world upside down, it was the Jews, the world of the Jews throughout the world. Everybody see that? That's what it was talking about, okay?
 
 
-**[Colossians 4:3](/bible/colossians/4#v3)**  *[[46:16](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2776s)]*
+**[Colossians 4:3](/bible/colossians/4#v3)**  *[[46:53](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2813s)]*
 
 > <sup>[3](/bible/colossians/4#v3)</sup> Withal praying also for us, that God would open unto us a door of utterance, to speak the mystery of Christ, for which I am also in bonds:
 
@@ -296,7 +296,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 - for which I am also in bonds: So Paul at that time was literally in bonds.
 
 
-**[1 Corinthians 16:9](/bible/1-corinthians/16#v9)**  *[[47:14](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2834s)]*
+**[1 Corinthians 16:9](/bible/1-corinthians/16#v9)**  *[[47:34](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2854s)]*
 
 > <sup>[9](/bible/1-corinthians/16#v9)</sup> For a great door and effectual is opened unto me, and there are many adversaries.
 
@@ -305,7 +305,7 @@ Reading from The definition of overseer, put on the screen  *[[2:26](https://www
 
 <div class="reading">
 
-Reading from The definition of insubordination, looked up on the screen  *[[48:06](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2886s)]*
+Reading from The definition of insubordination, looked up on the screen  *[[48:55](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2935s)]*
 
 > Insubordination: defiance of authority; refusal to obey orders. Synonyms: disobedience, indiscipline, bad behavior, misbehavior, misconduct, delinquency, insolence, rebellion, mutiny, revolt, awkwardness, perversity.
 
@@ -320,7 +320,7 @@ Reading from The definition of insubordination, looked up on the screen  *[[48:0
 
 ## In Closing
 
-*[[49:03](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2943s)]* So that's why we have these classes, to train brothers to prepare themselves for what is to come.
+*[[49:30](https://www.youtube.com/watch?v=gEhu3GKFKdU&t=2970s)]* So that's why we have these classes, to train brothers to prepare themselves for what is to come.
 
 ---
 

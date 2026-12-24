@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 
 ## Introduction
 
-*[[19:54](https://www.youtube.com/watch?v=uLHe-Asst1w&t=1194s)]* Shalom, Israel. Happy Sabbath, happy new moon. All right, hope all of y'all had a blessed week, a safe week. You know, this week was a crazy week, man; this week and last week was crazy. A lot of things going on here in Babylon, a lot of crazy stuff. Brooklyn: all you see is helicopter. You seen a bunch of homosexuals, lesbians,, blacks, everybody join hand in hand marching, protesting. So we living in a great time, brothers and sisters, and we are living in the end of days. When you read the scripture, it talked about the labor pains, meaning things gonna speed up, things gonna get closer and closer, and we will not have no break when it come to distress, when it come to plagues and all of that. It started with Ahmaud Arbery; that was bad. We've seen a brother getting chased down and shot on camera. Then a sister in her own home, Breonna Taylor. And now you got a George Floyd, so it was just like a recipe for disaster. And I gotta tell you, brothers and sisters, what you see taking place is all prophesied that it's gonna take place. What happened to our brother George Floyd, this was a terrible thing; what happened to that sister was a terrible thing, but it's not gonna stop.
+*[[20:09](https://www.youtube.com/watch?v=uLHe-Asst1w&t=1209s)]* Shalom, Israel. Happy Sabbath, happy new moon. All right, hope all of y'all had a blessed week, a safe week. You know, this week was a crazy week, man; this week and last week was crazy. A lot of things going on here in Babylon, a lot of crazy stuff. Brooklyn: all you see is helicopter. You seen a bunch of homosexuals, lesbians,, blacks, everybody join hand in hand marching, protesting. So we living in a great time, brothers and sisters, and we are living in the end of days. When you read the scripture, it talked about the labor pains, meaning things gonna speed up, things gonna get closer and closer, and we will not have no break when it come to distress, when it come to plagues and all of that. It started with Ahmaud Arbery; that was bad. We've seen a brother getting chased down and shot on camera. Then a sister in her own home, Breonna Taylor. And now you got a George Floyd, so it was just like a recipe for disaster. And I gotta tell you, brothers and sisters, what you see taking place is all prophesied that it's gonna take place. What happened to our brother George Floyd, this was a terrible thing; what happened to that sister was a terrible thing, but it's not gonna stop.
 
 ## Scriptures Opened
 
 *[[25:31](https://www.youtube.com/watch?v=uLHe-Asst1w&t=1531s)]* **In The News: A video circulating on Facebook: a white man praying, asking his black brothers for forgiveness** — So now you got this Edomite, this white guy. But let me tell you, I don't want none of you brothers and sisters to be fooled by this. Don't be fooled by this, because who is that white man praying to? He's praying to white Jesus, he's praying to Caesar; he is still pushing on white supremacy. If he really sorry for what he did, he gonna acknowledge that the people who he's bowing on to is the sons of God, is the Israelites, and Christ looked like them, but he ain't admitting none of that.
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[29:30](https://www.youtube.com/watch?v=uLHe-Asst1w&t=1770s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[31:40](https://www.youtube.com/watch?v=uLHe-Asst1w&t=1900s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - That they do not rise, nor possess the land, nor fill the face of the world with cities: So that's it: Edom is not gonna be filling the face of the world with cities no more. They would not rise again no more. The Lord says prepare slaughter for them for the sins of their fathers. You gonna pay for the sins of your fathers. We don't want your apology; judgment is written.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[36:49](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2209s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[37:14](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2234s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
@@ -47,7 +47,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - He that killeth with the sword must be killed with the sword: So this is what the saints of God is patiently waiting for. That's what they believe, and that's what they waiting for, man. If you ain't waiting for Christ to come and those people that took you into slavery for them to go into slavery, you not a saint of God.
 
 
-**[Philippians 2:10-11](/bible/philippians/2#v10)**  *[[39:05](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2345s)]*
+**[Philippians 2:10-11](/bible/philippians/2#v10)**  *[[40:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2459s)]*
 
 > <sup>[10](/bible/philippians/2#v10)</sup> That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth;
 
@@ -58,7 +58,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 > <sup>[11](/bible/philippians/2#v11)</sup> And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[41:11](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2471s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[41:49](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2509s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -71,7 +71,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - As the vessels of a potter shall they be broken to shivers: They gonna be broken, man; the nations gonna be broken. So that's how the nations gonna bow down to us: they got to be broken.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[43:05](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2585s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[44:18](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2658s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - To come and worship before thy feet: When the Bible talk about this, you gonna make them bow down before us, this is talking about when we are in rulership. We gonna be ruling the earth. And to know that God loved us, you so-called black and Hispanics, man, God loved you.
 
 
-**[Wisdom of Solomon 5:1-2](/bible/wisdom-of-solomon/5#v1)**  *[[49:19](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2959s)]*
+**[Wisdom of Solomon 5:1-2](/bible/wisdom-of-solomon/5#v1)**  *[[49:32](https://www.youtube.com/watch?v=uLHe-Asst1w&t=2972s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 
 *[[1:02:28](https://www.youtube.com/watch?v=uLHe-Asst1w&t=3748s)]* **In The News: A video of police officers trying to arrest a white man who fights them** — So they trying to arrest an Edomite, and he's resisting. So just put your mind what they would have done if it would have been Jake: he would have been tased, he would have been pepper sprayed, he would have been shot. But this one Edomite, they still fighting with him. That's white privilege, white life matters right there. If that was our people, they would have killed us quickness.
 
-**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[1:08:49](https://www.youtube.com/watch?v=uLHe-Asst1w&t=4129s)]*
+**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[1:08:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=4139s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -120,7 +120,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - Instruction in righteousness: Are we angry for what we saw took place to that brother? Hell yeah, we angry. Because what I see they did, should I go steal? No. That's why I tell you, brothers and sisters, man, the Bible got the solutions. They label us extremists, but we are against that. We are not trying to overthrow the government; the scripture said Christ is going do that. Don't be scared of us; be scared of our master.
 
 
-**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[1:12:34](https://www.youtube.com/watch?v=uLHe-Asst1w&t=4354s)]*
+**[2 Timothy 2:4](/bible/2-timothy/2#v4)**  *[[1:13:16](https://www.youtube.com/watch?v=uLHe-Asst1w&t=4396s)]*
 
 > <sup>[4](/bible/2-timothy/2#v4)</sup> No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.
 
@@ -135,16 +135,16 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - That he may please him who hath chosen him to be a soldier: So brothers, we are soldiers and we are war. And that's why the bishop is preparing the nation: a warrior gotta be in shape, a soldier gotta be in shape. We gonna endure the hardness as a good soldier. We are soldiers of Jesus Christ.
 
 
-*[[1:26:16](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5176s)]* **Every captivity** — True history: our people have been oppressed. Ancient Egypt, guess what, that was us. We were oppressed under the Greeks; that was the time of Maccabees, when we celebrate Dedication. We were oppressed under the Romans, and we are oppressed under America today, which is an extension of Rome. Some of these oppression we fought our enemies and took back our land, but it was all according to prophecies. So everything we do in IUIC, we make sure we follow what the scriptures say. I'm gonna deal with the oppression in the time of Rome. Christ also had to deal with Roman occupation, with the oppression.
+*[[1:26:57](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5217s)]* **Every captivity** — True history: our people have been oppressed. Ancient Egypt, guess what, that was us. We were oppressed under the Greeks; that was the time of Maccabees, when we celebrate Dedication. We were oppressed under the Romans, and we are oppressed under America today, which is an extension of Rome. Some of these oppression we fought our enemies and took back our land, but it was all according to prophecies. So everything we do in IUIC, we make sure we follow what the scriptures say. I'm gonna deal with the oppression in the time of Rome. Christ also had to deal with Roman occupation, with the oppression.
 
-**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[1:32:33](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5553s)]*
+**[Deuteronomy 28:33](/bible/deuteronomy/28#v33)**  *[[1:33:46](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5626s)]*
 
 > <sup>[33](/bible/deuteronomy/28#v33)</sup> The fruit of thy land, and all thy labours, shall a nation which thou knowest not eat up; and thou shalt be only oppressed and crushed alway:
 
 - And thou shalt be only oppressed and crushed alway: Are we gonna be crushed always? That's what the prophecy said, that's what God says, that's what Deuteronomy 28 says. It says that the Israelites, we're gonna always be oppress and crush. Listen, that's what God prophesied is gonna take place.
 
 
-**[Matthew 11:12](/bible/matthew/11#v12)**  *[[1:35:29](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5729s)]*
+**[Matthew 11:12](/bible/matthew/11#v12)**  *[[1:35:48](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5748s)]*
 
 > <sup>[12](/bible/matthew/11#v12)</sup> And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.
 
@@ -159,16 +159,16 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - And the violent take it by force: The Romans, they took Jerusalem by force, and they killed a lot of our brothers and sisters in capturing Jerusalem.
 
 
-*[[1:39:45](https://www.youtube.com/watch?v=uLHe-Asst1w&t=5985s)]* So what I'm trying to show y'all: in the time of Christ, which is the time of Rome, our people was being oppressed. Is no difference from today. Claudius, he deported all the Jews from Rome. Y'all gonna see Trump doing the same thing. We used to do street teachings in Rome, and aggressively they kicked us out a Rome.
+*[[1:40:22](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6022s)]* So what I'm trying to show y'all: in the time of Christ, which is the time of Rome, our people was being oppressed. Is no difference from today. Claudius, he deported all the Jews from Rome. Y'all gonna see Trump doing the same thing. We used to do street teachings in Rome, and aggressively they kicked us out a Rome.
 
-**[Luke 13:1](/bible/luke/13#v1)**  *[[1:40:50](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6050s)]*
+**[Luke 13:1](/bible/luke/13#v1)**  *[[1:41:44](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6104s)]*
 
 > <sup>[1](/bible/luke/13#v1)</sup> There were present at that season some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.
 
 - Whose blood Pilate had mingled with their sacrifices: So you had brothers serving God, and Pilate run up in there and killed them, man, while they doing sacrifice. Pilate was an Edomite that was set up over Israel. He was murdering our people, man. Pilate was no joke. You had a Rome that was over us; we had to pay tribute to Rome. That's why I tell you, a lot of time we blame the soldiers, we blame the police, but it's the system, man. It's a whole system, man.
 
 
-**[Matthew 2:16](/bible/matthew/2#v16)**  *[[1:42:46](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6166s)]*
+**[Matthew 2:16](/bible/matthew/2#v16)**  *[[1:43:55](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6235s)]*
 
 > <sup>[16](/bible/matthew/2#v16)</sup> Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - From two years old and under: Imagine you in the house, you got a baby two years old, and the soldiers just broke on your door and killed your kid right in front of your face. That's oppression right there, man. Thousands of kids Herod killed. Our people is always under oppression; it's always being oppress, man. But the Lord always give us a way out of the oppression.
 
 
-**[Luke 3:14](/bible/luke/3#v14)**  *[[1:46:55](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6415s)]*
+**[Luke 3:14](/bible/luke/3#v14)**  *[[1:47:47](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6467s)]*
 
 > <sup>[14](/bible/luke/3#v14)</sup> And the soldiers likewise demanded of him, saying, And what shall we do? And he said unto them, Do violence to no man, neither accuse any falsely; and be content with your wages.
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - Do violence to no man: So this is what John the Baptist told the soldiers, don't do violence and no man, because at this time the same wicked abusive system was set up in the time of Rome, where soldiers was commanded to do violence to people. If you are officer in a military, listen, don't do violence to no man, and be content with your wages.
 
 
-*[[1:51:30](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6690s)]* **In The News: A leaked New York City police radio recording, from TMZ** — So because the things like this, this is why a lot of our people, we just hate the cops.
+*[[1:51:05](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6665s)]* **In The News: A leaked New York City police radio recording, from TMZ** — So because the things like this, this is why a lot of our people, we just hate the cops.
 
 **[Luke 3:14](/bible/luke/3#v14)**  *[[1:54:32](https://www.youtube.com/watch?v=uLHe-Asst1w&t=6872s)]*
 
@@ -201,7 +201,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 
 *[[1:57:02](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7022s)]* **Scribes, Pharisees, Sadducees and zealots** — At that time, in our communities they were Roman soldiers. At that time we had the scribes, the Pharisees, the Sadducees, and we had the zealots. I want to touch on the zealots, because of the condition that we are in today. All of these group that I just mentioned, all of them was Uncle Tom's, man, except for the zealots. Let me read this scripture; I'll show you how I see it.
 
-**[John 11:47-48](/bible/john/11#v47)**  *[[1:59:48](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7188s)]*
+**[John 11:47-48](/bible/john/11#v47)**  *[[2:01:07](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7267s)]*
 
 > <sup>[47](/bible/john/11#v47)</sup> Then gathered the chief priests and the Pharisees a council, and said, What do we? for this man doeth many miracles.
 >
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 - If we let him thus alone, all men will believe on him: When we start making some moves on this earth, some of you even gon think, you're gonna say we gotta kill these dudes, we gotta get rid of these dudes, they messing with our money, our congregation number is getting lower and lower.
 
 
-**[Luke 6:13-15](/bible/luke/6#v13)**  *[[2:05:22](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7522s)]*
+**[Luke 6:13-15](/bible/luke/6#v13)**  *[[2:06:20](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7580s)]*
 
 > <sup>[13](/bible/luke/6#v13)</sup> And when it was day, he called unto him his disciples: and of them he chose twelve, whom also he named apostles;
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "rome", "sabbath", "war"]
 
 <div class="reading">
 
-Reading from An article on the twelve apostles and their occupations, shown on screen  *[[2:09:27](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7767s)]*
+Reading from An article on the twelve apostles and their occupations, shown on screen  *[[2:10:54](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7854s)]*
 
 > Simon was known as the Zealot, not strictly a profession, and as a Canaanite. Zealots engaged in politics and anarchy attempting to overthrow the Roman government.
 
@@ -246,7 +246,7 @@ Reading from An article on the twelve apostles and their occupations, shown on s
 
 <div class="reading">
 
-Reading from An article on the zealots, shown on screen  *[[2:13:11](https://www.youtube.com/watch?v=uLHe-Asst1w&t=7991s)]*
+Reading from An article on the zealots, shown on screen  *[[2:14:42](https://www.youtube.com/watch?v=uLHe-Asst1w&t=8082s)]*
 
 > The term could refer to certain persons with fervent devotion to God's law.
 
@@ -259,9 +259,9 @@ Reading from An article on the zealots, shown on screen  *[[2:13:11](https://www
 </div>
 
 
-*[[2:17:00](https://www.youtube.com/watch?v=uLHe-Asst1w&t=8220s)]* What I want you understand is nothing new under the sun. The scripture said that which was done is that what shall be done. Even in the time of Christ you had revolutionaries; you had brothers that was rising up, trying to fight against the government. But what did Simon did when he repented? What did he did when he learned about Christ? He channeled that revolutionary spirit into what? Into teaching the word of Christ. He was not trying to overthrow the government by force. He was waiting on Christ.
+*[[2:17:29](https://www.youtube.com/watch?v=uLHe-Asst1w&t=8249s)]* What I want you understand is nothing new under the sun. The scripture said that which was done is that what shall be done. Even in the time of Christ you had revolutionaries; you had brothers that was rising up, trying to fight against the government. But what did Simon did when he repented? What did he did when he learned about Christ? He channeled that revolutionary spirit into what? Into teaching the word of Christ. He was not trying to overthrow the government by force. He was waiting on Christ.
 
-**[Romans 13:1-4](/bible/romans/13#v1)**  *[[2:18:52](https://www.youtube.com/watch?v=uLHe-Asst1w&t=8332s)]*
+**[Romans 13:1-4](/bible/romans/13#v1)**  *[[2:19:31](https://www.youtube.com/watch?v=uLHe-Asst1w&t=8371s)]*
 
 > <sup>[1](/bible/romans/13#v1)</sup> Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
 
@@ -308,7 +308,7 @@ Reading from An article on the zealots, shown on screen  *[[2:13:11](https://www
 - For he is the minister of God to thee for good: The wicked, he ain't bared his sword in vain. Scripture says Esau shall live by the sword. He gonna bring down that sword on you. Some of you BHI, you are simple enough to follow behind them: follow a multitude to do evil, man.
 
 
-**[Romans 13:5-8](/bible/romans/13#v5)**  *[[2:31:27](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9087s)]*
+**[Romans 13:5-8](/bible/romans/13#v5)**  *[[2:31:31](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9091s)]*
 
 > <sup>[5](/bible/romans/13#v5)</sup> Wherefore ye must needs be subject, not only for wrath, but also for conscience sake.
 
@@ -327,7 +327,7 @@ Reading from An article on the zealots, shown on screen  *[[2:13:11](https://www
 - Owe no man any thing, but to love one another: Don't commit adultery, don't kill, don't steal. So he is covering the commandment. He's telling you set the right example. That's why in another scripture, he said let none of you suffer being a thief, a murderer; none of you should suffer being that, man.
 
 
-**[Romans 13:12-13](/bible/romans/13#v12)**  *[[2:35:57](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9357s)]*
+**[Romans 13:12-13](/bible/romans/13#v12)**  *[[2:36:43](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9403s)]*
 
 > <sup>[12](/bible/romans/13#v12)</sup> The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light.
 
@@ -340,7 +340,7 @@ Reading from An article on the zealots, shown on screen  *[[2:13:11](https://www
 
 <div class="reading">
 
-Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9474s)]*
+Reading from The meaning of the word riot, shown on screen  *[[2:38:41](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9521s)]*
 
 > Rioting: a violent disturbance of the peace.
 >
@@ -353,9 +353,9 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 
 *[[2:40:15](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9615s)]* **In The News: A local New York news report on those arrested: "Many government leaders have said outside groups are responsible for sites like this, violent smashing of windows and looting from our stores, but today we learned a majority of those people who have been arrested are from right here."** — Outside groups like what? Like antifa.
 
-*[[2:42:25](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9745s)]* **In The News: The same report: "We found those arrested and burglary charges live in New York City, the Bronx and a majority of them in Brooklyn; the average age 25 years old."** — So they said most of the people is from age 25. So let me tell you all what's taking place: you got antifa, they stay inciting the people. That's why I'm saying you all are being controlled, men.
+*[[2:42:27](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9747s)]* **In The News: The same report: "We found those arrested and burglary charges live in New York City, the Bronx and a majority of them in Brooklyn; the average age 25 years old."** — So they said most of the people is from age 25. So let me tell you all what's taking place: you got antifa, they stay inciting the people. That's why I'm saying you all are being controlled, men.
 
-**[Romans 13:13-14](/bible/romans/13#v13)**  *[[2:44:51](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9891s)]*
+**[Romans 13:13-14](/bible/romans/13#v13)**  *[[2:45:07](https://www.youtube.com/watch?v=uLHe-Asst1w&t=9907s)]*
 
 > <sup>[13](/bible/romans/13#v13)</sup> Let us walk honestly, as in the day; not in rioting and drunkenness, not in chambering and wantonness, not in strife and envying.
 
@@ -366,7 +366,7 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - But put ye on the Lord Jesus Christ: So we got to put on Jesus Christ.
 
 
-**[1 Peter 2:12-13](/bible/1-peter/2#v12)**  *[[2:48:14](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10094s)]*
+**[1 Peter 2:12-13](/bible/1-peter/2#v12)**  *[[2:48:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10139s)]*
 
 > <sup>[12](/bible/1-peter/2#v12)</sup> Having your conversation honest among the Gentiles: that, whereas they speak against you as evildoers, they may by your good works, which they shall behold, glorify God in the day of visitation.
 
@@ -379,9 +379,9 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - Submit yourselves to every ordinance of man for the Lord's sake: When it says that, it's talking about the ordinance that's not going against God laws. They got law set up in this society, same thing in Romans 13: you need to pay your taxes; if you jaywalked they could give you a ticket for that; you can't drink beer on the street.
 
 
-*[[2:52:49](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10369s)]* In the time of Christ, Paul warned our brothers and sisters: listen, don't be rioting, don't be evil. But ultimately the zealots and the Pharisees, that agenda was pushed to overthrow Rome, and in around 70 AD the Pharisees, the zealots, they start fighting against Rome, to get Roman occupation out of Jerusalem. Whatever we do in IUIC, we gonna pattern it; you gotta be according to the prophecies, you gotta be according to the scriptures. Simon Zelotes, he was no longer trying to overthrow Rome. His job was to wake his people up; his job was to travel and wake his people up. He became a soldier of Jesus Christ.
+*[[2:52:53](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10373s)]* In the time of Christ, Paul warned our brothers and sisters: listen, don't be rioting, don't be evil. But ultimately the zealots and the Pharisees, that agenda was pushed to overthrow Rome, and in around 70 AD the Pharisees, the zealots, they start fighting against Rome, to get Roman occupation out of Jerusalem. Whatever we do in IUIC, we gonna pattern it; you gotta be according to the prophecies, you gotta be according to the scriptures. Simon Zelotes, he was no longer trying to overthrow Rome. His job was to wake his people up; his job was to travel and wake his people up. He became a soldier of Jesus Christ.
 
-**[Luke 21:20-21](/bible/luke/21#v20)**  *[[2:53:52](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10432s)]*
+**[Luke 21:20-21](/bible/luke/21#v20)**  *[[2:54:34](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10474s)]*
 
 > <sup>[20](/bible/luke/21#v20)</sup> And when ye shall see Jerusalem compassed with armies, then know that the desolation thereof is nigh.
 
@@ -394,9 +394,9 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - Flee to the mountains: Now let me tell you something: I'm a revolutionary. We are not gonna pick up guns to try to fight this government. We gonna do what Christ call us and tell us to do.
 
 
-*[[2:57:28](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10648s)]* What should we do? So we just got to sit back and see the nations oppressing our people and don't do nothing? Y'all all talk; the hell with that, let's go do something, man, let's pick up the guns. Let me tell you something: don't let nobody inside your spirit to do no evil, man. The zealots and the Pharisees, they thought they could have defend Jerusalem. They went to war with Rome, and they all was murdered, because God had set up Rome at that time. They don't understood that. And Rome came to bring vengeance on them, because these be the days of vengeance; that's what it says in Luke 21.
+*[[2:57:43](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10663s)]* What should we do? So we just got to sit back and see the nations oppressing our people and don't do nothing? Y'all all talk; the hell with that, let's go do something, man, let's pick up the guns. Let me tell you something: don't let nobody inside your spirit to do no evil, man. The zealots and the Pharisees, they thought they could have defend Jerusalem. They went to war with Rome, and they all was murdered, because God had set up Rome at that time. They don't understood that. And Rome came to bring vengeance on them, because these be the days of vengeance; that's what it says in Luke 21.
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[2:58:23](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10703s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[2:59:03](https://www.youtube.com/watch?v=uLHe-Asst1w&t=10743s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -409,14 +409,14 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - Wait ye upon me: When you read Revelation 19 and 11, it says in righteousness he's gonna judge and make war on this earth, man. Christ coming back to make war on this earth. We do not suppose be out there picking up no weapon.
 
 
-**[Luke 22:36](/bible/luke/22#v36)**  *[[3:03:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=11039s)]*
+**[Luke 22:36](/bible/luke/22#v36)**  *[[3:04:13](https://www.youtube.com/watch?v=uLHe-Asst1w&t=11053s)]*
 
 > <sup>[36](/bible/luke/22#v36)</sup> Then said he unto them, But now, he that hath a purse, let him take it, and likewise his scrip: and he that hath no sword, let him sell his garment, and buy one.
 
 - He that hath no sword, let him sell his garment, and buy one: So why Christ is telling his disciples this, to sell your garments and buy a sword? Why is he telling them this? He's telling them to do that for what? For protection, to protect themselves and their family. He's saying that for you to protect yourself, because at that time the region was a lot of wars going on at that time, in that area.
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[3:04:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=11099s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[3:05:29](https://www.youtube.com/watch?v=uLHe-Asst1w&t=11129s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -453,7 +453,7 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - Deliver thyself, O Zion, that dwellest with the daughter of Babylon: Why does Zion need to deliver herself? So the Bible says deliver yourself, O Zion, that dwelleth with the daughter of Babylon, which is the so-called white man, which is Edom. How do you deliver yourself, Zion, that dwelleth with the daughter of Babylon? Do you go and march and loot and riot? Is that how you deliver yourself?
 
 
-**[1 Kings 8:47](/bible/1-kings/8#v47)**  *[[3:15:38](https://www.youtube.com/watch?v=uLHe-Asst1w&t=11738s)]*
+**[1 Kings 8:47](/bible/1-kings/8#v47)**  *[[3:16:16](https://www.youtube.com/watch?v=uLHe-Asst1w&t=11776s)]*
 
 > <sup>[47](/bible/1-kings/8#v47)</sup> Yet if they shall bethink themselves in the land whither they were carried captives, and repent, and make supplication unto thee in the land of them that carried them captives, saying, We have sinned, and have done perversely, we have committed wickedness;
 
@@ -473,7 +473,7 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - O nation not desired: Because we are a nation that is hated by all nations; we are not desire. Our life is counted as nothing. The way how we deliver ourselves is also by gathering ourselves together, by us coming together, keeping these commandments and pulling our resources together, and do what we are doing right now. Trust me, this is what the Lord is looking for; this is what the Lord was waiting for, man.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[3:23:07](https://www.youtube.com/watch?v=uLHe-Asst1w&t=12187s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[3:25:23](https://www.youtube.com/watch?v=uLHe-Asst1w&t=12323s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -482,7 +482,7 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - That ye be not partakers of her sins: To be separate, man; don't mix with them. That's what God is telling us, to be separate. So that's part of also us delivering ourselves: you got to separate from the nations, we got to come together, and we got to start building.
 
 
-**[Zechariah 2:8-13](/bible/zechariah/2#v8)**  *[[3:25:56](https://www.youtube.com/watch?v=uLHe-Asst1w&t=12356s)]*
+**[Zechariah 2:8-13](/bible/zechariah/2#v8)**  *[[3:26:50](https://www.youtube.com/watch?v=uLHe-Asst1w&t=12410s)]*
 
 > <sup>[8](/bible/zechariah/2#v8)</sup> For thus saith the Lord of hosts; After the glory hath he sent me unto the nations which spoiled you: for he that toucheth you toucheth the apple of his eye.
 
@@ -523,7 +523,7 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - Be silent, O all flesh, before the Lord: So all you flesh, be silent, you'll keep your mouth shut; y'all ain't got nothing to say.
 
 
-**[Micah 4:10](/bible/micah/4#v10)**  *[[3:40:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=13259s)]*
+**[Micah 4:10](/bible/micah/4#v10)**  *[[3:41:24](https://www.youtube.com/watch?v=uLHe-Asst1w&t=13284s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
@@ -532,12 +532,12 @@ Reading from The meaning of the word riot, shown on screen  *[[2:37:54](https://
 - O daughter of Zion: Daughters of Zion, the 12 tribes of Israel. So don't matter what we go through, we gonna be in pain.
 
 
-**[Zechariah 4:6](/bible/zechariah/4#v6)**  *[[3:43:42](https://www.youtube.com/watch?v=uLHe-Asst1w&t=13422s)]*
+**[Zechariah 4:6](/bible/zechariah/4#v6)**  *[[3:43:59](https://www.youtube.com/watch?v=uLHe-Asst1w&t=13439s)]*
 
 > <sup>[6](/bible/zechariah/4#v6)</sup> Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts.
 
 
-*[[3:44:37](https://www.youtube.com/watch?v=uLHe-Asst1w&t=13477s)]* Trust me, we are not joining with nobody, with no heathens, none of that. Let me tell you all something: we see what taking place. We are not getting involved in that, because we see antifa, we see how Esau is manipulating you Negroes. We are not gonna fall for no manipulation. We are here to do what God said tell us to do. The scripture tell us don't be out there rioting. So those of you got that zealot spirit, that revolutionary spirit: the brothers and sisters in 70 AD, Rome killed all of them. All these black revolutionary that rose up in the 60s and 70s, Esau murder and kill every last one of them, man.
+*[[3:45:05](https://www.youtube.com/watch?v=uLHe-Asst1w&t=13505s)]* Trust me, we are not joining with nobody, with no heathens, none of that. Let me tell you all something: we see what taking place. We are not getting involved in that, because we see antifa, we see how Esau is manipulating you Negroes. We are not gonna fall for no manipulation. We are here to do what God said tell us to do. The scripture tell us don't be out there rioting. So those of you got that zealot spirit, that revolutionary spirit: the brothers and sisters in 70 AD, Rome killed all of them. All these black revolutionary that rose up in the 60s and 70s, Esau murder and kill every last one of them, man.
 
 ## Class Questions
 

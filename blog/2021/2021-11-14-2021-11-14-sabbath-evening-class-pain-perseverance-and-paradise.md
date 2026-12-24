@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 
 ## Introduction
 
-*[[8:29](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=509s)]* Shalom, family. Most High in Christ bless. For those online watching, Most High in Christ bless you all. God is dealing with all of you, if you are sincere in his commandments, and you could do the same work, if not mightier. That's how this truth works. The work continues irregardless. That being said, to you men: who wants to do the work? I wanna hear it. Who wants to do the work? There's a price to pay for it. Nothing comes that free. Nothing. Today's class is entitled PPP. I don't think I'm gonna get through all of it today. This may be a two-part class. So again, it's Pain, Perseverance and Paradise.
+*[[9:23](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=563s)]* Shalom, family. Most High in Christ bless. For those online watching, Most High in Christ bless you all. God is dealing with all of you, if you are sincere in his commandments, and you could do the same work, if not mightier. That's how this truth works. The work continues irregardless. That being said, to you men: who wants to do the work? I wanna hear it. Who wants to do the work? There's a price to pay for it. Nothing comes that free. Nothing. Today's class is entitled PPP. I don't think I'm gonna get through all of it today. This may be a two-part class. So again, it's Pain, Perseverance and Paradise.
 
 ## Scriptures Opened
 
-**[Luke 9:62](/bible/luke/9#v62)**  *[[10:41](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=641s)]*
+**[Luke 9:62](/bible/luke/9#v62)**  *[[11:45](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=705s)]*
 
 > <sup>[62](/bible/luke/9#v62)</sup> And Jesus said unto him, No man, having put his hand to the plough, and looking back, is fit for the kingdom of God.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - and looking back, is fit for the kingdom of God: You're not fit for the kingdom of God if you put your hand to the plow and you pull back. Why would somebody pull back after they put their hand to the work? We have men that's amongst us that have put in work, their time, brought it into the system the Most High set up, and then they leave because somebody hurt their feelings. You said something back in 2012 and it hurt my feelings? Gosh, nine years later. Man, you are not fit for this. My feelings are hurt? I think we'll take down the nations with that? You got to be joking.
 
 
-**[Luke 14:27-33](/bible/luke/14#v27)**  *[[13:48](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=828s)]*
+**[Luke 14:27-33](/bible/luke/14#v27)**  *[[14:14](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=854s)]*
 
 > <sup>[27](/bible/luke/14#v27)</sup> And whosoever doth not bear his cross, and come after me, cannot be my disciple.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - forsaketh not all that he hath, he cannot be my disciple: But when they get turned up, you better go into this already not caring about the things you have. We're all going to be tried against what we say. And this is the condition of the battle.
 
 
-**[2 Esdras 7:61](/bible/2-esdras/7#v61)**  *[[26:11](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=1571s)]*
+**[2 Esdras 7:61](/bible/2-esdras/7#v61)**  *[[26:14](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=1574s)]*
 
 > <sup>[61](/bible/2-esdras/7#v61)</sup> That there should not be such heaviness in their destruction, as shall be joy over them that are persuaded to salvation.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - as shall be joy over them that are persuaded to salvation: That in your destruction, that heaviness is not going to be that great. Do you understand it? In comparison to what? Those that are persuaded to salvation, the joy of that is greater than the destruction that's going to come. The Lord's saying the price for the joy that I'm giving you comes at a heavy price. It's a heavy price, but trust me, he's saying it's worth it. This is the condition of the battle. You got to be ready to understand the destruction is going to be light in comparison to what the Lord is going to offer.
 
 
-**[2 Esdras 7:57-59](/bible/2-esdras/7#v57)**  *[[30:09](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=1809s)]*
+**[2 Esdras 7:57-59](/bible/2-esdras/7#v57)**  *[[30:21](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=1821s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 >
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - Choose thee life, that thou mayest live: You got to choose life that you can live. A lot of times we think it means staying alive. No. Many are going to suffer destruction on this end, and that's why people don't know how to connect the dots. They think that if we keep the commandments, we're going to live forever. You had many apostles that kept the commandments and died, was murdered mercilessly, but we know that we're living for something else.
 
 
-**[2 Maccabees 7:8-9](/bible/2-maccabees/7#v8)**  *[[32:38](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=1958s)]*
+**[2 Maccabees 7:8-9](/bible/2-maccabees/7#v8)**  *[[34:14](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2054s)]*
 
 > <sup>[8](/bible/2-maccabees/7#v8)</sup> But he answered in his own language, and said, No. Wherefore he also received the next torment in order, as the former did.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - the King of the world shall raise us up, who have died for his laws, unto everlasting life: So that's the life it's talking about. He says, we're gonna die in this present life, but the King will raise us up again, and that's the life you want. That's the life you choose: eternal life. So it doesn't mean you're going to get delivered from said torments or said destruction if you keep the commandments. It's that you're going to have hope for something else.
 
 
-**[Matthew 24:13-15](/bible/matthew/24#v13)**  *[[34:55](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2095s)]*
+**[Matthew 24:13-15](/bible/matthew/24#v13)**  *[[35:23](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2123s)]*
 
 > <sup>[13](/bible/matthew/24#v13)</sup> But he that shall endure unto the end, the same shall be saved.
 
@@ -111,21 +111,21 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - the abomination of desolation, spoken of by Daniel the prophet: So they saw the idols that went up in the temple. They saw what the Romans did, they saw what the Greeks did. Today we understand the abomination that maketh desolate is Cesare Borgia. It has destroyed our people, and we contend with that. We contend with the lies of religion.
 
 
-**[Matthew 24:19](/bible/matthew/24#v19)**  *[[36:54](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2214s)]*
+**[Matthew 24:19](/bible/matthew/24#v19)**  *[[36:44](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2204s)]*
 
 > <sup>[19](/bible/matthew/24#v19)</sup> And woe unto them that are with child, and to them that give suck in those days!
 
 - And woe unto them that are with child, and to them that give suck in those days: Just like then, in 70 A.D., will be the same thing. This Bible just keeps on repeating itself. It's going to come to a point: don't go back for the things you have. It's time to run, it's time to move. Some back then ran back to try to get, and they got killed. They got starved out. Woe to them that give suck in those days: there will be no food. So what are you going to have to lean on in that day? Your faith in Christ.
 
 
-**[Matthew 24:21](/bible/matthew/24#v21)**  *[[39:29](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2369s)]*
+**[Matthew 24:21](/bible/matthew/24#v21)**  *[[40:03](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2403s)]*
 
 > <sup>[21](/bible/matthew/24#v21)</sup> For then shall be great tribulation, such as was not since the beginning of the world to this time, no, nor ever shall be.
 
 - For then shall be great tribulation: There's going to be a tribulation that's going to hit us that's going to be unfathomable. You can't even imagine. There will never be another tribulation like the one we're going to experience. How the hell you talking about eating a child? Some of the history of the Bible is written in a way to make it more digestible for you, because if it did, you wouldn't be able to stomach what this Bible is talking about.
 
 
-**[2 Maccabees 15:38-39](/bible/2-maccabees/15#v38)**  *[[41:29](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2489s)]*
+**[2 Maccabees 15:38-39](/bible/2-maccabees/15#v38)**  *[[42:27](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2547s)]*
 
 > <sup>[38](/bible/2-maccabees/15#v38)</sup> And if I have done well, and as is fitting the story, it is that which I desired: but if slenderly and meanly, it is that which I could attain unto.
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 - When you have a chance, read Second Maccabees 7, Second Maccabees 6, and understand what it was talking about concerning a mother with seven sons, and she witnessed all her sons being cut to pieces, ripped to pieces, boiled in a big pot. He said, the way I explained that, I softened it up for you. And he says that is light in comparison to the joy that I'm going to show you. What kind of joy could that be that's going to supersede that? So I hope you all understand the price we're going to pay for this kingdom.
 
 
-**[2 Esdras 7:6-7](/bible/2-esdras/7#v6)**  *[[45:34](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2734s)]*
+**[2 Esdras 7:6-7](/bible/2-esdras/7#v6)**  *[[45:58](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2758s)]*
 
 > <sup>[6](/bible/2-esdras/7#v6)</sup> There is also another thing; A city is builded, and set upon a broad field, and is full of all good things:
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "salvation"]
 
 <div class="reading">
 
-Reading from a definition of the word strait, on screen  *[[47:35](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2855s)]*
+Reading from a definition of the word strait, on screen  *[[49:17](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2957s)]*
 
 > Used in reference to a situation characterized by a specific degree of trouble or difficulty.
 
@@ -167,7 +167,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 </div>
 
 
-**[Matthew 7:13](/bible/matthew/7#v13)**  *[[49:20](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2960s)]*
+**[Matthew 7:13](/bible/matthew/7#v13)**  *[[49:33](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=2973s)]*
 
 > <sup>[13](/bible/matthew/7#v13)</sup> Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat:
 
@@ -178,21 +178,21 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - and many there be which go in thereat: Many are gonna fall, because broad is that way., is strict, there's a set of rules defined that you have to go through. There's a certain way that we gotta move to get to this point.
 
 
-**[2 Esdras 7:8](/bible/2-esdras/7#v8)**  *[[51:46](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3106s)]*
+**[2 Esdras 7:8](/bible/2-esdras/7#v8)**  *[[52:20](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3140s)]*
 
 > <sup>[8](/bible/2-esdras/7#v8)</sup> And one only path between them both, even between the fire and the water, so small that there could but one man go there at once.
 
 - so small that there could but one man go there at once: So on each side of this city there's calamities, and you gotta ride that fine line. You can't give up.
 
 
-**[Ezekiel 14:14](/bible/ezekiel/14#v14)**  *[[52:45](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3165s)]*
+**[Ezekiel 14:14](/bible/ezekiel/14#v14)**  *[[52:58](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3178s)]*
 
 > <sup>[14](/bible/ezekiel/14#v14)</sup> Though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls by their righteousness, saith the Lord God.
 
 - Though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls: Only one could go at a time. This is your personal mission to get the kingdom. And for you sisters, this goes for you too. You know, brothers leaving, their wife said, "My lord is leaving." For some reason sisters will not listen to the lord until they're leaving. "My lord is leaving, so you know, I have to be obedient. I got to be obedient." You're gonna follow him into the abyss? I always ask, speak to the wife: well, is she going with him? "Well, we don't know." Okay, that means she's gone.
 
 
-**[2 Esdras 7:9-10](/bible/2-esdras/7#v9)**  *[[53:34](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3214s)]*
+**[2 Esdras 7:9-10](/bible/2-esdras/7#v9)**  *[[54:23](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3263s)]*
 
 > <sup>[9](/bible/2-esdras/7#v9)</sup> If this city now were given unto a man for an inheritance, if he never shall pass the danger set before it, how shall he receive this inheritance?
 
@@ -203,14 +203,14 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - Even so also is Israel's portion: He says this is Israel's portion. This is the condition of the battle. He's telling us that you shall never get that place, or get to that place, without danger. It's not prayer, it's not fasting, it's danger. You have to go through danger. You have to be willing to lose your life and everything that you have to get there.
 
 
-**[Acts 14:22](/bible/acts/14#v22)**  *[[55:18](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3318s)]*
+**[Acts 14:22](/bible/acts/14#v22)**  *[[55:56](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3356s)]*
 
 > <sup>[22](/bible/acts/14#v22)</sup> Confirming the souls of the disciples, and exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
 
 - that we must through much tribulation enter into the kingdom of God: It says through much tribulation is the way you enter into the kingdom of God.
 
 
-**[Acts 14:5-7](/bible/acts/14#v5)**  *[[57:11](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3431s)]*
+**[Acts 14:5-7](/bible/acts/14#v5)**  *[[57:50](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3470s)]*
 
 > <sup>[5](/bible/acts/14#v5)</sup> And when there was an assault made both of the Gentiles, and also of the Jews with their rulers, to use them despitefully, and to stone them,
 
@@ -225,7 +225,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - And there they preached the gospel: And they went to the next city, because like, okay, they're trying to kill us here, let's get up out of here.
 
 
-**[Acts 14:19-22](/bible/acts/14#v19)**  *[[1:03:38](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3818s)]*
+**[Acts 14:19-22](/bible/acts/14#v19)**  *[[1:03:44](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=3824s)]*
 
 > <sup>[19](/bible/acts/14#v19)</sup> And there came thither certain Jews from Antioch and Iconium, who persuaded the people, and, having stoned Paul, drew him out of the city, supposing he had been dead.
 
@@ -244,14 +244,14 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - that we must through much tribulation enter into the kingdom of God: To get to that city, you have to first pass the danger. He's saying the same thing here: through much tribulation, that's the only way to enter. And these classes is to do what? To confirm the souls of the disciples, that through much tribulation is the only way. There's no other way to get around it. Can't back door it. You're gonna have to go through it.
 
 
-**[Acts 14:27](/bible/acts/14#v27)**  *[[1:09:15](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4155s)]*
+**[Acts 14:27](/bible/acts/14#v27)**  *[[1:09:45](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4185s)]*
 
 > <sup>[27](/bible/acts/14#v27)</sup> And when they were come, and had gathered the church together, they rehearsed all that God had done with them, and how he had opened the door of faith unto the Gentiles.
 
 - they rehearsed all that God had done with them: So now, when all the church got together, they sat down and spoke of all that they experienced. How many of you men have done that, who have went out and did the work, the work of an evangelist, who've traveled the world or in your prospective cities, and you come back and you sit down and you have your war stories? Man, baby, that's a good feeling. But for those that are street teachers and go out and do that, you know what it feels like to say, I was part of that battle, I was there. I hate to be the one where they having these war stories and he wasn't there: "I saw it on YouTube."
 
 
-**[2 Corinthians 11:23-25](/bible/2-corinthians/11#v23)**  *[[1:10:46](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4246s)]*
+**[2 Corinthians 11:23-25](/bible/2-corinthians/11#v23)**  *[[1:11:38](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4298s)]*
 
 > <sup>[23](/bible/2-corinthians/11#v23)</sup> Are they ministers of Christ? (I speak as a fool) I am more; in labours more abundant, in stripes above measure, in prisons more frequent, in deaths oft.
 
@@ -268,7 +268,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - Thrice was I beaten with rods: Damn. Then he got beat with a rod.
 
 
-**[Acts 16:22-23](/bible/acts/16#v22)**  *[[1:17:33](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4653s)]*
+**[Acts 16:22-23](/bible/acts/16#v22)**  *[[1:18:28](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4708s)]*
 
 > <sup>[22](/bible/acts/16#v22)</sup> And the multitude rose up together against them: and the magistrates rent off their clothes, and commanded to beat them.
 >
@@ -277,7 +277,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - when they had laid many stripes upon them, they cast them into prison: That's what he was talking about, the stripes that he was beaten.
 
 
-**[Acts 27:41](/bible/acts/27#v41)**  *[[1:18:42](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4722s)]*
+**[Acts 27:41](/bible/acts/27#v41)**  *[[1:19:27](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4767s)]*
 
 > <sup>[41](/bible/acts/27#v41)</sup> And falling into a place where two seas met, they ran the ship aground; and the forepart stuck fast, and remained unmoveable, but the hinder part was broken with the violence of the waves.
 
@@ -291,7 +291,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - If I must needs glory, I will glory of the things which concern mine infirmities: I'm telling, Paul was a bad man, man. Paul was no joke. He said, man, if I'm gonna glory, I'm gonna glory to all the hell that I catch. That's a mentality we all need. But Paul already understood. He counted everything he had as lost for the excellency of Christ. So he understood his mind was different. A lot of us comfortable. You know, we got a job, we got bills. We ain't ready for it.
 
 
-**[2 Corinthians 6:4-10](/bible/2-corinthians/6#v4)**  *[[1:22:29](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4949s)]*
+**[2 Corinthians 6:4-10](/bible/2-corinthians/6#v4)**  *[[1:22:33](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=4953s)]*
 
 > <sup>[4](/bible/2-corinthians/6#v4)</sup> But in all things approving ourselves as the ministers of God, in much patience, in afflictions, in necessities, in distresses,
 
@@ -314,14 +314,14 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - As sorrowful, yet alway rejoicing: Yes, sorrowful. It's gonna be heavy, to see things you're gonna go through. But always rejoice. That's what Paul did. He said, man, I'm gonna glory in my infirmities. Because when you're going through it, it ain't easy, but you got to train your mind to know that: praise God, Father, you put me through this. You love me.
 
 
-**[2 Corinthians 4:17](/bible/2-corinthians/4#v17)**  *[[1:31:08](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=5468s)]*
+**[2 Corinthians 4:17](/bible/2-corinthians/4#v17)**  *[[1:31:52](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=5512s)]*
 
 > <sup>[17](/bible/2-corinthians/4#v17)</sup> For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;
 
 - For our light affliction, which is but for a moment, worketh for us: That light affliction worketh for us. It works to do what? Man, the precepts, there's too many, and right now we haven't even scratched the surface with it yet. Anyway, the point being, this is a light affliction. He said he rejoiced in the death of his saints. That's a light affliction. John the Baptist beheaded: that's a light. Prison: light.
 
 
-**[Jeremiah 32:2](/bible/jeremiah/32#v2)**  *[[1:33:17](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=5597s)]*
+**[Jeremiah 32:2](/bible/jeremiah/32#v2)**  *[[1:34:06](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=5646s)]*
 
 > <sup>[2](/bible/jeremiah/32#v2)</sup> For then the king of Babylon’s army besieged Jerusalem: and Jeremiah the prophet was shut up in the court of the prison, which was in the king of Judah’s house.
 
@@ -330,21 +330,21 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - We was in Cuba, and the laws are different there. So brothers were teaching, Captain Zephaniah and Captain Abiel. So Captain Abiel tuned up: let's go, bring out the word. They took us to the jail. I think it was one year in jail for teaching out there without permission. No court. One year, that's it. And the only reason we were shown mercy is because there was a Christian pastor that saw us out there, and the people were saying, now, they're not doing nothing wrong. But we was about to sit in prison. But the point was, that's a light affliction. There's nothing that we can go through that's comparable to what God is offering us, but you're going to have to go through it.
 
 
-**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[1:37:58](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=5878s)]*
+**[2 Timothy 3:1](/bible/2-timothy/3#v1)**  *[[1:38:31](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=5911s)]*
 
 > <sup>[1](/bible/2-timothy/3#v1)</sup> This know also, that in the last days perilous times shall come.
 
 - perilous times shall come: You understand, perilous time is the danger. It's death, is imprisonment, it's beating, it's homelessness. People are going to lose everything. And for you sisters, that comes for you too. These sisters was having churches, congregations in their homes. I used the word that they were harboring the prophets, because it was punishable by imprisonment to harbor these men doing the work. So those perilous times is going to come on all of us. I don't think it's just going to be you men.
 
 
-**[1 Timothy 4:1](/bible/1-timothy/4#v1)**  *[[1:40:42](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6042s)]*
+**[1 Timothy 4:1](/bible/1-timothy/4#v1)**  *[[1:40:40](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6040s)]*
 
 > <sup>[1](/bible/1-timothy/4#v1)</sup> Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;
 
 - some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils: So it's letting you know that when these perilous times gonna come, some are gonna depart from the faith. Here's one seducing spirit: you out here doing the work and you're in the street, and your boss tell you, listen, you have a good job, pension, it's paying your mortgage, but I heard you on the street teaching that stuff, and it's not a good look for this country. So you have to cease and desist, or you lose your job. That's a seducing spirit. They're going to try to lead you away, and some people are going to get led away, because they love America on the low. They don't want to let go.
 
 
-**[2 Esdras 7:18-19](/bible/2-esdras/7#v18)**  *[[1:41:31](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6091s)]*
+**[2 Esdras 7:18-19](/bible/2-esdras/7#v18)**  *[[1:42:26](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6146s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -357,7 +357,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - There is no judge above God, and none that hath understanding above the Highest: This is the way he wants. He said you're gonna have to go through the danger set before you. There's no other way. You can't finesse your way out if you want the kingdom.
 
 
-**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[1:43:45](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6225s)]*
+**[Hebrews 12:2](/bible/hebrews/12#v2)**  *[[1:44:26](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6266s)]*
 
 > <sup>[2](/bible/hebrews/12#v2)</sup> Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.
 
@@ -368,7 +368,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - despising the shame, and is set down at the right hand of the throne of God: He had to come down in the flesh, die for the sins of us, endure all type of despite. They mocked him. He is the Alpha, the Omega, the first and the last. That's the price he paid to sit at the right hand of God. Christ said, hey buddy, indeed you're going to drink of my cup. This cup we all going to share, so get ready. You know how much humility that is, to let your creation whoop your ass for you to sit on that throne? That's humility. That's why what Christ did for us can never be taken for granted.
 
 
-**[Amos 5:18-20](/bible/amos/5#v18)**  *[[1:52:29](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6749s)]*
+**[Amos 5:18-20](/bible/amos/5#v18)**  *[[1:53:09](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6789s)]*
 
 > <sup>[18](/bible/amos/5#v18)</sup> Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light.
 
@@ -383,21 +383,21 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - Shall not the day of the Lord be darkness, and not light: That day of the Lord coming, it's coming now. It's slowly coming about. We seeing it. Here in Babylon, we have not seen real trauma or a tragedy here. You go to these other countries, in the Middle East and whatever, that's regular. There's gonna come a day when it's gonna be like that here.
 
 
-**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:55:11](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6911s)]*
+**[Habakkuk 3:16](/bible/habakkuk/3#v16)**  *[[1:56:05](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=6965s)]*
 
 > <sup>[16](/bible/habakkuk/3#v16)</sup> When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.
 
 - When I heard, my belly trembled: He said it was so bad, that day, he was ready to die. That's how bad it is. He's like, yeah, Lord, okay, take me out, so I don't have to see this. But some of us are going to live through that. God says some of you going to live through it, but it ain't gonna be easy.
 
 
-**[Isaiah 57:1](/bible/isaiah/57#v1)**  *[[1:57:15](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=7035s)]*
+**[Isaiah 57:1](/bible/isaiah/57#v1)**  *[[1:57:43](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=7063s)]*
 
 > <sup>[1](/bible/isaiah/57#v1)</sup> The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come.
 
 - the righteous is taken away from the evil to come: Sometimes the Most High will take some of the righteous away, so they don't have to experience, to see that day. What we have in this captivity is the most important thing we can have in life: knowing who we are, the laws of God. So when that day comes, and if any of us are taken up, if any of us are put to death through this plandemic, through war or whatever, we have hope in Christ. Bible's not a book of gumdrops and lollipops and all feel good. It's a book of judgment. He wants to warn us and show us: get ready, get ready.
 
 
-**[2 Esdras 16:17-21](/bible/2-esdras/16#v17)**  *[[1:58:26](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=7106s)]*
+**[2 Esdras 16:17-21](/bible/2-esdras/16#v17)**  *[[1:59:18](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=7158s)]*
 
 > <sup>[17](/bible/2-esdras/16#v17)</sup> Woe is me! woe is me! who will deliver me in those days?
 
@@ -424,7 +424,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 - and even then shall evils grow upon earth: He said, even at that time, evils are going to grow upon the earth, but those people are not paying attention. These evils are growing on the earth right in front of our face. Let's don't be ignorant of anything, small or great.
 
 
-**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[2:06:01](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=7561s)]*
+**[2 Esdras 16:68-70](/bible/2-esdras/16#v68)**  *[[2:06:59](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=7619s)]*
 
 > <sup>[68](/bible/2-esdras/16#v68)</sup> For, behold, the burning wrath of a great multitude is kindled over you, and they shall take away certain of you, and feed you, being idle, with things offered unto idols.
 
@@ -449,7 +449,7 @@ Reading from a definition of the word strait, on screen  *[[47:35](https://www.y
 
 <div class="reading">
 
-Reading from an article from Newsweek, on screen  *[[2:15:13](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8113s)]*
+Reading from an article from Newsweek, on screen  *[[2:16:58](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8218s)]*
 
 > Among Christians, the numbers were lower, but only slightly, with just under 30 percent of millennial Christians identifying as LGBTQ.
 
@@ -462,7 +462,7 @@ Reading from an article from Newsweek, on screen  *[[2:15:13](https://www.youtub
 </div>
 
 
-**[Psalms 94:20](/bible/psalms/94#v20)**  *[[2:17:42](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8262s)]*
+**[Psalms 94:20](/bible/psalms/94#v20)**  *[[2:18:59](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8339s)]*
 
 > <sup>[20](/bible/psalms/94#v20)</sup> Shall the throne of iniquity have fellowship with thee, which frameth mischief by a law?
 
@@ -473,7 +473,7 @@ Reading from an article from Newsweek, on screen  *[[2:15:13](https://www.youtub
 
 <div class="reading">
 
-Reading from the Newsweek article, read on  *[[2:18:49](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8329s)]*
+Reading from the Newsweek article, read on  *[[2:19:36](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8376s)]*
 
 > in 1977, to less than six percent in a recent Gallup poll. The pollster who worked on the new study, George Barna, attributes the unusually high number he found to social and news media coverage that makes it safe and cool for young Americans to identify as LGBTQ, whether or not it represents their actual sexual orientation.
 
@@ -482,7 +482,7 @@ Reading from the Newsweek article, read on  *[[2:18:49](https://www.youtube.com/
 </div>
 
 
-**[2 Esdras 16:71-73](/bible/2-esdras/16#v71)**  *[[2:20:41](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8441s)]*
+**[2 Esdras 16:71-73](/bible/2-esdras/16#v71)**  *[[2:20:58](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8458s)]*
 
 > <sup>[71](/bible/2-esdras/16#v71)</sup> They shall be like mad men, sparing none, but still spoiling and destroying those that fear the Lord.
 
@@ -497,7 +497,7 @@ Reading from the Newsweek article, read on  *[[2:18:49](https://www.youtube.com/
 - Then shall they be known, who are my chosen; and they shall be tried as the gold in the fire: So it says, you know what, his chosen have to go through this, where there's going to be insurrection, where they're not going to spare none, where they're going to lose their houses. So guess what: if you are not going through this, or refuse to go through this, then you're none of his. The kingdom ain't yours. There's no other blueprint. You can't go through no other door.
 
 
-**[1 Maccabees 2:24-28](/bible/1-maccabees/2#v24)**  *[[2:26:12](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8772s)]*
+**[1 Maccabees 2:24-28](/bible/1-maccabees/2#v24)**  *[[2:27:00](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=8820s)]*
 
 > <sup>[24](/bible/1-maccabees/2#v24)</sup> Which thing when Mattathias saw, he was inflamed with zeal, and his reins trembled, neither could he forbear to shew his anger according to judgment: wherefore he ran, and slew him upon the altar.
 
@@ -514,42 +514,42 @@ Reading from the Newsweek article, read on  *[[2:18:49](https://www.youtube.com/
 - So he and his sons fled into the mountains, and left all that ever they had in the city: He killed them. He woke up that morning in his home, and he didn't put his head down in that house again. Grab the kids, let's go, we out. Wife, let's go, no time to explain, just go. They was coming back with an army. This man fled in the wilderness. No home.
 
 
-**[2 Esdras 16:74](/bible/2-esdras/16#v74)**  *[[2:31:20](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9080s)]*
+**[2 Esdras 16:74](/bible/2-esdras/16#v74)**  *[[2:31:41](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9101s)]*
 
 > <sup>[74](/bible/2-esdras/16#v74)</sup> Hear, O ye my beloved, saith the Lord: behold, the days of trouble are at hand, but I will deliver you from the same.
 
 - behold, the days of trouble are at hand, but I will deliver you from the same: He says the day of trouble is at hand, but I will deliver you from the same. Do you think that delivering you is not talking about you dying? No. Because in verse 71 it says they shall be like mad men, sparing none, but spoiling and destroying those that fear the Lord. That delivering you is, you will have hope of the kingdom, but you're gonna have to die, some of us.
 
 
-**[Psalms 116:15](/bible/psalms/116#v15)**  *[[2:33:21](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9201s)]*
+**[Psalms 116:15](/bible/psalms/116#v15)**  *[[2:33:36](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9216s)]*
 
 > <sup>[15](/bible/psalms/116#v15)</sup> Precious in the sight of the Lord is the death of his saints.
 
 - Precious in the sight of the Lord is the death of his saints: The Lord said that's good. I want you to even be willing to lose your life. You know, that was a death sentence to many of the people that followed Mattathias and his sons. You have no certain dwelling place. You're not getting no rest. You forever on the move.
 
 
-**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[2:33:21](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9201s)]*
+**[2 Esdras 16:76](/bible/2-esdras/16#v76)**  *[[2:34:19](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9259s)]*
 
 > <sup>[76](/bible/2-esdras/16#v76)</sup> And the guide of them who keep my commandments and precepts, saith the Lord God: let not your sins weigh you down, and let not your iniquities lift up themselves.
 
 - let not your sins weigh you down, and let not your iniquities lift up themselves: Many people have secret sins. He told you, I'm warning you, you better get up out of those sins, and don't allow your sins to lift up themselves, meaning they growing. You're going to die without hope in Christ. There'll be no hope for you. God is gonna kill the wicked, and he's gonna kill righteous, but those that die in Christ are gonna die with hope.
 
 
-**[Ezekiel 21:3](/bible/ezekiel/21#v3)**  *[[2:34:32](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9272s)]*
+**[Ezekiel 21:3](/bible/ezekiel/21#v3)**  *[[2:35:40](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9340s)]*
 
 > <sup>[3](/bible/ezekiel/21#v3)</sup> And say to the land of Israel, Thus saith the Lord; Behold, I am against thee, and will draw forth my sword out of his sheath, and will cut off from thee the righteous and the wicked.
 
 - and will cut off from thee the righteous and the wicked: So don't think that the righteous don't get killed.
 
 
-**[Ezekiel 21:7](/bible/ezekiel/21#v7)**  *[[2:36:27](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9387s)]*
+**[Ezekiel 21:7](/bible/ezekiel/21#v7)**  *[[2:36:39](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9399s)]*
 
 > <sup>[7](/bible/ezekiel/21#v7)</sup> And it shall be, when they say unto thee, Wherefore sighest thou? that thou shalt answer, For the tidings; because it cometh: and every heart shall melt, and all hands shall be feeble, and every spirit shall faint, and all knees shall be weak as water: behold, it cometh, and shall be brought to pass, saith the Lord God.
 
 - and all knees shall be weak as water: You want to see the day of the Lord? But the ones that's living through it, the ones that live through it, that see it, you know, the fear, Christ back in his full power again, there's no words that can be formed to fully even explain, because ain't none of us seen it. But I know it's something I don't want, and I want, and I'm confused.
 
 
-**[Ezekiel 21:12-14](/bible/ezekiel/21#v12)**  *[[2:39:07](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9547s)]*
+**[Ezekiel 21:12-14](/bible/ezekiel/21#v12)**  *[[2:40:43](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=9643s)]*
 
 > <sup>[12](/bible/ezekiel/21#v12)</sup> Cry and howl, son of man: for it shall be upon my people, it shall be upon all the princes of Israel: terrors by reason of the sword shall be upon my people: smite therefore upon thy thigh.
 
@@ -568,7 +568,7 @@ Reading from the Newsweek article, read on  *[[2:18:49](https://www.youtube.com/
 - the sword of the great men that are slain, which entereth into their privy chambers: Some are going to try to hide away from it, but you're not going to be able to escape it. There's no escaping it.
 
 
-**[2 Esdras 16:16](/bible/2-esdras/16#v16)**  *[[2:47:50](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=10070s)]*
+**[2 Esdras 16:16](/bible/2-esdras/16#v16)**  *[[2:48:43](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=10123s)]*
 
 > <sup>[16](/bible/2-esdras/16#v16)</sup> Like as an arrow which is shot of a mighty archer returneth not backward: even so the plagues that shall be sent upon earth shall not return again.
 
@@ -577,7 +577,7 @@ Reading from the Newsweek article, read on  *[[2:18:49](https://www.youtube.com/
 
 ## In Closing
 
-*[[2:50:05](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=10205s)]* Next week, if life lasts, I'm going to go into the paradise part of going through all of this. All right, so with that, I'm gonna wrap it up. As always, as Bishop Nathanyel always says: study, pray and apply. And for those online listening, I hope you receive something. Take these notes, and we out.
+*[[2:50:42](https://www.youtube.com/watch?v=Hb1HmSsfGp4&t=10242s)]* Next week, if life lasts, I'm going to go into the paradise part of going through all of this. All right, so with that, I'm gonna wrap it up. As always, as Bishop Nathanyel always says: study, pray and apply. And for those online listening, I hope you receive something. Take these notes, and we out.
 
 ---
 

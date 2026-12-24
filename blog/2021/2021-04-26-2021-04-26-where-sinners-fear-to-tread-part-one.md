@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 
 ## Introduction
 
-*[[0:28](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=28s)]* So today we're going to cover one of my favorite topics. The name of the class is fear: Why do some men disrespect, beat and rape women? Because single mothers raise cold-hearted, effeminate boys in their image. That's some disrespectful stuff right there. Wait, I said something else too: marry before you carry. Marry before you carry. But sisters got it backwards. They will carry before they marry. Then once they carry your baby, they decide, I don't want to marry you, you're not marriage material. But they got your baby in them.
+*[[0:44](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=44s)]* So today we're going to cover one of my favorite topics. The name of the class is fear: Why do some men disrespect, beat and rape women? Because single mothers raise cold-hearted, effeminate boys in their image. That's some disrespectful stuff right there. Wait, I said something else too: marry before you carry. Marry before you carry. But sisters got it backwards. They will carry before they marry. Then once they carry your baby, they decide, I don't want to marry you, you're not marriage material. But they got your baby in them.
 
 ## Scriptures Opened
 
-**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[1:46](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=106s)]*
+**[2 Esdras 5:8](/bible/2-esdras/5#v8)**  *[[1:47](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=107s)]*
 
 > <sup>[8](/bible/2-esdras/5#v8)</sup> There shall be a confusion also in many places, and the fire shall be oft sent out again, and the wild beasts shall change their places, and menstruous women shall bring forth monsters:
 
 - menstruous women shall bring forth monsters: These are those women that carry before they marry. That's them.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:46](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=106s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[2:18](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=138s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - and destroy the way of thy paths: Destroy the way of our path.
 
 
-**[Isaiah 3:4-5](/bible/isaiah/3#v4)**  *[[2:47](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=167s)]*
+**[Isaiah 3:4-5](/bible/isaiah/3#v4)**  *[[2:55](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=175s)]*
 
 > <sup>[4](/bible/isaiah/3#v4)</sup> And I will give children to be their princes, and babes shall rule over them.
 
@@ -56,20 +56,20 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 
 *[[3:32](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=212s)]* **In The News: CBS 2 News: the arrest in the attack on a woman chased, kicked and bitten outside a Harlem liquor store after she declined a man's offer to pay for her bottle of wine** — This is what the scriptures is talking about. I tell you, you can't be nice to some people, to these young boys that become our oppressors. We're not saying the white man ain't the devil, you know he is. But when we go home, we ain't worried about the white man robbing us point-blank or beating the hell out of us right on the corner where we live. The negro bit her in the head, almost took her eye out. He got arrested because he beat his girlfriend up and broke her jaw. Watch this, this is how diabolical this thing is: when the first girl was getting bitten, his girlfriend was outside, watched the whole thing. But the girlfriend wasn't telling nothing. They weren't only dating for a month, by the way. You sisters always want to court somebody you just meet. You simple. You're going to get one of these monsters, these monstrous boys out here. So they arguing at home about what he was doing, so he broke her jaw. That's when she told the police he's also the one that did that to the girl. She wasn't going to say nothing.
 
-**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[7:30](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=450s)]*
+**[Leviticus 5:1](/bible/leviticus/5#v1)**  *[[7:58](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=478s)]*
 
 > <sup>[1](/bible/leviticus/5#v1)</sup> And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity.
 
 - if he do not utter it, then he shall bear his iniquity: Whereas if you hear the voice of swearing, whether you have seen it or known of it, if you do not utter it, you shall bear the judgment. So the girlfriend got the beat down. That's the power of God behind that thing. That's what Paul said in Romans: the law is spiritual. You don't wanna say nothing? Okay, I'm gonna cause an argument here. He gonna bust you in your chop and break your jaw.
 
 
-*[[8:11](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=491s)]* We put rules out in IUIC schools: don't be quick to date one of these brothers, cause some of them ain't right. But guess what? Nobody listens. I'm blaming the sisters. That's right, I'm blaming the sisters. You know why I'm blaming the sisters? Cause once he get through with you, he leaves you. And a lot of these times you get to single mothers, because the brother: that ain't my baby, you was dealing with somebody else. Then he walk out. So sisters got to take extra precaution.
+*[[8:45](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=525s)]* We put rules out in IUIC schools: don't be quick to date one of these brothers, cause some of them ain't right. But guess what? Nobody listens. I'm blaming the sisters. That's right, I'm blaming the sisters. You know why I'm blaming the sisters? Cause once he get through with you, he leaves you. And a lot of these times you get to single mothers, because the brother: that ain't my baby, you was dealing with somebody else. Then he walk out. So sisters got to take extra precaution.
 
-*[[9:37](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=577s)]* The Black Hebrew Israelites will never talk about topics like that. There's only one reason the other Black Hebrew Israelites would discuss that topic: if it was one of our members that did it, every Black Hebrew Israelite in the world would say, oh, look what they did. If it don't involve us, they don't give a damn. We set rules up in every congregation: give it a year, sister, before you marry this dude. A minimum a year. I say two. And if he or she come out of that same-sex lifestyle, my suggestion is you better wait five years, because that's a heavy spirit. But y'all don't listen.
+*[[9:35](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=575s)]* The Black Hebrew Israelites will never talk about topics like that. There's only one reason the other Black Hebrew Israelites would discuss that topic: if it was one of our members that did it, every Black Hebrew Israelite in the world would say, oh, look what they did. If it don't involve us, they don't give a damn. We set rules up in every congregation: give it a year, sister, before you marry this dude. A minimum a year. I say two. And if he or she come out of that same-sex lifestyle, my suggestion is you better wait five years, because that's a heavy spirit. But y'all don't listen.
 
-*[[11:16](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=676s)]* One of the main problems that parents have with children is discipline, or the lack thereof.
+*[[11:59](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=719s)]* One of the main problems that parents have with children is discipline, or the lack thereof.
 
-**[Wisdom of Solomon 6:17-18](/bible/wisdom-of-solomon/6#v17)**  *[[12:10](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=730s)]*
+**[Wisdom of Solomon 6:17-18](/bible/wisdom-of-solomon/6#v17)**  *[[12:31](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=751s)]*
 
 > <sup>[17](/bible/wisdom-of-solomon/6#v17)</sup> For the very true beginning of her is the desire of discipline; and the care of discipline is love;
 
@@ -82,7 +82,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - the assurance of incorruption: You have the assurance of immortality. That's what he's saying.
 
 
-**[Sirach 18:14](/bible/sirach/18#v14)**  *[[13:04](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=784s)]*
+**[Sirach 18:14](/bible/sirach/18#v14)**  *[[13:08](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=788s)]*
 
 > <sup>[14](/bible/sirach/18#v14)</sup> He hath mercy on them that receive discipline, and that diligently seek after his judgments.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - and that diligently seek after his judgments: We got to diligently seek after the Lord's judgment. That goes back to his laws.
 
 
-**[Sirach 32:14](/bible/sirach/32#v14)**  *[[13:04](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=784s)]*
+**[Sirach 32:14](/bible/sirach/32#v14)**  *[[13:39](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=819s)]*
 
 > <sup>[14](/bible/sirach/32#v14)</sup> Whoso feareth the Lord will receive his discipline; and they that seek him early shall find favour.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - they that seek him early shall find favour: So you got to think about it: it has taken centuries of slavery for us to finally wake up to this truth. It's been centuries here in America since we got off those slave ships. Centuries have gone by.
 
 
-**[Job 36:10-15](/bible/job/36#v10)**  *[[14:45](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=885s)]*
+**[Job 36:10-15](/bible/job/36#v10)**  *[[15:24](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=924s)]*
 
 > <sup>[10](/bible/job/36#v10)</sup> He openeth also their ear to discipline, and commandeth that they return from iniquity.
 
@@ -141,11 +141,11 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - He delivereth the poor in his affliction: So we are people being afflicted, and it's not going to stop.
 
 
-*[[18:10](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1090s)]* For example, the riot that happened in Washington, DC: there's no black leaders even speaking in regards to the injustice. Let me explain what I mean by that. The white woman stole Nancy Pelosi's laptop, threatened to sell it to Russia. That's treason. This white woman who stole Nancy Pelosi's laptop, they let her out. They let her go home with her mama. You can't make this stuff up. There was a black guy who had a bat: to this day he's still in prison, the black guy. They let one woman go on vacation to Mexico. You know Mexico has no extradition. You cannot extradite. She just gone. You can't make this stuff up. But with our people we don't get the same, and there's no black leaders showing the injustice that is done. Watch this: the black woman that was surrounded by, they were screaming in her face, and she popped one. They fired the black woman. The that stepped out of the way, white boys, and let them pass, they all still got their jobs. I'm like, what the hell is this? Nobody sees nothing wrong.
+*[[18:14](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1094s)]* For example, the riot that happened in Washington, DC: there's no black leaders even speaking in regards to the injustice. Let me explain what I mean by that. The white woman stole Nancy Pelosi's laptop, threatened to sell it to Russia. That's treason. This white woman who stole Nancy Pelosi's laptop, they let her out. They let her go home with her mama. You can't make this stuff up. There was a black guy who had a bat: to this day he's still in prison, the black guy. They let one woman go on vacation to Mexico. You know Mexico has no extradition. You cannot extradite. She just gone. You can't make this stuff up. But with our people we don't get the same, and there's no black leaders showing the injustice that is done. Watch this: the black woman that was surrounded by, they were screaming in her face, and she popped one. They fired the black woman. The that stepped out of the way, white boys, and let them pass, they all still got their jobs. I'm like, what the hell is this? Nobody sees nothing wrong.
 
-*[[21:29](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1289s)]* Let me tell you something. Let's say we go to the bank to do a robbery, and one of the brothers or sister has a heart attack and died. We're all charged with her death. Not one of us: all of us are charged with her death, as accomplices. That's the law in the book. If we go into the store or someplace to rob somebody, and he shoots somebody and kill him, we all get charged with that murder, all of us. But for some reason they go to the Capitol, five people got killed, nobody's charged with their murders, and nobody sees nothing wrong with this. The injustice in terms of black people and white people is unfathomable. The black congressmen, the Latino congressmen: hey, this ain't right, they're supposed to be charged with A, B and C. They are all mute. They are mentally mute. They see it, but they can't say nothing. Black and brown leaders are garbage, every last one of them.
+*[[21:27](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1287s)]* Let me tell you something. Let's say we go to the bank to do a robbery, and one of the brothers or sister has a heart attack and died. We're all charged with her death. Not one of us: all of us are charged with her death, as accomplices. That's the law in the book. If we go into the store or someplace to rob somebody, and he shoots somebody and kill him, we all get charged with that murder, all of us. But for some reason they go to the Capitol, five people got killed, nobody's charged with their murders, and nobody sees nothing wrong with this. The injustice in terms of black people and white people is unfathomable. The black congressmen, the Latino congressmen: hey, this ain't right, they're supposed to be charged with A, B and C. They are all mute. They are mentally mute. They see it, but they can't say nothing. Black and brown leaders are garbage, every last one of them.
 
-**[Sirach 4:17](/bible/sirach/4#v17)**  *[[23:02](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1382s)]*
+**[Sirach 4:17](/bible/sirach/4#v17)**  *[[23:11](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1391s)]*
 
 > <sup>[17](/bible/sirach/4#v17)</sup> For at the first she will walk with him by crooked ways, and bring fear and dread upon him, and torment him with her discipline, until she may trust his soul, and try him by her laws.
 
@@ -158,9 +158,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - and try him by her laws: Because then we're supposed to start getting our lives right with the Most High God.
 
 
-*[[23:50](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1430s)]* Because in this truth you're always tested, you're always tried. Nobody gets away with nothing, none of us. People often ask questions like, how do you know if you're tested by God or you're being judged by God? Well, that comes through self-examination. I give an example: if I slam my finger in the door, I know that didn't happen by accident. I gotta stop: what was I just thinking? Was a pair of breasts in my mind? I gotta be like, what the hell did I do? What am I thinking? Sometimes you're being tested, sometimes you're being judged. You got things going on in the house, you got to ask. Only you and God know.
+*[[23:45](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1425s)]* Because in this truth you're always tested, you're always tried. Nobody gets away with nothing, none of us. People often ask questions like, how do you know if you're tested by God or you're being judged by God? Well, that comes through self-examination. I give an example: if I slam my finger in the door, I know that didn't happen by accident. I gotta stop: what was I just thinking? Was a pair of breasts in my mind? I gotta be like, what the hell did I do? What am I thinking? Sometimes you're being tested, sometimes you're being judged. You got things going on in the house, you got to ask. Only you and God know.
 
-**[Wisdom of Solomon 1:5](/bible/wisdom-of-solomon/1#v5)**  *[[25:20](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1520s)]*
+**[Wisdom of Solomon 1:5](/bible/wisdom-of-solomon/1#v5)**  *[[25:30](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1530s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/1#v5)</sup> For the holy spirit of discipline will flee deceit, and remove from thoughts that are without understanding, and will not abide when unrighteousness cometh in.
 
@@ -171,19 +171,19 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - will flee deceit: And I'm gonna tell you when the holy spirit of discipline will flee deceit: if you are asked questions and you purposely lie and are deceptive. That's when you see brother says, you know what, I have to go. Why are you leaving, bro? Because of water baptism. Is that the real reason you bouncing? I don't know what's wrong with y'all, thinking that there's some power in the water.
 
 
-**[Sirach 30:3](/bible/sirach/30#v3)**  *[[26:47](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1607s)]*
+**[Sirach 30:3](/bible/sirach/30#v3)**  *[[27:34](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1654s)]*
 
 > <sup>[3](/bible/sirach/30#v3)</sup> He that teacheth his son grieveth the enemy: and before his friends he shall rejoice of him.
 
 - He that teacheth his son grieveth the enemy: Discipline must begin early in life. Let me show you something. Now this is all you single mamas out there. So I want you to see that first: he that teaches his son grieveth the enemy. Teach him what?
 
 
-**[Deuteronomy 6:1](/bible/deuteronomy/6#v1)**  *[[27:41](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1661s)]*
+**[Deuteronomy 6:1](/bible/deuteronomy/6#v1)**  *[[28:05](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1685s)]*
 
 > <sup>[1](/bible/deuteronomy/6#v1)</sup> Now these are the commandments, the statutes, and the judgments, which the Lord your God commanded to teach you, that ye might do them in the land whither ye go to possess it:
 
 
-**[Deuteronomy 6:6-7](/bible/deuteronomy/6#v6)**  *[[27:41](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1661s)]*
+**[Deuteronomy 6:6-7](/bible/deuteronomy/6#v6)**  *[[28:20](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=1700s)]*
 
 > <sup>[6](/bible/deuteronomy/6#v6)</sup> And these words, which I command thee this day, shall be in thine heart:
 >
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 
 *[[33:37](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2017s)]* For instance, those of you all that have daughters: you might be driving, going somewhere with your daughter. You see a harlot walking on the street. You let your daughter know: that's a hoe right there, that's a harlot. Don't ever dress like that. You understand? That's how I talk with my daughters. Don't ever dress like that. You dress like that, daddy gonna disown you. You gotta let the little girls know: not only will daddy disown you, the men in your community will disrespect you, they will beat you, and they might even rape you. That's what happens when you dress a particular way. I don't see why some women don't understand that basic scenario.
 
-**[Sirach 30:11-13](/bible/sirach/30#v11)**  *[[34:17](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2057s)]*
+**[Sirach 30:11-13](/bible/sirach/30#v11)**  *[[34:46](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2086s)]*
 
 > <sup>[11](/bible/sirach/30#v11)</sup> Give him no liberty in his youth, and wink not at his follies.
 
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - lest his lewd behaviour be an offence unto thee: Because what is he doing while he ain't got no chores to do? He's sitting around watching things and thinking. He's on YouTube, or he's looking out the window, or some girls texting him or her, and they start having sexual thoughts. You know, when they get a certain age, they start smelling themselves. I smell something, I feel a little tingly down there. And they want to explore that. That's why it says lest his lewd behavior be an offense unto them.
 
 
-*[[38:13](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2293s)]* And it's not a phenomenon, it happens across the board. That's why when you brothers hook up with a sister that already got a kid, notice when you try to discipline the boy or the girl, the mother plays in to interfere. No, no, no. That boy ends up a demon.
+*[[38:37](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2317s)]* And it's not a phenomenon, it happens across the board. That's why when you brothers hook up with a sister that already got a kid, notice when you try to discipline the boy or the girl, the mother plays in to interfere. No, no, no. That boy ends up a demon.
 
 **[Sirach 30:12](/bible/sirach/30#v12)**  *[[39:00](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2340s)]*
 
@@ -232,9 +232,9 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - and so bring sorrow to thine heart: Because now comes the police. Now you sorrowful, and you think back: the man I married, I always interfered with him trying to discipline this other man's child over here. The new man tried to become the father figure; mother goes, no. Now comes the white man to lock your boy up because he ain't listening. Now the mother's sitting here biting her nails. Sister, shut the hell up. This is your fault. You caused it on yourself. God tried to save you when he brought you that husband in IUIC. You fought the man tooth and nails who tried to discipline your son. Now the white man's involved. Oh, now you want to fast. Oh, now you want to pray. You can't make this stuff up. Sometimes our sisters are their own worst enemies.
 
 
-*[[39:53](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2393s)]* So without the application of God's commandments that you're supposed to be teaching these boys or children, they grow up to be the monsters that we see today. I'm gonna tell you straight: some kids is just the devil, regardless if they get a two-parent household. What you see with this two-parent household and their son, you see this on a major scale today with single-parent mothers. How many brothers in here were raised with a two family house? How many of you was raised with just your mother? Those are the problem ones right there. Just keep an eye on them.
+*[[40:20](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2420s)]* So without the application of God's commandments that you're supposed to be teaching these boys or children, they grow up to be the monsters that we see today. I'm gonna tell you straight: some kids is just the devil, regardless if they get a two-parent household. What you see with this two-parent household and their son, you see this on a major scale today with single-parent mothers. How many brothers in here were raised with a two family house? How many of you was raised with just your mother? Those are the problem ones right there. Just keep an eye on them.
 
-**[Deuteronomy 21:18-21](/bible/deuteronomy/21#v18)**  *[[42:14](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2534s)]*
+**[Deuteronomy 21:18-21](/bible/deuteronomy/21#v18)**  *[[42:38](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2558s)]*
 
 > <sup>[18](/bible/deuteronomy/21#v18)</sup> If a man have a stubborn and rebellious son, which will not obey the voice of his father, or the voice of his mother, and that, when they have chastened him, will not hearken unto them:
 
@@ -261,13 +261,13 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - so shalt thou put evil away from among you: The objective of that judgment is to get rid of this evil, so that nobody else duplicate it, so that it's not spread, so they don't become a trend, because he got little friends, his other friends, to do the same thing. That's the point behind that. Now when they put him in jail, they're basically saying the same thing: he cannot be in society. When I did school safety for a couple of years, Washington Heights, you know, wicked Dominicans up there: after school we had to chase the gangs away, because they would try to get these kids to join them. These kids would stay in school to try to get their education. These gang kids, boys and girls, would try to get them boys and girls to join their gang, fill their ranks, and teach them evil. That's what Deuteronomy 18 was saying: put away evil from Israel, because if you don't, they'll try and incorporate or educate them in their evil ways. The Lord said, here's the remedy for that.
 
 
-*[[47:01](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2821s)]* The video we just saw about them three little negroes that bit the girl in the face: I know some sister might be saying, maybe she just should have just let them buy her wine. No, no. Wrong, wrong, wrong. How you gonna pay me back now? We ain't gonna ever see you again. You're gonna be some hoe in Atlanta on the corner. They're gonna hold you out to get their money back, chained up in a basement somewhere. These are true stories.
+*[[47:02](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2822s)]* The video we just saw about them three little negroes that bit the girl in the face: I know some sister might be saying, maybe she just should have just let them buy her wine. No, no. Wrong, wrong, wrong. How you gonna pay me back now? We ain't gonna ever see you again. You're gonna be some hoe in Atlanta on the corner. They're gonna hold you out to get their money back, chained up in a basement somewhere. These are true stories.
 
 *[[47:44](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=2864s)]* **In The News: A man in a Facebook video, telling men how to move into a woman's apartment: "So man that's the move man, just go over there kill it one time and post up."** — You sisters listen good. I know some of you single and you just want this so bad. This is Black Hebrew Israelite 101, how to be a Black Hebrew Israelite. I want you single sisters to watch the Black Hebrew Israelite doctrine. Y'all gotta hear this thing. You gotta hear the mentality behind these dudes. That's the Black Hebrew Israelite theology. That's how they do. This is game. Just never leave, just post up.
 
-*[[51:25](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3085s)]* Ain't no good men out there? You should know. You raised them.
+*[[52:00](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3120s)]* Ain't no good men out there? You should know. You raised them.
 
-**[Sirach 11:29](/bible/sirach/11#v29)**  *[[51:25](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3085s)]*
+**[Sirach 11:29](/bible/sirach/11#v29)**  *[[52:15](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3135s)]*
 
 > <sup>[29](/bible/sirach/11#v29)</sup> Bring not every man into thine house: for the deceitful man hath many trains.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - for the deceitful man hath many trains: He got many ways of how to disrupt your life. He go in your house, never leave. It's game. These dudes got games. I don't see why some of you don't see that. I know why you don't see it, but it was just so good. A night of this, compared to a life of misery with this negro in your house, it don't equal.
 
 
-**[Sirach 11:34](/bible/sirach/11#v34)**  *[[54:07](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3247s)]*
+**[Sirach 11:34](/bible/sirach/11#v34)**  *[[54:49](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3289s)]*
 
 > <sup>[34](/bible/sirach/11#v34)</sup> Receive a stranger into thine house, and he will disturb thee, and turn thee out of thine own.
 
@@ -285,7 +285,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - and turn thee out of thine own: Everything you got is now his. How to be a bum 101. This is how you do it.
 
 
-**[Sirach 36:26](/bible/sirach/36#v26)**  *[[54:59](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3299s)]*
+**[Sirach 36:26](/bible/sirach/36#v26)**  *[[55:32](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3332s)]*
 
 > <sup>[26](/bible/sirach/36#v26)</sup> Who will trust a thief well appointed, that skippeth from city to city? so who will believe a man that hath no house, and lodgeth wheresoever the night taketh him?
 
@@ -298,14 +298,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 - and lodgeth wheresoever the night taketh him: He go wherever the night takes him. You don't want to hook up with a dude like that.
 
 
-**[Sirach 6:8](/bible/sirach/6#v8)**  *[[1:00:52](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3652s)]*
+**[Sirach 6:8](/bible/sirach/6#v8)**  *[[1:01:58](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3718s)]*
 
 > <sup>[8](/bible/sirach/6#v8)</sup> For some man is a friend for his own occasion, and will not abide in the day of thy trouble.
 
 - For some man is a friend for his own occasion: Meaning he looked to see what you got.
 
 
-**[Sirach 6:7-12](/bible/sirach/6#v7)**  *[[1:05:35](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3935s)]*
+**[Sirach 6:7-12](/bible/sirach/6#v7)**  *[[1:06:04](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=3964s)]*
 
 > <sup>[7](/bible/sirach/6#v7)</sup> If thou wouldest get a friend, prove him first, and be not hasty to credit him.
 
@@ -336,7 +336,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "women"]
 
 ## In Closing
 
-*[[1:11:27](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=4287s)]* At least 92 percent of you brothers fit what we've gone over. But we are here to help y'all. Some of you brothers, you gonna listen to what we saying. Some won't. But what about the women? Do they listen? Cause the same is true for them. We try to help brothers how not to be a bum, how to have the preeminence.
+*[[1:11:33](https://www.youtube.com/watch?v=LbuZlx1tIw4&t=4293s)]* At least 92 percent of you brothers fit what we've gone over. But we are here to help y'all. Some of you brothers, you gonna listen to what we saying. Some won't. But what about the women? Do they listen? Cause the same is true for them. We try to help brothers how not to be a bum, how to have the preeminence.
 
 ---
 

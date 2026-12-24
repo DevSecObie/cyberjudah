@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - but with force and with cruelty have ye ruled them: It was true then as it is today. These ministers today don't care about our people that were scattered in slavery, driven away in slavery, lost in slavery. They don't care. So they take from the poor. Remember one time in Ghana the people said they were afraid to leave the Christian church. We said why. They said because the minister said if we don't pay them tithes, they will not bury us when we die. That's how they kept a grip on the people in Ghana.
 
 
-**[Ezekiel 34:10-12](/bible/ezekiel/34#v10)**  *[[51:49](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3109s)]*
+**[Ezekiel 34:10-12](/bible/ezekiel/34#v10)**  *[[53:04](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3184s)]*
 
 > <sup>[10](/bible/ezekiel/34#v10)</sup> Thus saith the Lord God; Behold, I am against the shepherds; and I will require my flock at their hand, and cause them to cease from feeding the flock; neither shall the shepherds feed themselves any more; for I will deliver my flock from their mouth, that they may not be meat for them.
 
@@ -53,9 +53,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - in the cloudy and dark day: That's the second coming. So God is looking for the remnant of Israel that is scattered from the east side of the world to the west, in every country on earth. That's our job, to seek them and teach them.
 
 
-*[[54:35](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3275s)]* So now about these Christian ministers, I'm going to show you all a small video with our dear brother, our beloved dear brother T.D. Jakes. Now before you play the clip, I do want to read Leviticus 27.
+*[[54:46](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3286s)]* So now about these Christian ministers, I'm going to show you all a small video with our dear brother, our beloved dear brother T.D. Jakes. Now before you play the clip, I do want to read Leviticus 27.
 
-**[Leviticus 27:30-32](/bible/leviticus/27#v30)**  *[[55:35](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3335s)]*
+**[Leviticus 27:30-32](/bible/leviticus/27#v30)**  *[[55:46](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3346s)]*
 
 > <sup>[30](/bible/leviticus/27#v30)</sup> And all the tithe of the land, whether of the seed of the land, or of the fruit of the tree, is the Lord’s: it is holy unto the Lord.
 
@@ -76,14 +76,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 
 *[[58:35](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3515s)]* **In The News: T.D. Jakes, in the clip: "He must add a fifth of the value to it."** — Stop. When he said God wants interest on his money: where did you get money out of those verses you just read? It said the seed of the land or fruit of the tree. Don't do things you can't explain, brother.
 
-**[Matthew 7:15](/bible/matthew/7#v15)**  *[[59:36](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3576s)]*
+**[Matthew 7:15](/bible/matthew/7#v15)**  *[[1:00:43](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3643s)]*
 
 > <sup>[15](/bible/matthew/7#v15)</sup> Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves.
 
 - Beware of false prophets: I want to talk about being wolf proofed for a moment. This is where he got that from: wolf proof. Don't do things you can't explain. False prophets is what he called bathroom prophets. So many times people read this and think it's talking about Israelites. Us. Us is what they say it is. So let's wolf proof, let's understand. The prophet Ezekiel is going to help us understand what the Messiah Christ said right there.
 
 
-**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[1:00:47](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3647s)]*
+**[Ezekiel 22:26-27](/bible/ezekiel/22#v26)**  *[[1:02:00](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3720s)]*
 
 > <sup>[26](/bible/ezekiel/22#v26)</sup> Her priests have violated my law, and have profaned mine holy things: they have put no difference between the holy and profane, neither have they shewed difference between the unclean and the clean, and have hid their eyes from my sabbaths, and I am profaned among them.
 
@@ -98,11 +98,11 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - to destroy souls, to get dishonest gain: So this is gonna wolf proof us. The goal is to destroy souls. Talk about money. Talking 'bout money.
 
 
-*[[1:04:46](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3886s)]* What we gonna do next is take a look at another famous black pastor: our dear beloved brother Creflo. Now we do love our people, but they got to repent. That's the issue.
+*[[1:04:44](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3884s)]* What we gonna do next is take a look at another famous black pastor: our dear beloved brother Creflo. Now we do love our people, but they got to repent. That's the issue.
 
 *[[1:06:36](https://www.youtube.com/watch?v=vxi8do8Dz10&t=3996s)]* **In The News: Creflo Dollar, in the clip: "The scripture says you're cursed when you don't give your tithe and your offering."** — You can't make this stuff up. He got all the money in the church. There's money in poverty. Teachings like that tell people that they're cursed if they don't give all that money. I tell you, you can't make this stuff up.
 
-**[Micah 3:9-12](/bible/micah/3#v9)**  *[[1:08:09](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4089s)]*
+**[Micah 3:9-12](/bible/micah/3#v9)**  *[[1:08:56](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4136s)]*
 
 > <sup>[9](/bible/micah/3#v9)</sup> Hear this, I pray you, ye heads of the house of Jacob, and princes of the house of Israel, that abhor judgment, and pervert all equity.
 
@@ -121,9 +121,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - Therefore shall Zion for your sake be plowed as a field: This is why we got jacked up by the Most High God. This is why the curses came upon us. We were following these no-good shepherds, these terrible pastors, these terrible leaders, and he led us into all manner of sin and wickedness.
 
 
-*[[1:10:42](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4242s)]* We're gonna talk about the prophet Elisha. He had a servant named Gehazi. It was a Syrian king named Naaman, and leprosy, all his melanin was taken from him, so he wanted to be healed. So he did so, and his leprosy was healed. So what happens? He wants to give the prophet Elisha some money. He wants to pay him.
+*[[1:10:47](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4247s)]* We're gonna talk about the prophet Elisha. He had a servant named Gehazi. It was a Syrian king named Naaman, and leprosy, all his melanin was taken from him, so he wanted to be healed. So he did so, and his leprosy was healed. So what happens? He wants to give the prophet Elisha some money. He wants to pay him.
 
-**[2 Kings 5:15-16](/bible/2-kings/5#v15)**  *[[1:11:45](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4305s)]*
+**[2 Kings 5:15-16](/bible/2-kings/5#v15)**  *[[1:12:24](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4344s)]*
 
 > <sup>[15](/bible/2-kings/5#v15)</sup> And he returned to the man of God, he and all his company, and came, and stood before him: and he said, Behold, now I know that there is no God in all the earth, but in Israel: now therefore, I pray thee, take a blessing of thy servant.
 
@@ -134,14 +134,14 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - but he refused: Elisha said I don't want nothing from you.
 
 
-**[2 Kings 5:20](/bible/2-kings/5#v20)**  *[[1:14:14](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4454s)]*
+**[2 Kings 5:20](/bible/2-kings/5#v20)**  *[[1:14:23](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4463s)]*
 
 > <sup>[20](/bible/2-kings/5#v20)</sup> But Gehazi, the servant of Elisha the man of God, said, Behold, my master hath spared Naaman this Syrian, in not receiving at his hands that which he brought: but, as the Lord liveth, I will run after him, and take somewhat of him.
 
 - I will run after him, and take somewhat of him: So Gehazi said I'm gonna get paid today. I'm gonna get paid.
 
 
-**[2 Kings 5:26-27](/bible/2-kings/5#v26)**  *[[1:15:54](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4554s)]*
+**[2 Kings 5:26-27](/bible/2-kings/5#v26)**  *[[1:16:23](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4583s)]*
 
 > <sup>[26](/bible/2-kings/5#v26)</sup> And he said unto him, Went not mine heart with thee, when the man turned again from his chariot to meet thee? Is it a time to receive money, and to receive garments, and oliveyards, and vineyards, and sheep, and oxen, and menservants, and maidservants?
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - a leper as white as snow: So all the melanin was taken out of Gehazi. This dude became a leper, white as snow. That's a clue. What they call in Leviticus 13 a clean leper. So, is it a time to receive money? And this is one of the issues that we had in IUIC end of last year, where everybody wanted to get paid. Nobody was interested in doing the work. We kept running out of money. Gehazi wanted to fill his, that's all he cared about. If your mindset is to get paid, you're in the wrong place. You need to join Creflo and T.D. Jakes and them and ask them to give you some of what they got.
 
 
-**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:17:35](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4655s)]*
+**[Isaiah 56:10-11](/bible/isaiah/56#v10)**  *[[1:18:20](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4700s)]*
 
 > <sup>[10](/bible/isaiah/56#v10)</sup> His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber.
 
@@ -169,13 +169,13 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - every one for his gain, from his quarter: From his quarter, meaning from his church, from his congregation.
 
 
-*[[1:20:24](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4824s)]* So now we want to see another small video regarding a visual demonstration of tithing. This dude went into the spirit of Beelzebub to get this point across with tithes.
+*[[1:20:21](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4821s)]* So now we want to see another small video regarding a visual demonstration of tithing. This dude went into the spirit of Beelzebub to get this point across with tithes.
 
-*[[1:22:07](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4927s)]* **In The News: The visual demonstration of a tithe, in the clip: "That's what the tithe is, and God gives you how many?"** — He already got money out there, when the Bible again said seed, fruit and flocks.
+*[[1:21:42](https://www.youtube.com/watch?v=vxi8do8Dz10&t=4902s)]* **In The News: The visual demonstration of a tithe, in the clip: "That's what the tithe is, and God gives you how many?"** — He already got money out there, when the Bible again said seed, fruit and flocks.
 
 *[[1:27:41](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5261s)]* **In The News: The visual demonstration of a tithe, in the clip: "When we take from God and when we rob him, then God start taking from us. That's why the refrigerator breaks."** — This is what we were reading about, the perversion of equity. In other words, the twisting of Scripture.
 
-**[Deuteronomy 14:22-23](/bible/deuteronomy/14#v22)**  *[[1:28:50](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5330s)]*
+**[Deuteronomy 14:22-23](/bible/deuteronomy/14#v22)**  *[[1:29:11](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5351s)]*
 
 > <sup>[22](/bible/deuteronomy/14#v22)</sup> Thou shalt truly tithe all the increase of thy seed, that the field bringeth forth year by year.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - in the place which he shall choose to place his name there: That was in Jerusalem.
 
 
-**[Deuteronomy 14:25-26](/bible/deuteronomy/14#v25)**  *[[1:30:28](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5428s)]*
+**[Deuteronomy 14:25-26](/bible/deuteronomy/14#v25)**  *[[1:30:36](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5436s)]*
 
 > <sup>[25](/bible/deuteronomy/14#v25)</sup> Then shalt thou turn it into money, and bind up the money in thine hand, and shalt go unto the place which the Lord thy God shall choose:
 
@@ -197,7 +197,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - for whatsoever thy soul lusteth after: So you gotta buy whatever your soul wants when you get to Jerusalem.
 
 
-**[Deuteronomy 14:28-29](/bible/deuteronomy/14#v28)**  *[[1:31:16](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5476s)]*
+**[Deuteronomy 14:28-29](/bible/deuteronomy/14#v28)**  *[[1:31:40](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5500s)]*
 
 > <sup>[28](/bible/deuteronomy/14#v28)</sup> At the end of three years thou shalt bring forth all the tithe of thine increase the same year, and shalt lay it up within thy gates:
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - that the Lord thy God may bless thee in all the work of thine hand which thou doest: So not only was this tithe meant to take care of the Levite, it was also meant, the tithe of oil, seed, corn, wine and herds, it was meant to take care of the stranger, which were those servants that we had that came from other nations. It was meant to take care of the fatherless, those sons and daughters who lost their father, and it was meant to take care of the widow, those women whose husbands had died. Which are within thy gates: that's what the tithes was for. These ministers today, these shuck and jive ministers, they don't give a damn about the fatherless or the widows.
 
 
-**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[1:33:48](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5628s)]*
+**[Deuteronomy 28:43-44](/bible/deuteronomy/28#v43)**  *[[1:34:22](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5662s)]*
 
 > <sup>[43](/bible/deuteronomy/28#v43)</sup> The stranger that is within thee shall get up above thee very high; and thou shalt come down very low.
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - He shall lend to thee, and thou shalt not lend to him: I give you an example of that. America loaned Sierra Leone fourteen point four million dollars as a loan, knowing that they cannot pay it back. They call it foreign aid. Then Europe and America takes out five hundred billion dollars every year. Y'all don't see none wrong with that? He shall lend to you, you shall not lend to him. Not only that, that you gotta pay back; they take 500 billion. You do the math on that thing.
 
 
-**[Leviticus 25:45-46](/bible/leviticus/25#v45)**  *[[1:35:35](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5735s)]*
+**[Leviticus 25:45-46](/bible/leviticus/25#v45)**  *[[1:36:24](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5784s)]*
 
 > <sup>[45](/bible/leviticus/25#v45)</sup> Moreover of the children of the strangers that do sojourn among you, of them shall ye buy, and of their families that are with you, which they begat in your land: and they shall be your possession.
 
@@ -232,7 +232,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - ye shall not rule one over another with rigour: So when is the law of the stranger gonna be in full effect? In the kingdom of heaven. Right now, as we're in slaves, we're the strangers. But the actual law is gonna be back in full force.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[1:37:24](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5844s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[1:37:51](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5871s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -245,23 +245,23 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - and they shall rule over their oppressors: Because right now these strange nations are our oppressors, but the prophecy is we're gonna rule them.
 
 
-**[Numbers 18:26](/bible/numbers/18#v26)**  *[[1:38:57](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5937s)]*
+**[Numbers 18:26](/bible/numbers/18#v26)**  *[[1:39:16](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5956s)]*
 
 > <sup>[26](/bible/numbers/18#v26)</sup> Thus speak unto the Levites, and say unto them, When ye take of the children of Israel the tithes which I have given you from them for your inheritance, then ye shall offer up an heave offering of it for the Lord, even a tenth part of the tithe.
 
 - even a tenth part of the tithe: You take a tenth of that and offer it to the Lord.
 
 
-**[Numbers 18:31](/bible/numbers/18#v31)**  *[[1:39:51](https://www.youtube.com/watch?v=vxi8do8Dz10&t=5991s)]*
+**[Numbers 18:31](/bible/numbers/18#v31)**  *[[1:40:30](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6030s)]*
 
 > <sup>[31](/bible/numbers/18#v31)</sup> And ye shall eat it in every place, ye and your households: for it is your reward for your service in the tabernacle of the congregation.
 
 - for it is your reward for your service in the tabernacle of the congregation: So the tithes was the reward for the Levites, because of his service in the tabernacle of the congregation.
 
 
-*[[1:40:39](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6039s)]* It's amazing how these ministers have learned from the devil how to manipulate the law of tithes. Wicked as hell.
+*[[1:41:06](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6066s)]* It's amazing how these ministers have learned from the devil how to manipulate the law of tithes. Wicked as hell.
 
-**[Deuteronomy 26:12](/bible/deuteronomy/26#v12)**  *[[1:43:28](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6208s)]*
+**[Deuteronomy 26:12](/bible/deuteronomy/26#v12)**  *[[1:43:37](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6217s)]*
 
 > <sup>[12](/bible/deuteronomy/26#v12)</sup> When thou hast made an end of tithing all the tithes of thine increase the third year, which is the year of tithing, and hast given it unto the Levite, the stranger, the fatherless, and the widow, that they may eat within thy gates, and be filled;
 
@@ -270,7 +270,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - and hast given it unto the Levite: Given unto the Levites. Not given unto the back barbershop, back bathroom prophet, whatever you said. Y'all know what I'm talking about.
 
 
-**[Malachi 3:8-11](/bible/malachi/3#v8)**  *[[1:45:11](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6311s)]*
+**[Malachi 3:8-11](/bible/malachi/3#v8)**  *[[1:46:16](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6376s)]*
 
 > <sup>[8](/bible/malachi/3#v8)</sup> Will a man rob God? Yet ye have robbed me. But ye say, Wherein have we robbed thee? In tithes and offerings.
 
@@ -289,9 +289,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - and he shall not destroy the fruits of your ground: Why? Because you gave a tenth of your ground, the seeds, the vegetation, the fruit to the Levites.
 
 
-*[[1:47:59](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6479s)]* If it was just money, wouldn't it said it that way? He just said bring the money. But if it's saying all the tithes, that mean two different categories.
+*[[1:48:42](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6522s)]* If it was just money, wouldn't it said it that way? He just said bring the money. But if it's saying all the tithes, that mean two different categories.
 
-**[Ezekiel 36:33-35](/bible/ezekiel/36#v33)**  *[[1:48:47](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6527s)]*
+**[Ezekiel 36:33-35](/bible/ezekiel/36#v33)**  *[[1:49:02](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6542s)]*
 
 > <sup>[33](/bible/ezekiel/36#v33)</sup> Thus saith the Lord God; In the day that I shall have cleansed you from all your iniquities I will also cause you to dwell in the cities, and the wastes shall be builded.
 
@@ -306,9 +306,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - This land that was desolate is become like the garden of Eden: Because Jerusalem is the heart of the Garden of Eden. Okay, but it ain't like that now, 'cause the Lord has not returned.
 
 
-*[[1:51:22](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6682s)]* Sometimes what I've noticed with certain Israelites, they go to Hebrews 7 to stress financial gain with the tithe, and they try to use Melchizedek and Abraham. However, the chapter Hebrews 7, when you read it in its entirety, it's talking about the priesthood being changed.
+*[[1:51:56](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6716s)]* Sometimes what I've noticed with certain Israelites, they go to Hebrews 7 to stress financial gain with the tithe, and they try to use Melchizedek and Abraham. However, the chapter Hebrews 7, when you read it in its entirety, it's talking about the priesthood being changed.
 
-**[Genesis 14:18-20](/bible/genesis/14#v18)**  *[[1:52:14](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6734s)]*
+**[Genesis 14:18-20](/bible/genesis/14#v18)**  *[[1:52:37](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6757s)]*
 
 > <sup>[18](/bible/genesis/14#v18)</sup> And Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God.
 
@@ -321,7 +321,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - And he gave him tithes of all: So Abraham, Abram, gave tithes to Melchizedek. Now you don't read too much about Melchizedek. Is very little on him. That's why in Hebrews Paul explains that that was Christ.
 
 
-**[Hebrews 7:3](/bible/hebrews/7#v3)**  *[[1:53:10](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6790s)]*
+**[Hebrews 7:3](/bible/hebrews/7#v3)**  *[[1:54:03](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6843s)]*
 
 > <sup>[3](/bible/hebrews/7#v3)</sup> Without father, without mother, without descent, having neither beginning of days, nor end of life; but made like unto the Son of God; abideth a priest continually.
 
@@ -330,7 +330,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - but made like unto the Son of God: He said Melchizedek was made like the Son of God. Now he says something heavy right there. Some people caught it, some did not.
 
 
-**[Hebrews 7:6-9](/bible/hebrews/7#v6)**  *[[1:55:02](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6902s)]*
+**[Hebrews 7:6-9](/bible/hebrews/7#v6)**  *[[1:55:48](https://www.youtube.com/watch?v=vxi8do8Dz10&t=6948s)]*
 
 > <sup>[6](/bible/hebrews/7#v6)</sup> But he whose descent is not counted from them received tithes of Abraham, and blessed him that had the promises.
 
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - Levi also, who receiveth tithes, payed tithes in Abraham: The Levites paid tithes in Abraham.
 
 
-**[Hebrews 5:11](/bible/hebrews/5#v11)**  *[[1:57:43](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7063s)]*
+**[Hebrews 5:11](/bible/hebrews/5#v11)**  *[[1:58:21](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7101s)]*
 
 > <sup>[11](/bible/hebrews/5#v11)</sup> Of whom we have many things to say, and hard to be uttered, seeing ye are dull of hearing.
 
@@ -365,28 +365,28 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - there is made of necessity a change also of the law: What law was he talking about that was changed? That the priests come from Levi. That law had to be changed.
 
 
-**[Hebrews 7:18](/bible/hebrews/7#v18)**  *[[2:01:32](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7292s)]*
+**[Hebrews 7:18](/bible/hebrews/7#v18)**  *[[2:01:29](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7289s)]*
 
 > <sup>[18](/bible/hebrews/7#v18)</sup> For there is verily a disannulling of the commandment going before for the weakness and unprofitableness thereof.
 
 - for the weakness and unprofitableness thereof: You see that? So that law of the priests coming from Levi, he said it was what? Weak and unprofitable. The Lord knew that already.
 
 
-**[Exodus 19:6](/bible/exodus/19#v6)**  *[[2:02:29](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7349s)]*
+**[Exodus 19:6](/bible/exodus/19#v6)**  *[[2:02:45](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7365s)]*
 
 > <sup>[6](/bible/exodus/19#v6)</sup> And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.
 
 - These are the words which thou shalt speak unto the children of Israel: Now we just read that thing, but the issue was this: how could we be a kingdom of priests, this is in Exodus, if the priests were only Levites? The Most High already threw that in there.
 
 
-**[Revelation 1:6](/bible/revelation/1#v6)**  *[[2:03:32](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7412s)]*
+**[Revelation 1:6](/bible/revelation/1#v6)**  *[[2:03:45](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7425s)]*
 
 > <sup>[6](/bible/revelation/1#v6)</sup> And hath made us kings and priests unto God and his Father; to him be glory and dominion for ever and ever. Amen.
 
 - And hath made us kings and priests unto God and his Father: Then Revelation 1:6, because it gets repeated. He said, not only am I gonna have Melchizedek in Genesis before Levi, I'm gonna throw it in Exodus 19, and so everybody knows in advance, all Israel gonna be a nation of priests. He was laying the foundation right there. How'd he do that? Because of Exodus 19:6. It was already prophesied. So that's why Paul had to explain to the Hebrews, who were trying to argue the argument: only the Levites, only the Levites. You forgot all that.
 
 
-**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[2:03:32](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7412s)]*
+**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[2:04:27](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7467s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 
@@ -399,9 +399,9 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - but now have obtained mercy: Because understanding is coming back to us.
 
 
-*[[2:06:31](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7591s)]* We love our forefather Moses: he was Levi. We loved the forefather Judah Maccabee: he was Levi. But let's flip the coin just for a second.
+*[[2:07:18](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7638s)]* We love our forefather Moses: he was Levi. We loved the forefather Judah Maccabee: he was Levi. But let's flip the coin just for a second.
 
-**[1 Maccabees 7:5-9](/bible/1-maccabees/7#v5)**  *[[2:07:21](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7641s)]*
+**[1 Maccabees 7:5-9](/bible/1-maccabees/7#v5)**  *[[2:07:45](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7665s)]*
 
 > <sup>[5](/bible/1-maccabees/7#v5)</sup> There came unto him all the wicked and ungodly men of Israel, having Alcimus, who was desirous to be high priest, for their captain:
 
@@ -420,35 +420,35 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - and commanded that he should take vengeance of the children of Israel: And the white man told Alcimus, who was now the high priest, to take vengeance against the children of Israel, his brothers.
 
 
-**[1 Maccabees 7:14](/bible/1-maccabees/7#v14)**  *[[2:10:15](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7815s)]*
+**[1 Maccabees 7:14](/bible/1-maccabees/7#v14)**  *[[2:10:40](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7840s)]*
 
 > <sup>[14](/bible/1-maccabees/7#v14)</sup> For said they, One that is a priest of the seed of Aaron is come with this army, and he will do us no wrong.
 
 - One that is a priest of the seed of Aaron is come with this army, and he will do us no wrong: One that is a priest of the seed of Aaron, but he was not in line to be the priest. He's of the seed of Aaron, he's a Levite. He will not do us no wrong, right?
 
 
-**[Psalms 79:1](/bible/psalms/79#v1)**  *[[2:11:01](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7861s)]*
+**[Psalms 79:1](/bible/psalms/79#v1)**  *[[2:11:54](https://www.youtube.com/watch?v=vxi8do8Dz10&t=7914s)]*
 
 > <sup>[1](/bible/psalms/79#v1)</sup> O God, the heathen are come into thine inheritance; thy holy temple have they defiled; they have laid Jerusalem on heaps.
 
 - O God, the heathen are come into thine inheritance: Stop. Alcimus was a Levite, but he did the bidding of who? The white man. So now we read that, that was talking about the heathen. When you go off in this truth, you going against God's laws, God sees you as a heathen.
 
 
-**[Susanna 1:56](/bible/susanna/1#v56)**  *[[2:14:33](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8073s)]*
+**[Susanna 1:56](/bible/susanna/1#v56)**  *[[2:15:15](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8115s)]*
 
 > <sup>[56](/bible/susanna/1#v56)</sup> So he put him aside, and commanded to bring the other, and said unto him, O thou seed of Chanaan, and not of Juda, beauty hath deceived thee, and lust hath perverted thine heart.
 
 - O thou seed of Chanaan, and not of Juda: See that? O thou seed of Canaan and not of Judah. He said you ain't Judah. You rolling like a Canaanite. My point is, when you go into wickedness, the Most High don't even consider you as Israel. That's when Romans 9, I believe it is, it says they are not all Israel which are of Israel. So God says your judgement shall be the same as the other nations.
 
 
-**[1 Maccabees 7:18](/bible/1-maccabees/7#v18)**  *[[2:15:33](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8133s)]*
+**[1 Maccabees 7:18](/bible/1-maccabees/7#v18)**  *[[2:16:31](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8191s)]*
 
 > <sup>[18](/bible/1-maccabees/7#v18)</sup> Wherefore the fear and dread of them fell upon all the people, who said, There is neither truth nor righteousness in them; for they have broken the covenant and oath that they made.
 
 - for they have broken the covenant and oath that they made: See that? They have broken the covenant and oath that they made. So this is why Christ was much more a better high priest than man.
 
 
-**[2 Maccabees 4:7-10](/bible/2-maccabees/4#v7)**  *[[2:16:34](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8194s)]*
+**[2 Maccabees 4:7-10](/bible/2-maccabees/4#v7)**  *[[2:17:12](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8232s)]*
 
 > <sup>[7](/bible/2-maccabees/4#v7)</sup> But after the death of Seleucus, when Antiochus, called Epiphanes, took the kingdom, Jason the brother of Onias laboured underhand to be high priest,
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - he forthwith brought his own nation to Greekish fashion: So it is a Levitical high priest, paid to be high priest, brought Israel to the Greekish fashion.
 
 
-**[2 Maccabees 4:14-16](/bible/2-maccabees/4#v14)**  *[[2:19:14](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8354s)]*
+**[2 Maccabees 4:14-16](/bible/2-maccabees/4#v14)**  *[[2:19:46](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8386s)]*
 
 > <sup>[14](/bible/2-maccabees/4#v14)</sup> That the priests had no courage to serve any more at the altar, but despising the temple, and neglecting the sacrifices, hastened to be partakers of the unlawful allowance in the place of exercise, after the game of Discus called them forth;
 
@@ -480,23 +480,23 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 - unto whom they desired to be like in all things: We wanted to be like the white man in all things.
 
 
-**[Luke 3:2](/bible/luke/3#v2)**  *[[2:21:55](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8515s)]*
+**[Luke 3:2](/bible/luke/3#v2)**  *[[2:22:41](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8561s)]*
 
 > <sup>[2](/bible/luke/3#v2)</sup> Annas and Caiaphas being the high priests, the word of God came unto John the son of Zacharias in the wilderness.
 
 - Annas and Caiaphas being the high priests: Do y'all notice anything about that verse? Who sees something odd in that verse? Raise your hand. Only two hands are up. Wow.
 
 
-**[John 11:49](/bible/john/11#v49)**  *[[2:22:58](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8578s)]*
+**[John 11:49](/bible/john/11#v49)**  *[[2:23:43](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8623s)]*
 
 > <sup>[49](/bible/john/11#v49)</sup> And one of them, named Caiaphas, being the high priest that same year, said unto them, Ye know nothing at all,
 
 - being the high priest that same year: And one of them, Caiaphas, remember, it was two, being the high priest that same year. So what were these two dudes doing? Alternating. Then is your turn again, then I take the next year. That's not how the high priest goes. When you read the law, you were supposed to be high priest until when you died. But not these guys. It show the whole priesthood was corrupt. That priesthood thing, it's imperfect. Why is it imperfect? Because men die. They labored underhandedly, they pay money for the office. We need a new high priest, which is Christ. The first high priest was Melchisedec. Paul was deep, man. Paul was heavy in his understanding.
 
 
-*[[2:25:06](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8706s)]* Now you have ministers like T.D. Jakes, Creflo and all these ministers who labor underhandedly, perverting scriptures to get into positions that they now hold.
+*[[2:25:13](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8713s)]* Now you have ministers like T.D. Jakes, Creflo and all these ministers who labor underhandedly, perverting scriptures to get into positions that they now hold.
 
-**[John 11:48](/bible/john/11#v48)**  *[[2:25:06](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8706s)]*
+**[John 11:48](/bible/john/11#v48)**  *[[2:25:50](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8750s)]*
 
 > <sup>[48](/bible/john/11#v48)</sup> If we let him thus alone, all men will believe on him: and the Romans shall come and take away both our place and nation.
 
@@ -505,7 +505,7 @@ tags: ["IUIC in the ClassRoom", "captivity", "false-religion", "money"]
 
 <div class="reading">
 
-Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:10](https://www.youtube.com/watch?v=vxi8do8Dz10&t=8890s)]*
+Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:30:18](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9018s)]*
 
 > Annas and Caiaphas being the high priests. Strictly speaking there could be only one high priest, and the office was filled at this time by Caiaphas.
 
@@ -518,21 +518,21 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 </div>
 
 
-**[Acts 4:6](/bible/acts/4#v6)**  *[[2:31:56](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9116s)]*
+**[Acts 4:6](/bible/acts/4#v6)**  *[[2:32:31](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9151s)]*
 
 > <sup>[6](/bible/acts/4#v6)</sup> And Annas the high priest, and Caiaphas, and John, and Alexander, and as many as were of the kindred of the high priest, were gathered together at Jerusalem.
 
 - and as many as were of the kindred of the high priest: So this was a whole family. That's what the commentators were talking about. Rome was setting these guys up.
 
 
-**[Matthew 19:21](/bible/matthew/19#v21)**  *[[2:32:53](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9173s)]*
+**[Matthew 19:21](/bible/matthew/19#v21)**  *[[2:33:26](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9206s)]*
 
 > <sup>[21](/bible/matthew/19#v21)</sup> Jesus said unto him, If thou wilt be perfect, go and sell that thou hast, and give to the poor, and thou shalt have treasure in heaven: and come and follow me.
 
 - go and sell that thou hast, and give to the poor: So what I want you to see: Christ said sell all that you have and give to the poor. But he just left it like that: sell all that you have. People will read that, go, Christ want him to be a bum. No, that's not what Christ was talking about. This is what he was saying to do.
 
 
-**[Acts 4:34-35](/bible/acts/4#v34)**  *[[2:33:57](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9237s)]*
+**[Acts 4:34-35](/bible/acts/4#v34)**  *[[2:34:27](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9267s)]*
 
 > <sup>[34](/bible/acts/4#v34)</sup> Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,
 
@@ -545,9 +545,9 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 - and distribution was made unto every man according as he had need: That's what Christ was telling a rich young ruler to do.
 
 
-*[[2:35:44](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9344s)]* It's gonna have to grow. Why? Because the people have a need, and they can't just pop on the internet like that. You got to be there and answer questions and teach. We need boots on the ground.
+*[[2:36:01](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9361s)]* It's gonna have to grow. Why? Because the people have a need, and they can't just pop on the internet like that. You got to be there and answer questions and teach. We need boots on the ground.
 
-**[1 Timothy 6:18](/bible/1-timothy/6#v18)**  *[[2:36:31](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9391s)]*
+**[1 Timothy 6:18](/bible/1-timothy/6#v18)**  *[[2:36:55](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9415s)]*
 
 > <sup>[18](/bible/1-timothy/6#v18)</sup> That they do good, that they be rich in good works, ready to distribute, willing to communicate;
 
@@ -556,7 +556,7 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 - ready to distribute: That's the same thing we read in Acts chapter 4 verse 34.
 
 
-**[2 Corinthians 8:2-4](/bible/2-corinthians/8#v2)**  *[[2:37:24](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9444s)]*
+**[2 Corinthians 8:2-4](/bible/2-corinthians/8#v2)**  *[[2:38:20](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9500s)]*
 
 > <sup>[2](/bible/2-corinthians/8#v2)</sup> How that in a great trial of affliction the abundance of their joy and their deep poverty abounded unto the riches of their liberality.
 
@@ -573,7 +573,7 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 > <sup>[4](/bible/2-corinthians/8#v4)</sup> Praying us with much intreaty that we would receive the gift, and take upon us the fellowship of the ministering to the saints.
 
 
-**[2 Corinthians 8:11-12](/bible/2-corinthians/8#v11)**  *[[2:40:19](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9619s)]*
+**[2 Corinthians 8:11-12](/bible/2-corinthians/8#v11)**  *[[2:40:28](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9628s)]*
 
 > <sup>[11](/bible/2-corinthians/8#v11)</sup> Now therefore perform the doing of it; that as there was a readiness to will, so there may be a performance also out of that which ye have.
 
@@ -584,7 +584,7 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 - For if there be first a willing mind: Must have a willing mind. That's what the Lord is looking for.
 
 
-**[2 Corinthians 9:5](/bible/2-corinthians/9#v5)**  *[[2:41:59](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9719s)]*
+**[2 Corinthians 9:5](/bible/2-corinthians/9#v5)**  *[[2:42:12](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9732s)]*
 
 > <sup>[5](/bible/2-corinthians/9#v5)</sup> Therefore I thought it necessary to exhort the brethren, that they would go before unto you, and make up beforehand your bounty, whereof ye had notice before, that the same might be ready, as a matter of bounty, and not as of covetousness.
 
@@ -593,7 +593,7 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 - and not as of covetousness: He said this has nothing to do with covetousness, like you see these pastors doing, how to twist scriptures based on covetousness to fill their pockets. That's not their mission, that's not their goal. That was Paul's goal, as was the Apostles' mission, their goal.
 
 
-**[2 Corinthians 9:7](/bible/2-corinthians/9#v7)**  *[[2:43:39](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9819s)]*
+**[2 Corinthians 9:7](/bible/2-corinthians/9#v7)**  *[[2:44:04](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9844s)]*
 
 > <sup>[7](/bible/2-corinthians/9#v7)</sup> Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.
 
@@ -606,7 +606,7 @@ Reading from *Ellicott's Commentary for English Readers*, on Luke 3:2  *[[2:28:1
 
 ## In Closing
 
-*[[2:44:34](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9874s)]* So what Paul was doing: we're on the same mission today. I want you all to understand, we must gather our people, and they're lost because they don't know who they are. They're scattered because of slavery and colonization. Our job is the same job, the Acts of the Apostles. Y'all understand that? Okay, I pray that it's crystal clear.
+*[[2:44:40](https://www.youtube.com/watch?v=vxi8do8Dz10&t=9880s)]* So what Paul was doing: we're on the same mission today. I want you all to understand, we must gather our people, and they're lost because they don't know who they are. They're scattered because of slavery and colonization. Our job is the same job, the Acts of the Apostles. Y'all understand that? Okay, I pray that it's crystal clear.
 
 ---
 

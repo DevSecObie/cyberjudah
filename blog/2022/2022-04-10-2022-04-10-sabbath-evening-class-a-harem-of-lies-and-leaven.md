@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 
 ## Introduction
 
-*[[11:56](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=716s)]* Happy Sabbath, brothers. Today's topic is going to be entitled A Harem of Leavening Lies. A harem of leaven and lies. This year, the past few months I should say, is a spirit that's been weighing heavily upon Israel: lust, concupiscence, that seems to be overcoming us as a people, overcoming us as leaders, as followers of Christ and so forth. And that spirit has been around for ages, and it's our job to learn how to understand and recognize that these spirits exist, and how to deal with it.
+*[[12:00](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=720s)]* Happy Sabbath, brothers. Today's topic is going to be entitled A Harem of Leavening Lies. A harem of leaven and lies. This year, the past few months I should say, is a spirit that's been weighing heavily upon Israel: lust, concupiscence, that seems to be overcoming us as a people, overcoming us as leaders, as followers of Christ and so forth. And that spirit has been around for ages, and it's our job to learn how to understand and recognize that these spirits exist, and how to deal with it.
 
 ## Scriptures Opened
 
-**[Exodus 20:17](/bible/exodus/20#v17)**  *[[13:00](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=780s)]*
+**[Exodus 20:17](/bible/exodus/20#v17)**  *[[13:25](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=805s)]*
 
 > <sup>[17](/bible/exodus/20#v17)</sup> Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s.
 
@@ -30,14 +30,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 
 *[[13:56](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=836s)]* The Lord tends to have his laws repeated more than one time, so Israel can't say he didn't say it.
 
-**[Deuteronomy 5:21](/bible/deuteronomy/5#v21)**  *[[14:05](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=845s)]*
+**[Deuteronomy 5:21](/bible/deuteronomy/5#v21)**  *[[14:04](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=844s)]*
 
 > <sup>[21](/bible/deuteronomy/5#v21)</sup> Neither shalt thou desire thy neighbour’s wife, neither shalt thou covet thy neighbour’s house, his field, or his manservant, or his maidservant, his ox, or his ass, or any thing that is thy neighbour’s.
 
 - Neither shalt thou desire thy neighbour's wife, neither shalt thou covet thy neighbour's house: So the key part of the verse is thou shall not covet. Or, covet means to desire something that does not belong to you. That's what the word covet means.
 
 
-**[Romans 7:7-14](/bible/romans/7#v7)**  *[[14:25](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=865s)]*
+**[Romans 7:7-14](/bible/romans/7#v7)**  *[[14:40](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=880s)]*
 
 > <sup>[7](/bible/romans/7#v7)</sup> What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
     Meaning what? We're born in this sinful flesh. That's what it is. That's what we have on us.
 
 
-**[Hebrews 2:16-18](/bible/hebrews/2#v16)**  *[[24:14](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=1454s)]*
+**[Hebrews 2:16-18](/bible/hebrews/2#v16)**  *[[24:17](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=1457s)]*
 
 > <sup>[16](/bible/hebrews/2#v16)</sup> For verily he took not on him the nature of angels; but he took on him the seed of Abraham.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - For in that he himself hath suffered being tempted: How? Because he was a man. He's able to comfort them who are tempted, because he came into the world as a man. If he came into the world of some demigod, of some Hercules nonsense, he couldn't tell you nothing. But if he comes to the world as a human being, like you, he can relate. I battle. Okay, you battle that? I understand. You dealing with that? I understand, because I had the same flesh on me as you do.
 
 
-**[Romans 8:3](/bible/romans/8#v3)**  *[[26:33](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=1593s)]*
+**[Romans 8:3](/bible/romans/8#v3)**  *[[26:37](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=1597s)]*
 
 > <sup>[3](/bible/romans/8#v3)</sup> For what the law could not do, in that it was weak through the flesh, God sending his own Son in the likeness of sinful flesh, and for sin, condemned sin in the flesh:
 
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - and for sin, condemned sin in the flesh: When he died in the flesh, he died in the flesh and condemned, he removed the death that was over us under the first covenant and put us into the new covenant through his death. But he was brought into the world in a fashion of sinful flesh, meaning he was put in human form.
 
 
-**[Romans 7:15-18](/bible/romans/7#v15)**  *[[27:30](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=1650s)]*
+**[Romans 7:15-18](/bible/romans/7#v15)**  *[[27:50](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=1670s)]*
 
 > <sup>[15](/bible/romans/7#v15)</sup> For that which I do I allow not: for what I would, that do I not; but what I hate, that do I.
 
@@ -129,7 +129,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - For I know that in me (that is, in my flesh,) dwelleth no good thing: So in my flesh, in this flesh, there is no good thing. So basically, that's why without the laws of God no man is good. Man has flaws. Man is fallible. So Paul is saying, based upon that, I know the laws are good, because this flesh is evil as hell. It's wicked as hell. Paul was a righteous man, but he was only righteous based upon the laws he applied. But outside the laws of God, he was an evil like everybody else. That's what he's saying. I'm no different from the rest of y'all. I'm not saying he's wicked as hell. I'm saying that he has evil in him.
 
 
-**[Romans 7:18-23](/bible/romans/7#v18)**  *[[37:59](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=2279s)]*
+**[Romans 7:18-23](/bible/romans/7#v18)**  *[[38:13](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=2293s)]*
 
 > <sup>[18](/bible/romans/7#v18)</sup> For I know that in me (that is, in my flesh,) dwelleth no good thing: for to will is present with me; but how to perform that which is good I find not.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - but with the flesh the law of sin: But the battle I have is that sin that's in me, that concupiscence. I battle that as well. I serve the laws of God, but I also serve the laws of that sin that's in me also. I am subject to that as well. It's an ongoing battle. And how to overcome it, I don't know what to tell you, Paul says. I have no answer for that.
 
 
-**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[49:09](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=2949s)]*
+**[Galatians 5:16-17](/bible/galatians/5#v16)**  *[[49:57](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=2997s)]*
 
 > <sup>[16](/bible/galatians/5#v16)</sup> This I say then, Walk in the Spirit, and ye shall not fulfil the lust of the flesh.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - and the earthy tabernacle weigheth down the mind that museth upon many things: The earthly tabernacle goes back to that corruptible body, that flesh. Weighs down the mind, meaning your mind's all over the place. The flesh causes you to be what? Undisciplined. Your mind is here, your mind is there. The earthly tabernacle weighs down the mind. That's what it does. That's where the battle comes in.
 
 
-**[Sirach 21:2-3](/bible/sirach/21#v2)**  *[[53:27](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3207s)]*
+**[Sirach 21:2-3](/bible/sirach/21#v2)**  *[[53:53](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3233s)]*
 
 > <sup>[2](/bible/sirach/21#v2)</sup> Flee from sin as from the face of a serpent: for if thou comest too near it, it will bite thee: the teeth thereof are as the teeth of a lion, slaying the souls of men.
 
@@ -206,14 +206,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - All iniquity is as a twoedged sword, the wounds whereof cannot be healed: Because either way it swings, it does damage. It hurts you either way. Left to the right is going to cause damage. The wounds thereof cannot be healed, meaning you die. You become mortally wounded by it.
 
 
-**[Sirach 12:13](/bible/sirach/12#v13)**  *[[54:56](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3296s)]*
+**[Sirach 12:13](/bible/sirach/12#v13)**  *[[54:59](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3299s)]*
 
 > <sup>[13](/bible/sirach/12#v13)</sup> Who will pity a charmer that is bitten with a serpent, or any such as come nigh wild beasts?
 
 - Who will pity a charmer that is bitten with a serpent: You don't feel sorry for him, because he's playing around with a serpent. He's playing around with a dangerous animal, a dangerous poisonous animal. What is he doing? He's tempting the snake. That's what you get. Don't play around with a wild beast.
 
 
-**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[59:53](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3593s)]*
+**[2 Corinthians 11:3](/bible/2-corinthians/11#v3)**  *[[1:00:06](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3606s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - so your minds should be corrupted from the simplicity that is in Christ: Likewise, even today in Christianity, Christianity makes the Bible complicated. The Bible is simple. Christ is a black man. He died for the nation of Israel. Christianity says, no, he's not. Christ is a rainbow. He came miraculously and died for everybody. It makes the Bible, which is very, very simple, very, very complicated. That's what Christianity does. It obscures things. Keep the commandments of God and live. Nah, nah, just believe and have faith, and that's it.
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:02:27](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3747s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[1:02:39](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=3759s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -231,21 +231,21 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - and the wandering of concupiscence doth undermine the simple mind: And by the way, the wandering of concupiscence and bewitching of naughtiness, all the same, because they're deceptive sins. Concupiscence: strong sexual desire, lust. That's what Paul was battling. That's the word he used in Romans 7. So that's what concupiscence is. There's a strong sexual desire, a lust. And lust on these days could be homosexual. It could be bestiality. It could be incest. Some people start touching their children. Some people start touching animals. That concupiscence is broad. It's not just one way. It's broad-based. So it corrupts over time. It's a process of time in which a person slowly becomes corrupted, when the flesh begins to take over and the spirit gets weaker. Then the flesh becomes stronger, because it's a battle. It's like a scale. If you start applying the commandments of God, you have more weight in the spirit and less weight in the flesh. There are occasions where you get weak, you get tired, your faith gets a little weak, and eventually the scale starts to change up. Now the flesh gets heavier. Now you're making mistakes. Now you're doing things you regret. Now you're embarrassed. Now you're ashamed. Now you're hiding. You're like, damn, I don't know how to come forward and bring this to the people. The damage is already done. So you can either deal with it; you can hide it, hide it and get caught; or you can come forward and say, listen, I did A, B and C. I effed up. I messed up. And where do I go from here? At this point I need help.
 
 
-**[Wisdom of Solomon 4:11](/bible/wisdom-of-solomon/4#v11)**  *[[1:12:12](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4332s)]*
+**[Wisdom of Solomon 4:11](/bible/wisdom-of-solomon/4#v11)**  *[[1:12:08](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4328s)]*
 
 > <sup>[11](/bible/wisdom-of-solomon/4#v11)</sup> Yea speedily was he taken away, lest that wickedness should alter his understanding, or deceit beguile his soul.
 
 - lest that wickedness should alter his understanding, or deceit beguile his soul: He couldn't stay here long, because he was in that sinful flesh. Christ endured temptations for years. The Lord said, okay, time for you to go. Because this flesh is terrible. These are chains of darkness. That's what this is. This is like a ball and chain, this flesh here. This ain't meant for this. This is temporary. We got to become something else. But what causes us to fall, to stumble, to falter, to be undermined spiritually, physically, is this.
 
 
-**[Sirach 31:13](/bible/sirach/31#v13)**  *[[1:13:41](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4421s)]*
+**[Sirach 31:13](/bible/sirach/31#v13)**  *[[1:14:21](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4461s)]*
 
 > <sup>[13](/bible/sirach/31#v13)</sup> Remember that a wicked eye is an evil thing: and what is created more wicked than an eye? therefore it weepeth upon every occasion.
 
 - Remember that a wicked eye is an evil thing: Because remember, most of the temptation and the sins that we undergo starts at what? What you see. The eyes. Media, TV, sex sells. This is everywhere. It's all over. It's in the music. It's in the lyrics. It's in the TV. It's in the billboards. It's everywhere. Evil is everywhere. Temptation is all around us. Money, fame, fortune, fashion.
 
 
-**[Sirach 23:5-6](/bible/sirach/23#v5)**  *[[1:15:09](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4509s)]*
+**[Sirach 23:5-6](/bible/sirach/23#v5)**  *[[1:15:19](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4519s)]*
 
 > <sup>[5](/bible/sirach/23#v5)</sup> Turn away from me vain hopes and concupiscence, and thou shalt hold him up that is desirous always to serve thee.
 
@@ -267,7 +267,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - she will make thee a laughingstock to thine enemies that malign thee: What ends up happening is you'll end up bringing shame to yourself after a while. That's your trial. You have to endure that. You have to just take the L. David underwent that same situation. David was a man of the Lord's own heart. He underwent a humbling experience. It was a she. That she is your flesh.
 
 
-**[2 Samuel 11:2-4](/bible/2-samuel/11#v2)**  *[[1:19:12](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4752s)]*
+**[2 Samuel 11:2-4](/bible/2-samuel/11#v2)**  *[[1:19:26](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=4766s)]*
 
 > <sup>[2](/bible/2-samuel/11#v2)</sup> And it came to pass in an eveningtide, that David arose from off his bed, and walked upon the roof of the king’s house: and from the roof he saw a woman washing herself; and the woman was very beautiful to look upon.
 
@@ -291,7 +291,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - Go down to thy house, and wash thy feet: Why don't you go home? Remember, she's pregnant. What's David telling him to do? Go home with your wife, lay with your wife, so she'll think the child is yours and not mine. That's what David is doing.
 
 
-**[2 Samuel 11:13](/bible/2-samuel/11#v13)**  *[[1:26:23](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=5183s)]*
+**[2 Samuel 11:13](/bible/2-samuel/11#v13)**  *[[1:26:29](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=5189s)]*
 
 > <sup>[13](/bible/2-samuel/11#v13)</sup> And when David had called him, he did eat and drink before him; and he made him drunk: and at even he went out to lie on his bed with the servants of his lord, but went not down to his house.
 
@@ -300,7 +300,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - but went not down to his house: So even drunk, he knew not to go home. He's like, I'm not going nowhere, I'ma stay with the king.
 
 
-**[2 Samuel 11:15](/bible/2-samuel/11#v15)**  *[[1:27:25](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=5245s)]*
+**[2 Samuel 11:15](/bible/2-samuel/11#v15)**  *[[1:27:44](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=5264s)]*
 
 > <sup>[15](/bible/2-samuel/11#v15)</sup> And he wrote in the letter, saying, Set ye Uriah in the forefront of the hottest battle, and retire ye from him, that he may be smitten, and die.
 
@@ -309,7 +309,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - and retire ye from him, that he may be smitten, and die: So put him in the hottest battle. When you see it gets real hot, move yourself. Don't give them no protection. Let them get killed.
 
 
-**[2 Samuel 11:25](/bible/2-samuel/11#v25)**  *[[1:32:57](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=5577s)]*
+**[2 Samuel 11:25](/bible/2-samuel/11#v25)**  *[[1:32:51](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=5571s)]*
 
 > <sup>[25](/bible/2-samuel/11#v25)</sup> Then David said unto the messenger, Thus shalt thou say unto Joab, Let not this thing displease thee, for the sword devoureth one as well as another: make thy battle more strong against the city, and overthrow it: and encourage thou him.
 
@@ -344,9 +344,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - the child also that is born unto thee shall surely die: The child you have from Uriah's, from Bathsheba, I'm going to kill that baby. A newborn, that firstborn you have. I'm killing it.
 
 
-*[[1:42:50](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6170s)]* So I just showed you that when you read about the history of him being humble, his son sleeping with his wives, all that, that brought much shame to David for doing this. He brought him to a lower state. And David was brought much shame after this, when his son Absalom was plotting against him. And he was chased out of his kingdom, because he gave into the flesh.
+*[[1:43:03](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6183s)]* So I just showed you that when you read about the history of him being humble, his son sleeping with his wives, all that, that brought much shame to David for doing this. He brought him to a lower state. And David was brought much shame after this, when his son Absalom was plotting against him. And he was chased out of his kingdom, because he gave into the flesh.
 
-**[1 Samuel 2:15-16](/bible/1-samuel/2#v15)**  *[[1:47:55](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6475s)]*
+**[1 Samuel 2:15-16](/bible/1-samuel/2#v15)**  *[[1:47:48](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6468s)]*
 
 > <sup>[15](/bible/1-samuel/2#v15)</sup> Also before they burnt the fat, the priest’s servant came, and said to the man that sacrificed, Give flesh to roast for the priest; for he will not have sodden flesh of thee, but raw.
 
@@ -372,9 +372,9 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - ye make the LORD's people to transgress: You're making them despise to offer sacrifices. You're sleeping around the women, you're robbing the people, because at that time the meat offering was like money. You're robbing the people. You're sleeping around their daughters and women. What's wrong with you? What the hell is this?
 
 
-*[[1:51:00](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6660s)]* So just showing you the evil behind Eli and his sons and what they were doing. So these are prime examples of them giving into the flesh. Of course, later on they get put to death. Eli dies, because Eli was eating along with them. They were robbing the people, and he was eating the meat too. You're just wrong, eating the meat while saying they're wrong for doing it. So he got killed too.
+*[[1:51:22](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6682s)]* So just showing you the evil behind Eli and his sons and what they were doing. So these are prime examples of them giving into the flesh. Of course, later on they get put to death. Eli dies, because Eli was eating along with them. They were robbing the people, and he was eating the meat too. You're just wrong, eating the meat while saying they're wrong for doing it. So he got killed too.
 
-**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[1:52:02](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6722s)]*
+**[1 Corinthians 5:1](/bible/1-corinthians/5#v1)**  *[[1:52:13](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6733s)]*
 
 > <sup>[1](/bible/1-corinthians/5#v1)</sup> It is reported commonly that there is fornication among you, and such fornication as is not so much as named among the Gentiles, that one should have his father’s wife.
 
@@ -398,7 +398,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - For even Christ our passover is sacrificed for us: Christ is our passover. He sacrificed for us.
 
 
-**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[1:56:00](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6960s)]*
+**[1 Corinthians 5:11-13](/bible/1-corinthians/5#v11)**  *[[1:56:05](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=6965s)]*
 
 > <sup>[11](/bible/1-corinthians/5#v11)</sup> But now I have written unto you not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.
 
@@ -413,14 +413,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - But them that are without God judgeth: God judges those in the world. God will deal with them.
 
 
-**[Galatians 5:9](/bible/galatians/5#v9)**  *[[1:56:54](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7014s)]*
+**[Galatians 5:9](/bible/galatians/5#v9)**  *[[1:57:03](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7023s)]*
 
 > <sup>[9](/bible/galatians/5#v9)</sup> A little leaven leaveneth the whole lump.
 
 - A little leaven leaveneth the whole lump: The same warning that Paul gave to the Corinthians, he gave the same warning to the Galatians as well. That warning went to all the churches, but you read about it, him saying it twice, the two particular ones, Corinthians and the Galatians.
 
 
-**[2 Esdras 7:43](/bible/2-esdras/7#v43)**  *[[1:57:39](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7059s)]*
+**[2 Esdras 7:43](/bible/2-esdras/7#v43)**  *[[1:58:24](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7104s)]*
 
 > <sup>[43](/bible/2-esdras/7#v43)</sup> But the day of doom shall be the end of this time, and the beginning of the immortality for to come, wherein corruption is past,
 
@@ -429,7 +429,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - and the beginning of the immortality for to come: The kingdom to come, of Jacob.
 
 
-**[2 Esdras 7:46-48](/bible/2-esdras/7#v46)**  *[[1:59:35](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7175s)]*
+**[2 Esdras 7:46-48](/bible/2-esdras/7#v46)**  *[[1:59:30](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7170s)]*
 
 > <sup>[46](/bible/2-esdras/7#v46)</sup> I answered then and said, This is my first and last saying, that it had been better not to have given the earth unto Adam: or else, when it was given him, to have restrained him from sinning.
 
@@ -448,7 +448,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - for though it was thou that sinned, thou art not fallen alone, but we all that come of thee: Because by you sinning, listening to your woman, we all come out of you, you two. We all suffer for it now. It's generational now.
 
 
-**[2 Esdras 7:57-58](/bible/2-esdras/7#v57)**  *[[2:03:54](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7434s)]*
+**[2 Esdras 7:57-58](/bible/2-esdras/7#v57)**  *[[2:03:51](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7431s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 
@@ -461,7 +461,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - but if he get the victory, he shall receive the thing that I say: He shall get the kingdom that I was talking about, the immortality, the health, the medicine. So you're gonna battle, you're gonna fall, you're gonna falter, you're gonna waver, but you have to stand strong to the best of your ability. The just man falls seven times. Being overcome means you just give up. You just faint. You fall and say, I can't do this no more. You back in the world. You just say the hell with everything. I can't do this. I'm not gonna make it. You know, maybe Christ is white. Maybe I shouldn't keep the commandments no more. Maybe I'm a Gentile. Maybe I'm a, I like Yo, you're finished. You're done. That's overcome. You're done.
 
 
-**[2 Esdras 7:62-64](/bible/2-esdras/7#v62)**  *[[2:07:02](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7622s)]*
+**[2 Esdras 7:62-64](/bible/2-esdras/7#v62)**  *[[2:06:58](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=7618s)]*
 
 > <sup>[62](/bible/2-esdras/7#v62)</sup> I answered then, and said, I know, Lord, that the most High is called merciful, in that he hath mercy upon them which are not yet come into the world,
 
@@ -502,14 +502,14 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - but will with the temptation also make a way to escape: How? When you have brothers and sisters among you to help you overcome and to battle it. Here is the condition of the battle. Take heed, those who stand up, lest you fall. Don't get prideful and say, I could do it alone. That's how you end up falling into reprobation. I don't need no camp. I'll do my own thing. I'll just wander off into the wilderness, and you're gonna die. Nature tells you you can't be alone.
 
 
-**[Job 12:7](/bible/job/12#v7)**  *[[2:22:03](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=8523s)]*
+**[Job 12:7](/bible/job/12#v7)**  *[[2:22:14](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=8534s)]*
 
 > <sup>[7](/bible/job/12#v7)</sup> But ask now the beasts, and they shall teach thee; and the fowls of the air, and they shall tell thee:
 
 - But ask now the beasts, and they shall teach thee: Going back to nature itself teaching you. Nature itself will teach you life lessons. Nature is natural. Things that are natural are normal. Natural things are normal. Unnatural things are abnormal.
 
 
-**[James 1:12](/bible/james/1#v12)**  *[[2:23:31](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=8611s)]*
+**[James 1:12](/bible/james/1#v12)**  *[[2:23:42](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=8622s)]*
 
 > <sup>[12](/bible/james/1#v12)</sup> Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.
 
@@ -522,7 +522,7 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
     Going back to those metals, those precious metals being made to be the best materials, bring out their most perfect potential. That's where trials come in. So when you go through certain things, when you undergo certain situations, and you feel like, damn, I messed up real bad, the situation's dire, it can't get any worse, once you able to get through that trial and that tribulation, things get better. You become stronger. You become a better leader, because you underwent trials and tribulations. We don't look down on David. We don't look down on Noah. We don't look down on Solomon. Don't look down on Peter. These men fell. They had their trials. But these men didn't stay falling. David himself, same thing. He fell, he rose back up, and became king all over again. Peter, he denied Christ three times and fled, and Christ said, hey, hey, you might be my sheep, I got you. He became the freaking elder, the top leader of the followers of Christ. So you can't look at a man more than what he is. A man's a man. And if they fall, as long as they overcome that fall, you gotta forgive them. You can't hold it against them.
 
 
-**[James 1:14-15](/bible/james/1#v14)**  *[[2:31:01](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9061s)]*
+**[James 1:14-15](/bible/james/1#v14)**  *[[2:31:11](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9071s)]*
 
 > <sup>[14](/bible/james/1#v14)</sup> But every man is tempted, when he is drawn away of his own lust, and enticed.
 
@@ -535,21 +535,21 @@ tags: ["IUIC in the ClassRoom", "bitterness", "deceit", "sabbath", "sexual-purit
 - and sin, when it is finished, bringeth forth death: Done. You die.
 
 
-**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[2:31:54](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9114s)]*
+**[1 Peter 2:11](/bible/1-peter/2#v11)**  *[[2:32:03](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9123s)]*
 
 > <sup>[11](/bible/1-peter/2#v11)</sup> Dearly beloved, I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul;
 
 - abstain from fleshly lusts, which war against the soul: See, the key word in that verse is war against the soul. Here is the condition of the battle. That's gonna be your constant battle. Your constant battle is a you see in the mirror every day. That's your battle. You. The main enemy that you're gonna face in the end, it's you. It's yourself. It's your trials, it's your tribulations, things that you do that will either make you a better person or worse. He's saying the same thing. Peter's saying it now. It's said over and over again. The Bible is repetitive.
 
 
-**[1 Corinthians 16:13](/bible/1-corinthians/16#v13)**  *[[2:33:11](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9191s)]*
+**[1 Corinthians 16:13](/bible/1-corinthians/16#v13)**  *[[2:33:24](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9204s)]*
 
 > <sup>[13](/bible/1-corinthians/16#v13)</sup> Watch ye, stand fast in the faith, quit you like men, be strong.
 
 - Watch ye, stand fast in the faith, quit you like men, be strong: Watch ye. Watch you, be careful, be mindful, be vigilant. Stand fast in the faith. Those who stand up, take heed lest he fall. Quit you like men: prepare yourself like a man. Be strong, whether you stand strong or whether you fall. Get up and you try again. That's what you got to do. That's all you can do. I just gotta do better. I gotta be better. That's it. I can't go on a time machine, stop myself. Just press forward.
 
 
-**[Philippians 1:27](/bible/philippians/1#v27)**  *[[2:35:56](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9356s)]*
+**[Philippians 1:27](/bible/philippians/1#v27)**  *[[2:36:09](https://www.youtube.com/watch?v=Gzrbx709S2Y&t=9369s)]*
 
 > <sup>[27](/bible/philippians/1#v27)</sup> Only let your conversation be as it becometh the gospel of Christ: that whether I come and see you, or else be absent, I may hear of your affairs, that ye stand fast in one spirit, with one mind striving together for the faith of the gospel;
 

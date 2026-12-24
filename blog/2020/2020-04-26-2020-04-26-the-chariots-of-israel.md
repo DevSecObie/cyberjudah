@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
 
 ## Introduction
 
-*[[1:38](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=98s)]* Today we're going to deal with what society calls UFOs, unidentified flying objects, already written in the Bible: are they fact or are they fiction? This is talking about a chariot, a wheel, a roll that the prophet saw in the heavens: the curse that goeth forth over the face of the whole earth, and the clouds of heaven Christ returns in, the chariots of Israel.
+*[[1:45](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=105s)]* Today we're going to deal with what society calls UFOs, unidentified flying objects, already written in the Bible: are they fact or are they fiction? This is talking about a chariot, a wheel, a roll that the prophet saw in the heavens: the curse that goeth forth over the face of the whole earth, and the clouds of heaven Christ returns in, the chariots of Israel.
 
 ## Scriptures Opened
 
-**[Zechariah 5:1-2](/bible/zechariah/5#v1)**  *[[1:38](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=98s)]*
+**[Zechariah 5:1-2](/bible/zechariah/5#v1)**  *[[2:00](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=120s)]*
 
 > <sup>[1](/bible/zechariah/5#v1)</sup> Then I turned, and lifted up mine eyes, and looked, and behold a flying roll.
 >
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
     Remember what we read at the beginning of the lesson, about the grizzled chariot: it goes to and fro through the earth.
 
 
-**[Zechariah 5:3](/bible/zechariah/5#v3)**  *[[3:21](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=201s)]*
+**[Zechariah 5:3](/bible/zechariah/5#v3)**  *[[3:39](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=219s)]*
 
 > <sup>[3](/bible/zechariah/5#v3)</sup> Then said he unto me, This is the curse that goeth forth over the face of the whole earth: for every one that stealeth shall be cut off as on this side according to it; and every one that sweareth shall be cut off as on that side according to it.
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
 
 *[[4:20](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=260s)]* **In The News: A montage of news reports on UFO sightings: Mexican Air Force pilots taping eleven objects, a light over Jerusalem, the Vatican's conference on alien life, lights over San Diego, former Air Force officers on nuclear missile sites, Arizona, the airport shut down in China, the fire officers' guide with a chapter on UFOs, Oklahoma, Kansas City, Flagler County and Yakima County.** — All over the world they're seeing them. The Bible says this is the curse that goes forth throughout the face of the whole earth.
 
-**[Zechariah 5:4](/bible/zechariah/5#v4)**  *[[17:55](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1075s)]*
+**[Zechariah 5:4](/bible/zechariah/5#v4)**  *[[18:26](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1106s)]*
 
 > <sup>[4](/bible/zechariah/5#v4)</sup> I will bring it forth, saith the Lord of hosts, and it shall enter into the house of the thief, and into the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
 
 *[[20:32](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1232s)]* **In The News: President Ronald Reagan telling of his talk with General Secretary Gorbachev, how easy their task would be if there were a threat to this world from some other species from another planet, followed by an animation of the Star Wars program, the Strategic Defense Initiative.** — The white man knows the purpose of the chariots. The Star Wars program was a dragnet of weapons around the earth pointed outwards, to fight against Jesus Christ and the enchanted forces of heaven.
 
-**[Matthew 24:30](/bible/matthew/24#v30)**  *[[25:16](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1516s)]*
+**[Matthew 24:30](/bible/matthew/24#v30)**  *[[25:56](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1556s)]*
 
 > <sup>[30](/bible/matthew/24#v30)</sup> And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
 - He's going to defend Jerusalem, protect Jerusalem. Jerusalem is a people before it's a place; always remember that part.
 
 
-**[Matthew 24:30-31](/bible/matthew/24#v30)**  *[[27:10](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1630s)]*
+**[Matthew 24:30-31](/bible/matthew/24#v30)**  *[[26:33](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1593s)]*
 
 - What is the sign of the Son of man? As birds flying, in v-formation.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
     Israel mine elect: not Jehovah's Witnesses, not Baptists, not Presbyterians, not Mormons. Israel mine elect.
 
 
-**[Matthew 24:29](/bible/matthew/24#v29)**  *[[29:51](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1791s)]*
+**[Matthew 24:29](/bible/matthew/24#v29)**  *[[30:40](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1840s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -167,7 +167,7 @@ tags: ["IUIC in the ClassRoom", "angels", "christ", "heaven-hell", "the-americas
 
 ## In Closing
 
-*[[32:25](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1945s)]* Then shall appear the sign of the Son of man as birds flying, like it says in Isaiah 31 verse 5, that military v-formation, and then shall all the tribes of the earth mourn. Our people won't cry when we see Christ's return? A lot of you gonna realize you've been bamboozled, you've been acting like jigaboos, hoodwinked. They shall see the Son of man coming in the clouds of heaven, coming in the chariots of Israel, with power and great glory.
+*[[32:22](https://www.youtube.com/watch?v=1wTYfQtcyE4&t=1942s)]* Then shall appear the sign of the Son of man as birds flying, like it says in Isaiah 31 verse 5, that military v-formation, and then shall all the tribes of the earth mourn. Our people won't cry when we see Christ's return? A lot of you gonna realize you've been bamboozled, you've been acting like jigaboos, hoodwinked. They shall see the Son of man coming in the clouds of heaven, coming in the chariots of Israel, with power and great glory.
 
 ---
 

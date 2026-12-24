@@ -17,31 +17,31 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 
 ## Introduction
 
-*[[7:27](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=447s)]* Look at the thumbnails, man. I said this negro over here causing a ruckus as he think. What's her name? Pam. Pamela. What's his name? No, I'm not, cuz if I say Pamela people might think that I'm trying to just be meanhearted or ridicule. Just like Bishop Kani said, we hope that our brothers and our sisters, everybody, we hope that our people come to repentance. I'll talk about the thumbnail a little bit. As you can see, it was pretty explanatory. You can pretty much see what it is. So, the so-called negro pastors think they got a one-up, but they don't understand the plan of God, right? And they're about to find out. This should be a good thing for them. But if the spirit of the demons continue to ride on them, they will hate just like they've been hating all along.
+*[[8:14](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=494s)]* Look at the thumbnails, man. I said this negro over here causing a ruckus as he think. What's her name? Pam. Pamela. What's his name? No, I'm not, cuz if I say Pamela people might think that I'm trying to just be meanhearted or ridicule. Just like Bishop Kani said, we hope that our brothers and our sisters, everybody, we hope that our people come to repentance. I'll talk about the thumbnail a little bit. As you can see, it was pretty explanatory. You can pretty much see what it is. So, the so-called negro pastors think they got a one-up, but they don't understand the plan of God, right? And they're about to find out. This should be a good thing for them. But if the spirit of the demons continue to ride on them, they will hate just like they've been hating all along.
 
 ## Scriptures Opened
 
-**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[9:22](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=562s)]*
+**[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[10:00](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=600s)]*
 
 > <sup>[9](/bible/2-peter/3#v9)</sup> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
 
 - as some men count slackness: As some men count slackness, the negro, he counts slackness. And he counts slackness for a particular reason that many people with all this social media buzz going on, people don't understand why these so-called black Christians are so gung-ho for that white supremacy doctrine called Christianity.
 
 
-*[[10:06](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=606s)]* **2819** — Let's go back to the title. 28:19. That's the church. The number 2819, it's not just a random number. They're trying to say that their church is about resurrecting and redeeming all nations like the Bible says in Matthew 28. And the all nations that it was talking about was the Israelites that was scattered among all nations. There's a particular reason why these pastors are acting the way they're acting and it's because they're getting a lot of noise because their congregants are asking questions.
+*[[10:38](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=638s)]* **2819** — Let's go back to the title. 28:19. That's the church. The number 2819, it's not just a random number. They're trying to say that their church is about resurrecting and redeeming all nations like the Bible says in Matthew 28. And the all nations that it was talking about was the Israelites that was scattered among all nations. There's a particular reason why these pastors are acting the way they're acting and it's because they're getting a lot of noise because their congregants are asking questions.
 
-*[[12:02](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=722s)]* **A white man inside a black body** — The way these negroes operate is that when their boss is upset, they're upset, and that's what we're dealing with. So, a lot of times when you're dealing with black Christians, sometimes we make the mistake, quote unquote, in thinking that we're dealing with black men. The black man that is inside that body is dead. The only person you're dealing with is a white man inside a black body. That's what you're dealing with. The black man is way in the back dead. He's not even alive.
+*[[12:58](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=778s)]* **A white man inside a black body** — The way these negroes operate is that when their boss is upset, they're upset, and that's what we're dealing with. So, a lot of times when you're dealing with black Christians, sometimes we make the mistake, quote unquote, in thinking that we're dealing with black men. The black man that is inside that body is dead. The only person you're dealing with is a white man inside a black body. That's what you're dealing with. The black man is way in the back dead. He's not even alive.
 
-*[[12:55](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=775s)]* **Their dead bodies in the street** — When the Bible makes reference and talks about, and their dead bodies shall lie in the street of the great city. I'm talking about Revelation now. And this is Egypt, meaning the bondage, because we were brought over in slavery in this thing. And then it says where also our Lord was crucified. Meaning the truth of this Bible is being destroyed. People have the Bible in their hands. The book that has all of the keys to salvation, the people of Israel got the book in their hand and they have no clue what the Bible is talking about.
+*[[13:10](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=790s)]* **Their dead bodies in the street** — When the Bible makes reference and talks about, and their dead bodies shall lie in the street of the great city. I'm talking about Revelation now. And this is Egypt, meaning the bondage, because we were brought over in slavery in this thing. And then it says where also our Lord was crucified. Meaning the truth of this Bible is being destroyed. People have the Bible in their hands. The book that has all of the keys to salvation, the people of Israel got the book in their hand and they have no clue what the Bible is talking about.
 
-**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[15:25](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=925s)]*
+**[Proverbs 21:16](/bible/proverbs/21#v16)**  *[[16:13](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=973s)]*
 
 > <sup>[16](/bible/proverbs/21#v16)</sup> The man that wandereth out of the way of understanding shall remain in the congregation of the dead.
 
 - The man that wandereth out of the way of understanding shall remain in the congregation of the dead: You can't keep a dead person in a congregation long because it will begin to stink. So what dead body is among the congregation that he's in? He's in the congregation of the ignorant. He's in the congregation of the lost. He's in the congregation of being happy with oppression. He's in a congregation of being in a sunken place and he loves it. Don't wake me up, I'm dreaming type of thing. That's where he wants to be. That's a serious sickness that our people have on them.
 
 
-*[[16:17](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=977s)]* **He called us out** — The reason why we end up responding to him is because he called us out, just like Gino Jennings called us out, that we said, "Okay, here we are. We're here to see you now." And we've sent letters cordially months ago to both negroes. They said, "Let's sit down and call, since you called us out." They've ignored all of that and still talk junk. But the real point to make there is that they're operating out of control. They're operating out of being directed and ordered.
+*[[17:04](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=1024s)]* **He called us out** — The reason why we end up responding to him is because he called us out, just like Gino Jennings called us out, that we said, "Okay, here we are. We're here to see you now." And we've sent letters cordially months ago to both negroes. They said, "Let's sit down and call, since you called us out." They've ignored all of that and still talk junk. But the real point to make there is that they're operating out of control. They're operating out of being directed and ordered.
 
 **[2 Peter 3:9](/bible/2-peter/3#v9)**  *[[18:49](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=1129s)]*
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 - as some men count slackness: Because my words don't mean nothing. The Lord said that's what's going to happen. If I'm rolling in the spirit of the Lord, there's no loss of confidence with what I say. Even if I'm not here, you still gonna pay for that, because the Most High going to back that up, because it's in his word. And if your congregants had had the proper leadership, they would know to follow the Bible rather than your big black lips talking garbage.
 
 
-**[Ezekiel 3:17-18](/bible/ezekiel/3#v17)**  *[[22:55](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=1375s)]*
+**[Ezekiel 3:17-18](/bible/ezekiel/3#v17)**  *[[23:47](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=1427s)]*
 
 > <sup>[17](/bible/ezekiel/3#v17)</sup> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
 
@@ -67,9 +67,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 - When I say unto the wicked, Thou shalt surely die; and thou givest him not warning, nor speakest: This is what we're supposed to be telling the people. So we supposed to be warning the people about changing their wicked ways. In other words, repent. When you talk about repenting, repenting cannot be to anyone other than the Israelites. It's the same understanding as repent. It's the same understanding as being born again, meaning you were once born. Other nations were never born of God. Only the Israelites were born of God.
 
 
-*[[31:37](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=1897s)]* **Esau's watchdogs** — These so-called Christians, they're the true killers. They the ones that wanted Christ dead. Because the so-called black Christians are not about the Bible at all. Those are Esau's watchdogs. Straight up. If he can't be saved, then the Bible is a lie. I don't even see them as black men. Cuz the real black man wants justice. The real black man wants revenge. The real black man wants his own kingdom. He wants to set his own family up. He wants to control his own destiny. What man don't want that? That's what he is. A broken buck.
+*[[31:46](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=1906s)]* **Esau's watchdogs** — These so-called Christians, they're the true killers. They the ones that wanted Christ dead. Because the so-called black Christians are not about the Bible at all. Those are Esau's watchdogs. Straight up. If he can't be saved, then the Bible is a lie. I don't even see them as black men. Cuz the real black man wants justice. The real black man wants revenge. The real black man wants his own kingdom. He wants to set his own family up. He wants to control his own destiny. What man don't want that? That's what he is. A broken buck.
 
-**[Exodus 4:21](/bible/exodus/4#v21)**  *[[35:18](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2118s)]*
+**[Exodus 4:21](/bible/exodus/4#v21)**  *[[35:43](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2143s)]*
 
 > <sup>[21](/bible/exodus/4#v21)</sup> And the Lord said unto Moses, When thou goest to return into Egypt, see that thou do all those wonders before Pharaoh, which I have put in thine hand: but I will harden his heart, that he shall not let the people go.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 - all those wonders before Pharaoh: Here's my point. How come Pam ain't addressing none of this? You have obvious actions of racism on screen everywhere, and nobody says nothing. But then when we speak about it, you want to attack us with a shoe, you want to come at us. Again, you're not dealing with the negro. You're dealing with the white man in a black body.
 
 
-**[Exodus 4:6-7](/bible/exodus/4#v6)**  *[[39:05](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2345s)]*
+**[Exodus 4:6-7](/bible/exodus/4#v6)**  *[[39:16](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2356s)]*
 
 > <sup>[6](/bible/exodus/4#v6)</sup> And the Lord said furthermore unto him, Put now thine hand into thy bosom. And he put his hand into his bosom: and when he took it out, behold, his hand was leprous as snow.
 
@@ -93,9 +93,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 - behold, it was turned again as his other flesh: So his hand changed back to the rest of his black body. So what the hell is Charlton Heston doing up there? That is to promote white supremacy. And the black church supports white supremacy because they will never touch this. They will never read this. They won't even read about Jesus Christ.
 
 
-*[[44:16](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2656s)]* **Stinkmeaner** — Christians hate the Bible. That's the point there. Black Christians hate the Bible because the spirit that's in him, the Stinkmeaner, is Esau. I do not think for a second that that black man that's in that body is actually a black man. That is a white man in a black body. The perfect analogy. Stinkmeaner is the spirit of Edom. You go to show our people the Bible, and this is so-called Christians, and what do they do? They gnash their teeth at you. They curse you.
+*[[44:28](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2668s)]* **Stinkmeaner** — Christians hate the Bible. That's the point there. Black Christians hate the Bible because the spirit that's in him, the Stinkmeaner, is Esau. I do not think for a second that that black man that's in that body is actually a black man. That is a white man in a black body. The perfect analogy. Stinkmeaner is the spirit of Edom. You go to show our people the Bible, and this is so-called Christians, and what do they do? They gnash their teeth at you. They curse you.
 
-**[Exodus 4:21-23](/bible/exodus/4#v21)**  *[[46:56](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2816s)]*
+**[Exodus 4:21-23](/bible/exodus/4#v21)**  *[[47:19](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=2839s)]*
 
 > <sup>[21](/bible/exodus/4#v21)</sup> And the Lord said unto Moses, When thou goest to return into Egypt, see that thou do all those wonders before Pharaoh, which I have put in thine hand: but I will harden his heart, that he shall not let the people go.
 
@@ -118,9 +118,9 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 - Israel is my son, even my firstborn: So that's telling you that the Israelites are the ones that are born of God. That's the reason why I went here. Israel is the ones that are born of God. Where in the Bible do you read other nations are born of God? Nowhere. So, how in the hell can they repent? How in the hell could they be born again when they were never born of God in the first place? It doesn't work. Christianity is set up to cause you to not believe the Bible. That's the point. The whole Bible, from Genesis all the way to Revelation, is talking about Israelites. That's what your whole church system is about. And every negro preacher is about that. Every last one of them.
 
 
-*[[53:13](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3193s)]* **The Achilles heel of black Christians** — The Bible and scriptures like this and others are the Achilles heel of black Christians. I'mma read an Achilles heel scripture that the quote unquote negro pastor cannot take. Romans 9:22. He cannot read this in his church. He can't read Genesis 25:25. He can't read Obadiah. They got to avoid them because massa's hurting now. And I need massa to be comfortable.
+*[[53:47](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3227s)]* **The Achilles heel of black Christians** — The Bible and scriptures like this and others are the Achilles heel of black Christians. I'mma read an Achilles heel scripture that the quote unquote negro pastor cannot take. Romans 9:22. He cannot read this in his church. He can't read Genesis 25:25. He can't read Obadiah. They got to avoid them because massa's hurting now. And I need massa to be comfortable.
 
-**[Romans 9:22-23](/bible/romans/9#v22)**  *[[54:12](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3252s)]*
+**[Romans 9:22-23](/bible/romans/9#v22)**  *[[54:30](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3270s)]*
 
 > <sup>[22](/bible/romans/9#v22)</sup> What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction:
 
@@ -151,7 +151,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "persecution", "the-body"]
 
 <div class="reading">
 
-Reading from On-screen definition: Achilles heel  *[[58:22](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3502s)]*
+Reading from On-screen definition: Achilles heel  *[[58:23](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3503s)]*
 
 > Achilles heel is an idiom that refers to a vulnerable point or weakness.
 
@@ -172,16 +172,16 @@ Reading from On-screen definition: Achilles heel  *[[58:22](https://www.youtube.
 
 *[[1:00:40](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3640s)]* **In The News: Pastor Philip Anthony Mitchell on his stage, with music behind him and the lights down** — He's mad for Esau. That's what I'm saying. But the music in the background, the dark lights where you can't think, that's to make you think, oh man, he's in the spirit. All that is witchcraft.
 
-**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[1:02:28](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3748s)]*
+**[2 Timothy 3:16](/bible/2-timothy/3#v16)**  *[[1:03:21](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3801s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
 - All scripture is given by inspiration of God, and is profitable for doctrine: So if we're reading the Bible and not small snippets, we read whole chapters and books. We go all in, all throughout the Bible, and all the scriptures connect, and they know that. That's the reason why the people are leaving them. That's the reason why they're acting up.
 
 
-*[[1:03:28](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3808s)]* **In The News: Pastor Philip Anthony Mitchell: "Correct that false doctrine. Mother God, Hebrew Israelites, and all these false Christian spin-offs. We serve one God who exists in three persons."** — False doctrine. The doctrine of the Bible is to keep the commandments of God. That's the doctrine. If we're teaching that, how in the hell is that false doctrine? When you're telling people that they can eat pork, you're telling people that they can celebrate Christmas.
+*[[1:04:07](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=3847s)]* **In The News: Pastor Philip Anthony Mitchell: "Correct that false doctrine. Mother God, Hebrew Israelites, and all these false Christian spin-offs. We serve one God who exists in three persons."** — False doctrine. The doctrine of the Bible is to keep the commandments of God. That's the doctrine. If we're teaching that, how in the hell is that false doctrine? When you're telling people that they can eat pork, you're telling people that they can celebrate Christmas.
 
-*[[1:08:01](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=4081s)]* **In The News: Pastor Philip Anthony Mitchell: "We will find you and win you to the Lord or put you out in the name of Jesus."** — This guy's a fool. I made the point that the negro called us out. That video that you saw there was him talking smack about us, which was months before we showed up.
+*[[1:07:59](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=4079s)]* **In The News: Pastor Philip Anthony Mitchell: "We will find you and win you to the Lord or put you out in the name of Jesus."** — This guy's a fool. I made the point that the negro called us out. That video that you saw there was him talking smack about us, which was months before we showed up.
 
 <div class="reading">
 
@@ -222,19 +222,19 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 
 *[[1:14:50](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=4490s)]* **In The News: A sister, not part of IUIC, in her video: "The Hebrew Israelites show up at Philip Anthony Mitchell's church. I don't blame him for not speaking to them and, like, you know, not acknowledging them, even though he has spoken ill over them for years."** — Even though he has did what? Spoken ill of us for what? Years. She's not a part of IUIC. That's what you call an objective witness. Because, you know, white massa might be behind her.
 
-*[[1:18:48](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=4728s)]* **The letter he never answered** — Here's the point, because the letter that we discussed, the sister don't know nothing about that letter. So then when we showed up, she's looking at it like we came up hostile, because she doesn't know that he was sent this information. He received it, but punk ass didn't do anything about it. That's a punk move. All you preachers going to catch it. I'm just telling you straight. Your card is coming up. I'm going to deal with the reason why you act the way you act.
+*[[1:18:52](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=4732s)]* **The letter he never answered** — Here's the point, because the letter that we discussed, the sister don't know nothing about that letter. So then when we showed up, she's looking at it like we came up hostile, because she doesn't know that he was sent this information. He received it, but punk ass didn't do anything about it. That's a punk move. All you preachers going to catch it. I'm just telling you straight. Your card is coming up. I'm going to deal with the reason why you act the way you act.
 
-*[[1:24:23](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5063s)]* **In The News: Pastor Philip Anthony Mitchell: "You cannot spread your false doctrine."** — I'mma talk over this cuz he making me sick. All he talking about, bring us to white supremacy. That's all he's saying. Bring you to white. Bring you to my massa. Because he will not hurt his massa.
+*[[1:24:35](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5075s)]* **In The News: Pastor Philip Anthony Mitchell: "You cannot spread your false doctrine."** — I'mma talk over this cuz he making me sick. All he talking about, bring us to white supremacy. That's all he's saying. Bring you to white. Bring you to my massa. Because he will not hurt his massa.
 
-*[[1:25:05](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5105s)]* **In The News: Pastor Philip Anthony Mitchell: "You will be exposed. You cannot preach that false doctrine."** — He's saying all of that to keep his in check, so to speak. All of that is to save his congregation, to act tough. But in the meanwhile, he know that if he was to deal with us, his behind would have been exposed seriously. He could have had a police escort to come and deal. He still didn't do nothing.
+*[[1:25:11](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5111s)]* **In The News: Pastor Philip Anthony Mitchell: "You will be exposed. You cannot preach that false doctrine."** — He's saying all of that to keep his in check, so to speak. All of that is to save his congregation, to act tough. But in the meanwhile, he know that if he was to deal with us, his behind would have been exposed seriously. He could have had a police escort to come and deal. He still didn't do nothing.
 
-*[[1:26:43](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5203s)]* **The fear is his master's** — The fear is off the chain. The fear that's coming from this man is not uniquely his. It's his master's. Like it says in Revelation, when we wake up and we stand up upon our feet, great exceeding army and all that, and say, "And great fear fell upon them which saw them." That's Esau fearing, because that's a sign that Christ is coming back. But if the negro identifies so much with their slave master, what's the matter, boss? We sick.
+*[[1:27:02](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5222s)]* **The fear is his master's** — The fear is off the chain. The fear that's coming from this man is not uniquely his. It's his master's. Like it says in Revelation, when we wake up and we stand up upon our feet, great exceeding army and all that, and say, "And great fear fell upon them which saw them." That's Esau fearing, because that's a sign that Christ is coming back. But if the negro identifies so much with their slave master, what's the matter, boss? We sick.
 
 *[[1:29:56](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5396s)]* **In The News: A preacher in the clip: "I know some of you got him hanging on your wall, a black man with locks. But Jesus was not a black man. I don't care what false doctrine. I don't care about no Hebrew Israelite. We know that Jesus was not a black man."** — I paid attention not only to that, but the crowd responded when he mentioned Hebrew Israelites. But when he mentioned the Israelites, the people jeered up, which mean they've been hearing the Israelites talk. I already knew that meant this gospel is tearing his members up, which is the exact reason why he's going crazy now. And he's terrified by it.
 
-*[[1:35:35](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5735s)]* **Tyrone and Get Out** — The Tyrone situation was about being controlled, and the real spirit within them is dead. That's what that whole movie was about. They were cloning negroes in a damn factory somewhere. They basically making negroes to go out and do Esau's bidding.
+*[[1:35:42](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5742s)]* **Tyrone and Get Out** — The Tyrone situation was about being controlled, and the real spirit within them is dead. That's what that whole movie was about. They were cloning negroes in a damn factory somewhere. They basically making negroes to go out and do Esau's bidding.
 
-**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:39:48](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=5988s)]*
+**[Deuteronomy 28:15](/bible/deuteronomy/28#v15)**  *[[1:40:17](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6017s)]*
 
 > <sup>[15](/bible/deuteronomy/28#v15)</sup> But it shall come to pass, if thou wilt not hearken unto the voice of the Lord thy God, to observe to do all his commandments and his statutes which I command thee this day; that all these curses shall come upon thee, and overtake thee:
 
@@ -243,7 +243,7 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 - that all these curses shall come upon thee, and overtake thee: Now, you mean to tell me that in all these so-called Christian churches, they don't have this in their Bible, they don't have this scripture that we just read? And if somebody reads it to them, they're in a cult. That's showing you that none of these Christians are about the Bible at all. Period. They're not about Christ. They are only here to do Esau's bidding. Period.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:42:25](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6145s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:42:30](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6150s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -252,12 +252,12 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 - until he have destroyed thee: So how are we going to look at that and act like this did not happen to us, and we can't talk about that? We cannot have a conversation about it. So the people that's in that church, they know that this Bible is talking about them. So when they walked past the brothers, when y'all was outside, they could not look at you, because they were going to be convicted. They were going to have to deal with that.
 
 
-**[Ezekiel 2:8](/bible/ezekiel/2#v8)**  *[[1:43:18](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6198s)]*
+**[Ezekiel 2:8](/bible/ezekiel/2#v8)**  *[[1:44:26](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6266s)]*
 
 > <sup>[8](/bible/ezekiel/2#v8)</sup> But thou, son of man, hear what I say unto thee; Be not thou rebellious like that rebellious house: open thy mouth, and eat that I give thee.
 
 
-**[Ezekiel 3:8-9](/bible/ezekiel/3#v8)**  *[[1:46:19](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6379s)]*
+**[Ezekiel 3:8-9](/bible/ezekiel/3#v8)**  *[[1:46:56](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6416s)]*
 
 > <sup>[8](/bible/ezekiel/3#v8)</sup> Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads.
 >
@@ -266,7 +266,7 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 
 *[[1:48:30](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6510s)]* **In The News: Pastor Philip Anthony Mitchell at another church the week after, in a "Preach the word" shirt: "Cuz for too many of us, he's just a name on a t-shirt, a bumper sticker, and a bracelet."** — What the hell? Preach the word on his back. ain't reading the Bible at all.
 
-**[2 Timothy 4:2-3](/bible/2-timothy/4#v2)**  *[[1:49:22](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6562s)]*
+**[2 Timothy 4:2-3](/bible/2-timothy/4#v2)**  *[[1:50:49](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6649s)]*
 
 > <sup>[2](/bible/2-timothy/4#v2)</sup> Preach the word; be instant in season, out of season; reprove, rebuke, exhort with all longsuffering and doctrine.
 
@@ -277,13 +277,13 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 > <sup>[3](/bible/2-timothy/4#v3)</sup> For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;
 
 
-*[[1:55:58](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6958s)]* **Cones in the street** — They were so paranoid they put cones up in the street to Bird Box, to make sure that their congregants could not hear the Bible. If that ain't a level of paranoia, I don't know what is. They don't even do this for drug blocks. Do y'all recognize how powerful this Bible is? That's that damn scared. The power of what we're bringing out of this Bible is earthshattering.
+*[[1:56:15](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=6975s)]* **Cones in the street** — They were so paranoid they put cones up in the street to Bird Box, to make sure that their congregants could not hear the Bible. If that ain't a level of paranoia, I don't know what is. They don't even do this for drug blocks. Do y'all recognize how powerful this Bible is? That's that damn scared. The power of what we're bringing out of this Bible is earthshattering.
 
 *[[2:25:53](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=8753s)]* **In The News: A Klan member at a rally: "We are the Ku Klux Klan. We hate We hate Jews."** — Now, my question is, how in the hell are we the mirror opposite of that? Where's the sirens at? Where's all of the cones and all that? The bigger thing is, where's Pam to speak about what he just said here? He would advocate for him but have total disdain for us. But they will have nothing to say with this here.
 
-*[[2:26:57](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=8817s)]* **In The News: Pastor Philip Anthony Mitchell: "And even if we do not know for a fact when the Lord Jesus Christ was born, I still think that it is the goodness of God that he moved on the heart of humanity to still set aside a calendar day in which we pause to celebrate the birth of the incarnation."** — Give me the book of Luke, because he's saying that even if we don't know. Luke chapter 2, for his so-called Christian that's sitting in there, that's listening to this guy lie on the Bible, and you talking about false doctrine. If that ain't a false doctrine, there's no such thing. We about to read out the Bible when Christ's birthday was.
+*[[2:27:32](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=8852s)]* **In The News: Pastor Philip Anthony Mitchell: "And even if we do not know for a fact when the Lord Jesus Christ was born, I still think that it is the goodness of God that he moved on the heart of humanity to still set aside a calendar day in which we pause to celebrate the birth of the incarnation."** — Give me the book of Luke, because he's saying that even if we don't know. Luke chapter 2, for his so-called Christian that's sitting in there, that's listening to this guy lie on the Bible, and you talking about false doctrine. If that ain't a false doctrine, there's no such thing. We about to read out the Bible when Christ's birthday was.
 
-**[Luke 2:40-50](/bible/luke/2#v40)**  *[[2:27:52](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=8872s)]*
+**[Luke 2:40-50](/bible/luke/2#v40)**  *[[2:28:29](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=8909s)]*
 
 > <sup>[40](/bible/luke/2#v40)</sup> And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him.
 
@@ -334,7 +334,7 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 
 *[[2:34:11](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9251s)]* **In The News: Captain Jerham, in his video, breaking down Jeremiah 10:2-3: "Thus says the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven. For the heathens are dismayed at them, for the custom of the people are vain, for one cutteth a tree out of the forest."** — This is what the negro was talking about, the Pam negro. He's trying to get our people to celebrate this. I'm showing you that he's the damn devil that the Bible speaks of. The real negro that's in him is not speaking. That's Satan speaking through black flesh. I'm back on my point now. That he's designed to send our people back to Satan.
 
-**[Jeremiah 10:2-3](/bible/jeremiah/10#v2)**  *[[2:34:59](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9299s)]*
+**[Jeremiah 10:2-3](/bible/jeremiah/10#v2)**  *[[2:34:43](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9283s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 >
@@ -345,7 +345,7 @@ Reading from Email from Israel United in Christ to the 2819 church: Request for 
 
 <div class="reading">
 
-Reading from On-screen: Helios  *[[2:39:49](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9589s)]*
+Reading from On-screen: Helios  *[[2:40:09](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9609s)]*
 
 > In ancient Greek religion and mythology, Helios is the Titan god who personifies the sun.
 
@@ -381,7 +381,7 @@ Reading from On-screen: Sol Invictus  *[[2:41:38](https://www.youtube.com/watch?
 
 <div class="reading">
 
-Reading from *The Two Babylons, or the Papal Worship Proved to Be the Worship of Nimrod and His Wife*  *[[2:42:42](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9762s)]*
+Reading from *The Two Babylons, or the Papal Worship Proved to Be the Worship of Nimrod and His Wife*  *[[2:43:39](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9819s)]*
 
 > But when we look at what is said of Semiramis, the wife of Ninus, the evidence receives an additional development.
 >
@@ -396,21 +396,21 @@ Reading from *The Two Babylons, or the Papal Worship Proved to Be the Worship of
 
 *[[2:44:55](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=9895s)]* **In The News: A mother with her son, in the clip: "He came as a human. But people wanted to see God. God looks like him. The flesh."** — She has a black son and afraid to tell him that his son looks like Jesus. We can have 2819 all over the planet earth, but we can do nothing for this boy here. And these so-called Christians know what we talking about is the truth. That's why they can't listen to us, because we will hit them in the head hard with facts. Good facts.
 
-**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[2:46:44](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10004s)]*
+**[Matthew 28:19-20](/bible/matthew/28#v19)**  *[[2:46:48](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10008s)]*
 
 > <sup>[19](/bible/matthew/28#v19)</sup> Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
 >
 > <sup>[20](/bible/matthew/28#v20)</sup> Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.
 
 
-**[John 14:19](/bible/john/14#v19)**  *[[2:47:38](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10058s)]*
+**[John 14:19](/bible/john/14#v19)**  *[[2:48:15](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10095s)]*
 
 > <sup>[19](/bible/john/14#v19)</sup> Yet a little while, and the world seeth me no more; but ye see me: because I live, ye shall live also.
 
 
 <div class="reading">
 
-Reading from Early Spanish manuscript illumination: Moralia in Iob of 945, plate 8A and plate 8B  *[[2:49:25](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10165s)]*
+Reading from Early Spanish manuscript illumination: Moralia in Iob of 945, plate 8A and plate 8B  *[[2:49:42](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10182s)]*
 
 > Early Spanish manuscript illumination.
 
@@ -425,7 +425,7 @@ Reading from Early Spanish manuscript illumination: Moralia in Iob of 945, plate
 
 <div class="reading">
 
-Reading from *The Oxford Illustrated History of Medieval Europe*  *[[2:52:45](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10365s)]*
+Reading from *The Oxford Illustrated History of Medieval Europe*  *[[2:53:51](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10431s)]*
 
 > These remarkable windows at Augsburg Cathedral date from about 1100 and depict the prophets Daniel, Hosea, and Jonah, together with King David.
 
@@ -438,7 +438,7 @@ Reading from *The Oxford Illustrated History of Medieval Europe*  *[[2:52:45](ht
 
 <div class="reading">
 
-Reading from *The Icon*  *[[2:56:27](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10587s)]*
+Reading from *The Icon*  *[[2:57:28](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10648s)]*
 
 > Icons existed not only as panel paintings, but also as fresco and wall mosaics, some of which have emerged from layers of whitewash.
 
@@ -447,20 +447,20 @@ Reading from *The Icon*  *[[2:56:27](https://www.youtube.com/watch?v=yPgRr5Ta23Y
 </div>
 
 
-*[[2:58:12](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10692s)]* They said, "Well, we don't teach that Christ is white." You don't have to teach him, because it's by default. You've been banged in your head to make you think that he's white. So, they don't have to tell you that. It's already an accepted thing. The black kid closes his eyes and he sees Cesare Borgia.
+*[[2:58:35](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10715s)]* They said, "Well, we don't teach that Christ is white." You don't have to teach him, because it's by default. You've been banged in your head to make you think that he's white. So, they don't have to tell you that. It's already an accepted thing. The black kid closes his eyes and he sees Cesare Borgia.
 
-**[Hosea 3:4-5](/bible/hosea/3#v4)**  *[[2:58:50](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10730s)]*
+**[Hosea 3:4-5](/bible/hosea/3#v4)**  *[[2:59:29](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10769s)]*
 
 > <sup>[4](/bible/hosea/3#v4)</sup> For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim:
 >
 > <sup>[5](/bible/hosea/3#v5)</sup> Afterward shall the children of Israel return, and seek the Lord their God, and David their king; and shall fear the Lord and his goodness in the latter days.
 
 
-*[[3:02:12](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10932s)]* **Iconoclasm** — That person that spoke to you was not black. The black person in them is way deep down dead. What we just read out of that book, there was a campaign that was going over during the Renaissance period to destroy all of the black images, called iconoclasm. So it was definitely about color with them, but nobody said a damn thing.
+*[[3:02:40](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=10960s)]* **Iconoclasm** — That person that spoke to you was not black. The black person in them is way deep down dead. What we just read out of that book, there was a campaign that was going over during the Renaissance period to destroy all of the black images, called iconoclasm. So it was definitely about color with them, but nobody said a damn thing.
 
-*[[3:03:46](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11026s)]* Your black white supremacy churches are about appeasing white folks. You cannot read scriptures. I'll give you an example.
+*[[3:04:08](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11048s)]* Your black white supremacy churches are about appeasing white folks. You cannot read scriptures. I'll give you an example.
 
-**[Malachi 1:4](/bible/malachi/1#v4)**  *[[3:03:46](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11026s)]*
+**[Malachi 1:4](/bible/malachi/1#v4)**  *[[3:04:28](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11068s)]*
 
 > <sup>[4](/bible/malachi/1#v4)</sup> Whereas Edom saith, We are impoverished, but we will return and build the desolate places; thus saith the Lord of hosts, They shall build, but I will throw down; and they shall call them, The border of wickedness, and, The people against whom the Lord hath indignation for ever.
 
@@ -473,7 +473,7 @@ Reading from *The Icon*  *[[2:56:27](https://www.youtube.com/watch?v=yPgRr5Ta23Y
 
 <div class="reading">
 
-Reading from Article: Why do black people seek to comfort white people? · read by Officer Liam  *[[3:05:28](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11128s)]*
+Reading from Article: Why do black people seek to comfort white people? · read by Officer Liam  *[[3:05:50](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11150s)]*
 
 > Why do black people seek to comfort white people? In conversations about race and racism, the phenomenon of black people feeling obligated to comfort white people can arise.
 
@@ -516,7 +516,7 @@ Reading from Article: Why do black people seek to comfort white people? · read 
 
 *[[3:18:53](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=11933s)]* **In The News: President Trump, on ending birthright citizenship: "That was meant for the babies of slaves."** — Stop right there. That's how they see us. Negroes felt that. Negroes in church felt that. But the fact that he basically reminded in his mind, I'm reminding you that you were slaves here and we enslaved you. And black people do not want to hear that. Very short, but I know they felt it.
 
-**[Sirach 14:5-8](/bible/sirach/14#v5)**  *[[3:26:27](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12387s)]*
+**[Sirach 14:5-8](/bible/sirach/14#v5)**  *[[3:27:00](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12420s)]*
 
 > <sup>[5](/bible/sirach/14#v5)</sup> He that is evil to himself, to whom will he be good? he shall not take pleasure in his goods.
 >
@@ -527,13 +527,13 @@ Reading from Article: Why do black people seek to comfort white people? · read 
 > <sup>[8](/bible/sirach/14#v8)</sup> The envious man hath a wicked eye; he turneth away his face, and despiseth men.
 
 
-*[[3:30:07](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12607s)]* **In The News: Malcolm X: "And the house negro always looked out for his master. When the field negroes got too much out of line, he held him back in check."** — That's what's happening in these churches. Those parishioners are hearing the scriptures. They're watching the lessons and they're asking their pastors questions. And the pastors are very, very nervous, because they know that the white man, the boss over them, the master, is going to check them on that. He said, my is getting out of line and I need you to put them back in check.
+*[[3:30:11](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12611s)]* **In The News: Malcolm X: "And the house negro always looked out for his master. When the field negroes got too much out of line, he held him back in check."** — That's what's happening in these churches. Those parishioners are hearing the scriptures. They're watching the lessons and they're asking their pastors questions. And the pastors are very, very nervous, because they know that the white man, the boss over them, the master, is going to check them on that. He said, my is getting out of line and I need you to put them back in check.
 
-*[[3:31:35](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12695s)]* **In The News: Malcolm X: "When the master's house caught a fire, he'd try and put the fire out. He didn't want his master's house burned."** — The white man's kingdom is on fire. We read the Bible, and they are more against us than anybody else. They are defending white supremacy with every fiber of their being, cuz they see the house burning. When we read this Bible, just like Thessalonians talking about, he shall consume with the brightness of his coming and shall destroy with his word. And the negro is on remote control, to automatically act, to just spring into action to save white America.
+*[[3:32:13](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12733s)]* **In The News: Malcolm X: "When the master's house caught a fire, he'd try and put the fire out. He didn't want his master's house burned."** — The white man's kingdom is on fire. We read the Bible, and they are more against us than anybody else. They are defending white supremacy with every fiber of their being, cuz they see the house burning. When we read this Bible, just like Thessalonians talking about, he shall consume with the brightness of his coming and shall destroy with his word. And the negro is on remote control, to automatically act, to just spring into action to save white America.
 
 ## In Closing
 
-*[[3:32:29](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12749s)]* Then you had some field negroes, right? The field negroes, that's the rest of us. So we don't got to deal with that. We want the kingdom. You understand? So I'm going end it there. All praise to the Most High, brothers and sisters. Praise to the Lord.
+*[[3:33:14](https://www.youtube.com/watch?v=yPgRr5Ta23Y&t=12794s)]* Then you had some field negroes, right? The field negroes, that's the rest of us. So we don't got to deal with that. We want the kingdom. You understand? So I'm going end it there. All praise to the Most High, brothers and sisters. Praise to the Lord.
 
 ---
 

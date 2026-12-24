@@ -22,7 +22,7 @@ tags: ["IUIC in the ClassRoom", "media", "prophecy", "wisdom", "youth"]
 
 ## Scriptures Opened
 
-**[Ecclesiastes 10:6](/bible/ecclesiastes/10#v6)**  *[[7:00](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=420s)]*
+**[Ecclesiastes 10:6](/bible/ecclesiastes/10#v6)**  *[[8:27](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=507s)]*
 
 > <sup>[6](/bible/ecclesiastes/10#v6)</sup> Folly is set in great dignity, and the rich sit in low place.
 
@@ -33,7 +33,7 @@ tags: ["IUIC in the ClassRoom", "media", "prophecy", "wisdom", "youth"]
 - In the last days you'll see silly, meaningless, vain, pointless stuff set in great dignity: lots of followers, views and attention, monetized. Folly will reach celebrity status in the earth.
 
 
-**[Proverbs 15:21](/bible/proverbs/15#v21)**  *[[9:13](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=553s)]*
+**[Proverbs 15:21](/bible/proverbs/15#v21)**  *[[9:46](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=586s)]*
 
 > <sup>[21](/bible/proverbs/15#v21)</sup> Folly is joy to him that is destitute of wisdom: but a man of understanding walketh uprightly.
 
@@ -44,21 +44,21 @@ tags: ["IUIC in the ClassRoom", "media", "prophecy", "wisdom", "youth"]
 
 *[[10:15](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=615s)]* **In The News: CNN on the chaos in New York's Union Square after Twitch streamer Kai Cenat's giveaway, and his arrest** — He didn't command the people to do it, but they were under his influence, rolling in that young brother's spirit, so he was charged with inciting a riot.
 
-**[Exodus 23:2](/bible/exodus/23#v2)**  *[[12:33](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=753s)]*
+**[Exodus 23:2](/bible/exodus/23#v2)**  *[[13:18](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=798s)]*
 
 > <sup>[2](/bible/exodus/23#v2)</sup> Thou shalt not follow a multitude to do evil; neither shalt thou speak in a cause to decline after many to wrest judgment:
 
 - Thou shalt not follow a multitude to do evil: that's what took place in New York.
 
 
-**[Sirach 26:5](/bible/sirach/26#v5)**  *[[13:31](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=811s)]*
+**[Sirach 26:5](/bible/sirach/26#v5)**  *[[14:23](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=863s)]*
 
 > <sup>[5](/bible/sirach/26#v5)</sup> There be three things that mine heart feareth; and for the fourth I was sore afraid: the slander of a city, the gathering together of an unruly multitude, and a false accusation: all these are worse than death.
 
 - The gathering together of an unruly multitude is worse than death, and that's what you saw in New York in the name of Kai Cenat. What caused it?
 
 
-**[Titus 1:10](/bible/titus/1#v10)**  *[[14:27](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=867s)]*
+**[Titus 1:10](/bible/titus/1#v10)**  *[[15:25](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=925s)]*
 
 > <sup>[10](/bible/titus/1#v10)</sup> For there are many unruly and vain talkers and deceivers, specially they of the circumcision:
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "media", "prophecy", "wisdom", "youth"]
 
 <div class="reading">
 
-Reading from A definition of a social media influencer, put on the screen  *[[17:30](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1050s)]*
+Reading from A definition of a social media influencer, put on the screen  *[[17:51](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1071s)]*
 
 > Someone who holds a position of authority or credibility; in other words, someone who has an established personal brand.
 >
@@ -94,7 +94,7 @@ Reading from A definition of a social media influencer, put on the screen  *[[17
 
 <div class="reading">
 
-Reading from A video on Kai Cenat's rise  *[[28:24](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1704s)]*
+Reading from A video on Kai Cenat's rise  *[[29:00](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1740s)]*
 
 > 21 years old, Kai Cenat didn't just reach the very top of the streaming world, he redefined what the very top was. His incredible rise opened doors for an entirely new generation of content creators.
 
@@ -103,7 +103,7 @@ Reading from A video on Kai Cenat's rise  *[[28:24](https://www.youtube.com/watc
 </div>
 
 
-**[Luke 7:31-32](/bible/luke/7#v31)**  *[[29:54](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1794s)]*
+**[Luke 7:31-32](/bible/luke/7#v31)**  *[[30:24](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1824s)]*
 
 > <sup>[31](/bible/luke/7#v31)</sup> And the Lord said, Whereunto then shall I liken the men of this generation? and to what are they like?
 >
@@ -112,7 +112,7 @@ Reading from A video on Kai Cenat's rise  *[[28:24](https://www.youtube.com/watc
 - This is the direction we're headed with influencers like this: the men of this generation are like unto children, childish as hell. All they want to do is play, and they play for a living.
 
 
-**[Isaiah 3:1-4](/bible/isaiah/3#v1)**  *[[30:52](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1852s)]*
+**[Isaiah 3:1-4](/bible/isaiah/3#v1)**  *[[31:05](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1865s)]*
 
 > <sup>[1](/bible/isaiah/3#v1)</sup> For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water,
 >
@@ -127,7 +127,7 @@ Reading from A video on Kai Cenat's rise  *[[28:24](https://www.youtube.com/watc
 - Instead he gave children to be their princes: not men, they don't reach true expertise in any professional area. Carefree, unruly: babes shall rule over them.
 
 
-**[Isaiah 3:6](/bible/isaiah/3#v6)**  *[[32:40](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1960s)]*
+**[Isaiah 3:6](/bible/isaiah/3#v6)**  *[[32:53](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=1973s)]*
 
 > <sup>[6](/bible/isaiah/3#v6)</sup> When a man shall take hold of his brother of the house of his father, saying, Thou hast clothing, be thou our ruler, and let this ruin be under thy hand:
 
@@ -140,7 +140,7 @@ Reading from A video on Kai Cenat's rise  *[[28:24](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=2143s)]*
+Reading from A video on TikTok  *[[36:39](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=2199s)]*
 
 > For the past few years TikTok has been the fastest growing social media platform in the world. It currently boasts around a billion active users, and its astonishing growth was facilitated by crisis: during those long months of compelled COVID hibernation, TikTok was the most downloaded app in the world. A platform famous for its ubiquitous dance trends became a sort of gateway drug for Gen Z and younger millennials. Those disinclined to flailing on camera sought notoriety on different terms. TikTok became a vast repository of makeup tutorials, unlicensed psychotherapy, questionable financial advice and boorish humor.
 
@@ -162,7 +162,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 - Every man from his youth is given to evil: she's 11 years old and was addicted. Neither could they make themselves fleshly hearts for stony: imagine how stony that makes a child who can't even develop a brain.
 
 
-**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[49:29](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=2969s)]*
+**[Wisdom of Solomon 4:12](/bible/wisdom-of-solomon/4#v12)**  *[[50:56](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3056s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/4#v12)</sup> For the bewitching of naughtiness doth obscure things that are honest; and the wandering of concupiscence doth undermine the simple mind.
 
@@ -175,7 +175,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 - The more time on social media, the more the mind is weakened, compromised, damaged, crippled. And it isn't just the children.
 
 
-**[Wisdom of Solomon 2:1-2](/bible/wisdom-of-solomon/2#v1)**  *[[55:44](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3344s)]*
+**[Wisdom of Solomon 2:1-2](/bible/wisdom-of-solomon/2#v1)**  *[[55:55](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3355s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/2#v1)</sup> For the ungodly said, reasoning with themselves, but not aright, Our life is short and tedious, and in the death of a man there is no remedy: neither was there any man known to have returned from the grave.
 >
@@ -186,7 +186,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 - A challenge based on a rapper's lyric, rip me out the plastic, got people killed. Kai Cenat got arrested for the unruly multitude though he didn't tell them to do anything, and she didn't tell people to put plastic over their faces, but she's getting sued. That's the world we live in.
 
 
-**[Wisdom of Solomon 2:6-9](/bible/wisdom-of-solomon/2#v6)**  *[[58:32](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3512s)]*
+**[Wisdom of Solomon 2:6-9](/bible/wisdom-of-solomon/2#v6)**  *[[58:27](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3507s)]*
 
 > <sup>[6](/bible/wisdom-of-solomon/2#v6)</sup> Come on therefore, let us enjoy the good things that are present: and let us speedily use the creatures like as in youth.
 >
@@ -212,7 +212,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 - You have the social media influencers, and then you have us: the prophets preaching Christ, the power of God and the wisdom of God.
 
 
-**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[1:03:52](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3832s)]*
+**[Wisdom of Solomon 7:24-25](/bible/wisdom-of-solomon/7#v24)**  *[[1:04:07](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3847s)]*
 
 > <sup>[24](/bible/wisdom-of-solomon/7#v24)</sup> For wisdom is more moving than any motion: she passeth and goeth through all things by reason of her pureness.
 >
@@ -221,7 +221,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 - The spirit of Christ is wisdom, the breath of the power of God, a pure influence flowing from the glory of the Almighty. If you're foul you cannot fall into the wisdom of God.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:04:55](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3895s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[1:05:17](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3917s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -230,7 +230,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 
 *[[1:05:58](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=3958s)]* **In The News: IUIC brothers marching and preaching in the streets, with older men saying the kids need a chance** — Wisdom is a pure influence, moving people to tears.
 
-**[2 Esdras 1:37](/bible/2-esdras/1#v37)**  *[[1:09:39](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4179s)]*
+**[2 Esdras 1:37](/bible/2-esdras/1#v37)**  *[[1:11:10](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4270s)]*
 
 > <sup>[37](/bible/2-esdras/1#v37)</sup> I take to witness the grace of the people to come, whose little ones rejoice in gladness: and though they have not seen me with bodily eyes, yet in spirit they believe the thing that I say.
 
@@ -243,7 +243,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 
 *[[1:12:51](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4371s)]* **In The News: Young prophets, and IUIC Arkansas at the Little Rock Boys and Girls Club teaching self-control, conflict resolution and stopping the violence** — That's the pure influence from the Almighty: the eloquent orators, the mighty men, the men of war being sent back into the earth.
 
-**[Acts 2:17](/bible/acts/2#v17)**  *[[1:16:29](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4589s)]*
+**[Acts 2:17](/bible/acts/2#v17)**  *[[1:16:50](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4610s)]*
 
 > <sup>[17](/bible/acts/2#v17)</sup> And it shall come to pass in the last days, saith God, I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams:
 
@@ -254,14 +254,14 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 
 *[[1:18:28](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4708s)]* **In The News: Israelite sisters showing modest summer fashion** — Not one curve shown, beautiful Israelite women embracing their modesty: God's influence.
 
-**[Acts 17:6](/bible/acts/17#v6)**  *[[1:20:12](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4812s)]*
+**[Acts 17:6](/bible/acts/17#v6)**  *[[1:20:52](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4852s)]*
 
 > <sup>[6](/bible/acts/17#v6)</sup> And when they found them not, they drew Jason and certain brethren unto the rulers of the city, crying, These that have turned the world upside down are come hither also;
 
 - When the men in whom the spirit of God entered come to DC, Detroit, New Orleans, Memphis, from the world's perspective we're turning it upside down; spiritually we're turning it right side up.
 
 
-**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:22:22](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4942s)]*
+**[2 Corinthians 4:3-4](/bible/2-corinthians/4#v3)**  *[[1:22:33](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4953s)]*
 
 > <sup>[3](/bible/2-corinthians/4#v3)</sup> But if our gospel be hid, it is hid to them that are lost:
 >
@@ -272,7 +272,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 - A lot of our people will be blinded and not be compelled by the good works; that doesn't mean it isn't the pure influence of the Almighty.
 
 
-**[Daniel 12:2-3](/bible/daniel/12#v2)**  *[[1:23:13](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=4993s)]*
+**[Daniel 12:2-3](/bible/daniel/12#v2)**  *[[1:24:14](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=5054s)]*
 
 > <sup>[2](/bible/daniel/12#v2)</sup> And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.
 >
@@ -285,7 +285,7 @@ Reading from A video on TikTok  *[[35:43](https://www.youtube.com/watch?v=tNrmPZ
 
 ## In Closing
 
-*[[1:25:44](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=5144s)]* Be mindful, stand in the spirit, keep the faith, don't be discouraged. This movement is meant to counteract the many evils, the folly that is set in great dignity in these last days. Do your due diligence: be that example as a parent, be mindful of what your children are consuming, and keep them under the pure influence of the Most High God, because that's what will overtake the evil influences of this world, including the social media influence.
+*[[1:26:21](https://www.youtube.com/watch?v=tNrmPZFxjXA&t=5181s)]* Be mindful, stand in the spirit, keep the faith, don't be discouraged. This movement is meant to counteract the many evils, the folly that is set in great dignity in these last days. Do your due diligence: be that example as a parent, be mindful of what your children are consuming, and keep them under the pure influence of the Most High God, because that's what will overtake the evil influences of this world, including the social media influence.
 
 ---
 

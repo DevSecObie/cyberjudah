@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 
 ## Introduction
 
-*[[0:22](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=22s)]* Psalms 137, By the Rivers of Babylon, broken down verse by verse with the precepts: King David in the spirit was prophetically speaking beyond ancient Babylon of Babylon the great, America, where the Israelites were carried on slave ships, wasted, required to sing, and where the children of Edom, the daughter of Babylon, rule until they are destroyed.
+*[[0:28](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=28s)]* Psalms 137, By the Rivers of Babylon, broken down verse by verse with the precepts: King David in the spirit was prophetically speaking beyond ancient Babylon of Babylon the great, America, where the Israelites were carried on slave ships, wasted, required to sing, and where the children of Edom, the daughter of Babylon, rule until they are destroyed.
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[0:22](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=22s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[0:28](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=28s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - What is the truth? That you are the Israelites the Bible speaks of, and that you must confess and forsake your sins in the name of Christ.
 
 
-**[Psalms 137:1-2](/bible/psalms/137#v1)**  *[[0:22](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=22s)]*
+**[Psalms 137:1-2](/bible/psalms/137#v1)**  *[[0:28](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=28s)]*
 
 > <sup>[1](/bible/psalms/137#v1)</sup> By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.
 >
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     Jerusalem which is above is free, which is the mother of us all: Jerusalem is the motherland, and another name for Jerusalem is Zion.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[4:29](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=269s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[5:04](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=304s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -83,7 +83,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     Out of the land of Egypt, out of the house of bondage: they call Egypt the house of bondage.
 
 
-**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[6:57](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=417s)]*
+**[Deuteronomy 28:47-48](/bible/deuteronomy/28#v47)**  *[[7:29](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=449s)]*
 
 > <sup>[47](/bible/deuteronomy/28#v47)</sup> Because thou servedst not the Lord thy God with joyfulness, and with gladness of heart, for the abundance of all things;
 >
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - Until he have destroyed thee: the yokes of iron didn't come off our neck until we were destroyed mentally and spiritually as a people. There's no need to have you leashed up like an animal, because your mind is destroyed already; your mind's like Jello pudding. You ain't trying to overcome, you ain't trying to return to who you once were.
 
 
-**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[9:53](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=593s)]*
+**[1 Kings 8:46-47](/bible/1-kings/8#v46)**  *[[10:22](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=622s)]*
 
 > <sup>[46](/bible/1-kings/8#v46)</sup> If they sin against thee, (for there is no man that sinneth not,) and thou be angry with them, and deliver them to the enemy, so that they carry them away captives unto the land of the enemy, far or near;
 >
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - Yet if the Israelites, regardless of them being carried away captive, shall bethink themselves, meaning remember who they are, in the land whither they were carried captives, and repent and make supplication: that's what the Lord requires of us.
 
 
-**[Psalms 137:3](/bible/psalms/137#v3)**  *[[11:29](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=689s)]*
+**[Psalms 137:3](/bible/psalms/137#v3)**  *[[11:52](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=712s)]*
 
 > <sup>[3](/bible/psalms/137#v3)</sup> For there they that carried us away captive required of us a song; and they that wasted us required of us mirth, saying, Sing us one of the songs of Zion.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     If you want education, any understanding about God, to get married, to have a baby, to bury your dead, you must serve your enemies, with a yoke of iron upon thy neck until he have destroyed thee; destroyed is synonymous with wasted.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[14:37](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=877s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[15:24](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=924s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - The land which thou knowest not is the United States of America, the Caribbean islands and all the lands wherein we are scattered.
 
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[16:05](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=965s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[16:41](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1001s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     The horn of our people is Jesus the Christ, he's the king, the praise of all the saints; the saints are even, meaning indeed, the children of Israel.
 
 
-**[Revelation 13:6-7](/bible/revelation/13#v6)**  *[[19:14](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1154s)]*
+**[Revelation 13:6-7](/bible/revelation/13#v6)**  *[[19:51](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1191s)]*
 
 > <sup>[6](/bible/revelation/13#v6)</sup> And he opened his mouth in blasphemy against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.
 >
@@ -202,7 +202,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 > <sup>[4](/bible/psalms/137#v4)</sup> How shall we sing the Lord’s song in a strange land?
 
 
-**[Psalms 149:1-9](/bible/psalms/149#v1)**  *[[22:14](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1334s)]*
+**[Psalms 149:1-9](/bible/psalms/149#v1)**  *[[23:07](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1387s)]*
 
 - Some of you get angry when we speak against your lying Christian gospel songs. I'm going to prove to you right now that not one of your churches is singing the songs of Zion; here's one of the songs of Zion.
 
@@ -235,7 +235,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - To execute upon them the judgment written: everything this Bible says to do upon the nations, the true Israelites shall fulfill it. You effeminate, christianized, chocolate-covered Hebraic Sunday-Sabbath-worship Israelites that say Yah wants us to love all nations, you're still stuck in Christianity; that's why when we hear your stupid phone calls we dismiss you immediately.
 
 
-**[Amos 5:23](/bible/amos/5#v23)**  *[[26:54](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1614s)]*
+**[Amos 5:23](/bible/amos/5#v23)**  *[[28:18](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1698s)]*
 
 > <sup>[23](/bible/amos/5#v23)</sup> Take thou away from me the noise of thy songs; for I will not hear the melody of thy viols.
 
@@ -248,7 +248,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - You effeminate men, you masculine wannabe men, women out there in the church, you lesbians and homosexual black men and black women, Latin men and Latin women, you ain't singing nothing in this Bible.
 
 
-**[Psalms 137:4](/bible/psalms/137#v4)**  *[[28:33](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1713s)]*
+**[Psalms 137:4](/bible/psalms/137#v4)**  *[[30:18](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1818s)]*
 
 > <sup>[4](/bible/psalms/137#v4)</sup> How shall we sing the Lord’s song in a strange land?
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     We've discontinued from our heritage, we've been wasted as a people, and serve our enemies in the land which thou knowest not.
 
 
-**[Revelation 15:2-3](/bible/revelation/15#v2)**  *[[30:54](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1854s)]*
+**[Revelation 15:2-3](/bible/revelation/15#v2)**  *[[31:20](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1880s)]*
 
 > <sup>[2](/bible/revelation/15#v2)</sup> And I saw as it were a sea of glass mingled with fire: and them that had gotten the victory over the beast, and over his image, and over his mark, and over the number of his name, stand on the sea of glass, having the harps of God.
 >
@@ -284,7 +284,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - What you all don't understand: the song of Moses and the song of the Lamb is the same song, about Israel going into slavery but getting the victory over the nations that enslaved them. That's what Psalms 149 is about. Are you singing that in your churches? No, you're not.
 
 
-**[Psalms 137:5](/bible/psalms/137#v5)**  *[[32:32](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1952s)]*
+**[Psalms 137:5](/bible/psalms/137#v5)**  *[[33:11](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=1991s)]*
 
 > <sup>[5](/bible/psalms/137#v5)</sup> If I forget thee, O Jerusalem, let my right hand forget her cunning.
 
@@ -307,7 +307,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     I went to that precept to lead you to the one that gives the greater understanding: it shall be our righteousness if we observe to do all these commandments.
 
 
-**[Ezekiel 3:25-26](/bible/ezekiel/3#v25)**  *[[35:48](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2148s)]*
+**[Ezekiel 3:25-26](/bible/ezekiel/3#v25)**  *[[35:54](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2154s)]*
 
 > <sup>[25](/bible/ezekiel/3#v25)</sup> But thou, O son of man, behold, they shall put bands upon thee, and shall bind thee with them, and thou shalt not go out among them:
 >
@@ -324,7 +324,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - What are they speaking? God is white and God loves everyone, praise the Lord, amen; now little boys give me your booty. That's what you're saying in your wicked churches. You're not speaking the proper laws of the most high God.
 
 
-**[Psalms 137:6](/bible/psalms/137#v6)**  *[[37:15](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2235s)]*
+**[Psalms 137:6](/bible/psalms/137#v6)**  *[[37:36](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2256s)]*
 
 > <sup>[6](/bible/psalms/137#v6)</sup> If I do not remember thee, let my tongue cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy.
 
@@ -351,7 +351,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     John spoke about the same thing in the New Testament: he says his commandments are not grievous because the laws of God were grievous to our ancestors, and are grievous to you at home.
 
 
-**[Psalms 137:7](/bible/psalms/137#v7)**  *[[40:24](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2424s)]*
+**[Psalms 137:7](/bible/psalms/137#v7)**  *[[40:51](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2451s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - Rase it, rase it, meaning destroy it, destroy it, even to the foundation thereof: they helped the ancient Babylonians destroy the 12 tribes of Israel.
 
 
-**[Obadiah 1:8-14](/bible/obadiah/1#v8)**  *[[41:15](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2475s)]*
+**[Obadiah 1:8-14](/bible/obadiah/1#v8)**  *[[41:35](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2495s)]*
 
 - Everyone from the mount of Esau shall be cut off by slaughter, because of their violence against their brother Jacob, against us. Shame shall cover all Esau's descendants, and they shall be cut off forever.
 
@@ -387,7 +387,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - Stood in the crossway to cut off those of his that did escape: when the Israelites found a way to escape, they circled our land, cut us off, trapped us, and brought us to Babylon.
 
 
-**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[44:07](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2647s)]*
+**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[44:42](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2682s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 >
@@ -398,7 +398,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - O daughter of Babylon: that's what it's calling the children of Esau.
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[44:52](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2692s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[45:29](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2729s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 >
@@ -413,7 +413,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 - Does Judah have their own land over here? No. Who do they live with? The daughter of Babylon. Where's the daughter of Babylon? The land of the north, North America.
 
 
-**[Psalms 137:8-9](/bible/psalms/137#v8)**  *[[45:41](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2741s)]*
+**[Psalms 137:8-9](/bible/psalms/137#v8)**  *[[46:23](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=2783s)]*
 
 > <sup>[8](/bible/psalms/137#v8)</sup> O daughter of Babylon, who art to be destroyed; happy shall he be, that rewardeth thee as thou hast served us.
 
@@ -465,7 +465,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
     The man more precious than fine gold is the Israelite man: that black man you call nappy, kinky hair, and the Latin man you spit upon and say get out of our country. You're going to rue the day you stuck your lip out against us.
 
 
-**[Revelation 18:1-4](/bible/revelation/18#v1)**  *[[53:16](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=3196s)]*
+**[Revelation 18:1-4](/bible/revelation/18#v1)**  *[[53:56](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=3236s)]*
 
 > <sup>[1](/bible/revelation/18#v1)</sup> And after these things I saw another angel come down from heaven, having great power; and the earth was lightened with his glory.
 >
@@ -488,7 +488,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "captivity", "unity"]
 
 ## In Closing
 
-*[[57:38](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=3458s)]* We got to come out of America's religions, we got to come out of her politics, we got to come out of whatever system she has set up to manipulate our minds. You're not going to hear it Sunday morning, you're not going to hear it in the church system or the political realm. We're trying to show you the end is coming; you must prepare yourselves.
+*[[57:42](https://www.youtube.com/watch?v=1MpZdjyuUS4&t=3462s)]* We got to come out of America's religions, we got to come out of her politics, we got to come out of whatever system she has set up to manipulate our minds. You're not going to hear it Sunday morning, you're not going to hear it in the church system or the political realm. We're trying to show you the end is coming; you must prepare yourselves.
 
 ## Announcements & References
 

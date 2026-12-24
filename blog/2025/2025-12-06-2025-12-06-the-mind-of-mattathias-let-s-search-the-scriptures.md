@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 
 ## Introduction
 
-*[[14:28](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=868s)]* The feast of dedication is a feast of overcoming our oppressors through war, and the men of Israel have to meet it with the mind of a warrior, in battle mode. The class walks the history of war in the scriptures — the armies numbered inside every tribe, Gideon's three hundred, Ehud, Shamgar, Judith — and lands on Mattathias, the Levite father of Judas Maccabeus, whose mind set the revolt in motion because he knew his forefathers' history and used it to hold his five sons and his people together. The charge running through all of it is against the victim mind and against men who are not fit for the battle.
+*[[15:57](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=957s)]* The feast of dedication is a feast of overcoming our oppressors through war, and the men of Israel have to meet it with the mind of a warrior, in battle mode. The class walks the history of war in the scriptures — the armies numbered inside every tribe, Gideon's three hundred, Ehud, Shamgar, Judith — and lands on Mattathias, the Levite father of Judas Maccabeus, whose mind set the revolt in motion because he knew his forefathers' history and used it to hold his five sons and his people together. The charge running through all of it is against the victim mind and against men who are not fit for the battle.
 
 ## Scriptures Opened
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[18:15](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1095s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[18:37](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1117s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - That is the mind of Mattathias: a mind to remember what was written before, because it was written for our learning.
 
 
-**[2 Timothy 2:3](/bible/2-timothy/2#v3)**  *[[19:04](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1144s)]*
+**[2 Timothy 2:3](/bible/2-timothy/2#v3)**  *[[19:56](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1196s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Enduring hardness means the three trials: the personal trial on your job and in your day to day, the marital trial of holding on until the Lord sends a wife or a husband, and the congregational trial in the body.
 
 
-**[Exodus 15:3](/bible/exodus/15#v3)**  *[[21:37](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1297s)]*
+**[Exodus 15:3](/bible/exodus/15#v3)**  *[[22:26](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1346s)]*
 
 > <sup>[3](/bible/exodus/15#v3)</sup> The Lord is a man of war: the Lord is his name.
 
@@ -52,7 +52,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - So the way we are going to be hardcore as soldiers in this feast of dedication is to keep the commandments, push this truth, overcome our own faults and rise above.
 
 
-**[Exodus 7:1](/bible/exodus/7#v1)**  *[[24:11](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1451s)]*
+**[Exodus 7:1](/bible/exodus/7#v1)**  *[[25:02](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1502s)]*
 
 > <sup>[1](/bible/exodus/7#v1)</sup> And the Lord said unto Moses, See, I have made thee a god to Pharaoh: and Aaron thy brother shall be thy prophet.
 
@@ -63,7 +63,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - We are the gods of the earth and we are over all these nations. Last hired and first fired, and we still knew deep down we were something special. We are going to be gods upon this earth, but right now we deal in the vessel of men.
 
 
-**[Numbers 1:1-3](/bible/numbers/1#v1)**  *[[26:41](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1601s)]*
+**[Numbers 1:1-3](/bible/numbers/1#v1)**  *[[27:31](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1651s)]*
 
 > <sup>[1](/bible/numbers/1#v1)</sup> And the Lord spake unto Moses in the wilderness of Sinai, in the tabernacle of the congregation, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying,
 >
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Twenty years old and upward is how we know the age of a man, and the ones counted were all that were able to go forth to war. Moses and Aaron numbered them by their armies — not the Hittites, not the Jebusites, the Israelites.
 
 
-**[Numbers 2:2,9-10,16,24](/bible/numbers/2#v2)**  *[[30:42](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1842s)]*
+**[Numbers 2:2,9-10,16,24](/bible/numbers/2#v2)**  *[[31:12](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=1872s)]*
 
 > <sup>[2](/bible/numbers/2#v2)</sup> Every man of the children of Israel shall pitch by his own standard, with the ensign of their father’s house: far off about the tabernacle of the congregation shall they pitch.
 >
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
     The places of drawing water are the places of the servant and the slave — the places we were scattered into. There is where we rehearse the righteous acts of the Lord: keeping the commandments, teaching them in the street, and coming together as one mind.
 
 
-**[Judges 7:3-6](/bible/judges/7#v3)**  *[[39:20](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=2360s)]*
+**[Judges 7:3-6](/bible/judges/7#v3)**  *[[39:55](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=2395s)]*
 
 > <sup>[3](/bible/judges/7#v3)</sup> Now therefore go to, proclaim in the ears of the people, saying, Whosoever is fearful and afraid, let him return and depart early from mount Gilead. And there returned of the people twenty and two thousand; and there remained ten thousand.
 >
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Mattathias would not have been one of the nine thousand seven hundred. The Lord does not need numbers and he does not need you. That sounds harsh and I do not care.
 
 
-**[Judges 3:12-21](/bible/judges/3#v12)**  *[[44:48](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=2688s)]*
+**[Judges 3:12-21](/bible/judges/3#v12)**  *[[45:34](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=2734s)]*
 
 > <sup>[12](/bible/judges/3#v12)</sup> And the children of Israel did evil again in the sight of the Lord: and the Lord strengthened Eglon the king of Moab against Israel, because they had done evil in the sight of the Lord.
 >
@@ -157,7 +157,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Eglon was a very fat man, and that is why the dagger had to be a cubit — he had to thrust it in. For eighteen years Israel watched that man walk down the street taking their taxes, and now some of you are moving like Eglon.
 
 
-**[Judges 3:26-31](/bible/judges/3#v26)**  *[[53:14](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=3194s)]*
+**[Judges 3:26-31](/bible/judges/3#v26)**  *[[53:55](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=3235s)]*
 
 > <sup>[26](/bible/judges/3#v26)</sup> And Ehud escaped while they tarried, and passed beyond the quarries, and escaped unto Seirath.
 >
@@ -180,7 +180,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Shamgar the son of Anath slew six hundred Philistines with an ox goad — a spiked stick for driving cattle — and it does not say he had a troop with him. The spirit of the Lord was on him. God raised Ehud up, God raised Gideon up, and God is raising men up today.
 
 
-**[Judith 5:1-3,12-16,20](/bible/judith/5#v1)**  *[[1:01:29](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=3689s)]*
+**[Judith 5:1-3,12-16,20](/bible/judith/5#v1)**  *[[1:02:21](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=3741s)]*
 
 > <sup>[1](/bible/judith/5#v1)</sup> Then was it declared to Holofernes, the chief captain of the army of Assur, that the children of Israel had prepared for war, and had shut up the passages of the hill country, and had fortified all the tops of the high hills and had laid impediments in the champaign countries:
 >
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - So the one thing they look for is error in the people. If they sin against their God, that shall be their ruin, and then go up. That is why we are in the ghettos of Baltimore and why black men uphold a doctrine that says Jesus was white and believing is all you need.
 
 
-**[Judith 8:2-3,6](/bible/judith/8#v2)**  *[[1:07:45](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4065s)]*
+**[Judith 8:2-3,6](/bible/judith/8#v2)**  *[[1:08:23](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4103s)]*
 
 > <sup>[2](/bible/judith/8#v2)</sup> And Manasses was her husband, of her tribe and kindred, who died in the barley harvest.
 >
@@ -224,7 +224,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - She fasted all the days of her widowhood except the eves of the sabbaths, the sabbaths, the eves of the new moons, the new moons and the feasts of the house of Israel. And you cannot lose weight.
 
 
-**[Judith 8:12,15,24-26](/bible/judith/8#v12)**  *[[1:09:28](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4168s)]*
+**[Judith 8:12,15,24-26](/bible/judith/8#v12)**  *[[1:10:13](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4213s)]*
 
 > <sup>[12](/bible/judith/8#v12)</sup> And now who are ye that have tempted God this day, and stand instead of God among the children of men?
 >
@@ -245,7 +245,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - And then the same move Mattathias makes — remember what he did to Abraham, how he tried Isaac, what happened to Jacob. Our people were raised on that history, and so was the heathen: that is why they said watch out for them if they are keeping the commandments.
 
 
-**[Judith 8:32-35](/bible/judith/8#v32)**  *[[1:12:50](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4370s)]*
+**[Judith 8:32-35](/bible/judith/8#v32)**  *[[1:13:34](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4414s)]*
 
 > <sup>[32](/bible/judith/8#v32)</sup> Then said Judith unto them, Hear me, and I will do a thing, which shall go throughout all generations to the children of our nation.
 >
@@ -264,7 +264,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - The elders sent her out with "to take vengeance on our enemies." So we have history that shows it is right to pray for the downfall of the nations that oppress you.
 
 
-**[1 Maccabees 1:21-24](/bible/1-maccabees/1#v21)**  *[[1:17:10](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4630s)]*
+**[1 Maccabees 1:21-24](/bible/1-maccabees/1#v21)**  *[[1:17:37](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4657s)]*
 
 > <sup>[21](/bible/1-maccabees/1#v21)</sup> And entered proudly into the sanctuary, and took away the golden altar, and the candlestick of light, and all the vessels thereof,
 >
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Understand what that meant to a Levite. The Levites were not numbered with the armies of the tribes; they were set aside for the service of the Lord, and keeping that temple in order was their whole life and their office. Imagine being a priest of Levi and hearing what was done.
 
 
-**[1 Maccabees 1:41-44,56-57](/bible/1-maccabees/1#v41)**  *[[1:18:52](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4732s)]*
+**[1 Maccabees 1:41-44,56-57](/bible/1-maccabees/1#v41)**  *[[1:19:41](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4781s)]*
 
 > <sup>[41](/bible/1-maccabees/1#v41)</sup> Moreover king Antiochus wrote to his whole kingdom, that all should be one people,
 >
@@ -302,7 +302,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - They understood our connection to God well enough to outlaw the book. They rent the books of the law in pieces and burnt them with fire, and anyone found with the testament or committed to the law was to be put to death.
 
 
-**[1 Maccabees 2:1-8](/bible/1-maccabees/2#v1)**  *[[1:22:57](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4977s)]*
+**[1 Maccabees 2:1-8](/bible/1-maccabees/2#v1)**  *[[1:23:10](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=4990s)]*
 
 > <sup>[1](/bible/1-maccabees/2#v1)</sup> In those days arose Mattathias the son of John, the son of Simeon, a priest of the sons of Joarib, from Jerusalem, and dwelt in Modin.
 >
@@ -327,7 +327,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - "Her temple is become as a man without glory." The temple was his office, and that is why the rage was in him.
 
 
-**[1 Maccabees 2:27-32](/bible/1-maccabees/2#v27)**  *[[1:24:56](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5096s)]*
+**[1 Maccabees 2:27-32](/bible/1-maccabees/2#v27)**  *[[1:25:37](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5137s)]*
 
 > <sup>[27](/bible/1-maccabees/2#v27)</sup> And Mattathias cried throughout the city with a loud voice, saying, Whosoever is zealous of the law, and maintaineth the covenant, let him follow me.
 >
@@ -350,7 +350,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - When the word got back, whose name do you think came up? They pursued after them with a great number, overtook them and made war on them on the Sabbath day.
 
 
-**[1 Maccabees 2:39-41](/bible/1-maccabees/2#v39)**  *[[1:28:56](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5336s)]*
+**[1 Maccabees 2:39-41](/bible/1-maccabees/2#v39)**  *[[1:29:26](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5366s)]*
 
 > <sup>[39](/bible/1-maccabees/2#v39)</sup> Now when Mattathias and his friends understood hereof, they mourned for them right sore.
 >
@@ -373,7 +373,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
     That all speak the same thing and that there be no divisions among you. The decree only worked because every man there had the same mind.
 
 
-**[1 Maccabees 2:42-44](/bible/1-maccabees/2#v42)**  *[[1:31:53](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5513s)]*
+**[1 Maccabees 2:42-44](/bible/1-maccabees/2#v42)**  *[[1:32:21](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5541s)]*
 
 > <sup>[42](/bible/1-maccabees/2#v42)</sup> Then came there unto him a company of Assideans who were mighty men of Israel, even all such as were voluntarily devoted unto the law.
 >
@@ -388,7 +388,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - They joined their forces and smote sinful men in their anger. They knocked the altars down, circumcised the children valiantly and recovered the books of the law.
 
 
-**[1 Maccabees 2:50-52](/bible/1-maccabees/2#v50)**  *[[1:34:24](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5664s)]*
+**[1 Maccabees 2:50-52](/bible/1-maccabees/2#v50)**  *[[1:34:11](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5651s)]*
 
 > <sup>[50](/bible/1-maccabees/2#v50)</sup> Now therefore, my sons, be ye zealous for the law, and give your lives for the covenant of your fathers.
 >
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Numbers was where he drew his strength from. He had read how Levi had the service of the altar and how Simeon and Judah had armies. He knew it because his fathers taught it to him.
 
 
-**[Genesis 22:1-2,7-11](/bible/genesis/22#v1)**  *[[1:35:17](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5717s)]*
+**[Genesis 22:1-2,7-11](/bible/genesis/22#v1)**  *[[1:36:01](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=5761s)]*
 
 > <sup>[1](/bible/genesis/22#v1)</sup> And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am.
 >
@@ -436,7 +436,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
     They read in the book of the law distinctly and gave the sense and caused them to understand the reading — it took men to show us precept upon precept. And the joy of the Lord is your strength: that is how Mattathias won against numbers that far exceeded his.
 
 
-**[1 Maccabees 2:53-54](/bible/1-maccabees/2#v53)**  *[[1:46:40](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6400s)]*
+**[1 Maccabees 2:53-54](/bible/1-maccabees/2#v53)**  *[[1:46:41](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6401s)]*
 
 > <sup>[53](/bible/1-maccabees/2#v53)</sup> Joseph in the time of his distress kept the commandment and was made lord of Egypt.
 >
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - Then Phinees our father, zealous and fervent, obtained the covenant of an everlasting priesthood.
 
 
-**[Numbers 25:1-5](/bible/numbers/25#v1)**  *[[1:48:21](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6501s)]*
+**[Numbers 25:1-5](/bible/numbers/25#v1)**  *[[1:48:38](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6518s)]*
 
 > <sup>[1](/bible/numbers/25#v1)</sup> And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab.
 >
@@ -468,7 +468,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - The Lord told Moses to take all the heads of the people and hang them up, and Moses told the judges to slay every one his men that were joined to Baalpeor. That is how seriously Israel was judged — and it was Levites who carried it out.
 
 
-**[1 Maccabees 2:23-25](/bible/1-maccabees/2#v23)**  *[[1:52:40](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6760s)]*
+**[1 Maccabees 2:23-25](/bible/1-maccabees/2#v23)**  *[[1:52:54](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6774s)]*
 
 > <sup>[23](/bible/1-maccabees/2#v23)</sup> Now when he had left speaking these words, there came one of the Jews in the sight of all to sacrifice on the altar which was at Modin, according to the king’s commandment.
 >
@@ -493,7 +493,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
     Phinehas saw an Israelite bring his Midianitish woman before the whole weeping congregation, rose up, took a javelin and thrust them both through, and the plague was stayed. Mattathias was a Levite inspired by his own Levite kinsman.
 
 
-**[Numbers 3:1,7-8,12](/bible/numbers/3#v1)**  *[[1:56:23](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=6983s)]*
+**[Numbers 3:1,7-8,12](/bible/numbers/3#v1)**  *[[1:56:50](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=7010s)]*
 
 > <sup>[1](/bible/numbers/3#v1)</sup> These also are the generations of Aaron and Moses in the day that the Lord spake with Moses in mount Sinai.
 >
@@ -510,7 +510,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 - That is the history behind the rage. Mattathias was not reacting to an insult; he was a Levite watching his own office defiled.
 
 
-**[1 Maccabees 2:59](/bible/1-maccabees/2#v59)**  *[[1:58:54](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=7134s)]*
+**[1 Maccabees 2:59](/bible/1-maccabees/2#v59)**  *[[1:59:26](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=7166s)]*
 
 > <sup>[59](/bible/1-maccabees/2#v59)</sup> Ananias, Azarias, and Misael, by believing were saved out of the flame.
 
@@ -559,7 +559,7 @@ tags: ["IUIC in the ClassRoom", "anger", "endurance", "mental-health", "sabbath"
 
 ## In Closing
 
-*[[2:09:11](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=7751s)]* We need men like Mattathias, who chose to fight and to motivate his nation. Brothers and sisters, we are right on time. It is the feast of dedication, we have mighty men, mighty deacons and bishops, and we have to stand up in these last days. Take care of your health, take care of your bodies, and cry aloud and go help to deliver our people — give them the good news that we are the Israelites and that we must stand in these last days.
+*[[2:09:17](https://www.youtube.com/watch?v=JCE0PnbRYB8&t=7757s)]* We need men like Mattathias, who chose to fight and to motivate his nation. Brothers and sisters, we are right on time. It is the feast of dedication, we have mighty men, mighty deacons and bishops, and we have to stand up in these last days. Take care of your health, take care of your bodies, and cry aloud and go help to deliver our people — give them the good news that we are the Israelites and that we must stand in these last days.
 
 ## Announcements & References
 

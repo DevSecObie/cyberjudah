@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 
 ## Introduction
 
-*[[11:30](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=690s)]* All right, all right, all right. Welcome back, welcome back. So the topic today, I feel like getting on dumb Christian doctrines. I'm going to be going over the understanding of the schoolmaster. I want to touch on that. This week I just been hearing a lot of dumb stuff from these Christians, these fake Christians. We're the real Christians. So I say, yo, let me give these dumb Christians the proper understanding. I really wanted to call it Dumb Christians, but I said nah, I can't be that offensive, because some of them gonna repent. So I say I just call it Understanding the Schoolmaster. But I want to touch on one thing before I get into the topic.
+*[[12:33](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=753s)]* All right, all right, all right. Welcome back, welcome back. So the topic today, I feel like getting on dumb Christian doctrines. I'm going to be going over the understanding of the schoolmaster. I want to touch on that. This week I just been hearing a lot of dumb stuff from these Christians, these fake Christians. We're the real Christians. So I say, yo, let me give these dumb Christians the proper understanding. I really wanted to call it Dumb Christians, but I said nah, I can't be that offensive, because some of them gonna repent. So I say I just call it Understanding the Schoolmaster. But I want to touch on one thing before I get into the topic.
 
 ## Scriptures Opened
 
-**[2 Timothy 2:20](/bible/2-timothy/2#v20)**  *[[14:43](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=883s)]*
+**[2 Timothy 2:20](/bible/2-timothy/2#v20)**  *[[15:00](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=900s)]*
 
 > <sup>[20](/bible/2-timothy/2#v20)</sup> But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - but also of wood and of earth: We also got wood and earth in the congregation of IUIC.
 
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[26:20](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=1580s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[26:45](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=1605s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - but few are chosen: That let me know that everybody inside here, few of us, I gotta include myself, few of us gonna be chosen.
 
 
-**[Romans 11:8-10](/bible/romans/11#v8)**  *[[29:26](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=1766s)]*
+**[Romans 11:8-10](/bible/romans/11#v8)**  *[[29:50](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=1790s)]*
 
 > <sup>[8](/bible/romans/11#v8)</sup> (According as it is written, God hath given them the spirit of slumber, eyes that they should not see, and ears that they should not hear;) unto this day.
 
@@ -68,9 +68,9 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - Let their eyes be darkened: That's why they fighting us so hard. The reason why these black Christians is fighting us so hard, brothers and sisters, is because their eyes is blinded.
 
 
-*[[33:53](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2033s)]* Now I'm going to get into one of the dumb doctrines that these Christians be breaking down and they'd be jacking it up. You know why? Because they are still asleep, because their eyes have been blinded. The table, the Bible, is a trap unto them.
+*[[34:07](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2047s)]* Now I'm going to get into one of the dumb doctrines that these Christians be breaking down and they'd be jacking it up. You know why? Because they are still asleep, because their eyes have been blinded. The table, the Bible, is a trap unto them.
 
-**[Galatians 3:23-25](/bible/galatians/3#v23)**  *[[34:49](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2089s)]*
+**[Galatians 3:23-25](/bible/galatians/3#v23)**  *[[34:57](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2097s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 >
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - we are no longer under a schoolmaster: Is that talking about the law of thou shall not steal? So when it says the law was our schoolmaster to bring us unto Christ, what is it talking about? But this is what Christian says, Christians said: the law was our schoolmaster, so when faith came, which is Christ, we no longer have to keep the laws. This is why I'm saying Christians is stupid, man.
 
 
-**[Romans 3:31](/bible/romans/3#v31)**  *[[38:28](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2308s)]*
+**[Romans 3:31](/bible/romans/3#v31)**  *[[39:38](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2378s)]*
 
 > <sup>[31](/bible/romans/3#v31)</sup> Do we then make void the law through faith? God forbid: yea, we establish the law.
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - yea, we establish the law: Meaning you keep the law, meaning you don't lie, you don't steal, you don't commit adultery, you remember the sabbath day, keep it holy. You don't sleep with your woman on a menstrual, you don't sleep with animals. We establish the law, meaning we keep the laws.
 
 
-**[Leviticus 6:2-7](/bible/leviticus/6#v2)**  *[[44:12](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2652s)]*
+**[Leviticus 6:2-7](/bible/leviticus/6#v2)**  *[[44:53](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=2693s)]*
 
 > <sup>[2](/bible/leviticus/6#v2)</sup> If a soul sin, and commit a trespass against the Lord, and lie unto his neighbour in that which was delivered him to keep, or in fellowship, or in a thing taken away by violence, or hath deceived his neighbour;
 >
@@ -125,7 +125,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 > <sup>[7](/bible/leviticus/6#v7)</sup> And the priest shall make an atonement for him before the Lord: and it shall be forgiven him for any thing of all that he hath done in trespassing therein.
 
 
-**[Leviticus 7:11](/bible/leviticus/7#v11)**  *[[53:24](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3204s)]*
+**[Leviticus 7:11](/bible/leviticus/7#v11)**  *[[53:38](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3218s)]*
 
 > <sup>[11](/bible/leviticus/7#v11)</sup> And this is the law of the sacrifice of peace offerings, which he shall offer unto the Lord.
 
@@ -134,7 +134,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - And this is the law of the sacrifice of peace offerings: Animal sacrifice is a law. It was a law for us to sacrifice peace offerings between us and God. The Most High God gave us laws concerning how to sacrifice and what should be sacrificed and so forth.
 
 
-**[Galatians 3:23-25](/bible/galatians/3#v23)**  *[[56:38](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3398s)]*
+**[Galatians 3:23-25](/bible/galatians/3#v23)**  *[[56:58](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3418s)]*
 
 > <sup>[23](/bible/galatians/3#v23)</sup> But before faith came, we were kept under the law, shut up unto the faith which should afterwards be revealed.
 >
@@ -151,14 +151,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - we are no longer under a schoolmaster: We are no longer under animal sacrifice. That's what Paul is saying. After Christ has come, we are no longer under the schoolmaster, which is what? Animal sacrifice.
 
 
-**[Leviticus 7:37](/bible/leviticus/7#v37)**  *[[1:01:29](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3689s)]*
+**[Leviticus 7:37](/bible/leviticus/7#v37)**  *[[1:02:38](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3758s)]*
 
 > <sup>[37](/bible/leviticus/7#v37)</sup> This is the law of the burnt offering, of the meat offering, and of the sin offering, and of the trespass offering, and of the consecrations, and of the sacrifice of the peace offerings;
 
 - and of the sacrifice of the peace offerings: All these things was the schoolmaster, a ways that we go to the Most High for repentance, for forgiveness of sins. We no longer have to do these things. We no longer have to do the law of sacrifice. It's all represented Christ. All them sacrifice and all them things we did, it represented Christ.
 
 
-**[Luke 2:23-24](/bible/luke/2#v23)**  *[[1:03:31](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3811s)]*
+**[Luke 2:23-24](/bible/luke/2#v23)**  *[[1:04:22](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=3862s)]*
 
 > <sup>[23](/bible/luke/2#v23)</sup> (As it is written in the law of the Lord, Every male that openeth the womb shall be called holy to the Lord;)
 
@@ -169,7 +169,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - And to offer a sacrifice according to that which is said in the law of the Lord: And she had to offer a sacrifice, because guess what? She was coming off of her uncleanness, meaning she was unclean. When she gave birth, 40 days. That's what the scripture says. When a woman give birth to a boy child is 40 days.
 
 
-**[Zechariah 13:1](/bible/zechariah/13#v1)**  *[[1:06:49](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4009s)]*
+**[Zechariah 13:1](/bible/zechariah/13#v1)**  *[[1:07:31](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4051s)]*
 
 > <sup>[1](/bible/zechariah/13#v1)</sup> In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness.
 
@@ -186,7 +186,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
     So you'll see what clean you up, what clean you is the word of God. That's how you are clean, not by dipping yourself in water, but by applying the word of God to your life.
 
 
-**[Hebrews 10:8](/bible/hebrews/10#v8)**  *[[1:12:45](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4365s)]*
+**[Hebrews 10:8](/bible/hebrews/10#v8)**  *[[1:13:29](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4409s)]*
 
 - What I'm showing you all here, I'm showing you all the schoolmaster that we are no longer under is the law of sacrifice. The law of Moses is many various laws. We ain't under the law of Moses anymore, that's what the dumb Christians say.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - which are offered by the law: So offering, sacrifice and so forth was the law. So when you read we are no longer under the law, it's talking about what? Animal sacrifice. That's what it's talking about.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:16:27](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4587s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:17:10](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4630s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - Which are a shadow of things to come: So all of that animal sacrifice was a shadow of things to come. The things to come was who, brothers? The things to come was Christ coming and die for our sins.
 
 
-**[Hebrews 10:1-10](/bible/hebrews/10#v1)**  *[[1:21:46](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4906s)]*
+**[Hebrews 10:1-10](/bible/hebrews/10#v1)**  *[[1:22:05](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=4925s)]*
 
 > <sup>[1](/bible/hebrews/10#v1)</sup> For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - through the offering of the body of Jesus Christ once for all: Hope you all understand that Jesus Christ, he died once for the whole nation of Israel, and no going every year to do animal sacrifices no more. That's done. Christ came and he died once for all of us, or for all Israel.
 
 
-**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:31:47](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=5507s)]*
+**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:32:55](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=5575s)]*
 
 > <sup>[15](/bible/genesis/3#v15)</sup> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - and thou shalt bruise his heel: Bruise his heel, it is going into Jacob and Esau, Jacob grabbing hold of Esau heel. And it's going into also Daniel, where that stone came down and hit the statue.
 
 
-**[Isaiah 53:2-10](/bible/isaiah/53#v2)**  *[[1:38:46](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=5926s)]*
+**[Isaiah 53:2-10](/bible/isaiah/53#v2)**  *[[1:39:24](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=5964s)]*
 
 > <sup>[2](/bible/isaiah/53#v2)</sup> For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him.
 
@@ -329,7 +329,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - Yet it pleased the Lord to bruise him: It pleased the Lord to bruise him. Why? Because the Lord put all the sins of the whole nation of Israel upon Christ. And it says the Lord was happy when Christ was getting put to death.
 
 
-**[2 Samuel 7:12-14](/bible/2-samuel/7#v12)**  *[[1:56:47](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7007s)]*
+**[2 Samuel 7:12-14](/bible/2-samuel/7#v12)**  *[[1:57:38](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7058s)]*
 
 - This goes to when it says it please the Lord to bruise him, meaning the Lord was happy when Christ was being crucified. It pleased God to see Christ getting crucified.
 
@@ -352,7 +352,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - I will be his father, and he shall be my son: So Solomon was the son of God. God say, I shall be his father, and he shall be my son, the same way how Christ is what? The son of God.
 
 
-**[Isaiah 53:10](/bible/isaiah/53#v10)**  *[[2:01:58](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7318s)]*
+**[Isaiah 53:10](/bible/isaiah/53#v10)**  *[[2:02:26](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7346s)]*
 
 > <sup>[10](/bible/isaiah/53#v10)</sup> Yet it pleased the Lord to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the Lord shall prosper in his hand.
 
@@ -361,16 +361,16 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - he shall prolong his days, and the pleasure of the Lord shall prosper in his hand: After Christ died on the cross, he obtained what? Immortality. Right now he's sitting on the right hand of God, and he's going to rule this earth for a thousand years.
 
 
-*[[2:03:46](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7426s)]* So you all understand, the Bible prophesied Christ coming and die for our sins from day one. When Adam break God laws, the Lord said, I'm gonna kill you down the line. You're gonna come in the future and I'm gonna kill you. You're gonna suffer for everything. You was the beginning of everything and you're gonna be the end of everything.
+*[[2:04:29](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7469s)]* So you all understand, the Bible prophesied Christ coming and die for our sins from day one. When Adam break God laws, the Lord said, I'm gonna kill you down the line. You're gonna come in the future and I'm gonna kill you. You're gonna suffer for everything. You was the beginning of everything and you're gonna be the end of everything.
 
-**[Genesis 22:18](/bible/genesis/22#v18)**  *[[2:05:18](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7518s)]*
+**[Genesis 22:18](/bible/genesis/22#v18)**  *[[2:05:57](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7557s)]*
 
 > <sup>[18](/bible/genesis/22#v18)</sup> And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
 
 - And in thy seed shall all the nations of the earth be blessed: I'm showing you all Christ in the old testament. I went to Isaiah 53 and show you all Christ being that sacrifice. It's being prophesied that Christ is that shadow of good things to come.
 
 
-**[Genesis 22:11-13](/bible/genesis/22#v11)**  *[[2:07:12](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7632s)]*
+**[Genesis 22:11-13](/bible/genesis/22#v11)**  *[[2:07:52](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7672s)]*
 
 > <sup>[11](/bible/genesis/22#v11)</sup> And the angel of the Lord called unto him out of heaven, and said, Abraham, Abraham: and he said, Here am I.
 >
@@ -381,14 +381,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - a ram caught in a thicket by his horns: So because Abraham did this thing right here. The Lord said, I'm going to test Abraham. The Lord said, I want you to kill your son, and Abraham was about to kill his son, and the Lord stop him. That's the kind of faith Abraham had.
 
 
-**[Genesis 22:18](/bible/genesis/22#v18)**  *[[2:09:04](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7744s)]*
+**[Genesis 22:18](/bible/genesis/22#v18)**  *[[2:09:11](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7751s)]*
 
 > <sup>[18](/bible/genesis/22#v18)</sup> And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
 
 - And in thy seed shall all the nations of the earth be blessed: He said because of what you did, Abraham, and thy seed shall all the nations of the earth be blessed.
 
 
-**[Galatians 3:16](/bible/galatians/3#v16)**  *[[2:10:03](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7803s)]*
+**[Galatians 3:16](/bible/galatians/3#v16)**  *[[2:10:19](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7819s)]*
 
 > <sup>[16](/bible/galatians/3#v16)</sup> Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ.
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - And to thy seed, which is Christ: So that seed that all the nations of the earth gonna be blessed, that seed is talking about Christ. So when the Lord spoke to Abraham and he said, in your seed the nations of the earth gonna be blessed, is talking about Christ. And that seed was Christ.
 
 
-**[Acts 3:25-26](/bible/acts/3#v25)**  *[[2:10:56](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7856s)]*
+**[Acts 3:25-26](/bible/acts/3#v25)**  *[[2:11:44](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=7904s)]*
 
 > <sup>[25](/bible/acts/3#v25)</sup> Ye are the children of the prophets, and of the covenant which God made with our fathers, saying unto Abraham, And in thy seed shall all the kindreds of the earth be blessed.
 
@@ -414,7 +414,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - in turning away every one of you from his iniquities: The blessings from Abraham is that Christ will become a sin offering. He's going to turn us away from our iniquity. He will die for our sins. That's the blessings that God give Abraham when he said, in thy seed shall all kingdoms of the earth be blessed.
 
 
-**[Hebrews 13:11-12](/bible/hebrews/13#v11)**  *[[2:17:15](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8235s)]*
+**[Hebrews 13:11-12](/bible/hebrews/13#v11)**  *[[2:17:36](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8256s)]*
 
 > <sup>[11](/bible/hebrews/13#v11)</sup> For the bodies of those beasts, whose blood is brought into the sanctuary by the high priest for sin, are burned without the camp.
 
@@ -425,7 +425,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - Wherefore Jesus also, that he might sanctify the people with his own blood: So the same way how Jesus Christ, he was also taken outside of the city. He was taken to where? Calvary, and crucified, so he could sanctify all the whole nation of Israel.
 
 
-**[Leviticus 4:20-21](/bible/leviticus/4#v20)**  *[[2:18:07](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8287s)]*
+**[Leviticus 4:20-21](/bible/leviticus/4#v20)**  *[[2:18:51](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8331s)]*
 
 > <sup>[20](/bible/leviticus/4#v20)</sup> And he shall do with the bullock as he did with the bullock for a sin offering, so shall he do with this: and the priest shall make an atonement for them, and it shall be forgiven them.
 >
@@ -434,23 +434,23 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - it is a sin offering for the congregation: So when you're doing a sin offering for the congregation, you had to take the bullock outside of the city, outside of the congregation, and burn it with fire. And that's the same thing they did to Christ.
 
 
-**[John 19:36](/bible/john/19#v36)**  *[[2:19:00](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8340s)]*
+**[John 19:36](/bible/john/19#v36)**  *[[2:19:45](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8385s)]*
 
 > <sup>[36](/bible/john/19#v36)</sup> For these things were done, that the scripture should be fulfilled, A bone of him shall not be broken.
 
 - A bone of him shall not be broken: So when Christ was crucified, not one bone in his body was broken.
 
 
-**[Exodus 12:46](/bible/exodus/12#v46)**  *[[2:19:59](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8399s)]*
+**[Exodus 12:46](/bible/exodus/12#v46)**  *[[2:20:26](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8426s)]*
 
 > <sup>[46](/bible/exodus/12#v46)</sup> In one house shall it be eaten; thou shalt not carry forth ought of the flesh abroad out of the house; neither shall ye break a bone thereof.
 
 - neither shall ye break a bone thereof: This is talking about the sacrifice, the lamb, that you doing that sacrifice. So this is going back to the same thing we just read in John concerning Christ. Not one bone in his body, his ribs or none of that, was broken.
 
 
-*[[2:21:02](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8462s)]* I'm showing you all the schoolmaster. The schoolmaster, which is the animal sacrifice, it was to bring us to Christ. Christ became that sacrifice. He became that sacrifice for atonement, he became that passover sacrifice, he became that sacrifice for uncleanness.
+*[[2:21:09](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8469s)]* I'm showing you all the schoolmaster. The schoolmaster, which is the animal sacrifice, it was to bring us to Christ. Christ became that sacrifice. He became that sacrifice for atonement, he became that passover sacrifice, he became that sacrifice for uncleanness.
 
-**[1 John 2:1-2](/bible/1-john/2#v1)**  *[[2:21:02](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8462s)]*
+**[1 John 2:1-2](/bible/1-john/2#v1)**  *[[2:21:32](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8492s)]*
 
 > <sup>[1](/bible/1-john/2#v1)</sup> My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous:
 
@@ -463,14 +463,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - And he is the propitiation for our sins: When he says he's the propitiation, meaning he's the atonement. For our sins, meaning you don't gotta go and kill no lambs no more, you don't gotta kill no bullocks no more, none of that. Christ is the atonement for our sins. The law was a schoolmaster to bring us to him.
 
 
-**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[2:22:52](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8572s)]*
+**[1 Corinthians 5:7](/bible/1-corinthians/5#v7)**  *[[2:23:26](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8606s)]*
 
 > <sup>[7](/bible/1-corinthians/5#v7)</sup> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
 
 - For even Christ our passover is sacrificed for us: So Christ was that passover. That lamb that we eat on the passover, that represent Christ. Christ was sacrificed for us. The animal sacrifices, all of that for sin offerings and all of that, that was just a shadow of good things to come. The good things is Christ. We don't have to do animal sacrifice no, because the faith has come. Christ has come.
 
 
-**[John 4:19-21](/bible/john/4#v19)**  *[[2:24:00](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8640s)]*
+**[John 4:19-21](/bible/john/4#v19)**  *[[2:24:52](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8692s)]*
 
 > <sup>[19](/bible/john/4#v19)</sup> The woman saith unto him, Sir, I perceive that thou art a prophet.
 >
@@ -483,7 +483,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father: So this is a future prophecy. Christ is letting know what's going to happen in the future. He said in the future ain't nobody going to be worshiping here in Samaria, or ain't nobody gonna be worshiping in Jerusalem. Why is Christ saying this?
 
 
-**[Luke 21:24](/bible/luke/21#v24)**  *[[2:25:47](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8747s)]*
+**[Luke 21:24](/bible/luke/21#v24)**  *[[2:26:17](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8777s)]*
 
 > <sup>[24](/bible/luke/21#v24)</sup> And they shall fall by the edge of the sword, and shall be led away captive into all nations: and Jerusalem shall be trodden down of the Gentiles, until the times of the Gentiles be fulfilled.
 
@@ -492,14 +492,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - and shall be led away captive into all nations: And we was led away as slaves into all nations under the heaven. So that was the prophecy. So Christ understood that the time will come when the Israelites would not be worshiping in Jerusalem.
 
 
-**[John 4:23](/bible/john/4#v23)**  *[[2:27:21](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8841s)]*
+**[John 4:23](/bible/john/4#v23)**  *[[2:28:29](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8909s)]*
 
 > <sup>[23](/bible/john/4#v23)</sup> But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.
 
 - when the true worshippers shall worship the Father in spirit and in truth: So he said the time cometh when the true worshippers gonna worship the Father. The true worshippers gonna worship God in spirit and in truth. Now what is this talking about? Is it talking about Christianity? Is it talking about you all that talk about we are no more under the schoolmaster, which is the laws of God, no more?
 
 
-**[2 Esdras 1:35-37](/bible/2-esdras/1#v35)**  *[[2:29:20](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=8960s)]*
+**[2 Esdras 1:35-37](/bible/2-esdras/1#v35)**  *[[2:30:07](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9007s)]*
 
 > <sup>[35](/bible/2-esdras/1#v35)</sup> Your houses will I give to a people that shall come; which not having heard of me yet shall believe me; to whom I have shewed no signs, yet they shall do that I have commanded them.
 
@@ -518,7 +518,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - yet in spirit they believe the thing that I say: We believe what we're learning. The things that the Lord says, what we're reading in the Bible, we believe it in our spirit.
 
 
-**[John 4:23-24](/bible/john/4#v23)**  *[[2:34:28](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9268s)]*
+**[John 4:23-24](/bible/john/4#v23)**  *[[2:35:07](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9307s)]*
 
 > <sup>[23](/bible/john/4#v23)</sup> But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.
 
@@ -529,7 +529,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - God is a Spirit: So you see a Christian going to read that and they don't know what the hell they talking about. God is a spirit, you got to worship God in spirit. What does that mean, my brother?
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[2:35:23](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9323s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[2:36:41](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9401s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -538,14 +538,14 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - the words that I speak unto you, they are spirit, and they are life: The words of this Bible, the words of Christ. They are spirits and they are life. They give you life. Always remember that the word of God is spirits and it gives you life.
 
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[2:38:05](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9485s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[2:38:08](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9488s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
 - For we know that the law is spiritual: So how you worship the Father in spirit and in truth? You worship the Father in spirit and in truth by keeping the laws. You must keep the laws. Moses said you don't supposed to sleep with no animals. Moses say you don't supposed to sleep with your parents. That's the law of Moses. So when these Christians say the law of Moses has done away with, yo, you're bugging, man. You cannot be spiritual and you're not keeping the laws of God.
 
 
-**[John 14:6](/bible/john/14#v6)**  *[[2:39:50](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9590s)]*
+**[John 14:6](/bible/john/14#v6)**  *[[2:40:02](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9602s)]*
 
 > <sup>[6](/bible/john/14#v6)</sup> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
@@ -561,7 +561,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - when the true worshippers shall worship the Father in spirit and in truth: In spirit, meaning in the law, and in truth, and in the faith of Christ. That's how you worship God in the spirit and in truth. You worship him by keeping his laws in the faith of Christ.
 
 
-**[Romans 10:4](/bible/romans/10#v4)**  *[[2:41:43](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9703s)]*
+**[Romans 10:4](/bible/romans/10#v4)**  *[[2:43:06](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9786s)]*
 
 > <sup>[4](/bible/romans/10#v4)</sup> For Christ is the end of the law for righteousness to every one that believeth.
 
@@ -570,7 +570,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - For Christ is the end of the law for righteousness: Every year you have to go do animal sacrifice for forgiveness of sin. That's how you obtain righteousness under the old covenant. So Christ is the end of the law of sacrifice.
 
 
-**[Philippians 3:9](/bible/philippians/3#v9)**  *[[2:44:20](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9860s)]*
+**[Philippians 3:9](/bible/philippians/3#v9)**  *[[2:44:26](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=9866s)]*
 
 > <sup>[9](/bible/philippians/3#v9)</sup> And be found in him, not having mine own righteousness, which is of the law, but that which is through the faith of Christ, the righteousness which is of God by faith:
 
@@ -618,7 +618,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 - And if ye be Christ's, then are ye Abraham's seed: So if you are of Christ, then you are the seeds of Abraham.
 
 
-**[Romans 4:13-16](/bible/romans/4#v13)**  *[[2:53:15](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=10395s)]*
+**[Romans 4:13-16](/bible/romans/4#v13)**  *[[2:54:11](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=10451s)]*
 
 > <sup>[13](/bible/romans/4#v13)</sup> For the promise, that he should be the heir of the world, was not to Abraham, or to his seed, through the law, but through the righteousness of faith.
 >
@@ -639,7 +639,7 @@ tags: ["IUIC in the ClassRoom", "christ", "purpose", "sabbath", "the-law", "wisd
 
 ## In Closing
 
-*[[2:56:17](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=10577s)]* You Christians, I hope you all repent, and I love you all, man, but yo, you all got to get checked. You brothers and sisters need to come out of Christianity, man. That religion, it have destroyed us for centuries. Christianity is built on white supremacy, and these Christians do not understand the Bible, especially the black ones. You black ones is just stupid as hell. A lot of these rappers, these brothers and sisters out here committing these crimes, a lot of them went to Christian church. The Christian church has failed our people, and we ain't having it no more. For real, we ain't having it no more. It gonna stop. We're gonna tear it down with the truth.
+*[[2:56:50](https://www.youtube.com/watch?v=5PJjSPvaHF4&t=10610s)]* You Christians, I hope you all repent, and I love you all, man, but yo, you all got to get checked. You brothers and sisters need to come out of Christianity, man. That religion, it have destroyed us for centuries. Christianity is built on white supremacy, and these Christians do not understand the Bible, especially the black ones. You black ones is just stupid as hell. A lot of these rappers, these brothers and sisters out here committing these crimes, a lot of them went to Christian church. The Christian church has failed our people, and we ain't having it no more. For real, we ain't having it no more. It gonna stop. We're gonna tear it down with the truth.
 
 ---
 

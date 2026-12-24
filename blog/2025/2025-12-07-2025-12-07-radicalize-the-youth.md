@@ -35,7 +35,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 
 *[[19:24](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1164s)]* **In The News: A clip from the 1970s of a young man answering a preacher** — He would die standing rather than on his knees, and it would take young boys like him to win a revolution. It is a plot to keep the young men today passive.
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[20:11](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1211s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[21:01](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1261s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -46,7 +46,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - We are not looking for society or the powers that be to make a way for us.
 
 
-**[1 John 2:15-16](/bible/1-john/2#v15)**  *[[21:55](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1315s)]*
+**[1 John 2:15-16](/bible/1-john/2#v15)**  *[[22:34](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1354s)]*
 
 > <sup>[15](/bible/1-john/2#v15)</sup> Love not the world, neither the things that are in the world. If any man love the world, the love of the Father is not in him.
 >
@@ -65,7 +65,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
     The pride of life is a heart turned away from its maker; pride begins when a man departs from God.
 
 
-**[1 John 2:14](/bible/1-john/2#v14)**  *[[26:41](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1601s)]*
+**[1 John 2:14](/bible/1-john/2#v14)**  *[[26:47](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1607s)]*
 
 > <sup>[14](/bible/1-john/2#v14)</sup> I have written unto you, fathers, because ye have known him that is from the beginning. I have written unto you, young men, because ye are strong, and the word of God abideth in you, and ye have overcome the wicked one.
 
@@ -76,7 +76,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - The greatest gift a young person has is to listen. A young man who gets upset when he is corrected will not last in this truth.
 
 
-**[1 John 2:25-29](/bible/1-john/2#v25)**  *[[32:27](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1947s)]*
+**[1 John 2:25-29](/bible/1-john/2#v25)**  *[[32:41](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=1961s)]*
 
 > <sup>[25](/bible/1-john/2#v25)</sup> And this is the promise that he hath promised us, even eternal life.
 >
@@ -95,7 +95,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - Do not be ashamed: say you are a virgin, say you abstain until marriage, say you do not keep Christmas or Halloween.
 
 
-**[Genesis 1:27](/bible/genesis/1#v27)**  *[[40:26](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2426s)]*
+**[Genesis 1:27](/bible/genesis/1#v27)**  *[[41:03](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2463s)]*
 
 > <sup>[27](/bible/genesis/1#v27)</sup> So God created man in his own image, in the image of God created he him; male and female created he them.
 
@@ -110,7 +110,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
     The image is righteousness: the new man after God is created in righteousness and true holiness.
 
 
-**[1 John 3:1](/bible/1-john/3#v1)**  *[[42:06](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2526s)]*
+**[1 John 3:1](/bible/1-john/3#v1)**  *[[42:28](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2548s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 
@@ -119,7 +119,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - The other nations are not made after that image; that is a cursed hue, recessive genes.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[44:36](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2676s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[44:49](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2689s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -140,7 +140,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
     Wisdom is the breath of the power of God and a pure influence; if something else can seduce you, the world has the hold.
 
 
-**[Wisdom of Solomon 13:3](/bible/wisdom-of-solomon/13#v3)**  *[[47:02](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2822s)]*
+**[Wisdom of Solomon 13:3](/bible/wisdom-of-solomon/13#v3)**  *[[47:35](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=2855s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/13#v3)</sup> With whose beauty if they being delighted took them to be gods; let them know how much better the Lord of them is: for the first author of beauty hath created them.
 
@@ -149,7 +149,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - It is radical because it is totally against what society teaches, and when black people take it on the masses it will cause a revolt.
 
 
-**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[50:11](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3011s)]*
+**[Song of Solomon 1:5](/bible/song-of-solomon/1#v5)**  *[[50:39](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3039s)]*
 
 > <sup>[5](/bible/song-of-solomon/1#v5)</sup> I am black, but comely, O ye daughters of Jerusalem, as the tents of Kedar, as the curtains of Solomon.
 
@@ -158,7 +158,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - He said it to the daughters of Jerusalem because our sisters battle with their self-esteem.
 
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[51:52](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3112s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[52:52](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3172s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -169,7 +169,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 
 *[[56:28](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3388s)]* **In The News: Young boys from a church** — The boys left in the churches are there with their mothers, and they are nothing like the young men in this building.
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[57:14](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3434s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[57:43](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3463s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -184,7 +184,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
     The heritage he gave was knowledge and the law of life, so what we were discontinued from is the law that gives life.
 
 
-**[1 John 5:3](/bible/1-john/5#v3)**  *[[1:00:56](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3656s)]*
+**[1 John 5:3](/bible/1-john/5#v3)**  *[[1:01:02](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3662s)]*
 
 > <sup>[3](/bible/1-john/5#v3)</sup> For this is the love of God, that we keep his commandments: and his commandments are not grievous.
 
@@ -195,7 +195,7 @@ Reading from a definition of radicalization  *[[15:41](https://www.youtube.com/w
 - Stand stiff in the laws of God. Nobody gets to move you off them.
 
 
-**[Psalms 8:1-2](/bible/psalms/8#v1)**  *[[1:01:41](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3701s)]*
+**[Psalms 8:1-2](/bible/psalms/8#v1)**  *[[1:02:46](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=3766s)]*
 
 > <sup>[1](/bible/psalms/8#v1)</sup> O Lord our Lord, how excellent is thy name in all the earth! who hast set thy glory above the heavens.
 
@@ -224,7 +224,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 </div>
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:11:35](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4295s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[1:12:00](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4320s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -237,7 +237,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 *[[1:15:41](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4541s)]* **In The News: A first-grader naming the devil and the wicked** — That is the mind all our children are supposed to have.
 
-**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:15:41](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4541s)]*
+**[Jeremiah 28:8](/bible/jeremiah/28#v8)**  *[[1:16:29](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4589s)]*
 
 > <sup>[8](/bible/jeremiah/28#v8)</sup> The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence.
 
@@ -250,7 +250,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 *[[1:20:30](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4830s)]* **In The News: The map of the European land grab of Africa** — Europe split the continent and took the resources out of it. Their own fact, and it answers the grass-hut story.
 
-**[Sirach 12:10-11](/bible/sirach/12#v10)**  *[[1:22:36](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4956s)]*
+**[Sirach 12:10-11](/bible/sirach/12#v10)**  *[[1:23:00](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=4980s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 >
@@ -265,7 +265,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 *[[1:27:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5239s)]* **In The News: A man answering a preacher: treaty breakers, liars, thieves, a contaminated Jesus** — Their religion is contaminated like everything else forced on us, and it is not for you.
 
-**[Psalms 83:1-5](/bible/psalms/83#v1)**  *[[1:28:40](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5320s)]*
+**[Psalms 83:1-5](/bible/psalms/83#v1)**  *[[1:29:08](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5348s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -284,7 +284,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 - What they could never factor in is that God would raise the prophets back up in the last days. It is a fixed game.
 
 
-**[1 Samuel 14:47-48](/bible/1-samuel/14#v47)**  *[[1:32:30](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5550s)]*
+**[1 Samuel 14:47-48](/bible/1-samuel/14#v47)**  *[[1:33:21](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5601s)]*
 
 > <sup>[47](/bible/1-samuel/14#v47)</sup> So Saul took the kingdom over Israel, and fought against all his enemies on every side, against Moab, and against the children of Ammon, and against Edom, and against the kings of Zobah, and against the Philistines: and whithersoever he turned himself, he vexed them.
 >
@@ -297,7 +297,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 - Watch the jobs Esau takes: teaching, nursing, doctors, police officers, correction officers.
 
 
-**[1 Maccabees 2:7-9](/bible/1-maccabees/2#v7)**  *[[1:37:27](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5847s)]*
+**[1 Maccabees 2:7-9](/bible/1-maccabees/2#v7)**  *[[1:37:48](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=5868s)]*
 
 > <sup>[7](/bible/1-maccabees/2#v7)</sup> He said, Woe is me! wherefore was I born to see this misery of my people, and of the holy city, and to dwell there, when it was delivered into the hand of the enemy, and the sanctuary into the hand of strangers?
 >
@@ -314,7 +314,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 *[[1:40:38](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6038s)]* **In The News: A video of Amalek** — The counterfeits, and they hate the people they are counterfeiting.
 
-**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:41:21](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6081s)]*
+**[2 Corinthians 6:17](/bible/2-corinthians/6#v17)**  *[[1:41:40](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6100s)]*
 
 > <sup>[17](/bible/2-corinthians/6#v17)</sup> Wherefore come out from among them, and be ye separate, saith the Lord, and touch not the unclean thing; and I will receive you,
 
@@ -325,7 +325,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 *[[1:44:49](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6289s)]* **In The News: A man out of the church testifying that the Israelite truth is the real thing** — More than likely a young brother teaching in the street ran into him. He told his friends and they hate him for it.
 
-**[Revelation 21:1](/bible/revelation/21#v1)**  *[[1:46:56](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6416s)]*
+**[Revelation 21:1](/bible/revelation/21#v1)**  *[[1:47:03](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6423s)]*
 
 > <sup>[1](/bible/revelation/21#v1)</sup> And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea.
 
@@ -354,7 +354,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
     No more sea: the sea is the multitude of nations that make a noise like the noise of the seas.
 
 
-**[Revelation 21:2-8](/bible/revelation/21#v2)**  *[[1:52:41](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6761s)]*
+**[Revelation 21:2-8](/bible/revelation/21#v2)**  *[[1:52:55](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=6775s)]*
 
 > <sup>[2](/bible/revelation/21#v2)</sup> And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband.
 >
@@ -375,7 +375,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 - Our community knows what those tears are — the police brutality, the death at the hands of our enemies — and this says they are wiped away.
 
 
-**[Revelation 7:14-17](/bible/revelation/7#v14)**  *[[1:57:53](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7073s)]*
+**[Revelation 7:14-17](/bible/revelation/7#v14)**  *[[1:58:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7099s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 >
@@ -396,7 +396,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
     He swallows up death in victory and takes the rebuke of his people off all the earth — the rebuke we suffer under now.
 
 
-**[Sirach 34:9-12](/bible/sirach/34#v9)**  *[[2:02:59](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7379s)]*
+**[Sirach 34:9-12](/bible/sirach/34#v9)**  *[[2:03:34](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7414s)]*
 
 - Getting there starts with listening: to your father and mother, then to the elder men and women who have the experience.
 
@@ -411,7 +411,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 > <sup>[12](/bible/sirach/34#v12)</sup> I was ofttimes in danger of death: yet I was delivered because of these things.
 
 
-**[Sirach 34:1-2](/bible/sirach/34#v1)**  *[[2:07:46](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7666s)]*
+**[Sirach 34:1-2](/bible/sirach/34#v1)**  *[[2:08:20](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7700s)]*
 
 > <sup>[1](/bible/sirach/34#v1)</sup> The hopes of a man void of understanding are vain and false: and dreams lift up fools.
 >
@@ -422,7 +422,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 - Dreams lift up fools. You will really believe you are going to make a career on a PlayStation.
 
 
-**[Sirach 25:4-6](/bible/sirach/25#v4)**  *[[2:09:18](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7758s)]*
+**[Sirach 25:4-6](/bible/sirach/25#v4)**  *[[2:09:33](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7773s)]*
 
 > <sup>[4](/bible/sirach/25#v4)</sup> O how comely a thing is judgment for gray hairs, and for ancient men to know counsel!
 >
@@ -435,7 +435,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 - Come to the podium and ask. The brother who sat a year and never approached it never grew, and he flamed out.
 
 
-**[Proverbs 22:6-7](/bible/proverbs/22#v6)**  *[[2:12:55](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7975s)]*
+**[Proverbs 22:6-7](/bible/proverbs/22#v6)**  *[[2:13:16](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=7996s)]*
 
 > <sup>[6](/bible/proverbs/22#v6)</sup> Train up a child in the way he should go: and when he is old, he will not depart from it.
 >
@@ -468,7 +468,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
     The vexation in everything we set our hand to is there to remind us we sinned against him.
 
 
-**[Sirach 20:29](/bible/sirach/20#v29)**  *[[2:20:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8419s)]*
+**[Sirach 20:29](/bible/sirach/20#v29)**  *[[2:20:37](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8437s)]*
 
 > <sup>[29](/bible/sirach/20#v29)</sup> Presents and gifts blind the eyes of the wise, and stop up his mouth that he cannot reprove.
 
@@ -479,7 +479,7 @@ Reading from a list of synonyms for "still"  *[[1:06:28](https://www.youtube.com
 
 <div class="reading">
 
-Reading from a news headline on a teacher and her students  *[[2:22:42](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8562s)]*
+Reading from a news headline on a teacher and her students  *[[2:22:46](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8566s)]*
 
 > Teacher admits to feeding students cupcakes laced with her husband's sperm.
 
@@ -489,7 +489,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 
 </div>
 
-**[Psalms 148:1-5](/bible/psalms/148#v1)**  *[[2:22:42](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8562s)]*
+**[Psalms 148:1-5](/bible/psalms/148#v1)**  *[[2:23:26](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8606s)]*
 
 > <sup>[1](/bible/psalms/148#v1)</sup> Praise ye the Lord. Praise ye the Lord from the heavens: praise him in the heights.
 >
@@ -504,7 +504,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - Praise him for all of it — the angels, the sun and moon, the stars — because he commanded and they were created.
 
 
-**[Psalms 148:12-14](/bible/psalms/148#v12)**  *[[2:23:45](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8625s)]*
+**[Psalms 148:12-14](/bible/psalms/148#v12)**  *[[2:23:53](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8633s)]*
 
 > <sup>[12](/bible/psalms/148#v12)</sup> Both young men, and maidens; old men, and children:
 
@@ -517,7 +517,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 > <sup>[14](/bible/psalms/148#v14)</sup> He also exalteth the horn of his people, the praise of all his saints; even of the children of Israel, a people near unto him. Praise ye the Lord.
 
 
-**[Joel 2:27-31](/bible/joel/2#v27)**  *[[2:24:36](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8676s)]*
+**[Joel 2:27-31](/bible/joel/2#v27)**  *[[2:25:28](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=8728s)]*
 
 > <sup>[27](/bible/joel/2#v27)</sup> And ye shall know that I am in the midst of Israel, and that I am the Lord your God, and none else: and my people shall never be ashamed.
 >
@@ -563,7 +563,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
     The smoke out of the bottomless pit is Europe, and the sun darkened by it is the destruction.
 
 
-**[Luke 12:48](/bible/luke/12#v48)**  *[[2:31:03](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9063s)]*
+**[Luke 12:48](/bible/luke/12#v48)**  *[[2:31:37](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9097s)]*
 
 > <sup>[48](/bible/luke/12#v48)</sup> But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.
 
@@ -572,7 +572,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - He did not impart all of this to you so you could sit on it. Take on every doctrine and do not be confounded.
 
 
-**[Ezekiel 47:1-2](/bible/ezekiel/47#v1)**  *[[2:33:32](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9212s)]*
+**[Ezekiel 47:1-2](/bible/ezekiel/47#v1)**  *[[2:33:38](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9218s)]*
 
 > <sup>[1](/bible/ezekiel/47#v1)</sup> Afterward he brought me again unto the door of the house; and, behold, waters issued out from under the threshold of the house eastward: for the forefront of the house stood toward the east, and the waters came down from under from the right side of the house, at the south side of the altar.
 >
@@ -581,7 +581,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - The waters issuing from under the threshold of the house eastward is the vision behind what John saw.
 
 
-**[Revelation 22:1](/bible/revelation/22#v1)**  *[[2:34:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9259s)]*
+**[Revelation 22:1](/bible/revelation/22#v1)**  *[[2:34:50](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9290s)]*
 
 > <sup>[1](/bible/revelation/22#v1)</sup> And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.
 
@@ -600,14 +600,14 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
     My lips shall utter knowledge clearly: the laws of God are clear to the righteous, so the water is clear as crystal.
 
 
-**[Revelation 22:2](/bible/revelation/22#v2)**  *[[2:36:25](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9385s)]*
+**[Revelation 22:2](/bible/revelation/22#v2)**  *[[2:36:20](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9380s)]*
 
 > <sup>[2](/bible/revelation/22#v2)</sup> In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations.
 
 - The tree of life bearing twelve manner of fruits, and the leaves of it for the healing of the nations.
 
 
-**[Ezekiel 47:3-5](/bible/ezekiel/47#v3)**  *[[2:37:05](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9425s)]*
+**[Ezekiel 47:3-5](/bible/ezekiel/47#v3)**  *[[2:36:45](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9405s)]*
 
 > <sup>[3](/bible/ezekiel/47#v3)</sup> And when the man that had the line in his hand went forth eastward, he measured a thousand cubits, and he brought me through the waters; the waters were to the ankles.
 >
@@ -628,7 +628,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
     Let judgment run down as waters and righteousness as a mighty stream: that is how it keeps rising.
 
 
-**[Ezekiel 47:6-7](/bible/ezekiel/47#v6)**  *[[2:42:39](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9759s)]*
+**[Ezekiel 47:6-7](/bible/ezekiel/47#v6)**  *[[2:42:58](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9778s)]*
 
 > <sup>[6](/bible/ezekiel/47#v6)</sup> And he said unto me, Son of man, hast thou seen this? Then he brought me, and caused me to return to the brink of the river.
 >
@@ -637,7 +637,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - The trees standing on both banks of the river are the same trees John saw.
 
 
-**[Ezekiel 47:12](/bible/ezekiel/47#v12)**  *[[2:43:37](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9817s)]*
+**[Ezekiel 47:12](/bible/ezekiel/47#v12)**  *[[2:43:57](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9837s)]*
 
 > <sup>[12](/bible/ezekiel/47#v12)</sup> And by the river upon the bank thereof, on this side and on that side, shall grow all trees for meat, whose leaf shall not fade, neither shall the fruit thereof be consumed: it shall bring forth new fruit according to his months, because their waters they issued out of the sanctuary: and the fruit thereof shall be for meat, and the leaf thereof for medicine.
 
@@ -654,7 +654,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
     The word is the medicine: they are cured with his word.
 
 
-**[Ezekiel 47:8-9](/bible/ezekiel/47#v8)**  *[[2:45:24](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9924s)]*
+**[Ezekiel 47:8-9](/bible/ezekiel/47#v8)**  *[[2:45:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=9919s)]*
 
 > <sup>[8](/bible/ezekiel/47#v8)</sup> Then said he unto me, These waters issue out toward the east country, and go down into the desert, and go into the sea: which being brought forth into the sea, the waters shall be healed.
 >
@@ -671,7 +671,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
     The very great multitude of fish are men: you are the ones who carry this water to them.
 
 
-**[Daniel 12:4](/bible/daniel/12#v4)**  *[[2:47:45](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10065s)]*
+**[Daniel 12:4](/bible/daniel/12#v4)**  *[[2:47:40](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10060s)]*
 
 > <sup>[4](/bible/daniel/12#v4)</sup> But thou, O Daniel, shut up the words, and seal the book, even to the time of the end: many shall run to and fro, and knowledge shall be increased.
 
@@ -680,7 +680,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - They explain things beyond most adults in the world. Never be fooled: those men do not know this Bible, and you will confound them in it.
 
 
-**[Ecclesiastes 11:9-10](/bible/ecclesiastes/11#v9)**  *[[2:49:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10159s)]*
+**[Ecclesiastes 11:9-10](/bible/ecclesiastes/11#v9)**  *[[2:50:12](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10212s)]*
 
 > <sup>[9](/bible/ecclesiastes/11#v9)</sup> Rejoice, O young man, in thy youth; and let thy heart cheer thee in the days of thy youth, and walk in the ways of thine heart, and in the sight of thine eyes: but know thou, that for all these things God will bring thee into judgment.
 >
@@ -693,7 +693,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - Childhood and youth are vanity. It is short, like a vapour; gather wisdom while you are in it.
 
 
-**[Nehemiah 4:14](/bible/nehemiah/4#v14)**  *[[2:52:28](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10348s)]*
+**[Nehemiah 4:14](/bible/nehemiah/4#v14)**  *[[2:53:23](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10403s)]*
 
 > <sup>[14](/bible/nehemiah/4#v14)</sup> And I looked, and rose up, and said unto the nobles, and to the rulers, and to the rest of the people, Be not ye afraid of them: remember the Lord, which is great and terrible, and fight for your brethren, your sons, and your daughters, your wives, and your houses.
 
@@ -702,9 +702,9 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - That is the charge — the man standing for what is right and holding up the laws of God.
 
 
-*[[2:53:32](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10412s)]* **In The News: Videos of the young prophets** — Young brothers teaching precepts on camera, and a sister will stop for that quicker than for an old man.
+*[[2:54:16](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10456s)]* **In The News: Videos of the young prophets** — Young brothers teaching precepts on camera, and a sister will stop for that quicker than for an old man.
 
-**[Esther 4:13-14](/bible/esther/4#v13)**  *[[2:54:28](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10468s)]*
+**[Esther 4:13-14](/bible/esther/4#v13)**  *[[2:55:19](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10519s)]*
 
 > <sup>[13](/bible/esther/4#v13)</sup> Then Mordecai commanded to answer Esther, Think not with thyself that thou shalt escape in the king’s house, more than all the Jews.
 >
@@ -719,7 +719,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - The ones who shield themselves are walking in sin and afraid of the judgment. They are the ones who sell us out.
 
 
-**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[2:56:55](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10615s)]*
+**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[2:57:50](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10670s)]*
 
 > <sup>[29](/bible/leviticus/19#v29)</sup> Do not prostitute thy daughter, to cause her to be a whore; lest the land fall to whoredom, and the land become full of wickedness.
 
@@ -728,14 +728,14 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - A young man saying that at the age when that is what the other children are doing ripples through the earth, and Esau is angry about it.
 
 
-**[Sirach 25:3](/bible/sirach/25#v3)**  *[[2:59:12](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10752s)]*
+**[Sirach 25:3](/bible/sirach/25#v3)**  *[[2:59:39](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10779s)]*
 
 > <sup>[3](/bible/sirach/25#v3)</sup> If thou hast gathered nothing in thy youth, how canst thou find any thing in thine age?
 
 - The brothers in those videos gathered it in their youth. At fifteen they watch the line march; at twenty and twenty-one they are in it.
 
 
-**[Psalms 78:5-7](/bible/psalms/78#v5)**  *[[2:59:54](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10794s)]*
+**[Psalms 78:5-7](/bible/psalms/78#v5)**  *[[3:00:30](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10830s)]*
 
 > <sup>[5](/bible/psalms/78#v5)</sup> For he established a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, that they should make them known to their children:
 >
@@ -750,7 +750,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 - That is what this is called: radicalization, and it is succession planning. If they do not carry the banner until he returns, everything being done now was for nothing.
 
 
-**[Sirach 4:9-10](/bible/sirach/4#v9)**  *[[3:02:36](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=10956s)]*
+**[Sirach 4:9-10](/bible/sirach/4#v9)**  *[[3:03:33](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=11013s)]*
 
 > <sup>[9](/bible/sirach/4#v9)</sup> Deliver him that suffereth wrong from the hand of the oppressor; and be not fainthearted when thou sittest in judgment.
 >
@@ -778,7 +778,7 @@ Reading from a news headline on a teacher and her students  *[[2:22:42](https://
 
 ## In Closing
 
-*[[3:03:37](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=11017s)]* The older men's job is to be a father to the fatherless and to make sure this next generation has these scriptures in them. I pray you all received something from today's class. You young people, I am proud of you all. Stay faithful, stay godly, and let's take this kingdom. All praises to the Most High.
+*[[3:03:52](https://www.youtube.com/watch?v=mgZyw88Kvhs&t=11032s)]* The older men's job is to be a father to the fatherless and to make sure this next generation has these scriptures in them. I pray you all received something from today's class. You young people, I am proud of you all. Stay faithful, stay godly, and let's take this kingdom. All praises to the Most High.
 
 ## Announcements & References
 

@@ -17,15 +17,15 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 
 ## Introduction
 
-*[[11:45](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=705s)]* Happy Sabbath, shalom shalom. So as you all see, Kanye West is in the news again. I like his music. Him as a person, I don't know what's going on with him. Some of y'all say he's crazy, some of y'all say that this is a stunt, this is an act, he has an album coming out. Let's just look at all sides of the spectrum here. If you're saying that he's crazy, he has psychological issues, and that's why he's speaking that way, the Lord plagued him with this craziness, okay. The Lord allowed evil spirits to come into him to make his mind turn this way. If you're saying that he's a genius and he knows what he's doing, and he's doing this to sell records because he wants the publicity and he has an album coming out, Satan is using this mindset, this deception on him, so he can make money. So either way he has God destroying him and he has Satan executing the destruction. Follow me. He has God destroying him, his mental health, and Satan executes the destruction.
+*[[12:12](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=732s)]* Happy Sabbath, shalom shalom. So as you all see, Kanye West is in the news again. I like his music. Him as a person, I don't know what's going on with him. Some of y'all say he's crazy, some of y'all say that this is a stunt, this is an act, he has an album coming out. Let's just look at all sides of the spectrum here. If you're saying that he's crazy, he has psychological issues, and that's why he's speaking that way, the Lord plagued him with this craziness, okay. The Lord allowed evil spirits to come into him to make his mind turn this way. If you're saying that he's a genius and he knows what he's doing, and he's doing this to sell records because he wants the publicity and he has an album coming out, Satan is using this mindset, this deception on him, so he can make money. So either way he has God destroying him and he has Satan executing the destruction. Follow me. He has God destroying him, his mental health, and Satan executes the destruction.
 
 ## Scriptures Opened
 
-*[[15:12](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=912s)]* And we're watching this man be destroyed right before our eyes, because like I said, if this is really him and this is how he is mentally, he got the devil on him, okay, and evil is coming out of his mouth. If he's a genius, like you say, some of you say he's a genius, he's doing it to sell albums, it's evil what he's doing. Remember, this is a guy that said to us that our oppression of slavery for 400 years, it was a choice, because we should have been able to pull ourselves up and get out of it. And if you read in the Bible, no, we can't go around what God has ordained, the captivity, the condition that exists for us as a people. God did it to us. And he set up a church, okay, Kanye West set up a church. He was doing concerts in his church, but he wasn't teaching the people the word of God, he wasn't teaching them prophecy, he wasn't teaching them history, he wasn't teaching them identity, okay. He was playing church, and he created that atmosphere of church with his music, and nobody was learning nothing. They were being entertained, okay.
+*[[15:33](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=933s)]* And we're watching this man be destroyed right before our eyes, because like I said, if this is really him and this is how he is mentally, he got the devil on him, okay, and evil is coming out of his mouth. If he's a genius, like you say, some of you say he's a genius, he's doing it to sell albums, it's evil what he's doing. Remember, this is a guy that said to us that our oppression of slavery for 400 years, it was a choice, because we should have been able to pull ourselves up and get out of it. And if you read in the Bible, no, we can't go around what God has ordained, the captivity, the condition that exists for us as a people. God did it to us. And he set up a church, okay, Kanye West set up a church. He was doing concerts in his church, but he wasn't teaching the people the word of God, he wasn't teaching them prophecy, he wasn't teaching them history, he wasn't teaching them identity, okay. He was playing church, and he created that atmosphere of church with his music, and nobody was learning nothing. They were being entertained, okay.
 
-*[[16:12](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=972s)]* God told us, starting with his wife, okay, what type of woman to get to be a wife if you're a man walking in God. God said that a shall not be your wife, and that woman, her lifestyle is whoredom. We watch her go from man after man after man after man. She put out pornography tapes, and he picks a woman who lives the lifestyle of a. And now he's saying in interviews with, from Fox, Tucker Carlson. Now you're complaining she's 40, she needs to stop showing her ass. That makes no sense, that makes absolutely no sense.
+*[[17:01](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=1021s)]* God told us, starting with his wife, okay, what type of woman to get to be a wife if you're a man walking in God. God said that a shall not be your wife, and that woman, her lifestyle is whoredom. We watch her go from man after man after man after man. She put out pornography tapes, and he picks a woman who lives the lifestyle of a. And now he's saying in interviews with, from Fox, Tucker Carlson. Now you're complaining she's 40, she needs to stop showing her ass. That makes no sense, that makes absolutely no sense.
 
-**[1 Corinthians 7:29](/bible/1-corinthians/7#v29)**  *[[20:34](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=1234s)]*
+**[1 Corinthians 7:29](/bible/1-corinthians/7#v29)**  *[[20:48](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=1248s)]*
 
 > <sup>[29](/bible/1-corinthians/7#v29)</sup> But this I say, brethren, the time is short: it remaineth, that both they that have wives be as though they had none;
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 
 *[[29:55](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=1795s)]* And me, I'm not trying to figure him out. All I'm trying to do is go into the Bible and sort through the madness and give my people clarity. I keep hearing black people say stuff like he's a genius, he has an album coming out, he's getting just what he wants, he's getting everybody to talk about him. If this is what you have to do to sell music, that's a horrible way. You have to put your soul on the line and your life on display for the whole world to see to make money? That's horrible.
 
-**[Matthew 16:24-26](/bible/matthew/16#v24)**  *[[31:57](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=1917s)]*
+**[Matthew 16:24-26](/bible/matthew/16#v24)**  *[[32:18](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=1938s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - give in exchange: What's more important than your soul? A sneaker line, a TV show, your kids being destroyed, is that more important than your soul? You're making mockery of the word of God. Your church has nothing to do with the word of God.
 
 
-**[Revelation 22:18-19](/bible/revelation/22#v18)**  *[[44:36](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=2676s)]*
+**[Revelation 22:18-19](/bible/revelation/22#v18)**  *[[44:53](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=2693s)]*
 
 > <sup>[18](/bible/revelation/22#v18)</sup> For I testify unto every man that heareth the words of the prophecy of this book, If any man shall add unto these things, God shall add unto him the plagues that are written in this book:
 
@@ -84,7 +84,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - and out of the holy city: And there's a holy city that's about to be built. You will have no part in it, because this is your city right now. This evil city right now is what you're trying to entertain and uplift and glorify and make great again, with Donald Trump and all the other evil leaders of this earth. You talking about make America great again, when God has America slated to burn by fire? That's madness.
 
 
-**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[57:03](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=3423s)]*
+**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[57:30](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=3450s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - whose heart: Because man's heart have departed from the Lord. So this is a spiritual movement, and you people are here not because of me, not because I'm a great teacher. You're here because God moved you here, okay. You're here because the spirit of God is guiding you. Whenever you start hearing stuff from them old school Israelites, that's just someone who's terrified of the fact that you've awoken, so they think that they could bring that history up to distort your future.
 
 
-**[Matthew 16:26-28](/bible/matthew/16#v26)**  *[[1:02:00](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=3720s)]*
+**[Matthew 16:26-28](/bible/matthew/16#v26)**  *[[1:02:59](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=3779s)]*
 
 > <sup>[26](/bible/matthew/16#v26)</sup> For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul?
 
@@ -116,9 +116,9 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - There be some standing here, which shall not taste of death: And you know me, this is one of my favorite quotes. Some of you are not going to taste what it's like to die until the kingdom of God is established. That's how serious this is. Some of y'all think this is a game.
 
 
-*[[1:07:08](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=4028s)]* **Defcon 3** — Kanye said he's going to defend himself from Jewish people. Let me just explain something to you. Whoever you're talking about, that's your enemy, you have no defense against them. God put them in power on this earth. You just got a big mouth.
+*[[1:08:06](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=4086s)]* **Defcon 3** — Kanye said he's going to defend himself from Jewish people. Let me just explain something to you. Whoever you're talking about, that's your enemy, you have no defense against them. God put them in power on this earth. You just got a big mouth.
 
-**[2 Samuel 24:1-4](/bible/2-samuel/24#v1)**  *[[1:14:24](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=4464s)]*
+**[2 Samuel 24:1-4](/bible/2-samuel/24#v1)**  *[[1:15:09](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=4509s)]*
 
 > <sup>[1](/bible/2-samuel/24#v1)</sup> And again the anger of the Lord was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah.
 
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - the king's word prevailed: He was like, I don't care. I don't care if God knows a number and it's good with God, I want to know. Joab was trying to talk some sense into him. We know the real reason God was mad at the Israelites, so he moved the heart of a man, the king, the leader. So God can take man of position of power and make them do things that are harmful to you.
 
 
-**[2 Samuel 24:8-9](/bible/2-samuel/24#v8)**  *[[1:23:15](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=4995s)]*
+**[2 Samuel 24:8-9](/bible/2-samuel/24#v8)**  *[[1:23:06](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=4986s)]*
 
 > <sup>[8](/bible/2-samuel/24#v8)</sup> So when they had gone through all the land, they came to Jerusalem at the end of nine months and twenty days.
 >
@@ -160,7 +160,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - that drew the sword: Now you know how strong the army is.
 
 
-**[1 Chronicles 21:1](/bible/1-chronicles/21#v1)**  *[[1:24:26](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5066s)]*
+**[1 Chronicles 21:1](/bible/1-chronicles/21#v1)**  *[[1:24:46](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5086s)]*
 
 > <sup>[1](/bible/1-chronicles/21#v1)</sup> And Satan stood up against Israel, and provoked David to number Israel.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - provoked David to number Israel: A true leader that's aligned himself for God does not divulge that number. You do just what Joab said: God's eyes are upon the nation, only he needs to know how much, okay. But we have sins inside of us, and Satan knows it, so he'll set up conditions so that we carry out those sins. Because we read before it was God was angry at the Israelites and he let David do it, okay. God choose David, because God already knew that that was a lust inside of him.
 
 
-**[Luke 22:1-2](/bible/luke/22#v1)**  *[[1:30:45](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5445s)]*
+**[Luke 22:1-2](/bible/luke/22#v1)**  *[[1:31:06](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5466s)]*
 
 > <sup>[1](/bible/luke/22#v1)</sup> Now the feast of unleavened bread drew nigh, which is called the Passover.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - how they might kill him: Because everybody knew, as an Israelite, all the Israelites were going to be at the Passover. It was accustomed for everybody, three times in a year almost all the males come before the Lord, okay. So everybody knows we can't find Christ, but he's going to be here, because it's the Passover. That's why a lot of times we don't tell people where we're going or where we're going to be. Some of y'all talk too much.
 
 
-**[Mark 7:24](/bible/mark/7#v24)**  *[[1:32:52](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5572s)]*
+**[Mark 7:24](/bible/mark/7#v24)**  *[[1:33:31](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5611s)]*
 
 > <sup>[24](/bible/mark/7#v24)</sup> And from thence he arose, and went into the borders of Tyre and Sidon, and entered into an house, and would have no man know it: but he could not be hid.
 
@@ -193,7 +193,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - he could not be: But he was so famous somebody spotted him, okay. I have people say, oh, why you didn't tell me he was coming here?
 
 
-**[Luke 22:2-3](/bible/luke/22#v2)**  *[[1:38:08](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5888s)]*
+**[Luke 22:2-3](/bible/luke/22#v2)**  *[[1:38:27](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=5907s)]*
 
 > <sup>[2](/bible/luke/22#v2)</sup> And the chief priests and scribes sought how they might kill him; for they feared the people.
 
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - in judgment: A real leader is not going to speak words that go against the judgment of God. So that's important. If you look at someone in power, someone who can lead, someone who has the authority or can move the minds, they're not going to speak against the words of God.
 
 
-**[Lamentations 3:37-40](/bible/lamentations/3#v37)**  *[[1:49:45](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=6585s)]*
+**[Lamentations 3:37-40](/bible/lamentations/3#v37)**  *[[1:51:09](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=6669s)]*
 
 > <sup>[37](/bible/lamentations/3#v37)</sup> Who is he that saith, and it cometh to pass, when the Lord commandeth it not?
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - Let us search and try our ways, and turn again to the LORD: So at the end of the day, your job is to search if your way, your walk, is contrary to God, and turn back to him, because he controls your steps.
 
 
-**[Psalms 33:10-11](/bible/psalms/33#v10)**  *[[1:52:30](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=6750s)]*
+**[Psalms 33:10-11](/bible/psalms/33#v10)**  *[[1:52:58](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=6778s)]*
 
 > <sup>[10](/bible/psalms/33#v10)</sup> The Lord bringeth the counsel of the heathen to nought: he maketh the devices of the people of none effect.
 
@@ -253,7 +253,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - The counsel of the LORD: So I'm only excited about what God says, because his counsel stands forever, and if you deviate from what he has to say, things will not go your way.
 
 
-**[Job 12:16-20](/bible/job/12#v16)**  *[[1:55:36](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=6936s)]*
+**[Job 12:16-20](/bible/job/12#v16)**  *[[1:56:41](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7001s)]*
 
 > <sup>[16](/bible/job/12#v16)</sup> With him is strength and wisdom: the deceived and the deceiver are his.
 
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - He removeth away the speech: Because some of you are thirsty. God will remove away the speech of the thirsty, so that you don't hear the right words. You're thirsty to hear the right thing, and he will remove speech so that you remain thirsty.
 
 
-**[Amos 8:11-12](/bible/amos/8#v11)**  *[[1:58:51](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7131s)]*
+**[Amos 8:11-12](/bible/amos/8#v11)**  *[[2:00:02](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7202s)]*
 
 > <sup>[11](/bible/amos/8#v11)</sup> Behold, the days come, saith the Lord God, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the Lord:
 
@@ -297,7 +297,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - and shall not find it: You're not gonna find it. Y'all think I'm making this up? Christ gave the same analogy with the ten virgins. When they realize that Christ was coming, they started asking the other ones for some oil, and they said no, no, no, you need to go and get your own oil, because he wasn't paying attention when this truth was coming out.
 
 
-**[Job 12:20-22](/bible/job/12#v20)**  *[[2:05:15](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7515s)]*
+**[Job 12:20-22](/bible/job/12#v20)**  *[[2:05:47](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7547s)]*
 
 > <sup>[20](/bible/job/12#v20)</sup> He removeth away the speech of the trusty, and taketh away the understanding of the aged.
 
@@ -318,7 +318,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - the shadow of death: Because a lot of y'all die in ignorance. You die in darkness, okay. These classes are to preserve your life and to keep you from dying, and not to let you follow ignorant men. Kanye has nothing to do to better your life. Nothing that comes out his mouth will be for the betterment of your life.
 
 
-**[Lamentations 4:16-19](/bible/lamentations/4#v16)**  *[[2:09:42](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7782s)]*
+**[Lamentations 4:16-19](/bible/lamentations/4#v16)**  *[[2:10:24](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=7824s)]*
 
 > <sup>[16](/bible/lamentations/4#v16)</sup> The anger of the Lord hath divided them; he will no more regard them: they respected not the persons of the priests, they favoured not the elders.
 
@@ -355,11 +355,11 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 
 *[[2:29:25](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=8965s)]* **In The News: Kanye West: "With the KKK."** — The Ku Klux Klan was set up when slaves were released, to restrict the black slaves' movements. I'm just translating what he's saying to the white man, and I'm bringing out the way it was supposed to be brought out.
 
-*[[2:29:30](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=8970s)]* **In The News: Kanye West: "The Jew population, when I say Jew."** — I'm saying the people of the Bible are from the tribe of Judah. The word Jew is short for Judah, one of the 12 tribes of Israel, okay. Christ, it tells you in Hebrews that it is evident that our Lord sprang from the tribe of Judah. The Bible describes Christ's skin as so dark it looked like he was burned in a furnace. The Bible describes him as a black man.
+*[[2:29:49](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=8989s)]* **In The News: Kanye West: "The Jew population, when I say Jew."** — I'm saying the people of the Bible are from the tribe of Judah. The word Jew is short for Judah, one of the 12 tribes of Israel, okay. Christ, it tells you in Hebrews that it is evident that our Lord sprang from the tribe of Judah. The Bible describes Christ's skin as so dark it looked like he was burned in a furnace. The Bible describes him as a black man.
 
-*[[2:31:03](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9063s)]* **In The News: Kanye West: "Lost tribes of Judah."** — Because he's saying stuff from his celebrity and from his status, but he's not bringing clarity. We don't need him to speak. They're going to make mockery of him, and he already looks crazy and sound crazy. He's not a credible source. He's a voice that's being used, but he's not a credible source. So we're going to bring some clarity. He talked about the lost tribes. Let's see where the Bible documents that.
+*[[2:31:08](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9068s)]* **In The News: Kanye West: "Lost tribes of Judah."** — Because he's saying stuff from his celebrity and from his status, but he's not bringing clarity. We don't need him to speak. They're going to make mockery of him, and he already looks crazy and sound crazy. He's not a credible source. He's a voice that's being used, but he's not a credible source. So we're going to bring some clarity. He talked about the lost tribes. Let's see where the Bible documents that.
 
-**[Matthew 10:5-6](/bible/matthew/10#v5)**  *[[2:32:00](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9120s)]*
+**[Matthew 10:5-6](/bible/matthew/10#v5)**  *[[2:32:02](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9122s)]*
 
 > <sup>[5](/bible/matthew/10#v5)</sup> These twelve Jesus sent forth, and commanded them, saying, Go not into the way of the Gentiles, and into any city of the Samaritans enter ye not:
 
@@ -374,11 +374,11 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - But go rather to the lost sheep of the house of Israel: How did they become lost? Through slavery. When you read in the beginning of the Bible, they were enslaved by the Egyptians, the Assyrians, the Babylonians, the Persians, the Medes, the Greeks, and the New Testament, the Romans. Christ said to go and find them. How did they get lost? Because when a nation enslaves you, they change you and rename you. They change your language, they change your names, they change your heritage, they change the way you dress. Just like when black people were enslaved and they were put in chains, they were not allowed to evolve as a people. They couldn't read, they couldn't write.
 
 
-*[[2:34:24](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9264s)]* **In The News: Kanye West, played again: "To control the Jew population."** — So make sure that black woman kill their babies. That's what Planned Parenthood is set up for, and that's why they encourage sex, they encourage promiscuity, and they encourage abortions.
+*[[2:34:31](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9271s)]* **In The News: Kanye West, played again: "To control the Jew population."** — So make sure that black woman kill their babies. That's what Planned Parenthood is set up for, and that's why they encourage sex, they encourage promiscuity, and they encourage abortions.
 
-*[[2:34:30](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9270s)]* **In The News: Kanye West: "Lost tribes of Judah."** — And how were they lost? Read your Bible. God said that he would disrupt their lives. Because God turned his back on the Israelites for their disobedience, so let's prove it with the word of God.
+*[[2:34:48](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9288s)]* **In The News: Kanye West: "Lost tribes of Judah."** — And how were they lost? Read your Bible. God said that he would disrupt their lives. Because God turned his back on the Israelites for their disobedience, so let's prove it with the word of God.
 
-**[Deuteronomy 32:16-22](/bible/deuteronomy/32#v16)**  *[[2:35:50](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9350s)]*
+**[Deuteronomy 32:16-22](/bible/deuteronomy/32#v16)**  *[[2:35:58](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9358s)]*
 
 > <sup>[16](/bible/deuteronomy/32#v16)</sup> They provoked him to jealousy with strange gods, with abominations provoked they him to anger.
 
@@ -435,14 +435,14 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 
 *[[2:45:05](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=9905s)]* But you're worried about the stupid Kanye West, who don't know. He don't have no power to go Defcon 3 or nobody. He's just running his mouth in ignorance. Now while he's talking his foolishness, that gives us a platform to address the stupidity that's coming out of his mouth, and show him, yes, what he's speaking he should not be speaking.
 
-**[Psalms 71:2](/bible/psalms/71#v2)**  *[[2:47:01](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=10021s)]*
+**[Psalms 71:2](/bible/psalms/71#v2)**  *[[2:47:40](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=10060s)]*
 
 > <sup>[2](/bible/psalms/71#v2)</sup> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.
 
 - Deliver me in thy righteousness: Okay, will only be delivered by righteousness in the eyes of God, not according to our big black mouths, okay. And that's what these classes are for, to instruct you in righteousness, not to talk about we're going to do anything to any white people or any Jews. At the end of the day, God is going to get his way, and God is going to right the wrongs of the things that's happening on this earth.
 
 
-**[Leviticus 19:30](/bible/leviticus/19#v30)**  *[[3:02:26](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=10946s)]*
+**[Leviticus 19:30](/bible/leviticus/19#v30)**  *[[3:03:00](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=10980s)]*
 
 > <sup>[30](/bible/leviticus/19#v30)</sup> Ye shall keep my sabbaths, and reverence my sanctuary: I am the Lord.
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - reverence my sanctuary: And we reverence the sanctuary. We come together on the day of the Sabbath to learn about the scriptures. That's what you should be doing on the Sabbath day.
 
 
-**[2 Esdras 14:44-48](/bible/2-esdras/14#v44)**  *[[3:06:14](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=11174s)]*
+**[2 Esdras 14:44-48](/bible/2-esdras/14#v44)**  *[[3:06:24](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=11184s)]*
 
 > <sup>[44](/bible/2-esdras/14#v44)</sup> In forty days they wrote two hundred and four books.
 
@@ -472,7 +472,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 > <sup>[48](/bible/2-esdras/14#v48)</sup> And I did so.
 
 
-**[Wisdom of Solomon 1:4-5](/bible/wisdom-of-solomon/1#v4)**  *[[3:10:05](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=11405s)]*
+**[Wisdom of Solomon 1:4-5](/bible/wisdom-of-solomon/1#v4)**  *[[3:10:23](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=11423s)]*
 
 > <sup>[4](/bible/wisdom-of-solomon/1#v4)</sup> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.
 
@@ -487,7 +487,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - will flee deceit: At the end of the day, we all have to stand before the judgment seat of Christ, and we're going to see who's right and who's wrong.
 
 
-**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[3:22:02](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=12122s)]*
+**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[3:22:35](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=12155s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 
@@ -500,21 +500,21 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - out of my mouth: God says he will dismiss you if you're not clear on where you stand in this truth. Nobody should be confused.
 
 
-**[Exodus 20:3](/bible/exodus/20#v3)**  *[[3:34:15](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=12855s)]*
+**[Exodus 20:3](/bible/exodus/20#v3)**  *[[3:34:17](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=12857s)]*
 
 > <sup>[3](/bible/exodus/20#v3)</sup> Thou shalt have no other gods before me.
 
 - Thou shalt have no other gods before me: This is what the sin that Eve committed, because Satan told her she could be a God, and there is only one God. So that's the sin she committed.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:36:10](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=12970s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:36:55](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13015s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
 - defiled with women: Meaning physically a woman could defile you, like what happened with Adam. Adam was physically defiled by Eve. And how did Eve defile Adam? With his love that he had for her. He reverenced her above God, and he took the information that she had, that she got from the devil, and he followed it.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[3:36:40](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13000s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[3:37:51](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13071s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -523,7 +523,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - he shall rule over: And he's gonna lead your steps, because of how easy it was for her to hand her life over, her soul over to Satan. Now that's why we tell you, woman, only be with a man of God, because a man of God is not going to mislead you or mistreat you.
 
 
-**[1 John 4:1](/bible/1-john/4#v1)**  *[[3:39:20](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13160s)]*
+**[1 John 4:1](/bible/1-john/4#v1)**  *[[3:39:48](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13188s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -536,7 +536,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 - because many false prophets are gone out into the world: And that's why we say we're not joining with every camp, because the Bible says many false prophets are gone into the world. No one false prophet, many false prophets. He said many. There's going to be a lot of them. Don't listen to everybody with a Bible in their hand.
 
 
-**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[3:42:59](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13379s)]*
+**[Isaiah 4:1](/bible/isaiah/4#v1)**  *[[3:43:51](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13431s)]*
 
 > <sup>[1](/bible/isaiah/4#v1)</sup> And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.
 
@@ -560,7 +560,7 @@ tags: ["IUIC in the ClassRoom", "anger", "deceit", "satan", "the-word"]
 
 ## In Closing
 
-*[[3:50:46](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13846s)]* This class was to let any other black celebrity that comes into this understanding be mindful how they speak. So we're gonna end the class. Most High in Christ blessed you. Happy Sabbath, my brothers, my sisters, my family. I love you guys. Thank you for tuning in, thank you for being with me, thank you for listening.
+*[[3:52:09](https://www.youtube.com/watch?v=nJf-OZ10R1o&t=13929s)]* This class was to let any other black celebrity that comes into this understanding be mindful how they speak. So we're gonna end the class. Most High in Christ blessed you. Happy Sabbath, my brothers, my sisters, my family. I love you guys. Thank you for tuning in, thank you for being with me, thank you for listening.
 
 ---
 

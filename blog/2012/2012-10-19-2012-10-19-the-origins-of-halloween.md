@@ -18,18 +18,18 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 
 ## Introduction
 
-*[[1:00](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=60s)]* Today's topic: the ancient holiday of Halloween. A lot of you at home celebrate Halloween and say it's for the children, it's just trick-or-treating, there's nothing evil or malicious about it. Hallow means holy, and the 'een' refers to Eve: holy Eve. It was a Celtic holiday of the Middle Ages, in honor of the lord of the dead, Sam Hayne, brought all the way up till today with slight changes, but the root of it all is still evil, still demonic. Where do the jack-o'-lantern, the witch with her broomstick, the black cat and trick or treat come from, and why do your children dress up as goblins, ghouls and superheroes?
+*[[1:09](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=69s)]* Today's topic: the ancient holiday of Halloween. A lot of you at home celebrate Halloween and say it's for the children, it's just trick-or-treating, there's nothing evil or malicious about it. Hallow means holy, and the 'een' refers to Eve: holy Eve. It was a Celtic holiday of the Middle Ages, in honor of the lord of the dead, Sam Hayne, brought all the way up till today with slight changes, but the root of it all is still evil, still demonic. Where do the jack-o'-lantern, the witch with her broomstick, the black cat and trick or treat come from, and why do your children dress up as goblins, ghouls and superheroes?
 
 ## Scriptures Opened
 
-**[John 8:32](/bible/john/8#v32)**  *[[1:00](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=60s)]*
+**[John 8:32](/bible/john/8#v32)**  *[[1:18](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=78s)]*
 
 > <sup>[32](/bible/john/8#v32)</sup> And ye shall know the truth, and the truth shall make you free.
 
 - Black man, black woman, Latin man and Latin woman, if you want to be set free you must believe the truth of this Bible: that you're the Israelites, and Christ came and died for you only, and is coming to return to deliver you from the hands of your captives.
 
 
-**[Deuteronomy 32:17](/bible/deuteronomy/32#v17)**  *[[5:31](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=331s)]*
+**[Deuteronomy 32:17](/bible/deuteronomy/32#v17)**  *[[6:12](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=372s)]*
 
 > <sup>[17](/bible/deuteronomy/32#v17)</sup> They sacrificed unto devils, not to God; to gods whom they knew not, to new gods that came newly up, whom your fathers feared not.
 
@@ -44,7 +44,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 - A lot of you phony black and Latino Christians, that's what you do: you send your children door to door knocking on the door and saying trick or treat.
 
 
-**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[7:56](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=476s)]*
+**[Isaiah 29:15-16](/bible/isaiah/29#v15)**  *[[8:10](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=490s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 > <sup>[16](/bible/isaiah/29#v16)</sup> Surely your turning of things upside down shall be esteemed as the potter’s clay: for shall the work say of him that made it, He made me not? or shall the thing framed say of him that framed it, He had no understanding?
 
 
-**[Leviticus 18:21](/bible/leviticus/18#v21)**  *[[11:43](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=703s)]*
+**[Leviticus 18:21](/bible/leviticus/18#v21)**  *[[12:23](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=743s)]*
 
 > <sup>[21](/bible/leviticus/18#v21)</sup> And thou shalt not let any of thy seed pass through the fire to Molech, neither shalt thou profane the name of thy God: I am the Lord.
 
@@ -78,9 +78,9 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 - People dress up like goblins and ghouls and monsters to ward off evil spirits. By dressing up in those costumes you gave homage to those false gods and demons and wanted their protection and not harm.
 
 
-*[[14:13](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=853s)]* **In The News: A clip from *Justice League: The New Frontier*** — The origin behind all these superheroes: the ancient gods of Greece and Rome and Egypt still exist, only today they wear Spandex and capes. They come from ancient false gods, which were really demons, and you dress little Johnny up as the Flash, Spiderman, Batman.
+*[[14:19](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=859s)]* **In The News: A clip from *Justice League: The New Frontier*** — The origin behind all these superheroes: the ancient gods of Greece and Rome and Egypt still exist, only today they wear Spandex and capes. They come from ancient false gods, which were really demons, and you dress little Johnny up as the Flash, Spiderman, Batman.
 
-**[Exodus 22:18](/bible/exodus/22#v18)**  *[[14:13](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=853s)]*
+**[Exodus 22:18](/bible/exodus/22#v18)**  *[[15:13](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=913s)]*
 
 > <sup>[18](/bible/exodus/22#v18)</sup> Thou shalt not suffer a witch to live.
 
@@ -91,7 +91,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 - The witch always has a big nose and the big pointed black hat. It's called the cone of power, the pinnacle of power: the bigger the cone on her head, the more powerful that witch is. Today they show you a witch looking like a cartoon character with funny music behind it, so you go, oh, isn't that cute, like the show Charmed, where three witches are like superheroes, or That's So Raven.
 
 
-**[Deuteronomy 18:10-12](/bible/deuteronomy/18#v10)**  *[[15:25](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=925s)]*
+**[Deuteronomy 18:10-12](/bible/deuteronomy/18#v10)**  *[[16:02](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=962s)]*
 
 > <sup>[10](/bible/deuteronomy/18#v10)</sup> There shall not be found among you any one that maketh his son or his daughter to pass through the fire, or that useth divination, or an observer of times, or an enchanter, or a witch,
 
@@ -190,7 +190,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 > <sup>[22](/bible/acts/16#v22)</sup> And the multitude rose up together against them: and the magistrates rent off their clothes, and commanded to beat them.
 
 
-**[Acts 19:13-20](/bible/acts/19#v13)**  *[[31:14](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=1874s)]*
+**[Acts 19:13-20](/bible/acts/19#v13)**  *[[31:57](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=1917s)]*
 
 > <sup>[13](/bible/acts/19#v13)</sup> Then certain of the vagabond Jews, exorcists, took upon them to call over them which had evil spirits the name of the Lord Jesus, saying, We adjure you by Jesus whom Paul preacheth.
 >
@@ -221,7 +221,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 - Many of them used curious arts, witchcraft, and celebrated holidays like you're about to celebrate Halloween, a day of the devil in honor of Sam Hayne. They burned their books before all men, showing everybody that they repented in the name of the Lord Jesus Christ and his father the most high God. That's what's required of you, brothers and sisters. Those books were worth 50,000 pieces of silver; they paid top dollar for those books of witchcraft and got rid of them, because they wanted the Bible, to learn their history and what was required of them.
 
 
-**[Deuteronomy 10:12-13](/bible/deuteronomy/10#v12)**  *[[39:36](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=2376s)]*
+**[Deuteronomy 10:12-13](/bible/deuteronomy/10#v12)**  *[[40:07](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=2407s)]*
 
 > <sup>[12](/bible/deuteronomy/10#v12)</sup> And now, Israel, what doth the Lord thy God require of thee, but to fear the Lord thy God, to walk in all his ways, and to love him, and to serve the Lord thy God with all thy heart and with all thy soul,
 >
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 - For thy good: you want a lucky charm, you got the rabbit's foot, the four-leaf clover. You foolish Israelites, if you want good in your life, keep the commandments.
 
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[44:16](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=2656s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[44:29](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=2669s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -263,7 +263,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
     It wasn't just for them, because all Israel shall be a nation of priests.
 
 
-**[Zephaniah 1:8](/bible/zephaniah/1#v8)**  *[[49:05](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=2945s)]*
+**[Zephaniah 1:8](/bible/zephaniah/1#v8)**  *[[49:27](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=2967s)]*
 
 > <sup>[8](/bible/zephaniah/1#v8)</sup> And it shall come to pass in the day of the Lord’s sacrifice, that I will punish the princes, and the king’s children, and all such as are clothed with strange apparel.
 
@@ -276,7 +276,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 - God don't care about little Tyrone, little Tracy dressing up like goblins and ghouls and warlocks: he's going to punish the children and all such as are clothed with strange apparel. Trick or treat, give me something good to eat, dressed up like Batman and Spiderman, witches and warlocks, prostitutes and pimps: what the hell is going on with you? You better repent and hear and heed the words of the most high God.
 
 
-**[2 Corinthians 6:16-18](/bible/2-corinthians/6#v16)**  *[[50:38](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3038s)]*
+**[2 Corinthians 6:16-18](/bible/2-corinthians/6#v16)**  *[[51:10](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3070s)]*
 
 - The woman who says she repented, we can't dress up little Johnny like witches and warlocks no more: sister, that's good, but do you wear men's apparel? Because that's strange too; you got to come out of that.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 > <sup>[18](/bible/2-corinthians/6#v18)</sup> And will be a Father unto you, and ye shall be my sons and daughters, saith the Lord Almighty.
 
 
-**[Revelation 18:4](/bible/revelation/18#v4)**  *[[52:56](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3176s)]*
+**[Revelation 18:4](/bible/revelation/18#v4)**  *[[53:27](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3207s)]*
 
 > <sup>[4](/bible/revelation/18#v4)</sup> And I heard another voice from heaven, saying, Come out of her, my people, that ye be not partakers of her sins, and that ye receive not of her plagues.
 
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
     He sees in the spirit Babylon being destroyed. The United States of America is the modern name for Babylon the great; Babylon the great is the spiritual name God gave this country.
 
 
-**[Revelation 18:21-23](/bible/revelation/18#v21)**  *[[55:25](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3325s)]*
+**[Revelation 18:21-23](/bible/revelation/18#v21)**  *[[55:48](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3348s)]*
 
 > <sup>[21](/bible/revelation/18#v21)</sup> And a mighty angel took up a stone like a great millstone, and cast it into the sea, saying, Thus with violence shall that great city Babylon be thrown down, and shall be found no more at all.
 >
@@ -333,7 +333,7 @@ tags: ["IUIC in the ClassRoom", "angels", "women"]
 
 ## In Closing
 
-*[[56:54](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3414s)]* So America deals in sorcery. America was established by Freemasons; all that is sorcery. We're going to go real in depth on another episode, so you brothers and sisters stay tuned, and record these shows.
+*[[57:28](https://www.youtube.com/watch?v=fnuC_xS6tcg&t=3448s)]* So America deals in sorcery. America was established by Freemasons; all that is sorcery. We're going to go real in depth on another episode, so you brothers and sisters stay tuned, and record these shows.
 
 ## Announcements & References
 

@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 
 ## Scriptures Opened
 
-**[Ezekiel 37:1-8](/bible/ezekiel/37#v1)**  *[[0:20](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=20s)]*
+**[Ezekiel 37:1-8](/bible/ezekiel/37#v1)**  *[[0:21](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=21s)]*
 
 > <sup>[1](/bible/ezekiel/37#v1)</sup> The hand of the Lord was upon me, and carried me out in the spirit of the Lord, and set me down in the midst of the valley which was full of bones,
 >
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
     The man that wanders out of the way of understanding remains in the congregation of the dead: following white supremacy and calling it Christianity, or following the Arabs and calling it Islam, is wandering out of it.
 
 
-**[Revelation 11:8-10](/bible/revelation/11#v8)**  *[[3:09](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=189s)]*
+**[Revelation 11:8-10](/bible/revelation/11#v8)**  *[[3:15](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=195s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 >
@@ -75,7 +75,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 - The three days and a half the nations stare at the dead bodies is 350 years, and the rejoicing and sending of gifts one to another is Christmas, the day of our destruction: we were the gifts, and Pope Nicholas V, the pope who set up the transatlantic slave trade and enslaved the black Jews they call Moors, is what the holiday is about.
 
 
-**[2 Chronicles 25:11-12](/bible/2-chronicles/25#v11)**  *[[6:53](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=413s)]*
+**[2 Chronicles 25:11-12](/bible/2-chronicles/25#v11)**  *[[7:24](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=444s)]*
 
 > <sup>[11](/bible/2-chronicles/25#v11)</sup> And Amaziah strengthened himself, and led forth his people, and went to the valley of salt, and smote of the children of Seir ten thousand.
 >
@@ -90,7 +90,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 - Then the commandments were broken and the captivity turned the other way, and they will never teach us the true history the Bible carries.
 
 
-**[John 6:63](/bible/john/6#v63)**  *[[9:18](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=558s)]*
+**[John 6:63](/bible/john/6#v63)**  *[[9:30](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=570s)]*
 
 > <sup>[63](/bible/john/6#v63)</sup> It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.
 
@@ -111,7 +111,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
     The law endures for ever: all that keep it come to life, and such as leave it shall die.
 
 
-**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[10:47](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=647s)]*
+**[Ezekiel 37:9-10](/bible/ezekiel/37#v9)**  *[[10:50](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=650s)]*
 
 > <sup>[9](/bible/ezekiel/37#v9)</sup> Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord God; Come from the four winds, O breath, and breathe upon these slain, that they may live.
 >
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 - What stands up when the breath enters is an exceeding great army, not a congregation.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[12:13](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=733s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[14:16](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=856s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 - What they are worried about is purple and gold, the brothers out teaching identity and the commandments, not the man on the street with his pants below his butt and not the camps that change their doctrine from today to tomorrow, one of them with men in it playing with each other and another telling people not to listen to James or Paul.
 
 
-**[Ezekiel 37:11](/bible/ezekiel/37#v11)**  *[[14:54](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=894s)]*
+**[Ezekiel 37:11](/bible/ezekiel/37#v11)**  *[[14:56](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=896s)]*
 
 > <sup>[11](/bible/ezekiel/37#v11)</sup> Then he said unto me, Son of man, these bones are the whole house of Israel: behold, they say, Our bones are dried, and our hope is lost: we are cut off for our parts.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 - Their own words are that their bones are dried and their hope is lost and they are cut off for their part; that is the condition the breath is sent into.
 
 
-**[Ephesians 2:12-14](/bible/ephesians/2#v12)**  *[[15:15](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=915s)]*
+**[Ephesians 2:12-14](/bible/ephesians/2#v12)**  *[[15:36](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=936s)]*
 
 > <sup>[12](/bible/ephesians/2#v12)</sup> That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:
 >
@@ -172,11 +172,11 @@ tags: ["IUIC in the ClassRoom", "christ", "false-religion", "islam-arabs", "purp
 - The split into two kingdoms is not repaired in the promise, it is ended: no more two nations, never divided again at all.
 
 
-*[[17:55](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=1075s)]* **In The News: the Israel United in Christ nation video, which the class stood for** — The nation in motion: the prophets moving across the earth, the Sabbath kept as one, the trials from the stones in Kenya to the hatred in Montana, and the message unchanged in every nation under heaven.
+*[[17:22](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=1042s)]* **In The News: the Israel United in Christ nation video, which the class stood for** — The nation in motion: the prophets moving across the earth, the Sabbath kept as one, the trials from the stones in Kenya to the hatred in Montana, and the message unchanged in every nation under heaven.
 
 ## In Closing
 
-*[[17:53](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=1073s)]* That is the same thing Paul said in Ephesians 2, who hath made both one, and he got it from Ezekiel. Everybody stand up.
+*[[17:37](https://www.youtube.com/watch?v=ZiwI9Yiq9cA&t=1057s)]* That is the same thing Paul said in Ephesians 2, who hath made both one, and he got it from Ezekiel. Everybody stand up.
 
 ---
 

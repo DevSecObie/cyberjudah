@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 
 ## Introduction
 
-*[[7:16](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=436s)]* Shalom, brothers. Shalom sisters. Happy Sabbath to all of you. I'm going to teach 3:00 class today.
+*[[8:04](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=484s)]* Shalom, brothers. Shalom sisters. Happy Sabbath to all of you. I'm going to teach 3:00 class today.
 
 ## Scriptures Opened
 
-**[Sirach 2:1-10](/bible/sirach/2#v1)**  *[[8:36](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=516s)]*
+**[Sirach 2:1-10](/bible/sirach/2#v1)**  *[[9:01](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=541s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -80,7 +80,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - or whom did he ever despise, that called upon him?: I've been asking Most High for a husband. Maybe there's something in you you need to check. You've been praying for a wife but you got no money saved. You been praying for a husband, but sister, your spirit is not right.
 
 
-**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[17:49](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1069s)]*
+**[Hebrews 11:1](/bible/hebrews/11#v1)**  *[[18:37](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1117s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - the evidence of things not seen: It's the evidence of things not seen. We're going to come back to Hebrews later on.
 
 
-**[2 Corinthians 5:7-8](/bible/2-corinthians/5#v7)**  *[[18:43](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1123s)]*
+**[2 Corinthians 5:7-8](/bible/2-corinthians/5#v7)**  *[[19:16](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1156s)]*
 
 > <sup>[7](/bible/2-corinthians/5#v7)</sup> (For we walk by faith, not by sight:)
 
@@ -100,7 +100,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 > <sup>[8](/bible/2-corinthians/5#v8)</sup> We are confident, I say, and willing rather to be absent from the body, and to be present with the Lord.
 
 
-**[Romans 10:17-18](/bible/romans/10#v17)**  *[[19:46](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1186s)]*
+**[Romans 10:17-18](/bible/romans/10#v17)**  *[[20:33](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1233s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 
@@ -113,7 +113,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and their words unto the ends of the world: Some of you, your parents in the death bed, they tell you get out of here with that black Jesus thing. And you want to convince yourself, oh, she's with Most High right now. No, she's not. I'm going to tell you plainly, no, she's not. She's asleep waiting for judgment.
 
 
-**[Matthew 17:20](/bible/matthew/17#v20)**  *[[24:00](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1440s)]*
+**[Matthew 17:20](/bible/matthew/17#v20)**  *[[24:23](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1463s)]*
 
 > <sup>[20](/bible/matthew/17#v20)</sup> And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and nothing shall be impossible unto you: Nothing. Brothers, we moving in a position where you're going to see somebody's going to do miracles. Remember, Christ said, greater work we shall do. As we go into this class, I want you to think about this scripture right here, because the whole class is based on this scripture right here.
 
 
-**[Ephesians 2:8-9](/bible/ephesians/2#v8)**  *[[26:36](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1596s)]*
+**[Ephesians 2:8-9](/bible/ephesians/2#v8)**  *[[27:03](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1623s)]*
 
 > <sup>[8](/bible/ephesians/2#v8)</sup> For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
 
@@ -139,7 +139,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - lest any man should boast: So we only going to get the kingdom through faith in Christ. Not through animal sacrifice. Through faith in Christ. Because now Christ become that perfect sacrifice. Now we don't have to sacrifice animals no more. So to prove that, let's prove that.
 
 
-**[Acts 13:38-39](/bible/acts/13#v38)**  *[[27:44](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1664s)]*
+**[Acts 13:38-39](/bible/acts/13#v38)**  *[[28:08](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1688s)]*
 
 > <sup>[38](/bible/acts/13#v38)</sup> Be it known unto you therefore, men and brethren, that through this man is preached unto you the forgiveness of sins:
 
@@ -152,7 +152,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - from which ye could not be justified by the law of Moses: Under Christ, Christ give us a way where we can repent. Under the law of Moses, I can guarantee you, maybe 5% of us will be sit here today, 95% be dead. But guess what? Under Christ, these same sisters, these same brothers, they have a chance to repent. It's called a second chance.
 
 
-**[Hebrews 11:1-6](/bible/hebrews/11#v1)**  *[[29:54](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1794s)]*
+**[Hebrews 11:1-6](/bible/hebrews/11#v1)**  *[[30:36](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=1836s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 >
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and that he is a rewarder of them that diligently seek him: If you sit here right now or you online, you not going through nothing, that mean you might not be an Israelite. Damn, you might want to check your DNA. That doesn't mean we got to give up. As a matter of fact, we got to be more faithful than ever.
 
 
-**[James 1:6](/bible/james/1#v6)**  *[[42:10](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=2530s)]*
+**[James 1:6](/bible/james/1#v6)**  *[[43:08](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=2588s)]*
 
 > <sup>[6](/bible/james/1#v6)</sup> But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed.
 
@@ -198,7 +198,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - For he that wavereth is like a wave of the sea driven with the wind and tossed: Some of you go, maybe let me call my old ex. Some of you sisters, you forgot why he become your ex in the first place. You forgot. Why? Because you lose patience. You don't have faith. You don't have no patience to wait on Most High God to answer your prayers.
 
 
-**[James 1:2-4](/bible/james/1#v2)**  *[[49:15](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=2955s)]*
+**[James 1:2-4](/bible/james/1#v2)**  *[[49:32](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=2972s)]*
 
 > <sup>[2](/bible/james/1#v2)</sup> My brethren, count it all joy when ye fall into divers temptations;
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - that ye may be perfect and entire: We telling you that blood right there, that's a violent brother. Leave him alone until he know how to control that. You go with him. Now he beating up on you. We try to treat you like our blood daughters. But like I always said, we only can help you if you allow us to help you.
 
 
-**[Romans 5:3-4](/bible/romans/5#v3)**  *[[55:44](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3344s)]*
+**[Romans 5:3-4](/bible/romans/5#v3)**  *[[56:28](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3388s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and experience, hope: Hope. What is that hope? Our hope, brothers, in Most High. That's where our hope.
 
 
-**[John 16:33](/bible/john/16#v33)**  *[[56:46](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3406s)]*
+**[John 16:33](/bible/john/16#v33)**  *[[57:44](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3464s)]*
 
 > <sup>[33](/bible/john/16#v33)</sup> These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - I have overcome the world: The same way Christ overcome, because Christ come in this flesh to be a perfect example for us. The apostles overcome, Paul overcome, our forefathers overcome. Guess what, brothers? We must overcome, too. Everybody's not going to have the same trial. Through my trial, you're going to gain strength from it. That's what I want to talk about today. We going to gain strength.
 
 
-**[Psalms 34:17-19](/bible/psalms/34#v17)**  *[[58:39](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3519s)]*
+**[Psalms 34:17-19](/bible/psalms/34#v17)**  *[[59:54](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3594s)]*
 
 > <sup>[17](/bible/psalms/34#v17)</sup> The righteous cry, and the Lord heareth, and delivereth them out of all their troubles.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - but the Lord delivereth him out of them all: When you going through things, that's when you get closer to the body. You don't separate, because when you separate, that's when Satan got a chance to play with you. When you going through things, that's when you pray harder.
 
 
-**[James 5:14-15](/bible/james/5#v14)**  *[[1:03:02](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3782s)]*
+**[James 5:14-15](/bible/james/5#v14)**  *[[1:03:23](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3803s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -281,7 +281,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and if he have committed sins, they shall be forgiven him: So how are we going to pray for each other if we're not around each other? That make no sense. You're supposed to come up and say, Deac, can you keep me in prayer? Not one time did we ever say no. Because it's scriptural.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[1:05:00](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3900s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[1:05:23](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=3923s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -298,7 +298,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - that ye may be able to bear it: That you may be able to do what? Bear it. You strong enough to bear it. That's what he's saying.
 
 
-**[2 Corinthians 12:9-10](/bible/2-corinthians/12#v9)**  *[[1:09:53](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4193s)]*
+**[2 Corinthians 12:9-10](/bible/2-corinthians/12#v9)**  *[[1:11:10](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4270s)]*
 
 > <sup>[9](/bible/2-corinthians/12#v9)</sup> And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.
 
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - Therefore I take pleasure in infirmities: Paul say I take pleasure. Whatever I'm going through, I take pleasure in it. I remember Deacon went through this. He beat it. I can go through it too. We look at each other as an example.
 
 
-**[1 Peter 4:12-13](/bible/1-peter/4#v12)**  *[[1:13:39](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4419s)]*
+**[1 Peter 4:12-13](/bible/1-peter/4#v12)**  *[[1:13:59](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4439s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -326,9 +326,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - inasmuch as ye are partakers of Christ's sufferings: When your judgment come, do not say, oh, I didn't do nothing wrong. No, you're doing something wrong. You need to repent. Go to Most High and repent.
 
 
-*[[1:16:32](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4592s)]* **In The News: Four motivational videos: "Don't give up. You went through every difficult moment and you still here." "This might be the moment that breaks you." "When times get tough, just remember how far you have come." "Life hurts and the battle chooses you."** — Stay in the fight, brothers.
+*[[1:16:56](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4616s)]* **In The News: Four motivational videos: "Don't give up. You went through every difficult moment and you still here." "This might be the moment that breaks you." "When times get tough, just remember how far you have come." "Life hurts and the battle chooses you."** — Stay in the fight, brothers.
 
-**[2 Samuel 12:1-8](/bible/2-samuel/12#v1)**  *[[1:23:02](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=4982s)]*
+**[2 Samuel 12:1-8](/bible/2-samuel/12#v1)**  *[[1:23:32](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5012s)]*
 
 > <sup>[1](/bible/2-samuel/12#v1)</sup> And the Lord sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor.
 
@@ -353,14 +353,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 > <sup>[8](/bible/2-samuel/12#v8)</sup> And I gave thee thy master’s house, and thy master’s wives into thy bosom, and gave thee the house of Israel and of Judah; and if that had been too little, I would moreover have given unto thee such and such things.
 
 
-**[2 Samuel 12:12](/bible/2-samuel/12#v12)**  *[[1:25:01](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5101s)]*
+**[2 Samuel 12:12](/bible/2-samuel/12#v12)**  *[[1:25:44](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5144s)]*
 
 > <sup>[12](/bible/2-samuel/12#v12)</sup> For thou didst it secretly: but I will do this thing before all Israel, and before the sun.
 
 - but I will do this thing before all Israel: So God promised David he's going to bring judgment to his house. You guys remember his son turn against him, try to kill him. One of his son have sex with his daughter. All these evil Most High God bring to David. But we're going to read about one of them.
 
 
-**[2 Samuel 12:14-22](/bible/2-samuel/12#v14)**  *[[1:26:00](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5160s)]*
+**[2 Samuel 12:14-22](/bible/2-samuel/12#v14)**  *[[1:26:17](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5177s)]*
 
 > <sup>[14](/bible/2-samuel/12#v14)</sup> Howbeit, because by this deed thou hast given great occasion to the enemies of the Lord to blaspheme, the child also that is born unto thee shall surely die.
 
@@ -397,7 +397,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - Who can tell whether God will be gracious to me, that the child may live?: Whatever disease, whatever it is you going through, sickness, never think Most High God cannot heal you. Most High can do anything he want. Because the doctor says something, that doesn't mean that's what's going to happen. I know brothers and sister in the truth, the doctor say I give you four months, 6 months, they're still alive today. You cannot tell me there is no God.
 
 
-**[2 Kings 20:1-6](/bible/2-kings/20#v1)**  *[[1:33:36](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5616s)]*
+**[2 Kings 20:1-6](/bible/2-kings/20#v1)**  *[[1:35:15](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=5715s)]*
 
 > <sup>[1](/bible/2-kings/20#v1)</sup> In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the Lord, Set thine house in order; for thou shalt die, and not live.
 
@@ -434,7 +434,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - And I will add unto thy days fifteen years: The doctor said, you got a month, you got 15 days. God said, I'm going to give you 15 more years. There is a God. Never lose hope. Never stop praying.
 
 
-**[Proverbs 3:5-7](/bible/proverbs/3#v5)**  *[[1:40:18](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6018s)]*
+**[Proverbs 3:5-7](/bible/proverbs/3#v5)**  *[[1:41:26](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6086s)]*
 
 > <sup>[5](/bible/proverbs/3#v5)</sup> Trust in the Lord with all thine heart; and lean not unto thine own understanding.
 
@@ -453,7 +453,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - fear the Lord, and depart from evil: Stop sinning. Fear God and remove yourself from sinning, and you're going to start seeing things happen in your life. Even when Most High do not answer your prayer, do not give up. But never pray talking about, Most High, I'm going to give you this time to answer my prayers. Who the hell are you? Don't test Most High.
 
 
-**[Romans 8:18](/bible/romans/8#v18)**  *[[1:43:27](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6207s)]*
+**[Romans 8:18](/bible/romans/8#v18)**  *[[1:44:02](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6242s)]*
 
 > <sup>[18](/bible/romans/8#v18)</sup> For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.
 
@@ -464,7 +464,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - with the glory which shall be revealed in us: The glory that's going to reveal in the Israelite. Boy, you have no idea. You have no idea the type of God you're serving.
 
 
-**[2 Corinthians 4:17](/bible/2-corinthians/4#v17)**  *[[1:45:32](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6332s)]*
+**[2 Corinthians 4:17](/bible/2-corinthians/4#v17)**  *[[1:46:36](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6396s)]*
 
 > <sup>[17](/bible/2-corinthians/4#v17)</sup> For our light affliction, which is but for a moment, worketh for us a far more exceeding and eternal weight of glory;
 
@@ -477,7 +477,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - which is but for a moment: If white people could, they would have killed every single one of us in slavery. Most High God never give them that power. We don't die. We what? Multiply. When they think we done, we find a way to rise back up again, because we worshiping the God of Abraham, Isaac, and Jacob.
 
 
-**[Revelation 2:10](/bible/revelation/2#v10)**  *[[1:54:27](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6867s)]*
+**[Revelation 2:10](/bible/revelation/2#v10)**  *[[1:54:49](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6889s)]*
 
 > <sup>[10](/bible/revelation/2#v10)</sup> Fear none of those things which thou shalt suffer: behold, the devil shall cast some of you into prison, that ye may be tried; and ye shall have tribulation ten days: be thou faithful unto death, and I will give thee a crown of life.
 
@@ -492,7 +492,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and I will give thee a crown of life: If you die, how he going to give you a crown of life? That make no sense. The righteous do not die. The righteous never was created to die. So what are you worried about?
 
 
-**[Exodus 15:25-26](/bible/exodus/15#v25)**  *[[1:56:23](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=6983s)]*
+**[Exodus 15:25-26](/bible/exodus/15#v25)**  *[[1:57:21](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7041s)]*
 
 > <sup>[25](/bible/exodus/15#v25)</sup> And he cried unto the Lord; and the Lord shewed him a tree, which when he had cast into the waters, the waters were made sweet: there he made for them a statute and an ordinance, and there he proved them,
 >
@@ -501,7 +501,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - for I am the Lord that healeth thee: God as a healer. So he said, I am God that heal thee.
 
 
-**[Psalms 103:2-3](/bible/psalms/103#v2)**  *[[1:57:35](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7055s)]*
+**[Psalms 103:2-3](/bible/psalms/103#v2)**  *[[1:58:11](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7091s)]*
 
 > <sup>[2](/bible/psalms/103#v2)</sup> Bless the Lord, O my soul, and forget not all his benefits:
 >
@@ -512,7 +512,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - who healeth all thy diseases: God is going to heal all our diseases.
 
 
-**[Jeremiah 30:17](/bible/jeremiah/30#v17)**  *[[1:58:24](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7104s)]*
+**[Jeremiah 30:17](/bible/jeremiah/30#v17)**  *[[1:58:40](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7120s)]*
 
 > <sup>[17](/bible/jeremiah/30#v17)</sup> For I will restore health unto thee, and I will heal thee of thy wounds, saith the Lord; because they called thee an Outcast, saying, This is Zion, whom no man seeketh after.
 
@@ -521,17 +521,17 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - because they called thee an Outcast, saying, This is Zion, whom no man seeketh after: So, of course, we know this is talking about the kingdom. Because guess what? We're in the bottom, but God says he's going to bring us back on top again, because they call us the outcasts.
 
 
-**[Jeremiah 33:6](/bible/jeremiah/33#v6)**  *[[1:59:25](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7165s)]*
+**[Jeremiah 33:6](/bible/jeremiah/33#v6)**  *[[1:59:44](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7184s)]*
 
 > <sup>[6](/bible/jeremiah/33#v6)</sup> Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth.
 
 
-**[Isaiah 38:16](/bible/isaiah/38#v16)**  *[[1:59:25](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7165s)]*
+**[Isaiah 38:16](/bible/isaiah/38#v16)**  *[[2:00:13](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7213s)]*
 
 > <sup>[16](/bible/isaiah/38#v16)</sup> O Lord, by these things men live, and in all these things is the life of my spirit: so wilt thou recover me, and make me to live.
 
 
-**[Isaiah 40:29-31](/bible/isaiah/40#v29)**  *[[2:00:41](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7241s)]*
+**[Isaiah 40:29-31](/bible/isaiah/40#v29)**  *[[2:00:50](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7250s)]*
 
 > <sup>[29](/bible/isaiah/40#v29)</sup> He giveth power to the faint; and to them that have no might he increaseth strength.
 
@@ -546,7 +546,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - they shall walk, and not faint: This is why, brothers and sisters, we must wait upon the Lord. This is no time to pick up no guns, no knives. That cannot help you. This is spiritual fight. When Christ come back, yes, he's going to turn physical. But right now, this is spiritual. Wait on Most High God.
 
 
-**[Jeremiah 17:7-8](/bible/jeremiah/17#v7)**  *[[2:01:35](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7295s)]*
+**[Jeremiah 17:7-8](/bible/jeremiah/17#v7)**  *[[2:02:08](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7328s)]*
 
 > <sup>[7](/bible/jeremiah/17#v7)</sup> Blessed is the man that trusteth in the Lord, and whose hope the Lord is.
 
@@ -561,7 +561,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and shall not see when heat cometh: So you know that saying, if you trust in Most High, when the problem come, you're not going to see it. That tribulation, we might go through it, but Most High God going to deliver us. That's what they're saying.
 
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:03:22](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7402s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:04:18](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7458s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -574,7 +574,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - and yet shall not see the wide: They shall not see the kingdom. They're going to die right here.
 
 
-**[Lamentations 3:24](/bible/lamentations/3#v24)**  *[[2:05:02](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7502s)]*
+**[Lamentations 3:24](/bible/lamentations/3#v24)**  *[[2:05:33](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7533s)]*
 
 > <sup>[24](/bible/lamentations/3#v24)</sup> The Lord is my portion, saith my soul; therefore will I hope in him.
 
@@ -583,7 +583,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - therefore will I hope in him: So therefore our hope should be on Most High and Most High only.
 
 
-**[Psalms 71:3-6](/bible/psalms/71#v3)**  *[[2:06:00](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7560s)]*
+**[Psalms 71:3-6](/bible/psalms/71#v3)**  *[[2:06:15](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7575s)]*
 
 > <sup>[3](/bible/psalms/71#v3)</sup> Be thou my strong habitation, whereunto I may continually resort: thou hast given commandment to save me; for thou art my rock and my fortress.
 
@@ -604,7 +604,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 - my praise shall be continually of thee: Especially in these last days, brothers and sisters, don't stop praying. I'm not going to sugarcoat it for y'all. It's going to get bad. It's going to get really, really bad. And it's going to get bad fast. When you pray, pray for each other. Pray for leadership. And when you pray, don't pray, oh, God, I want you to get America. You lost your damn mind. It's going to get bad.
 
 
-**[Psalms 30:2-12](/bible/psalms/30#v2)**  *[[2:07:52](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7672s)]*
+**[Psalms 30:2-12](/bible/psalms/30#v2)**  *[[2:09:02](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7742s)]*
 
 > <sup>[2](/bible/psalms/30#v2)</sup> O Lord my God, I cried unto thee, and thou hast healed me.
 >
@@ -635,7 +635,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 > <sup>[12](/bible/psalms/30#v12)</sup> To the end that my glory may sing praise to thee, and not be silent. O Lord my God, I will give thanks unto thee for ever.
 
 
-**[Psalms 37:4-13](/bible/psalms/37#v4)**  *[[2:10:57](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7857s)]*
+**[Psalms 37:4-13](/bible/psalms/37#v4)**  *[[2:11:20](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7880s)]*
 
 > <sup>[4](/bible/psalms/37#v4)</sup> Delight thyself also in the Lord; and he shall give thee the desires of thine heart.
 >
@@ -664,7 +664,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 > <sup>[13](/bible/psalms/37#v13)</sup> The Lord shall laugh at him: for he seeth that his day is coming.
 
 
-**[Psalms 37:23-28](/bible/psalms/37#v23)**  *[[2:12:55](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7975s)]*
+**[Psalms 37:23-28](/bible/psalms/37#v23)**  *[[2:12:50](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7970s)]*
 
 > <sup>[23](/bible/psalms/37#v23)</sup> The steps of a good man are ordered by the Lord: and he delighteth in his way.
 >
@@ -679,7 +679,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 > <sup>[28](/bible/psalms/37#v28)</sup> For the Lord loveth judgment, and forsaketh not his saints; they are preserved for ever: but the seed of the wicked shall be cut off.
 
 
-**[Psalms 51:1-4](/bible/psalms/51#v1)**  *[[2:12:55](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=7975s)]*
+**[Psalms 51:1-4](/bible/psalms/51#v1)**  *[[2:13:40](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8020s)]*
 
 > <sup>[1](/bible/psalms/51#v1)</sup> Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions.
 >
@@ -690,14 +690,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 > <sup>[4](/bible/psalms/51#v4)</sup> Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest.
 
 
-**[Psalms 51:11-12](/bible/psalms/51#v11)**  *[[2:14:00](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8040s)]*
+**[Psalms 51:11-12](/bible/psalms/51#v11)**  *[[2:14:14](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8054s)]*
 
 > <sup>[11](/bible/psalms/51#v11)</sup> Cast me not away from thy presence; and take not thy holy spirit from me.
 >
 > <sup>[12](/bible/psalms/51#v12)</sup> Restore unto me the joy of thy salvation; and uphold me with thy free spirit.
 
 
-**[Psalms 118:1-9](/bible/psalms/118#v1)**  *[[2:14:00](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8040s)]*
+**[Psalms 118:1-9](/bible/psalms/118#v1)**  *[[2:14:48](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8088s)]*
 
 > <sup>[1](/bible/psalms/118#v1)</sup> O give thanks unto the Lord; for he is good: because his mercy endureth for ever.
 
@@ -741,7 +741,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith", "health", "pr
 
 ## In Closing
 
-*[[2:16:01](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8161s)]* Never give up. Never give in. Never give up. Never give in. We are the army of the living God. With that we say shalom.
+*[[2:16:41](https://www.youtube.com/watch?v=PMqWRDkZmoo&t=8201s)]* Never give up. Never give in. Never give up. Never give in. We are the army of the living God. With that we say shalom.
 
 ---
 

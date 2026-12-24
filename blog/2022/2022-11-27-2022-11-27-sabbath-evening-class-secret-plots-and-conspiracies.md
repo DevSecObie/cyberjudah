@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "sabbath", "unity"]
 
 ## Introduction
 
-*[[8:21](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=501s)]* Brothers, how are you doing? All praises. We're gonna open up Deuteronomy 33rd chapter, and we're gonna discuss secret plots and conspiracies. Secret plots and conspiracies.
+*[[8:27](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=507s)]* Brothers, how are you doing? All praises. We're gonna open up Deuteronomy 33rd chapter, and we're gonna discuss secret plots and conspiracies. Secret plots and conspiracies.
 
 ## Scriptures Opened
 
-**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[8:21](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=501s)]*
+**[Deuteronomy 33:29](/bible/deuteronomy/33#v29)**  *[[8:57](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=537s)]*
 
 > <sup>[29](/bible/deuteronomy/33#v29)</sup> Happy art thou, O Israel: who is like unto thee, O people saved by the Lord, the shield of thy help, and who is the sword of thy excellency! and thine enemies shall be found liars unto thee; and thou shalt tread upon their high places.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "unity"]
 - and thou shalt tread: That's going when the Lord give us that power to tread upon their kingdoms, like as in Daniel 7:18.
 
 
-**[Psalms 38:12](/bible/psalms/38#v12)**  *[[9:22](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=562s)]*
+**[Psalms 38:12](/bible/psalms/38#v12)**  *[[9:47](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=587s)]*
 
 > <sup>[12](/bible/psalms/38#v12)</sup> They also that seek after my life lay snares for me: and they that seek my hurt speak mischievous things, and imagine deceits all the day long.
 
@@ -39,9 +39,9 @@ tags: ["IUIC in the ClassRoom", "sabbath", "unity"]
 - and they that seek: Speak mischievous things, meaning lies.
 
 
-*[[11:22](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=682s)]* A lot of these YouTube Israelites, once YouTube shuts Israel down, they're useless. I'm telling you, they will have no voice. If you're not teaching on the streets, you are useless. All you could do is teach from the comfort of your home, but you have never faced the people face to face.
+*[[11:36](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=696s)]* A lot of these YouTube Israelites, once YouTube shuts Israel down, they're useless. I'm telling you, they will have no voice. If you're not teaching on the streets, you are useless. All you could do is teach from the comfort of your home, but you have never faced the people face to face.
 
-**[Ezekiel 3:8-9](/bible/ezekiel/3#v8)**  *[[12:46](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=766s)]*
+**[Ezekiel 3:8-9](/bible/ezekiel/3#v8)**  *[[13:08](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=788s)]*
 
 > <sup>[8](/bible/ezekiel/3#v8)</sup> Behold, I have made thy face strong against their faces, and thy forehead strong against their foreheads.
 
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "sabbath", "unity"]
 
 <div class="reading">
 
-Reading from Statement of the American Jewish Committee, on screen  *[[13:45](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=825s)]*
+Reading from Statement of the American Jewish Committee, on screen  *[[14:02](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=842s)]*
 
 > The American Jewish Committee issued a statement that read: Black Hebrew Israelites chanting we are the real Jews is a troubling antisemitic trope with dangerous potential. We cannot allow this supremacist ideology to spread and gain greater acceptance.
 
@@ -75,7 +75,7 @@ Reading from Statement of the American Jewish Committee, on screen  *[[13:45](ht
 
 *[[16:21](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=981s)]* Y'all think they murdered Christ because he was running through Jerusalem saying I love you, I love you, I love y'all? Stupid as hell. That is not why they assassinated Christ. Christ was a nationalist. He was against Rome. That's why his crime, it was treason on the cross. It was treason.
 
-**[Matthew 15:24](/bible/matthew/15#v24)**  *[[16:21](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=981s)]*
+**[Matthew 15:24](/bible/matthew/15#v24)**  *[[17:11](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1031s)]*
 
 > <sup>[24](/bible/matthew/15#v24)</sup> But he answered and said, I am not sent but unto the lost sheep of the house of Israel.
 
@@ -84,7 +84,7 @@ Reading from Statement of the American Jewish Committee, on screen  *[[13:45](ht
 
 <div class="reading">
 
-Reading from Berkeley Library article, on screen  *[[19:01](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1141s)]*
+Reading from Berkeley Library article, on screen  *[[19:04](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1144s)]*
 
 > Discredit, disrupt and destroy. FBI records acquired by the library reveal violent surveillance of black leaders, civil rights organizations.
 
@@ -101,9 +101,9 @@ Reading from Berkeley Library article, on screen  *[[19:01](https://www.youtube.
 </div>
 
 
-*[[25:54](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1554s)]* **Haman's plot** — Esther was the queen of Persia. She was an Israelite of the tribe of Benjamin. She had married the Persian king. Now that was a plan by the Most High for Esther to use her queenly authority to deliver the children of Israel from destruction, which she did at the behest of her uncle Mordecai. What I want y'all to see is that there was an Edomite named Haman who was trying to unite Persia and Greece together. His real plan was to overthrow Persia from the inside, but he realized the Israelites were the problem. So this is what he told the king.
+*[[26:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1590s)]* **Haman's plot** — Esther was the queen of Persia. She was an Israelite of the tribe of Benjamin. She had married the Persian king. Now that was a plan by the Most High for Esther to use her queenly authority to deliver the children of Israel from destruction, which she did at the behest of her uncle Mordecai. What I want y'all to see is that there was an Edomite named Haman who was trying to unite Persia and Greece together. His real plan was to overthrow Persia from the inside, but he realized the Israelites were the problem. So this is what he told the king.
 
-**[Esther (Greek) 13:4-7](/bible/esther-greek/13#v4)**  *[[26:50](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1610s)]*
+**[Esther (Greek) 13:4-7](/bible/esther-greek/13#v4)**  *[[27:42](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1662s)]*
 
 > <sup>[4](/bible/esther-greek/13#v4)</sup> Declared unto us, that in all nations throughout the world there was scattered a certain malicious people, that had laws contrary to all nations, and continually despised the commandments of kings, so as the uniting of our kingdoms, honourably intended by us, cannot go forward.
 
@@ -132,7 +132,7 @@ Reading from Berkeley Library article, on screen  *[[19:01](https://www.youtube.
 
 <div class="reading">
 
-Reading from Dictionary definition of red herring, on screen  *[[32:41](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1961s)]*
+Reading from Dictionary definition of red herring, on screen  *[[33:14](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=1994s)]*
 
 > Something, especially a clue, that is or is intended to be misleading or distracting.
 
@@ -141,7 +141,7 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 </div>
 
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[37:43](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2263s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[37:59](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2279s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -154,7 +154,7 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 - Deliver thyself, O Zion: Zion that dwells with the daughter of Babylon: that's the United States of America. That's the group to beware of. That's what the Bible is saying, and that's what these scholars know. They're not worried about the Lemba, they're not worried about the Igbo, they're not worried about the Yoruba, unless we get down there and we start to teach them.
 
 
-**[Jeremiah 20:10](/bible/jeremiah/20#v10)**  *[[40:34](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2434s)]*
+**[Jeremiah 20:10](/bible/jeremiah/20#v10)**  *[[40:42](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2442s)]*
 
 > <sup>[10](/bible/jeremiah/20#v10)</sup> For I heard the defaming of many, fear on every side. Report, say they, and we will report it. All my familiars watched for my halting, saying, Peradventure he will be enticed, and we shall prevail against him, and we shall take our revenge on him.
 
@@ -165,7 +165,7 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 - Peradventure he will be enticed: People wait for you to be enticed, whether it's through a woman or money. Those are the two greatest enticements: money and women. So brothers, you better put yourself on lock. Get your spirit of covetousness in check, because that's how they're gonna come.
 
 
-**[1 Corinthians 4:9-10](/bible/1-corinthians/4#v9)**  *[[42:15](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2535s)]*
+**[1 Corinthians 4:9-10](/bible/1-corinthians/4#v9)**  *[[42:56](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2576s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
@@ -178,7 +178,7 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 - We are fools for Christ's: People: y'all are fools, with the little funny looking Power Ranger clothes you got, with the studs and the fringes and the border blue. Yes, we are fools for Christ's sake.
 
 
-**[Mark 4:17](/bible/mark/4#v17)**  *[[47:18](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2838s)]*
+**[Mark 4:17](/bible/mark/4#v17)**  *[[48:12](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=2892s)]*
 
 > <sup>[17](/bible/mark/4#v17)</sup> And have no root in themselves, and so endure but for a time: afterward, when affliction or persecution ariseth for the word’s sake, immediately they are offended.
 
@@ -187,14 +187,14 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 - afterward, when affliction or persecution: See, we didn't get to that point yet. All of us will be afflicted and persecuted for the word's sake. But what happens when the nations start laying hands on you? Like, what happens when a brother in California got stabbed teaching on the street, or the brother in Ferguson, St Louis, he got shot teaching? What happens when that starts to happen? I'm out of here, I don't know about this Israelite stuff, because you were never rooted.
 
 
-**[Matthew 24:10](/bible/matthew/24#v10)**  *[[52:04](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=3124s)]*
+**[Matthew 24:10](/bible/matthew/24#v10)**  *[[52:33](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=3153s)]*
 
 > <sup>[10](/bible/matthew/24#v10)</sup> And then shall many be offended, and shall betray one another, and shall hate one another.
 
 - And then shall many: Once you're offended, you begin to betray. The Bible gives us step by step things that will occur.
 
 
-**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[57:06](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=3426s)]*
+**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[57:32](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=3452s)]*
 
 > <sup>[2](/bible/nehemiah/9#v2)</sup> And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
@@ -242,7 +242,7 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 - and I will give: God said if you can endure until death, I'm gonna give you a crown of life. This is what we got to meditate on. The ADL and the SPLC said we cannot allow this teaching to continue.
 
 
-**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[1:12:35](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4355s)]*
+**[Wisdom of Solomon 10:5](/bible/wisdom-of-solomon/10#v5)**  *[[1:13:24](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4404s)]*
 
 > <sup>[5](/bible/wisdom-of-solomon/10#v5)</sup> Moreover, the nations in their wicked conspiracy being confounded, she found out the righteous, and preserved him blameless unto God, and kept him strong against his tender compassion toward his son.
 
@@ -253,7 +253,7 @@ Reading from Dictionary definition of red herring, on screen  *[[32:41](https://
 
 <div class="reading">
 
-Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4407s)]*
+Reading from Definition of conspiracy, on screen  *[[1:14:05](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4445s)]*
 
 > A secret plan by a group to do something unlawful or harmful.
 
@@ -262,7 +262,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 </div>
 
 
-**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[1:14:24](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4464s)]*
+**[1 Esdras 5:72-73](/bible/1-esdras/5#v72)**  *[[1:14:54](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4494s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 >
@@ -275,7 +275,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - so they were hindered: Because of their secret plots and popular persuasions, it took two years for them to even rebuild the temple of the Lord. So if you think there's secret plots back then, they ain't got none now? What do you think COINTELPRO is about? Secret plots. Never allow the rise of a black messiah. Discredit them, disrupt them and destroy them. All nations are allowed to work cohesively. The Chinese have Chinatown, Italians have Little Italy. Black people are forbidden to have any type of unity like that, and nobody sees nothing wrong with that.
 
 
-**[Isaiah 29:15](/bible/isaiah/29#v15)**  *[[1:19:20](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4760s)]*
+**[Isaiah 29:15](/bible/isaiah/29#v15)**  *[[1:19:35](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4775s)]*
 
 > <sup>[15](/bible/isaiah/29#v15)</sup> Woe unto them that seek deep to hide their counsel from the Lord, and their works are in the dark, and they say, Who seeth us? and who knoweth us?
 
@@ -284,7 +284,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - and their works are in the dark: Meaning their works are in secret.
 
 
-**[Obadiah 1:6](/bible/obadiah/1#v6)**  *[[1:20:16](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4816s)]*
+**[Obadiah 1:6](/bible/obadiah/1#v6)**  *[[1:20:33](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4833s)]*
 
 > <sup>[6](/bible/obadiah/1#v6)</sup> How are the things of Esau searched out! how are his hidden things sought up!
 
@@ -293,7 +293,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - how are his hidden: Meaning Esau has many secret things behind the scenes that we don't know about. And even if we knew it, we couldn't change it. All we can do is roll with the punches: study, pray, apply, and ask for supernatural intervention from the Lord. That's it. But what we can do, we gonna do.
 
 
-**[Psalms 64:5](/bible/psalms/64#v5)**  *[[1:21:13](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4873s)]*
+**[Psalms 64:5](/bible/psalms/64#v5)**  *[[1:21:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=4890s)]*
 
 > <sup>[5](/bible/psalms/64#v5)</sup> They encourage themselves in an evil matter: they commune of laying snares privily; they say, Who shall see them?
 
@@ -302,7 +302,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - they commune of laying: They commune, meaning they communicate, they discuss plans of laying snares. Privily means secretly. The Bible got that number.
 
 
-**[Psalms 64:8](/bible/psalms/64#v8)**  *[[1:26:17](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5177s)]*
+**[Psalms 64:8](/bible/psalms/64#v8)**  *[[1:27:10](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5230s)]*
 
 > <sup>[8](/bible/psalms/64#v8)</sup> So they shall make their own tongue to fall upon themselves: all that see them shall flee away.
 
@@ -311,14 +311,14 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 
 *[[1:27:14](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5234s)]* **In The News: Jane Elliott on the Mercator map: "Because the pope commissioned Mercator to make a map that shows the spread of Christianity, so all the countries in which there are predominantly white people are larger than those in the southern part of the world."** — Did you hear what she said? On the map, European countries are made larger than countries that have black and brown people. It's all psychological.
 
-**[Sirach 41:7](/bible/sirach/41#v7)**  *[[1:32:42](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5562s)]*
+**[Sirach 41:7](/bible/sirach/41#v7)**  *[[1:33:03](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5583s)]*
 
 > <sup>[7](/bible/sirach/41#v7)</sup> The children will complain of an ungodly father, because they shall be reproached for his sake.
 
 - The children will complain: That's an example of how they make their tongue to fall on themselves. You have Europeans, Caucasians who get so sick of what their ancestors have been doing, they start revealing it. That's not because they love us. That's because the Lord is moving his Spirit to do it.
 
 
-**[Sirach 12:10-12](/bible/sirach/12#v10)**  *[[1:33:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5610s)]*
+**[Sirach 12:10-12](/bible/sirach/12#v10)**  *[[1:33:45](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=5625s)]*
 
 > <sup>[10](/bible/sirach/12#v10)</sup> Never trust thine enemy: for like as iron rusteth, so is his wickedness.
 
@@ -335,7 +335,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - Set him not by thee: That's what happened during the Middle Ages. We wanted the assistance, the help of the Khazarian Empire. We set them beside us, and guess what they did? Historically, they took our place.
 
 
-**[Matthew 10:16](/bible/matthew/10#v16)**  *[[1:42:18](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6138s)]*
+**[Matthew 10:16](/bible/matthew/10#v16)**  *[[1:42:41](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6161s)]*
 
 > <sup>[16](/bible/matthew/10#v16)</sup> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
 
@@ -346,14 +346,14 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - and harmless as doves: Christ said, y'all just pray. I don't want you lifting up a hand to go against nobody.
 
 
-**[Matthew 10:21](/bible/matthew/10#v21)**  *[[1:42:18](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6138s)]*
+**[Matthew 10:21](/bible/matthew/10#v21)**  *[[1:44:39](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6279s)]*
 
 > <sup>[21](/bible/matthew/10#v21)</sup> And the brother shall deliver up the brother to death, and the father the child: and the children shall rise up against their parents, and cause them to be put to death.
 
 - And the brother shall deliver: Why? Because some of your brothers will not believe this truth. Some of your brothers will follow Christianity, follow Judaism, follow whatever the United States of America says. Some of you know that your fathers don't believe this truth. They will be used to deliver you up: who's speaking anti-Semitic rhetoric, who's talking hate speech? Deliver them up.
 
 
-**[Matthew 10:26-28](/bible/matthew/10#v26)**  *[[1:42:18](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6138s)]*
+**[Matthew 10:26-28](/bible/matthew/10#v26)**  *[[1:44:39](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6279s)]*
 
 > <sup>[26](/bible/matthew/10#v26)</sup> Fear them not therefore: for there is nothing covered, that shall not be revealed; and hid, that shall not be known.
 
@@ -368,7 +368,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - but rather fear him which is able: So Christ said you better fear the Father. He can destroy both your soul and your body. You worried about what man could do to you? Like I said earlier, a brother got stabbed in Cali, another brother got shot in St Louis. Don't worry about stuff like that.
 
 
-**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:50:11](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6611s)]*
+**[1 Maccabees 3:48](/bible/1-maccabees/3#v48)**  *[[1:50:53](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6653s)]*
 
 > <sup>[48](/bible/1-maccabees/3#v48)</sup> And laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
@@ -377,7 +377,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - wherein the heathen had: The Greeks, that's the heathen it's talking about. So what we're looking at is iconoclasm. That's what they call it, wherein they destroy the black religious art that was done during the Dark Ages. You could see the image of Christ painted as black, and in the foreground you can see they've successfully painted over an image as a Caucasian. And these Caucasian images are the images that fill the Christian church, that fill the media, that fill YouTube. It's all a plot. It is all part of a greater conspiracy, that our people is to never wake up.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:53:06](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6786s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:53:59](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=6839s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -386,7 +386,7 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - he covereth the faces: That's what it means: he paints over all the images of the true judges of the earth, as God, Christ, the angels and the Israelites, and what they have done is covered our faces with their images. It's all a part of a grand scheme, secret plots and conspiracy.
 
 
-**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[2:02:34](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=7354s)]*
+**[Matthew 24:4-5](/bible/matthew/24#v4)**  *[[2:03:03](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=7383s)]*
 
 > <sup>[4](/bible/matthew/24#v4)</sup> And Jesus answered and said unto them, Take heed that no man deceive you.
 
@@ -397,23 +397,23 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - For many shall come: Columbus came, he conquered, and he enslaved the indigenous Indians, which were Israelites, and sent them back to Spain and Rome as slaves. In the back there's images of the cross on those flags. They burned King Atahualpa at the stake. They told him if he accepts Christianity he'll be released.
 
 
-*[[2:10:42](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=7842s)]* **The Voroneț church** — The Voroneț was a church that we had established during the late 1300s, early 1400s, in Romania. You see images on the wall of this church. As you zoom in closer, you see that these images are black people on these churches. This is why they enslaved us. They brought us to this side of the world, that we could never wake up again. Hide these images from them, forbid them to read: that's what they did. You see the hand of God, black, the scale of justice over the white man. You got the angels black, you got the prophets with long beards, black.
+*[[2:11:04](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=7864s)]* **The Voroneț church** — The Voroneț was a church that we had established during the late 1300s, early 1400s, in Romania. You see images on the wall of this church. As you zoom in closer, you see that these images are black people on these churches. This is why they enslaved us. They brought us to this side of the world, that we could never wake up again. Hide these images from them, forbid them to read: that's what they did. You see the hand of God, black, the scale of justice over the white man. You got the angels black, you got the prophets with long beards, black.
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[2:14:32](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8072s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[2:15:05](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8105s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - And thou shalt become: Another part of the secret plot and conspiracy: not only did they destroy our images, keep them secret from us, they destroyed our identity. A proverb and a byword means to be called outside of your God-given name, to be given a label, such as Indian, wetback, African-American, Puerto Rican, Dominican, Mexican, so forth and so on. Those are proverbs and bywords.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[2:15:31](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8131s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[2:15:55](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8155s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
 - I would make the remembrance: So the Lord made sure our identity ceased from among men. They don't know us today as the Israelites. They say no, you're African-Americans and Latinos and Indians.
 
 
-**[Psalms 83:3-8](/bible/psalms/83#v3)**  *[[2:16:37](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8197s)]*
+**[Psalms 83:3-8](/bible/psalms/83#v3)**  *[[2:17:22](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8242s)]*
 
 > <sup>[3](/bible/psalms/83#v3)</sup> They have taken crafty counsel against thy people, and consulted against thy hidden ones.
 
@@ -442,39 +442,39 @@ Reading from Definition of conspiracy, on screen  *[[1:13:27](https://www.youtub
 - Assur also is joined: That's Turkey.
 
 
-**[Matthew 24:9](/bible/matthew/24#v9)**  *[[2:19:57](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8397s)]*
+**[Matthew 24:9](/bible/matthew/24#v9)**  *[[2:20:05](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8405s)]*
 
 > <sup>[9](/bible/matthew/24#v9)</sup> Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
 - and ye shall be hated: King David just gave you a list of nations that would hate us, conspire against us. Christ has said the same thing. But you in your Christian mind go, no, the Bible is wrong, God is wrong. No, brother, you're wrong, sister, you're wrong. When the Bible says all nations, it means all nations.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:20:56](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8456s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[2:21:31](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8491s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
 - and he shall put: This was the Congo. They had yokes of iron on. Just in case online we may have some dumb Israelites that say the Africans in Africa, there's no Israelites there: what's that on their necks, brothers and sisters? Yokes of iron. This was the sub-Saharan slave trade, where the Arabs along with the Africans brought us into captivity. This is why the Jewish community will never sit down with us. They can't disprove this.
 
 
-**[Daniel 9:12](/bible/daniel/9#v12)**  *[[2:29:19](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=8959s)]*
+**[Daniel 9:12](/bible/daniel/9#v12)**  *[[2:30:49](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9049s)]*
 
 > <sup>[12](/bible/daniel/9#v12)</sup> And he hath confirmed his words, which he spake against us, and against our judges that judged us, by bringing upon us a great evil: for under the whole heaven hath not been done as hath been done upon Jerusalem.
 
 - for under the whole: Here's the point I want you to highlight. Nobody has suffered as bad as the 12 tribes of Israel. Ain't no 6 million crap. That don't compare to the hundreds and hundreds of millions of our people who are enslaved, raped and murdered. There's no comparison. When you hear the ADL and the SPLC, they minimize what we went through.
 
 
-**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[2:34:19](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9259s)]*
+**[Deuteronomy 28:28](/bible/deuteronomy/28#v28)**  *[[2:34:53](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9293s)]*
 
 > <sup>[28](/bible/deuteronomy/28#v28)</sup> The Lord shall smite thee with madness, and blindness, and astonishment of heart:
 
 - The Lord shall smite: Meaning we're crazy. All of us got a little bit of crazy in us. It's all generational, handed down from generation to generation, from the time of chattel slavery, followed by the Black Codes and Jim Crow, redlining, the school to prison pipeline. These things weigh on a man's mind and a woman's mind. The only therapy we have is the voice of God, the Holy Bible. Only this can comfort us.
 
 
-*[[2:35:18](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9318s)]* **Church and school** — Church is optional, but everybody takes their children to church. Those are the two demonic systems that we are generally forced to go to. Write this down: church and school are indoctrination centers, or another word, brainwashing centers, where we are taught in church God is white, Jesus is white, we're Gentiles, we're nothing. You go to school and your history starts with slavery. You're the bottom of the totem pole.
+*[[2:36:03](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9363s)]* **Church and school** — Church is optional, but everybody takes their children to church. Those are the two demonic systems that we are generally forced to go to. Write this down: church and school are indoctrination centers, or another word, brainwashing centers, where we are taught in church God is white, Jesus is white, we're Gentiles, we're nothing. You go to school and your history starts with slavery. You're the bottom of the totem pole.
 
 <div class="reading">
 
-Reading from Eugenics tree, on screen  *[[2:38:23](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9503s)]*
+Reading from Eugenics tree, on screen  *[[2:38:25](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9505s)]*
 
 > Like a tree, eugenics draws its materials from many sources and organizes them into a harmonious entity.
 
@@ -483,42 +483,42 @@ Reading from Eugenics tree, on screen  *[[2:38:23](https://www.youtube.com/watch
 </div>
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[2:44:03](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9843s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[2:44:28](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=9868s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
 - and their fear toward: Your understanding toward God is taught by the white man. That's how you get your PhD in religion, your doctorate. You got to go to your enemies to learn about God. December 25th is the birth of Jesus: that's the man taught you that lie.
 
 
-**[Romans 2:13](/bible/romans/2#v13)**  *[[2:49:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10170s)]*
+**[Romans 2:13](/bible/romans/2#v13)**  *[[2:49:39](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10179s)]*
 
 > <sup>[13](/bible/romans/2#v13)</sup> (For not the hearers of the law are just before God, but the doers of the law shall be justified.
 
 - but the doers of the law: They used the writings of Paul to pervert the gospel of Christ, but I tell you this: the letters of Paul do not contradict the gospel of Christ. You only justified if you do God's law. So Paul teaches to keep God's law.
 
 
-**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[2:49:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10170s)]*
+**[1 Corinthians 7:19](/bible/1-corinthians/7#v19)**  *[[2:50:19](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10219s)]*
 
 > <sup>[19](/bible/1-corinthians/7#v19)</sup> Circumcision is nothing, and uncircumcision is nothing, but the keeping of the commandments of God.
 
 - Circumcision is nothing, and uncircumcision: Because you had Pharisees that were circumcised, and you had northern kingdom that was not circumcised. Paul said the only thing that matters is keeping God's commandments.
 
 
-**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[2:57:53](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10673s)]*
+**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[2:58:26](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10706s)]*
 
 > <sup>[15](/bible/isaiah/65#v15)</sup> And ye shall leave your name for a curse unto my chosen: for the Lord God shall slay thee, and call his servants by another name:
 
 - And ye shall leave: Your name was Ephraim; now you left your name for a curse: now you Puerto Rican. We left our name Judah for a curse: African-American. We left our name Levi for a curse: Haitian. We left our name for curses. That's what we did.
 
 
-**[2 Maccabees 4:15](/bible/2-maccabees/4#v15)**  *[[2:58:43](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10723s)]*
+**[2 Maccabees 4:15](/bible/2-maccabees/4#v15)**  *[[2:59:13](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10753s)]*
 
 > <sup>[15](/bible/2-maccabees/4#v15)</sup> Not setting by the honours of their fathers, but liking the glory of the Grecians best of all.
 
 - but liking the glory: We like the glory of the white man: what holidays white men celebrate, what clothes do white men wear, how white men speak, what foods he like. We want to be like him, we want to look like him, we want to act like him, we want to assimilate. That's what we did as a race, as a people.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[2:59:52](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10792s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[3:00:22](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=10822s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -527,7 +527,7 @@ Reading from Eugenics tree, on screen  *[[2:38:23](https://www.youtube.com/watch
 - or to profess himself: They made laws outlawing us to call ourselves Jews. How far will it go? When Donald Trump was president, he wrote an executive order making Judaism not just a religion but a race. How far could this go? It can go just as far as we're reading right here.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[3:04:15](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=11055s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[3:04:24](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=11064s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -536,7 +536,7 @@ Reading from Eugenics tree, on screen  *[[2:38:23](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from Encyclopedia entry on Herod, on screen  *[[3:08:44](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=11324s)]*
+Reading from Encyclopedia entry on Herod, on screen  *[[3:08:41](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=11321s)]*
 
 > This family, though of Idumaean origin and thus alien by race, was Jewish in faith.
 
@@ -545,7 +545,7 @@ Reading from Encyclopedia entry on Herod, on screen  *[[3:08:44](https://www.you
 </div>
 
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[3:13:35](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=11615s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[3:13:41](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=11621s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -556,7 +556,7 @@ Reading from Encyclopedia entry on Herod, on screen  *[[3:08:44](https://www.you
 
 <div class="reading">
 
-Reading from Article on the Suez Canal, on screen  *[[3:21:32](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12092s)]*
+Reading from Article on the Suez Canal, on screen  *[[3:23:33](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12213s)]*
 
 > In 1875 Great Britain became the largest shareholder in the Suez Canal company when it bought up the stock of the new Ottoman governor of Egypt. Seven years later, in 1882, Britain invaded Egypt, beginning a long occupation of the country.
 
@@ -567,7 +567,7 @@ Reading from Article on the Suez Canal, on screen  *[[3:21:32](https://www.youtu
 
 <div class="reading">
 
-Reading from On the term Middle East, on screen  *[[3:24:32](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12272s)]*
+Reading from On the term Middle East, on screen  *[[3:25:02](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12302s)]*
 
 > The term Middle East was coined in 1901 by Admiral Alfred Thayer Mahan, the celebrated American advocate of naval power. It was popularized in speeches in 1916 by Sir Mark Sykes, a British Member of Parliament.
 
@@ -576,14 +576,14 @@ Reading from On the term Middle East, on screen  *[[3:24:32](https://www.youtube
 </div>
 
 
-**[Proverbs 22:28](/bible/proverbs/22#v28)**  *[[3:26:25](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12385s)]*
+**[Proverbs 22:28](/bible/proverbs/22#v28)**  *[[3:27:26](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12446s)]*
 
 > <sup>[28](/bible/proverbs/22#v28)</sup> Remove not the ancient landmark, which thy fathers have set.
 
 - Remove not the ancient: God has laws about removing landmarks. These people created a canal, a great conspiracy to deceive the world. When you want to ask how far would they go, how far are they willing to keep the secret that we're the Israelites: they go all the way.
 
 
-**[Joel 3:2](/bible/joel/3#v2)**  *[[3:31:24](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12684s)]*
+**[Joel 3:2](/bible/joel/3#v2)**  *[[3:32:35](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12755s)]*
 
 > <sup>[2](/bible/joel/3#v2)</sup> I will also gather all nations, and will bring them down into the valley of Jehoshaphat, and will plead with them there for my people and for my heritage Israel, whom they have scattered among the nations, and parted my land.
 
@@ -594,7 +594,7 @@ Reading from On the term Middle East, on screen  *[[3:24:32](https://www.youtube
 - and parted my land: The land was parted between Idumea, the so-called white man, Edom, and the Arab Palestinians. Everybody understand that?
 
 
-**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[3:32:42](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12762s)]*
+**[Ezekiel 36:5](/bible/ezekiel/36#v5)**  *[[3:33:34](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12814s)]*
 
 > <sup>[5](/bible/ezekiel/36#v5)</sup> Therefore thus saith the Lord God; Surely in the fire of my jealousy have I spoken against the residue of the heathen, and against all Idumea, which have appointed my land into their possession with the joy of all their heart, with despiteful minds, to cast it out for a prey.
 
@@ -603,7 +603,7 @@ Reading from On the term Middle East, on screen  *[[3:24:32](https://www.youtube
 - with despiteful minds, to cast: They call their fellow Idumeans from Poland, Czechoslovakia, Russia, Germany, Uzbekistan, all these places, and told them to come get a piece of Israel. And they all came to the land and said they're Jewish.
 
 
-**[Joel 3:4-6](/bible/joel/3#v4)**  *[[3:36:24](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=12984s)]*
+**[Joel 3:4-6](/bible/joel/3#v4)**  *[[3:37:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13050s)]*
 
 > <sup>[4](/bible/joel/3#v4)</sup> Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine? will ye render me a recompence? and if ye recompense me, swiftly and speedily will I return your recompence upon your own head;
 
@@ -624,7 +624,7 @@ Reading from On the term Middle East, on screen  *[[3:24:32](https://www.youtube
 
 <div class="reading">
 
-Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13349s)]*
+Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:43:21](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13401s)]*
 
 > Equally astounding is the revival of the Hebrew language, an extraordinary story unparalleled in history.
 
@@ -637,9 +637,9 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 </div>
 
 
-*[[3:47:33](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13653s)]* **How far they will go** — I'm going back to how we started. I don't want y'all to forget. The American Jewish Committee: we cannot allow this supremacist ideology to spread and gain greater acceptance. What I've showed you today is how far they're willing to go to establish the lie that they're the Jews. Not only did they steal a land, a country, and enslave the people, they created a canal cutting off Israel from Africa, creating a term called the Middle East, creating a new language. So the question you should ask yourself: how far are they willing to take this? Our deaths. That's how far. I'm letting y'all know now. They are willing to kill us.
+*[[3:47:40](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13660s)]* **How far they will go** — I'm going back to how we started. I don't want y'all to forget. The American Jewish Committee: we cannot allow this supremacist ideology to spread and gain greater acceptance. What I've showed you today is how far they're willing to go to establish the lie that they're the Jews. Not only did they steal a land, a country, and enslave the people, they created a canal cutting off Israel from Africa, creating a term called the Middle East, creating a new language. So the question you should ask yourself: how far are they willing to take this? Our deaths. That's how far. I'm letting y'all know now. They are willing to kill us.
 
-**[Daniel 11:14](/bible/daniel/11#v14)**  *[[3:49:21](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13761s)]*
+**[Daniel 11:14](/bible/daniel/11#v14)**  *[[3:49:37](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13777s)]*
 
 > <sup>[14](/bible/daniel/11#v14)</sup> And in those times there shall many stand up against the king of the south: also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall.
 
@@ -648,7 +648,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - but they shall fall: The Bible says they shall fall. That's the prophecy.
 
 
-**[Revelation 11:11](/bible/revelation/11#v11)**  *[[3:52:05](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13925s)]*
+**[Revelation 11:11](/bible/revelation/11#v11)**  *[[3:52:15](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13935s)]*
 
 > <sup>[11](/bible/revelation/11#v11)</sup> And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.
 
@@ -657,7 +657,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - and they stood upon their feet: That's what the nations are seeing today. We're living in this prophecy right now.
 
 
-**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[3:52:55](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13975s)]*
+**[Revelation 12:15-17](/bible/revelation/12#v15)**  *[[3:53:18](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=13998s)]*
 
 > <sup>[15](/bible/revelation/12#v15)</sup> And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
 
@@ -672,7 +672,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - which keep the commandments: Y'all better wake up. You men and women better wake up. We in the midst of a war. This is just the beginning. They're going to come down on us hard. Why? For teaching God's law, waking up the 12 tribes.
 
 
-**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[3:57:07](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14227s)]*
+**[2 Esdras 16:70-73](/bible/2-esdras/16#v70)**  *[[3:57:30](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14250s)]*
 
 > <sup>[70](/bible/2-esdras/16#v70)</sup> For there shall be in every place, and in the next cities, a great insurrection upon those that fear the Lord.
 
@@ -691,7 +691,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - and they shall be tried: We're going to be tried like gold in the fire.
 
 
-**[Zechariah 12:2-3](/bible/zechariah/12#v2)**  *[[3:58:40](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14320s)]*
+**[Zechariah 12:2-3](/bible/zechariah/12#v2)**  *[[3:59:27](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14367s)]*
 
 > <sup>[2](/bible/zechariah/12#v2)</sup> Behold, I will make Jerusalem a cup of trembling unto all the people round about, when they shall be in the siege both against Judah and against Jerusalem.
 
@@ -702,7 +702,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - all that burden themselves: All the nations that burden themselves with Israel shall be cut in pieces. That includes the United States of America. Remember they said Israel is a little America over there. America is going to be cut in pieces.
 
 
-**[Zephaniah 2:1-4](/bible/zephaniah/2#v1)**  *[[4:01:05](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14465s)]*
+**[Zephaniah 2:1-4](/bible/zephaniah/2#v1)**  *[[4:01:28](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14488s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
@@ -725,7 +725,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - and Ekron shall be rooted: It's called Tel Miqne today. What we're reading about is the destruction that's going to take place in that land. Destruction is coming.
 
 
-**[Isaiah 14:29-31](/bible/isaiah/14#v29)**  *[[4:05:02](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14702s)]*
+**[Isaiah 14:29-31](/bible/isaiah/14#v29)**  *[[4:07:31](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=14851s)]*
 
 > <sup>[29](/bible/isaiah/14#v29)</sup> Rejoice not thou, whole Palestina, because the rod of him that smote thee is broken: for out of the serpent’s root shall come forth a cockatrice, and his fruit shall be a fiery flying serpent.
 
@@ -742,7 +742,7 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - for there shall come: From the north, meaning North America. Smoke, a missile.
 
 
-**[Matthew 24:29](/bible/matthew/24#v29)**  *[[4:10:15](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=15015s)]*
+**[Matthew 24:29](/bible/matthew/24#v29)**  *[[4:10:37](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=15037s)]*
 
 > <sup>[29](/bible/matthew/24#v29)</sup> Immediately after the tribulation of those days shall the sun be darkened, and the moon shall not give her light, and the stars shall fall from heaven, and the powers of the heavens shall be shaken:
 
@@ -753,11 +753,11 @@ Reading from Article on Eliezer Ben-Yehuda, on screen  *[[3:42:29](https://www.y
 - and the powers of the heavens: That's war.
 
 
-*[[4:11:59](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=15119s)]* **In The News: A video on the history of the ADL: "He tried to blame a black janitor for the crime, but all the evidence pointed to Frank. The ADL formed in 1913 to protect Frank from anti-Semitism."** — Wow. That's their mission.
+*[[4:10:37](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=15037s)]* **In The News: A video on the history of the ADL: "He tried to blame a black janitor for the crime, but all the evidence pointed to Frank. The ADL formed in 1913 to protect Frank from anti-Semitism."** — Wow. That's their mission.
 
 ## In Closing
 
-*[[4:11:02](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=15062s)]* So that's deliverance, brothers. Have a good day. All praises. Shalom, brothers and sisters.
+*[[4:11:34](https://www.youtube.com/watch?v=IkoQMU0ADuQ&t=15094s)]* So that's deliverance, brothers. Have a good day. All praises. Shalom, brothers and sisters.
 
 ---
 

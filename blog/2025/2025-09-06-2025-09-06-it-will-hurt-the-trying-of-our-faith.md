@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "adversity", "endurance", "faith"]
 
 ## Introduction
 
-*[[8:12](https://www.youtube.com/watch?v=eLmfPJZANNo&t=492s)]* We in this building. All praise to the Most High, man. I hope everybody having a blessed Sabbath. Today topic I'm going to go over is going to be called It will hurt, the trying of our faith. It's going to hurt. Before I touch on the topic, I want to touch on two things real quick.
+*[[8:51](https://www.youtube.com/watch?v=eLmfPJZANNo&t=531s)]* We in this building. All praise to the Most High, man. I hope everybody having a blessed Sabbath. Today topic I'm going to go over is going to be called It will hurt, the trying of our faith. It's going to hurt. Before I touch on the topic, I want to touch on two things real quick.
 
 ## Scriptures Opened
 
 <div class="reading">
 
-Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.com/watch?v=eLmfPJZANNo&t=573s)]*
+Reading from The IUIC disclaimer, read on screen  *[[10:20](https://www.youtube.com/watch?v=eLmfPJZANNo&t=620s)]*
 
 > We are not a hate group. We are not affiliated with any other Israelite group. Israel United in Christ is a nonviolent Biblebased movement.
 
@@ -36,9 +36,9 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 </div>
 
 
-*[[12:26](https://www.youtube.com/watch?v=eLmfPJZANNo&t=746s)]* **Why he reads the disclaimer** — They put us as number third in America. So we more dangerous than the Ku Klux Klan because we teach the word of God. What they will try to do, they will send agents provocateurs to go do stuff, and they're going to try to blame it on us. So, we got to make it be known: any one of you brothers go and you do anything evil, if we find out about it, we reporting you. Cuz we're not going to allow none of y'all to jeopardize the mission of the Lord.
+*[[12:28](https://www.youtube.com/watch?v=eLmfPJZANNo&t=748s)]* **Why he reads the disclaimer** — They put us as number third in America. So we more dangerous than the Ku Klux Klan because we teach the word of God. What they will try to do, they will send agents provocateurs to go do stuff, and they're going to try to blame it on us. So, we got to make it be known: any one of you brothers go and you do anything evil, if we find out about it, we reporting you. Cuz we're not going to allow none of y'all to jeopardize the mission of the Lord.
 
-**[Deuteronomy 23:7](/bible/deuteronomy/23#v7)**  *[[14:05](https://www.youtube.com/watch?v=eLmfPJZANNo&t=845s)]*
+**[Deuteronomy 23:7](/bible/deuteronomy/23#v7)**  *[[14:34](https://www.youtube.com/watch?v=eLmfPJZANNo&t=874s)]*
 
 > <sup>[7](/bible/deuteronomy/23#v7)</sup> Thou shalt not abhor an Edomite; for he is thy brother: thou shalt not abhor an Egyptian; because thou wast a stranger in his land.
 
@@ -47,7 +47,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Thou shalt not abhor an Edomite: Why it says a Edomite? Cuz Moses saw us being enslaved by Edom. So, this law is also for today. None of us should be running around hating white people.
 
 
-**[Leviticus 19:33-34](/bible/leviticus/19#v33)**  *[[15:55](https://www.youtube.com/watch?v=eLmfPJZANNo&t=955s)]*
+**[Leviticus 19:33-34](/bible/leviticus/19#v33)**  *[[16:26](https://www.youtube.com/watch?v=eLmfPJZANNo&t=986s)]*
 
 > <sup>[33](/bible/leviticus/19#v33)</sup> And if a stranger sojourn with thee in your land, ye shall not vex him.
 
@@ -58,7 +58,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Thou shalt love him as thyself: It mean treat him right. Don't deal evil towards people. Deal pleasant with people, man. Don't be a hateful evil negro.
 
 
-**[Romans 12:17-19](/bible/romans/12#v17)**  *[[18:39](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1119s)]*
+**[Romans 12:17-19](/bible/romans/12#v17)**  *[[19:02](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1142s)]*
 
 > <sup>[17](/bible/romans/12#v17)</sup> Recompense to no man evil for evil. Provide things honest in the sight of all men.
 
@@ -75,7 +75,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Vengeance is mine; I will repay, saith the Lord: But you got to let the Lord. The Lord says I will bring judgment.
 
 
-**[2 Maccabees 7:18-19](/bible/2-maccabees/7#v18)**  *[[22:05](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1325s)]*
+**[2 Maccabees 7:18-19](/bible/2-maccabees/7#v18)**  *[[22:27](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1347s)]*
 
 > <sup>[18](/bible/2-maccabees/7#v18)</sup> After him also they brought the sixth, who being ready to die said, Be not deceived without cause: for we suffer these things for ourselves, having sinned against our God: therefore marvellous things are done unto us.
 
@@ -88,7 +88,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - That thou shalt escape unpunished: The Lord is punishing us by rising up the nations to enslave us. But they ain't going unpunished.
 
 
-**[2 Maccabees 7:31-34](/bible/2-maccabees/7#v31)**  *[[25:42](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1542s)]*
+**[2 Maccabees 7:31-34](/bible/2-maccabees/7#v31)**  *[[25:46](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1546s)]*
 
 > <sup>[31](/bible/2-maccabees/7#v31)</sup> And thou, that hast been the author of all mischief against the Hebrews, shalt not escape the hands of God.
 
@@ -107,7 +107,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - But thou, O godless man: This is the Greeks, the white man.
 
 
-**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[28:00](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1680s)]*
+**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[28:40](https://www.youtube.com/watch?v=eLmfPJZANNo&t=1720s)]*
 
 > <sup>[2](/bible/malachi/1#v2)</sup> I have loved you, saith the Lord. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob’s brother? saith the Lord: yet I loved Jacob,
 
@@ -124,7 +124,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Against whom the Lord hath indignation for ever: God hate you forever. God got righteous hatred against you. Why? Look at his record. He conquered, he destroyed nations. He enslaved whole nations of people. His record speak for itself.
 
 
-**[Psalms 139:20-23](/bible/psalms/139#v20)**  *[[34:43](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2083s)]*
+**[Psalms 139:20-23](/bible/psalms/139#v20)**  *[[35:01](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2101s)]*
 
 > <sup>[20](/bible/psalms/139#v20)</sup> For they speak against thee wickedly, and thine enemies take thy name in vain.
 
@@ -143,7 +143,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Search me, O God, and know my heart: try me, and know my thoughts: It's righteous, pure hatred. I hate the evil they pushing on the earth.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[38:43](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2323s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[39:10](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2350s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -166,9 +166,9 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - That the ministry be not blamed: Don't be doing evil stuff out there. Those of you living certain life, change that life, man.
 
 
-*[[44:56](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2696s)]* **Sisters from other camps** — So the next thing I want to deal with is sisters that leave these other camps. What I'm about to say is going to hurt some of y'all. You see these women that come amongst us from other camps, especially if they was married to a brother in these other camps, don't deal with them, man. If they really sincere, let them get themselves right. But none of you brothers is to marry them. We not captain save a Israelite ho.
+*[[45:41](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2741s)]* **Sisters from other camps** — So the next thing I want to deal with is sisters that leave these other camps. What I'm about to say is going to hurt some of y'all. You see these women that come amongst us from other camps, especially if they was married to a brother in these other camps, don't deal with them, man. If they really sincere, let them get themselves right. But none of you brothers is to marry them. We not captain save a Israelite ho.
 
-**[2 Timothy 3:5-6](/bible/2-timothy/3#v5)**  *[[46:45](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2805s)]*
+**[2 Timothy 3:5-6](/bible/2-timothy/3#v5)**  *[[47:40](https://www.youtube.com/watch?v=eLmfPJZANNo&t=2860s)]*
 
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 
@@ -183,7 +183,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 
 *[[56:16](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3376s)]* **In The News: A video of a leader of one of the Israelite camps: "Listen, if you don't want any join the IUIC. ... If you want some join the ISUPK ... But if you join the IUIC, you're not getting any in there."** — Yo, this dude is crazy. I literally think this dude is crazy. Somebody got to put a muzzle on that dude.
 
-**[2 Timothy 3:5-6](/bible/2-timothy/3#v5)**  *[[57:56](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3476s)]*
+**[2 Timothy 3:5-6](/bible/2-timothy/3#v5)**  *[[58:08](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3488s)]*
 
 > <sup>[5](/bible/2-timothy/3#v5)</sup> Having a form of godliness, but denying the power thereof: from such turn away.
 >
@@ -196,7 +196,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - From such turn away: You brothers that single, practice abstinence. Control yourself. Build yourself up in the spirit and then get a righteous sister. Get a proper wife. And you all work together in getting the kingdom of heaven.
 
 
-**[Hebrews 11:1-2](/bible/hebrews/11#v1)**  *[[1:00:26](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3626s)]*
+**[Hebrews 11:1-2](/bible/hebrews/11#v1)**  *[[1:01:13](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3673s)]*
 
 > <sup>[1](/bible/hebrews/11#v1)</sup> Now faith is the substance of things hoped for, the evidence of things not seen.
 
@@ -207,7 +207,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - For by it the elders obtained a good report: The elders of the old world, that's how they got a good report from God. True faith.
 
 
-**[Hebrews 11:6](/bible/hebrews/11#v6)**  *[[1:01:33](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3693s)]*
+**[Hebrews 11:6](/bible/hebrews/11#v6)**  *[[1:02:06](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3726s)]*
 
 > <sup>[6](/bible/hebrews/11#v6)</sup> But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.
 
@@ -216,7 +216,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - A rewarder of them that diligently seek him: And you got to believe or have faith that God is going to reward you because you seek him. You keeping his commandments.
 
 
-**[John 20:25-29](/bible/john/20#v25)**  *[[1:02:33](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3753s)]*
+**[John 20:25-29](/bible/john/20#v25)**  *[[1:03:36](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3816s)]*
 
 > <sup>[25](/bible/john/20#v25)</sup> The other disciples therefore said unto him, We have seen the Lord. But he said unto them, Except I shall see in his hands the print of the nails, and put my finger into the print of the nails, and thrust my hand into his side, I will not believe.
 
@@ -235,7 +235,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Have not seen, and yet have believed: That's us today. Did we see Christ? But we believe. That's what your faith is.
 
 
-**[Matthew 15:23-28](/bible/matthew/15#v23)**  *[[1:06:24](https://www.youtube.com/watch?v=eLmfPJZANNo&t=3984s)]*
+**[Matthew 15:23-28](/bible/matthew/15#v23)**  *[[1:07:37](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4057s)]*
 
 > <sup>[23](/bible/matthew/15#v23)</sup> But he answered her not a word. And his disciples came and besought him, saying, Send her away; for she crieth after us.
 
@@ -258,7 +258,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - O woman, great is thy faith: So what was her faith? She believed that Christ could heal her daughter. Is her faith and our faith the same? Do us and Christians got the same faith? No. We believe two different things.
 
 
-**[Matthew 8:5-7](/bible/matthew/8#v5)**  *[[1:11:31](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4291s)]*
+**[Matthew 8:5-7](/bible/matthew/8#v5)**  *[[1:12:05](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4325s)]*
 
 > <sup>[5](/bible/matthew/8#v5)</sup> And when Jesus was entered into Capernaum, there came unto him a centurion, beseeching him,
 
@@ -271,21 +271,21 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - I will come and heal him: So what's the difference between Matthew 15 and what we just read here? Some of the centurions and them, they were Israel.
 
 
-**[Luke 3:14](/bible/luke/3#v14)**  *[[1:12:43](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4363s)]*
+**[Luke 3:14](/bible/luke/3#v14)**  *[[1:13:28](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4408s)]*
 
 > <sup>[14](/bible/luke/3#v14)</sup> And the soldiers likewise demanded of him, saying, And what shall we do? And he said unto them, Do violence to no man, neither accuse any falsely; and be content with your wages.
 
 - Do violence to no man, neither accuse any falsely: That's what John told the soldiers.
 
 
-**[Luke 3:8](/bible/luke/3#v8)**  *[[1:13:38](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4418s)]*
+**[Luke 3:8](/bible/luke/3#v8)**  *[[1:14:36](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4476s)]*
 
 > <sup>[8](/bible/luke/3#v8)</sup> Bring forth therefore fruits worthy of repentance, and begin not to say within yourselves, We have Abraham to our father: for I say unto you, That God is able of these stones to raise up children unto Abraham.
 
 - We have Abraham to our father: So the centurions and them was who? Israelites. John is letting you know here: don't think because you an Israelite, you good. Not all of them, but some of them.
 
 
-**[Matthew 8:9-10](/bible/matthew/8#v9)**  *[[1:15:30](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4530s)]*
+**[Matthew 8:9-10](/bible/matthew/8#v9)**  *[[1:16:25](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4585s)]*
 
 > <sup>[9](/bible/matthew/8#v9)</sup> For I am a man under authority, having soldiers under me: and I say to this man, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it.
 
@@ -296,7 +296,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - I have not found so great faith: So what was he hoping for? For his servant to get healed. And Christ healed the servant because the servant was Israel. It's different from Matthew 24 when Christ ignore the woman.
 
 
-**[Revelation 13:10](/bible/revelation/13#v10)**  *[[1:17:57](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4677s)]*
+**[Revelation 13:10](/bible/revelation/13#v10)**  *[[1:18:51](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4731s)]*
 
 > <sup>[10](/bible/revelation/13#v10)</sup> He that leadeth into captivity shall go into captivity: he that killeth with the sword must be killed with the sword. Here is the patience and the faith of the saints.
 
@@ -305,7 +305,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - The patience and the faith of the saints: So our faith is that the people that enslave us, they going to pay for that. Christ going to return and they will be our servants, our slaves. If you not hoping for that and you don't believe that, you not a saint.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:20:54](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4854s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[1:20:58](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4858s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -316,7 +316,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - With a rod of iron: We will be ruling under a theocracy. There will be no more democracy. Theocracy mean God rule. Whatever Christ say, that's it.
 
 
-**[Luke 1:68-71](/bible/luke/1#v68)**  *[[1:22:40](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4960s)]*
+**[Luke 1:68-71](/bible/luke/1#v68)**  *[[1:23:09](https://www.youtube.com/watch?v=eLmfPJZANNo&t=4989s)]*
 
 > <sup>[68](/bible/luke/1#v68)</sup> Blessed be the Lord God of Israel; for he hath visited and redeemed his people,
 
@@ -331,7 +331,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - That we should be saved from our enemies: Some our brothers in the Christian church think that Christ came to save them. No. Christ came to save you from captivity, from the curse of the law.
 
 
-**[Acts 5:31](/bible/acts/5#v31)**  *[[1:24:32](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5072s)]*
+**[Acts 5:31](/bible/acts/5#v31)**  *[[1:25:13](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5113s)]*
 
 > <sup>[31](/bible/acts/5#v31)</sup> Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins.
 
@@ -340,7 +340,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - To give repentance to Israel: He is the reason why we are able to repent. Your faith goes into your belief that Christ came and died so you could repent. So we could be forgiven of our sins.
 
 
-**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:26:28](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5188s)]*
+**[Deuteronomy 28:68](/bible/deuteronomy/28#v68)**  *[[1:26:37](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5197s)]*
 
 > <sup>[68](/bible/deuteronomy/28#v68)</sup> And the Lord shall bring thee into Egypt again with ships, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be sold unto your enemies for bondmen and bondwomen, and no man shall buy you.
 
@@ -349,7 +349,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - And there ye shall be sold unto your enemies: That's our faith. That's why Christ had to come and deliver us out of the hands of our enemies.
 
 
-**[Isaiah 35:4](/bible/isaiah/35#v4)**  *[[1:27:23](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5243s)]*
+**[Isaiah 35:4](/bible/isaiah/35#v4)**  *[[1:27:44](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5264s)]*
 
 > <sup>[4](/bible/isaiah/35#v4)</sup> Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.
 
@@ -358,21 +358,21 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Your God will come with vengeance: He's going to come and pay back the nations for what they did to you. Christ will come and save us.
 
 
-**[Jude 1:20](/bible/jude/1#v20)**  *[[1:30:03](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5403s)]*
+**[Jude 1:20](/bible/jude/1#v20)**  *[[1:30:07](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5407s)]*
 
 > <sup>[20](/bible/jude/1#v20)</sup> But ye, beloved, building up yourselves on your most holy faith, praying in the Holy Ghost,
 
 - Building up yourselves on your most holy faith: So how to build your faith. All of us have a level of faith in us, but we all have to build our faith up. The more faith you have, the more gifts you have.
 
 
-**[Romans 10:17](/bible/romans/10#v17)**  *[[1:31:02](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5462s)]*
+**[Romans 10:17](/bible/romans/10#v17)**  *[[1:31:09](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5469s)]*
 
 > <sup>[17](/bible/romans/10#v17)</sup> So then faith cometh by hearing, and hearing by the word of God.
 
 - Faith cometh by hearing: You got to hear the word of God being taught. If this is the only time you go over the Bible when you come here on Saturday, you're going to have weak faith. Listen classes more.
 
 
-**[Sirach 6:35](/bible/sirach/6#v35)**  *[[1:32:37](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5557s)]*
+**[Sirach 6:35](/bible/sirach/6#v35)**  *[[1:33:14](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5594s)]*
 
 > <sup>[35](/bible/sirach/6#v35)</sup> Be willing to hear every godly discourse; and let not the parables of understanding escape thee.
 
@@ -381,9 +381,9 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - And let not the parables of understanding escape thee: When we go over certain things, make sure you write it down so you don't forget. This is how you build your faith up.
 
 
-*[[1:33:36](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5616s)]* Damn, I forgot Revelation 1 and 4. That's our faith. Jesus Christ is a black man. That's the most important part of our faith, that Christ is a black man. He look just like you.
+*[[1:33:58](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5638s)]* Damn, I forgot Revelation 1 and 4. That's our faith. Jesus Christ is a black man. That's the most important part of our faith, that Christ is a black man. He look just like you.
 
-**[Matthew 17:20](/bible/matthew/17#v20)**  *[[1:34:24](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5664s)]*
+**[Matthew 17:20](/bible/matthew/17#v20)**  *[[1:34:49](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5689s)]*
 
 > <sup>[20](/bible/matthew/17#v20)</sup> And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.
 
@@ -392,9 +392,9 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 - Faith as a grain of mustard seed: So with a little faith you could do a lot. But we got to grow our faith.
 
 
-*[[1:35:57](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5757s)]* **Faith by itself** — Having faith by itself doesn't guarantee you the kingdom.
+*[[1:36:07](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5767s)]* **Faith by itself** — Having faith by itself doesn't guarantee you the kingdom.
 
-**[2 Peter 1:4-5](/bible/2-peter/1#v4)**  *[[1:35:57](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5757s)]*
+**[2 Peter 1:4-5](/bible/2-peter/1#v4)**  *[[1:36:33](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5793s)]*
 
 > <sup>[4](/bible/2-peter/1#v4)</sup> Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.
 
@@ -407,7 +407,7 @@ Reading from The IUIC disclaimer, read on screen  *[[9:33](https://www.youtube.c
 
 <div class="reading">
 
-Reading from Definition of "virtue", read on screen  *[[1:38:08](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5888s)]*
+Reading from Definition of "virtue", read on screen  *[[1:36:33](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5793s)]*
 
 > Virtue: behavior showing high moral standards.
 
@@ -416,7 +416,7 @@ Reading from Definition of "virtue", read on screen  *[[1:38:08](https://www.you
 </div>
 
 
-**[2 Peter 1:5](/bible/2-peter/1#v5)**  *[[1:39:06](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5946s)]*
+**[2 Peter 1:5](/bible/2-peter/1#v5)**  *[[1:37:34](https://www.youtube.com/watch?v=eLmfPJZANNo&t=5854s)]*
 
 > <sup>[5](/bible/2-peter/1#v5)</sup> And beside this, giving all diligence, add to your faith virtue; and to virtue knowledge;
 
@@ -425,7 +425,7 @@ Reading from Definition of "virtue", read on screen  *[[1:38:08](https://www.you
 
 <div class="reading">
 
-Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6004s)]*
+Reading from Definition of "temperance", read on screen  *[[1:40:48](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6048s)]*
 
 > The quality of moderation or self-restraint.
 
@@ -434,7 +434,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 </div>
 
 
-**[2 Peter 1:6-9](/bible/2-peter/1#v6)**  *[[1:42:01](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6121s)]*
+**[2 Peter 1:6-9](/bible/2-peter/1#v6)**  *[[1:42:28](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6148s)]*
 
 > <sup>[6](/bible/2-peter/1#v6)</sup> And to knowledge temperance; and to temperance patience; and to patience godliness;
 
@@ -457,7 +457,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - But he that lacketh these things is blind: Even though you believe that Christ is a black man, you believe that Christ came and died for you, if you ain't got none of these things that I just read, that mean you are blind.
 
 
-**[James 2:14-22](/bible/james/2#v14)**  *[[1:46:31](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6391s)]*
+**[James 2:14-22](/bible/james/2#v14)**  *[[1:46:33](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6393s)]*
 
 > <sup>[14](/bible/james/2#v14)</sup> What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
 
@@ -488,9 +488,9 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - By works was faith made perfect: Your faith is made perfect by your works, the things you do.
 
 
-*[[1:53:10](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6790s)]* **Faith and being faithful** — Having faith and being faithful is two different things. Being faithful is you applying works to your faith. You could have faith, but you ain't going to be faithful unless you endure the trials and tribulation.
+*[[1:53:28](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6808s)]* **Faith and being faithful** — Having faith and being faithful is two different things. Being faithful is you applying works to your faith. You could have faith, but you ain't going to be faithful unless you endure the trials and tribulation.
 
-**[Revelation 17:14](/bible/revelation/17#v14)**  *[[1:54:18](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6858s)]*
+**[Revelation 17:14](/bible/revelation/17#v14)**  *[[1:54:39](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6879s)]*
 
 > <sup>[14](/bible/revelation/17#v14)</sup> These shall make war with the Lamb, and the Lamb shall overcome them: for he is Lord of lords, and King of kings: and they that are with him are called, and chosen, and faithful.
 
@@ -499,14 +499,14 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Called, and chosen, and faithful: Why were they chosen? Because when them trials and tribulations, they went through it, they endure it and they became faithful. All of us is called inside, but we all are not going to be chosen.
 
 
-**[1 Corinthians 4:2](/bible/1-corinthians/4#v2)**  *[[1:56:00](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6960s)]*
+**[1 Corinthians 4:2](/bible/1-corinthians/4#v2)**  *[[1:56:26](https://www.youtube.com/watch?v=eLmfPJZANNo&t=6986s)]*
 
 > <sup>[2](/bible/1-corinthians/4#v2)</sup> Moreover it is required in stewards, that a man be found faithful.
 
 - That a man be found faithful: Faithful is you being tried and you keeping the commandments. The only time you could tell if somebody's faithful is if they go through things.
 
 
-**[2 Timothy 2:2](/bible/2-timothy/2#v2)**  *[[1:57:34](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7054s)]*
+**[2 Timothy 2:2](/bible/2-timothy/2#v2)**  *[[1:58:01](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7081s)]*
 
 > <sup>[2](/bible/2-timothy/2#v2)</sup> And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.
 
@@ -515,14 +515,14 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Who shall be able to teach others also: The officers, the captains that is set up, they got to be faithful.
 
 
-**[Matthew 22:14](/bible/matthew/22#v14)**  *[[1:59:43](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7183s)]*
+**[Matthew 22:14](/bible/matthew/22#v14)**  *[[2:00:42](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7242s)]*
 
 > <sup>[14](/bible/matthew/22#v14)</sup> For many are called, but few are chosen.
 
 - For many are called, but few are chosen: Who going to be chosen? Those that was faithful.
 
 
-**[Matthew 13:21-23](/bible/matthew/13#v21)**  *[[2:00:38](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7238s)]*
+**[Matthew 13:21-23](/bible/matthew/13#v21)**  *[[2:02:15](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7335s)]*
 
 > <sup>[21](/bible/matthew/13#v21)</sup> Yet hath he not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended.
 
@@ -539,14 +539,14 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Which also beareth fruit: That's showing you different gifts you going to develop, because you got virtue. Because the seed was sown into a good ground, and you had works with your faith.
 
 
-**[Luke 22:32](/bible/luke/22#v32)**  *[[2:06:36](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7596s)]*
+**[Luke 22:32](/bible/luke/22#v32)**  *[[2:07:23](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7643s)]*
 
 > <sup>[32](/bible/luke/22#v32)</sup> But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.
 
 - That thy faith fail not: So when Satan come, what's Satan trying to destroy? Your faith. Your faith is a shield against the attacks from Satan. When you come to this truth, I want you all to understand you at war. It's all for you to lose your faith.
 
 
-**[1 Peter 5:7-10](/bible/1-peter/5#v7)**  *[[2:08:40](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7720s)]*
+**[1 Peter 5:7-10](/bible/1-peter/5#v7)**  *[[2:08:55](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7735s)]*
 
 > <sup>[7](/bible/1-peter/5#v7)</sup> Casting all your care upon him; for he careth for you.
 
@@ -565,7 +565,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - After that ye have suffered a while: We are being tried to establish us, to strengthen us. You ask God to become strong, God send you adversity and you got to fight these adversities. That's how you become strong.
 
 
-**[1 Peter 4:12-13](/bible/1-peter/4#v12)**  *[[2:12:08](https://www.youtube.com/watch?v=eLmfPJZANNo&t=7928s)]*
+**[1 Peter 4:12-13](/bible/1-peter/4#v12)**  *[[2:13:54](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8034s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -589,7 +589,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Be in pain: If anybody telling you being an Israelite going to be easy, following after Christ going to be easy, they lying to you. Following after Christ is hard. Because the scripture said who God loved he chasten.
 
 
-**[James 1:3-6](/bible/james/1#v3)**  *[[2:19:17](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8357s)]*
+**[James 1:3-6](/bible/james/1#v3)**  *[[2:19:55](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8395s)]*
 
 > <sup>[3](/bible/james/1#v3)</sup> Knowing this, that the trying of your faith worketh patience.
 
@@ -606,7 +606,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - But let him ask in faith, nothing wavering: Ask for wisdom, believing that God going to give it to you. Wavering is the opposite of faith. It mean you don't believe.
 
 
-**[1 Peter 1:6-7](/bible/1-peter/1#v6)**  *[[2:22:31](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8551s)]*
+**[1 Peter 1:6-7](/bible/1-peter/1#v6)**  *[[2:22:58](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8578s)]*
 
 > <sup>[6](/bible/1-peter/1#v6)</sup> Wherein ye greatly rejoice, though now for a season, if need be, ye are in heaviness through manifold temptations:
 
@@ -617,35 +617,35 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Though it be tried with fire: So your faith is going to be tried with fire. And you only become faithful if you overcome.
 
 
-**[1 Corinthians 3:13](/bible/1-corinthians/3#v13)**  *[[2:25:09](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8709s)]*
+**[1 Corinthians 3:13](/bible/1-corinthians/3#v13)**  *[[2:25:22](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8722s)]*
 
 > <sup>[13](/bible/1-corinthians/3#v13)</sup> Every man’s work shall be made manifest: for the day shall declare it, because it shall be revealed by fire; and the fire shall try every man’s work of what sort it is.
 
 - It shall be revealed by fire: All of us got an evil day coming for us where you going to be tried. That fire is the trial that each last one of us got to go through.
 
 
-**[Isaiah 48:10](/bible/isaiah/48#v10)**  *[[2:25:55](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8755s)]*
+**[Isaiah 48:10](/bible/isaiah/48#v10)**  *[[2:26:22](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8782s)]*
 
 > <sup>[10](/bible/isaiah/48#v10)</sup> Behold, I have refined thee, but not with silver; I have chosen thee in the furnace of affliction.
 
 - I have chosen thee in the furnace of affliction: That's how you going to be chosen. That affliction is the US government coming down on us, lying on us. If you don't go through no affliction, God is not going to choose you. Whatever happened is of the Lord and is of the trying of our faith.
 
 
-**[Psalms 12:6](/bible/psalms/12#v6)**  *[[2:28:21](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8901s)]*
+**[Psalms 12:6](/bible/psalms/12#v6)**  *[[2:28:37](https://www.youtube.com/watch?v=eLmfPJZANNo&t=8917s)]*
 
 > <sup>[6](/bible/psalms/12#v6)</sup> The words of the Lord are pure words: as silver tried in a furnace of earth, purified seven times.
 
 - Purified seven times: In this walk you might fall seven times, but guess what you got to do? Get back up. As you being purified and you going through your trials, you fall, get back up. You go and repent and get it right and fix it.
 
 
-**[Psalms 119:50](/bible/psalms/119#v50)**  *[[2:30:07](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9007s)]*
+**[Psalms 119:50](/bible/psalms/119#v50)**  *[[2:30:43](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9043s)]*
 
 > <sup>[50](/bible/psalms/119#v50)</sup> This is my comfort in my affliction: for thy word hath quickened me.
 
 - This is my comfort in my affliction: for thy word hath quickened me: It's up to you within yourself to trust in God. You got to trust in the word of God. In your affliction, it's going to quicken you.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[2:30:58](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9058s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[2:31:17](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9077s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
@@ -659,7 +659,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - We both labour and suffer reproach: That's why the scripture says be in pain and labor. In us laboring in this truth and teaching this gospel, we will suffer. That's what our king told us. He said, "Your will be hated by all nations for my name's sake."
 
 
-**[1 Thessalonians 3:3-5](/bible/1-thessalonians/3#v3)**  *[[2:34:30](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9270s)]*
+**[1 Thessalonians 3:3-5](/bible/1-thessalonians/3#v3)**  *[[2:35:32](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9332s)]*
 
 > <sup>[3](/bible/1-thessalonians/3#v3)</sup> That no man should be moved by these afflictions: for yourselves know that we are appointed thereunto.
 
@@ -674,7 +674,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Lest by some means the tempter have tempted you: Satan's job is to come and tempt us, bring tribulation on us, affliction on us.
 
 
-**[Philippians 1:28](/bible/philippians/1#v28)**  *[[2:37:21](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9441s)]*
+**[Philippians 1:28](/bible/philippians/1#v28)**  *[[2:37:34](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9454s)]*
 
 > <sup>[28](/bible/philippians/1#v28)</sup> And in nothing terrified by your adversaries: which is to them an evident token of perdition, but to you of salvation, and that of God.
 
@@ -683,16 +683,16 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - To you of salvation: So when we be in persecution, is a token of our salvation, because we understand that persecution is to purify us, to make us faithful.
 
 
-*[[2:39:12](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9552s)]* **The enemy and France** — Revelation 12 and 17. The dragon was wroth. The dragon, Europe and America, they are the one that's going to be used in these last days by Satan to make war with us and to destroy us. It already start in France. Brothers in France, they trying to deport them and call him part of a hate group. It's the trying of his faith. Don't give up. The Lord is proving you to see if you are that gold.
+*[[2:39:36](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9576s)]* **The enemy and France** — Revelation 12 and 17. The dragon was wroth. The dragon, Europe and America, they are the one that's going to be used in these last days by Satan to make war with us and to destroy us. It already start in France. Brothers in France, they trying to deport them and call him part of a hate group. It's the trying of his faith. Don't give up. The Lord is proving you to see if you are that gold.
 
-**[Psalms 10:2](/bible/psalms/10#v2)**  *[[2:40:58](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9658s)]*
+**[Psalms 10:2](/bible/psalms/10#v2)**  *[[2:41:08](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9668s)]*
 
 > <sup>[2](/bible/psalms/10#v2)</sup> The wicked in his pride doth persecute the poor: let them be taken in the devices that they have imagined.
 
 - The wicked in his pride doth persecute the poor: That's France. That's the US government.
 
 
-**[Psalms 10:7-8](/bible/psalms/10#v7)**  *[[2:40:58](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9658s)]*
+**[Psalms 10:7-8](/bible/psalms/10#v7)**  *[[2:41:34](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9694s)]*
 
 > <sup>[7](/bible/psalms/10#v7)</sup> His mouth is full of cursing and deceit and fraud: under his tongue is mischief and vanity.
 
@@ -703,7 +703,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - In the secret places doth he murder the innocent: The secret places is these black sites. The secret places is Guantanamo Bay. This is a prophecy. The US government will lock up some of us and put us in prison, and we going to take over the prison, and they're going to take us to black sites and kill us. This is another trying of our faith.
 
 
-**[Wisdom of Solomon 2:12-19](/bible/wisdom-of-solomon/2#v12)**  *[[2:42:48](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9768s)]*
+**[Wisdom of Solomon 2:12-19](/bible/wisdom-of-solomon/2#v12)**  *[[2:43:56](https://www.youtube.com/watch?v=eLmfPJZANNo&t=9836s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/2#v12)</sup> Therefore let us lie in wait for the righteous; because he is not for our turn, and he is clean contrary to our doings: he upbraideth us with our offending the law, and objecteth to our infamy the transgressings of our education.
 
@@ -732,7 +732,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Let us examine him with despitefulness and torture: Some of us will be tormented at these black sites, in these secret places. Some of us they will give a shameful death. I'm letting you all know what's going to happen.
 
 
-**[Psalms 10:8-9](/bible/psalms/10#v8)**  *[[2:47:34](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10054s)]*
+**[Psalms 10:8-9](/bible/psalms/10#v8)**  *[[2:48:14](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10094s)]*
 
 > <sup>[8](/bible/psalms/10#v8)</sup> He sitteth in the lurking places of the villages: in the secret places doth he murder the innocent: his eyes are privily set against the poor.
 
@@ -743,7 +743,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - He lieth in wait secretly: They watching IUIC. That's why they dissolve France. We got letters from Macron.
 
 
-**[Romans 8:35-39](/bible/romans/8#v35)**  *[[2:50:06](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10206s)]*
+**[Romans 8:35-39](/bible/romans/8#v35)**  *[[2:50:48](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10248s)]*
 
 > <sup>[35](/bible/romans/8#v35)</sup> Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?
 
@@ -766,7 +766,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 - Separate us from the love of God: That's how you all got to think, brothers. Nothing should separate you from the love of God.
 
 
-**[Romans 14:8](/bible/romans/14#v8)**  *[[2:52:22](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10342s)]*
+**[Romans 14:8](/bible/romans/14#v8)**  *[[2:52:51](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10371s)]*
 
 > <sup>[8](/bible/romans/14#v8)</sup> For whether we live, we live unto the Lord; and whether we die, we die unto the Lord: whether we live therefore, or die, we are the Lord’s.
 
@@ -775,7 +775,7 @@ Reading from Definition of "temperance", read on screen  *[[1:40:04](https://www
 
 ## In Closing
 
-*[[2:53:17](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10397s)]* Hope you all got some out of the lesson, man. No matter what you go through, don't give up in this truth, man. Don't give up your faith. Stay faithful. Keep going.
+*[[2:53:51](https://www.youtube.com/watch?v=eLmfPJZANNo&t=10431s)]* Hope you all got some out of the lesson, man. No matter what you go through, don't give up in this truth, man. Don't give up your faith. Stay faithful. Keep going.
 
 ---
 

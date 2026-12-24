@@ -17,18 +17,18 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 
 ## Introduction
 
-*[[0:59](https://www.youtube.com/watch?v=azmakNi7xa0&t=59s)]* Let's go to Sirach 22 and verse four. I'm still dealing with financial abuse, still dealing with that money.
+*[[1:39](https://www.youtube.com/watch?v=azmakNi7xa0&t=99s)]* Let's go to Sirach 22 and verse four. I'm still dealing with financial abuse, still dealing with that money.
 
 ## Scriptures Opened
 
-**[Sirach 22:4](/bible/sirach/22#v4)**  *[[0:59](https://www.youtube.com/watch?v=azmakNi7xa0&t=59s)]*
+**[Sirach 22:4](/bible/sirach/22#v4)**  *[[1:57](https://www.youtube.com/watch?v=azmakNi7xa0&t=117s)]*
 
 > <sup>[4](/bible/sirach/22#v4)</sup> A wise daughter shall bring an inheritance to her husband: but she that liveth dishonestly is her father’s heaviness.
 
 - A wise daughter shall bring an inheritance to her husband: A wise daughter. See, somebody, y'all get a black mark and cross out that word wise. I don't want a wise, I want a stupid woman. The Bible says a wise daughter shall bring an inheritance to her husband. She got value, she's bringing something to the marriage. Not only does she have her own money, she got skills, talent, know-how. That's what you want. But not the evil brother. He says, no, cuz she might leave me when I reveal the real me. She might leave me, so I need me a woman with no skill, no education, no nothing, so she's a dependent on me 100%.
 
 
-**[Sirach 22:1-2](/bible/sirach/22#v1)**  *[[3:05](https://www.youtube.com/watch?v=azmakNi7xa0&t=185s)]*
+**[Sirach 22:1-2](/bible/sirach/22#v1)**  *[[3:33](https://www.youtube.com/watch?v=azmakNi7xa0&t=213s)]*
 
 > <sup>[1](/bible/sirach/22#v1)</sup> A slothful man is compared to a filthy stone, and every one will hiss him out to his disgrace.
 
@@ -41,7 +41,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - is compared to the filth of a dunghill: So your sisters, you want your own money, make your money. We can't make your husband doing it. Y'all should have worked it out before you got married. I want to get a job, he won't let me get a job. We tend to mind our business. Y'all should have worked that out before y'all got together.
 
 
-**[Proverbs 31:11-12](/bible/proverbs/31#v11)**  *[[5:31](https://www.youtube.com/watch?v=azmakNi7xa0&t=331s)]*
+**[Proverbs 31:11-12](/bible/proverbs/31#v11)**  *[[6:23](https://www.youtube.com/watch?v=azmakNi7xa0&t=383s)]*
 
 > <sup>[11](/bible/proverbs/31#v11)</sup> The heart of her husband doth safely trust in her, so that he shall have no need of spoil.
 
@@ -52,41 +52,41 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - She will do him good and not evil all the days of her life: If she gonna commit adultery, she's gonna commit adultery. You can't stop it. You married a demon. She's not for you. Let her do a thing and hurry up and get rid of her. Now let her get the job. Find a good wife. Told y'all we need some cooking classes in here.
 
 
-**[Tobit 2:11](/bible/tobit/2#v11)**  *[[7:59](https://www.youtube.com/watch?v=azmakNi7xa0&t=479s)]*
+**[Tobit 2:11](/bible/tobit/2#v11)**  *[[8:03](https://www.youtube.com/watch?v=azmakNi7xa0&t=483s)]*
 
 > <sup>[11](/bible/tobit/2#v11)</sup> And my wife Anna did take women’s works to do.
 
 - And my wife Anna did take women's works to do: That's the part I wanted. My wife Anna did take woman's work to do. Why? Cause her husband was blind, disabled. So you want a sister with skill.
 
 
-*[[8:42](https://www.youtube.com/watch?v=azmakNi7xa0&t=522s)]* Okay, now we've given you some helpful spiritual advice. Y'all, again, listen to us, all our years of being around women, dealing with women in house. We might be dumb as hell. You know better than we do. Okay, now when things go south, you're gonna be in our book. Remember that, brothers, write that down, because that's gonna be one of our stories.
+*[[9:14](https://www.youtube.com/watch?v=azmakNi7xa0&t=554s)]* Okay, now we've given you some helpful spiritual advice. Y'all, again, listen to us, all our years of being around women, dealing with women in house. We might be dumb as hell. You know better than we do. Okay, now when things go south, you're gonna be in our book. Remember that, brothers, write that down, because that's gonna be one of our stories.
 
-*[[9:26](https://www.youtube.com/watch?v=azmakNi7xa0&t=566s)]* So we talked about verbal, we talked about financial. Now we're gonna talk about the nitty-gritty, about the physical. They always put sexual with this, the sexual part. I tell you brothers now, for public service announcement, no means no. You know the Bible says she can't withhold from you and you can't withhold from her. If she don't want to do it, you can't make her do it. That's here in America, in this society. Okay, but if you got abide by the laws of the land, brothers, no means no. I'll just put that out there, public service announcement.
+*[[9:49](https://www.youtube.com/watch?v=azmakNi7xa0&t=589s)]* So we talked about verbal, we talked about financial. Now we're gonna talk about the nitty-gritty, about the physical. They always put sexual with this, the sexual part. I tell you brothers now, for public service announcement, no means no. You know the Bible says she can't withhold from you and you can't withhold from her. If she don't want to do it, you can't make her do it. That's here in America, in this society. Okay, but if you got abide by the laws of the land, brothers, no means no. I'll just put that out there, public service announcement.
 
-**[Psalms 11:5](/bible/psalms/11#v5)**  *[[10:21](https://www.youtube.com/watch?v=azmakNi7xa0&t=621s)]*
+**[Psalms 11:5](/bible/psalms/11#v5)**  *[[10:43](https://www.youtube.com/watch?v=azmakNi7xa0&t=643s)]*
 
 > <sup>[5](/bible/psalms/11#v5)</sup> The Lord trieth the righteous: but the wicked and him that loveth violence his soul hateth.
 
 - him that loveth violence his soul hateth: You see that? The Lord hates violence. The Lord hates violence. So you brothers who tend to be like the Hebrew strangler, and you want to drown a girl in a bathtub and beat up, the Lord hates that thing. He don't like it. I know, brothers, I know, I feel your pain. She won't shut up, she's poking you, she's nagging you. Just walk out the house. Just walk, go for a walk. That's all I can advise you for your well-being. Just leave the house.
 
 
-**[Proverbs 6:13](/bible/proverbs/6#v13)**  *[[11:09](https://www.youtube.com/watch?v=azmakNi7xa0&t=669s)]*
+**[Proverbs 6:13](/bible/proverbs/6#v13)**  *[[11:29](https://www.youtube.com/watch?v=azmakNi7xa0&t=689s)]*
 
 > <sup>[13](/bible/proverbs/6#v13)</sup> He winketh with his eyes, he speaketh with his feet, he teacheth with his fingers;
 
 - he teacheth with his fingers: See now, he teaches with his fingers. He teaches with his fingers. That's that thing when they say, what did the husband tell his wife with two black eyes? Nothing, he told her twice. That's what that scripture's talking about. He teaches with his fingers. He's popping upside the head, and the Lord is displeased with this type of behavior amongst us.
 
 
-**[Malachi 2:16](/bible/malachi/2#v16)**  *[[12:00](https://www.youtube.com/watch?v=azmakNi7xa0&t=720s)]*
+**[Malachi 2:16](/bible/malachi/2#v16)**  *[[12:13](https://www.youtube.com/watch?v=azmakNi7xa0&t=733s)]*
 
 > <sup>[16](/bible/malachi/2#v16)</sup> For the Lord, the God of Israel, saith that he hateth putting away: for one covereth violence with his garment, saith the Lord of hosts: therefore take heed to your spirit, that ye deal not treacherously.
 
 - he hateth putting away: God hates divorce. So all you sisters who are thinking, contemplating for divorce. One sister says to me, I want to leave my husband. I said, why, what did he do? Did he beat you? She says no. I say, they verbally abused you, calling you names? No. I said, okay, do you pay all the bills? He says no, he takes care of all the bills. So now I'm more confused. I said, so what did he do? She said, well, he hasn't spoke to me in a month, so I just want to leave. I said, okay, can you find me that scripture in a Bible, please? Some women would be glad the dude ain't talked to her for months.
 
 
-*[[13:03](https://www.youtube.com/watch?v=azmakNi7xa0&t=783s)]* Some of your brothers, sisters know what I'm talking about. It might be a week, two weeks where you say little to each other. That subsides. Then you got Isaac and Rebekah, and Isaac loved Esau, and Rebecca's like, what the hell is wrong with you? Jacob is the chosen child, you like this one over here. That's for another class, about favorites. You better read the Bible.
+*[[13:15](https://www.youtube.com/watch?v=azmakNi7xa0&t=795s)]* Some of your brothers, sisters know what I'm talking about. It might be a week, two weeks where you say little to each other. That subsides. Then you got Isaac and Rebekah, and Isaac loved Esau, and Rebecca's like, what the hell is wrong with you? Jacob is the chosen child, you like this one over here. That's for another class, about favorites. You better read the Bible.
 
-**[Malachi 2:16](/bible/malachi/2#v16)**  *[[13:45](https://www.youtube.com/watch?v=azmakNi7xa0&t=825s)]*
+**[Malachi 2:16](/bible/malachi/2#v16)**  *[[14:18](https://www.youtube.com/watch?v=azmakNi7xa0&t=858s)]*
 
 > <sup>[16](/bible/malachi/2#v16)</sup> For the Lord, the God of Israel, saith that he hateth putting away: for one covereth violence with his garment, saith the Lord of hosts: therefore take heed to your spirit, that ye deal not treacherously.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - therefore take heed to your spirit, that ye deal not treacherously: God says take heed to your spirit that you deal not treacherously. Some brothers we've come across in Israel deal treacherously with their wives, and sometimes we don't see it right away. It takes time to see. That's why we tell women, go before the Lord in this thing. We don't see what you're talking about, because it becomes a he said, she said thing. She'll say one thing, and then a husband will come by and say, that's a lie, that's not what happened. Now we like, well, what the hell is this? You have to go before the Lord. Trust in the Lord on these type of situations.
 
 
-**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[16:14](https://www.youtube.com/watch?v=azmakNi7xa0&t=974s)]*
+**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[16:27](https://www.youtube.com/watch?v=azmakNi7xa0&t=987s)]*
 
 > <sup>[5](/bible/1-corinthians/7#v5)</sup> Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
 
@@ -104,9 +104,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - that ye may give yourselves to fasting and prayer: So the Bible says the only time you to hold back sexuality from each other, sex from husband and wife, is to give yourselves a praying and fasting. You gotta make it work.
 
 
-*[[18:28](https://www.youtube.com/watch?v=azmakNi7xa0&t=1108s)]* This is the fear with some of you brothers. One sister said to me, she said, I'm sick of being broke. Which I can understand. She said, I'm tired of being broke. I'm sick of life with this man. We know it's something called networking. You know, you meet other brothers and sisters who have connections to help brothers get work. So I just happen to ask a hypothetical question. I said, sister, what would you do if you had decent amount of money? What would you do with the money? She said, the first thing I would do is leave this right here. I had to pause. I'm telling you our true stories. I had to pause. So that's why you broke right now. That's why you broke.
+*[[18:26](https://www.youtube.com/watch?v=azmakNi7xa0&t=1106s)]* This is the fear with some of you brothers. One sister said to me, she said, I'm sick of being broke. Which I can understand. She said, I'm tired of being broke. I'm sick of life with this man. We know it's something called networking. You know, you meet other brothers and sisters who have connections to help brothers get work. So I just happen to ask a hypothetical question. I said, sister, what would you do if you had decent amount of money? What would you do with the money? She said, the first thing I would do is leave this right here. I had to pause. I'm telling you our true stories. I had to pause. So that's why you broke right now. That's why you broke.
 
-**[Judges 19:2](/bible/judges/19#v2)**  *[[19:14](https://www.youtube.com/watch?v=azmakNi7xa0&t=1154s)]*
+**[Judges 19:2](/bible/judges/19#v2)**  *[[19:27](https://www.youtube.com/watch?v=azmakNi7xa0&t=1167s)]*
 
 > <sup>[2](/bible/judges/19#v2)</sup> And his concubine played the whore against him, and went away from him unto her father’s house to Beth–lehem–judah, and was there four whole months.
 
@@ -115,7 +115,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - and was there four whole months: Now when you read this chapter, the husband comes to get her back. He talks to the father. Watch God's judgment. Because some of you said, well, my wife's been gone for four months, I don't know what she did. Well, you don't know what she did. If she did anything, there is a God.
 
 
-**[Judges 19:24-29](/bible/judges/19#v24)**  *[[20:01](https://www.youtube.com/watch?v=azmakNi7xa0&t=1201s)]*
+**[Judges 19:24-29](/bible/judges/19#v24)**  *[[20:38](https://www.youtube.com/watch?v=azmakNi7xa0&t=1238s)]*
 
 > <sup>[24](/bible/judges/19#v24)</sup> Behold, here is my daughter a maiden, and his concubine; them I will bring out now, and humble ye them, and do with them what seemeth good unto you: but unto this man do not so vile a thing.
 
@@ -146,11 +146,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 > <sup>[29](/bible/judges/19#v29)</sup> And when he was come into his house, he took a knife, and laid hold on his concubine, and divided her, together with her bones, into twelve pieces, and sent her into all the coasts of Israel.
 
 
-*[[26:39](https://www.youtube.com/watch?v=azmakNi7xa0&t=1599s)]* **Three reasons a woman stays** — There's three reasons, write this down. There's three reasons a woman typically stays in an abusive marriage. What I said earlier, one, financial. If the man is paying all the bills, many women will suffer in that atrocious relationship. Of course, he's paying all the bills. Two, children. They got kids. Not all, I'd say maybe half would stay for that reason: I want to keep the family together. And three is fear. That crazy.
+*[[26:43](https://www.youtube.com/watch?v=azmakNi7xa0&t=1603s)]* **Three reasons a woman stays** — There's three reasons, write this down. There's three reasons a woman typically stays in an abusive marriage. What I said earlier, one, financial. If the man is paying all the bills, many women will suffer in that atrocious relationship. Of course, he's paying all the bills. Two, children. They got kids. Not all, I'd say maybe half would stay for that reason: I want to keep the family together. And three is fear. That crazy.
 
 *[[26:47](https://www.youtube.com/watch?v=azmakNi7xa0&t=1607s)]* **In The News: A video of police answering a domestic violence call, from a cop show he did not name** — I want you to watch this video. Listen to what the woman says, and listen to what her daughter says. You brothers don't want to help these women that's in an abusive relationship. Some of them lie to stay in that marriage. Leave them alone. Let them lie in it, if they're gonna lie.
 
-*[[27:42](https://www.youtube.com/watch?v=azmakNi7xa0&t=1662s)]* I know some of you, you just hate the white man so bad. But the Bible says he is a what? Y'all help me out here. He's a minister of God to thee for good. Another scripture says he's the sword of the Lord. Why we need that? Cause some of us ain't right.
+*[[28:28](https://www.youtube.com/watch?v=azmakNi7xa0&t=1708s)]* I know some of you, you just hate the white man so bad. But the Bible says he is a what? Y'all help me out here. He's a minister of God to thee for good. Another scripture says he's the sword of the Lord. Why we need that? Cause some of us ain't right.
 
 *[[31:49](https://www.youtube.com/watch?v=azmakNi7xa0&t=1909s)]* **In The News: The officer in the clip, to the little girl: "are you that scared"** — Notice the daughter, the little girl, may be given more information than the wife, the mother, girlfriend, whatever. That's our ostrich right there, and she's ostrich bad.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 
 *[[34:56](https://www.youtube.com/watch?v=azmakNi7xa0&t=2096s)]* **In The News: The officer in the clip, to the mother: "until you provide a safer environment for them"** — She had to let the woman know, cuz she's an ostrich. Men like women like that.
 
-*[[35:48](https://www.youtube.com/watch?v=azmakNi7xa0&t=2148s)]* **Pray and prove** — We tell you men and women to pray and prove. We're gonna help you out. We're gonna help you sisters and brothers out and praying and proving, how to prove, what to look for. One of the first things examining is their relationship, the person you're interested in. Listen what I'm about to say: you want to examine their relationship and how to interact with other groups, because how they relate to other groups will determine how they relate to you.
+*[[37:11](https://www.youtube.com/watch?v=azmakNi7xa0&t=2231s)]* **Pray and prove** — We tell you men and women to pray and prove. We're gonna help you out. We're gonna help you sisters and brothers out and praying and proving, how to prove, what to look for. One of the first things examining is their relationship, the person you're interested in. Listen what I'm about to say: you want to examine their relationship and how to interact with other groups, because how they relate to other groups will determine how they relate to you.
 
 **[Sirach 6:7](/bible/sirach/6#v7)**  *[[37:22](https://www.youtube.com/watch?v=azmakNi7xa0&t=2242s)]*
 
@@ -167,9 +167,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - be not hasty to credit him: Don't be hasty to credit him. But you know what happens? A woman will meet a brother, and the manager comes out forward. The manager. We all have a manager. That's that brother or sister that says all the right things you want to hear. That's what the manager does.
 
 
-*[[38:10](https://www.youtube.com/watch?v=azmakNi7xa0&t=2290s)]* You want to examine their relationship and how they interact with other groups. And what I mean by other groups, I mean family. You want to check out their family, you want to check out their friends, and you want to check out how they interact with strangers. You wanna meet family, friends, and how they deal with strangers.
+*[[37:33](https://www.youtube.com/watch?v=azmakNi7xa0&t=2253s)]* You want to examine their relationship and how they interact with other groups. And what I mean by other groups, I mean family. You want to check out their family, you want to check out their friends, and you want to check out how they interact with strangers. You wanna meet family, friends, and how they deal with strangers.
 
-**[Proverbs 30:17](/bible/proverbs/30#v17)**  *[[38:10](https://www.youtube.com/watch?v=azmakNi7xa0&t=2290s)]*
+**[Proverbs 30:17](/bible/proverbs/30#v17)**  *[[38:55](https://www.youtube.com/watch?v=azmakNi7xa0&t=2335s)]*
 
 > <sup>[17](/bible/proverbs/30#v17)</sup> The eye that mocketh at his father, and despiseth to obey his mother, the ravens of the valley shall pick it out, and the young eagles shall eat it.
 
@@ -178,7 +178,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - the ravens of the valley shall pick it out: And vice versa for a woman. See how the husband treats the wife, because how he treats his wife is how that man you want to talk to is generally going to treat you. So if there's abuse in his family, understanding that that abuse will translate to your family when you build with this man. Chances are, you meet a brother, he's been in his truth two months, three months, you have a baby with him, and he got kids he ain't taking care, he ain't taking care yours. Now you're going come up here mad, weeping and crying, and want us to do something. We can't do nothing for you.
 
 
-**[Proverbs 18:24](/bible/proverbs/18#v24)**  *[[40:29](https://www.youtube.com/watch?v=azmakNi7xa0&t=2429s)]*
+**[Proverbs 18:24](/bible/proverbs/18#v24)**  *[[40:58](https://www.youtube.com/watch?v=azmakNi7xa0&t=2458s)]*
 
 > <sup>[24](/bible/proverbs/18#v24)</sup> A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother.
 
@@ -187,16 +187,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 - and there is a friend that sticketh closer than a brother: So you meet a sister or brother, you meet his circle first. Now if you're out in the world, you notice that all his circle of friends is crackboys. You hang around six crackheads, chances are you gonna be the seventh.
 
 
-**[Ephesians 5:11](/bible/ephesians/5#v11)**  *[[43:00](https://www.youtube.com/watch?v=azmakNi7xa0&t=2580s)]*
+**[Ephesians 5:11](/bible/ephesians/5#v11)**  *[[43:07](https://www.youtube.com/watch?v=azmakNi7xa0&t=2587s)]*
 
 > <sup>[11](/bible/ephesians/5#v11)</sup> And have no fellowship with the unfruitful works of darkness, but rather reprove them.
 
 - have no fellowship with the unfruitful works of darkness: Yes, Christ spoke to sinners, but he did not hang around sinners. He did not have fellowship like that with sinners. There's a difference, people. But he wasn't spending his time all with them. When he spoke with them, it was about this. That was it. Scriptures.
 
 
-*[[43:44](https://www.youtube.com/watch?v=azmakNi7xa0&t=2624s)]* **Strangers** — You ever go out with a woman to a restaurant? Let me tell you something, true story. I went out, this was before the wife, I went out with this girl, and she's very rude to the waiter. I'm just sitting there. I mean rude and whatever. The waiter said, you know, we have this, we got that, blah, and this girl was just rude and nasty. And then she says, true story, she says, scuse me, I have to go take a, and she said the s word. And I'm sitting like, this is a nasty, skanky girl. She is disgusting. Now for those of you that like that type of thing, you got turned on. That didn't turn me on. It did just the opposite.
+*[[44:31](https://www.youtube.com/watch?v=azmakNi7xa0&t=2671s)]* **Strangers** — You ever go out with a woman to a restaurant? Let me tell you something, true story. I went out, this was before the wife, I went out with this girl, and she's very rude to the waiter. I'm just sitting there. I mean rude and whatever. The waiter said, you know, we have this, we got that, blah, and this girl was just rude and nasty. And then she says, true story, she says, scuse me, I have to go take a, and she said the s word. And I'm sitting like, this is a nasty, skanky girl. She is disgusting. Now for those of you that like that type of thing, you got turned on. That didn't turn me on. It did just the opposite.
 
-**[Hebrews 13:2](/bible/hebrews/13#v2)**  *[[44:39](https://www.youtube.com/watch?v=azmakNi7xa0&t=2679s)]*
+**[Hebrews 13:2](/bible/hebrews/13#v2)**  *[[45:17](https://www.youtube.com/watch?v=azmakNi7xa0&t=2717s)]*
 
 > <sup>[2](/bible/hebrews/13#v2)</sup> Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "money", "prayer", "women"]
 
 ## In Closing
 
-*[[45:31](https://www.youtube.com/watch?v=azmakNi7xa0&t=2731s)]* So again, the three things to look at: family relationships, friend relationships, and stranger interactions. How do they deal with these three groups of people? Because chances are, how they deal with those groups is how they gonna deal with you, whether you're male or female. The manager always comes to the forefront in a relationship. That's why you must carefully observe those three relation interactions. Observe them.
+*[[45:44](https://www.youtube.com/watch?v=azmakNi7xa0&t=2744s)]* So again, the three things to look at: family relationships, friend relationships, and stranger interactions. How do they deal with these three groups of people? Because chances are, how they deal with those groups is how they gonna deal with you, whether you're male or female. The manager always comes to the forefront in a relationship. That's why you must carefully observe those three relation interactions. Observe them.
 
 ---
 

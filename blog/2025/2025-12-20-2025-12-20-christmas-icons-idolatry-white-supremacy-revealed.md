@@ -211,7 +211,7 @@ Reading from Wikipedia, on Western culture  *[[29:26](https://www.youtube.com/wa
 
 *[[32:16](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=1936s)]* **In The News: Pages of old Byzantine, Coptic and Russian icons showing a Black Christ, apostles with afros, Job, David and St. Nicholas.** — Before the Renaissance, Europe itself painted the Hebrews as Black.
 
-**[Job 30:30](/bible/job/30#v30)**  *[[40:25](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=2425s)]*
+**[Job 30:30](/bible/job/30#v30)**  *[[40:32](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=2432s)]*
 
 > <sup>[30](/bible/job/30#v30)</sup> My skin is black upon me, and my bones are burned with heat.
 
@@ -220,7 +220,7 @@ Reading from Wikipedia, on Western culture  *[[29:26](https://www.youtube.com/wa
 
 *[[58:36](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=3516s)]* **In The News: Examples of old icons painted over with lighter faces.** — This image destruction is whitewashing, but they could not paint over them all.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[1:00:29](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=3629s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[1:00:31](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=3631s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
@@ -235,7 +235,7 @@ Reading from Wikipedia, on Western culture  *[[29:26](https://www.youtube.com/wa
     They laid open the book of the law, wherein the heathen had sought to paint the likeness of their images.
 
 
-**[Malachi 1:2](/bible/malachi/1#v2)**  *[[1:02:04](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=3724s)]*
+**[Malachi 1:2](/bible/malachi/1#v2)**  *[[1:01:51](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=3711s)]*
 
 > <sup>[2](/bible/malachi/1#v2)</sup> I have loved you, saith the Lord. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob’s brother? saith the Lord: yet I loved Jacob,
 
@@ -278,7 +278,7 @@ Reading from a book of icons, page 11  *[[1:05:11](https://www.youtube.com/watch
 - It blasphemes God's tabernacle by saying God and Christ are white, and all whose names are not in the book of life worship it.
 
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:13:07](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4387s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[1:12:44](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4364s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -291,7 +291,7 @@ Reading from a book of icons, page 11  *[[1:05:11](https://www.youtube.com/watch
 
 *[[1:16:50](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4610s)]* **In The News: The 'Head of Christ' painting that became popular in America in the 1940s.** — America's white Christ is another Jesus, the image of the beast.
 
-**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:18:27](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4707s)]*
+**[2 Corinthians 11:4](/bible/2-corinthians/11#v4)**  *[[1:18:31](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4711s)]*
 
 > <sup>[4](/bible/2-corinthians/11#v4)</sup> For if he that cometh preacheth another Jesus, whom we have not preached, or if ye receive another spirit, which ye have not received, or another gospel, which ye have not accepted, ye might well bear with him.
 
@@ -306,7 +306,7 @@ Reading from a book of icons, page 11  *[[1:05:11](https://www.youtube.com/watch
     Take heed that no man deceive you, for many shall come in my name.
 
 
-**[Jeremiah 10:2](/bible/jeremiah/10#v2)**  *[[1:22:49](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4969s)]*
+**[Jeremiah 10:2](/bible/jeremiah/10#v2)**  *[[1:22:21](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=4941s)]*
 
 > <sup>[2](/bible/jeremiah/10#v2)</sup> Thus saith the Lord, Learn not the way of the heathen, and be not dismayed at the signs of heaven; for the heathen are dismayed at them.
 
@@ -319,7 +319,7 @@ Reading from a book of icons, page 11  *[[1:05:11](https://www.youtube.com/watch
 
 <div class="reading">
 
-Reading from a web page on the Assyrian sacred tree, with a stone relief from Nimrod  *[[1:30:31](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=5431s)]*
+Reading from a web page on the Assyrian sacred tree, with a stone relief from Nimrod  *[[1:30:34](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=5434s)]*
 
 > The tree of life equals the tree of knowledge.
 
@@ -422,7 +422,7 @@ Reading from Wikipedia, on the tree of life in Kabbalah  *[[1:37:50](https://www
 
 <div class="reading">
 
-Reading from an online answer on ancient Egypt, palm fronds and the winter solstice  *[[1:39:09](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=5949s)]*
+Reading from an online answer on ancient Egypt, palm fronds and the winter solstice  *[[1:39:14](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=5954s)]*
 
 > Yes, that statement is accurate. Ancient Egyptians, lacking pine trees but having abundant date palms, brought palm fronds indoors during the winter solstice to celebrate the sun god Ra's perceived recovery and return, symbolizing the triumph of life and the coming of longer days after the shortest day of the year.
 
@@ -447,7 +447,7 @@ Reading from an online answer on ancient Egypt, palm fronds and the winter solst
 </div>
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:41:07](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6067s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:40:55](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6055s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -462,7 +462,7 @@ Reading from an online answer on ancient Egypt, palm fronds and the winter solst
     They encourage themselves in an evil matter; they commune of laying snares privily.
 
 
-**[2 Thessalonians 2:15](/bible/2-thessalonians/2#v15)**  *[[1:45:44](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6344s)]*
+**[2 Thessalonians 2:15](/bible/2-thessalonians/2#v15)**  *[[1:45:53](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6353s)]*
 
 > <sup>[15](/bible/2-thessalonians/2#v15)</sup> Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle.
 
@@ -471,7 +471,7 @@ Reading from an online answer on ancient Egypt, palm fronds and the winter solst
 - The apostles never taught Christmas, birthdays, New Year's or Thanksgiving.
 
 
-**[Exodus 34:13](/bible/exodus/34#v13)**  *[[1:48:06](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6486s)]*
+**[Exodus 34:13](/bible/exodus/34#v13)**  *[[1:48:22](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6502s)]*
 
 > <sup>[13](/bible/exodus/34#v13)</sup> But ye shall destroy their altars, break their images, and cut down their groves:
 
@@ -498,7 +498,7 @@ Reading from an online answer on ancient Egypt, palm fronds and the winter solst
     Enflaming yourselves with idols under every green tree, slaying the children.
 
 
-**[Matthew 5:23](/bible/matthew/5#v23)**  *[[1:54:37](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6877s)]*
+**[Matthew 5:23](/bible/matthew/5#v23)**  *[[1:54:34](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=6874s)]*
 
 > <sup>[23](/bible/matthew/5#v23)</sup> Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;
 
@@ -554,7 +554,7 @@ Reading from a Google AI answer on whether Santa Claus is based on Pope Nicholas
 </div>
 
 
-**[Job 14:4](/bible/job/14#v4)**  *[[2:04:37](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=7477s)]*
+**[Job 14:4](/bible/job/14#v4)**  *[[2:04:34](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=7474s)]*
 
 > <sup>[4](/bible/job/14#v4)</sup> Who can bring a clean thing out of an unclean? not one.
 
@@ -610,7 +610,7 @@ Reading from Google AI answers on Santa Claus and Pope Nicholas V, continued  *[
 </div>
 
 
-**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[2:10:19](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=7819s)]*
+**[1 Maccabees 1:11](/bible/1-maccabees/1#v11)**  *[[2:10:10](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=7810s)]*
 
 > <sup>[11](/bible/1-maccabees/1#v11)</sup> In those days went there out of Israel wicked men, who persuaded many, saying, Let us go and make a covenant with the heathen that are round about us: for since we departed from them we have had much sorrow.
 
@@ -654,7 +654,7 @@ Reading from *Tales Told in Holland*  *[[2:14:05](https://www.youtube.com/watch?
 </div>
 
 
-**[2 Timothy 2:25](/bible/2-timothy/2#v25)**  *[[2:16:42](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=8202s)]*
+**[2 Timothy 2:25](/bible/2-timothy/2#v25)**  *[[2:16:40](https://www.youtube.com/watch?v=jUTjrFS8YGQ&t=8200s)]*
 
 > <sup>[25](/bible/2-timothy/2#v25)</sup> In meekness instructing those that oppose themselves; if God peradventure will give them repentance to the acknowledging of the truth;
 

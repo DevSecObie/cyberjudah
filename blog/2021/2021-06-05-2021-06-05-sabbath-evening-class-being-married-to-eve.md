@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "marriage-family", "satan", "the-bo
 
 ## Introduction
 
-*[[24:13](https://www.youtube.com/watch?v=9lpPplzCXCg&t=1453s)]* Good to be back in Atlanta. How's everybody doing, sisters? All right. Well, you know what, today is your day. I just love talking about the sisters. They're just so lovely and pretty and cute, look at them. I just love talking about our lovely sisters. Brothers, brothers, don't get too happy though. Well, today we're going to talk about, or discuss, my favorite topic. The title of the class is Being Married to Eve. Being married to Eve, our foremother Eve, so lovely, so divine. Married to Eve.
+*[[24:42](https://www.youtube.com/watch?v=9lpPplzCXCg&t=1482s)]* Good to be back in Atlanta. How's everybody doing, sisters? All right. Well, you know what, today is your day. I just love talking about the sisters. They're just so lovely and pretty and cute, look at them. I just love talking about our lovely sisters. Brothers, brothers, don't get too happy though. Well, today we're going to talk about, or discuss, my favorite topic. The title of the class is Being Married to Eve. Being married to Eve, our foremother Eve, so lovely, so divine. Married to Eve.
 
 ## Scriptures Opened
 
-**[Genesis 2:22-25](/bible/genesis/2#v22)**  *[[25:34](https://www.youtube.com/watch?v=9lpPplzCXCg&t=1534s)]*
+**[Genesis 2:22-25](/bible/genesis/2#v22)**  *[[26:35](https://www.youtube.com/watch?v=9lpPplzCXCg&t=1595s)]*
 
 > <sup>[22](/bible/genesis/2#v22)</sup> And the rib, which the Lord God had taken from man, made he a woman, and brought her unto the man.
 
@@ -40,7 +40,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "marriage-family", "satan", "the-bo
 - And they were both naked, the man and his wife, and were not ashamed: When it says they were naked and were not ashamed, that does not mean they did not have clothes on. So this naked here refers to being pure, okay, and right. That's why it says, and they were not ashamed. They was pure and righteous.
 
 
-**[1 Corinthians 11:3-6](/bible/1-corinthians/11#v3)**  *[[28:39](https://www.youtube.com/watch?v=9lpPplzCXCg&t=1719s)]*
+**[1 Corinthians 11:3-6](/bible/1-corinthians/11#v3)**  *[[29:54](https://www.youtube.com/watch?v=9lpPplzCXCg&t=1794s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "marriage-family", "satan", "the-bo
 - let her be covered: Don't shave my hair? Then cover your head, sister.
 
 
-**[1 Corinthians 11:7-8](/bible/1-corinthians/11#v7)**  *[[37:00](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2220s)]*
+**[1 Corinthians 11:7-8](/bible/1-corinthians/11#v7)**  *[[37:32](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2252s)]*
 
 > <sup>[7](/bible/1-corinthians/11#v7)</sup> For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "marriage-family", "satan", "the-bo
 - but the woman of the man: The woman is of the man. You know why that's important? You'll be on the street sometime teaching, and when you try to set the order, women get angry and say, you came from a woman.
 
 
-**[1 Corinthians 11:9](/bible/1-corinthians/11#v9)**  *[[40:49](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2449s)]*
+**[1 Corinthians 11:9](/bible/1-corinthians/11#v9)**  *[[41:10](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2470s)]*
 
 > <sup>[9](/bible/1-corinthians/11#v9)</sup> Neither was the man created for the woman; but the woman for the man.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "marriage-family", "satan", "the-bo
 
 <div class="reading">
 
-Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2510s)]*
+Reading from A definition of *simp*, on screen  *[[42:15](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2535s)]*
 
 > Simp: a man that puts himself in a subservient, submissive position under women in hopes of winning them over, without the female bringing anything to the table.
 
@@ -116,7 +116,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 </div>
 
 
-**[Isaiah 3:16-17](/bible/isaiah/3#v16)**  *[[49:18](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2958s)]*
+**[Isaiah 3:16-17](/bible/isaiah/3#v16)**  *[[49:42](https://www.youtube.com/watch?v=9lpPplzCXCg&t=2982s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -139,7 +139,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     So that explains verse 17, where God says he will smite with a scab the crown of the head of the daughters of Zion. This is why they put so much emphasis to this day, in their spirit, on their hair. It's in their spirit to know that their hair is given them as a covering of beauty.
 
 
-**[Genesis 3:1](/bible/genesis/3#v1)**  *[[53:13](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3193s)]*
+**[Genesis 3:1](/bible/genesis/3#v1)**  *[[53:26](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3206s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -160,7 +160,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     Do you see that? Satan himself is transformed into an angel of light. The serpent that was more subtle of all of God's creations was the devil, Satan, who came as an angel of light. That's how he came. Did not come like a snake. You got to shake that Christianity out your head.
 
 
-**[Genesis 3:2-3](/bible/genesis/3#v2)**  *[[57:04](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3424s)]*
+**[Genesis 3:2-3](/bible/genesis/3#v2)**  *[[57:10](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3430s)]*
 
 > <sup>[2](/bible/genesis/3#v2)</sup> And the woman said unto the serpent, We may eat of the fruit of the trees of the garden:
 
@@ -191,7 +191,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     So that was not the fruit that Eve was talking about, because God commanded them: have sex, have babies. It wasn't apples and oranges either, because God said you could eat of all these trees here except this one particular one.
 
 
-**[Genesis 3:4-5](/bible/genesis/3#v4)**  *[[59:41](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3581s)]*
+**[Genesis 3:4-5](/bible/genesis/3#v4)**  *[[59:49](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3589s)]*
 
 > <sup>[4](/bible/genesis/3#v4)</sup> And the serpent said unto the woman, Ye shall not surely die:
 
@@ -216,7 +216,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     That's what we wanted: Adam was made lord of everything. See, we don't understand what it's saying. This is saying Adam was on a god level. Adam was on another level. He was not this level we on now.
 
 
-**[Wisdom of Solomon 7:20-21](/bible/wisdom-of-solomon/7#v20)**  *[[1:03:24](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3804s)]*
+**[Wisdom of Solomon 7:20-21](/bible/wisdom-of-solomon/7#v20)**  *[[1:05:10](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3910s)]*
 
 > <sup>[20](/bible/wisdom-of-solomon/7#v20)</sup> The natures of living creatures, and the furies of wild beasts: the violence of winds, and the reasonings of men: the diversities of plants, and the virtues of roots:
 
@@ -227,7 +227,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - them I know: So if King Solomon was on another level, Adam, the first man, what level do you think he was on? Can you imagine? No, we can't really imagine.
 
 
-**[Genesis 3:5-6](/bible/genesis/3#v5)**  *[[1:06:16](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3976s)]*
+**[Genesis 3:5-6](/bible/genesis/3#v5)**  *[[1:06:26](https://www.youtube.com/watch?v=9lpPplzCXCg&t=3986s)]*
 
 > <sup>[5](/bible/genesis/3#v5)</sup> For God doth know that in the day ye eat thereof, then your eyes shall be opened, and ye shall be as gods, knowing good and evil.
 
@@ -254,7 +254,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     The reason Paul is addressing Adam many times in the New Testament is so that we, as the body of Christ, the church, the nation of Israel, do not repeat the same mistakes that our forefather and foremother did from the garden. So you're going to ask yourself, well, if Adam wasn't deceived, he took part in the same thing. That's called presumptuous sin: when you know better, but you don't do better. Because Adam knew the law. He decided of his own volition, I'm going to break this law.
 
 
-**[2 Esdras 7:48-55](/bible/2-esdras/7#v48)**  *[[1:11:15](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4275s)]*
+**[2 Esdras 7:48-55](/bible/2-esdras/7#v48)**  *[[1:11:42](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4302s)]*
 
 > <sup>[48](/bible/2-esdras/7#v48)</sup> O thou Adam, what hast thou done? for though it was thou that sinned, thou art not fallen alone, but we all that come of thee.
 
@@ -300,7 +300,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - Another imagination: you might imagine that Christmas is just for the kids, when the Bible says in Jeremiah 10:1-5 Christmas is of the devil. Don't do it. God gave us 52 Sabbaths to celebrate, 12 new moons, and like 14 high holy days outside of those.
 
 
-**[2 Esdras 7:57-59](/bible/2-esdras/7#v57)**  *[[1:18:56](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4736s)]*
+**[2 Esdras 7:57-59](/bible/2-esdras/7#v57)**  *[[1:19:04](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4744s)]*
 
 > <sup>[57](/bible/2-esdras/7#v57)</sup> Then answered he me, and said, This is the condition of the battle, which man that is born upon the earth shall fight;
 
@@ -317,14 +317,14 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - Choose thee life, that thou mayest live: Moses kept warning us: choose life, that you may live. Ezra's giving us the same thing. Choose life, meaning, if you love me, keep my commandments. From Genesis to Revelation it's been the same message: keep the commandments, keep the commandments, keep the commandments.
 
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:22:27](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4947s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:22:47](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4967s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
 - For the worshipping of idols: So what was the first sin that Eve did, and Adam followed behind her? So the beginning of evil was the worshiping of idols. So now you may say to yourself, but how can an idol make one wise? Remember, it was pleasant to the eyes, to make one wise. Moses warned us about a particular type of idolatry that can make you wise.
 
 
-**[Deuteronomy 4:19](/bible/deuteronomy/4#v19)**  *[[1:23:17](https://www.youtube.com/watch?v=9lpPplzCXCg&t=4997s)]*
+**[Deuteronomy 4:19](/bible/deuteronomy/4#v19)**  *[[1:23:29](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5009s)]*
 
 > <sup>[19](/bible/deuteronomy/4#v19)</sup> And lest thou lift up thine eyes unto heaven, and when thou seest the sun, and the moon, and the stars, even all the host of heaven, shouldest be driven to worship them, and serve them, which the Lord thy God hath divided unto all nations under the whole heaven.
 
@@ -362,7 +362,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     To make it more plain: if you cover your sins, you will not prosper. So that's what this history is talking about with Adam and Eve.
 
 
-**[Genesis 3:8](/bible/genesis/3#v8)**  *[[1:27:56](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5276s)]*
+**[Genesis 3:8](/bible/genesis/3#v8)**  *[[1:27:59](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5279s)]*
 
 > <sup>[8](/bible/genesis/3#v8)</sup> And they heard the voice of the Lord God walking in the garden in the cool of the day: and Adam and his wife hid themselves from the presence of the Lord God amongst the trees of the garden.
 
@@ -377,7 +377,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     I see men as trees. That always struck me when I read this. Why does it say that? Why did Christ do that? There's a reason for everything.
 
 
-**[Ezekiel 31:3-9](/bible/ezekiel/31#v3)**  *[[1:28:46](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5326s)]*
+**[Ezekiel 31:3-9](/bible/ezekiel/31#v3)**  *[[1:29:29](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5369s)]*
 
 > <sup>[3](/bible/ezekiel/31#v3)</sup> Behold, the Assyrian was a cedar in Lebanon with fair branches, and with a shadowing shroud, and of an high stature; and his top was among the thick boughs.
 
@@ -412,7 +412,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - so that all the trees of Eden, that were in the garden of God, envied him: Y'all see that? Do trees envy? No. Men envy.
 
 
-**[Genesis 3:8-12](/bible/genesis/3#v8)**  *[[1:33:10](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5590s)]*
+**[Genesis 3:8-12](/bible/genesis/3#v8)**  *[[1:33:30](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5610s)]*
 
 > <sup>[8](/bible/genesis/3#v8)</sup> And they heard the voice of the Lord God walking in the garden in the cool of the day: and Adam and his wife hid themselves from the presence of the Lord God amongst the trees of the garden.
 >
@@ -437,7 +437,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     We're reading this because Adam blamed the woman. You see that part right there, the putting forth of the finger? That means you don't want to accept blame. You blame somebody else for your sin. You don't want to just say, I sin, Father, forgive me. It's her, it's her fault. That's what Adam did, first and foremost.
 
 
-**[Genesis 3:13-14](/bible/genesis/3#v13)**  *[[1:35:41](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5741s)]*
+**[Genesis 3:13-14](/bible/genesis/3#v13)**  *[[1:35:33](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5733s)]*
 
 > <sup>[13](/bible/genesis/3#v13)</sup> And the Lord God said unto the woman, What is this that thou hast done? And the woman said, The serpent beguiled me, and I did eat.
 
@@ -454,7 +454,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     When the Israelites are raised up, the nations are going to cover their damn mouth when they see the power that God give us, that God is in us and not them. So they're gonna be deaf like a snake. That's the same thing God said to Satan.
 
 
-**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:37:23](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5843s)]*
+**[Genesis 3:15](/bible/genesis/3#v15)**  *[[1:38:01](https://www.youtube.com/watch?v=9lpPplzCXCg&t=5881s)]*
 
 > <sup>[15](/bible/genesis/3#v15)</sup> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
 
@@ -479,7 +479,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     Write this down. The righteousness goes into keeping God's commandments in Christ. If you don't do that, you don't love your brother, you are of the devil. So now, at one time that was us. That's what Paul's alluded to. But there is a seed of the devil.
 
 
-**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[1:40:01](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6001s)]*
+**[Malachi 1:2-4](/bible/malachi/1#v2)**  *[[1:40:32](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6032s)]*
 
 > <sup>[2](/bible/malachi/1#v2)</sup> I have loved you, saith the Lord. Yet ye say, Wherein hast thou loved us? Was not Esau Jacob’s brother? saith the Lord: yet I loved Jacob,
 
@@ -500,7 +500,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - The people against whom the Lord hath indignation for ever: God has hatred against them forever. It says people, brothers and sisters. It doesn't say person; people. That's man, woman, boy, girl.
 
 
-**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[1:42:33](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6153s)]*
+**[Isaiah 14:13](/bible/isaiah/14#v13)**  *[[1:44:24](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6264s)]*
 
 > <sup>[13](/bible/isaiah/14#v13)</sup> For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:
 
@@ -525,7 +525,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - So now Isaiah 14 identifies Lucifer as the white man. He's the one doing space travel. He's the one who has conquered us and sat on us here in the sides of North America.
 
 
-**[Isaiah 14:14-16](/bible/isaiah/14#v14)**  *[[1:48:37](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6517s)]*
+**[Isaiah 14:14-16](/bible/isaiah/14#v14)**  *[[1:48:33](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6513s)]*
 
 > <sup>[14](/bible/isaiah/14#v14)</sup> I will ascend above the heights of the clouds; I will be like the most High.
 
@@ -542,7 +542,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - Is this the man: The man, the what? The man, the white man. Because once it says the man, now you must identify what mankind is it on the earth. It ain't the black man saying I'll go into space. That's the white man. It's the white man, through a process of elimination.
 
 
-**[Isaiah 14:20-21](/bible/isaiah/14#v20)**  *[[1:52:40](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6760s)]*
+**[Isaiah 14:20-21](/bible/isaiah/14#v20)**  *[[1:53:01](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6781s)]*
 
 > <sup>[20](/bible/isaiah/14#v20)</sup> Thou shalt not be joined with them in burial, because thou hast destroyed thy land, and slain thy people: the seed of evildoers shall never be renowned.
 
@@ -555,7 +555,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - I had to prove the seed of evil, the seed of the serpent. It's the white man. That's who it is. We as a people, we do evil stuff, yeah we do, but guess what, repentance is open for us. Repentance is not open to Esau, the white man. There is no repentance for him. None.
 
 
-**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[1:54:15](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6855s)]*
+**[Hebrews 12:16-17](/bible/hebrews/12#v16)**  *[[1:54:41](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6881s)]*
 
 > <sup>[16](/bible/hebrews/12#v16)</sup> Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright.
 
@@ -566,9 +566,9 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 - for he found no place of repentance, though he sought it carefully with tears: There's no repentance for him. That's why Paul had to remind us, because the Hebrews was under the in Rome. Paul said, let me remind you, there's no repentance for.
 
 
-*[[1:55:07](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6907s)]* You got to see this. The struggle between the seed of God and the seed of the devil started with Cain and Abel. After the flood that struggle came back with Esau and Jacob.
+*[[1:56:04](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6964s)]* You got to see this. The struggle between the seed of God and the seed of the devil started with Cain and Abel. After the flood that struggle came back with Esau and Jacob.
 
-**[Genesis 25:22-25](/bible/genesis/25#v22)**  *[[1:56:01](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6961s)]*
+**[Genesis 25:22-25](/bible/genesis/25#v22)**  *[[1:56:24](https://www.youtube.com/watch?v=9lpPplzCXCg&t=6984s)]*
 
 > <sup>[22](/bible/genesis/25#v22)</sup> And the children struggled together within her; and she said, If it be so, why am I thus? And she went to enquire of the Lord.
 
@@ -593,7 +593,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
     Edom is Esau. God said, I'm not going to stop the punishment I'm going to bring on them. And guess what, they ain't got punished yet. They are still fugitives in the earth. Esau has never had pity for us. Y'all know what that word perpetually means? Forever. His anger is forever.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[1:59:31](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7171s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[1:59:50](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7190s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
@@ -604,7 +604,7 @@ Reading from A definition of *simp*, on screen  *[[41:50](https://www.youtube.co
 
 <div class="reading">
 
-Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:18](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7278s)]*
+Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:02:21](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7341s)]*
 
 > There is no way to avoid the truth: the problem with the world is white men.
 
@@ -613,7 +613,7 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:1
 </div>
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:02:55](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7375s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[2:03:08](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7388s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -632,7 +632,7 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:1
     Even as Christ is the head of the church: it's the same thing we read in Genesis, and nothing has changed. My sisters, my lovely sisters, the problem is you haven't been listening to God; you've been listening to the serpent all your life. Brothers, that's the serpent speaking through her. Don't fall for that. They're going to bring you all Esau's doctrines of love and tranquility and equality. Our job is to say hell no, shut that down. Now it's going to be her choice, whether she humbles down to the word of God or humbles down to the white man. Put the choice in her hand, let her choose.
 
 
-**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[2:06:30](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7590s)]*
+**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[2:07:33](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7653s)]*
 
 > <sup>[34](/bible/1-corinthians/14#v34)</sup> Let your women keep silence in the churches: for it is not permitted unto them to speak; but they are commanded to be under obedience, as also saith the law.
 
@@ -645,7 +645,7 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:1
 - And if they will learn any thing, let them ask their husbands at home: Her job is, when she goes home, and she's married: babe, what does this mean exactly? Can you help me out here? Why? Because it puts her under submission to her husband. Because in Christianity she submits herself to the pastor, and that's wrong.
 
 
-**[Genesis 3:17-19](/bible/genesis/3#v17)**  *[[2:09:06](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7746s)]*
+**[Genesis 3:17-19](/bible/genesis/3#v17)**  *[[2:09:35](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7775s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
@@ -662,14 +662,14 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:1
 - till thou return unto the ground: God says you're going to work the rest of your life to eat the herbs, all the rest of your life, till you return to the ground.
 
 
-**[Genesis 3:21](/bible/genesis/3#v21)**  *[[2:11:51](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7911s)]*
+**[Genesis 3:21](/bible/genesis/3#v21)**  *[[2:11:48](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7908s)]*
 
 > <sup>[21](/bible/genesis/3#v21)</sup> Unto Adam also and to his wife did the Lord God make coats of skins, and clothed them.
 
 - Unto Adam also and to his wife did the Lord God make coats of skins, and clothed them: Now that means that God gave them the sacrificial law. That's what that means. It does not mean they was butt naked, he gave him clothes.
 
 
-**[Genesis 3:23-24](/bible/genesis/3#v23)**  *[[2:11:51](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7911s)]*
+**[Genesis 3:23-24](/bible/genesis/3#v23)**  *[[2:12:22](https://www.youtube.com/watch?v=9lpPplzCXCg&t=7942s)]*
 
 > <sup>[23](/bible/genesis/3#v23)</sup> Therefore the Lord God sent him forth from the garden of Eden, to till the ground from whence he was taken.
 
@@ -682,9 +682,9 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:1
 - Can you imagine Adam and Eve, once when they were leaving the garden, and as time goes by, and Eve wants to say something to him: you better shut your mouth, you better shut your black lips, I lost everything because of you. She must have been quiet for a long time.
 
 
-*[[2:14:28](https://www.youtube.com/watch?v=9lpPplzCXCg&t=8068s)]* Sisters, write this down: don't make long-term decisions based on short-term feelings. You mad right now, but your decision might be long term.
+*[[2:14:50](https://www.youtube.com/watch?v=9lpPplzCXCg&t=8090s)]* Sisters, write this down: don't make long-term decisions based on short-term feelings. You mad right now, but your decision might be long term.
 
-**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[2:15:28](https://www.youtube.com/watch?v=9lpPplzCXCg&t=8128s)]*
+**[Proverbs 14:1](/bible/proverbs/14#v1)**  *[[2:15:58](https://www.youtube.com/watch?v=9lpPplzCXCg&t=8158s)]*
 
 > <sup>[1](/bible/proverbs/14#v1)</sup> Every wise woman buildeth her house: but the foolish plucketh it down with her hands.
 
@@ -695,7 +695,7 @@ Reading from *The Chosen People from the Caucasus* by Michael Bradley  *[[2:01:1
 
 ## In Closing
 
-*[[3:04:19](https://www.youtube.com/watch?v=9lpPplzCXCg&t=11059s)]* So brothers, sisters, I pray that y'all glean something from today's class. Now I don't know if you did, but we'll find out by next week.
+*[[3:04:42](https://www.youtube.com/watch?v=9lpPplzCXCg&t=11082s)]* So brothers, sisters, I pray that y'all glean something from today's class. Now I don't know if you did, but we'll find out by next week.
 
 ---
 

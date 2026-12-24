@@ -18,11 +18,11 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
 
 ## Introduction
 
-*[[6:10](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=370s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by an officer with Officer John and other officers, on the lord of the house: the restoration of the Israelite man. The righteous rant takes on men and women switching roles and kinds, the topic is the woman who tried to run over the brothers at the Montana camp, and the class goes through the Willie Lynch letter, Before the Mayflower and the prison system to show how the black man was broken out of his place as head of the house, and how keeping the commandments puts him back.
+*[[7:06](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=426s)]* Escaping the Plantation 2.0, streamed live by IUIC Raleigh, hosted by an officer with Officer John and other officers, on the lord of the house: the restoration of the Israelite man. The righteous rant takes on men and women switching roles and kinds, the topic is the woman who tried to run over the brothers at the Montana camp, and the class goes through the Willie Lynch letter, Before the Mayflower and the prison system to show how the black man was broken out of his place as head of the house, and how keeping the commandments puts him back.
 
 ## Scriptures Opened
 
-**[Psalms 71:2](/bible/psalms/71#v2)**  *[[8:50](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=530s)]*
+**[Psalms 71:2](/bible/psalms/71#v2)**  *[[9:05](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=545s)]*
 
 > <sup>[2](/bible/psalms/71#v2)</sup> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.
 
@@ -31,7 +31,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
 
 *[[10:30](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=630s)]* **In The News: Brittney Griner on Cam Newton's show saying she doesn't care whether she's called he or she** — That's the changing of kind in Wisdom of Solomon 14: the roles and the kinds have been switched.
 
-**[Wisdom of Solomon 14:22](/bible/wisdom-of-solomon/14#v22)**  *[[14:13](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=853s)]*
+**[Wisdom of Solomon 14:22](/bible/wisdom-of-solomon/14#v22)**  *[[14:47](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=887s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
 
-**[Leviticus 18:22](/bible/leviticus/18#v22)**  *[[19:04](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1144s)]*
+**[Leviticus 18:22](/bible/leviticus/18#v22)**  *[[20:49](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1249s)]*
 
 > <sup>[22](/bible/leviticus/18#v22)</sup> Thou shalt not lie with mankind, as with womankind: it is abomination.
 
@@ -73,14 +73,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     If a man also lie with mankind, as he lieth with a woman, both of them have committed an abomination: they shall surely be put to death; their blood shall be upon them.
 
 
-**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[21:25](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1285s)]*
+**[Isaiah 60:2](/bible/isaiah/60#v2)**  *[[22:36](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1356s)]*
 
 > <sup>[2](/bible/isaiah/60#v2)</sup> For, behold, the darkness shall cover the earth, and gross darkness the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.
 
 - Darkness shall cover the earth and gross darkness the people: that's the condition of the nations right now, but the Lord shall arise upon Israel.
 
 
-**[Isaiah 32:1](/bible/isaiah/32#v1)**  *[[23:47](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1427s)]*
+**[Isaiah 32:1](/bible/isaiah/32#v1)**  *[[24:05](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1445s)]*
 
 > <sup>[1](/bible/isaiah/32#v1)</sup> Behold, a king shall reign in righteousness, and princes shall rule in judgment.
 
@@ -93,7 +93,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     And a man shall be as an hiding place from the wind, and a covert from the tempest; as rivers of water in a dry place, as the shadow of a great rock in a weary land.
 
 
-**[Romans 1:25](/bible/romans/1#v25)**  *[[26:03](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1563s)]*
+**[Romans 1:25](/bible/romans/1#v25)**  *[[26:15](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1575s)]*
 
 > <sup>[25](/bible/romans/1#v25)</sup> Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.
 
@@ -106,14 +106,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     For this cause God gave them up unto vile affections: for even their women did change the natural use into that which is against nature:
 
 
-**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[27:41](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1661s)]*
+**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[28:21](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1701s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
 - The younger women are to marry, bear children and guide the house, giving none occasion to the adversary to speak reproachfully.
 
 
-**[Romans 1:28](/bible/romans/1#v28)**  *[[29:17](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1757s)]*
+**[Romans 1:28](/bible/romans/1#v28)**  *[[29:34](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=1774s)]*
 
 > <sup>[28](/bible/romans/1#v28)</sup> And even as they did not like to retain God in their knowledge, God gave them over to a reprobate mind, to do those things which are not convenient;
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them.
 
 
-**[Sirach 16:8](/bible/sirach/16#v8)**  *[[34:21](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2061s)]*
+**[Sirach 16:8](/bible/sirach/16#v8)**  *[[35:08](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2108s)]*
 
 > <sup>[8](/bible/sirach/16#v8)</sup> Neither spared he the place where Lot sojourned, but abhorred them for their pride.
 
@@ -155,14 +155,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     Nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners, shall inherit the kingdom of God.
 
 
-**[Luke 14:23](/bible/luke/14#v23)**  *[[40:46](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2446s)]*
+**[Luke 14:23](/bible/luke/14#v23)**  *[[41:33](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2493s)]*
 
 > <sup>[23](/bible/luke/14#v23)</sup> And the lord said unto the servant, Go out into the highways and hedges, and compel them to come in, that my house may be filled.
 
 - In Montana a woman tried to run over the brothers while they were teaching on the street, mad because they told her this ain't for you, and the media tries to black it out. Our lives are at risk every time we open the Bible on the streets. The video shows the brothers keeping the commandment the Messiah gave: go out into the highways and hedges and compel them to come in, that my house may be filled.
 
 
-**[Matthew 24:8](/bible/matthew/24#v8)**  *[[43:07](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2587s)]*
+**[Matthew 24:8](/bible/matthew/24#v8)**  *[[43:29](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2609s)]*
 
 > <sup>[8](/bible/matthew/24#v8)</sup> All these are the beginning of sorrows.
 
@@ -175,28 +175,28 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     Then shall they deliver you up to be afflicted, and shall kill you: and ye shall be hated of all nations for my name’s sake.
 
 
-**[Habakkuk 1:4](/bible/habakkuk/1#v4)**  *[[44:32](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2672s)]*
+**[Habakkuk 1:4](/bible/habakkuk/1#v4)**  *[[45:05](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2705s)]*
 
 > <sup>[4](/bible/habakkuk/1#v4)</sup> Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.
 
 - Judgment doth never go forth, for the wicked doth compass about the righteous, therefore wrong judgment proceedeth. She got about 22 years, but if it was the other way around they'd have thrown the book at us.
 
 
-**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[46:03](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2763s)]*
+**[Ezekiel 35:5](/bible/ezekiel/35#v5)**  *[[47:10](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2830s)]*
 
 > <sup>[5](/bible/ezekiel/35#v5)</sup> Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity, in the time that their iniquity had an end:
 
 - Because thou hast had a perpetual hatred and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity: that's Esau's hatred for us, and God will deal with it.
 
 
-**[Psalms 34:7](/bible/psalms/34#v7)**  *[[48:13](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2893s)]*
+**[Psalms 34:7](/bible/psalms/34#v7)**  *[[48:52](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=2932s)]*
 
 > <sup>[7](/bible/psalms/34#v7)</sup> The angel of the Lord encampeth round about them that fear him, and delivereth them.
 
 - Brothers were stoned in Kenya too. The angel of the Lord encampeth round about them that fear him and delivereth them.
 
 
-**[Psalms 105:15](/bible/psalms/105#v15)**  *[[50:30](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=3030s)]*
+**[Psalms 105:15](/bible/psalms/105#v15)**  *[[50:36](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=3036s)]*
 
 > <sup>[15](/bible/psalms/105#v15)</sup> Saying, Touch not mine anointed, and do my prophets no harm.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     For thus saith the Lord of hosts; After the glory hath he sent me unto the nations which spoiled you: for he that toucheth you toucheth the apple of his eye.
 
 
-**[Romans 12:19](/bible/romans/12#v19)**  *[[53:28](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=3208s)]*
+**[Romans 12:19](/bible/romans/12#v19)**  *[[54:29](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=3269s)]*
 
 > <sup>[19](/bible/romans/12#v19)</sup> Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.
 
@@ -226,7 +226,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     Reward her even as she rewarded you, and double unto her double according to her works: in the cup which she hath filled fill to her double.
 
 
-**[Acts 5:38](/bible/acts/5#v38)**  *[[56:31](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=3391s)]*
+**[Acts 5:38](/bible/acts/5#v38)**  *[[56:44](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=3404s)]*
 
 > <sup>[38](/bible/acts/5#v38)</sup> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought:
 
@@ -254,21 +254,21 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     From the sole of the foot even unto the head there is no soundness in it; but wounds, and bruises, and putrifying sores: they have not been closed, neither bound up, neither mollified with ointment.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:12:41](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=4361s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:13:29](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=4409s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
 - As for my people, children are their oppressors, and women rule over them: that's the reverse roles the letter set up. They which lead thee cause thee to err. That's why the name of the officer's class is so heavy: the restoration of the Israelite man.
 
 
-**[Genesis 50:20](/bible/genesis/50#v20)**  *[[1:17:29](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=4649s)]*
+**[Genesis 50:20](/bible/genesis/50#v20)**  *[[1:18:10](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=4690s)]*
 
 > <sup>[20](/bible/genesis/50#v20)</sup> But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.
 
 - Ye thought evil against me, but God meant it unto good. What they did to break us, God uses to bring the nation back.
 
 
-**[1 Corinthians 11:7](/bible/1-corinthians/11#v7)**  *[[1:22:53](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=4973s)]*
+**[1 Corinthians 11:7](/bible/1-corinthians/11#v7)**  *[[1:23:26](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5006s)]*
 
 > <sup>[7](/bible/1-corinthians/11#v7)</sup> For a man indeed ought not to cover his head, forasmuch as he is the image and glory of God: but the woman is the glory of the man.
 
@@ -287,7 +287,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
 
 *[[1:24:22](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5062s)]* **In The News: Esther Rolle: she would not do Good Times unless they gave her a husband for her children** — Our people understood the importance of having a father figure in the house.
 
-**[Psalms 83:1](/bible/psalms/83#v1)**  *[[1:26:43](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5203s)]*
+**[Psalms 83:1](/bible/psalms/83#v1)**  *[[1:27:00](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5220s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 
@@ -308,7 +308,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
 
-**[1 Esdras 5:72](/bible/1-esdras/5#v72)**  *[[1:28:56](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5336s)]*
+**[1 Esdras 5:72](/bible/1-esdras/5#v72)**  *[[1:29:43](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5383s)]*
 
 > <sup>[72](/bible/1-esdras/5#v72)</sup> But the heathen of the land lying heavy upon the inhabitants of Judea, and holding them strait, hindered their building;
 
@@ -323,14 +323,14 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
 
 *[[1:31:12](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5472s)]* **In The News: A video on the prison system: convict leasing, George Stinney, mass incarceration, the 1994 crime bill and the 13th Amendment** — Just another plot to keep the black man out of the house.
 
-**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:36:59](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5819s)]*
+**[Isaiah 42:22](/bible/isaiah/42#v22)**  *[[1:37:16](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5836s)]*
 
 > <sup>[22](/bible/isaiah/42#v22)</sup> But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore.
 
 - A clip on the prison system: after slavery, convict leasing in the 1880s locked up over 30,000, most of them black, forced into hard labor, and George Stinney, 14 years old, was electrocuted in 1944 for a crime he didn't commit. Mass incarceration and the three strikes rule followed, the 1994 crime bill. This is a people robbed and spoiled, all of them snared in holes and hid in prison houses. That's why the prison ministry is so important.
 
 
-**[Romans 13:1](/bible/romans/13#v1)**  *[[1:37:48](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5868s)]*
+**[Romans 13:1](/bible/romans/13#v1)**  *[[1:38:20](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=5900s)]*
 
 > <sup>[1](/bible/romans/13#v1)</sup> Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
 
@@ -343,9 +343,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation.
 
 
-*[[1:42:49](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6169s)]* **In The News: Fix My Life: a lie detector test on a mother's accusation against the father** — Sisters, don't lie on the brothers to get them; come into the body and reform your minds.
+*[[1:44:24](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6264s)]* **In The News: Fix My Life: a lie detector test on a mother's accusation against the father** — Sisters, don't lie on the brothers to get them; come into the body and reform your minds.
 
-**[Sirach 25:13](/bible/sirach/25#v13)**  *[[1:47:24](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6444s)]*
+**[Sirach 25:13](/bible/sirach/25#v13)**  *[[1:47:37](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6457s)]*
 
 > <sup>[13](/bible/sirach/25#v13)</sup> Give me any plague, but the plague of the heart: and any wickedness, but the wickedness of a woman:
 
@@ -358,7 +358,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     All wickedness is but little to the wickedness of a woman: let the portion of a sinner fall upon her.
 
 
-**[Ezekiel 16:44](/bible/ezekiel/16#v44)**  *[[1:50:33](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6633s)]*
+**[Ezekiel 16:44](/bible/ezekiel/16#v44)**  *[[1:51:06](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6666s)]*
 
 > <sup>[44](/bible/ezekiel/16#v44)</sup> Behold, every one that useth proverbs shall use this proverb against thee, saying, As is the mother, so is her daughter.
 
@@ -371,9 +371,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     Thou art thy mother’s daughter, that lotheth her husband and her children; and thou art the sister of thy sisters, which lothed their husbands and their children: your mother was an Hittite, and your father an Amorite.
 
 
-*[[1:53:42](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6822s)]* **In The News: Huey Newton on the Phil Donahue show** — Anytime the black man attempts to change the slave image, he's called scary.
+*[[1:53:48](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6828s)]* **In The News: Huey Newton on the Phil Donahue show** — Anytime the black man attempts to change the slave image, he's called scary.
 
-**[Judith 5:20](/bible/judith/5#v20)**  *[[1:55:18](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6918s)]*
+**[Judith 5:20](/bible/judith/5#v20)**  *[[1:55:31](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=6931s)]*
 
 > <sup>[20](/bible/judith/5#v20)</sup> Now therefore, my lord and governor, if there be any error against this people, and they sin against their God, let us consider that this shall be their ruin, and let us go up, and we shall overcome them.
 
@@ -386,7 +386,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     But if there be no iniquity in their nation, let my lord now pass by, lest their Lord defend them, and their God be for them, and we become a reproach before all the world.
 
 
-**[Wisdom of Solomon 5:1](/bible/wisdom-of-solomon/5#v1)**  *[[1:56:52](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7012s)]*
+**[Wisdom of Solomon 5:1](/bible/wisdom-of-solomon/5#v1)**  *[[1:57:21](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7041s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -399,7 +399,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     When they see it, they shall be troubled with terrible fear, and shall be amazed at the strangeness of his salvation, so far beyond all that they looked for.
 
 
-**[Numbers 27:16](/bible/numbers/27#v16)**  *[[1:59:19](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7159s)]*
+**[Numbers 27:16](/bible/numbers/27#v16)**  *[[2:00:09](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7209s)]*
 
 > <sup>[16](/bible/numbers/27#v16)</sup> Let the Lord, the God of the spirits of all flesh, set a man over the congregation,
 
@@ -416,7 +416,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     I will make a man more precious than fine gold; even a man than the golden wedge of Ophir.
 
 
-**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[2:01:10](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7270s)]*
+**[1 Corinthians 4:9](/bible/1-corinthians/4#v9)**  *[[2:01:30](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7290s)]*
 
 > <sup>[9](/bible/1-corinthians/4#v9)</sup> For I think that God hath set forth us the apostles last, as it were appointed to death: for we are made a spectacle unto the world, and to angels, and to men.
 
@@ -433,7 +433,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "pride", "salvation", "women"
     To the one we are the savour of death unto death; and to the other the savour of life unto life. And who is sufficient for these things?
 
 
-**[Amos 9:11](/bible/amos/9#v11)**  *[[2:03:44](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7424s)]*
+**[Amos 9:11](/bible/amos/9#v11)**  *[[2:04:04](https://www.youtube.com/watch?v=DhDlh8OF9Ro&t=7444s)]*
 
 > <sup>[11](/bible/amos/9#v11)</sup> In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
 

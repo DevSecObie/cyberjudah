@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 
 ## Introduction
 
-*[[4:52](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=292s)]* So the topic, as I said, I'm touching on today is dealing with marriage. It's dealing with brothers, you brothers. Mainly dealing with you all, you and your wife. A lot of times we always have a lot of issues that goes on in the congregations all over the world, so that's why we bring these classes out. These classes is to heal you brothers and sisters, you understand. The prophecies is good, but you all need a balance. Because what's the sense, you'll be learning all these things and we not applying? So check it. As I said, the topic today is Don't Be A M.I.T.C.H. This is for you brothers. It's a male version of a woman, of a female. So the word mitch, I break it down: Men Incapable To Control His house. M-I-T-C-H, that's the acronym. Men incapable to control his house. If you are men and you can't control your house, you are a mitch. Your woman is telling you, "Sit down, shut up, brother," you a mitch. You can't control your woman, you a mitch. You in the house arguing back and forth with your woman, you're a mitch. So I'm gonna go into some scriptures. If any of you all got that spirit on you, just repent, man, and fix it. We all been destroyed here in Babylon, but the thing about it is, once you come into this truth, you have to change. You have to change, man.
+*[[0:00](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=0s)]* So the topic, as I said, I'm touching on today is dealing with marriage. It's dealing with brothers, you brothers. Mainly dealing with you all, you and your wife. A lot of times we always have a lot of issues that goes on in the congregations all over the world, so that's why we bring these classes out. These classes is to heal you brothers and sisters, you understand. The prophecies is good, but you all need a balance. Because what's the sense, you'll be learning all these things and we not applying? So check it. As I said, the topic today is Don't Be A M.I.T.C.H. This is for you brothers. It's a male version of a woman, of a female. So the word mitch, I break it down: Men Incapable To Control His house. M-I-T-C-H, that's the acronym. Men incapable to control his house. If you are men and you can't control your house, you are a mitch. Your woman is telling you, "Sit down, shut up, brother," you a mitch. You can't control your woman, you a mitch. You in the house arguing back and forth with your woman, you're a mitch. So I'm gonna go into some scriptures. If any of you all got that spirit on you, just repent, man, and fix it. We all been destroyed here in Babylon, but the thing about it is, once you come into this truth, you have to change. You have to change, man.
 
 ## Scriptures Opened
 
-*[[0:00](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=0s)]* Because Christ was afraid. He was scared, you all understand. He was afraid, he was scared. That showed that what? He was human. He was a man. He was not an angel. That show that the same things we deal with, he deal with.
+*[[0:05](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5s)]* Because Christ was afraid. He was scared, you all understand. He was afraid, he was scared. That showed that what? He was human. He was a man. He was not an angel. That show that the same things we deal with, he deal with.
 
-**[Mark 14:36](/bible/mark/14#v36)**  *[[0:00](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=0s)]*
+**[Mark 14:36](/bible/mark/14#v36)**  *[[0:28](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=28s)]*
 
 > <sup>[36](/bible/mark/14#v36)</sup> And he said, Abba, Father, all things are possible unto thee; take away this cup from me: nevertheless not what I will, but what thou wilt.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
     And we all know in Isaiah 53 says it please the Lord to bruise him when he shall make his soul an offering for sin. So the prophecy is that Christ will have to die. He got to die for our sins. But when that time came for him to be sacrificed, for him to be killed, he was afraid.
 
 
-**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[2:04](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=124s)]*
+**[1 Corinthians 10:13](/bible/1-corinthians/10#v13)**  *[[2:49](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=169s)]*
 
 > <sup>[13](/bible/1-corinthians/10#v13)</sup> There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.
 
@@ -47,16 +47,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - who will not suffer you to be tempted above that ye are able: And none of us gonna be tempted above that which we are able to fight and go through.
 
 
-**[Matthew 27:46](/bible/matthew/27#v46)**  *[[3:56](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=236s)]*
+**[Matthew 27:46](/bible/matthew/27#v46)**  *[[3:58](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=238s)]*
 
 > <sup>[46](/bible/matthew/27#v46)</sup> And about the ninth hour Jesus cried with a loud voice, saying, Eli, Eli, lama sabachthani? that is to say, My God, my God, why hast thou forsaken me?
 
 - My God, my God, why hast thou forsaken me: So everybody understand why Christ said that? Christ said that because he was afraid. He was a man. He got scared. But again he caught back himself, because he said, if it's thy will, let it happen. But if it's some other way where Israel could be saved without me gotta suffer like this, what I'm about to go and do, can you do something else? Christ, it showed that he was a human man.
 
 
-*[[6:55](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=415s)]* **Characteristics of a mitch** — Some of the characteristics of a mitch, right, is that his wife will rule him. If you're a mitch, if your wife is ruling you, brother, you are a mitch. Another characteristic to identify a mitch is a brother that will hide his wife, or hide her evil. Your woman is evil as hell and you hiding her. You hiding your wife, you a mitch. A mitch will blame his wife and everybody else for his shortcomings or his mistakes. Another characteristic of a mitch: he will not correct his wife. A mitch, he is emotional. That arguing in the house with your wife, something wrong with you. You a mitch, man. And this one right here is brothers that put their wife on a pedestal. You're worshipping her, man. You don't supposed to be putting your wife on a pedestal, because this consequence is when you do that: when you worship a woman, she will disrespect you.
+*[[7:16](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=436s)]* **Characteristics of a mitch** — Some of the characteristics of a mitch, right, is that his wife will rule him. If you're a mitch, if your wife is ruling you, brother, you are a mitch. Another characteristic to identify a mitch is a brother that will hide his wife, or hide her evil. Your woman is evil as hell and you hiding her. You hiding your wife, you a mitch. A mitch will blame his wife and everybody else for his shortcomings or his mistakes. Another characteristic of a mitch: he will not correct his wife. A mitch, he is emotional. That arguing in the house with your wife, something wrong with you. You a mitch, man. And this one right here is brothers that put their wife on a pedestal. You're worshipping her, man. You don't supposed to be putting your wife on a pedestal, because this consequence is when you do that: when you worship a woman, she will disrespect you.
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[11:49](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=709s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[11:54](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=714s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - Neither was the man created for the woman; but the woman for the man: So a woman was created for men. Hope everybody understand that. Because America have messed our minds up. That's why a lot of you all is mitches, man. America has messed you up, have made us men weak. But when you come to this truth and you learn this gospel, you must change. You must put off that weak nature.
 
 
-**[1 Esdras 4:26-30](/bible/1-esdras/4#v26)**  *[[14:36](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=876s)]*
+**[1 Esdras 4:26-30](/bible/1-esdras/4#v26)**  *[[14:56](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=896s)]*
 
 > <sup>[26](/bible/1-esdras/4#v26)</sup> Yea, many there be that have run out of their wits for women, and become servants for their sakes.
 
@@ -96,7 +96,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - she also struck the king with her left hand: She smacked him in his face with her left hand. Not even her right hand, her left hand. To get the left hand smack, that's disrespect right there, man. I'm telling you all, brothers, do not be weak to woman. And when she did this, when you keep on reading, they said he was just gazing on her.
 
 
-**[Sirach 9:1-2](/bible/sirach/9#v1)**  *[[19:20](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=1160s)]*
+**[Sirach 9:1-2](/bible/sirach/9#v1)**  *[[20:16](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=1216s)]*
 
 > <sup>[1](/bible/sirach/9#v1)</sup> Be not jealous over the wife of thy bosom, and teach her not an evil lesson against thyself.
 
@@ -115,16 +115,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - to set her foot upon thy substance: This brother and this wife, they've been saving money for years. The brother work every day, work hard, and he give his wife all the money to manage. She said, "I'm gonna take care of it." They about to close on the house, and the brother like, "Yo, why we ain't moving the houses yet?" He called the realtor. The realtor said, "No, I don't know what you talking about. Your wife never gave no down payment or none of that." That brother gave his soul unto a woman. He worked hard for years and gave that woman all that money, and she used it.
 
 
-**[Proverbs 31:3](/bible/proverbs/31#v3)**  *[[33:09](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=1989s)]*
+**[Proverbs 31:3](/bible/proverbs/31#v3)**  *[[33:31](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2011s)]*
 
 > <sup>[3](/bible/proverbs/31#v3)</sup> Give not thy strength unto women, nor thy ways to that which destroyeth kings.
 
 - Give not thy strength unto women: The Bible says don't give your strength to woman. Your strength is going into the preeminence. The strength is going into you allowing your woman to have preeminence or rule over you. You give your strength unto a woman, you a mitch. You are Will Smith brother, because that's what Will Smith did with Jada. He gave his strength to her, and look how she's shaming him all over social media.
 
 
-*[[37:58](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2278s)]* **The strong black woman** — Sisters, if you are ruling over your husband, you are breaking God's law. Brother, if your wife is ruling you, you are a mitch and you're breaking God laws. And the terminology that these sisters use today, they say, "I'm a strong black woman." But let me tell you, the strong black woman today and the strong black woman of the past is two different kind of woman. The strong black woman today in America is the independent woman, the woman that say, "I don't need you. I raise the kids on my own. I don't need you. I got the white man giving me food stamps or a job. I got Section 8. I don't need you." A strong black woman today is a woman that gonna disrespect her husband. She got a loud mouth. She not quiet. That's what society today call a strong black woman. But let me show you all the opposite to that. Let me show you all how a woman's supposed to really be.
+*[[38:44](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2324s)]* **The strong black woman** — Sisters, if you are ruling over your husband, you are breaking God's law. Brother, if your wife is ruling you, you are a mitch and you're breaking God laws. And the terminology that these sisters use today, they say, "I'm a strong black woman." But let me tell you, the strong black woman today and the strong black woman of the past is two different kind of woman. The strong black woman today in America is the independent woman, the woman that say, "I don't need you. I raise the kids on my own. I don't need you. I got the white man giving me food stamps or a job. I got Section 8. I don't need you." A strong black woman today is a woman that gonna disrespect her husband. She got a loud mouth. She not quiet. That's what society today call a strong black woman. But let me show you all the opposite to that. Let me show you all how a woman's supposed to really be.
 
-**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[39:58](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2398s)]*
+**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[41:36](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2496s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - guide the house: And guide the house. That's a strong black woman right there. A strong black woman is a woman that gonna guide her house. A strong black woman is a woman that respect her husband, listen to her husband, support her husband. You brothers that looking for wife, I gotta let you know, some of these sisters that in IUIC, they ain't right. So you brothers that is jumping into marriage, be very mindful. Make sure you prove that sister, because some sisters is here for the wrong reasons.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[44:47](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2687s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[45:40](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=2740s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - O my people, they which lead thee cause thee to err: The reason why a lot of the brothers is going err in this truth, because they allowed a woman to lead them. If you are allowing your woman to lead you, you will err. Brothers, do not allow your wife to lead you. If your wife is controlling you and leading you, you are a mitch, brother, and you ain't getting the kingdom. You ain't getting the kingdom if you weak towards woman.
 
 
-**[1 Timothy 3:5](/bible/1-timothy/3#v5)**  *[[51:09](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3069s)]*
+**[1 Timothy 3:5](/bible/1-timothy/3#v5)**  *[[51:19](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3079s)]*
 
 > <sup>[5](/bible/1-timothy/3#v5)</sup> (For if a man know not how to rule his own house, how shall he take care of the church of God?)
 
@@ -155,9 +155,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - how shall he take care of the church of God: So you don't supposed to be teaching nothing. You don't supposed to be guiding nothing if you can't control your wife. Sisters, when you all hear that word control, when we say control, we are not talking about abuse or none of that. We talking about what? Your woman, make sure she put on skirts. You can't be married to a woman, you're a Israelite and she wearing pants, she eating pork, she doing all type of evil stuff, and you can't humble her. You can't tell her, "Yo, stop that." Stop being a mitch, brother, and control your woman. So if you can't control your woman, you ain't getting the kingdom, man.
 
 
-*[[53:53](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3233s)]* **The picture on screen** — This dude right here have took it upon himself to think that he could stop what God is trying to build. A lot of you all might know him. He got an alias called Vocab Malone. He have took it upon himself thinking that he could destroy IUIC, or he could destroy the Israelite movement, the sons of God waking up from the four corners of the earth.
+*[[54:24](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3264s)]* **The picture on screen** — This dude right here have took it upon himself to think that he could stop what God is trying to build. A lot of you all might know him. He got an alias called Vocab Malone. He have took it upon himself thinking that he could destroy IUIC, or he could destroy the Israelite movement, the sons of God waking up from the four corners of the earth.
 
-**[Matthew 16:17-18](/bible/matthew/16#v17)**  *[[54:56](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3296s)]*
+**[Matthew 16:17-18](/bible/matthew/16#v17)**  *[[55:35](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3335s)]*
 
 > <sup>[17](/bible/matthew/16#v17)</sup> And Jesus answered and said unto him, Blessed art thou, Simon Bar–jona: for flesh and blood hath not revealed it unto thee, but my Father which is in heaven.
 >
@@ -170,7 +170,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - and the gates of hell shall not prevail against it: For that brother, I just let you know straight: until you could fix your damn woman, you stay home online, man. Until you know what to do and figure it out, you could stay home with your wife that's talking to Vocab Malone.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:01:22](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3682s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:01:34](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3694s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - and he shall rule over thee: Brothers, your job is to rule your wife. Your wife don't supposed to be ruling you. In the beginning, Adam allow his wife to rule him. Adam was weak. He was weak to the woman. God had to let the woman know, "Listen, your husband will rule over you. Your desire should be unto your husband," meaning listen to your husband. Because in the beginning Eve wanted to listen to who? She wanted to listen to another man. She want to learn something from another man, the same way how this woman learning from Vocab, and her husband trying to teach her right.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:03:24](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3804s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:03:57](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3837s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -194,7 +194,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - but the sinner shall be taken by her: But if you a wicked, that woman gonna take you. She gonna destroy you. That's why you don't know what to do. You're still in the house with her because yo ass probably a mitch. I'll tell you straight. As I say, when I bring all these things, ain't nobody know who you are. Some of you all in the same situation. That's just what it is.
 
 
-*[[1:06:02](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3962s)]* **What listening to Vocab does** — So now I'm gonna show you all what Christianity does to us. This sister right here, she couldn't get a man. That's why I tell you people be here for the wrong reason. She was rejected by a man. She link up with this dude. She's a Christian. She went back. She said, "I'm a Christian now."
+*[[1:06:37](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=3997s)]* **What listening to Vocab does** — So now I'm gonna show you all what Christianity does to us. This sister right here, she couldn't get a man. That's why I tell you people be here for the wrong reason. She was rejected by a man. She link up with this dude. She's a Christian. She went back. She said, "I'm a Christian now."
 
 *[[1:07:45](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4065s)]* **In The News: The former sister, in the interview on Vocab Malone's show: "Moving on, I plan on my theater arts and stuff that I had to suppress while I was in the group."** — So she said she won't finish school and all these things which she had to suppress when she was in IUIC. Now I'm showing you what Vocab is doing to our brothers and sisters.
 
@@ -202,9 +202,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 
 *[[1:13:30](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4410s)]* That's what Christianity going to do to you. So I'm done with him, man. Let's move on.
 
-*[[1:14:33](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4473s)]* I want to touch on, you want to hide your wife. You got a woman and you want to hide your woman. You hiding your woman, brother, she demon, and you hiding her. Listen, you a mitch, man.
+*[[1:14:58](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4498s)]* I want to touch on, you want to hide your wife. You got a woman and you want to hide your woman. You hiding your woman, brother, she demon, and you hiding her. Listen, you a mitch, man.
 
-**[Proverbs 27:15-16](/bible/proverbs/27#v15)**  *[[1:14:33](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4473s)]*
+**[Proverbs 27:15-16](/bible/proverbs/27#v15)**  *[[1:15:25](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4525s)]*
 
 > <sup>[15](/bible/proverbs/27#v15)</sup> A continual dropping in a very rainy day and a contentious woman are alike.
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - Whosoever hideth her hideth the wind: And you can't hide that type of woman. Some of you brothers think you could hide the dragon. You can't hide the dragon, man. You gotta slay the dragon. So you trying to hide her, you hide the wind. You got a woman that's argumentative, disrespectful, you cannot hide her. It's gonna come out. It's gonna blow up in the congregation. She gonna disrespect you in front of everybody.
 
 
-**[Jeremiah 44:15-17](/bible/jeremiah/44#v15)**  *[[1:21:18](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4878s)]*
+**[Jeremiah 44:15-17](/bible/jeremiah/44#v15)**  *[[1:22:00](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=4920s)]*
 
 > <sup>[15](/bible/jeremiah/44#v15)</sup> Then all the men which knew that their wives had burned incense unto other gods, and all the women that stood by, a great multitude, even all the people that dwelt in the land of Egypt, in Pathros, answered Jeremiah, saying,
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - But we will certainly do whatsoever thing goeth forth out of our own mouth: So these men, they saw the woman doing evil and they never correct them. They was burning, they was worshipping Isis. That's what he was doing.
 
 
-**[Job 31:33](/bible/job/31#v33)**  *[[1:24:19](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5059s)]*
+**[Job 31:33](/bible/job/31#v33)**  *[[1:24:31](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5071s)]*
 
 > <sup>[33](/bible/job/31#v33)</sup> If I covered my transgressions as Adam, by hiding mine iniquity in my bosom:
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - So Adam was covering his sins. He was hiding it. He gonna let you know what he was hiding. So the iniquity that he was hiding was what? His woman. He was hiding her.
 
 
-**[Genesis 3:8](/bible/genesis/3#v8)**  *[[1:25:21](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5121s)]*
+**[Genesis 3:8](/bible/genesis/3#v8)**  *[[1:26:12](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5172s)]*
 
 > <sup>[8](/bible/genesis/3#v8)</sup> And they heard the voice of the Lord God walking in the garden in the cool of the day: and Adam and his wife hid themselves from the presence of the Lord God amongst the trees of the garden.
 
@@ -262,16 +262,16 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - amongst the trees of the garden: The trees is the nation. So Adam was hiding his wife. That's what was happening. He knows she went off. He knows she was wicked, and he was hiding her. He learned the knowledge of evil from her. He was hiding her from God. That's what I'm telling you brothers: you cannot hide the evil woman.
 
 
-*[[1:28:55](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5335s)]* **If your wife is creeping** — Brothers, if your wife have condoms, you find your wife, she got condom in a car, you're like, "Yo, what you doing with this condom? We don't use condom." What you think is going on? If your woman disappear for a day and a half, what do you think she did? If you are married to a woman, and I'm talking about she got the purple garment, she got the nose ring, disappear for a day and a half, and you, brother, don't know what the hell to do, I wanted to say the b word, but let me go back to the m word. You is a mitch.
+*[[1:29:38](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5378s)]* **If your wife is creeping** — Brothers, if your wife have condoms, you find your wife, she got condom in a car, you're like, "Yo, what you doing with this condom? We don't use condom." What you think is going on? If your woman disappear for a day and a half, what do you think she did? If you are married to a woman, and I'm talking about she got the purple garment, she got the nose ring, disappear for a day and a half, and you, brother, don't know what the hell to do, I wanted to say the b word, but let me go back to the m word. You is a mitch.
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[1:34:59](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5699s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[1:35:48](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5748s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
 - For we know that the law is spiritual: So the law of God is spiritual. When God says thou shall not commit adultery, when the Bible says the two shall be one flesh, it literally mean that when a woman lie down with a man, she and that man becomes one. For instance, you at home, the woman come home and all she doing is picking arguments with you and fighting with you and arguing with you. That's a sign that your wife is committing adultery. Because you know what it is? Is the other man's spirit is in her fighting you. It's not her. It's different when you sleep around, because you are joined with the man you lay down with. She's joined to that man. So brothers, how you could tell if your woman is stepping out: she come home, she keep arguing with you for no reason, she make up excuse just to create argument to leave the house, and she gone for hours. You a mitch, brother. Rule your house, man.
 
 
-**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:37:49](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5869s)]*
+**[Ecclesiastes 7:26](/bible/ecclesiastes/7#v26)**  *[[1:38:45](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=5925s)]*
 
 > <sup>[26](/bible/ecclesiastes/7#v26)</sup> And I find more bitter than death the woman, whose heart is snares and nets, and her hands as bands: whoso pleaseth God shall escape from her; but the sinner shall be taken by her.
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - whoso pleaseth God shall escape from her: If you're trying to please God, you're going to escape that wicked woman, man. Her and her bastard kids, get rid of them.
 
 
-**[Genesis 35:2](/bible/genesis/35#v2)**  *[[1:40:24](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6024s)]*
+**[Genesis 35:2](/bible/genesis/35#v2)**  *[[1:41:30](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6090s)]*
 
 > <sup>[2](/bible/genesis/35#v2)</sup> Then Jacob said unto his household, and to all that were with him, Put away the strange gods that are among you, and be clean, and change your garments:
 
@@ -289,7 +289,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - Put away the strange gods that are among you, and be clean: And be clean. So this is when he was going to see Esau. He tell his woman, because what his woman was doing.
 
 
-**[Genesis 31:34](/bible/genesis/31#v34)**  *[[1:42:26](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6146s)]*
+**[Genesis 31:34](/bible/genesis/31#v34)**  *[[1:42:39](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6159s)]*
 
 > <sup>[34](/bible/genesis/31#v34)</sup> Now Rachel had taken the images, and put them in the camel’s furniture, and sat upon them. And Laban searched all the tent, but found them not.
 
@@ -298,9 +298,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - and sat upon them: So she was worshipping idols.
 
 
-*[[1:43:25](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6205s)]* **Not on a pedestal** — Listen, I'm not saying don't be loving to your wife. I don't want you to get it misconstrued. I'm not telling you to deal evil with your wife. I love my wife. I deal right with her. I'm telling you all, you got that wicked woman, she's disrespectful, I say don't take no disrespect from the woman. Do not be a mitch. That's what this class is about, because we got a lot of brothers amongst us that's weak towards woman.
+*[[1:44:48](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6288s)]* **Not on a pedestal** — Listen, I'm not saying don't be loving to your wife. I don't want you to get it misconstrued. I'm not telling you to deal evil with your wife. I love my wife. I deal right with her. I'm telling you all, you got that wicked woman, she's disrespectful, I say don't take no disrespect from the woman. Do not be a mitch. That's what this class is about, because we got a lot of brothers amongst us that's weak towards woman.
 
-**[Jude 1:17-19](/bible/jude/1#v17)**  *[[1:45:23](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6323s)]*
+**[Jude 1:17-19](/bible/jude/1#v17)**  *[[1:46:30](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6390s)]*
 
 > <sup>[17](/bible/jude/1#v17)</sup> But, beloved, remember ye the words which were spoken before of the apostles of our Lord Jesus Christ;
 >
@@ -319,9 +319,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - having not the Spirit: So you ain't have the spirit. You sensual, meaning you're emotional. So I'm dealing with the emotional brother.
 
 
-*[[1:49:47](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6587s)]* **Arguing with your wife** — Now let me tell you all, brothers, should you be arguing with your wife? As men, you don't supposed to be arguing with your wife. Only woman argue with each other. The scripture says, for I know Abraham, he shall command his house. The Bible says a man shall rule his house. Why are you at home arguing with your wife? That's why I tell you, only mitches argue with their wife.
+*[[1:50:15](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6615s)]* **Arguing with your wife** — Now let me tell you all, brothers, should you be arguing with your wife? As men, you don't supposed to be arguing with your wife. Only woman argue with each other. The scripture says, for I know Abraham, he shall command his house. The Bible says a man shall rule his house. Why are you at home arguing with your wife? That's why I tell you, only mitches argue with their wife.
 
-**[1 Peter 3:9](/bible/1-peter/3#v9)**  *[[1:50:50](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6650s)]*
+**[1 Peter 3:9](/bible/1-peter/3#v9)**  *[[1:51:19](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6679s)]*
 
 > <sup>[9](/bible/1-peter/3#v9)</sup> Not rendering evil for evil, or railing for railing: but contrariwise blessing; knowing that ye are thereunto called, that ye should inherit a blessing.
 
@@ -330,7 +330,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - or railing for railing: She said, "You a ass." I literally see things escalate and the cops got involved, because, brother, you entertain your wife. You in the house going back and forth arguing with her. Only weak men argue with woman. Only a weak man go and argue with a woman. Let her do that. You could run your mouth, but you gonna do what I say.
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:51:47](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6707s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:53:18](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6798s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -339,7 +339,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - giving honour unto the wife, as unto the weaker vessel: So brothers, you all understand that your woman is weaker than you? So why the hell you arguing over dumb stuff? Just let her run her damn mouth. Sometimes you got to wink at stupidity, because guess what, when they're done arguing, then they come and say, "I'm sorry, I don't know why I did that." But when you go back and forth argue, you make it even worse. It turned into domestic violence.
 
 
-**[1 Peter 3:9](/bible/1-peter/3#v9)**  *[[1:53:34](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6814s)]*
+**[1 Peter 3:9](/bible/1-peter/3#v9)**  *[[1:54:10](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6850s)]*
 
 > <sup>[9](/bible/1-peter/3#v9)</sup> Not rendering evil for evil, or railing for railing: but contrariwise blessing; knowing that ye are thereunto called, that ye should inherit a blessing.
 
@@ -348,7 +348,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - knowing that ye are thereunto called, that ye should inherit a blessing: So both of us is calling this truth together. If you want a blessing from God, don't be arguing with your wife, man. Why would the Lord bless you all and you are just fighting and arguing all the time? Because you are the man, you supposed to control the situation. You supposed to just be like, "Yo, man, I'm not entertaining you. Listen, woman, I'm not entertaining you." Straight up. Do not entertain the foolishness, brothers.
 
 
-**[1 Kings 21:4-7](/bible/1-kings/21#v4)**  *[[1:55:08](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6908s)]*
+**[1 Kings 21:4-7](/bible/1-kings/21#v4)**  *[[1:55:40](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=6940s)]*
 
 > <sup>[4](/bible/1-kings/21#v4)</sup> And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him: for he had said, I will not give thee the inheritance of my fathers. And he laid him down upon his bed, and turned away his face, and would eat no bread.
 
@@ -373,7 +373,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - Dost thou now govern the kingdom of Israel: "Aren't you king? This dude told you no?" That's why I tell you brothers, when you weak and emotional, your woman will control you, man. A lot of you brothers, that's how you got taken out, listening to your damn woman.
 
 
-**[Ezekiel 24:16-18](/bible/ezekiel/24#v16)**  *[[1:59:49](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7189s)]*
+**[Ezekiel 24:16-18](/bible/ezekiel/24#v16)**  *[[2:00:11](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7211s)]*
 
 > <sup>[16](/bible/ezekiel/24#v16)</sup> Son of man, behold, I take away from thee the desire of thine eyes with a stroke: yet neither shalt thou mourn nor weep, neither shall thy tears run down.
 
@@ -398,9 +398,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - and I did in the morning as I was commanded: Meaning he went over and teach. So yo, you all see how the Most High rule. This is you putting your wife on a damn pedestal. Brother, stop it.
 
 
-*[[2:05:06](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7506s)]* **The pretty face** — Let me tell you all something about the sisters with the pretty face and the big booties. You want that sister that looked like Stacey Dash or Beyoncé. But the sisters with the pretty face and the big booty, they the demons. Not all of them, but the majority of them, because they know they look good, and they use their body to manipulate men and to control men. I'm telling y'all, we do got some very pretty sisters in IUIC, but some of them is demons, spawns of Satan.
+*[[2:05:31](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7531s)]* **The pretty face** — Let me tell you all something about the sisters with the pretty face and the big booties. You want that sister that looked like Stacey Dash or Beyoncé. But the sisters with the pretty face and the big booty, they the demons. Not all of them, but the majority of them, because they know they look good, and they use their body to manipulate men and to control men. I'm telling y'all, we do got some very pretty sisters in IUIC, but some of them is demons, spawns of Satan.
 
-**[Genesis 29:17](/bible/genesis/29#v17)**  *[[2:06:51](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7611s)]*
+**[Genesis 29:17](/bible/genesis/29#v17)**  *[[2:07:57](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7677s)]*
 
 > <sup>[17](/bible/genesis/29#v17)</sup> Leah was tender eyed; but Rachel was beautiful and well favoured.
 
@@ -409,9 +409,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - but Rachel was beautiful and well favoured: She was beautiful. Rachel was a dime. Rachel had a pretty face and a fat booty. And well favored, meaning what? Everything was in the right places. So when you read the history about Rachel and Leah, Rachel was a demon. She was worshipping idols, and she was a damn liar. She died bringing Benjamin into the world. God killed Rachel because she was still evil. She wasn't changing. These sisters that usually very good-looking, they usually got a lot of psychological hang-ups. Remember that actor, Halle Berry? Halle Berry have a complex. She had psychological hang-ups. That's why every marriage she got into fail.
 
 
-*[[2:10:08](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7808s)]* So I'm using our four mothers now. Rachel, she was a demon, and she had a pretty face and a fat booty. And Leah was more humble. Sometimes it's good to deal with the six and the seven. Some of you all want the ten. You all want the dime. That's headache, because she knows she the. She knows she look good, so now she want to front on you.
+*[[2:10:12](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7812s)]* So I'm using our four mothers now. Rachel, she was a demon, and she had a pretty face and a fat booty. And Leah was more humble. Sometimes it's good to deal with the six and the seven. Some of you all want the ten. You all want the dime. That's headache, because she knows she the. She knows she look good, so now she want to front on you.
 
-**[Genesis 30:1-3](/bible/genesis/30#v1)**  *[[2:10:08](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7808s)]*
+**[Genesis 30:1-3](/bible/genesis/30#v1)**  *[[2:11:06](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7866s)]*
 
 > <sup>[1](/bible/genesis/30#v1)</sup> And when Rachel saw that she bare Jacob no children, Rachel envied her sister; and said unto Jacob, Give me children, or else I die.
 
@@ -428,9 +428,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - Behold my maid Bilhah, go in unto her: So now she's bringing her maid. Back then it was different, man, because a woman joy was to bring forward kids. Then that kid could be mine. I could raise that kid as mine.
 
 
-*[[2:12:52](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=7972s)]* **Correction is not abuse** — You see how Jacob corrected her? Did he verbally abuse her? But he corrected her, right, and yelled at her. Some sisters gonna say you verbally abusive because you tell her, "Yo, that's some stupid stuff you just did." Abuse is not correction. Abuse is if a man calling you out of your name. He's saying things verbally to destroy your spirit, that's abuse. Not because he correct you. He might correct you rough, because sometimes you might get him angry, like Jacob was angry here. I had to check her like, "What the hell wrong with you?" But that's not verbally abusive.
+*[[2:13:33](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8013s)]* **Correction is not abuse** — You see how Jacob corrected her? Did he verbally abuse her? But he corrected her, right, and yelled at her. Some sisters gonna say you verbally abusive because you tell her, "Yo, that's some stupid stuff you just did." Abuse is not correction. Abuse is if a man calling you out of your name. He's saying things verbally to destroy your spirit, that's abuse. Not because he correct you. He might correct you rough, because sometimes you might get him angry, like Jacob was angry here. I had to check her like, "What the hell wrong with you?" But that's not verbally abusive.
 
-**[1 Peter 3:3-4](/bible/1-peter/3#v3)**  *[[2:14:38](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8078s)]*
+**[1 Peter 3:3-4](/bible/1-peter/3#v3)**  *[[2:15:55](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8155s)]*
 
 > <sup>[3](/bible/1-peter/3#v3)</sup> Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel;
 
@@ -445,9 +445,9 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - which is in the sight of God of great price: That's a great price, brothers, a meek and a quiet spirit. The Lord didn't care about how that sister look on the outside, because the scriptures say they gonna be changed in the twinkling of an eye. Let me tell you something about Eve. Eve was favored in all the best places too. Eve was the mother of all living thing. That's why Adam lost his damn mind. Adam got weak.
 
 
-*[[2:18:22](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8302s)]* I almost forgot something for you brothers that keep blaming your damn woman. Brothers, you don't blame your damn woman. You nitpick at every freaking thing in the house. Some of you brothers be doing that. You a mitch. Only mitches do that. Come on, brother, stop that, man. "Yo, she ain't right. The woman ain't right." So you fix her.
+*[[2:18:36](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8316s)]* I almost forgot something for you brothers that keep blaming your damn woman. Brothers, you don't blame your damn woman. You nitpick at every freaking thing in the house. Some of you brothers be doing that. You a mitch. Only mitches do that. Come on, brother, stop that, man. "Yo, she ain't right. The woman ain't right." So you fix her.
 
-**[Genesis 3:11-12](/bible/genesis/3#v11)**  *[[2:19:12](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8352s)]*
+**[Genesis 3:11-12](/bible/genesis/3#v11)**  *[[2:19:34](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8374s)]*
 
 > <sup>[11](/bible/genesis/3#v11)</sup> And he said, Who told thee that thou wast naked? Hast thou eaten of the tree, whereof I commanded thee that thou shouldest not eat?
 >
@@ -456,7 +456,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 - The woman whom thou gavest to be with me, she gave me of the tree: So what Adam doing? He blaming his woman. And not just the woman, he blaming God too. He says, "The woman that you gave me." So you see how Adam was playing the blame game. So brothers, you got a woman, God coming to you and be like, "Yo, why you never correct your woman? Why you never check her? Why you was weak to your woman?" God ain't coming to her to ask for nothing. So stop being a mitch, man, and rule your house. Stop blaming the woman.
 
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[2:21:14](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8474s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[2:22:15](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8535s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
@@ -473,7 +473,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "sabbath", "women"]
 
 ## In Closing
 
-*[[2:23:47](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8627s)]* So with that I say shalom, all praises. Brothers, don't be a mitch. So yo, with that, Israel, I say shalom, and don't be a mitch.
+*[[2:24:30](https://www.youtube.com/watch?v=xR0Bsa5LQ4A&t=8670s)]* So with that I say shalom, all praises. Brothers, don't be a mitch. So yo, with that, Israel, I say shalom, and don't be a mitch.
 
 ---
 

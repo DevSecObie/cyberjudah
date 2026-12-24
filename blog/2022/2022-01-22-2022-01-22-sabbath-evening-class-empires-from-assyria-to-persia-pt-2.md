@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 
 ## Scriptures Opened
 
-**[Jeremiah 25:1-5](/bible/jeremiah/25#v1)**  *[[8:26](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=506s)]*
+**[Jeremiah 25:1-5](/bible/jeremiah/25#v1)**  *[[8:36](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=516s)]*
 
 > <sup>[1](/bible/jeremiah/25#v1)</sup> The word that came to Jeremiah concerning all the people of Judah in the fourth year of Jehoiakim the son of Josiah king of Judah, that was the first year of Nebuchadrezzar king of Babylon;
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Turn ye again now every one from his evil way: So we were already in so much sin, and God keeps on reaching out and give us a hand to repent: get yourself right and you can dwell in the land. Because judgment not passed speedily, people, we still sin. We think, oh, the Lord doesn't see, we're going to get away with it. No. For every action is a reaction; eventually all things come home, and you're gonna answer for everything.
 
 
-**[Isaiah 1:1](/bible/isaiah/1#v1)**  *[[11:33](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=693s)]*
+**[Isaiah 1:1](/bible/isaiah/1#v1)**  *[[11:36](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=696s)]*
 
 > <sup>[1](/bible/isaiah/1#v1)</sup> The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.
 
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - concerning Judah and Jerusalem: These are things Isaiah saw concerning the southern kingdom.
 
 
-**[Isaiah 1:7-8](/bible/isaiah/1#v7)**  *[[11:59](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=719s)]*
+**[Isaiah 1:7-8](/bible/isaiah/1#v7)**  *[[12:00](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=720s)]*
 
 > <sup>[7](/bible/isaiah/1#v7)</sup> Your country is desolate, your cities are burned with fire: your land, strangers devour it in your presence, and it is desolate, as overthrown by strangers.
 
@@ -81,7 +81,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Nebuchadrezzar the king of Babylon, my servant: He says, I'm going to bring Nebuchadnezzar because you will not hear, and he's going to come and destroy everything. He said, Nebuchadnezzar my servant is going to do what I tell him to do.
 
 
-**[Jeremiah 30:15-16](/bible/jeremiah/30#v15)**  *[[16:58](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1018s)]*
+**[Jeremiah 30:15-16](/bible/jeremiah/30#v15)**  *[[17:14](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1034s)]*
 
 > <sup>[15](/bible/jeremiah/30#v15)</sup> Why criest thou for thine affliction? thy sorrow is incurable for the multitude of thine iniquity: because thy sins were increased, I have done these things unto thee.
 
@@ -101,21 +101,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Therefore shall they eat of the fruit of their own way: So watch this: because we would not listen, God said, guess what, correction is going to come. So I read this proverb that Solomon said. Solomon happened long before it happened, but watch this, we're going to go to Jeremiah and see it saying the same thing. Remember, the prophets said things, it was redundant; it's the same message over and over again.
 
 
-**[Jeremiah 2:19](/bible/jeremiah/2#v19)**  *[[20:36](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1236s)]*
+**[Jeremiah 2:19](/bible/jeremiah/2#v19)**  *[[20:40](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1240s)]*
 
 > <sup>[19](/bible/jeremiah/2#v19)</sup> Thine own wickedness shall correct thee, and thy backslidings shall reprove thee: know therefore and see that it is an evil thing and bitter, that thou hast forsaken the Lord thy God, and that my fear is not in thee, saith the Lord God of hosts.
 
 - it is an evil thing and bitter, that thou hast forsaken the Lord thy God: Here's the point: it is an evil thing and bitter that thou has forsaken the Lord. It's gonna be to your hurt.
 
 
-**[Romans 15:4](/bible/romans/15#v4)**  *[[22:38](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1358s)]*
+**[Romans 15:4](/bible/romans/15#v4)**  *[[22:44](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1364s)]*
 
 > <sup>[4](/bible/romans/15#v4)</sup> For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 
 - For whatsoever things were written aforetime were written for our learning: Yeah, we want to have hope, right? But things that were written for was for us to learn what to do and what not to do.
 
 
-**[Matthew 24:19](/bible/matthew/24#v19)**  *[[23:26](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1406s)]*
+**[Matthew 24:19](/bible/matthew/24#v19)**  *[[23:30](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1410s)]*
 
 > <sup>[19](/bible/matthew/24#v19)</sup> And woe unto them that are with child, and to them that give suck in those days!
 
@@ -124,7 +124,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - What do you think is going to happen in last days? You don't see the spirit that's being taught is for, prepare, get yourself right spiritually, physically, build your relationships with one another. Do you think it's not going to happen again? You think there's not going to be a famine on this earth again?
 
 
-**[Revelation 18:2-4](/bible/revelation/18#v2)**  *[[25:22](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1522s)]*
+**[Revelation 18:2-4](/bible/revelation/18#v2)**  *[[25:49](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1549s)]*
 
 > <sup>[2](/bible/revelation/18#v2)</sup> And he cried mightily with a strong voice, saying, Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.
 
@@ -137,7 +137,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Come out of her, my people: She says come out of her, come out of her my people. Don't mean to run out of America, because you can't escape the judgments of God. Come out of the ways of America. Don't follow these ways, because you do not want to be partakers of her plagues. He said when I begin to judge it, you want to be able to escape from those judgments.
 
 
-**[Revelation 18:7-8](/bible/revelation/18#v7)**  *[[28:41](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1721s)]*
+**[Revelation 18:7-8](/bible/revelation/18#v7)**  *[[28:33](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1713s)]*
 
 > <sup>[7](/bible/revelation/18#v7)</sup> How much she hath glorified herself, and lived deliciously, so much torment and sorrow give her: for she saith in her heart, I sit a queen, and am no widow, and shall see no sorrow.
 
@@ -150,14 +150,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - So one of those plagues is what? Famine. Let three weeks, a month, two months, three months go, do you know your mind begins to deteriorate? Doesn't have food, your childs are looking like a snack. Do you think this Bible ain't real?
 
 
-**[Jeremiah 25:11](/bible/jeremiah/25#v11)**  *[[31:40](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1900s)]*
+**[Jeremiah 25:11](/bible/jeremiah/25#v11)**  *[[31:38](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1898s)]*
 
 > <sup>[11](/bible/jeremiah/25#v11)</sup> And this whole land shall be a desolation, and an astonishment; and these nations shall serve the king of Babylon seventy years.
 
 - and these nations shall serve the king of Babylon seventy years: That's the point I want. He said, and these nations, including us, will serve the king of Babylon for 70 years. So the Lord showed Jeremiah we are going to serve Babylon for 70 years.
 
 
-**[Isaiah 39:1](/bible/isaiah/39#v1)**  *[[32:36](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1956s)]*
+**[Isaiah 39:1](/bible/isaiah/39#v1)**  *[[32:45](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=1965s)]*
 
 > <sup>[1](/bible/isaiah/39#v1)</sup> At that time Merodach–baladan, the son of Baladan, king of Babylon, sent letters and a present to Hezekiah: for he had heard that he had been sick, and was recovered.
 
@@ -173,21 +173,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 
 *[[35:15](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=2115s)]* I explained this last week: Hezekiah was a good king. He went to war against Sennacherib, and they lost; the Lord killed 185,000 of their men in the night. So Israel was on a high, we was doing good, Lord was with us, right? But yet he always said, all your stuff is gonna be carried to Babylon.
 
-**[2 Kings 18:4](/bible/2-kings/18#v4)**  *[[53:14](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3194s)]*
+**[2 Kings 18:4](/bible/2-kings/18#v4)**  *[[53:56](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3236s)]*
 
 > <sup>[4](/bible/2-kings/18#v4)</sup> He removed the high places, and brake the images, and cut down the groves, and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan.
 
 - He removed the high places, and brake the images: So Hezekiah was one of the righteous kings, right? So he began to tear out all these idols that was there. This is prior to Nebuchadnezzar coming into the land.
 
 
-**[2 Kings 18:7](/bible/2-kings/18#v7)**  *[[54:45](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3285s)]*
+**[2 Kings 18:7](/bible/2-kings/18#v7)**  *[[54:41](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3281s)]*
 
 > <sup>[7](/bible/2-kings/18#v7)</sup> And the Lord was with him; and he prospered whithersoever he went forth: and he rebelled against the king of Assyria, and served him not.
 
 - and he rebelled against the king of Assyria: So Hezekiah, he kept these commandments, began to make reformations in Jerusalem, and he rebelled against the king of Assyria.
 
 
-**[2 Chronicles 30:1-2](/bible/2-chronicles/30#v1)**  *[[57:34](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3454s)]*
+**[2 Chronicles 30:1-2](/bible/2-chronicles/30#v1)**  *[[57:36](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3456s)]*
 
 > <sup>[1](/bible/2-chronicles/30#v1)</sup> And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of the Lord at Jerusalem, to keep the passover unto the Lord God of Israel.
 
@@ -198,7 +198,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - to keep the passover in the second month: Notice he was telling me, let's come together and keep the passover in the second month. So they missed the passover in the first month because they weren't keeping the laws. He was trying to get the people to start keeping the laws again; maybe the Most High will hold off judgment.
 
 
-**[2 Chronicles 32:30-31](/bible/2-chronicles/32#v30)**  *[[1:03:34](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3814s)]*
+**[2 Chronicles 32:30-31](/bible/2-chronicles/32#v30)**  *[[1:03:31](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3811s)]*
 
 > <sup>[30](/bible/2-chronicles/32#v30)</sup> This same Hezekiah also stopped the upper watercourse of Gihon, and brought it straight down to the west side of the city of David. And Hezekiah prospered in all his works.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Howbeit in the business of the ambassadors of the princes of Babylon: Right, so these ambassadors, the one we read about earlier that came there and saw all the gifts. What was the pride of his heart?
 
 
-**[2 Chronicles 32:23-25](/bible/2-chronicles/32#v23)**  *[[1:04:34](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3874s)]*
+**[2 Chronicles 32:23-25](/bible/2-chronicles/32#v23)**  *[[1:05:14](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=3914s)]*
 
 > <sup>[23](/bible/2-chronicles/32#v23)</sup> And many brought gifts unto the Lord to Jerusalem, and presents to Hezekiah king of Judah: so that he was magnified in the sight of all nations from thenceforth.
 
@@ -222,7 +222,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - for his heart was lifted up: Right, he got too proud.
 
 
-**[2 Chronicles 33:3-6](/bible/2-chronicles/33#v3)**  *[[1:07:08](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4028s)]*
+**[2 Chronicles 33:3-6](/bible/2-chronicles/33#v3)**  *[[1:07:27](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4047s)]*
 
 > <sup>[3](/bible/2-chronicles/33#v3)</sup> For he built again the high places which Hezekiah his father had broken down, and he reared up altars for Baalim, and made groves, and worshipped all the host of heaven, and served them.
 
@@ -239,14 +239,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - And he caused his children to pass through the fire: Sacrifice which children? Their children, his own children. We were sacrificing our own children, killing them to the gods of these other nations. Remember I told you, Chronicle and Kings, they say the same thing in the prophets.
 
 
-**[Jeremiah 19:5](/bible/jeremiah/19#v5)**  *[[1:10:59](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4259s)]*
+**[Jeremiah 19:5](/bible/jeremiah/19#v5)**  *[[1:11:11](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4271s)]*
 
 > <sup>[5](/bible/jeremiah/19#v5)</sup> They have built also the high places of Baal, to burn their sons with fire for burnt offerings unto Baal, which I commanded not, nor spake it, neither came it into my mind:
 
 - to burn their sons with fire for burnt offerings unto Baal: So now, to serve these gods, what was happening? How do you sacrifice, to give your sons and daughter up to be burned? Evidently you don't love them, you don't care about them. So how did these kids come about to worship these gods? It was whoredom, it was orgies, with sex. That's why they was giving these kids up, and they filled the whole valley of these kids. So in other words, they was having sex and they wasn't taking care of it. Today it's called abortions. You have sex and you just get rid of kid, because you know, I don't want the kid; all I wanted was the sex part of it.
 
 
-**[Jeremiah 19:9](/bible/jeremiah/19#v9)**  *[[1:15:13](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4513s)]*
+**[Jeremiah 19:9](/bible/jeremiah/19#v9)**  *[[1:15:28](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4528s)]*
 
 > <sup>[9](/bible/jeremiah/19#v9)</sup> And I will cause them to eat the flesh of their sons and the flesh of their daughters, and they shall eat every one the flesh of his friend in the siege and straitness, wherewith their enemies, and they that seek their lives, shall straiten them.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Don't take it for naught when it says it's going to be famine in the last days again. Don't think it's not going to happen again. You want to kill? Okay, okay, I got something for you. You're going to kill if you want to kill.
 
 
-**[2 Chronicles 33:11-12](/bible/2-chronicles/33#v11)**  *[[1:16:53](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4613s)]*
+**[2 Chronicles 33:11-12](/bible/2-chronicles/33#v11)**  *[[1:17:51](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4671s)]*
 
 > <sup>[11](/bible/2-chronicles/33#v11)</sup> Wherefore the Lord brought upon them the captains of the host of the king of Assyria, which took Manasseh among the thorns, and bound him with fetters, and carried him to Babylon.
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - And when he was in affliction, he besought the Lord his God: So normally when you're in affliction, God said, now you're gonna look for me, right?
 
 
-**[Hosea 1:1-2](/bible/hosea/1#v1)**  *[[1:19:45](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4785s)]*
+**[Hosea 1:1-2](/bible/hosea/1#v1)**  *[[1:19:47](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4787s)]*
 
 > <sup>[1](/bible/hosea/1#v1)</sup> The word of the Lord that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.
 
@@ -277,14 +277,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - for the land hath committed great whoredom, departing from the Lord: Right, they went into sin, they've been into sexual immorality. That's what Manasseh was promoting, right?
 
 
-**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:20:43](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4843s)]*
+**[Hosea 5:15](/bible/hosea/5#v15)**  *[[1:20:46](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4846s)]*
 
 > <sup>[15](/bible/hosea/5#v15)</sup> I will go and return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
 
 - in their affliction they will seek me early: Isn't that what Manasseh was doing? In his affliction he started to seek God.
 
 
-**[Hosea 4:3](/bible/hosea/4#v3)**  *[[1:22:11](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4931s)]*
+**[Hosea 4:3](/bible/hosea/4#v3)**  *[[1:22:22](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=4942s)]*
 
 > <sup>[3](/bible/hosea/4#v3)</sup> Therefore shall the land mourn, and every one that dwelleth therein shall languish, with the beasts of the field, and with the fowls of heaven; yea, the fishes of the sea also shall be taken away.
 
@@ -304,7 +304,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
     What do you say in Jeremiah 30 verse 15? What does God say? I don't want to hear it now. He said, you guys are going to go to captivity, you're going to starve to death, I'm sending Nebuchadnezzar against you.
 
 
-**[Jeremiah 14:4-5](/bible/jeremiah/14#v4)**  *[[1:26:23](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=5183s)]*
+**[Jeremiah 14:4-5](/bible/jeremiah/14#v4)**  *[[1:26:39](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=5199s)]*
 
 > <sup>[4](/bible/jeremiah/14#v4)</sup> Because the ground is chapt, for there was no rain in the earth, the plowmen were ashamed, they covered their heads.
 
@@ -333,21 +333,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Nevertheless the people did sacrifice still in the high places: So what was it saying there? Some of the high places, those groves that was built, it wasn't all torn down, and people was trying to serve God in those places. That means their mind still wasn't right. So things don't happen automatically, but there's a process in that.
 
 
-**[2 Chronicles 35:20](/bible/2-chronicles/35#v20)**  *[[1:36:21](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=5781s)]*
+**[2 Chronicles 35:20](/bible/2-chronicles/35#v20)**  *[[1:36:32](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=5792s)]*
 
 > <sup>[20](/bible/2-chronicles/35#v20)</sup> After all this, when Josiah had prepared the temple, Necho king of Egypt came up to fight against Carchemish by Euphrates: and Josiah went out against him.
 
 - Necho king of Egypt came up to fight against Carchemish by Euphrates: So the king of Egypt, king Necho, was coming out of the land of Egypt, which is south, right? And you see Jerusalem in the middle. Josiah was a good king, established back the laws. He went to war against king Necho. King Necho was trying to go up there. The whole point of going up there was to go fight against Babylon, because he didn't want Babylon to come down and set up garrisons in Jerusalem, in that area, because it'd be easier for them to get supplies, and the war would go on.
 
 
-**[2 Chronicles 35:24](/bible/2-chronicles/35#v24)**  *[[1:39:26](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=5966s)]*
+**[2 Chronicles 35:24](/bible/2-chronicles/35#v24)**  *[[1:39:07](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=5947s)]*
 
 > <sup>[24](/bible/2-chronicles/35#v24)</sup> His servants therefore took him out of that chariot, and put him in the second chariot that he had; and they brought him to Jerusalem, and he died, and was buried in one of the sepulchres of his fathers. And all Judah and Jerusalem mourned for Josiah.
 
 - And all Judah and Jerusalem mourned for Josiah: So Necho killed him, and the people mourn. Now we're going to read this in Second Kings. This is what was left out in the Chronicles that helps explain a little better.
 
 
-**[2 Kings 24:1-2](/bible/2-kings/24#v1)**  *[[1:42:26](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6146s)]*
+**[2 Kings 24:1-2](/bible/2-kings/24#v1)**  *[[1:42:30](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6150s)]*
 
 > <sup>[1](/bible/2-kings/24#v1)</sup> In his days Nebuchadnezzar king of Babylon came up, and Jehoiakim became his servant three years: then he turned and rebelled against him.
 >
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - according to the word of the Lord, which he spake by his servants the prophets: Right, Jeremiah was one: you're going to serve Babylon. So now we were paying tribute to the Egyptians, and Nebuchadnezzar made his way down finally into the land, and we fell to Nebuchadnezzar. But we still wanted to pay the Egyptians.
 
 
-**[Jeremiah 46:2](/bible/jeremiah/46#v2)**  *[[1:43:34](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6214s)]*
+**[Jeremiah 46:2](/bible/jeremiah/46#v2)**  *[[1:43:44](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6224s)]*
 
 > <sup>[2](/bible/jeremiah/46#v2)</sup> Against Egypt, against the army of Pharaoh–necho king of Egypt, which was by the river Euphrates in Carchemish, which Nebuchadrezzar king of Babylon smote in the fourth year of Jehoiakim the son of Josiah king of Judah.
 
@@ -365,7 +365,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - which Nebuchadrezzar king of Babylon smote: And guess what, Nebuchadnezzar killed Necho in the same time period. That's why he came back and said, you're going to pay me. He went further south, killed Necho, and now we have Babylon established down into Egypt, up through the coastline, across through Carchemish, going west, all the way down to Babylon. The Babylonians have control of all that land.
 
 
-**[2 Kings 24:3-4](/bible/2-kings/24#v3)**  *[[1:45:41](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6341s)]*
+**[2 Kings 24:3-4](/bible/2-kings/24#v3)**  *[[1:46:05](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6365s)]*
 
 > <sup>[3](/bible/2-kings/24#v3)</sup> Surely at the commandment of the Lord came this upon Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did;
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - which the Lord would not pardon: So the Lord forgave him, but the Lord wasn't going to pardon us as a people. He was gonna have to pay.
 
 
-**[2 Kings 24:9-10](/bible/2-kings/24#v9)**  *[[1:47:37](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6457s)]*
+**[2 Kings 24:9-10](/bible/2-kings/24#v9)**  *[[1:47:48](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6468s)]*
 
 > <sup>[9](/bible/2-kings/24#v9)</sup> And he did that which was evil in the sight of the Lord, according to all that his father had done.
 
@@ -389,21 +389,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - and the city was besieged: We're still doing the same thing, and now they besiege the city. Here comes the starvation. This is when things will start getting critical for us.
 
 
-**[2 Kings 24:14](/bible/2-kings/24#v14)**  *[[1:49:05](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6545s)]*
+**[2 Kings 24:14](/bible/2-kings/24#v14)**  *[[1:48:54](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6534s)]*
 
 > <sup>[14](/bible/2-kings/24#v14)</sup> And he carried away all Jerusalem, and all the princes, and all the mighty men of valour, even ten thousand captives, and all the craftsmen and smiths: none remained, save the poorest sort of the people of the land.
 
 - none remained, save the poorest sort of the people of the land: So he took all the men that had skills, all the princes, he took them all out the land. He just left the poorest of the land. He had a mighty army with him, king Nebuchadnezzar. He subdued the land. He fought against it until it fell.
 
 
-**[Jeremiah 14:14](/bible/jeremiah/14#v14)**  *[[1:50:34](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6634s)]*
+**[Jeremiah 14:14](/bible/jeremiah/14#v14)**  *[[1:50:51](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6651s)]*
 
 > <sup>[14](/bible/jeremiah/14#v14)</sup> Then the Lord said unto me, The prophets prophesy lies in my name: I sent them not, neither have I commanded them, neither spake unto them: they prophesy unto you a false vision and divination, and a thing of nought, and the deceit of their heart.
 
 - they prophesy unto you a false vision: So he's telling you, whenever you see destruction coming, there's going to be false prophets that's going to come and tell you everything's going to be all right, just like in this time. Don't worry about it? Do not listen to them. God said, I'm bringing destruction. And for people out here who believe that, like all this free money the government give them: oh, everything's going to be all right.
 
 
-**[Jeremiah 14:17-18](/bible/jeremiah/14#v17)**  *[[1:52:20](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6740s)]*
+**[Jeremiah 14:17-18](/bible/jeremiah/14#v17)**  *[[1:52:17](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6737s)]*
 
 > <sup>[17](/bible/jeremiah/14#v17)</sup> Therefore thou shalt say this word unto them; Let mine eyes run down with tears night and day, and let them not cease: for the virgin daughter of my people is broken with a great breach, with a very grievous blow.
 
@@ -418,14 +418,14 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - both the prophet and the priest go about into a land that they know not: Both the prophet and the priests are going to go into land they don't know, which is Babylon.
 
 
-**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[1:54:11](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6851s)]*
+**[Lamentations 2:14](/bible/lamentations/2#v14)**  *[[1:54:13](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6853s)]*
 
 > <sup>[14](/bible/lamentations/2#v14)</sup> Thy prophets have seen vain and foolish things for thee: and they have not discovered thine iniquity, to turn away thy captivity; but have seen for thee false burdens and causes of banishment.
 
 - Thy prophets have seen vain and foolish things for thee: Listen, destruction is coming on this earth. Destruction is coming. These fake pastors, these fake prophets will tell you everything is okay. But what did God say?
 
 
-**[Lamentations 2:19](/bible/lamentations/2#v19)**  *[[1:55:31](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6931s)]*
+**[Lamentations 2:19](/bible/lamentations/2#v19)**  *[[1:55:34](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=6934s)]*
 
 > <sup>[19](/bible/lamentations/2#v19)</sup> Arise, cry out in the night: in the beginning of the watches pour out thine heart like water before the face of the Lord: lift up thy hands toward him for the life of thy young children, that faint for hunger in the top of every street.
 
@@ -436,9 +436,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 
 *[[1:59:11](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7151s)]* **In The News: The same report, on a child who died moments before his mother could reach the clinic** — Eating your own fingers. Damn. I don't think we can fully grasp that the Lord is not playing with us.
 
-*[[1:59:40](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7180s)]* **In The News: A video from Haiti** — If you know about anything about Haiti: whenever it is any type of civil unrest, things get out of hand real quick. Food can be there today, and tomorrow prices raise up, and it's total anarchy in the streets.
+*[[2:00:06](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7206s)]* **In The News: A video from Haiti** — If you know about anything about Haiti: whenever it is any type of civil unrest, things get out of hand real quick. Food can be there today, and tomorrow prices raise up, and it's total anarchy in the streets.
 
-**[Lamentations 2:21-22](/bible/lamentations/2#v21)**  *[[2:01:58](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7318s)]*
+**[Lamentations 2:21-22](/bible/lamentations/2#v21)**  *[[2:02:15](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7335s)]*
 
 > <sup>[21](/bible/lamentations/2#v21)</sup> The young and the old lie on the ground in the streets: my virgins and my young men are fallen by the sword; thou hast slain them in the day of thine anger; thou hast killed, and not pitied.
 
@@ -449,7 +449,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - so that in the day of the Lord's anger none escaped nor remained: None escaped. He says, I am going to kill you, but I'm gonna make it nice and slow for some of you. Some of you not gonna die; you're gonna wish you died by the sword. You ain't gonna want to die by famine.
 
 
-**[Jeremiah 5:14-15](/bible/jeremiah/5#v14)**  *[[2:04:58](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7498s)]*
+**[Jeremiah 5:14-15](/bible/jeremiah/5#v14)**  *[[2:05:02](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7502s)]*
 
 > <sup>[14](/bible/jeremiah/5#v14)</sup> Wherefore thus saith the Lord God of hosts, Because ye speak this word, behold, I will make my words in thy mouth fire, and this people wood, and it shall devour them.
 
@@ -460,7 +460,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - it is an ancient nation: Babylon.
 
 
-**[Isaiah 65:12-13](/bible/isaiah/65#v12)**  *[[2:06:38](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7598s)]*
+**[Isaiah 65:12-13](/bible/isaiah/65#v12)**  *[[2:06:41](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7601s)]*
 
 > <sup>[12](/bible/isaiah/65#v12)</sup> Therefore will I number you to the sword, and ye shall all bow down to the slaughter: because when I called, ye did not answer; when I spake, ye did not hear; but did evil before mine eyes, and did choose that wherein I delighted not.
 
@@ -471,7 +471,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - Behold, my servants shall eat, but ye shall be hungry: So if you want to survive in these last days, from what I'm reading, isn't your best bet to be his servant? Because my servants are going to eat. Did not Daniel survive? Jeremiah survived, Ezekiel survived, Susanna survive. Some of you are going to eat your children and one another, or you could be my servant and I'm going to make sure you taken care of. Seems like a fair trade-off to me.
 
 
-**[Deuteronomy 28:50-51](/bible/deuteronomy/28#v50)**  *[[2:08:27](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7707s)]*
+**[Deuteronomy 28:50-51](/bible/deuteronomy/28#v50)**  *[[2:08:30](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7710s)]*
 
 > <sup>[50](/bible/deuteronomy/28#v50)</sup> A nation of fierce countenance, which shall not regard the person of the old, nor shew favour to the young:
 
@@ -484,21 +484,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 - until he have destroyed thee: He gonna eat everything up. That's what Nebuchadnezzar and those men did.
 
 
-**[Deuteronomy 28:57](/bible/deuteronomy/28#v57)**  *[[2:10:04](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7804s)]*
+**[Deuteronomy 28:57](/bible/deuteronomy/28#v57)**  *[[2:11:52](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=7912s)]*
 
 > <sup>[57](/bible/deuteronomy/28#v57)</sup> And toward her young one that cometh out from between her feet, and toward her children which she shall bear: for she shall eat them for want of all things secretly in the siege and straitness, wherewith thine enemy shall distress thee in thy gates.
 
 - for she shall eat them for want of all things secretly: You know what, that is total anarchy. The whole thing is falling apart. Men are going to take the children, eat them, and ain't sharing it. That's crazy. For us it seems hard to wrap your mind; you can't imagine that.
 
 
-**[Deuteronomy 28:52](/bible/deuteronomy/28#v52)**  *[[2:14:12](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=8052s)]*
+**[Deuteronomy 28:52](/bible/deuteronomy/28#v52)**  *[[2:14:16](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=8056s)]*
 
 > <sup>[52](/bible/deuteronomy/28#v52)</sup> And he shall besiege thee in all thy gates, until thy high and fenced walls come down, wherein thou trustedst, throughout all thy land: and he shall besiege thee in all thy gates throughout all thy land, which the Lord thy God hath given thee.
 
 - until thy high and fenced walls come down: So try to put yourself in Jerusalem: the gates he besieged, Nebuchadnezzar's men came, right? So now Jeremiah wrote the book of Lamentations, the book of mourning, because he's seen what happened. He's seen the gates besieged.
 
 
-**[Lamentations 2:8](/bible/lamentations/2#v8)**  *[[2:15:49](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=8149s)]*
+**[Lamentations 2:8](/bible/lamentations/2#v8)**  *[[2:16:12](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=8172s)]*
 
 > <sup>[8](/bible/lamentations/2#v8)</sup> The Lord hath purposed to destroy the wall of the daughter of Zion: he hath stretched out a line, he hath not withdrawn his hand from destroying: therefore he made the rampart and the wall to lament; they languished together.
 
@@ -509,7 +509,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "persia-medes", "sabbath"]
 
 <div class="reading">
 
-Reading from The definition of rampart, on screen  *[[2:17:20](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=8240s)]*
+Reading from The definition of rampart, on screen  *[[2:17:23](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=8243s)]*
 
 > A defense wall of a castle or walled city having a broad top with a walkway, typically stone parapet.
 
@@ -541,7 +541,7 @@ Reading from The definition of rampart, on screen  *[[2:17:20](https://www.youtu
 - Except the Lord of hosts had left unto us a very small remnant: If the Lord didn't leave just a few, he would have destroyed it all. He didn't let them utterly destroy, because you had men like Jeremiah there, Daniel who was taken out, Baruch.
 
 
-**[Ezekiel 5:12](/bible/ezekiel/5#v12)**  *[[2:30:26](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9026s)]*
+**[Ezekiel 5:12](/bible/ezekiel/5#v12)**  *[[2:31:02](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9062s)]*
 
 > <sup>[12](/bible/ezekiel/5#v12)</sup> A third part of thee shall die with the pestilence, and with famine shall they be consumed in the midst of thee: and a third part shall fall by the sword round about thee; and I will scatter a third part into all the winds, and I will draw out a sword after them.
 
@@ -550,7 +550,7 @@ Reading from The definition of rampart, on screen  *[[2:17:20](https://www.youtu
 
 <div class="reading">
 
-Reading from The definition of pestilence, and a search on the bubonic plague, on screen  *[[2:31:08](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9068s)]*
+Reading from The definition of pestilence, and a search on the bubonic plague, on screen  *[[2:31:52](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9112s)]*
 
 > Pestilence: a fatal epidemic disease, especially bubonic plague.
 
@@ -565,21 +565,21 @@ Reading from The definition of pestilence, and a search on the bubonic plague, o
 </div>
 
 
-**[Ezekiel 6:8](/bible/ezekiel/6#v8)**  *[[2:36:38](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9398s)]*
+**[Ezekiel 6:8](/bible/ezekiel/6#v8)**  *[[2:37:12](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9432s)]*
 
 > <sup>[8](/bible/ezekiel/6#v8)</sup> Yet will I leave a remnant, that ye may have some that shall escape the sword among the nations, when ye shall be scattered through the countries.
 
 - Yet will I leave a remnant: So now guess what's happening: he says yet there'll be a remnant that's going to be okay, I'm going to make them escape. One of the things he says he's going to bring upon them is famine, right?
 
 
-**[Ezekiel 7:24](/bible/ezekiel/7#v24)**  *[[2:38:33](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9513s)]*
+**[Ezekiel 7:24](/bible/ezekiel/7#v24)**  *[[2:38:37](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9517s)]*
 
 > <sup>[24](/bible/ezekiel/7#v24)</sup> Wherefore I will bring the worst of the heathen, and they shall possess their houses: I will also make the pomp of the strong to cease; and their holy places shall be defiled.
 
 - I will also make the pomp of the strong to cease: He gonna make their pomp to cease, and he's gonna put baldness upon their head. Back to Isaiah: Isaiah prophesied and said this was coming, and it came to fruition in the time of who? Jeremiah and Ezekiel.
 
 
-**[Isaiah 3:6-7](/bible/isaiah/3#v6)**  *[[2:39:08](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9548s)]*
+**[Isaiah 3:6-7](/bible/isaiah/3#v6)**  *[[2:39:55](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9595s)]*
 
 > <sup>[6](/bible/isaiah/3#v6)</sup> When a man shall take hold of his brother of the house of his father, saying, Thou hast clothing, be thou our ruler, and let this ruin be under thy hand:
 >
@@ -588,7 +588,7 @@ Reading from The definition of pestilence, and a search on the bubonic plague, o
 - In that day shall he swear, saying, I will not be an healer: So look what he's saying. He said, I don't got nothing, I have nothing for you, I'm trying to just make it myself. Just imagine that day, how that's going to be: no, no, no, I'm good, I'm trying to get by myself. Every man for himself.
 
 
-**[Isaiah 3:16-17](/bible/isaiah/3#v16)**  *[[2:40:42](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9642s)]*
+**[Isaiah 3:16-17](/bible/isaiah/3#v16)**  *[[2:40:45](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9645s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 >
@@ -597,14 +597,14 @@ Reading from The definition of pestilence, and a search on the bubonic plague, o
 - Therefore the Lord will smite with a scab the crown of the head of the daughters of Zion: So now what do you think was happening back in Jerusalem when he took away the stay of bread and staff of water? I could tell you straight, so you understand: if there's no water to drink, you don't got no water to bathe. You ain't bathing. Three years of siege, guess what happens: maggots and mites and fleas. He said, you're gonna go bald, you're gonna go bald, you're gonna eat your children.
 
 
-**[Isaiah 3:24](/bible/isaiah/3#v24)**  *[[2:43:26](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9806s)]*
+**[Isaiah 3:24](/bible/isaiah/3#v24)**  *[[2:43:24](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9804s)]*
 
 > <sup>[24](/bible/isaiah/3#v24)</sup> And it shall come to pass, that instead of sweet smell there shall be stink; and instead of a girdle a rent; and instead of well set hair baldness; and instead of a stomacher a girding of sackcloth; and burning instead of beauty.
 
 - and instead of well set hair baldness: Baldness, all that's gonna be out the window. So I'm asking, do you think it's gonna be different in this time? Who wants to take the chance? Who wants to play with the Lord? The Bible just repeats itself, repeats itself, repeats itself. Woe to them that gives suck in those days.
 
 
-**[Baruch 1:1-2](/bible/baruch/1#v1)**  *[[2:45:13](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9913s)]*
+**[Baruch 1:1-2](/bible/baruch/1#v1)**  *[[2:45:16](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=9916s)]*
 
 > <sup>[1](/bible/baruch/1#v1)</sup> And these are the words of the book, which Baruch the son of Nerias, the son of Maasias, the son of Sedecias, the son of Asadias, the son of Chelcias, wrote in Babylon,
 >
@@ -613,7 +613,7 @@ Reading from The definition of pestilence, and a search on the bubonic plague, o
 - what time as the Chaldeans took Jerusalem, and burnt it with fire: So he was writing in the fifth year, in the fifth year in the seventh day of the month, what time the Chaldeans took Jerusalem. It fell, right?
 
 
-**[Daniel 1:4-5](/bible/daniel/1#v4)**  *[[2:48:14](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10094s)]*
+**[Daniel 1:4-5](/bible/daniel/1#v4)**  *[[2:48:07](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10087s)]*
 
 > <sup>[4](/bible/daniel/1#v4)</sup> Children in whom was no blemish, but well favoured, and skilful in all wisdom, and cunning in knowledge, and understanding science, and such as had ability in them to stand in the king’s palace, and whom they might teach the learning and the tongue of the Chaldeans.
 
@@ -637,9 +637,9 @@ Reading from The definition of pestilence, and a search on the bubonic plague, o
     With what? It shall be well with thy remnant. Those are the ones that survive, with the remnant; we read that in Ezekiel. So the time of evil and a time affliction, Most High is going to put the spirit on their enemies to deal with us, right, those that are keeping the commandments. So we don't have to fear.
 
 
-*[[2:53:00](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10380s)]* So when he got amongst the prince of the eunuch, Daniel's like, I don't want to eat that, I don't want to take no chances of defiling myself. But what did Ezekiel say?
+*[[2:52:49](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10369s)]* So when he got amongst the prince of the eunuch, Daniel's like, I don't want to eat that, I don't want to take no chances of defiling myself. But what did Ezekiel say?
 
-**[Ezekiel 4:12-13](/bible/ezekiel/4#v12)**  *[[2:53:12](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10392s)]*
+**[Ezekiel 4:12-13](/bible/ezekiel/4#v12)**  *[[2:54:05](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10445s)]*
 
 > <sup>[12](/bible/ezekiel/4#v12)</sup> And thou shalt eat it as barley cakes, and thou shalt bake it with dung that cometh out of man, in their sight.
 >
@@ -650,7 +650,7 @@ Reading from The definition of pestilence, and a search on the bubonic plague, o
 
 ## In Closing
 
-*[[2:54:57](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10497s)]* All right, so we're going to stop that. Next week I'll pick back up; I'll finish off the Babylonians. I hope that you all receive something from the class. Bishop, thank you for the correction. Visit us on IUIC TV; we got classes seven days a week, three times a day. There's thousands of classes to get this word at. So with that we say shalom and happy Sabbath to you all.
+*[[2:54:55](https://www.youtube.com/watch?v=Qv3poXL6Vq4&t=10495s)]* All right, so we're going to stop that. Next week I'll pick back up; I'll finish off the Babylonians. I hope that you all receive something from the class. Bishop, thank you for the correction. Visit us on IUIC TV; we got classes seven days a week, three times a day. There's thousands of classes to get this word at. So with that we say shalom and happy Sabbath to you all.
 
 ---
 

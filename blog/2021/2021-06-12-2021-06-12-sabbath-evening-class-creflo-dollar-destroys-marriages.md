@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 
 ## Scriptures Opened
 
-**[1 Timothy 3:4-5](/bible/1-timothy/3#v4)**  *[[22:11](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1331s)]*
+**[1 Timothy 3:4-5](/bible/1-timothy/3#v4)**  *[[23:37](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1417s)]*
 
 > <sup>[4](/bible/1-timothy/3#v4)</sup> One that ruleth well his own house, having his children in subjection with all gravity;
 
@@ -34,14 +34,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - How shall he take care of the church of God: So marriage is a foundation for congregational leadership. Marriage is the foundation for leadership, I'll just word it like that, because you may not be over the congregation, but you have to be fitting exactly the example that the Bible says right here.
 
 
-**[Acts 1:20](/bible/acts/1#v20)**  *[[24:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1468s)]*
+**[Acts 1:20](/bible/acts/1#v20)**  *[[24:47](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1487s)]*
 
 > <sup>[20](/bible/acts/1#v20)</sup> For it is written in the book of Psalms, Let his habitation be desolate, and let no man dwell therein: and his bishoprick let another take.
 
 - And his bishoprick let another take: So an apostle is the position of a bishop. A bishop, the position of an apostle, same thing. Bishoprick, that's what it means.
 
 
-**[Acts 6:1-7](/bible/acts/6#v1)**  *[[25:38](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1538s)]*
+**[Acts 6:1-7](/bible/acts/6#v1)**  *[[25:58](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1558s)]*
 
 > <sup>[1](/bible/acts/6#v1)</sup> And in those days, when the number of the disciples was multiplied, there arose a murmuring of the Grecians against the Hebrews, because their widows were neglected in the daily ministration.
 >
@@ -60,7 +60,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 > <sup>[7](/bible/acts/6#v7)</sup> And the word of God increased; and the number of the disciples multiplied in Jerusalem greatly; and a great company of the priests were obedient to the faith.
 
 
-**[1 Timothy 3:8-13](/bible/1-timothy/3#v8)**  *[[27:20](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1640s)]*
+**[1 Timothy 3:8-13](/bible/1-timothy/3#v8)**  *[[27:33](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1653s)]*
 
 > <sup>[8](/bible/1-timothy/3#v8)</sup> Likewise must the deacons be grave, not doubletongued, not given to much wine, not greedy of filthy lucre;
 >
@@ -77,7 +77,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - For they that have used the office of a deacon well purchase to themselves a good degree: So that criterion, First Timothy the third chapter, was how they determined the deacons.
 
 
-**[Acts 1:15-26](/bible/acts/1#v15)**  *[[28:18](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1698s)]*
+**[Acts 1:15-26](/bible/acts/1#v15)**  *[[28:49](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1729s)]*
 
 > <sup>[15](/bible/acts/1#v15)</sup> And in those days Peter stood up in the midst of the disciples, and said, (the number of names together were about an hundred and twenty,)
 
@@ -114,14 +114,14 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - And the lot fell upon Matthias; and he was numbered with the eleven apostles: So they didn't do things haphazardly, just like we can't do things haphazard. It's not based upon who you like, who listens more. There's a criteria that's already written out and spelled out in First Timothy third chapter that we have to go by.
 
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[32:06](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1926s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[32:27](https://www.youtube.com/watch?v=y2FLL9tFup4&t=1947s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
 - Not a novice, lest being lifted up with pride he fall into the condemnation of the devil: You see that part, not a novice? Where did we read that in Acts chapter one?
 
 
-**[Acts 1:21-22](/bible/acts/1#v21)**  *[[34:25](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2065s)]*
+**[Acts 1:21-22](/bible/acts/1#v21)**  *[[34:42](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2082s)]*
 
 > <sup>[21](/bible/acts/1#v21)</sup> Wherefore of these men which have companied with us all the time that the Lord Jesus went in and out among us,
 >
@@ -130,11 +130,11 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - Beginning from the baptism of John, unto that same day that he was taken up from us: So they had to make sure that whoever sat in that seat was not a novice. A novice means a beginner, a newcomer. So they had to be from the time of John, when Christ got baptized, all the way up to when Christ ascended. That way they made sure his mind was right and his mind was settled, his spirit was settled. He wasn't tossed to and fro. All right, so those are the criterias we look at with you brothers. We look at these types of things.
 
 
-*[[35:12](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2112s)]* **In The News: Creflo Dollar: "The Lord said to me this past week, he says, begin to tell everybody something's coming."** — That's how they get these women.
+*[[35:55](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2155s)]* **In The News: Creflo Dollar: "The Lord said to me this past week, he says, begin to tell everybody something's coming."** — That's how they get these women.
 
-*[[36:57](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2217s)]* **In The News: Creflo Dollar: "The pandemic was a dress rehearsal."** — Okay, you talking about the pandemic. You know, Christianity is a pandemic. Christianity is a pandemic.
+*[[36:50](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2210s)]* **In The News: Creflo Dollar: "The pandemic was a dress rehearsal."** — Okay, you talking about the pandemic. You know, Christianity is a pandemic. Christianity is a pandemic.
 
-**[1 John 2:3-4](/bible/1-john/2#v3)**  *[[37:55](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2275s)]*
+**[1 John 2:3-4](/bible/1-john/2#v3)**  *[[38:07](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2287s)]*
 
 > <sup>[3](/bible/1-john/2#v3)</sup> And hereby we do know that we know him, if we keep his commandments.
 >
@@ -149,7 +149,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - If we keep his commandments: So the foundation for knowing God, for having a personal relationship with the Lord, is keeping the commandments. That's how you just strike Christianity down right there. Bam. Don't play with these demons.
 
 
-**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[38:43](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2323s)]*
+**[Leviticus 19:27](/bible/leviticus/19#v27)**  *[[38:59](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2339s)]*
 
 > <sup>[27](/bible/leviticus/19#v27)</sup> Ye shall not round the corners of your heads, neither shalt thou mar the corners of thy beard.
 
@@ -158,7 +158,7 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - Neither shalt thou mar the corners of thy beard: Don't shave off the corners of your beard.
 
 
-**[Leviticus 21:5](/bible/leviticus/21#v5)**  *[[38:43](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2323s)]*
+**[Leviticus 21:5](/bible/leviticus/21#v5)**  *[[39:22](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2362s)]*
 
 > <sup>[5](/bible/leviticus/21#v5)</sup> They shall not make baldness upon their head, neither shall they shave off the corner of their beard, nor make any cuttings in their flesh.
 
@@ -167,16 +167,16 @@ tags: ["IUIC in the ClassRoom", "deceit", "marriage-family", "the-word", "women"
 - Neither shall they shave off the corner of their beard: So when you look at our brother Creflo Dollar, that's one of the first things you see about it. So he's not keeping the commandment. There's some videos with him where he has a beard, some he got a goatee. So he willingly mars and shaves off his beard. At his best, he don't give a damn what God says. There's nothing wrong with trimming your beard. You can trim, but don't shave it off.
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[40:15](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2415s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[40:46](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2446s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
 
-*[[41:20](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2480s)]* **In The News: Creflo Dollar: "So he's not talking about the head of the woman in a sense of dominance. He's talking about that the head is the source."** — 100% wrong. That is 100% wrong. And women will listen to that and go, whoa, yeah, see, you're not the head over me, you're not to dominate over me, you're just to be my source. And he goes to Greek. And see, women get turned on by, you use a different language. Oh, as long as it goes against what God says, a lot of our sisters are happy.
+*[[41:22](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2482s)]* **In The News: Creflo Dollar: "So he's not talking about the head of the woman in a sense of dominance. He's talking about that the head is the source."** — 100% wrong. That is 100% wrong. And women will listen to that and go, whoa, yeah, see, you're not the head over me, you're not to dominate over me, you're just to be my source. And he goes to Greek. And see, women get turned on by, you use a different language. Oh, as long as it goes against what God says, a lot of our sisters are happy.
 
 <div class="reading">
 
-Reading from The Greek definition of head, Blue Letter Bible  *[[44:30](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2670s)]*
+Reading from The Greek definition of head, Blue Letter Bible  *[[44:57](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2697s)]*
 
 > The head, both of men and often of animals, since the loss of the head destroys the life.
 
@@ -194,30 +194,30 @@ Strong's Greek dictionary
 </div>
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[47:30](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2850s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[47:52](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2872s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
 - And he shall rule over thee: Creflo interprets rule over thee as oppression. Did you hear the word he used?
 
 
-*[[48:26](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2906s)]* **In The News: Creflo Dollar: "A man thinking that he has the right to rule over and dominate a woman, and for a woman to feel like submission is just about oppression."** — Ruling over your wife is not oppression. He's trying to use the word in terms of abuse. I see what he's doing. Abuse: verbal, physical, financial abuse. You know, women: you're abusing me.
+*[[48:14](https://www.youtube.com/watch?v=y2FLL9tFup4&t=2894s)]* **In The News: Creflo Dollar: "A man thinking that he has the right to rule over and dominate a woman, and for a woman to feel like submission is just about oppression."** — Ruling over your wife is not oppression. He's trying to use the word in terms of abuse. I see what he's doing. Abuse: verbal, physical, financial abuse. You know, women: you're abusing me.
 
-**[Proverbs 30:6](/bible/proverbs/30#v6)**  *[[50:20](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3020s)]*
+**[Proverbs 30:6](/bible/proverbs/30#v6)**  *[[50:40](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3040s)]*
 
 > <sup>[6](/bible/proverbs/30#v6)</sup> Add thou not unto his words, lest he reprove thee, and thou be found a liar.
 
 - Lest he reprove thee, and thou be found a liar: So Creflo is being found a liar. He's a liar.
 
 
-**[Deuteronomy 4:2](/bible/deuteronomy/4#v2)**  *[[50:20](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3020s)]*
+**[Deuteronomy 4:2](/bible/deuteronomy/4#v2)**  *[[50:59](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3059s)]*
 
 > <sup>[2](/bible/deuteronomy/4#v2)</sup> Ye shall not add unto the word which I command you, neither shall ye diminish ought from it, that ye may keep the commandments of the Lord your God which I command you.
 
 - Neither shall ye diminish ought from it: What he's doing is diminishing from the word of God. He's saying for a man to rule his wife is oppression. 100% wrong. This dude is 100% wrong. This is one of the root causes most black women in the church are either single or divorced. That's the majority of women in these Christian churches.
 
 
-**[Revelation 22:18-19](/bible/revelation/22#v18)**  *[[51:25](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3085s)]*
+**[Revelation 22:18-19](/bible/revelation/22#v18)**  *[[52:05](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3125s)]*
 
 > <sup>[18](/bible/revelation/22#v18)</sup> For I testify unto every man that heareth the words of the prophecy of this book, If any man shall add unto these things, God shall add unto him the plagues that are written in this book:
 >
@@ -226,27 +226,27 @@ Strong's Greek dictionary
 - And if any man shall take away from the words of the book of this prophecy: The New Testament gives the warning too, just like Deuteronomy did. So the book of Revelation is saying the same thing we were warned by Moses in Deuteronomy 4 and 2, the same thing Solomon warned us in Proverbs chapter 30. Nothing has changed from the Old Testament to the New. It's the same warning to us, and Creflo is breaking that.
 
 
-*[[53:10](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3190s)]* **In The News: Creflo Dollar: "If a cow came out of the dust of the ground, then he's nourished from that same atmosphere. Birds are nourished from their atmosphere."** — He went, he got stupid here about cows and bird. Cow came from the earth, a cow eats the grass. Birds are not nourished from the air. I'm like, what?
+*[[53:36](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3216s)]* **In The News: Creflo Dollar: "If a cow came out of the dust of the ground, then he's nourished from that same atmosphere. Birds are nourished from their atmosphere."** — He went, he got stupid here about cows and bird. Cow came from the earth, a cow eats the grass. Birds are not nourished from the air. I'm like, what?
 
-**[1 Timothy 1:6](/bible/1-timothy/1#v6)**  *[[54:04](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3244s)]*
+**[1 Timothy 1:6](/bible/1-timothy/1#v6)**  *[[54:35](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3275s)]*
 
 > <sup>[6](/bible/1-timothy/1#v6)</sup> From which some having swerved have turned aside unto vain jangling;
 
 - Have turned aside unto vain jangling: This is vain jangling. What this dude is talking about is BS, you know, S-H-I-T. That's what he's talking about.
 
 
-*[[55:13](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3313s)]* **In The News: Creflo Dollar: "And so the real value of a man is God's love flowing through him."** — Stop right there. See, he uses the word love haphazardly. He just use it like that. When you hear these dumb Christians talk, you got to just stop him. You use the word love, can you explain that word for us?
+*[[55:31](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3331s)]* **In The News: Creflo Dollar: "And so the real value of a man is God's love flowing through him."** — Stop right there. See, he uses the word love haphazardly. He just use it like that. When you hear these dumb Christians talk, you got to just stop him. You use the word love, can you explain that word for us?
 
-**[2 John 1:6](/bible/2-john/1#v6)**  *[[56:12](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3372s)]*
+**[2 John 1:6](/bible/2-john/1#v6)**  *[[56:32](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3392s)]*
 
 > <sup>[6](/bible/2-john/1#v6)</sup> And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
 
 - And this is love, that we walk after his commandments: So the love of God is walking after the commandments. I don't know what the hell love he's talking about, but whatever love he's talking about is not the love the Bible is explaining.
 
 
-*[[57:56](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3476s)]* **In The News: Creflo Dollar: "He understands what manhood is all about."** — He about to say something pissing me off. But he said you understand what it is to be a man. Can you give me that in First Kings, is it 2 and 2? The Bible defines what a man is. Society has not taught us. That's why we've been making so many mistakes.
+*[[58:02](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3482s)]* **In The News: Creflo Dollar: "He understands what manhood is all about."** — He about to say something pissing me off. But he said you understand what it is to be a man. Can you give me that in First Kings, is it 2 and 2? The Bible defines what a man is. Society has not taught us. That's why we've been making so many mistakes.
 
-**[1 Kings 2:2-3](/bible/1-kings/2#v2)**  *[[57:56](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3476s)]*
+**[1 Kings 2:2-3](/bible/1-kings/2#v2)**  *[[58:35](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3515s)]*
 
 > <sup>[2](/bible/1-kings/2#v2)</sup> I go the way of all the earth: be thou strong therefore, and shew thyself a man;
 
@@ -259,7 +259,7 @@ Strong's Greek dictionary
 - So we had the wrong understanding. So many of us listening right now, that has been our mentality. We struggling learning responsibility, struggling learning the qualities of what the Bible says, to walk in Christ, how to deal with your wife.
 
 
-**[2 Corinthians 4:2-3](/bible/2-corinthians/4#v2)**  *[[1:00:20](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3620s)]*
+**[2 Corinthians 4:2-3](/bible/2-corinthians/4#v2)**  *[[1:01:15](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3675s)]*
 
 > <sup>[2](/bible/2-corinthians/4#v2)</sup> But have renounced the hidden things of dishonesty, not walking in craftiness, nor handling the word of God deceitfully; but by manifestation of the truth commending ourselves to every man’s conscience in the sight of God.
 
@@ -276,38 +276,38 @@ Strong's Greek dictionary
 - But if our gospel be hid: If you don't understand the difference between us and them and him, then you lost. You stay right there.
 
 
-*[[1:03:00](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3780s)]* **In The News: Creflo Dollar: "He understands that he's not obligated to function by toxic masculinity" and "a bunch of stuff that really just has ruined manhood."** — These are the same trigger words that feminists use: toxic masculinity. So if you're a man according to what the Bible says, that's toxic. To rule over your wife, that's toxic. To have your children in subjection to you, that's toxic masculinity. So he's saying that what the Bible says has destroyed or ruined many marriages. That's what he's saying. And that his wrong understanding is what heals marriages, but the women in his kind are all single and or divorced.
+*[[1:02:55](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3775s)]* **In The News: Creflo Dollar: "He understands that he's not obligated to function by toxic masculinity" and "a bunch of stuff that really just has ruined manhood."** — These are the same trigger words that feminists use: toxic masculinity. So if you're a man according to what the Bible says, that's toxic. To rule over your wife, that's toxic. To have your children in subjection to you, that's toxic masculinity. So he's saying that what the Bible says has destroyed or ruined many marriages. That's what he's saying. And that his wrong understanding is what heals marriages, but the women in his kind are all single and or divorced.
 
-*[[1:05:40](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3940s)]* **In The News: Creflo Dollar: "Because you were allowing muddy water to flow out of your faucet."** — So wait a minute, he's talking to women, and so who's the problem? Who is he blaming for the destruction of the marriage? Man. He's blaming men for the destruction. You'll rarely hear him ever criticize the woman. She can do no wrong, none, in this guy's eyes. You know what the muddy waters is he's talking about? The muddy waters goes back to what he calls toxic masculinity, which goes back to the man ruling the wife. That's toxic to him. That's muddy waters, and it ruins marriages. That's what he's talking about. Connect the dots to what this dude is saying. What he's doing is so pervasive. We'll be teaching and we're bringing out the words of the Most High, and we would get comments: they're women bashing, misogynists. I'm like, what the hell does this woman talk about?
+*[[1:05:37](https://www.youtube.com/watch?v=y2FLL9tFup4&t=3937s)]* **In The News: Creflo Dollar: "Because you were allowing muddy water to flow out of your faucet."** — So wait a minute, he's talking to women, and so who's the problem? Who is he blaming for the destruction of the marriage? Man. He's blaming men for the destruction. You'll rarely hear him ever criticize the woman. She can do no wrong, none, in this guy's eyes. You know what the muddy waters is he's talking about? The muddy waters goes back to what he calls toxic masculinity, which goes back to the man ruling the wife. That's toxic to him. That's muddy waters, and it ruins marriages. That's what he's talking about. Connect the dots to what this dude is saying. What he's doing is so pervasive. We'll be teaching and we're bringing out the words of the Most High, and we would get comments: they're women bashing, misogynists. I'm like, what the hell does this woman talk about?
 
 *[[1:09:08](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4148s)]* **In The News: Creflo Dollar: "Real submission, biblical submission, is mutual submission."** — What the hell is mutual submission? You submit to her and she submits, you have no submission.
 
-**[Ephesians 5:21](/bible/ephesians/5#v21)**  *[[1:09:08](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4148s)]*
+**[Ephesians 5:21](/bible/ephesians/5#v21)**  *[[1:09:17](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4157s)]*
 
 > <sup>[21](/bible/ephesians/5#v21)</sup> Submitting yourselves one to another in the fear of God.
 
 - Submitting yourselves one to another in the fear of God: And notice, if you don't read the whole chapter, verse 21, it's not going into the relationship between the husband and wife. Verse 22 begins the husband and the wife. Verse one down goes with the congregation, the brotherhood. That's what Paul's dealing with. He deals with the brotherhood, then he says, well, now after I deal with that, let me deal with the relationship between the man and his wife. That's what he's doing. But Creflo, that old slick conniving pimp, he go on, used verse 21 to try and sing some crap.
 
 
-*[[1:11:17](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4277s)]* **In The News: Creflo Dollar: "So if you're going to talk about biblical submission, you must first conclude that it is mutual submission."** — You see that craftiness? The submission goes in order, like we read in First Corinthians three: God over Christ, Christ over man, man over woman. Does Christ submit to us? No. Does God submit to Christ? No. Mutual submission, this dude is insane. But it sounded good. Women going woo, that sound good. And that's why the black man be leaving the church and leaving these Christian women. That's the reason behind it.
+*[[1:11:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4288s)]* **In The News: Creflo Dollar: "So if you're going to talk about biblical submission, you must first conclude that it is mutual submission."** — You see that craftiness? The submission goes in order, like we read in First Corinthians three: God over Christ, Christ over man, man over woman. Does Christ submit to us? No. Does God submit to Christ? No. Mutual submission, this dude is insane. But it sounded good. Women going woo, that sound good. And that's why the black man be leaving the church and leaving these Christian women. That's the reason behind it.
 
-*[[1:13:44](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4424s)]* **In The News: Creflo Dollar: "Biblical equality is not the same as women liberation."** — Wait, stop, stop. Biblical equality? There is no biblical equality. If she fulfill her role, keeping God's commandments, she gonna be saved. If we fulfill our role, keeping God's commandments, we're gonna be. That's what it means. But he making sure the women don't know that. That's what he's doing. He said biblical equality is not the same as women's liberation, but that's the way he's explaining it. That's feminism. That's what it is. But some of our sisters won't pick it up.
+*[[1:14:23](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4463s)]* **In The News: Creflo Dollar: "Biblical equality is not the same as women liberation."** — Wait, stop, stop. Biblical equality? There is no biblical equality. If she fulfill her role, keeping God's commandments, she gonna be saved. If we fulfill our role, keeping God's commandments, we're gonna be. That's what it means. But he making sure the women don't know that. That's what he's doing. He said biblical equality is not the same as women's liberation, but that's the way he's explaining it. That's feminism. That's what it is. But some of our sisters won't pick it up.
 
-**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:17:14](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4634s)]*
+**[Hebrews 13:17](/bible/hebrews/13#v17)**  *[[1:17:58](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4678s)]*
 
 > <sup>[17](/bible/hebrews/13#v17)</sup> Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you.
 
 
 *[[1:19:35](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4775s)]* **In The News: Creflo Dollar: "There's a man without a womb and there's a man with a womb."** — Stop. I don't know what he's talking about. There's a man with a womb and a man without a womb, and they're going, whoa, yeah. What the hell is that about? Is he talking about transvestites? Is that what he's talking about? It just sounds weird to me. We gotta just try to understand what this dude talking about, 'cause women was clapping.
 
-**[Genesis 3:17](/bible/genesis/3#v17)**  *[[1:19:35](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4775s)]*
+**[Genesis 3:17](/bible/genesis/3#v17)**  *[[1:20:01](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4801s)]*
 
 > <sup>[17](/bible/genesis/3#v17)</sup> And unto Adam he said, Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree, of which I commanded thee, saying, Thou shalt not eat of it: cursed is the ground for thy sake; in sorrow shalt thou eat of it all the days of thy life;
 
 
-*[[1:20:46](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4846s)]* **In The News: Creflo Dollar: "That's why it's ridiculous for you to take the race of man and make one weaker or one stronger when it's the same race."** — Stop, stop right there. He's trying to say amongst the races you can't make one weak and one stronger. Can I get Genesis 25, please? See what God says about races.
+*[[1:21:19](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4879s)]* **In The News: Creflo Dollar: "That's why it's ridiculous for you to take the race of man and make one weaker or one stronger when it's the same race."** — Stop, stop right there. He's trying to say amongst the races you can't make one weak and one stronger. Can I get Genesis 25, please? See what God says about races.
 
-**[Genesis 25:23](/bible/genesis/25#v23)**  *[[1:21:44](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4904s)]*
+**[Genesis 25:23](/bible/genesis/25#v23)**  *[[1:22:01](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4921s)]*
 
 > <sup>[23](/bible/genesis/25#v23)</sup> And the Lord said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.
 
@@ -318,9 +318,9 @@ Strong's Greek dictionary
 - And the one people shall be stronger than the other people: So Creflo just lied. He said you can't make one race stronger than the other because we're all equal. That's a lie, Creflo. That's not true what you just said. But you have our sisters clapping their hands as the white man shoots their sons in the street, and go, wait a minute, why is the white man killing us? Oh, because we're all equal, sister. That's why. We're all equal.
 
 
-*[[1:22:33](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4953s)]* **In The News: Creflo Dollar: "That's a scary thing. That's vulnerable."** — Wait, I'm sorry, give me Deuteronomy 7 and 6. You keep saying all races are equal. That's not true.
+*[[1:22:59](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4979s)]* **In The News: Creflo Dollar: "That's a scary thing. That's vulnerable."** — Wait, I'm sorry, give me Deuteronomy 7 and 6. You keep saying all races are equal. That's not true.
 
-**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:22:33](https://www.youtube.com/watch?v=y2FLL9tFup4&t=4953s)]*
+**[Deuteronomy 7:6](/bible/deuteronomy/7#v6)**  *[[1:23:31](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5011s)]*
 
 > <sup>[6](/bible/deuteronomy/7#v6)</sup> For thou art an holy people unto the Lord thy God: the Lord thy God hath chosen thee to be a special people unto himself, above all people that are upon the face of the earth.
 
@@ -329,14 +329,14 @@ Strong's Greek dictionary
 
 *[[1:25:40](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5140s)]* **In The News: Creflo Dollar: "It takes courage for a husband to love his wife deeply."** — That's simp talk. The scriptures tell men, I can't quote, I'm a paraphrase, it says do not give your strength to a woman. Find me that. See, a simp will dive all in, and he'll do what Creflo said, he'll drink her bath water.
 
-**[Proverbs 31:3](/bible/proverbs/31#v3)**  *[[1:26:36](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5196s)]*
+**[Proverbs 31:3](/bible/proverbs/31#v3)**  *[[1:27:00](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5220s)]*
 
 > <sup>[3](/bible/proverbs/31#v3)</sup> Give not thy strength unto women, nor thy ways to that which destroyeth kings.
 
 - Give not thy strength unto women: So God says don't give your strength. You cannot put your whole spirit into a woman. Our whole strength gotta be into Christ. That's the order.
 
 
-**[Exodus 15:20-22](/bible/exodus/15#v20)**  *[[1:27:29](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5249s)]*
+**[Exodus 15:20-22](/bible/exodus/15#v20)**  *[[1:27:49](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5269s)]*
 
 > <sup>[20](/bible/exodus/15#v20)</sup> And Miriam the prophetess, the sister of Aaron, took a timbrel in her hand; and all the women went out after her with timbrels and with dances.
 
@@ -347,9 +347,9 @@ Strong's Greek dictionary
 > <sup>[22](/bible/exodus/15#v22)</sup> So Moses brought Israel from the Red sea, and they went out into the wilderness of Shur; and they went three days in the wilderness, and found no water.
 
 
-*[[1:28:18](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5298s)]* I'm talking about singing praise and honor to the woman. It's out of order. We're going the opposite direction. Praise and honor goes the direction God made: woman, man, Christ, God. That's the order.
+*[[1:28:43](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5323s)]* I'm talking about singing praise and honor to the woman. It's out of order. We're going the opposite direction. Praise and honor goes the direction God made: woman, man, Christ, God. That's the order.
 
-**[1 Samuel 18:6-7](/bible/1-samuel/18#v6)**  *[[1:28:18](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5298s)]*
+**[1 Samuel 18:6-7](/bible/1-samuel/18#v6)**  *[[1:29:00](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5340s)]*
 
 > <sup>[6](/bible/1-samuel/18#v6)</sup> And it came to pass as they came, when David was returned from the slaughter of the Philistine, that the women came out of all cities of Israel, singing and dancing, to meet king Saul, with tabrets, with joy, and with instruments of musick.
 >
@@ -358,7 +358,7 @@ Strong's Greek dictionary
 - And the women answered one another as they played: So the women sing songs in praise and honor to the man. So what's going on today? Men are singing songs and praise and honor to women.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:32:00](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5520s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[1:32:42](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5562s)]*
 
 - The Bible says, surely your turning of things upside down. Esau has turned everybody's mind upside down, and he has his disciple, these Christian Negroes, to aid Satan and turn the words of the Most High upside down.
 
@@ -373,7 +373,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from Black Twitter comes for Destiny's Child's Cater to You 17 years after the release (article)  *[[1:33:54](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5634s)]*
+Reading from Black Twitter comes for Destiny's Child's Cater to You 17 years after the release (article)  *[[1:35:08](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5708s)]*
 
 > Destiny's Child is one of the most successful girl groups of all time, but recently fans took issue with one of their biggest hits, which they say has a message that hasn't aged well with modern times.
 
@@ -384,7 +384,7 @@ Reading from Black Twitter comes for Destiny's Child's Cater to You 17 years aft
 </div>
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[1:37:59](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5879s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[1:38:14](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5894s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 >
@@ -393,7 +393,7 @@ Reading from Black Twitter comes for Destiny's Child's Cater to You 17 years aft
 - Neither was the man created for the woman: That's her purpose. She was created for the man. See, when the woman said, well, I disagree with that, then die, ho, die. Go somewhere and die. We can't help you. This truth ain't for you.
 
 
-**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[1:39:42](https://www.youtube.com/watch?v=y2FLL9tFup4&t=5982s)]*
+**[Ecclesiastes 12:13](/bible/ecclesiastes/12#v13)**  *[[1:40:24](https://www.youtube.com/watch?v=y2FLL9tFup4&t=6024s)]*
 
 > <sup>[13](/bible/ecclesiastes/12#v13)</sup> Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.
 
@@ -402,15 +402,15 @@ Reading from Black Twitter comes for Destiny's Child's Cater to You 17 years aft
 - For this is the whole duty of man: This is the whole purpose, man, to do the commandments. That's male and female. There's laws for the female, there's laws for the male. That's our purpose. You can't go around that. If she was made for us, that's it. God, I disagree what you made, I shouldn't be made for this They hate God, they hate the Bible. The name and word woman itself means of man. So how in the world you're going to say that you got a purpose outside of where you came from?
 
 
-*[[1:51:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=6688s)]* **In The News: Creflo Dollar: "Because God's not hurting her and God's not ignoring her and God talks to her and God values her."** — Stop. I can't take this. So who is he saying is hurting the woman? The man is hurting her. That's what he's saying.
+*[[1:52:12](https://www.youtube.com/watch?v=y2FLL9tFup4&t=6732s)]* **In The News: Creflo Dollar: "Because God's not hurting her and God's not ignoring her and God talks to her and God values her."** — Stop. I can't take this. So who is he saying is hurting the woman? The man is hurting her. That's what he's saying.
 
-*[[1:53:29](https://www.youtube.com/watch?v=y2FLL9tFup4&t=6809s)]* **In The News: Creflo Dollar: "And you tell her you're supposed to respond to me like you do God, and she says, why won't you start acting like God?"** — Wait, stop, stop, stop. See, women right there going, clapping. How has Creflo been teaching the woman man is supposed to act? Kissing her behind, giving her all your strength, being equal with the woman. That's what she means when she says why don't you start acting like God: meaning, be equal with me. That's what he's saying.
+*[[1:54:05](https://www.youtube.com/watch?v=y2FLL9tFup4&t=6845s)]* **In The News: Creflo Dollar: "And you tell her you're supposed to respond to me like you do God, and she says, why won't you start acting like God?"** — Wait, stop, stop, stop. See, women right there going, clapping. How has Creflo been teaching the woman man is supposed to act? Kissing her behind, giving her all your strength, being equal with the woman. That's what she means when she says why don't you start acting like God: meaning, be equal with me. That's what he's saying.
 
-*[[1:57:48](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7068s)]* **In The News: Creflo Dollar: "If he's not your third party, one day you'll be introducing us to the new Mrs. Somebody."** — So wait a minute, pause it. He's saying you'll be introducing us to the new Mrs. Somebody. So who's he saying is instigating divorce? He's saying the man is instigating divorce. Can you give me that article? Give me the article about divorce. I had to look it up. See, Creflo ain't gonna say that. It's women. This is what the demographics have brought forth.
+*[[1:58:08](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7088s)]* **In The News: Creflo Dollar: "If he's not your third party, one day you'll be introducing us to the new Mrs. Somebody."** — So wait a minute, pause it. He's saying you'll be introducing us to the new Mrs. Somebody. So who's he saying is instigating divorce? He's saying the man is instigating divorce. Can you give me that article? Give me the article about divorce. I had to look it up. See, Creflo ain't gonna say that. It's women. This is what the demographics have brought forth.
 
 <div class="reading">
 
-Reading from Marriage experts explain why women initiate divorce more than men (article)  *[[1:58:48](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7128s)]*
+Reading from Marriage experts explain why women initiate divorce more than men (article)  *[[1:59:05](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7145s)]*
 
 > Experts cite the reasons women initiate divorce, which reflect a big shift in how women view marriage too.
 
@@ -419,9 +419,9 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 </div>
 
 
-*[[1:59:37](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7177s)]* Let me just touch on that a little bit. Let me explain some. That's what we tell you brothers about proving a woman. Who's single here? Raise your hand. Your brothers, listen good. I don't care how pretty she look on the outside, some women who have no goals or aspirations, she will look around and see who got what. There's a bum waiting for you. She will please you in the beginning just to take what you got. I'm not saying all the sisters. She looks to see who got what, clings on to you. She might even have one baby with you, but after that, give it some time, I've seen it before, she goes, I want a divorce, I'm not happy anymore. That's just so she could take what you got. They are purposeless, goalless, aimless. They look for a man who got a little something so that she can destroy you. I'm not saying all women, but I'm saying some. So if you men could read, I'm telling you, better listen to what I'm saying.
+*[[1:59:38](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7178s)]* Let me just touch on that a little bit. Let me explain some. That's what we tell you brothers about proving a woman. Who's single here? Raise your hand. Your brothers, listen good. I don't care how pretty she look on the outside, some women who have no goals or aspirations, she will look around and see who got what. There's a bum waiting for you. She will please you in the beginning just to take what you got. I'm not saying all the sisters. She looks to see who got what, clings on to you. She might even have one baby with you, but after that, give it some time, I've seen it before, she goes, I want a divorce, I'm not happy anymore. That's just so she could take what you got. They are purposeless, goalless, aimless. They look for a man who got a little something so that she can destroy you. I'm not saying all women, but I'm saying some. So if you men could read, I'm telling you, better listen to what I'm saying.
 
-**[Sirach 6:7-8](/bible/sirach/6#v7)**  *[[2:01:11](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7271s)]*
+**[Sirach 6:7-8](/bible/sirach/6#v7)**  *[[2:01:51](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7311s)]*
 
 > <sup>[7](/bible/sirach/6#v7)</sup> If thou wouldest get a friend, prove him first, and be not hasty to credit him.
 
@@ -432,11 +432,11 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 - And will not abide in the day of thy trouble: Hard times come, and they out, male or female.
 
 
-*[[2:03:38](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7418s)]* **In The News: Creflo Dollar: "The way you can tell when a man decides, I don't want to be with you no more, and he says, I love you, but I'm not in love."** — Wait, stop, stop. Let me talk about this in love stuff. When y'all first start courting, dating, they call that in the world, they call it puppy love. You can't breathe, you can't do nothing without her or him. That's the beginning. But I always tell you, after a while, six months to a year, that love starts to equal itself out with reality. In the beginning you take off work to be around, you spend your savings to be around. But after some time reality sets in. Everything balances itself out, meaning, okay, we got bills to pay now. I can't afford to take care of the family all by myself, babe, I need you to get a job. All that, oh I just love you, all that stuff goes out the door. I'm not saying you don't love her. I'm saying you're not in puppy love with her no more. Reality comes in. It's called responsibilities. If you maintain your household, if you two are working towards a goal, towards your retirement, to raise godly children. That's love, not that young stuff.
+*[[2:03:42](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7422s)]* **In The News: Creflo Dollar: "The way you can tell when a man decides, I don't want to be with you no more, and he says, I love you, but I'm not in love."** — Wait, stop, stop. Let me talk about this in love stuff. When y'all first start courting, dating, they call that in the world, they call it puppy love. You can't breathe, you can't do nothing without her or him. That's the beginning. But I always tell you, after a while, six months to a year, that love starts to equal itself out with reality. In the beginning you take off work to be around, you spend your savings to be around. But after some time reality sets in. Everything balances itself out, meaning, okay, we got bills to pay now. I can't afford to take care of the family all by myself, babe, I need you to get a job. All that, oh I just love you, all that stuff goes out the door. I'm not saying you don't love her. I'm saying you're not in puppy love with her no more. Reality comes in. It's called responsibilities. If you maintain your household, if you two are working towards a goal, towards your retirement, to raise godly children. That's love, not that young stuff.
 
 *[[2:07:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=7648s)]* When it says live joyfully with the wife of thy youth, is that you two build a possession together. You build a home, you raise children, and that love to me is more meaningful for long term than that emotional, you hang up first, no, you hang up first.
 
-**[Tobit 8:7](/bible/tobit/8#v7)**  *[[2:14:42](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8082s)]*
+**[Tobit 8:7](/bible/tobit/8#v7)**  *[[2:15:52](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8152s)]*
 
 - Growing age together means there's going to be bumps in the road. You're going to have good times and you're going to have bad times. That don't mean kick rocks and go. That means you got to endure. Abraham and Sarah argued. Tobit and, what was his wife's name, Anna, argued. There was a lot of arguing, but that don't mean, hey, we arguing, I'm mad, I'm leaving. No, because that's what responsibility and love is about.
 
@@ -445,11 +445,11 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 - That we may become aged together: A lot is in that. That means grow old together. That goes to that, till death. Just like Abraham didn't marry Keturah until Sarah died. Then Abraham married Keturah after Sarah died. So a lot of millennials don't understand that we become aged together, that is to death do you part. That's what that's saying. I know you thought that was the white man, but that is what it's saying.
 
 
-*[[2:17:20](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8240s)]* **In The News: Creflo Dollar: "So they just tolerate it."** — So he's saying if you're not happy, just leave. How about work it out with the word of God? Think Ephesians 4:3: endeavoring to keep the unity in the bond of peace. How about that? You got to find out where you and her fell off. Where did the love go? What happened? How to rekindle the marital love that y'all once had. That's something only you and her can sit down and talk about, what's wrong in the marriage. Something's wrong, and what's going on is his teachings. That's what's going on. That's the problem with our marriages: Creflo Dollar's Christian teachings.
+*[[2:17:08](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8228s)]* **In The News: Creflo Dollar: "So they just tolerate it."** — So he's saying if you're not happy, just leave. How about work it out with the word of God? Think Ephesians 4:3: endeavoring to keep the unity in the bond of peace. How about that? You got to find out where you and her fell off. Where did the love go? What happened? How to rekindle the marital love that y'all once had. That's something only you and her can sit down and talk about, what's wrong in the marriage. Something's wrong, and what's going on is his teachings. That's what's going on. That's the problem with our marriages: Creflo Dollar's Christian teachings.
 
-*[[2:19:02](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8342s)]* **In The News: Creflo Dollar: "All of the stuff he's done to you and has devalued you."** — So again, the man is the problem. This guy, you can't make this stuff up.
+*[[2:19:19](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8359s)]* **In The News: Creflo Dollar: "All of the stuff he's done to you and has devalued you."** — So again, the man is the problem. This guy, you can't make this stuff up.
 
-**[Ephesians 5:22](/bible/ephesians/5#v22)**  *[[2:21:29](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8489s)]*
+**[Ephesians 5:22](/bible/ephesians/5#v22)**  *[[2:21:42](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8502s)]*
 
 > <sup>[22](/bible/ephesians/5#v22)</sup> Wives, submit yourselves unto your own husbands, as unto the Lord.
 
@@ -458,14 +458,14 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 - As unto the Lord: Just so they can't ever say it wasn't said. Sisters, that's law. If you don't do that, you are a sinner. This goes all the way back to Genesis the third chapter. That's law. You listening to your husband, submitting to your husband, is the commandment of God, and if you do anything other than that, you are in the midst of sin.
 
 
-**[1 Peter 2:18-19](/bible/1-peter/2#v18)**  *[[2:25:41](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8741s)]*
+**[1 Peter 2:18-19](/bible/1-peter/2#v18)**  *[[2:25:47](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8747s)]*
 
 > <sup>[18](/bible/1-peter/2#v18)</sup> Servants, be subject to your masters with all fear; not only to the good and gentle, but also to the froward.
 >
 > <sup>[19](/bible/1-peter/2#v19)</sup> For this is thankworthy, if a man for conscience toward God endure grief, suffering wrongfully.
 
 
-**[1 Peter 3:1-4](/bible/1-peter/3#v1)**  *[[2:25:41](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8741s)]*
+**[1 Peter 3:1-4](/bible/1-peter/3#v1)**  *[[2:26:21](https://www.youtube.com/watch?v=y2FLL9tFup4&t=8781s)]*
 
 > <sup>[1](/bible/1-peter/3#v1)</sup> Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives;
 >
@@ -476,17 +476,17 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 > <sup>[4](/bible/1-peter/3#v4)</sup> But let it be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit, which is in the sight of God of great price.
 
 
-**[Sirach 25:17](/bible/sirach/25#v17)**  *[[2:44:08](https://www.youtube.com/watch?v=y2FLL9tFup4&t=9848s)]*
+**[Sirach 25:17](/bible/sirach/25#v17)**  *[[2:44:47](https://www.youtube.com/watch?v=y2FLL9tFup4&t=9887s)]*
 
 > <sup>[17](/bible/sirach/25#v17)</sup> The wickedness of a woman changeth her face, and darkeneth her countenance like sackcloth.
 
 
-**[Sirach 25:22](/bible/sirach/25#v22)**  *[[2:48:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10108s)]*
+**[Sirach 25:22](/bible/sirach/25#v22)**  *[[2:48:40](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10120s)]*
 
 > <sup>[22](/bible/sirach/25#v22)</sup> A woman, if she maintain her husband, is full of anger, impudence, and much reproach.
 
 
-**[Sirach 11:29](/bible/sirach/11#v29)**  *[[2:50:12](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10212s)]*
+**[Sirach 11:29](/bible/sirach/11#v29)**  *[[2:51:09](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10269s)]*
 
 > <sup>[29](/bible/sirach/11#v29)</sup> Bring not every man into thine house: for the deceitful man hath many trains.
 
@@ -495,23 +495,23 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 
 *[[2:54:09](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10449s)]* **In The News: Creflo Dollar, reading another translation: "So he says you're called to do good even if it means suffering."** — You see that? First it says New. What does NLT stand for? New Living Translation. For God called you to do good, even if it means suffering. So it said, For even hereunto were ye called: because Christ also suffered for us.
 
-**[1 Peter 2:21](/bible/1-peter/2#v21)**  *[[2:54:09](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10449s)]*
+**[1 Peter 2:21](/bible/1-peter/2#v21)**  *[[2:54:49](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10489s)]*
 
 > <sup>[21](/bible/1-peter/2#v21)</sup> For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps:
 
 - For even hereunto were ye called: So he used a different translation to get his point across, which is an evil point.
 
 
-*[[2:56:05](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10565s)]* **In The News: Creflo Dollar: "Likewise, turned to the same."** — This guy's a demon. I can't take this guy. Stop right there. This guy is a professional liar. That's what that is. He's not your average, he's a professional.
+*[[2:56:36](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10596s)]* **In The News: Creflo Dollar: "Likewise, turned to the same."** — This guy's a demon. I can't take this guy. Stop right there. This guy is a professional liar. That's what that is. He's not your average, he's a professional.
 
-**[1 Peter 2:18](/bible/1-peter/2#v18)**  *[[2:57:06](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10626s)]*
+**[1 Peter 2:18](/bible/1-peter/2#v18)**  *[[2:57:26](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10646s)]*
 
 > <sup>[18](/bible/1-peter/2#v18)</sup> Servants, be subject to your masters with all fear; not only to the good and gentle, but also to the froward.
 
 - Servants, be subject to your masters with all fear: In three and one, likewise your wives being in subjection to your own husbands. So the likewise, you got to find out where in the chapter before does it talk about being in subjection. That's verse 18. It's not verse 21. So he started 21 to manipulate these women.
 
 
-**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[3:00:22](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10822s)]*
+**[Ecclesiastes 9:9](/bible/ecclesiastes/9#v9)**  *[[3:00:49](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10849s)]*
 
 - I'm not saying that you stop having fun. In context, of course, with responsibility, but you're still supposed to live joyfully.
 
@@ -522,7 +522,7 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 
 *[[3:01:09](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10869s)]* **In The News: A video of a husband playing a joke on his wife, and her response.** — This is the strong black woman that some of y'all wanted. The response to a joke she doesn't like is violence.
 
-**[Sirach 26:6](/bible/sirach/26#v6)**  *[[3:03:19](https://www.youtube.com/watch?v=y2FLL9tFup4&t=10999s)]*
+**[Sirach 26:6](/bible/sirach/26#v6)**  *[[3:04:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11068s)]*
 
 > <sup>[6](/bible/sirach/26#v6)</sup> But a grief of heart and sorrow is a woman that is jealous over another woman, and a scourge of the tongue which communicateth with all.
 
@@ -531,16 +531,16 @@ Reading from Marriage experts explain why women initiate divorce more than men (
 
 *[[3:05:51](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11151s)]* **In The News: A man filming his car: "She has two open cases against me."** — Pause, pause, pause. She got two open cases against him.
 
-*[[3:07:10](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11230s)]* **In The News: The man: "So she claims I'm abusing and harassing her."** — Wait, wait, wait. You hear what he said? She accused him of abusing and harassing her, that he did that to her. Some of these women, not these lovely women here in IUIC, not them, but some women use those trigger words to get their will with the white man, to bend us to their will.
+*[[3:07:06](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11226s)]* **In The News: The man: "So she claims I'm abusing and harassing her."** — Wait, wait, wait. You hear what he said? She accused him of abusing and harassing her, that he did that to her. Some of these women, not these lovely women here in IUIC, not them, but some women use those trigger words to get their will with the white man, to bend us to their will.
 
-**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:11:06](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11466s)]*
+**[Revelation 14:4](/bible/revelation/14#v4)**  *[[3:11:28](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11488s)]*
 
 > <sup>[4](/bible/revelation/14#v4)</sup> These are they which were not defiled with women; for they are virgins. These are they which follow the Lamb whithersoever he goeth. These were redeemed from among men, being the firstfruits unto God and to the Lamb.
 
 
 <div class="reading">
 
-Reading from An article on Taffi Dollar's book, Gender Roles: A Grace-Based Perspective · read by Captain Isaac  *[[3:11:54](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11514s)]*
+Reading from An article on Taffi Dollar's book, Gender Roles: A Grace-Based Perspective · read by Captain Isaac  *[[3:12:06](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11526s)]*
 
 > Taffi Dollar, first lady of World Changers Church International, is addressing the shifting roles of men and women.
 
@@ -555,16 +555,16 @@ Reading from An article on Taffi Dollar's book, Gender Roles: A Grace-Based Pers
 </div>
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[3:19:00](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11940s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[3:19:22](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11962s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
 - There is neither Jew nor Greek: So you see, Christians love to twist Galatians 3:28. All that verse is talking about, the Jew and the Greek is still the Israelites. The bound and free are still the Israelites. The male and the female are still the Israelites. We are all one in Christ, heirs together when it comes to salvation, if we do what the law says for us to do.
 
 
-*[[3:19:55](https://www.youtube.com/watch?v=y2FLL9tFup4&t=11995s)]* **In The News: Creflo Dollar: "Not inferiority."** — Wait a minute. Stop. Submission: when we submit to Christ, as we must, are we inferior to him? Yes, we are inferior to Christ. He is our head. Somebody got to be the leader, somebody gonna be the follower. What is wrong with this guy? Does the Bible call the woman the weaker vessel? That's not equality. What the hell is wrong with this dude?
+*[[3:20:22](https://www.youtube.com/watch?v=y2FLL9tFup4&t=12022s)]* **In The News: Creflo Dollar: "Not inferiority."** — Wait a minute. Stop. Submission: when we submit to Christ, as we must, are we inferior to him? Yes, we are inferior to Christ. He is our head. Somebody got to be the leader, somebody gonna be the follower. What is wrong with this guy? Does the Bible call the woman the weaker vessel? That's not equality. What the hell is wrong with this dude?
 
-**[Judith 10:3](/bible/judith/10#v3)**  *[[3:23:14](https://www.youtube.com/watch?v=y2FLL9tFup4&t=12194s)]*
+**[Judith 10:3](/bible/judith/10#v3)**  *[[3:23:53](https://www.youtube.com/watch?v=y2FLL9tFup4&t=12233s)]*
 
 > <sup>[3](/bible/judith/10#v3)</sup> And pulled off the sackcloth which she had on, and put off the garments of her widowhood, and washed her body all over with water, and anointed herself with precious ointment, and braided the hair of her head, and put on a tire upon it, and put on her garments of gladness, wherewith she was clad during the life of Manasses her husband.
 
@@ -573,7 +573,7 @@ Reading from An article on Taffi Dollar's book, Gender Roles: A Grace-Based Pers
 
 ## In Closing
 
-*[[3:26:14](https://www.youtube.com/watch?v=y2FLL9tFup4&t=12374s)]* We just joking. We're just having fun, that's all it is, sis. We love y'all. So y'all want to add something before we close out? Did y'all learn anything today?
+*[[3:26:22](https://www.youtube.com/watch?v=y2FLL9tFup4&t=12382s)]* We just joking. We're just having fun, that's all it is, sis. We love y'all. So y'all want to add something before we close out? Did y'all learn anything today?
 
 ---
 

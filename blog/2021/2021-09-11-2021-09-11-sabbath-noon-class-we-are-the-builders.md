@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 
 ## Introduction
 
-*[[9:54](https://www.youtube.com/watch?v=_tHp-JztCyw&t=594s)]* Shalom, shalom. We back at it again. Today we're going to talk about the builders, that we are the builders. Now the question you got to ask yourself is, if you are the builders, who you build on? You got Christianity out here, you got Islam, you got Catholic church, you got white Jesus. So the question is, who you build on? We are the builders. Some of you brothers take this as a joke. We are at war, whether you want to believe it or not. This is spiritual warfare. It's time to stop playing game and do the work. We are in the last days.
+*[[10:33](https://www.youtube.com/watch?v=_tHp-JztCyw&t=633s)]* Shalom, shalom. We back at it again. Today we're going to talk about the builders, that we are the builders. Now the question you got to ask yourself is, if you are the builders, who you build on? You got Christianity out here, you got Islam, you got Catholic church, you got white Jesus. So the question is, who you build on? We are the builders. Some of you brothers take this as a joke. We are at war, whether you want to believe it or not. This is spiritual warfare. It's time to stop playing game and do the work. We are in the last days.
 
 ## Scriptures Opened
 
-**[Sirach 6:32-33](/bible/sirach/6#v32)**  *[[11:10](https://www.youtube.com/watch?v=_tHp-JztCyw&t=670s)]*
+**[Sirach 6:32-33](/bible/sirach/6#v32)**  *[[11:52](https://www.youtube.com/watch?v=_tHp-JztCyw&t=712s)]*
 
 > <sup>[32](/bible/sirach/6#v32)</sup> My son, if thou wilt, thou shalt be taught: and if thou wilt apply thy mind, thou shalt be prudent.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - You cannot build nothing if you don't learn. You cannot build a house if nobody ever taught you how to build a house. For you to rebuild the nation of Israel, you must be taught. That's the bottom line. It's up to you.
 
 
-**[John 14:6](/bible/john/14#v6)**  *[[14:59](https://www.youtube.com/watch?v=_tHp-JztCyw&t=899s)]*
+**[John 14:6](/bible/john/14#v6)**  *[[15:59](https://www.youtube.com/watch?v=_tHp-JztCyw&t=959s)]*
 
 > <sup>[6](/bible/john/14#v6)</sup> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - No man cometh unto the Father, but by me: In other words, Christ is the door. There ain't gonna be no go through the window. There's going to be no go to the back door. Christ said the only way you can get this kingdom is through me.
 
 
-**[Acts 4:10-12](/bible/acts/4#v10)**  *[[17:01](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1021s)]*
+**[Acts 4:10-12](/bible/acts/4#v10)**  *[[18:01](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1081s)]*
 
 > <sup>[10](/bible/acts/4#v10)</sup> Be it known unto you all, and to all the people of Israel, that by the name of Jesus Christ of Nazareth, whom ye crucified, whom God raised from the dead, even by him doth this man stand here before you whole.
 >
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - For there is none other name under heaven given among men, whereby we must be saved: There is no other name but Christ.
 
 
-**[Philippians 2:12](/bible/philippians/2#v12)**  *[[20:06](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1206s)]*
+**[Philippians 2:12](/bible/philippians/2#v12)**  *[[20:24](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1224s)]*
 
 > <sup>[12](/bible/philippians/2#v12)</sup> Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling.
 
@@ -75,9 +75,9 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - With fear and trembling: Some of you have no fear, and we can tell you have no fear because the thing you do. You should have fear that the Most High God can put you to death. God is about order. Some of you have no respect for order. God is about discipline. Some of you have no respect for discipline. You think you just come in here, do whatever you want. You're not going to come in and do whatever you want. This is order, because God is about order.
 
 
-*[[26:19](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1579s)]* We are the builders, but we must build on that foundation. That is Christ. That's the foundation. Not on men, not on your wife, not on your husband, not on your children. On Christ, or else, I'm telling you, you will fall. Not on your friend. You will fall.
+*[[26:27](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1587s)]* We are the builders, but we must build on that foundation. That is Christ. That's the foundation. Not on men, not on your wife, not on your husband, not on your children. On Christ, or else, I'm telling you, you will fall. Not on your friend. You will fall.
 
-**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[26:19](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1579s)]*
+**[Jeremiah 17:5](/bible/jeremiah/17#v5)**  *[[26:53](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1613s)]*
 
 > <sup>[5](/bible/jeremiah/17#v5)</sup> Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord.
 
@@ -88,7 +88,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And whose heart departeth from the Lord: You might depart from the Most High God. Some of you didn't know, IUIC is a government. Remember in the wilderness with Moses, that was a government. The minute you turn against the men that the Most High put over that government, you turn against the Most High.
 
 
-**[Matthew 21:33](/bible/matthew/21#v33)**  *[[29:51](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1791s)]*
+**[Matthew 21:33](/bible/matthew/21#v33)**  *[[30:57](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1857s)]*
 
 > <sup>[33](/bible/matthew/21#v33)</sup> Hear another parable: There was a certain householder, which planted a vineyard, and hedged it round about, and digged a winepress in it, and built a tower, and let it out to husbandmen, and went into a far country:
 
@@ -99,14 +99,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And let it out to husbandmen, and went into a far country: So this man built a vineyard, he put a winepress, he put men over it, and he went to another country. Basically he said I'll be back.
 
 
-**[Isaiah 5:7](/bible/isaiah/5#v7)**  *[[32:56](https://www.youtube.com/watch?v=_tHp-JztCyw&t=1976s)]*
+**[Isaiah 5:7](/bible/isaiah/5#v7)**  *[[33:34](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2014s)]*
 
 > <sup>[7](/bible/isaiah/5#v7)</sup> For the vineyard of the Lord of hosts is the house of Israel, and the men of Judah his pleasant plant: and he looked for judgment, but behold oppression; for righteousness, but behold a cry.
 
 - For the vineyard of the Lord of hosts is the house of Israel: I want to show you who the vineyard is. So the vineyard in Matthew is the house of who, brothers? Is the Israelite. Is the house of Israel.
 
 
-**[Isaiah 5:1-2](/bible/isaiah/5#v1)**  *[[34:01](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2041s)]*
+**[Isaiah 5:1-2](/bible/isaiah/5#v1)**  *[[34:15](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2055s)]*
 
 > <sup>[1](/bible/isaiah/5#v1)</sup> Now will I sing to my wellbeloved a song of my beloved touching his vineyard. My wellbeloved hath a vineyard in a very fruitful hill:
 >
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And it brought forth wild grapes: So this man vineyard he planted, he expect grapes. Instead it bring forth wild grapes. It didn't bring what they expected. We're supposed to be that fruitful vineyard. The wild grapes is the evil, the wickedness of our people.
 
 
-**[Matthew 21:34-36](/bible/matthew/21#v34)**  *[[34:55](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2095s)]*
+**[Matthew 21:34-36](/bible/matthew/21#v34)**  *[[35:47](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2147s)]*
 
 > <sup>[34](/bible/matthew/21#v34)</sup> And when the time of the fruit drew near, he sent his servants to the husbandmen, that they might receive the fruits of it.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And they did unto them likewise: They did to this prophet likewise, just like they did to the other one before that. They continue killing them, just like, guess what, just like today. Ain't no difference. What you see in front of you right now, those are the servants. Those are the prophets. But what did the people say? Your don't know what you're talking about. We're not the Israelites. We Christian. We Catholic. We Muslim. Guess what, brothers: welcome to the club. Welcome home. It's only going to get worse from here, believe it or not.
 
 
-**[Nehemiah 9:26](/bible/nehemiah/9#v26)**  *[[40:45](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2445s)]*
+**[Nehemiah 9:26](/bible/nehemiah/9#v26)**  *[[41:16](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2476s)]*
 
 > <sup>[26](/bible/nehemiah/9#v26)</sup> Nevertheless they were disobedient, and rebelled against thee, and cast thy law behind their backs, and slew thy prophets which testified against them to turn them to thee, and they wrought great provocations.
 
@@ -159,14 +159,14 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - To turn them to thee: Our job, brothers, is to turn Israel back to the Most High. We're here to rebuild the greatest nation that's ever stepped foot in this planet. That's the Israelite. The nation they've been destroying for over 400 years. We're here to rebuild it. We're here to bring it back. That's your job. Just do your damn job.
 
 
-**[Matthew 21:37](/bible/matthew/21#v37)**  *[[44:46](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2686s)]*
+**[Matthew 21:37](/bible/matthew/21#v37)**  *[[44:53](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2693s)]*
 
 > <sup>[37](/bible/matthew/21#v37)</sup> But last of all he sent unto them his son, saying, They will reverence my son.
 
 - But last of all he sent unto them his son: After the prophets, he sent his son. Who is his son? Christ. He sent Christ. So he said, well, maybe they're gonna believe my son. Maybe they're gonna listen to my son. Let me just send my son, see if they're gonna listen. Because they kill every man I sent. They killed the prophets. Let me try my son, see if they're gonna listen to him.
 
 
-**[Hebrews 1:1-2](/bible/hebrews/1#v1)**  *[[45:40](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2740s)]*
+**[Hebrews 1:1-2](/bible/hebrews/1#v1)**  *[[46:14](https://www.youtube.com/watch?v=_tHp-JztCyw&t=2774s)]*
 
 > <sup>[1](/bible/hebrews/1#v1)</sup> God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,
 
@@ -188,7 +188,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - This is the heir: We just read that in Hebrews. Christ is the heir. The husbandmen say, oh, you're the one. That's the heir right there.
 
 
-**[1 Thessalonians 2:14-15](/bible/1-thessalonians/2#v14)**  *[[51:00](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3060s)]*
+**[1 Thessalonians 2:14-15](/bible/1-thessalonians/2#v14)**  *[[51:07](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3067s)]*
 
 > <sup>[14](/bible/1-thessalonians/2#v14)</sup> For ye, brethren, became followers of the churches of God which in Judea are in Christ Jesus: for ye also have suffered like things of your own countrymen, even as they have of the Jews:
 
@@ -203,7 +203,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And are contrary to all men: They're contrary to the law. What did they do? They kill his son too.
 
 
-**[Matthew 21:38-39](/bible/matthew/21#v38)**  *[[52:52](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3172s)]*
+**[Matthew 21:38-39](/bible/matthew/21#v38)**  *[[53:41](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3221s)]*
 
 > <sup>[38](/bible/matthew/21#v38)</sup> But when the husbandmen saw the son, they said among themselves, This is the heir; come, let us kill him, and let us seize on his inheritance.
 
@@ -216,7 +216,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - This place is falling. Even Esau know this place is falling. Remember what Christ said, a kingdom that divided against itself cannot stand. Esau starts fighting among themselves now. This kingdom cannot stand, because now they're fighting among themselves.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[57:03](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3423s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[57:51](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3471s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -229,7 +229,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And have the testimony of Jesus Christ: You know one of the testimony of Jesus Christ is he's Black. That's one of his testimony. He's Black. We are the chosen people of the Bible. You better recognize. That's us. Ain't nobody else. That's us. We are the Israelites. We are the 12 tribes. That's one of his testimonies. And guess what, brothers, you must accept that. You must believe that. Same thing with sisters too.
 
 
-**[Matthew 21:39-41](/bible/matthew/21#v39)**  *[[1:03:45](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3825s)]*
+**[Matthew 21:39-41](/bible/matthew/21#v39)**  *[[1:03:54](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3834s)]*
 
 > <sup>[39](/bible/matthew/21#v39)</sup> And they caught him, and cast him out of the vineyard, and slew him.
 >
@@ -244,7 +244,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And will let out his vineyard unto other husbandmen: So now he's gonna put other men over his vineyard, because at that time it was the Pharisees and Sadducees that was over Israel. That's you. You are the prophets he sent over his vineyard. That's you.
 
 
-**[Acts 13:46](/bible/acts/13#v46)**  *[[1:05:51](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3951s)]*
+**[Acts 13:46](/bible/acts/13#v46)**  *[[1:06:18](https://www.youtube.com/watch?v=_tHp-JztCyw&t=3978s)]*
 
 > <sup>[46](/bible/acts/13#v46)</sup> Then Paul and Barnabas waxed bold, and said, It was necessary that the word of God should first have been spoken to you: but seeing ye put it from you, and judge yourselves unworthy of everlasting life, lo, we turn to the Gentiles.
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - Lo, we turn to the Gentiles: To the other Israelites. In other words, to the northern kingdom. That's what he's saying. Because at that time the Pharisees, Judah rejected. This is one of the reason, by the way, Paul was chose. Paul was sent to the northern kingdom. Why? Because Paul speak different languages. So Paul says, since you rejecting it, we're gonna go to the Gentiles.
 
 
-**[Matthew 21:41-42](/bible/matthew/21#v41)**  *[[1:06:54](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4014s)]*
+**[Matthew 21:41-42](/bible/matthew/21#v41)**  *[[1:07:49](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4069s)]*
 
 > <sup>[41](/bible/matthew/21#v41)</sup> They say unto him, He will miserably destroy those wicked men, and will let out his vineyard unto other husbandmen, which shall render him the fruits in their seasons.
 >
@@ -266,9 +266,9 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - The same is become the head of the corner: Christ is become the king of Israel. That's what he's saying. That stone they rejected, he become the head of Israel. He's the king of Israel.
 
 
-*[[1:09:43](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4183s)]* Christ is the foundation, not man. There is no salvation in Allah. There is no salvation in white Jesus. There is no salvation in Buddha. There is no salvation in Krishna. Christ is that stone. The foundation is Christ.
+*[[1:09:50](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4190s)]* Christ is the foundation, not man. There is no salvation in Allah. There is no salvation in white Jesus. There is no salvation in Buddha. There is no salvation in Krishna. Christ is that stone. The foundation is Christ.
 
-**[Isaiah 28:16](/bible/isaiah/28#v16)**  *[[1:09:43](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4183s)]*
+**[Isaiah 28:16](/bible/isaiah/28#v16)**  *[[1:10:18](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4218s)]*
 
 > <sup>[16](/bible/isaiah/28#v16)</sup> Therefore thus saith the Lord God, Behold, I lay in Zion for a foundation a stone, a tried stone, a precious corner stone, a sure foundation: he that believeth shall not make haste.
 
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - He that believeth shall not make haste: Shall not die. Christ is that stone. We must build on Christ, brothers. That's what we must build on: Christ.
 
 
-**[1 Peter 2:6](/bible/1-peter/2#v6)**  *[[1:11:09](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4269s)]*
+**[1 Peter 2:6](/bible/1-peter/2#v6)**  *[[1:11:10](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4270s)]*
 
 > <sup>[6](/bible/1-peter/2#v6)</sup> Wherefore also it is contained in the scripture, Behold, I lay in Sion a chief corner stone, elect, precious: and he that believeth on him shall not be confounded.
 
@@ -288,7 +288,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And he that believeth on him shall not be confounded: He that believe in Christ. You're gonna get the kingdom. That's what he said: I'm the way, the truth and the life.
 
 
-**[Isaiah 8:14](/bible/isaiah/8#v14)**  *[[1:12:50](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4370s)]*
+**[Isaiah 8:14](/bible/isaiah/8#v14)**  *[[1:14:05](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4445s)]*
 
 > <sup>[14](/bible/isaiah/8#v14)</sup> And he shall be for a sanctuary; but for a stone of stumbling and for a rock of offence to both the houses of Israel, for a gin and for a snare to the inhabitants of Jerusalem.
 
@@ -299,7 +299,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - For a gin and for a snare to the inhabitants of Jerusalem: Both of them rejected Christ.
 
 
-**[Wisdom of Solomon 5:1-5](/bible/wisdom-of-solomon/5#v1)**  *[[1:14:15](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4455s)]*
+**[Wisdom of Solomon 5:1-5](/bible/wisdom-of-solomon/5#v1)**  *[[1:15:11](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4511s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/5#v1)</sup> Then shall the righteous man stand in great boldness before the face of such as have afflicted him, and made no account of his labours.
 
@@ -326,7 +326,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - This truth, brothers, is about change. If you've been in this a year, two years, three years, four years, there's no change, something wrong. You might not be Israel. You might be an African. I'm serious. You cannot be in this truth that long that there's no change. Trust me, you ain't missing a damn thing out there. Especially you young men, listen, you ain't missing nothing. The only thing out there is death.
 
 
-**[Matthew 21:43-46](/bible/matthew/21#v43)**  *[[1:21:37](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4897s)]*
+**[Matthew 21:43-46](/bible/matthew/21#v43)**  *[[1:22:26](https://www.youtube.com/watch?v=_tHp-JztCyw&t=4946s)]*
 
 > <sup>[43](/bible/matthew/21#v43)</sup> Therefore say I unto you, The kingdom of God shall be taken from you, and given to a nation bringing forth the fruits thereof.
 
@@ -349,7 +349,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - They feared the multitude, because they took him for a prophet: Guess what, brothers, there's going to be a time they're going to put a hand on you. That's another proof that there was other Israel who believed.
 
 
-**[John 7:35](/bible/john/7#v35)**  *[[1:25:16](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5116s)]*
+**[John 7:35](/bible/john/7#v35)**  *[[1:26:02](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5162s)]*
 
 > <sup>[35](/bible/john/7#v35)</sup> Then said the Jews among themselves, Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?
 
@@ -360,7 +360,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - Will he go unto the dispersed among the Gentiles, and teach the Gentiles: Those are the ones Christ said, the kingdom I'm going to turn to them. Those are the dispersed. The Israelites that's scattered. That's what he's saying. In other words, they know the prophecy: the Israelite is scattered among the nations. Those are the dispersed. We are the dispersed that's scattered. Our job, brothers, is to bring those scattered Israelites back. That's our job. And by the way, that's your purpose in life. That was the reason you was born.
 
 
-**[Matthew 23:15](/bible/matthew/23#v15)**  *[[1:27:03](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5223s)]*
+**[Matthew 23:15](/bible/matthew/23#v15)**  *[[1:27:48](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5268s)]*
 
 > <sup>[15](/bible/matthew/23#v15)</sup> Woe unto you, scribes and Pharisees, hypocrites! for ye compass sea and land to make one proselyte, and when he is made, ye make him twofold more the child of hell than yourselves.
 
@@ -371,7 +371,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - I'm not saying all of us gonna go the same way. But the scripture says some of us is gonna go to jail, some of us gonna get killed. Look at the apostles, they all get killed. Peter, Christ actually told him how he was gonna die. He accepted. Can you say the same thing when it's time for you to go? Can you say I actually do what I was supposed to do?
 
 
-**[2 Timothy 4:6-8](/bible/2-timothy/4#v6)**  *[[1:30:40](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5440s)]*
+**[2 Timothy 4:6-8](/bible/2-timothy/4#v6)**  *[[1:31:29](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5489s)]*
 
 > <sup>[6](/bible/2-timothy/4#v6)</sup> For I am now ready to be offered, and the time of my departure is at hand.
 
@@ -394,7 +394,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And not to me only, but unto all them also that love his appearing: Paul says not only me, because Paul know there's going to be other men. There's going to be prophets after. There's gonna be a crown for them. You cannot get a crown without doing the work. All of us, brothers, before our time come, we should be able to say this: I have kept the faith, I have finished my course. What your legacy is going to be? Your legacy should be: listen, I have kept the faith, I have finished my work, I finished the course, now I am ready. That's your legacy. What your legacy is going to be, I cannot answer that for you. You're going to have to answer that.
 
 
-**[1 Corinthians 3:3](/bible/1-corinthians/3#v3)**  *[[1:34:44](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5684s)]*
+**[1 Corinthians 3:3](/bible/1-corinthians/3#v3)**  *[[1:35:25](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5725s)]*
 
 > <sup>[3](/bible/1-corinthians/3#v3)</sup> For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men?
 
@@ -403,7 +403,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - Are ye not carnal, and walk as men: You're not looking at this spiritually. Why there is division among you? Why they have envy? Envy is like a hatred spirit. Why is there hatred among you? Why is there strife? Strife is like argument, like fighting. Why is you guys fighting on each other? The enemy is out there. That brother that I sit next to, that's not your enemy. That's your brother, that's your sister. You should not have hatred against each other. We all got one thing in common: we are here for the kingdom of God. We should not be killing each other. When we look at each other, we should see Christ in each other. We should encourage each other: brother, you can do it.
 
 
-**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[1:37:34](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5854s)]*
+**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[1:38:40](https://www.youtube.com/watch?v=_tHp-JztCyw&t=5920s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 
@@ -418,7 +418,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - As newborn babes, desire the sincere milk of the word: Guess what, brothers, I've been in this for a long time. I still consider myself a newborn baby. I'm nothing but a 13 year old. But some brothers, they're one year old, they're two year old, now they call themselves elder. That's why at the beginning of this class I read Sirach 6: if you're willing, you're going to be taught.
 
 
-**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[1:41:56](https://www.youtube.com/watch?v=_tHp-JztCyw&t=6116s)]*
+**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[1:42:25](https://www.youtube.com/watch?v=_tHp-JztCyw&t=6145s)]*
 
 > <sup>[5](/bible/1-peter/2#v5)</sup> Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.
 
@@ -427,7 +427,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - An holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ: The Bible said you are a holy priesthood to offer up spiritual sacrifice. You must be able to sacrifice yourself for what you believe in. Some of you, you want the position, but you're not ready to sacrifice what come with the position. There is sacrifice for that position. If you think I'm lying, ask Moses. Moses sacrificed everything for Israel. You know how many times God want to kill Israel, Moses said no, kill me instead. You must be ready to sacrifice yourself for your people. When you look at men like Martin Luther King, Malcolm X, Medgar Evers, yes, these men might not be in the truth, but guess what, they sacrifice themselves for the people, because they love their people. How many of you wanted to sacrifice yourself for your people?
 
 
-**[2 Timothy 2:19-21](/bible/2-timothy/2#v19)**  *[[1:45:47](https://www.youtube.com/watch?v=_tHp-JztCyw&t=6347s)]*
+**[2 Timothy 2:19-21](/bible/2-timothy/2#v19)**  *[[1:46:59](https://www.youtube.com/watch?v=_tHp-JztCyw&t=6419s)]*
 
 > <sup>[19](/bible/2-timothy/2#v19)</sup> Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.
 
@@ -448,7 +448,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - And prepared unto every good work: So be the vessel of honor. Build your foundation on Christ. Do not build your foundation on sand, because when the flood come, because I'm telling you right now, the flood is coming. The flood is actually here. The flood is about to beat on that house you're building. Are you going to stand? Because I see a lot of house fall, because the foundation was on sand.
 
 
-**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[1:50:55](https://www.youtube.com/watch?v=_tHp-JztCyw&t=6655s)]*
+**[Hebrews 4:12](/bible/hebrews/4#v12)**  *[[1:51:49](https://www.youtube.com/watch?v=_tHp-JztCyw&t=6709s)]*
 
 > <sup>[12](/bible/hebrews/4#v12)</sup> For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.
 
@@ -459,7 +459,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - Of soul and spirit, and of the joints and marrow: It said the word cut even to the soul and spirit. That's a powerful weapon right there. It cut your soul and your spirit. A regular knife cannot do that. A regular knife can only cut the flesh. But the word of God cut to your soul and your spirit.
 
 
-**[Psalms 119:60](/bible/psalms/119#v60)**  *[[1:57:59](https://www.youtube.com/watch?v=_tHp-JztCyw&t=7079s)]*
+**[Psalms 119:60](/bible/psalms/119#v60)**  *[[1:59:58](https://www.youtube.com/watch?v=_tHp-JztCyw&t=7198s)]*
 
 > <sup>[60](/bible/psalms/119#v60)</sup> I made haste, and delayed not to keep thy commandments.
 
@@ -468,7 +468,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 - Listen, every man make mistake. You're going to make mistake. When you fall, when you make a mistake, do not stay down. Get up, shake the dust, keep it moving. The devil is going to make you believe, oh no, you wicked as hell, you cannot repent. Do not believe that. Do not let a simple mistake get you out of this truth. It's not worth it. There is none of us in this room here who is perfect. None of us. We all make mistake. We all fall short. But no matter what, stay in this truth.
 
 
-**[Philippians 2:25-30](/bible/philippians/2#v25)**  *[[2:02:05](https://www.youtube.com/watch?v=_tHp-JztCyw&t=7325s)]*
+**[Philippians 2:25-30](/bible/philippians/2#v25)**  *[[2:02:31](https://www.youtube.com/watch?v=_tHp-JztCyw&t=7351s)]*
 
 > <sup>[25](/bible/philippians/2#v25)</sup> Yet I supposed it necessary to send to you Epaphroditus, my brother, and companion in labour, and fellowsoldier, but your messenger, and he that ministered to my wants.
 >
@@ -499,7 +499,7 @@ tags: ["IUIC in the ClassRoom", "christ", "faith", "purpose", "salvation"]
 
 ## In Closing
 
-*[[2:15:32](https://www.youtube.com/watch?v=_tHp-JztCyw&t=8132s)]* We are the builders, brothers. We are the builders. We are the builders. When I say never give up, you say never give in. Never give up, never give in. Shalom.
+*[[2:15:50](https://www.youtube.com/watch?v=_tHp-JztCyw&t=8150s)]* We are the builders, brothers. We are the builders. We are the builders. When I say never give up, you say never give in. Never give up, never give in. Shalom.
 
 ---
 

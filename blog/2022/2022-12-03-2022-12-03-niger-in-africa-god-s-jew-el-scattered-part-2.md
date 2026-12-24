@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 
 ## Introduction
 
-*[[11:48](https://www.youtube.com/watch?v=1-buC7kTua8&t=708s)]* Most High in Christ bless Israel. Shabbat shalom, also a happy Feast of Dedication to you all. I know we have a lot of people and a lot of new people online. Please take notes, take good notes. Everybody should have their Bible and pens in hand. For many of you who are new, you probably have not heard of the Feast of Dedication. We did have a class last night with Deacon Malachi, he went over the history and so forth, but we're gonna open up with that, since we're in the midst of the feast.
+*[[12:38](https://www.youtube.com/watch?v=1-buC7kTua8&t=758s)]* Most High in Christ bless Israel. Shabbat shalom, also a happy Feast of Dedication to you all. I know we have a lot of people and a lot of new people online. Please take notes, take good notes. Everybody should have their Bible and pens in hand. For many of you who are new, you probably have not heard of the Feast of Dedication. We did have a class last night with Deacon Malachi, he went over the history and so forth, but we're gonna open up with that, since we're in the midst of the feast.
 
 ## Scriptures Opened
 
-*[[14:49](https://www.youtube.com/watch?v=1-buC7kTua8&t=889s)]* I know in the Christian church you have not read about the Feast of Dedication. Your pastor, he looks at it, he ignores it. Why? Because he was taught not to teach about the Feast of Dedication. They teach Christmas, which is not in the Bible.
+*[[14:57](https://www.youtube.com/watch?v=1-buC7kTua8&t=897s)]* I know in the Christian church you have not read about the Feast of Dedication. Your pastor, he looks at it, he ignores it. Why? Because he was taught not to teach about the Feast of Dedication. They teach Christmas, which is not in the Bible.
 
-**[John 10:22-23](/bible/john/10#v22)**  *[[14:49](https://www.youtube.com/watch?v=1-buC7kTua8&t=889s)]*
+**[John 10:22-23](/bible/john/10#v22)**  *[[15:16](https://www.youtube.com/watch?v=1-buC7kTua8&t=916s)]*
 
 > <sup>[22](/bible/john/10#v22)</sup> And it was at Jerusalem the feast of the dedication, and it was winter.
 >
@@ -32,7 +32,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - And Jesus walked in the temple in Solomon’s porch: Why? Because Christ the King, the black Messiah, as it pertaineth to Revelation chapter 1 verse 14, Christ is a black man. He kept the Feast of Dedication. You could read about that in the Apocrypha.
 
 
-**[Daniel 7:6](/bible/daniel/7#v6)**  *[[16:34](https://www.youtube.com/watch?v=1-buC7kTua8&t=994s)]*
+**[Daniel 7:6](/bible/daniel/7#v6)**  *[[16:30](https://www.youtube.com/watch?v=1-buC7kTua8&t=990s)]*
 
 > <sup>[6](/bible/daniel/7#v6)</sup> After this I beheld, and lo another, like a leopard, which had upon the back of it four wings of a fowl; the beast had also four heads; and dominion was given to it.
 
@@ -43,7 +43,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - like a leopard: Why does it say like a leopard? He has the leopard hat on, also known as the Herculean hat, because he used to admire Hercules, who's actually Japheth by the way, but that's for another time, another story. Why? Because the Most High always dealt with the Israelites.
 
 
-**[Daniel 11:3-4](/bible/daniel/11#v3)**  *[[19:56](https://www.youtube.com/watch?v=1-buC7kTua8&t=1196s)]*
+**[Daniel 11:3-4](/bible/daniel/11#v3)**  *[[20:47](https://www.youtube.com/watch?v=1-buC7kTua8&t=1247s)]*
 
 > <sup>[3](/bible/daniel/11#v3)</sup> And a mighty king shall stand up, that shall rule with great dominion, and do according to his will.
 >
@@ -56,7 +56,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - So when Christ makes reference to the Feast of Dedication, you can read about that in the Apocrypha, and you can also read about that in Daniel the 11th chapter, when you get to around the verse 30s and so forth. It's us rededicating the temple back to the Most High after the, the abomination that make it desolate, profaned our temple.
 
 
-**[1 Maccabees 1:5-11](/bible/1-maccabees/1#v5)**  *[[23:26](https://www.youtube.com/watch?v=1-buC7kTua8&t=1406s)]*
+**[1 Maccabees 1:5-11](/bible/1-maccabees/1#v5)**  *[[24:36](https://www.youtube.com/watch?v=1-buC7kTua8&t=1476s)]*
 
 > <sup>[5](/bible/1-maccabees/1#v5)</sup> And after these things he fell sick, and perceived that he should die.
 
@@ -95,7 +95,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - for since we departed from them we have had much sorrow: And as you read on, you hear about the great wars that we had with the so-called white man. His biblical name is Edom. They defiled our temple, they made it desolate, they set up the abomination that maketh desolate, and we had to clean our temple and rededicate it back to the Most High God.
 
 
-**[1 Maccabees 4:41-43](/bible/1-maccabees/4#v41)**  *[[29:45](https://www.youtube.com/watch?v=1-buC7kTua8&t=1785s)]*
+**[1 Maccabees 4:41-43](/bible/1-maccabees/4#v41)**  *[[30:20](https://www.youtube.com/watch?v=1-buC7kTua8&t=1820s)]*
 
 > <sup>[41](/bible/1-maccabees/4#v41)</sup> Then Judas appointed certain men to fight against those that were in the fortress, until he had cleansed the sanctuary.
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - bare out the defiled stones into an unclean place: Why did it say defiled stones? Because not only the heathens sacrificed pork and swine's flesh and put up other gods in there, but they were in there; just their physical presence defiled the temple. Because the only people that were allowed to go inside of the temple was the high priest, right, in his lineage, and also the Levitical priests,. You had to be from the tribe of Levi to even enter the temple.
 
 
-**[1 Maccabees 4:49-50](/bible/1-maccabees/4#v49)**  *[[32:06](https://www.youtube.com/watch?v=1-buC7kTua8&t=1926s)]*
+**[1 Maccabees 4:49-50](/bible/1-maccabees/4#v49)**  *[[32:25](https://www.youtube.com/watch?v=1-buC7kTua8&t=1945s)]*
 
 > <sup>[49](/bible/1-maccabees/4#v49)</sup> They made also new holy vessels, and into the temple they brought the candlestick, and the altar of burnt offerings, and of incense, and the table.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - the lamps that were upon the candlestick they lighted: Meaning all seven, not one at a time. All of it was lit.
 
 
-**[Exodus 25:37](/bible/exodus/25#v37)**  *[[33:38](https://www.youtube.com/watch?v=1-buC7kTua8&t=2018s)]*
+**[Exodus 25:37](/bible/exodus/25#v37)**  *[[34:01](https://www.youtube.com/watch?v=1-buC7kTua8&t=2041s)]*
 
 > <sup>[37](/bible/exodus/25#v37)</sup> And thou shalt make the seven lamps thereof: and they shall light the lamps thereof, that they may give light over against it.
 
@@ -130,14 +130,14 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - and they shall light the lamps thereof: Light all of them all at once, not one day at a time.
 
 
-**[1 Maccabees 4:52](/bible/1-maccabees/4#v52)**  *[[35:15](https://www.youtube.com/watch?v=1-buC7kTua8&t=2115s)]*
+**[1 Maccabees 4:52](/bible/1-maccabees/4#v52)**  *[[36:18](https://www.youtube.com/watch?v=1-buC7kTua8&t=2178s)]*
 
 > <sup>[52](/bible/1-maccabees/4#v52)</sup> Now on the five and twentieth day of the ninth month, which is called the month Casleu, in the hundred forty and eighth year, they rose up betimes in the morning,
 
 - Now on the five and twentieth day of the ninth month: The five and twentieth day is the 25th day. Now when you hear that, what do you automatically think of? It's not a coincidence that so-called Christmas falls around the month of December, around this time where we keep the Feast of Dedication. All of that was planned by Esau.
 
 
-**[1 Maccabees 4:56-57](/bible/1-maccabees/4#v56)**  *[[37:41](https://www.youtube.com/watch?v=1-buC7kTua8&t=2261s)]*
+**[1 Maccabees 4:56-57](/bible/1-maccabees/4#v56)**  *[[37:35](https://www.youtube.com/watch?v=1-buC7kTua8&t=2255s)]*
 
 > <sup>[56](/bible/1-maccabees/4#v56)</sup> And so they kept the dedication of the altar eight days, and offered burnt offerings with gladness, and sacrificed the sacrifice of deliverance and praise.
 
@@ -148,14 +148,14 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - They decked also the forefront of the temple with crowns of gold, and with shields: We have these shields here, these helmets and so forth. Why? Because we're commemorating what our forefathers did back in those times.
 
 
-**[1 Maccabees 4:61](/bible/1-maccabees/4#v61)**  *[[39:15](https://www.youtube.com/watch?v=1-buC7kTua8&t=2355s)]*
+**[1 Maccabees 4:61](/bible/1-maccabees/4#v61)**  *[[39:44](https://www.youtube.com/watch?v=1-buC7kTua8&t=2384s)]*
 
 > <sup>[61](/bible/1-maccabees/4#v61)</sup> And they set there a garrison to keep it, and fortified Bethsura to preserve it; that the people might have a defence against Idumea.
 
 - that the people might have a defence against Idumea: The, those were the Greeks, those are the so-called white men.
 
 
-**[1 Maccabees 5:65-67](/bible/1-maccabees/5#v65)**  *[[40:03](https://www.youtube.com/watch?v=1-buC7kTua8&t=2403s)]*
+**[1 Maccabees 5:65-67](/bible/1-maccabees/5#v65)**  *[[40:11](https://www.youtube.com/watch?v=1-buC7kTua8&t=2411s)]*
 
 > <sup>[65](/bible/1-maccabees/5#v65)</sup> Afterward went Judas forth with his brethren, and fought against the children of Esau in the land toward the south, where he smote Hebron, and the towns thereof, and pulled down the fortress of it, and burned the towers thereof round about.
 
@@ -168,14 +168,14 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - were slain in battle, for that they went out to fight unadvisedly: So at that time we rededicated ourselves back to the Most High, we rededicated the temple. So in this time, how do we rededicate ourselves back to the Most High God?
 
 
-**[Revelation 14:12](/bible/revelation/14#v12)**  *[[41:42](https://www.youtube.com/watch?v=1-buC7kTua8&t=2502s)]*
+**[Revelation 14:12](/bible/revelation/14#v12)**  *[[41:50](https://www.youtube.com/watch?v=1-buC7kTua8&t=2510s)]*
 
 > <sup>[12](/bible/revelation/14#v12)</sup> Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.
 
 - here are they that keep the commandments of God, and the faith of Jesus: So one needs another. You got to have faith in Christ, and you also got to be keeping the commandments. Why? Because if you have faith in them, you are going to do what he says.
 
 
-**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[42:33](https://www.youtube.com/watch?v=1-buC7kTua8&t=2553s)]*
+**[Matthew 19:16-17](/bible/matthew/19#v16)**  *[[42:44](https://www.youtube.com/watch?v=1-buC7kTua8&t=2564s)]*
 
 > <sup>[16](/bible/matthew/19#v16)</sup> And, behold, one came and said unto him, Good Master, what good thing shall I do, that I may have eternal life?
 >
@@ -184,7 +184,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - but if thou wilt enter into life, keep the commandments: The commandments are not null and void. That's a lie. The commandments still exist today. Christ said if you want to enter into the kingdom of heaven, keep the commandments.
 
 
-**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[43:22](https://www.youtube.com/watch?v=1-buC7kTua8&t=2602s)]*
+**[1 Peter 2:5](/bible/1-peter/2#v5)**  *[[44:08](https://www.youtube.com/watch?v=1-buC7kTua8&t=2648s)]*
 
 > <sup>[5](/bible/1-peter/2#v5)</sup> Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.
 
@@ -199,11 +199,11 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 - acceptable to God by Jesus Christ: So there's no way around it. You cannot leave Christ, Yeshua or Yahawashi, out of the picture and expect to get into the kingdom of God. So our prayers is that those of our brothers and sisters on the continent will wake up and come out of following Jewish fables. And you know who's gonna wake them up? The Most High is going to use us.
 
 
-*[[47:19](https://www.youtube.com/watch?v=1-buC7kTua8&t=2839s)]* **Part two** — So this is part two. We're gonna get into the topic: God's Jewels scattered, in Africa. Last time we touched on color, and we touched a little bit on us being scattered in these various places where the Most High exiled us, had us kicked out of the land of Jerusalem.
+*[[47:33](https://www.youtube.com/watch?v=1-buC7kTua8&t=2853s)]* **Part two** — So this is part two. We're gonna get into the topic: God's Jewels scattered, in Africa. Last time we touched on color, and we touched a little bit on us being scattered in these various places where the Most High exiled us, had us kicked out of the land of Jerusalem.
 
-*[[48:11](https://www.youtube.com/watch?v=1-buC7kTua8&t=2891s)]* **In The News: A news video titled "Ancient animal sacrifice ritual makes modern comeback"** — Why? Because what they're trying to do, they're trying to set up the temple in the land of Israel all over again, to fool the whole world into thinking that they are the true Israelites, the abomination. Young men playing the role of priests and dressing the role of priests. Notice they all dressed in white. So these individuals say that they descend from the priestly line. They call themselves Cohens, but they're not Cohens. And they all dressed in white linen, the same way the Most High told us to dress in white linen.
+*[[48:32](https://www.youtube.com/watch?v=1-buC7kTua8&t=2912s)]* **In The News: A news video titled "Ancient animal sacrifice ritual makes modern comeback"** — Why? Because what they're trying to do, they're trying to set up the temple in the land of Israel all over again, to fool the whole world into thinking that they are the true Israelites, the abomination. Young men playing the role of priests and dressing the role of priests. Notice they all dressed in white. So these individuals say that they descend from the priestly line. They call themselves Cohens, but they're not Cohens. And they all dressed in white linen, the same way the Most High told us to dress in white linen.
 
-*[[49:02](https://www.youtube.com/watch?v=1-buC7kTua8&t=2942s)]* Who were the original priests, the true priests? Look at this fresco from Dura-Europos of the priests, and look how they dressed. Black people, black men, black priests. But when we teach it and we bring this truth out, oh, they say you're teaching hate speech. Shouldn't the person who changed the original truth be considered the hater? We had synagogues in Dura-Europos where we would paint our images on the wall, the same thing we do in this time in these various IUIC schools: we have artwork all over the place showing the true images of our forefathers. So what you're looking at, brothers and sisters, on the screen, to those of you who are new, is a lie. You've been bamboozled and hoodwinked to believe that these people are truly the people of God, when the Israelites are people of color.
+*[[49:31](https://www.youtube.com/watch?v=1-buC7kTua8&t=2971s)]* Who were the original priests, the true priests? Look at this fresco from Dura-Europos of the priests, and look how they dressed. Black people, black men, black priests. But when we teach it and we bring this truth out, oh, they say you're teaching hate speech. Shouldn't the person who changed the original truth be considered the hater? We had synagogues in Dura-Europos where we would paint our images on the wall, the same thing we do in this time in these various IUIC schools: we have artwork all over the place showing the true images of our forefathers. So what you're looking at, brothers and sisters, on the screen, to those of you who are new, is a lie. You've been bamboozled and hoodwinked to believe that these people are truly the people of God, when the Israelites are people of color.
 
 **[Romans 16:13](/bible/romans/16#v13)**  *[[51:32](https://www.youtube.com/watch?v=1-buC7kTua8&t=3092s)]*
 
@@ -214,7 +214,7 @@ tags: ["IUIC in the ClassRoom", "greece", "nations", "purpose"]
 
 <div class="reading">
 
-Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watch?v=1-buC7kTua8&t=3149s)]*
+Reading from A search for the name Rufus  *[[53:06](https://www.youtube.com/watch?v=1-buC7kTua8&t=3186s)]*
 
 > Rufus was a first century Christian mentioned in Mark 15:21 with his brother Alexander.
 
@@ -223,7 +223,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 </div>
 
 
-**[Mark 15:21](/bible/mark/15#v21)**  *[[52:29](https://www.youtube.com/watch?v=1-buC7kTua8&t=3149s)]*
+**[Mark 15:21](/bible/mark/15#v21)**  *[[53:41](https://www.youtube.com/watch?v=1-buC7kTua8&t=3221s)]*
 
 > <sup>[21](/bible/mark/15#v21)</sup> And they compel one Simon a Cyrenian, who passed by, coming out of the country, the father of Alexander and Rufus, to bear his cross.
 
@@ -232,11 +232,11 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 - the father of Alexander and Rufus: Rufus's father was a black man from Cyrene. Why did he bear the name red? Remember, black people come in all sorts of different complexions, brothers. What do they call sisters who are light-skinned sometimes? Red bone. But are they white? No, they're not white, they're black, they're just light-skinned.
 
 
-*[[55:36](https://www.youtube.com/watch?v=1-buC7kTua8&t=3336s)]* So this brother right here, everybody know who this is? This is Big Red. Why do we call him Big Red? Red hair, light skin, right, but he's a black man. But we call him Big Red for a reason, the same thing like Rufus. So Rufus was not an Edomite. Stop with the lies. Every time y'all spit out a lie, we're gonna smash that thing right down.
+*[[55:57](https://www.youtube.com/watch?v=1-buC7kTua8&t=3357s)]* So this brother right here, everybody know who this is? This is Big Red. Why do we call him Big Red? Red hair, light skin, right, but he's a black man. But we call him Big Red for a reason, the same thing like Rufus. So Rufus was not an Edomite. Stop with the lies. Every time y'all spit out a lie, we're gonna smash that thing right down.
 
-*[[56:22](https://www.youtube.com/watch?v=1-buC7kTua8&t=3382s)]* So last time, in part one, we covered color. We covered scattering. When Christ said in Luke chapter 21 to run into Egypt, flee into the mountains, that was making reference to the mountains of Egypt. From there we migrated deeper south into Africa. But what caused our banishment?
+*[[56:39](https://www.youtube.com/watch?v=1-buC7kTua8&t=3399s)]* So last time, in part one, we covered color. We covered scattering. When Christ said in Luke chapter 21 to run into Egypt, flee into the mountains, that was making reference to the mountains of Egypt. From there we migrated deeper south into Africa. But what caused our banishment?
 
-**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[56:22](https://www.youtube.com/watch?v=1-buC7kTua8&t=3382s)]*
+**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[57:09](https://www.youtube.com/watch?v=1-buC7kTua8&t=3429s)]*
 
 > <sup>[1](/bible/lamentations/4#v1)</sup> How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street.
 
@@ -247,7 +247,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 > <sup>[2](/bible/lamentations/4#v2)</sup> The precious sons of Zion, comparable to fine gold, how are they esteemed as earthen pitchers, the work of the hands of the potter!
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[58:03](https://www.youtube.com/watch?v=1-buC7kTua8&t=3483s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[57:09](https://www.youtube.com/watch?v=1-buC7kTua8&t=3429s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -258,7 +258,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 - and he shall put a yoke of iron upon thy neck: When those yokes of iron came off, we were perfectly tamed individuals, perfectly tamed beasts. Why am I saying beasts? Because when you walk outside of God's laws, that's what he calls you: a beast. So that's what the so-called Negro in America have become without God's laws. We become perfectly tamed beasts. We bite and we devour one another.
 
 
-**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[59:44](https://www.youtube.com/watch?v=1-buC7kTua8&t=3584s)]*
+**[Lamentations 4:1-2](/bible/lamentations/4#v1)**  *[[57:46](https://www.youtube.com/watch?v=1-buC7kTua8&t=3466s)]*
 
 > <sup>[1](/bible/lamentations/4#v1)</sup> How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street.
 
@@ -279,7 +279,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 - how are they esteemed as earthen pitchers: That earthen pitchers right there is. How have we become? Because we changed our minds. We broke God's laws. The Most High sent Esau against us, who completely destroyed us. We lost that refinement as gold. We became dim in his eyes.
 
 
-**[Jeremiah 6:30](/bible/jeremiah/6#v30)**  *[[1:04:26](https://www.youtube.com/watch?v=1-buC7kTua8&t=3866s)]*
+**[Jeremiah 6:30](/bible/jeremiah/6#v30)**  *[[1:04:40](https://www.youtube.com/watch?v=1-buC7kTua8&t=3880s)]*
 
 > <sup>[30](/bible/jeremiah/6#v30)</sup> Reprobate silver shall men call them, because the Lord hath rejected them.
 
@@ -288,7 +288,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 - because the Lord hath rejected them: Because the Most High rejected us. That's why we were banished, that's why we were exiled. That's why the sub-Saharan slave trade took place, that's why the transatlantic slave trade took place. Reprobate silver shall men call them, because the Most High got rid of us and kicked us up out of the land and scattered us where we are today.
 
 
-**[Baruch 3:8-13](/bible/baruch/3#v8)**  *[[1:06:10](https://www.youtube.com/watch?v=1-buC7kTua8&t=3970s)]*
+**[Baruch 3:8-13](/bible/baruch/3#v8)**  *[[1:06:18](https://www.youtube.com/watch?v=1-buC7kTua8&t=3978s)]*
 
 > <sup>[8](/bible/baruch/3#v8)</sup> Behold, we are yet this day in our captivity, where thou hast scattered us, for a reproach and a curse, and to be subject to payments, according to all the iniquities of our fathers, which departed from the Lord our God.
 
@@ -321,16 +321,16 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 - thou shouldest have dwelled in peace for ever: What is that going into? Deuteronomy chapter 28, verse 1 to 14. You read about us being blessed, being exalted on this earth, and walking and dwelling in peace forever.
 
 
-*[[1:10:04](https://www.youtube.com/watch?v=1-buC7kTua8&t=4204s)]* Because a lot of times they like to say, why do you like to teach this? Why are you guys stuck on the past? We have to know the past in order to know where you're going. So how are we going to get out of this condition? By keeping the commandments of God.
+*[[1:10:24](https://www.youtube.com/watch?v=1-buC7kTua8&t=4224s)]* Because a lot of times they like to say, why do you like to teach this? Why are you guys stuck on the past? We have to know the past in order to know where you're going. So how are we going to get out of this condition? By keeping the commandments of God.
 
-**[Zephaniah 3:10](/bible/zephaniah/3#v10)**  *[[1:10:04](https://www.youtube.com/watch?v=1-buC7kTua8&t=4204s)]*
+**[Zephaniah 3:10](/bible/zephaniah/3#v10)**  *[[1:10:49](https://www.youtube.com/watch?v=1-buC7kTua8&t=4249s)]*
 
 > <sup>[10](/bible/zephaniah/3#v10)</sup> From beyond the rivers of Ethiopia my suppliants, even the daughter of my dispersed, shall bring mine offering.
 
 - From beyond the rivers of Ethiopia my suppliants: How did we end up beyond the rivers of Ethiopia? We were scattered there. So that right there lets you know that the Israelites are still in the continent of Africa. Some Israelite camps still don't understand that. They got Nigerians, Sierra Leoneans, Ghanaians bowing down to them on the street at camp. Why? Because they don't have the wisdom and understanding that the Most High has bestowed upon IUIC, by the grace and mercy of Christ, to realize and know that we still have people over there on the continent who are Israelites.
 
 
-**[Deuteronomy 4:27-28](/bible/deuteronomy/4#v27)**  *[[1:12:23](https://www.youtube.com/watch?v=1-buC7kTua8&t=4343s)]*
+**[Deuteronomy 4:27-28](/bible/deuteronomy/4#v27)**  *[[1:12:33](https://www.youtube.com/watch?v=1-buC7kTua8&t=4353s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -341,7 +341,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 - the work of men’s hands, wood and stone: So remember, all of this is a result of us breaking the commandments. These are curses.
 
 
-**[Genesis 9:24-25](/bible/genesis/9#v24)**  *[[1:15:54](https://www.youtube.com/watch?v=1-buC7kTua8&t=4554s)]*
+**[Genesis 9:24-25](/bible/genesis/9#v24)**  *[[1:17:03](https://www.youtube.com/watch?v=1-buC7kTua8&t=4623s)]*
 
 > <sup>[24](/bible/genesis/9#v24)</sup> And Noah awoke from his wine, and knew what his younger son had done unto him.
 
@@ -358,7 +358,7 @@ Reading from A search for the name Rufus  *[[52:29](https://www.youtube.com/watc
 
 <div class="reading">
 
-Reading from *Travels to Discover the Source of the Nile*  *[[1:20:00](https://www.youtube.com/watch?v=1-buC7kTua8&t=4800s)]*
+Reading from *Travels to Discover the Source of the Nile*  *[[1:21:09](https://www.youtube.com/watch?v=1-buC7kTua8&t=4869s)]*
 
 > Procopius mentions that two pillars were standing in his time on the coast of Mauritania
 
@@ -373,7 +373,7 @@ Reading from *Travels to Discover the Source of the Nile*  *[[1:20:00](https://w
 
 <div class="reading">
 
-Reading from *Travels to Discover the Source of the Nile* (continued)  *[[1:25:59](https://www.youtube.com/watch?v=1-buC7kTua8&t=5159s)]*
+Reading from *Travels to Discover the Source of the Nile* (continued)  *[[1:25:51](https://www.youtube.com/watch?v=1-buC7kTua8&t=5151s)]*
 
 > Procopius mentions that two pillars were standing in his time on the coast of Mauritania, opposite to Gibraltar, upon which were inscriptions in the Phoenician tongue: We are Canaanites, flying from the face of Joshua the son of Nun, the robber,
 
@@ -382,7 +382,7 @@ Reading from *Travels to Discover the Source of the Nile* (continued)  *[[1:25:5
 </div>
 
 
-**[Wisdom of Solomon 12:3-5](/bible/wisdom-of-solomon/12#v3)**  *[[1:26:45](https://www.youtube.com/watch?v=1-buC7kTua8&t=5205s)]*
+**[Wisdom of Solomon 12:3-5](/bible/wisdom-of-solomon/12#v3)**  *[[1:27:28](https://www.youtube.com/watch?v=1-buC7kTua8&t=5248s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/12#v3)</sup> For it was thy will to destroy by the hands of our fathers both those old inhabitants of thy holy land,
 
@@ -399,7 +399,7 @@ Reading from *Travels to Discover the Source of the Nile* (continued)  *[[1:25:5
 - and the feasts of blood: That's where we get all of the laws. When you read about in Leviticus, God tells you don't eat anything strangled of itself, don't eat blood, don't mark your skin, don't do this, don't do that. Why? Because we learned all of those things up under the Canaanites. And that's what Joshua did. He didn't do it to all of them, he did it to some of them.
 
 
-**[Leviticus 18:3](/bible/leviticus/18#v3)**  *[[1:30:13](https://www.youtube.com/watch?v=1-buC7kTua8&t=5413s)]*
+**[Leviticus 18:3](/bible/leviticus/18#v3)**  *[[1:31:01](https://www.youtube.com/watch?v=1-buC7kTua8&t=5461s)]*
 
 > <sup>[3](/bible/leviticus/18#v3)</sup> After the doings of the land of Egypt, wherein ye dwelt, shall ye not do: and after the doings of the land of Canaan, whither I bring you, shall ye not do: neither shall ye walk in their ordinances.
 
@@ -408,7 +408,7 @@ Reading from *Travels to Discover the Source of the Nile* (continued)  *[[1:25:5
 - neither shall ye walk in their ordinances: That's why the Messiah took us up out of there, severed us from the nations and made us separate. He wanted us to walk after his ordinances.
 
 
-**[Leviticus 19:26-28](/bible/leviticus/19#v26)**  *[[1:31:49](https://www.youtube.com/watch?v=1-buC7kTua8&t=5509s)]*
+**[Leviticus 19:26-28](/bible/leviticus/19#v26)**  *[[1:32:36](https://www.youtube.com/watch?v=1-buC7kTua8&t=5556s)]*
 
 > <sup>[26](/bible/leviticus/19#v26)</sup> Ye shall not eat any thing with the blood: neither shall ye use enchantment, nor observe times.
 
@@ -427,21 +427,21 @@ Reading from *Travels to Discover the Source of the Nile* (continued)  *[[1:25:5
 - nor print any marks upon you: That's going into modern day tattoos. But over there on the continent of Africa, where our brothers and sisters are scattered, many of them grew up in these customs, to where they have tribal marks, and they do print marks upon themselves.
 
 
-**[Judges 1:17](/bible/judges/1#v17)**  *[[1:34:05](https://www.youtube.com/watch?v=1-buC7kTua8&t=5645s)]*
+**[Judges 1:17](/bible/judges/1#v17)**  *[[1:35:06](https://www.youtube.com/watch?v=1-buC7kTua8&t=5706s)]*
 
 > <sup>[17](/bible/judges/1#v17)</sup> And Judah went with Simeon his brother, and they slew the Canaanites that inhabited Zephath, and utterly destroyed it. And the name of the city was called Hormah.
 
 - And Judah went with Simeon his brother, and they slew the Canaanites that inhabited Zephath: So Judah took Simeon, and what did they do? Slew the Canaanites.
 
 
-**[Judges 1:20](/bible/judges/1#v20)**  *[[1:35:04](https://www.youtube.com/watch?v=1-buC7kTua8&t=5704s)]*
+**[Judges 1:20](/bible/judges/1#v20)**  *[[1:35:46](https://www.youtube.com/watch?v=1-buC7kTua8&t=5746s)]*
 
 > <sup>[20](/bible/judges/1#v20)</sup> And they gave Hebron unto Caleb, as Moses said: and he expelled thence the three sons of Anak.
 
 - and he expelled thence the three sons of Anak: These are all Canaanites that we're reading about, that we forced their migration. Those that we didn't kill, a lot of them ran off. Some of them stayed back to become tributaries unto us, but they also was left in the land to become snares and traps unto us as well.
 
 
-**[Judges 1:28](/bible/judges/1#v28)**  *[[1:37:21](https://www.youtube.com/watch?v=1-buC7kTua8&t=5841s)]*
+**[Judges 1:28](/bible/judges/1#v28)**  *[[1:37:49](https://www.youtube.com/watch?v=1-buC7kTua8&t=5869s)]*
 
 > <sup>[28](/bible/judges/1#v28)</sup> And it came to pass, when Israel was strong, that they put the Canaanites to tribute, and did not utterly drive them out.
 
@@ -475,7 +475,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Psalms 106:34-36](/bible/psalms/106#v34)**  *[[1:40:07](https://www.youtube.com/watch?v=1-buC7kTua8&t=6007s)]*
+**[Psalms 106:34-36](/bible/psalms/106#v34)**  *[[1:40:37](https://www.youtube.com/watch?v=1-buC7kTua8&t=6037s)]*
 
 > <sup>[34](/bible/psalms/106#v34)</sup> They did not destroy the nations, concerning whom the Lord commanded them:
 
@@ -492,7 +492,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from An article on Whydah  *[[1:41:43](https://www.youtube.com/watch?v=1-buC7kTua8&t=6103s)]*
+Reading from An article on Whydah  *[[1:42:18](https://www.youtube.com/watch?v=1-buC7kTua8&t=6138s)]*
 
 > Dahomey. East of Great Popo begins the Dahomey territory.
 
@@ -507,22 +507,22 @@ Reading from An article on Whydah  *[[1:41:43](https://www.youtube.com/watch?v=1
 </div>
 
 
-*[[1:42:47](https://www.youtube.com/watch?v=1-buC7kTua8&t=6167s)]* **The Negroland map** — So when we ran up out of Israel, we were scattered on the continent of Africa. I would recommend, brothers and sisters, to actually order this map. See: Kingdom of Judah, or Whydah. Not kingdom of flower: something about the Jews that live there, the inhabitants. Their inhabitants were said to be Jews, and later on those same Jews was taken from there and sold into slavery in America.
+*[[1:43:08](https://www.youtube.com/watch?v=1-buC7kTua8&t=6188s)]* **The Negroland map** — So when we ran up out of Israel, we were scattered on the continent of Africa. I would recommend, brothers and sisters, to actually order this map. See: Kingdom of Judah, or Whydah. Not kingdom of flower: something about the Jews that live there, the inhabitants. Their inhabitants were said to be Jews, and later on those same Jews was taken from there and sold into slavery in America.
 
-*[[1:45:48](https://www.youtube.com/watch?v=1-buC7kTua8&t=6348s)]* Look: Kingdom of Judah. These are the old maps, and these maps, used to what? Locate resources and also locate people. This is not a comic book map. That's why on one part of the map it says you can find jasper stones here, and slaves. That's where they knew where the resources were and where the people were. So the so-called white man, he knew that the kingdom of Judah was right here around the Gold Coast.
+*[[1:45:51](https://www.youtube.com/watch?v=1-buC7kTua8&t=6351s)]* Look: Kingdom of Judah. These are the old maps, and these maps, used to what? Locate resources and also locate people. This is not a comic book map. That's why on one part of the map it says you can find jasper stones here, and slaves. That's where they knew where the resources were and where the people were. So the so-called white man, he knew that the kingdom of Judah was right here around the Gold Coast.
 
-*[[1:47:33](https://www.youtube.com/watch?v=1-buC7kTua8&t=6453s)]* Let's deal with the ethnic groups of Ghana. Under the Akans you have the Ashanti. The Ashanti falls under the Akan subgroup. So right next to Kingdom of Judah, who do you see? The Akan. It says Kingdom of Akan, and right there it says gold mines. So the Ashanti fall under that.
+*[[1:47:44](https://www.youtube.com/watch?v=1-buC7kTua8&t=6464s)]* Let's deal with the ethnic groups of Ghana. Under the Akans you have the Ashanti. The Ashanti falls under the Akan subgroup. So right next to Kingdom of Judah, who do you see? The Akan. It says Kingdom of Akan, and right there it says gold mines. So the Ashanti fall under that.
 
-**[Numbers 33:31](/bible/numbers/33#v31)**  *[[1:48:36](https://www.youtube.com/watch?v=1-buC7kTua8&t=6516s)]*
+**[Numbers 33:31](/bible/numbers/33#v31)**  *[[1:50:04](https://www.youtube.com/watch?v=1-buC7kTua8&t=6604s)]*
 
 > <sup>[31](/bible/numbers/33#v31)</sup> And they departed from Moseroth, and pitched in Bene–jaakan.
 
 - pitched in Bene–jaakan: A lot of times, when we migrated amongst these heathen lands, we tend to take on the names of these lands where we were at. Ben is son, Jah is the Most High, and I forgot what akan stand for, but the point that I wanted was the suffix to that word is akan, and we see the same thing here amongst the ethnic groups of Ghana. You have the Akan.
 
 
-*[[1:50:48](https://www.youtube.com/watch?v=1-buC7kTua8&t=6648s)]* Even amongst the Ewe people, when you get to speak to them, they say that their oral history points back to the land of Israel.
+*[[1:50:52](https://www.youtube.com/watch?v=1-buC7kTua8&t=6652s)]* Even amongst the Ewe people, when you get to speak to them, they say that their oral history points back to the land of Israel.
 
-**[Genesis 21:28-30](/bible/genesis/21#v28)**  *[[1:50:48](https://www.youtube.com/watch?v=1-buC7kTua8&t=6648s)]*
+**[Genesis 21:28-30](/bible/genesis/21#v28)**  *[[1:51:31](https://www.youtube.com/watch?v=1-buC7kTua8&t=6691s)]*
 
 > <sup>[28](/bible/genesis/21#v28)</sup> And Abraham set seven ewe lambs of the flock by themselves.
 
@@ -535,7 +535,7 @@ Reading from An article on Whydah  *[[1:41:43](https://www.youtube.com/watch?v=1
 - For these seven ewe lambs shalt thou take of my hand: So these ewe lambs are female lambs. That's what they call a female lamb. So why did the tribes take on this name? Like I said, according to the oral history, they say that they come from Israel, and a lot of them are located in Ghana.
 
 
-**[Jeremiah 6:2](/bible/jeremiah/6#v2)**  *[[1:51:44](https://www.youtube.com/watch?v=1-buC7kTua8&t=6704s)]*
+**[Jeremiah 6:2](/bible/jeremiah/6#v2)**  *[[1:52:12](https://www.youtube.com/watch?v=1-buC7kTua8&t=6732s)]*
 
 > <sup>[2](/bible/jeremiah/6#v2)</sup> I have likened the daughter of Zion to a comely and delicate woman.
 
@@ -546,7 +546,7 @@ Reading from An article on Whydah  *[[1:41:43](https://www.youtube.com/watch?v=1
 
 <div class="reading">
 
-Reading from An article on the Ga-Adangbe  *[[1:55:23](https://www.youtube.com/watch?v=1-buC7kTua8&t=6923s)]*
+Reading from An article on the Ga-Adangbe  *[[1:55:36](https://www.youtube.com/watch?v=1-buC7kTua8&t=6936s)]*
 
 > The Ga are the folk who inhabit the southeast coast of Ghana, in and around the city of Accra, the capital.
 >
@@ -557,9 +557,9 @@ Reading from An article on the Ga-Adangbe  *[[1:55:23](https://www.youtube.com/w
 </div>
 
 
-*[[1:59:20](https://www.youtube.com/watch?v=1-buC7kTua8&t=7160s)]* **An Ashanti priest crossing the Prah** — This was during the colonization of the Gold Coast. This was an Ashanti priest, slash ambassador. What do you guys notice about the way he's dressed? This is not a comic book. This is what one of the colonial white men saw, and they came back and they took the image and drew it, right there, crossing the Prah River. What do you notice about this priest? He has what on his chest? 12 stones.
+*[[1:59:03](https://www.youtube.com/watch?v=1-buC7kTua8&t=7143s)]* **An Ashanti priest crossing the Prah** — This was during the colonization of the Gold Coast. This was an Ashanti priest, slash ambassador. What do you guys notice about the way he's dressed? This is not a comic book. This is what one of the colonial white men saw, and they came back and they took the image and drew it, right there, crossing the Prah River. What do you notice about this priest? He has what on his chest? 12 stones.
 
-**[Joshua 15:42](/bible/joshua/15#v42)**  *[[1:59:20](https://www.youtube.com/watch?v=1-buC7kTua8&t=7160s)]*
+**[Joshua 15:42](/bible/joshua/15#v42)**  *[[2:00:20](https://www.youtube.com/watch?v=1-buC7kTua8&t=7220s)]*
 
 > <sup>[42](/bible/joshua/15#v42)</sup> Libnah, and Ether, and Ashan,
 
@@ -568,7 +568,7 @@ Reading from An article on the Ga-Adangbe  *[[1:55:23](https://www.youtube.com/w
 
 <div class="reading">
 
-Reading from Nanny of the Maroons  *[[2:01:17](https://www.youtube.com/watch?v=1-buC7kTua8&t=7277s)]*
+Reading from Nanny of the Maroons  *[[2:02:29](https://www.youtube.com/watch?v=1-buC7kTua8&t=7349s)]*
 
 > According to Maroon legend, Queen Nanny was born in what is today Ghana, of the Ashanti people.
 
@@ -577,11 +577,11 @@ Reading from Nanny of the Maroons  *[[2:01:17](https://www.youtube.com/watch?v=1
 </div>
 
 
-*[[2:03:07](https://www.youtube.com/watch?v=1-buC7kTua8&t=7387s)]* These are for stupid Israelites out there. I'm telling you, got some dumb camps trying to hold on to that old, old 1985 UPK agenda, that all Africans are Hamites. The Bible says we were mingled amongst them. That's why Christ said, my sheep hear my voice. So we just got to teach the word of God, that's it, and the elect are going to be sealed. Why? Because that's what the Bible says.
+*[[2:03:26](https://www.youtube.com/watch?v=1-buC7kTua8&t=7406s)]* These are for stupid Israelites out there. I'm telling you, got some dumb camps trying to hold on to that old, old 1985 UPK agenda, that all Africans are Hamites. The Bible says we were mingled amongst them. That's why Christ said, my sheep hear my voice. So we just got to teach the word of God, that's it, and the elect are going to be sealed. Why? Because that's what the Bible says.
 
 <div class="reading">
 
-Reading from Tacky's War  *[[2:03:59](https://www.youtube.com/watch?v=1-buC7kTua8&t=7439s)]*
+Reading from Tacky's War  *[[2:04:06](https://www.youtube.com/watch?v=1-buC7kTua8&t=7446s)]*
 
 > Tacky's War, Tacky's Revolt, or Tacky's Rebellion was a widespread slave rebellion in the British colony of Jamaica in the 1760s, led by Akan people,
 
@@ -590,11 +590,11 @@ Reading from Tacky's War  *[[2:03:59](https://www.youtube.com/watch?v=1-buC7kTua
 </div>
 
 
-*[[2:04:49](https://www.youtube.com/watch?v=1-buC7kTua8&t=7489s)]* So this is good history that we need to know, to smash all doctrines, all lies, whether it's coming from Red Hebrew Israeli Amalekites or dumb Israelites who have not grown in any understanding whatsoever. Notice the name here: Akropong is a town in South Ghana. Because you find the same thing somewhere else, where they took slaves from this place and they brought them to the Americas.
+*[[2:05:20](https://www.youtube.com/watch?v=1-buC7kTua8&t=7520s)]* So this is good history that we need to know, to smash all doctrines, all lies, whether it's coming from Red Hebrew Israeli Amalekites or dumb Israelites who have not grown in any understanding whatsoever. Notice the name here: Akropong is a town in South Ghana. Because you find the same thing somewhere else, where they took slaves from this place and they brought them to the Americas.
 
 <div class="reading">
 
-Reading from Accompong  *[[2:05:50](https://www.youtube.com/watch?v=1-buC7kTua8&t=7550s)]*
+Reading from Accompong  *[[2:06:15](https://www.youtube.com/watch?v=1-buC7kTua8&t=7575s)]*
 
 > Accompong, from an Akan name, is a historical Maroon village located in the hills of Saint Elizabeth Parish on the island of Jamaica.
 
@@ -609,7 +609,7 @@ Reading from Accompong  *[[2:05:50](https://www.youtube.com/watch?v=1-buC7kTua8&
 
 <div class="reading">
 
-Reading from Endor  *[[2:07:32](https://www.youtube.com/watch?v=1-buC7kTua8&t=7652s)]*
+Reading from Endor  *[[2:07:54](https://www.youtube.com/watch?v=1-buC7kTua8&t=7674s)]*
 
 > Endor was a Canaanite city which is listed in the book of Joshua chapter 17 verse 11
 
@@ -622,7 +622,7 @@ Reading from Endor  *[[2:07:32](https://www.youtube.com/watch?v=1-buC7kTua8&t=76
 </div>
 
 
-**[1 Samuel 28:7](/bible/1-samuel/28#v7)**  *[[2:09:26](https://www.youtube.com/watch?v=1-buC7kTua8&t=7766s)]*
+**[1 Samuel 28:7](/bible/1-samuel/28#v7)**  *[[2:10:08](https://www.youtube.com/watch?v=1-buC7kTua8&t=7808s)]*
 
 > <sup>[7](/bible/1-samuel/28#v7)</sup> Then said Saul unto his servants, Seek me a woman that hath a familiar spirit, that I may go to her, and enquire of her. And his servants said to him, Behold, there is a woman that hath a familiar spirit at En–dor.
 
@@ -631,7 +631,7 @@ Reading from Endor  *[[2:07:32](https://www.youtube.com/watch?v=1-buC7kTua8&t=76
 - Behold, there is a woman that hath a familiar spirit at En–dor: This is a woman that can do witchcraft, that has a familiar spirit. She dwells in Endor, in the land where the Canaanites are. Remember what the Bible says: we were scattered amongst them, and what happened? We were mingled amongst them and learned their ways.
 
 
-*[[2:10:59](https://www.youtube.com/watch?v=1-buC7kTua8&t=7859s)]* **Obeah** — Remember, Saul was from the tribe of Benjamin, and what did he do? He went into the land of Endor to look for a woman that had a familiar spirit. In Jamaica, in the West Indies, where our brothers and sisters are scattered, the tribe of Benjamin, what do they call witchcraft? Haitians call it voodoo. They call familiar spirits obeah. Look at that word. It's the same Hebrew in Jamaica. In Hebrew it's ob, but in Jamaica they call it obeah. Why? Because those are Israelites. But they got that from the Canaanites. Brothers, do not let these fool you. Do not let these pathetic, stupid, dumb, apologetic pathetics fool you. We are the Israelites, and this is just a little bit of evidence. We got much more.
+*[[2:11:11](https://www.youtube.com/watch?v=1-buC7kTua8&t=7871s)]* **Obeah** — Remember, Saul was from the tribe of Benjamin, and what did he do? He went into the land of Endor to look for a woman that had a familiar spirit. In Jamaica, in the West Indies, where our brothers and sisters are scattered, the tribe of Benjamin, what do they call witchcraft? Haitians call it voodoo. They call familiar spirits obeah. Look at that word. It's the same Hebrew in Jamaica. In Hebrew it's ob, but in Jamaica they call it obeah. Why? Because those are Israelites. But they got that from the Canaanites. Brothers, do not let these fool you. Do not let these pathetic, stupid, dumb, apologetic pathetics fool you. We are the Israelites, and this is just a little bit of evidence. We got much more.
 
 <div class="reading">
 
@@ -642,9 +642,9 @@ Strong's Hebrew dictionary
 </div>
 
 
-*[[2:13:50](https://www.youtube.com/watch?v=1-buC7kTua8&t=8030s)]* **In The News: A woman in Ghana: "I'm a funeral contractor. People came in to pick me to go to their funeral and cry for them."** — So these people, some people don't know how to cry, so they go to these women, and their job is to cry at funerals. That's their job. You find this in Ghana and many other African countries, but mainly Ghana, amongst the Ashanti tribes and amongst the Akan ethnic groups.
+*[[2:14:35](https://www.youtube.com/watch?v=1-buC7kTua8&t=8075s)]* **In The News: A woman in Ghana: "I'm a funeral contractor. People came in to pick me to go to their funeral and cry for them."** — So these people, some people don't know how to cry, so they go to these women, and their job is to cry at funerals. That's their job. You find this in Ghana and many other African countries, but mainly Ghana, amongst the Ashanti tribes and amongst the Akan ethnic groups.
 
-**[Jeremiah 9:17-20](/bible/jeremiah/9#v17)**  *[[2:14:57](https://www.youtube.com/watch?v=1-buC7kTua8&t=8097s)]*
+**[Jeremiah 9:17-20](/bible/jeremiah/9#v17)**  *[[2:15:57](https://www.youtube.com/watch?v=1-buC7kTua8&t=8157s)]*
 
 > <sup>[17](/bible/jeremiah/9#v17)</sup> Thus saith the Lord of hosts, Consider ye, and call for the mourning women, that they may come; and send for cunning women, that they may come:
 
@@ -665,9 +665,9 @@ Strong's Hebrew dictionary
 - and teach your daughters wailing: Teach your daughters how to cry. That's what these women in Ghana are hired to do. Same customs. All praises to the Most High for that.
 
 
-*[[2:17:29](https://www.youtube.com/watch?v=1-buC7kTua8&t=8249s)]* So this is our job, brothers and sisters. I wanted to touch on the Yoruba, an undeniable, irrefutable evidence that the Puerto Ricans and the Cubans are Israelites, but we'll do that next time, and we'll touch up on a little bit of that map, the other areas of the Negroland map as well.
+*[[2:17:45](https://www.youtube.com/watch?v=1-buC7kTua8&t=8265s)]* So this is our job, brothers and sisters. I wanted to touch on the Yoruba, an undeniable, irrefutable evidence that the Puerto Ricans and the Cubans are Israelites, but we'll do that next time, and we'll touch up on a little bit of that map, the other areas of the Negroland map as well.
 
-**[2 Corinthians 5:20](/bible/2-corinthians/5#v20)**  *[[2:17:29](https://www.youtube.com/watch?v=1-buC7kTua8&t=8249s)]*
+**[2 Corinthians 5:20](/bible/2-corinthians/5#v20)**  *[[2:18:17](https://www.youtube.com/watch?v=1-buC7kTua8&t=8297s)]*
 
 > <sup>[20](/bible/2-corinthians/5#v20)</sup> Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God.
 
@@ -676,21 +676,21 @@ Strong's Hebrew dictionary
 - be ye reconciled to God: Why? Because we strayed away from the Most High and his laws. Now we have to be reconciled unto him. Keep the commandments of God. Repent and keep his commandments.
 
 
-**[Jeremiah 18:11](/bible/jeremiah/18#v11)**  *[[2:19:56](https://www.youtube.com/watch?v=1-buC7kTua8&t=8396s)]*
+**[Jeremiah 18:11](/bible/jeremiah/18#v11)**  *[[2:20:07](https://www.youtube.com/watch?v=1-buC7kTua8&t=8407s)]*
 
 > <sup>[11](/bible/jeremiah/18#v11)</sup> Now therefore go to, speak to the men of Judah, and to the inhabitants of Jerusalem, saying, Thus saith the Lord; Behold, I frame evil against you, and devise a device against you: return ye now every one from his evil way, and make your ways and your doings good.
 
 - return ye now every one from his evil way: Return ye now unto me. Come back and keep the commandments of God. That's the job of an ambassador of Christ. That's our job: bring our people back to repentance, bring them back to the history, cast down all the lies.
 
 
-**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[2:20:52](https://www.youtube.com/watch?v=1-buC7kTua8&t=8452s)]*
+**[Deuteronomy 28:36](/bible/deuteronomy/28#v36)**  *[[2:21:07](https://www.youtube.com/watch?v=1-buC7kTua8&t=8467s)]*
 
 > <sup>[36](/bible/deuteronomy/28#v36)</sup> The Lord shall bring thee, and thy king which thou shalt set over thee, unto a nation which neither thou nor thy fathers have known; and there shalt thou serve other gods, wood and stone.
 
 - The Lord shall bring thee, and thy king which thou shalt set over thee: Just like when we showed Tacky's War with the Akan king, that smashes the lie. They trying to say, oh, there was no kings brought over here. Oh yes there was, because Tacky was one of them. Tacky was a king, he was an Akan king, and he was brought over here to a land that he knew not, that his father knew not.
 
 
-**[Isaiah 40:3-4](/bible/isaiah/40#v3)**  *[[2:21:37](https://www.youtube.com/watch?v=1-buC7kTua8&t=8497s)]*
+**[Isaiah 40:3-4](/bible/isaiah/40#v3)**  *[[2:21:41](https://www.youtube.com/watch?v=1-buC7kTua8&t=8501s)]*
 
 > <sup>[3](/bible/isaiah/40#v3)</sup> The voice of him that crieth in the wilderness, Prepare ye the way of the Lord, make straight in the desert a highway for our God.
 
@@ -701,7 +701,7 @@ Strong's Hebrew dictionary
 - and every mountain and hill shall be made low: Is that talking about a literal mountain? No, it's talking about the kingdoms. Every kingdom is going to be made low.
 
 
-**[Luke 17:21](/bible/luke/17#v21)**  *[[2:22:16](https://www.youtube.com/watch?v=1-buC7kTua8&t=8536s)]*
+**[Luke 17:21](/bible/luke/17#v21)**  *[[2:22:39](https://www.youtube.com/watch?v=1-buC7kTua8&t=8559s)]*
 
 > <sup>[21](/bible/luke/17#v21)</sup> Neither shall they say, Lo here! or, lo there! for, behold, the kingdom of God is within you.
 
@@ -710,7 +710,7 @@ Strong's Hebrew dictionary
 
 ## In Closing
 
-*[[2:22:16](https://www.youtube.com/watch?v=1-buC7kTua8&t=8536s)]* So this was part two of in Africa, God's Jewels scattered. Lord's will, we are going to do a part three, Lord willing, life lasts. We'll be going into the Gullah Geechee people, and also the Yoruba as well, Lord willing, life lasts. Brothers, stay tuned for Bishop's class next. All praises to the Most High. Shalom, shalom.
+*[[2:23:01](https://www.youtube.com/watch?v=1-buC7kTua8&t=8581s)]* So this was part two of in Africa, God's Jewels scattered. Lord's will, we are going to do a part three, Lord willing, life lasts. We'll be going into the Gullah Geechee people, and also the Yoruba as well, Lord willing, life lasts. Brothers, stay tuned for Bishop's class next. All praises to the Most High. Shalom, shalom.
 
 ---
 

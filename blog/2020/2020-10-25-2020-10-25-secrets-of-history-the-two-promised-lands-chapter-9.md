@@ -24,7 +24,7 @@ tags: ["IUIC in the ClassRoom", "edom-esau", "spain-inquisition"]
 
 <div class="reading">
 
-Reading from A book on the ten tribes, page 152, the Mexicans and Daniel  *[[15:51](https://www.youtube.com/watch?v=8pvHpliydFQ&t=951s)]*
+Reading from A book on the ten tribes, page 152, the Mexicans and Daniel  *[[16:18](https://www.youtube.com/watch?v=8pvHpliydFQ&t=978s)]*
 
 > The Mexicans appear to have given due consideration to a subject very explicitly detailed by the prophet Daniel, and what has been well denominated his calendar … the gold head, which symbolized the ancient Babylonic empire, was not figuratively nor spiritually but literally and positively not only succeeded but superseded by that of which the symbol was silver. The Medo-Persian dominion was in turn superseded by that which the brass indicated, and in due time the Grecian domination was superseded by the Roman, which was characterized by the iron. The fifth universal empire, that of the Messiah, which is symbolized by the adamant, shall as really and politically supersede the last aspect of this Roman empire.
 
@@ -35,7 +35,7 @@ Reading from A book on the ten tribes, page 152, the Mexicans and Daniel  *[[15:
 
 <div class="reading">
 
-Reading from The same book, page 147, the Teocalli  *[[21:07](https://www.youtube.com/watch?v=8pvHpliydFQ&t=1267s)]*
+Reading from The same book, page 147, the Teocalli  *[[20:58](https://www.youtube.com/watch?v=8pvHpliydFQ&t=1258s)]*
 
 > It was in this month … that the fellow soldier of Cortez, Alvarado, that ferocious warrior, made a horrible slaughter of the Mexican nobility assembled within the enclosure of the Teocalli, which is the house of God. This attack was the signal of the civil dissensions that caused the death of the unfortunate Montezuma.
 
@@ -48,7 +48,7 @@ Reading from The same book, page 147, the Teocalli  *[[21:07](https://www.youtub
 
 <div class="reading">
 
-Reading from The same book, pages 158 and 159, the divine book  *[[22:43](https://www.youtube.com/watch?v=8pvHpliydFQ&t=1363s)]*
+Reading from The same book, pages 158 and 159, the divine book  *[[23:15](https://www.youtube.com/watch?v=8pvHpliydFQ&t=1395s)]*
 
 > We are naturally disposed to inquire what was the Teoamoxtli, the name of the divine book which contained the history, mythology, calendar and laws of the Toltecas. This word is compounded of teo, divine, … papers … for in the Mexican language … tli is devoid of meaning but is a general termination. Moxtli then appears to be Moses, when the sentence would be the divine book of Moses. It is necessary to observe that in the Mexican language the compounding of words terminating in itl with other words … an elision of those final letters frequently takes place, as in the word … which is compounded of atl, water, and calli, a house.
 
@@ -71,7 +71,7 @@ Reading from The same book, pages 158 and 159, the divine book  *[[22:43](https:
 
 <div class="reading">
 
-Reading from The same book, page 161, Sahagun  *[[34:09](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2049s)]*
+Reading from The same book, page 161, Sahagun  *[[34:20](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2060s)]*
 
 > Sahagun says that in the reign of … the lords and principal persons amongst the Mexicans … buried their ancient records, that they might not fall into the hands of others. This might refer to the destruction of the Teoamoxtli, the divine book of the Toltecas, in the reign of the above-mentioned king, from which the Mexicans might have borrowed their notions and metaphors.
 
@@ -82,7 +82,7 @@ Reading from The same book, page 161, Sahagun  *[[34:09](https://www.youtube.com
 
 <div class="reading">
 
-Reading from The same book, page 163  *[[35:01](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2101s)]*
+Reading from The same book, page 163  *[[35:42](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2142s)]*
 
 > The Jews, who had only been in Babylon seventy years, had so corrupted the Hebrew language as to render it necessary to affix a determinate pronunciation by the introduction of vowel points. It is therefore in the genius of the transatlantic dialects that we are to expect Hebraisms, rather than in the use of Hebrew terms, although in their religious rites these have been wonderfully preserved. For example, the same mysterious personage who was by the ancient Chiapanese designated Votan, heart of the people, … by the Tultecas … son of the Father, and by the Mexicans … our Son and God's Son, was by the Peruvians denominated … sun and star. … This latter term for Son … is only used with reference to the Son of God, as in Psalms 2:7.
 
@@ -100,7 +100,7 @@ Reading from The same book, page 163  *[[35:01](https://www.youtube.com/watch?v=
 
 <div class="reading">
 
-Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2397s)]*
+Reading from Origins of the American Indians, pages 60 and 61, again  *[[41:31](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2491s)]*
 
 > … that Noah divided the world, giving Asia to Shem, Egypt and Africa to Ham, and Europe to Japheth. The second fundamental was that people now in the Indies, whom we call Indians, went to them from one of the three parts of the known world. The reason for this is that if the fourth part called America were inhabited at the beginning of the world, or before the flood in the time of Noah and his sons and grandsons, there would have been notice of it, and the ancient historians and cosmographers would have mentioned it as they did the three said parts.
 
@@ -109,7 +109,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
 </div>
 
 
-**[Daniel 7:2](/bible/daniel/7#v2)**  *[[44:44](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2684s)]*
+**[Daniel 7:2](/bible/daniel/7#v2)**  *[[45:07](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2707s)]*
 
 > <sup>[2](/bible/daniel/7#v2)</sup> Daniel spake and said, I saw in my vision by night, and, behold, the four winds of the heaven strove upon the great sea.
 
@@ -134,7 +134,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
     After this I beheld, and lo another, like a leopard, which had upon the back of it four wings of a fowl; the beast had also four heads; and dominion was given to it.
 
 
-**[Daniel 7:7](/bible/daniel/7#v7)**  *[[46:50](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2810s)]*
+**[Daniel 7:7](/bible/daniel/7#v7)**  *[[47:04](https://www.youtube.com/watch?v=8pvHpliydFQ&t=2824s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -165,7 +165,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
     As concerning the rest of the beasts, they had their dominion taken away: yet their lives were prolonged for a season and time.
 
 
-**[2 Esdras 12:3](/bible/2-esdras/12#v3)**  *[[50:17](https://www.youtube.com/watch?v=8pvHpliydFQ&t=3017s)]*
+**[2 Esdras 12:3](/bible/2-esdras/12#v3)**  *[[51:26](https://www.youtube.com/watch?v=8pvHpliydFQ&t=3086s)]*
 
 > <sup>[3](/bible/2-esdras/12#v3)</sup> And I saw, and, behold, they appeared no more, and the whole body of the eagle was burnt so that the earth was in great fear: then awaked I out of the trouble and trance of my mind, and from great fear, and said unto my spirit,
 
@@ -176,14 +176,14 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
 - What other nation's God put them in the beginning, the midst and the end of time? None but our prophets. And the Aztecs, with the book of Moses, knew it was over when Esau showed up; Montezuma went into the temple to pray and they killed him inside it.
 
 
-**[2 Esdras 12:11](/bible/2-esdras/12#v11)**  *[[1:02:56](https://www.youtube.com/watch?v=8pvHpliydFQ&t=3776s)]*
+**[2 Esdras 12:11](/bible/2-esdras/12#v11)**  *[[1:03:29](https://www.youtube.com/watch?v=8pvHpliydFQ&t=3809s)]*
 
 > <sup>[11](/bible/2-esdras/12#v11)</sup> The eagle, whom thou sawest come up from the sea, is the kingdom which was seen in the vision of thy brother Daniel.
 
 - Daniel wasn't allowed to reveal what that beast was; the Lord tells Ezra it's the eagle. An eagle with ten horns: the European Union, with America coming out of Britain, the little horn out of the ten. It's the eighth but of the seventh. Precept must be upon precept.
 
 
-**[2 Esdras 11:37](/bible/2-esdras/11#v37)**  *[[1:04:26](https://www.youtube.com/watch?v=8pvHpliydFQ&t=3866s)]*
+**[2 Esdras 11:37](/bible/2-esdras/11#v37)**  *[[1:04:46](https://www.youtube.com/watch?v=8pvHpliydFQ&t=3886s)]*
 
 > <sup>[37](/bible/2-esdras/11#v37)</sup> And I beheld, and lo, as it were a roaring lion chased out of the wood: and I saw that he sent out a man’s voice unto the eagle, and said,
 
@@ -220,7 +220,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
     Therefore is thy wrongful dealing come up unto the Highest, and thy pride unto the Mighty.
 
 
-**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[1:12:08](https://www.youtube.com/watch?v=8pvHpliydFQ&t=4328s)]*
+**[Obadiah 1:1](/bible/obadiah/1#v1)**  *[[1:12:21](https://www.youtube.com/watch?v=8pvHpliydFQ&t=4341s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -239,7 +239,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
     The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?
 
 
-**[Obadiah 1:4](/bible/obadiah/1#v4)**  *[[1:15:09](https://www.youtube.com/watch?v=8pvHpliydFQ&t=4509s)]*
+**[Obadiah 1:4](/bible/obadiah/1#v4)**  *[[1:15:17](https://www.youtube.com/watch?v=8pvHpliydFQ&t=4517s)]*
 
 > <sup>[4](/bible/obadiah/1#v4)</sup> Though thou exalt thyself as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the Lord.
 
@@ -275,7 +275,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
     And these are the generations of Esau the father of the Edomites in mount Seir:
 
 
-**[Revelation 13:12](/bible/revelation/13#v12)**  *[[1:23:16](https://www.youtube.com/watch?v=8pvHpliydFQ&t=4996s)]*
+**[Revelation 13:12](/bible/revelation/13#v12)**  *[[1:24:12](https://www.youtube.com/watch?v=8pvHpliydFQ&t=5052s)]*
 
 > <sup>[12](/bible/revelation/13#v12)</sup> And he exerciseth all the power of the first beast before him, and causeth the earth and them which dwell therein to worship the first beast, whose deadly wound was healed.
 
@@ -298,7 +298,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
     And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed.
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:53:23](https://www.youtube.com/watch?v=8pvHpliydFQ&t=6803s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[1:54:49](https://www.youtube.com/watch?v=8pvHpliydFQ&t=6889s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -307,7 +307,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
 - To kill with sword, hunger, death and the beasts of the earth: they use animals and fetal tissue to create diseases, smallpox, biological warfare. An officer: William Cooper wrote a book called Behold a Pale Horse on government secrets and tests on humans, the same death. He that killeth with the sword must be killed with the sword, Revelation 13.
 
 
-**[Zechariah 8:3](/bible/zechariah/8#v3)**  *[[1:59:49](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7189s)]*
+**[Zechariah 8:3](/bible/zechariah/8#v3)**  *[[2:00:41](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7241s)]*
 
 > <sup>[3](/bible/zechariah/8#v3)</sup> Thus saith the Lord; I am returned unto Zion, and will dwell in the midst of Jerusalem: and Jerusalem shall be called a city of truth; and the mountain of the Lord of hosts the holy mountain.
 
@@ -344,7 +344,7 @@ Reading from Origins of the American Indians, pages 60 and 61, again  *[[39:57](
 
 <div class="reading">
 
-Reading from View of the Hebrews, page 234, Zechariah 8  *[[2:04:58](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7498s)]*
+Reading from View of the Hebrews, page 234, Zechariah 8  *[[2:04:39](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7479s)]*
 
 > In chapter 8 are predictions of the same final restoration of that people. After predicting God's great jealousy and fury on behalf of his people, he says, I am returned unto Zion, and will dwell in the midst of Jerusalem: and Jerusalem shall be called a city of truth; and the mountain of the Lord of hosts the holy mountain. … verse 7: Thus saith the Lord of hosts; Behold, I will save my people from the east country, and from the west country. By the west country here we must suppose is meant America. None were saved from any west country at the time of the restoration from Babylon. This shows then that the thing predicted was distinct from and future of that event.
 
@@ -357,35 +357,35 @@ Reading from View of the Hebrews, page 234, Zechariah 8  *[[2:04:58](https://www
 </div>
 
 
-**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[2:09:07](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7747s)]*
+**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[2:09:47](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7787s)]*
 
 > <sup>[32](/bible/ezekiel/20#v32)</sup> And that which cometh into your mind shall not be at all, that ye say, We will be as the heathen, as the families of the countries, to serve wood and stone.
 
 - You have to get the fundamental point of these books to build the vision in your spirit, so when the scriptures come out the faith expounds on it. We will be as the heathen: we began assimilating in Babylon. We'll be as white folks, Americans, Chinese, Egyptian, African, anything but Israel. That integration mindset has been around since time immemorial, and in America it's a reinforced habit.
 
 
-**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[2:10:20](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7820s)]*
+**[Ezekiel 25:8](/bible/ezekiel/25#v8)**  *[[2:10:44](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7844s)]*
 
 > <sup>[8](/bible/ezekiel/25#v8)</sup> Thus saith the Lord God; Because that Moab and Seir do say, Behold, the house of Judah is like unto all the heathen;
 
 - The house of Judah is like unto all the heathen. In the Maccabees we became the Greeks; then Roman-minded, Babylonian, Assyrian, Persian, American, Spanish and Portuguese-minded: everything but Israel.
 
 
-**[Galatians 2:9](/bible/galatians/2#v9)**  *[[2:11:48](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7908s)]*
+**[Galatians 2:9](/bible/galatians/2#v9)**  *[[2:12:35](https://www.youtube.com/watch?v=8pvHpliydFQ&t=7955s)]*
 
 > <sup>[9](/bible/galatians/2#v9)</sup> And when James, Cephas, and John, who seemed to be pillars, perceived the grace that was given unto me, they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision.
 
 - Christians will get mad. If they ain't mad, we ain't doing our job. Paul and Barnabas were commissioned to go to our heathen-minded brothers of Ezekiel 20, while James, Cephas and John went to the circumcision, the Israelites in the land.
 
 
-**[Galatians 3:8](/bible/galatians/3#v8)**  *[[2:13:28](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8008s)]*
+**[Galatians 3:8](/bible/galatians/3#v8)**  *[[2:13:23](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8003s)]*
 
 > <sup>[8](/bible/galatians/3#v8)</sup> And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed.
 
 - God would justify the heathen through faith, preached before unto Abraham: in thee shall all nations be blessed. If I don't go to it, they'll say I'm avoiding it.
 
 
-**[Genesis 17:6](/bible/genesis/17#v6)**  *[[2:14:08](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8048s)]*
+**[Genesis 17:6](/bible/genesis/17#v6)**  *[[2:15:13](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8113s)]*
 
 > <sup>[6](/bible/genesis/17#v6)</sup> And I will make thee exceeding fruitful, and I will make nations of thee, and kings shall come out of thee.
 
@@ -406,28 +406,28 @@ Reading from View of the Hebrews, page 234, Zechariah 8  *[[2:04:58](https://www
     And I will bless her, and give thee a son also of her: yea, I will bless her, and she shall be a mother of nations; kings of people shall be of her.
 
 
-**[Genesis 18:18](/bible/genesis/18#v18)**  *[[2:18:31](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8311s)]*
+**[Genesis 18:18](/bible/genesis/18#v18)**  *[[2:18:40](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8320s)]*
 
 > <sup>[18](/bible/genesis/18#v18)</sup> Seeing that Abraham shall surely become a great and mighty nation, and all the nations of the earth shall be blessed in him?
 
 - This is where Galatians quotes from. An officer: this history establishes the vision, for where there is no vision the people perish. When your kids come from school, debrief them and put this history back in their remembrance, because Esau is taking it away.
 
 
-**[Genesis 28:14](/bible/genesis/28#v14)**  *[[2:18:31](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8311s)]*
+**[Genesis 28:14](/bible/genesis/28#v14)**  *[[2:19:00](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8340s)]*
 
 > <sup>[14](/bible/genesis/28#v14)</sup> And thy seed shall be as the dust of the earth, and thou shalt spread abroad to the west, and to the east, and to the north, and to the south: and in thee and in thy seed shall all the families of the earth be blessed.
 
 - The same blessing passed to Jacob: spread abroad to the west, east, north and south, the four winds of heaven. In thee shall all the families of the earth be blessed, because Israel is scattered among all of them. All nations is Israel among all nations. The other nations get a blessing too: continual employment.
 
 
-**[Ezekiel 39:14](/bible/ezekiel/39#v14)**  *[[2:20:52](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8452s)]*
+**[Ezekiel 39:14](/bible/ezekiel/39#v14)**  *[[2:21:06](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8466s)]*
 
 > <sup>[14](/bible/ezekiel/39#v14)</sup> And they shall sever out men of continual employment, passing through the land to bury with the passengers those that remain upon the face of the earth, to cleanse it: after the end of seven months shall they search.
 
 - Men of continual employment: their job is to search out the bones of those who came against us and cleanse the land, sanitation. We're merciful people; we'll give you a job.
 
 
-**[Zechariah 10:6](/bible/zechariah/10#v6)**  *[[2:21:45](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8505s)]*
+**[Zechariah 10:6](/bible/zechariah/10#v6)**  *[[2:22:31](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8551s)]*
 
 > <sup>[6](/bible/zechariah/10#v6)</sup> And I will strengthen the house of Judah, and I will save the house of Joseph, and I will bring them again to place them; for I have mercy upon them: and they shall be as though I had not cast them off: for I am the Lord their God, and will hear them.
 
@@ -452,7 +452,7 @@ Reading from View of the Hebrews, page 234, Zechariah 8  *[[2:04:58](https://www
     I will bring them again also out of the land of Egypt, and gather them out of Assyria; and I will bring them into the land of Gilead and Lebanon; and place shall not be found for them.
 
 
-**[Isaiah 5:26](/bible/isaiah/5#v26)**  *[[2:23:56](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8636s)]*
+**[Isaiah 5:26](/bible/isaiah/5#v26)**  *[[2:24:20](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8660s)]*
 
 > <sup>[26](/bible/isaiah/5#v26)</sup> And he will lift up an ensign to the nations from far, and will hiss unto them from the end of the earth: and, behold, they shall come with speed swiftly:
 
@@ -461,7 +461,7 @@ Reading from View of the Hebrews, page 234, Zechariah 8  *[[2:04:58](https://www
 
 <div class="reading">
 
-Reading from View of the Hebrews, page 235, the hiss  *[[2:24:56](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8696s)]*
+Reading from View of the Hebrews, page 235, the hiss  *[[2:25:30](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8730s)]*
 
 > … in Zechariah chapter 10, verses 6 to 9, is the same event; and Ephraim is by name saved from far countries … I will hiss for them. God is represented as hissing for a people only in two texts besides this, Isaiah chapter 5, verse 26, and 7:18, in both of which passages the hiss was to call distant heathen. God's hissing in this passage then, to gather the children of Ephraim in the last days, seems to indicate his providentially calling them from a distant heathen state; and it is a mode of calling which perfectly symbolizes with the case of the American natives … a shrill … whistling.
 
@@ -470,7 +470,7 @@ Reading from View of the Hebrews, page 235, the hiss  *[[2:24:56](https://www.yo
 </div>
 
 
-**[Psalms 50:16](/bible/psalms/50#v16)**  *[[2:29:54](https://www.youtube.com/watch?v=8pvHpliydFQ&t=8994s)]*
+**[Psalms 50:16](/bible/psalms/50#v16)**  *[[2:30:32](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9032s)]*
 
 > <sup>[16](/bible/psalms/50#v16)</sup> But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth?
 
@@ -503,7 +503,7 @@ Reading from View of the Hebrews, page 235, the hiss  *[[2:24:56](https://www.yo
     Now consider this, ye that forget God, lest I tear you in pieces, and there be none to deliver.
 
 
-**[2 Esdras 2:33](/bible/2-esdras/2#v33)**  *[[2:32:15](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9135s)]*
+**[2 Esdras 2:33](/bible/2-esdras/2#v33)**  *[[2:32:49](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9169s)]*
 
 > <sup>[33](/bible/2-esdras/2#v33)</sup> I Esdras received a charge of the Lord upon the mount Oreb, that I should go unto Israel; but when I came unto them, they set me at nought, and despised the commandment of the Lord.
 
@@ -516,21 +516,21 @@ Reading from View of the Hebrews, page 235, the hiss  *[[2:24:56](https://www.yo
     And therefore I say unto you, O ye heathen, that hear and understand, look for your Shepherd, he shall give you everlasting rest; for he is nigh at hand, that shall come in the end of the world.
 
 
-**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[2:33:12](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9192s)]*
+**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[2:33:53](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9233s)]*
 
 > <sup>[9](/bible/2-esdras/6#v9)</sup> For Esau is the end of the world, and Jacob is the beginning of it that followeth.
 
 - An officer: Esau is the end of the world, not Ishmael and the Arabs; the end comes at the end of Esau's rulership, and Jacob's begins. That's the fifth world the Issacharites, the Mexicans, had in their records: the Messiah's world to come.
 
 
-**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[2:33:59](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9239s)]*
+**[Obadiah 1:21](/bible/obadiah/1#v21)**  *[[2:34:41](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9281s)]*
 
 > <sup>[21](/bible/obadiah/1#v21)</sup> And saviours shall come up on mount Zion to judge the mount of Esau; and the kingdom shall be the Lord’s.
 
 - For those who don't believe the Apocrypha: saviours shall come up on mount Zion to judge the mount of Esau, and the kingdom shall be the Lord's. Once Esau is judged, the saviours take over, the same thing as 2 Esdras 6:9.
 
 
-**[Matthew 11:29](/bible/matthew/11#v29)**  *[[2:35:37](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9337s)]*
+**[Matthew 11:29](/bible/matthew/11#v29)**  *[[2:35:51](https://www.youtube.com/watch?v=8pvHpliydFQ&t=9351s)]*
 
 > <sup>[29](/bible/matthew/11#v29)</sup> Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls.
 

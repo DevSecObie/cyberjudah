@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 
 ## Introduction
 
-*[[5:24](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=324s)]* The fourth day of the Feast of Dedication and a new moon, and the class he had planned never got taught. He spent the time motivating the men instead: the Feast of Dedication is the warriors' feast, so he opened the Maccabees on zeal for the law, answered the Christian apologists coming at the camp, and showed from the prophets and from Christ at the feast of the dedication that the holy days were never done away with. What he named the class for, Christ as Israel's last temple and the sacrifices he replaced, he reached only at the end, and he said he would do a part two.
+*[[6:14](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=374s)]* The fourth day of the Feast of Dedication and a new moon, and the class he had planned never got taught. He spent the time motivating the men instead: the Feast of Dedication is the warriors' feast, so he opened the Maccabees on zeal for the law, answered the Christian apologists coming at the camp, and showed from the prophets and from Christ at the feast of the dedication that the holy days were never done away with. What he named the class for, Christ as Israel's last temple and the sacrifices he replaced, he reached only at the end, and he said he would do a part two.
 
 ## Scriptures Opened
 
-**[1 Maccabees 2:50](/bible/1-maccabees/2#v50)**  *[[7:56](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=476s)]*
+**[1 Maccabees 2:50](/bible/1-maccabees/2#v50)**  *[[7:59](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=479s)]*
 
 > <sup>[50](/bible/1-maccabees/2#v50)</sup> Now therefore, my sons, be ye zealous for the law, and give your lives for the covenant of your fathers.
 
@@ -36,7 +36,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - They have no answers and no solutions. We have the solution.
 
 
-**[Romans 3:3-4](/bible/romans/3#v3)**  *[[8:47](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=527s)]*
+**[Romans 3:3-4](/bible/romans/3#v3)**  *[[8:48](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=528s)]*
 
 > <sup>[3](/bible/romans/3#v3)</sup> For what if some did not believe? shall their unbelief make the faith of God without effect?
 >
@@ -51,7 +51,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - We are the ones that attack. Do not feel like we are being attacked because a few Christian apologists are popping up making their little videos -- they are trying to fight back.
 
 
-**[1 Maccabees 3:25](/bible/1-maccabees/3#v25)**  *[[11:40](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=700s)]*
+**[1 Maccabees 3:25](/bible/1-maccabees/3#v25)**  *[[12:36](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=756s)]*
 
 > <sup>[25](/bible/1-maccabees/3#v25)</sup> Then began the fear of Judas and his brethren, and an exceeding great dread, to fall upon the nations round about them:
 
@@ -70,7 +70,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
     The spirit of life from God entering into them is the commandments entering into us; they stood upon their feet and great fear fell upon them which saw them.
 
 
-**[1 Maccabees 3:18](/bible/1-maccabees/3#v18)**  *[[15:00](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=900s)]*
+**[1 Maccabees 3:18](/bible/1-maccabees/3#v18)**  *[[15:31](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=931s)]*
 
 > <sup>[18](/bible/1-maccabees/3#v18)</sup> Unto whom Judas answered, It is no hard matter for many to be shut up in the hands of a few; and with the God of heaven it is all one, to deliver with a great multitude, or a small company:
 
@@ -89,7 +89,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 
 *[[21:56](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=1316s)]* **In The News: Footage on Kendrick Johnson, who was assaulted, severely beaten and hit with a stun gun** — We have not forgotten about him. Never think you have no power: if we had none they would not be fighting back against us this hard, shadowbanning us and fighting us on levels we cannot fight back on.
 
-**[Psalms 50:20-21](/bible/psalms/50#v20)**  *[[24:42](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=1482s)]*
+**[Psalms 50:20-21](/bible/psalms/50#v20)**  *[[25:14](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=1514s)]*
 
 > <sup>[20](/bible/psalms/50#v20)</sup> Thou sittest and speakest against thy brother; thou slanderest thine own mother’s son.
 >
@@ -106,7 +106,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 
 *[[29:30](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=1770s)]* **In The News: A woman's video on how she treats men** — She is angry, and some of what she says is real: a lot of brothers cannot stop, have no discipline and no business of their own, and still want to be called daddy. Our brothers lie down in their shame, and that is what she is looking at.
 
-**[2 Peter 1:4-7](/bible/2-peter/1#v4)**  *[[31:07](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=1867s)]*
+**[2 Peter 1:4-7](/bible/2-peter/1#v4)**  *[[31:49](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=1909s)]*
 
 > <sup>[4](/bible/2-peter/1#v4)</sup> Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.
 >
@@ -143,7 +143,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
     Who are Israelites: to them pertaineth the adoption, the glory, the covenants, the giving of the law, the service of God and the promises.
 
 
-**[Deuteronomy 28:17](/bible/deuteronomy/28#v17)**  *[[44:43](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=2683s)]*
+**[Deuteronomy 28:17](/bible/deuteronomy/28#v17)**  *[[45:34](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=2734s)]*
 
 > <sup>[17](/bible/deuteronomy/28#v17)</sup> Cursed shall be thy basket and thy store.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - Christianity is white supremacy and it is a curse upon us. Look at our neighborhoods. You as men have to wake the hell up and snap out of it.
 
 
-**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[48:13](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=2893s)]*
+**[Deuteronomy 28:48](/bible/deuteronomy/28#v48)**  *[[48:24](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=2904s)]*
 
 > <sup>[48](/bible/deuteronomy/28#v48)</sup> Therefore shalt thou serve thine enemies which the Lord shall send against thee, in hunger, and in thirst, and in nakedness, and in want of all things: and he shall put a yoke of iron upon thy neck, until he have destroyed thee.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - That is exactly what the sister in that video is looking at: you have to go to the white man for everything and you are still broke. Sometimes you have to play it in a video like that so they can hear it, and get a rude awakening.
 
 
-**[James 2:18](/bible/james/2#v18)**  *[[55:37](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3337s)]*
+**[James 2:18](/bible/james/2#v18)**  *[[55:27](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3327s)]*
 
 > <sup>[18](/bible/james/2#v18)</sup> Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works.
 
@@ -182,7 +182,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - One of them said I need to learn a better way to talk to the sisters. Put the video up and show me exactly how it is done, and if that is the way, I will do it. I have not seen a video yet.
 
 
-**[Jeremiah 3:25](/bible/jeremiah/3#v25)**  *[[56:19](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3379s)]*
+**[Jeremiah 3:25](/bible/jeremiah/3#v25)**  *[[56:44](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3404s)]*
 
 > <sup>[25](/bible/jeremiah/3#v25)</sup> We lie down in our shame, and our confusion covereth us: for we have sinned against the Lord our God, we and our fathers, from our youth even unto this day, and have not obeyed the voice of the Lord our God.
 
@@ -195,7 +195,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - Our people know we are the Israelites now -- everybody is talking about us, whether they are making jokes or not -- and they still lie down in their shame. You cannot run from this truth, so why are you trying to?
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:00:00](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3600s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[1:00:41](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3641s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -206,7 +206,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - I had a brother who called me about black women like that, and I have not spoken to him since. I am not your counselor; you are counselling with the wrong person.
 
 
-**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:02:56](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3776s)]*
+**[Colossians 2:8](/bible/colossians/2#v8)**  *[[1:03:07](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3787s)]*
 
 > <sup>[8](/bible/colossians/2#v8)</sup> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - They will tell you not to keep the new moon, and then slaughter turkeys by the billions for one day that has nothing to do with Jesus Christ, and tell you there is nothing wrong with being thankful. Thankful to whom?
 
 
-**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[1:04:35](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3875s)]*
+**[1 Timothy 6:20](/bible/1-timothy/6#v20)**  *[[1:05:03](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=3903s)]*
 
 > <sup>[20](/bible/1-timothy/6#v20)</sup> O Timothy, keep that which is committed to thy trust, avoiding profane and vain babblings, and oppositions of science falsely so called:
 
@@ -230,7 +230,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - Going to Africa one time showed me how the rest of the world looks at Esau. They said he is God because he has planes and all the rest of it -- and he never tells you where he got his wisdom and his knowledge from.
 
 
-**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[1:06:56](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4016s)]*
+**[Jeremiah 14:2](/bible/jeremiah/14#v2)**  *[[1:07:49](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4069s)]*
 
 > <sup>[2](/bible/jeremiah/14#v2)</sup> Judah mourneth, and the gates thereof languish; they are black unto the ground; and the cry of Jerusalem is gone up.
 
@@ -241,7 +241,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - If you want to leave, tell the truth and be honest. Do not sit up there and say you are leaving because we are teaching the wrong thing. He also said he could not see himself on the street teaching it, and I have never seen him teach.
 
 
-**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[1:07:40](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4060s)]*
+**[Lamentations 4:8](/bible/lamentations/4#v8)**  *[[1:08:20](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4100s)]*
 
 > <sup>[8](/bible/lamentations/4#v8)</sup> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
 
@@ -254,7 +254,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 
 *[[1:09:08](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4148s)]* **In The News: A street interview asking men whether they would live on a planet with all women, and the women whether they would live on one with all men** — The Christian man with the big cross had to stop and think about it, and said he would need an hour before he would regret it. That is the kind of man Christianity breeds; the women all said yes at once, which means they die, and the men said no, which means we live.
 
-**[Lamentations 5:10](/bible/lamentations/5#v10)**  *[[1:11:58](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4318s)]*
+**[Lamentations 5:10](/bible/lamentations/5#v10)**  *[[1:12:23](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4343s)]*
 
 > <sup>[10](/bible/lamentations/5#v10)</sup> Our skin was black like an oven because of the terrible famine.
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 
 *[[1:14:53](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4493s)]* **In The News: The camp's own work at a Christian conference, and a brother breaking down the twelve gates and the names of the twelve tribes** — Your pastor says there are two gates; the Bible says twelve, with the names of the twelve tribes of the children of Israel on them. They have no scriptures, no doctrine and no knowledge; all they can do is scream Jesus, and after that there is nothing. Every brother who grabs the mic brings forth the word of God.
 
-**[1 Maccabees 2:34](/bible/1-maccabees/2#v34)**  *[[1:16:59](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4619s)]*
+**[1 Maccabees 2:34](/bible/1-maccabees/2#v34)**  *[[1:17:32](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4652s)]*
 
 > <sup>[34](/bible/1-maccabees/2#v34)</sup> But they said, We will not come forth, neither will we do the king’s commandment, to profane the sabbath day.
 
@@ -282,7 +282,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - Keep applying the pressure on this earth. Do not stop, do not give up, become more temperate, more patient, more godly.
 
 
-**[2 Maccabees 7:2](/bible/2-maccabees/7#v2)**  *[[1:19:14](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4754s)]*
+**[2 Maccabees 7:2](/bible/2-maccabees/7#v2)**  *[[1:19:38](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=4778s)]*
 
 > <sup>[2](/bible/2-maccabees/7#v2)</sup> But one of them that spake first said thus, What wouldest thou ask or learn of us? we are ready to die, rather than to transgress the laws of our fathers.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - They are trying to make salvation for everybody, and that is impossible: the law was not given to everybody. Who are they being saved from? They are the ones with the nuclear weapons -- they need saving from themselves. We are the ones without hope in this world. We are the ones who need saving.
 
 
-**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:25:36](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5136s)]*
+**[Colossians 2:16-17](/bible/colossians/2#v16)**  *[[1:25:58](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5158s)]*
 
 > <sup>[16](/bible/colossians/2#v16)</sup> Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
 >
@@ -312,7 +312,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - And they still have not proved Christmas to us. We need the book, the chapter and the verse that tells you to set up a tree, put presents under it and wait on Santa Claus. We have a book, chapter and verse that says do not do it.
 
 
-**[John 10:22-23](/bible/john/10#v22)**  *[[1:27:53](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5273s)]*
+**[John 10:22-23](/bible/john/10#v22)**  *[[1:28:18](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5298s)]*
 
 > <sup>[22](/bible/john/10#v22)</sup> And it was at Jerusalem the feast of the dedication, and it was winter.
 >
@@ -335,7 +335,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
     The lame man who was healed held Peter and John and all the people ran together unto them in the porch that is called Solomon's: everybody was out there.
 
 
-**[John 10:24-36](/bible/john/10#v24)**  *[[1:31:06](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5466s)]*
+**[John 10:24-36](/bible/john/10#v24)**  *[[1:31:04](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5464s)]*
 
 > <sup>[24](/bible/john/10#v24)</sup> Then came the Jews round about him, and said unto him, How long dost thou make us to doubt? If thou be the Christ, tell us plainly.
 
@@ -380,7 +380,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 > <sup>[36](/bible/john/10#v36)</sup> Say ye of him, whom the Father hath sanctified, and sent into the world, Thou blasphemest; because I said, I am the Son of God?
 
 
-**[John 10:41-42](/bible/john/10#v41)**  *[[1:34:50](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5690s)]*
+**[John 10:41-42](/bible/john/10#v41)**  *[[1:34:55](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5695s)]*
 
 > <sup>[41](/bible/john/10#v41)</sup> And many resorted unto him, and said, John did no miracle: but all things that John spake of this man were true.
 >
@@ -393,7 +393,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - So what if some did not believe? That does not make the truth of God of none effect. Let God be true and every man a liar.
 
 
-**[John 2:19-21](/bible/john/2#v19)**  *[[1:35:42](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5742s)]*
+**[John 2:19-21](/bible/john/2#v19)**  *[[1:36:24](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5784s)]*
 
 > <sup>[19](/bible/john/2#v19)</sup> Jesus answered and said unto them, Destroy this temple, and in three days I will raise it up.
 >
@@ -410,7 +410,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - The sacrifices were a shadow of things to come. A shadow -- you see it and then it is gone. It was already foretold that Christ was to come.
 
 
-**[Isaiah 53:10](/bible/isaiah/53#v10)**  *[[1:36:36](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5796s)]*
+**[Isaiah 53:10](/bible/isaiah/53#v10)**  *[[1:37:22](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5842s)]*
 
 > <sup>[10](/bible/isaiah/53#v10)</sup> Yet it pleased the Lord to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the Lord shall prosper in his hand.
 
@@ -421,7 +421,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - He shall see his seed, he shall prolong his days. It was written before it happened, so the sacrifice system always had its end in it.
 
 
-**[1 Peter 2:4-5](/bible/1-peter/2#v4)**  *[[1:38:27](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5907s)]*
+**[1 Peter 2:4-5](/bible/1-peter/2#v4)**  *[[1:38:58](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=5938s)]*
 
 > <sup>[4](/bible/1-peter/2#v4)</sup> To whom coming, as unto a living stone, disallowed indeed of men, but chosen of God, and precious,
 >
@@ -440,7 +440,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - These are the same Israelites we established earlier -- the ones in Galatia and Cappadocia, the chosen, the peculiar people, the royal priesthood. This is light work. Why will they not read it?
 
 
-**[Isaiah 66:23](/bible/isaiah/66#v23)**  *[[1:41:42](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6102s)]*
+**[Isaiah 66:23](/bible/isaiah/66#v23)**  *[[1:41:33](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6093s)]*
 
 > <sup>[23](/bible/isaiah/66#v23)</sup> And it shall come to pass, that from one new moon to another, and from one sabbath to another, shall all flesh come to worship before me, saith the Lord.
 
@@ -451,7 +451,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - All flesh means everybody. You heathen are going to keep the new moon and the Sabbath too. You want the kingdom so badly, and you are fighting against everything the kingdom stands for and against the people of God.
 
 
-**[Matthew 15:22-27](/bible/matthew/15#v22)**  *[[1:47:10](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6430s)]*
+**[Matthew 15:22-27](/bible/matthew/15#v22)**  *[[1:47:30](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6450s)]*
 
 > <sup>[22](/bible/matthew/15#v22)</sup> And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou Son of David; my daughter is grievously vexed with a devil.
 >
@@ -478,7 +478,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - The nations are not coming to us like that. You are not telling us we are the masters, you are not telling us we are the sons and daughters of the living God; you are calling us porch monkeys and everything else, and you hate our guts. Stop cursing the Israelites: bless us and you are blessed, curse us and you are cursed.
 
 
-**[Leviticus 23:22](/bible/leviticus/23#v22)**  *[[1:52:38](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6758s)]*
+**[Leviticus 23:22](/bible/leviticus/23#v22)**  *[[1:52:34](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6754s)]*
 
 > <sup>[22](/bible/leviticus/23#v22)</sup> And when ye reap the harvest of your land, thou shalt not make clean riddance of the corners of thy field when thou reapest, neither shalt thou gather any gleaning of thy harvest: thou shalt leave them unto the poor, and to the stranger: I am the Lord your God.
 
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - The harvest is the bread, and the bread and the kingdom are for us. The gleanings are for the strangers -- for the ones who come saying truth, Lord, and are ready to serve.
 
 
-**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[1:53:22](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6802s)]*
+**[Obadiah 1:5-6](/bible/obadiah/1#v5)**  *[[1:53:31](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6811s)]*
 
 > <sup>[5](/bible/obadiah/1#v5)</sup> If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes?
 >
@@ -502,7 +502,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - How are the things of Esau searched out, how are his hidden things sought up -- all the policies, all the plans, all the things he has. The Lord told us how he gets stopped.
 
 
-**[Isaiah 14:2](/bible/isaiah/14#v2)**  *[[1:56:24](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=6984s)]*
+**[Isaiah 14:2](/bible/isaiah/14#v2)**  *[[1:56:47](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7007s)]*
 
 > <sup>[2](/bible/isaiah/14#v2)</sup> And the people shall take them, and bring them to their place: and the house of Israel shall possess them in the land of the Lord for servants and handmaids: and they shall take them captives, whose captives they were; and they shall rule over their oppressors.
 
@@ -513,7 +513,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - Esau does not want to do this. He is not letting his kingdom go -- and you black Christians are fighting for his kingdom. You are fighting for the wrong kingdom; fight for the kingdom of God.
 
 
-**[Revelation 22:14](/bible/revelation/22#v14)**  *[[2:00:03](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7203s)]*
+**[Revelation 22:14](/bible/revelation/22#v14)**  *[[2:00:44](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7244s)]*
 
 > <sup>[14](/bible/revelation/22#v14)</sup> Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.
 
@@ -524,7 +524,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 - Without are dogs. If you want in, humble yourself: we are your masters, we are the children of God, and you cleave to us as servants and handmaids. Start blessing us.
 
 
-**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[2:01:35](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7295s)]*
+**[1 Corinthians 11:23-30](/bible/1-corinthians/11#v23)**  *[[2:02:29](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7349s)]*
 
 > <sup>[23](/bible/1-corinthians/11#v23)</sup> For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread:
 >
@@ -554,7 +554,7 @@ tags: ["IUIC in the ClassRoom", "christ", "passover-feasts", "purpose", "sabbath
 
 ## In Closing
 
-*[[1:59:23](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7163s)]* I did not get into the class, so there will be a part two. I wanted to motivate the men for all the work you have been doing, so keep the press going -- full court press. We are not on defense mode; we have been the ones attacking, they tried to fight back, and they are losing terribly. They acknowledge us: if I were winning a fight and at the top, I would not acknowledge the people at the bottom, and these folks with millions of followers have to come all the way down to where we are, because we are making noise. This high holy day is for you and this new month is for you, and all of it is a sign of our Lord and his coming. Shalom. Happy new moon. Happy Feast of Dedication.
+*[[2:02:29](https://www.youtube.com/watch?v=VfOy8UOCtHc&t=7349s)]* I did not get into the class, so there will be a part two. I wanted to motivate the men for all the work you have been doing, so keep the press going -- full court press. We are not on defense mode; we have been the ones attacking, they tried to fight back, and they are losing terribly. They acknowledge us: if I were winning a fight and at the top, I would not acknowledge the people at the bottom, and these folks with millions of followers have to come all the way down to where we are, because we are making noise. This high holy day is for you and this new month is for you, and all of it is a sign of our Lord and his coming. Shalom. Happy new moon. Happy Feast of Dedication.
 
 ## Announcements & References
 

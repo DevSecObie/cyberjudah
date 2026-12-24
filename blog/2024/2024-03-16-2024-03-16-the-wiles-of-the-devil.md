@@ -21,11 +21,11 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 
 ## Scriptures Opened
 
-*[[10:32](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=632s)]* **The wiles of the devil** — The topic I'm going to touch on today is the wiles of the devil. Who is the devil? I'm going to start off there.
+*[[10:36](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=636s)]* **The wiles of the devil** — The topic I'm going to touch on today is the wiles of the devil. Who is the devil? I'm going to start off there.
 
-*[[12:31](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=751s)]* The word devil mean deceiver. So when the brother said the white man is a devil, yes, the white man is a devil. The white man have deceive the world, deceive everybody in the world. But I want to give you all some precept to substantiate what is said.
+*[[12:35](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=755s)]* The word devil mean deceiver. So when the brother said the white man is a devil, yes, the white man is a devil. The white man have deceive the world, deceive everybody in the world. But I want to give you all some precept to substantiate what is said.
 
-**[Job 1:6-7](/bible/job/1#v6)**  *[[13:19](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=799s)]*
+**[Job 1:6-7](/bible/job/1#v6)**  *[[13:21](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=801s)]*
 
 > <sup>[6](/bible/job/1#v6)</sup> Now there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - From going to and fro in the earth, and from walking up and down in it: So that's Satan job, to go to and fro from the heavens to the earth, and walking up and down in this earth doing what? Tempting man, to destroy man's souls.
 
 
-**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[15:31](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=931s)]*
+**[2 Thessalonians 2:9](/bible/2-thessalonians/2#v9)**  *[[15:33](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=933s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
@@ -69,7 +69,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - and upon his heads the name of blasphemy: So in this man mouth is blasphemy, is what? It's lies. Remember the word devil mean what? Deceiver. So this man is lies.
 
 
-**[Revelation 13:4-7](/bible/revelation/13#v4)**  *[[22:18](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=1338s)]*
+**[Revelation 13:4-7](/bible/revelation/13#v4)**  *[[22:19](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=1339s)]*
 
 > <sup>[4](/bible/revelation/13#v4)</sup> And they worshipped the dragon which gave power unto the beast: and they worshipped the beast, saying, Who is like unto the beast? who is able to make war with him?
 
@@ -96,14 +96,14 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - and power was given him over all kindreds, and tongues, and nations: So process of elimination. Who is ruling all nations and tongues and people today? Is it the Chinese? Is it the Ethiopians? Is it the Arabs? Is it the Japanese? Is it the Haitians? When you check it, the only person is ruling all nations is the European nations and America. The white man is the one that's ruling all nations. You better don't speak against America. America and the European Union, they will take you out.
 
 
-**[Job 9:24](/bible/job/9#v24)**  *[[32:39](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=1959s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[32:41](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=1961s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked: So who is ruling all nations and tongues and people? The wicked. Who is the wicked? The so-called white man. I know some white people online right now, they're like, no, you a racist. I'm reading thus says the Lord, man.
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[34:21](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=2061s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[34:23](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=2063s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -116,7 +116,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - And the great dragon was cast out: So the Bible says in the future there going to be war, and not just Esau, the physical counterpart, going to be cast down, but also that spiritual demon himself going to be cast down, him and his children, from ruling this earth. The white man is not God. The white man is the devil. The Bible call him and his children by the same term, deceiver, adversary, because his children is our adversary and his children is also deceivers.
 
 
-**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[43:25](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=2605s)]*
+**[1 Peter 5:8](/bible/1-peter/5#v8)**  *[[43:56](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=2636s)]*
 
 > <sup>[8](/bible/1-peter/5#v8)</sup> Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:
 
@@ -127,7 +127,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - as a roaring lion, walketh about, seeking whom he may devour: Remember what he said in Job: I'm walking to and fro in the earth and up and down in it. Satan's job is to walk up and down in the earth, seeking whom he may devour. He is here to destroy us. His job is to destroy us through our own lust. But he's not coming to you with pork, unless that's one of your heavy demon.
 
 
-**[Matthew 26:38-41](/bible/matthew/26#v38)**  *[[49:18](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=2958s)]*
+**[Matthew 26:38-41](/bible/matthew/26#v38)**  *[[49:49](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=2989s)]*
 
 > <sup>[38](/bible/matthew/26#v38)</sup> Then saith he unto them, My soul is exceeding sorrowful, even unto death: tarry ye here, and watch with me.
 
@@ -144,7 +144,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - Watch and pray, that ye enter not into temptation: So he says, watch, I need you to be vigilant. Watch and pray. Why? Lest Satan come and destroy you. But I don't want you all to think that is just the white man is the children of Satan. Some of you all in IUIC is the children of Satan too. Remember what the scripture said: whosoever committed sin is of the devil. What did Christ call the Pharisees? He said you have the devil your father. So anyone of you brothers and sisters that's living in a life of sin, guess what, you are also the children of Satan, until you repent.
 
 
-**[Isaiah 59:15](/bible/isaiah/59#v15)**  *[[53:00](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3180s)]*
+**[Isaiah 59:15](/bible/isaiah/59#v15)**  *[[53:29](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3209s)]*
 
 > <sup>[15](/bible/isaiah/59#v15)</sup> Yea, truth faileth; and he that departeth from evil maketh himself a prey: and the Lord saw it, and it displeased him that there was no judgment.
 
@@ -162,11 +162,11 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - that ye may be able to stand against the wiles of the devil: When the spiritual demon attacking you, he use people to attack you. The person that might be coming at you, guess what, Satan in him. How did Christ get betrayed? Satan enter into who? Judas. The way how that spiritual demon operate, he use people around you. The whole armor of God is faith, hope, the commandments, the shield, all of these things you got to put on to stand against Satan, and it's all spiritual. That armor that you putting on is you building yourself up in these scriptures. That's what's going to protect you when Satan come for you.
 
 
-*[[57:41](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3461s)]* **Wiles** — What is the word wiles? Can you pull up the definition of the word wiles? So the word wiles of the devil, it goes into his trickery. It goes into his beguiling. It goes into the traps that he got set up for us. So the Bible says if you want to be able to stand against the wiles of the devil, you got to put on the whole armor of God, otherwise you ain't going to be able to stand. That's the wiles of the devil, meaning he comes in ways where you don't see him coming. By the time you see him, it's too late. He up in your face.
+*[[57:36](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3456s)]* **Wiles** — What is the word wiles? Can you pull up the definition of the word wiles? So the word wiles of the devil, it goes into his trickery. It goes into his beguiling. It goes into the traps that he got set up for us. So the Bible says if you want to be able to stand against the wiles of the devil, you got to put on the whole armor of God, otherwise you ain't going to be able to stand. That's the wiles of the devil, meaning he comes in ways where you don't see him coming. By the time you see him, it's too late. He up in your face.
 
-*[[1:00:30](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3630s)]* Satan going to come. He ain't coming to you with pork no more. He coming to you with hatred, envy, knowledge, lust, the lust you got in yourselves, preeminence, unforgiving, you don't want to forgive somebody, bitterness. His job is to bring these things real slick and to entrap you with it. The bitterness could come from correction, because correction hurt. Because what does happen? Satan will come and whisper in your ears: they don't like you, they hate you. Satan going to whisper in your ears evil thoughts, and now it's up to you whether you got the armor on.
+*[[1:00:24](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3624s)]* Satan going to come. He ain't coming to you with pork no more. He coming to you with hatred, envy, knowledge, lust, the lust you got in yourselves, preeminence, unforgiving, you don't want to forgive somebody, bitterness. His job is to bring these things real slick and to entrap you with it. The bitterness could come from correction, because correction hurt. Because what does happen? Satan will come and whisper in your ears: they don't like you, they hate you. Satan going to whisper in your ears evil thoughts, and now it's up to you whether you got the armor on.
 
-**[2 Corinthians 2:10-11](/bible/2-corinthians/2#v10)**  *[[1:03:31](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3811s)]*
+**[2 Corinthians 2:10-11](/bible/2-corinthians/2#v10)**  *[[1:03:50](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=3830s)]*
 
 > <sup>[10](/bible/2-corinthians/2#v10)</sup> To whom ye forgive any thing, I forgive also: for if I forgave any thing, to whom I forgave it, for your sakes forgave I it in the person of Christ;
 
@@ -181,9 +181,9 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - Lest Satan should get an advantage of us: For him to have an advantage of us is that you got to be aware of his devices. You don't allow him to play with your emotion. You don't show that person no forgiveness, guess what, Satan ain't going to show you no forgiveness. Now let me tell all of you brothers and sisters that mess up, some of you all did some stuff and you all come back amongst us: listen, we don't hold that against you. Once you repent of that, we forget about it. Don't allow Satan to mess with your head. You fall, just get back up and come harder. You made a mistake, you repent of it, forget about it.
 
 
-*[[1:14:10](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4450s)]* So we are dealing with the Satan devices. Satan ain't coming no regular way no more, especially you brothers that been in here long. As we adapt, he adapt: oh, these dudes getting they on point, now I got to adapt. Satan going to adapt to attack more efficient, cuz his job is to destroy souls.
+*[[1:14:48](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4488s)]* So we are dealing with the Satan devices. Satan ain't coming no regular way no more, especially you brothers that been in here long. As we adapt, he adapt: oh, these dudes getting they on point, now I got to adapt. Satan going to adapt to attack more efficient, cuz his job is to destroy souls.
 
-**[Sirach 25:24](/bible/sirach/25#v24)**  *[[1:16:09](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4569s)]*
+**[Sirach 25:24](/bible/sirach/25#v24)**  *[[1:16:17](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4577s)]*
 
 > <sup>[24](/bible/sirach/25#v24)</sup> Of the woman came the beginning of sin, and through her we all die.
 
@@ -192,7 +192,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - and through her we all die: Through Eve we all die. So yes sisters, sin came through y'all. You all was the downfall of mankind.
 
 
-**[1 Timothy 2:12-14](/bible/1-timothy/2#v12)**  *[[1:17:00](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4620s)]*
+**[1 Timothy 2:12-14](/bible/1-timothy/2#v12)**  *[[1:17:23](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4643s)]*
 
 > <sup>[12](/bible/1-timothy/2#v12)</sup> But I suffer not a woman to teach, nor to usurp authority over the man, but to be in silence.
 
@@ -209,7 +209,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - but the woman being deceived was in the transgression: She was deceived, the woman. That's what it says: from the woman was the beginning of sin, and through her we all die.
 
 
-**[Genesis 3:1-3](/bible/genesis/3#v1)**  *[[1:19:54](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4794s)]*
+**[Genesis 3:1-3](/bible/genesis/3#v1)**  *[[1:19:56](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=4796s)]*
 
 > <sup>[1](/bible/genesis/3#v1)</sup> Now the serpent was more subtil than any beast of the field which the Lord God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden?
 
@@ -246,14 +246,14 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - But of the fruit of the tree which is in the midst of the garden: So what's that tree that was in the midst of the garden that God command her not to eat of? Remember, we read early on that God formed that crooked serpent. He created him crooked. That's how he was created.
 
 
-**[Genesis 2:9](/bible/genesis/2#v9)**  *[[1:28:47](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=5327s)]*
+**[Genesis 2:9](/bible/genesis/2#v9)**  *[[1:29:00](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=5340s)]*
 
 > <sup>[9](/bible/genesis/2#v9)</sup> And out of the ground made the Lord God to grow every tree that is pleasant to the sight and good for food; the tree of life also in the midst of the garden, and the tree of knowledge of good and evil.
 
 - and the tree of knowledge of good and evil: That's Satan, that crooked serpent. The knowledge, not a apple. Knowledge of evil. Satan understood good and he understood evil too. That's how God created Satan. He had good in him and he had evil also. So God says don't mess with Satan, don't learn no knowledge from him. It's not an apple tree. It's an angel that was transformed into a messenger of light. So who had the knowledge of evil that was in the garden? The serpent, Satan.
 
 
-**[Genesis 3:3-8](/bible/genesis/3#v3)**  *[[1:30:58](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=5458s)]*
+**[Genesis 3:3-8](/bible/genesis/3#v3)**  *[[1:31:06](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=5466s)]*
 
 > <sup>[3](/bible/genesis/3#v3)</sup> But of the fruit of the tree which is in the midst of the garden, God hath said, Ye shall not eat of it, neither shall ye touch it, lest ye die.
 
@@ -361,7 +361,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - and he shall rule over thee: So brothers, God command you to rule your woman, and when I say rule I don't mean be abusive, beat her, call her names, degrade her. When it says rule, it mean to command her, it mean to protect her, it mean to provide for her. It mean to guide her in the scriptures, teach her and present her right before God. That's what it mean to rule her. Your woman should not be ruling you. If you sisters hear that scripture and you like, I don't want no man to rule me, you got the devil on you. Satan have deceived you.
 
 
-**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[2:06:37](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=7597s)]*
+**[2 Corinthians 11:3-4](/bible/2-corinthians/11#v3)**  *[[2:06:42](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=7602s)]*
 
 > <sup>[3](/bible/2-corinthians/11#v3)</sup> But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ.
 
@@ -378,7 +378,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - ye might well bear with him: The way we bear with them is correct them in the scriptures.
 
 
-**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[2:11:10](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=7870s)]*
+**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[2:11:27](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=7887s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -391,7 +391,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - God shall send them strong delusion, that they should believe a lie: So God have sent a strong delusion on the earth. That's why a lot of your mothers, your fathers and all of them is in the Christian church, and they bow down and worship the white image of Christ and follow Christianity. They believe that lie, and there's nothing you could tell them.
 
 
-*[[2:13:51](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8031s)]* When Satan come at you, whatever you go through is to make you better and stronger. It's a test. If you fall and you fall out of the truth, you lost. If you fall and you get up back and keep fighting, you good. Is the Lord testing you, testing your faith, proving you to see if you worthy of the kingdom of heaven. You got lust in you, guess what, Satan going to come and test you on that lust to see if you going to give in.
+*[[2:13:55](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8035s)]* When Satan come at you, whatever you go through is to make you better and stronger. It's a test. If you fall and you fall out of the truth, you lost. If you fall and you get up back and keep fighting, you good. Is the Lord testing you, testing your faith, proving you to see if you worthy of the kingdom of heaven. You got lust in you, guess what, Satan going to come and test you on that lust to see if you going to give in.
 
 **[James 1:2-3](/bible/james/1#v2)**  *[[2:18:48](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8328s)]*
 
@@ -400,7 +400,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 > <sup>[3](/bible/james/1#v3)</sup> Knowing this, that the trying of your faith worketh patience.
 
 
-**[1 Peter 4:12-13](/bible/1-peter/4#v12)**  *[[2:19:18](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8358s)]*
+**[1 Peter 4:12-13](/bible/1-peter/4#v12)**  *[[2:19:23](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8363s)]*
 
 > <sup>[12](/bible/1-peter/4#v12)</sup> Beloved, think it not strange concerning the fiery trial which is to try you, as though some strange thing happened unto you:
 
@@ -409,7 +409,7 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 > <sup>[13](/bible/1-peter/4#v13)</sup> But rejoice, inasmuch as ye are partakers of Christ’s sufferings; that, when his glory shall be revealed, ye may be glad also with exceeding joy.
 
 
-**[Luke 4:2-13](/bible/luke/4#v2)**  *[[2:22:35](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8555s)]*
+**[Luke 4:2-13](/bible/luke/4#v2)**  *[[2:22:58](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=8578s)]*
 
 > <sup>[2](/bible/luke/4#v2)</sup> Being forty days tempted of the devil. And in those days he did eat nothing: and when they were ended, he afterward hungered.
 
@@ -478,28 +478,28 @@ tags: ["IUIC in the ClassRoom", "angels", "deceit", "mercy", "satan", "women"]
 - And when the devil had ended all the temptation, he departed from him for a season: Because that's what he was doing, tempting the Lord. He left for a season, then he came back. So that's twofold right there.
 
 
-**[1 Corinthians 8:1](/bible/1-corinthians/8#v1)**  *[[2:36:43](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9403s)]*
+**[1 Corinthians 8:1](/bible/1-corinthians/8#v1)**  *[[2:36:49](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9409s)]*
 
 > <sup>[1](/bible/1-corinthians/8#v1)</sup> Now as touching things offered unto idols, we know that we all have knowledge. Knowledge puffeth up, but charity edifieth.
 
 - Knowledge puffeth up, but charity edifieth: Now in gaining in this truth, brothers, Satan going to come at you in different way. One of the wiles of the devil is knowledge. Remember I touching that early on. The scripture says that knowledge, it going to puff you up. So brothers, you come into this truth, you start learning this knowledge, don't get puffed up.
 
 
-**[Galatians 5:26](/bible/galatians/5#v26)**  *[[2:37:34](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9454s)]*
+**[Galatians 5:26](/bible/galatians/5#v26)**  *[[2:37:36](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9456s)]*
 
 > <sup>[26](/bible/galatians/5#v26)</sup> Let us not be desirous of vain glory, provoking one another, envying one another.
 
 - Let us not be desirous of vain glory, provoking one another, envying one another: The Bible says don't be desirous of vain glory. That's one of the wiles of the devil, where Satan could come at you and destroy you. You see a brother get a gift and you envy him, because you want to be the main man. Vain glory have destroyed a lot of brothers in this truth, man. You want to be the man. You want to be the one in charge. You want everybody look at me, look at me.
 
 
-**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[2:38:31](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9511s)]*
+**[1 Timothy 3:6](/bible/1-timothy/3#v6)**  *[[2:38:34](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9514s)]*
 
 > <sup>[6](/bible/1-timothy/3#v6)</sup> Not a novice, lest being lifted up with pride he fall into the condemnation of the devil.
 
 - Not a novice, lest being lifted up with pride he fall into the condemnation of the devil: A novice is a beginner. You young brothers that just came into this truth, y'all better be very mindful. You fall into the wiles of the devil. The devil come and deceive you. The devil play with your mind. Knowledge puff you up. You start thinking more than you are to think of about yourself. You young brothers, you all need to stay humble in this truth. Never exalt yourself. Stay humble and the Most High going to lift you up in time, because the devil know how to mess with people mind.
 
 
-*[[2:41:20](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9680s)]* This is what a lot of you all do. A lot of brothers, they cannot take when somebody tell them, brother, that was a good class, brother, that was some good teaching. Sometime some of you brothers, when people exalt you, that stuff go to your head and you thinking like, yo, I'm so great. It got to be more like, yo, all praises to the Most High, cuz the Most High put that spirit. If you got the spirit of prophecy, guess what, God put that spirit on you in order for you to edify the people. Whatever gift God gave you, it's not for you. It's to build the nation of Israel. That's what you men don't understand.
+*[[2:41:23](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9683s)]* This is what a lot of you all do. A lot of brothers, they cannot take when somebody tell them, brother, that was a good class, brother, that was some good teaching. Sometime some of you brothers, when people exalt you, that stuff go to your head and you thinking like, yo, I'm so great. It got to be more like, yo, all praises to the Most High, cuz the Most High put that spirit. If you got the spirit of prophecy, guess what, God put that spirit on you in order for you to edify the people. Whatever gift God gave you, it's not for you. It's to build the nation of Israel. That's what you men don't understand.
 
 *[[2:43:25](https://www.youtube.com/watch?v=LdVQoOgHRoM&t=9805s)]* **In The News: A clip from The Devil's Advocate: "You're a star. ... Definitely my favorite sin."** — So vanity is vain glory. I'm showing you all, people going to come and whisper things in your all ears. I saw Uzziah got taken out like that. All of you all used to praise him: we love you, Uzziah, we love your teaching. Satan got up in his head and really make him think he's on our level, he's on the deacon's level and the bishop's level: I'm leaving and going and do my own thing.
 

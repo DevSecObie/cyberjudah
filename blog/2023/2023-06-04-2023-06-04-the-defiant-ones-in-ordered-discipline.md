@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "pride", "substance-abuse"]
 
 ## Introduction
 
-*[[7:46](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=466s)]* All praise to the Most High in the Son, Jesus the Christ. Deacon Yoshua particularly hit on something: he pulled one particular word and he spoke about the dangers of mediocrity, and I think that's a great segue to deal in the class that I want to bring up. We will be claiming this time slot and airwaves for the Most High, for his purpose of waking up the 12 tribes of Israel. The name of today's class is The Defiant Ones In Ordered Discipline. Now when people hear that term defiant, in some circles there's some negative connotations to that, because another word for defiant is to be a rebel. But the defiance that we're talking about here is the righteousness of the Most High. I'm talking about a stern discipline type of defiance, where you are not swayed by the shenanigans of evil, by the temptations of the wicked. You're being defiant against evil, you're being defiant against temptations, you're being defiant against slothfulness. Mediocrity has no seat, has no chair in the nation of Israel. Let me show you two different levels of defiant. Let me get the Negro side of defiant first.
+*[[7:41](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=461s)]* All praise to the Most High in the Son, Jesus the Christ. Deacon Yoshua particularly hit on something: he pulled one particular word and he spoke about the dangers of mediocrity, and I think that's a great segue to deal in the class that I want to bring up. We will be claiming this time slot and airwaves for the Most High, for his purpose of waking up the 12 tribes of Israel. The name of today's class is The Defiant Ones In Ordered Discipline. Now when people hear that term defiant, in some circles there's some negative connotations to that, because another word for defiant is to be a rebel. But the defiance that we're talking about here is the righteousness of the Most High. I'm talking about a stern discipline type of defiance, where you are not swayed by the shenanigans of evil, by the temptations of the wicked. You're being defiant against evil, you're being defiant against temptations, you're being defiant against slothfulness. Mediocrity has no seat, has no chair in the nation of Israel. Let me show you two different levels of defiant. Let me get the Negro side of defiant first.
 
 ## Scriptures Opened
 
@@ -40,14 +40,14 @@ tags: ["IUIC in the ClassRoom", "discipline", "pride", "substance-abuse"]
 - An heart that deviseth wicked imaginations: Any of us could be wrong, any of us could mess up, any of us can make mistakes. Brothers and sisters, repent, and then you don't have to go down a hole coming up with another lie to cover up another lie. My prayer is there for all of Israel to repent. I have no ill bone against anybody, because they are my people.
 
 
-**[Micah 4:10](/bible/micah/4#v10)**  *[[17:24](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1044s)]*
+**[Micah 4:10](/bible/micah/4#v10)**  *[[18:57](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1137s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
 - Be in pain, and labour to bring forth, O daughter of Zion: This is the right side of being defiant in the face of terrorism and in the face of our enemies that seek to set us back. Be in pain, meaning that it's not comfortable to go against the grain of wickedness. It takes real work to stand up in the face of tyranny.
 
 
-**[Psalms 94:16](/bible/psalms/94#v16)**  *[[19:06](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1146s)]*
+**[Psalms 94:16](/bible/psalms/94#v16)**  *[[19:43](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1183s)]*
 
 > <sup>[16](/bible/psalms/94#v16)</sup> Who will rise up for me against the evildoers? or who will stand up for me against the workers of iniquity?
 
@@ -62,7 +62,7 @@ tags: ["IUIC in the ClassRoom", "discipline", "pride", "substance-abuse"]
 
 <div class="reading">
 
-Reading from Determination, the definition, on screen  *[[23:44](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1424s)]*
+Reading from Determination, the definition, on screen  *[[26:10](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1570s)]*
 
 > Determination: firmness of purpose.
 
@@ -79,16 +79,16 @@ Reading from Determination, the definition, on screen  *[[23:44](https://www.you
 </div>
 
 
-**[Titus 1:5](/bible/titus/1#v5)**  *[[29:32](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1772s)]*
+**[Titus 1:5](/bible/titus/1#v5)**  *[[30:05](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1805s)]*
 
 > <sup>[5](/bible/titus/1#v5)</sup> For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:
 
 - That thou shouldest set in order the things that are wanting: Determination itself comes from an action that is deemed necessary. Order had to be set up in the areas where Paul has sent Titus. What's lacking: what's needed, what's necessary in these towns, in these cities, in these countries where we travel. And once we establish what is necessary, then there must be a determination to make sure that the needs get met. We cannot be playing with bullcrap while we got work to do.
 
 
-*[[31:13](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1873s)]* **Hard times create strong men** — We had a time period where we had the kingdom, but we got comfortable, we got relaxed, and like the scriptures say, Jacob kicked and wax fat. While Pharaoh was putting us in them pits and making us build, we was brother to brother then, because hard times create strong men. Strong men create good times. When it brought on the good times, that's when we went to sleep. We forgot the rock that brought us. Good times created weak men: our homes were destroyed, our families were destroyed, boys are growing up with no fathers, drugs is all in our communities. Weak men create hard times, and the hard times is what's going to make you wake up. Through all of those different parts of this circle, we should have always maintained a level of discipline, because there's always a force that's always trying to destroy us. That's the lesson: always be defiant, always be on guard, always watch.
+*[[33:04](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=1984s)]* **Hard times create strong men** — We had a time period where we had the kingdom, but we got comfortable, we got relaxed, and like the scriptures say, Jacob kicked and wax fat. While Pharaoh was putting us in them pits and making us build, we was brother to brother then, because hard times create strong men. Strong men create good times. When it brought on the good times, that's when we went to sleep. We forgot the rock that brought us. Good times created weak men: our homes were destroyed, our families were destroyed, boys are growing up with no fathers, drugs is all in our communities. Weak men create hard times, and the hard times is what's going to make you wake up. Through all of those different parts of this circle, we should have always maintained a level of discipline, because there's always a force that's always trying to destroy us. That's the lesson: always be defiant, always be on guard, always watch.
 
-**[Micah 4:10](/bible/micah/4#v10)**  *[[38:22](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2302s)]*
+**[Micah 4:10](/bible/micah/4#v10)**  *[[39:32](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2372s)]*
 
 > <sup>[10](/bible/micah/4#v10)</sup> Be in pain, and labour to bring forth, O daughter of Zion, like a woman in travail: for now shalt thou go forth out of the city, and thou shalt dwell in the field, and thou shalt go even to Babylon; there shalt thou be delivered; there the Lord shall redeem thee from the hand of thine enemies.
 
@@ -101,25 +101,25 @@ Reading from Determination, the definition, on screen  *[[23:44](https://www.you
 - There the LORD shall redeem thee from the hand of thine enemies: When we came out of the Babylonian captivity, we went under Persia in captivity again, then after Persia, Greece, then after Greece, Rome. So that's not the deliverance that we read in here. From all our enemies. When we get out of this captivity here, that's it. Hold that line.
 
 
-*[[44:09](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2649s)]* We must begin a system of organized thinking that supports the actions and results of beneficial changes that actually corrects decades, perhaps centuries, of irresponsible negligence, which is exactly why we suffer the things that we suffer today. When we went to sleep, that's when the grass grew up under our feet, the grass of wickedness.
+*[[44:44](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2684s)]* We must begin a system of organized thinking that supports the actions and results of beneficial changes that actually corrects decades, perhaps centuries, of irresponsible negligence, which is exactly why we suffer the things that we suffer today. When we went to sleep, that's when the grass grew up under our feet, the grass of wickedness.
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[45:03](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2703s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[46:35](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2795s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
 - For as it was your mind to go astray from God: Y'all notice that when y'all walk in here, we have a sign above the door, the welcome home, and the scripture is up there too. We went so long in mediocrity, we went so long in slothfulness. It was our mind to deal in slothfulness, it was our mind to follow evil, lies, slander. Now we got all of these children growing up with no fathers. Then this wicked society puts a gun in their hands, give them dope and say, here's your way. Why? Because we fell asleep. All of us got to get in the mud and pull the whole truck out. That's what leadership is all about.
 
 
-*[[48:21](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2901s)]* **In The News: A cartoon: "Leader plus teamwork equals success."** — All of these men are at the bottom in a pit: a pit of despair, a pit of hopelessness, a pit of destruction. Somebody had to communicate some kind of order to tell these men what to do, and they're positioning themselves to allow one man to climb up all of their backs. But the leader, he's got enough sense to say, wait a minute, it was my brothers that got me here, so why don't I make sure that I help my brothers to get up out of this thing. Move as a team, never move alone. The leader has to be able to instill a vision of success in the people's minds, then they can formulate the team to make it happen.
+*[[48:42](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=2922s)]* **In The News: A cartoon: "Leader plus teamwork equals success."** — All of these men are at the bottom in a pit: a pit of despair, a pit of hopelessness, a pit of destruction. Somebody had to communicate some kind of order to tell these men what to do, and they're positioning themselves to allow one man to climb up all of their backs. But the leader, he's got enough sense to say, wait a minute, it was my brothers that got me here, so why don't I make sure that I help my brothers to get up out of this thing. Move as a team, never move alone. The leader has to be able to instill a vision of success in the people's minds, then they can formulate the team to make it happen.
 
-**[Baruch 4:28](/bible/baruch/4#v28)**  *[[52:29](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3149s)]*
+**[Baruch 4:28](/bible/baruch/4#v28)**  *[[53:00](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3180s)]*
 
 > <sup>[28](/bible/baruch/4#v28)</sup> For as it was your mind to go astray from God: so, being returned, seek him ten times more.
 
 - So being returned seek him ten times more: We have to fight ten times harder. If you left your house dirty for a year as opposed to a day, how much harder would you have to work to get that house back up to spec? That's what happened to us. We've allowed our families to erode, our communities to erode. Our constitution is the Bible. This is our medical chart. When you open up the Bible, you find out how we're supposed to act, talk, eat, walk, dress, what holidays to celebrate. And it's going to take a level of defiance: defiance against our own evil.
 
 
-**[Luke 14:26](/bible/luke/14#v26)**  *[[57:05](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3425s)]*
+**[Luke 14:26](/bible/luke/14#v26)**  *[[57:09](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3429s)]*
 
 > <sup>[26](/bible/luke/14#v26)</sup> If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.
 
@@ -128,14 +128,14 @@ Reading from Determination, the definition, on screen  *[[23:44](https://www.you
 - Yea, and his own life also: Now you're left with your own self, and you have to hate your own thoughts. You have to fight against that as well.
 
 
-**[Matthew 16:24](/bible/matthew/16#v24)**  *[[58:53](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3533s)]*
+**[Matthew 16:24](/bible/matthew/16#v24)**  *[[58:56](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3536s)]*
 
 > <sup>[24](/bible/matthew/16#v24)</sup> Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me.
 
 - Let him deny himself: We have gotten comfortable with being asleep. Our minds have to change, and we got to put on the armor of the Most High.
 
 
-**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[59:50](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3590s)]*
+**[Isaiah 34:16-17](/bible/isaiah/34#v16)**  *[[1:00:15](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3615s)]*
 
 > <sup>[16](/bible/isaiah/34#v16)</sup> Seek ye out of the book of the Lord, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
 
@@ -152,7 +152,7 @@ Reading from Determination, the definition, on screen  *[[23:44](https://www.you
 - They shall possess it for ever, from generation to generation: We ain't never supposed to get rid of this Bible. This is the blueprint we all supposed to be following.
 
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[1:02:59](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3779s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[1:03:19](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3799s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -169,7 +169,7 @@ Reading from Determination, the definition, on screen  *[[23:44](https://www.you
 - That the man of God may be perfect, throughly furnished unto all good works: Everything that we put our hands to is going to prosper, because we're following the blueprint.
 
 
-**[Joshua 1:7-8](/bible/joshua/1#v7)**  *[[1:06:24](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=3984s)]*
+**[Joshua 1:7-8](/bible/joshua/1#v7)**  *[[1:08:34](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=4114s)]*
 
 > <sup>[7](/bible/joshua/1#v7)</sup> Only be thou strong and very courageous, that thou mayest observe to do according to all the law, which Moses my servant commanded thee: turn not from it to the right hand or to the left, that thou mayest prosper whithersoever thou goest.
 
@@ -188,7 +188,7 @@ Reading from Determination, the definition, on screen  *[[23:44](https://www.you
 
 <div class="reading">
 
-Reading from Defiant, the definition, on screen  *[[1:13:14](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=4394s)]*
+Reading from Defiant, the definition, on screen  *[[1:14:25](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=4465s)]*
 
 > Defiant: full of or showing a disposition to challenge, resist, or fight.
 
@@ -228,7 +228,7 @@ Reading from Defiant, the definition, on screen  *[[1:13:14](https://www.youtube
 
 <div class="reading">
 
-Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5226s)]*
+Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:51](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5271s)]*
 
 > Definition of contumacious, especially of a defendant's behavior: stubbornly.
 
@@ -241,9 +241,9 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 </div>
 
 
-*[[1:29:34](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5374s)]* **A hate group** — Our defiance against the unjust treatment has caused us to be labeled a hate group. We don't hate anybody. The Bible says, if at all possible, live at peace with all men, and we literally mean that. But because our teaching is about cleaning you up, they say, you're trying to remove my slaves from me, therefore you are a hate group. So our defiance, our contumaciousness and our insolence should not be frowned upon as attributes of a hate group, because we are not a hate group.
+*[[1:30:12](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5412s)]* **A hate group** — Our defiance against the unjust treatment has caused us to be labeled a hate group. We don't hate anybody. The Bible says, if at all possible, live at peace with all men, and we literally mean that. But because our teaching is about cleaning you up, they say, you're trying to remove my slaves from me, therefore you are a hate group. So our defiance, our contumaciousness and our insolence should not be frowned upon as attributes of a hate group, because we are not a hate group.
 
-**[Ezekiel 3:1-3](/bible/ezekiel/3#v1)**  *[[1:31:17](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5477s)]*
+**[Ezekiel 3:1-3](/bible/ezekiel/3#v1)**  *[[1:32:08](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5528s)]*
 
 > <sup>[1](/bible/ezekiel/3#v1)</sup> Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel.
 
@@ -264,7 +264,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - Then did I eat it; and it was in my mouth as honey for sweetness: I'm Israel, I got a kingdom coming, the Jews are black, my brothers are not my enemies. You went to the job, blasted everybody, because it was sweet. And all of a sudden now you're fired.
 
 
-**[Revelation 10:8-9](/bible/revelation/10#v8)**  *[[1:37:42](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5862s)]*
+**[Revelation 10:8-9](/bible/revelation/10#v8)**  *[[1:37:45](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=5865s)]*
 
 > <sup>[8](/bible/revelation/10#v8)</sup> And the voice which I heard from heaven spake unto me again, and said, Go and take the little book which is open in the hand of the angel which standeth upon the sea and upon the earth.
 
@@ -277,7 +277,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - But it shall be in thy mouth sweet as honey: It hits your tongue first before you can digest it. Once you digest it, then the nutrients begins to manifest through your body. The diet is the Bible. And because of that you are hated, and that's where the bitterness comes in.
 
 
-**[Ezekiel 3:4-8](/bible/ezekiel/3#v4)**  *[[1:40:53](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6053s)]*
+**[Ezekiel 3:4-8](/bible/ezekiel/3#v4)**  *[[1:41:03](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6063s)]*
 
 > <sup>[4](/bible/ezekiel/3#v4)</sup> And he said unto me, Son of man, go, get thee unto the house of Israel, and speak with my words unto them.
 
@@ -304,7 +304,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - And thy forehead strong against their foreheads: Our foreheads meaning our minds: our unyielding, unbending, uncompromising of God's laws.
 
 
-**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:48:45](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6525s)]*
+**[2 Corinthians 10:4-5](/bible/2-corinthians/10#v4)**  *[[1:49:24](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6564s)]*
 
 > <sup>[4](/bible/2-corinthians/10#v4)</sup> (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)
 
@@ -317,7 +317,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - And bringing into captivity every thought to the obedience of Christ: Bring it into captivity up underneath the commandments of God. That's the warrior code.
 
 
-**[Ezekiel 3:9-11](/bible/ezekiel/3#v9)**  *[[1:51:20](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6680s)]*
+**[Ezekiel 3:9-11](/bible/ezekiel/3#v9)**  *[[1:51:59](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6719s)]*
 
 > <sup>[9](/bible/ezekiel/3#v9)</sup> As an adamant harder than flint have I made thy forehead: fear them not, neither be dismayed at their looks, though they be a rebellious house.
 
@@ -334,7 +334,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - Whether they will hear, or whether they will forbear: That's not our problem. The only thing we're going to do is tell you what the scriptures say and then we just leave you be. Once we tell you where you breaking God's laws and you decide to not repent, the blood is off our hands.
 
 
-**[Isaiah 28:7-10](/bible/isaiah/28#v7)**  *[[1:54:35](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6875s)]*
+**[Isaiah 28:7-10](/bible/isaiah/28#v7)**  *[[1:55:57](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=6957s)]*
 
 > <sup>[7](/bible/isaiah/28#v7)</sup> But they also have erred through wine, and through strong drink are out of the way; the priest and the prophet have erred through strong drink, they are swallowed up of wine, they are out of the way through strong drink; they err in vision, they stumble in judgment.
 
@@ -359,7 +359,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - Line upon line: He gave Isaiah some information, Jeremiah some information. He put it that way because he did not want everybody figuring it out. We got the keys to go inside this Bible and unlock all the problems and fix our people.
 
 
-**[Genesis 11:1](/bible/genesis/11#v1)**  *[[2:00:41](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7241s)]*
+**[Genesis 11:1](/bible/genesis/11#v1)**  *[[2:00:45](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7245s)]*
 
 > <sup>[1](/bible/genesis/11#v1)</sup> And the whole earth was of one language, and of one speech.
 
@@ -373,21 +373,21 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - And Salah begat Eber: That name Eber is Hebrew. That's where the name Hebrew comes from. Eber means from the past. The language that everybody spoke in the past, that's the language that was going to continue through Eber's line. Abraham came out of that line.
 
 
-**[Genesis 14:13](/bible/genesis/14#v13)**  *[[2:02:42](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7362s)]*
+**[Genesis 14:13](/bible/genesis/14#v13)**  *[[2:03:26](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7406s)]*
 
 > <sup>[13](/bible/genesis/14#v13)</sup> And there came one that had escaped, and told Abram the Hebrew; for he dwelt in the plain of Mamre the Amorite, brother of Eshcol, and brother of Aner: and these were confederate with Abram.
 
 - And told Abram the Hebrew: Why was he called the Hebrew? Because he came out of the line of Eber. So what the hell would Ishmael be speaking? Hebrew. Talking about some damn Arabic.
 
 
-**[Genesis 10:25](/bible/genesis/10#v25)**  *[[2:04:34](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7474s)]*
+**[Genesis 10:25](/bible/genesis/10#v25)**  *[[2:04:41](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7481s)]*
 
 > <sup>[25](/bible/genesis/10#v25)</sup> And unto Eber were born two sons: the name of one was Peleg; for in his days was the earth divided; and his brother’s name was Joktan.
 
 - For in his days was the earth divided: Peleg means division. In Peleg's days the earth, meaning the languages, was divided. So the people that stayed on either side kept the Hebrew language, and that's how the records was written, the Israelites.
 
 
-**[Isaiah 28:11-13](/bible/isaiah/28#v11)**  *[[2:05:32](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7532s)]*
+**[Isaiah 28:11-13](/bible/isaiah/28#v11)**  *[[2:05:39](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7539s)]*
 
 > <sup>[11](/bible/isaiah/28#v11)</sup> For with stammering lips and another tongue will he speak to this people.
 
@@ -408,7 +408,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - That they might go, and fall backward, and be broken, and snared, and taken: Here you're justifying lies and slander and evil, and you're condemning the commandments that correct you. The Most High is going to cause strong delusion that will cause them to believe a lie. That's what Thessalonians talking about.
 
 
-**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[2:09:14](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7754s)]*
+**[2 Thessalonians 2:10-11](/bible/2-thessalonians/2#v10)**  *[[2:09:48](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7788s)]*
 
 > <sup>[10](/bible/2-thessalonians/2#v10)</sup> And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.
 
@@ -419,7 +419,7 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - God shall send them strong delusion, that they should believe a lie: You'll believe that you're correct when you're wrong as hell. For brothers and sisters to end up in a reprobate state of mind is a scary thing.
 
 
-**[Sirach 32:17](/bible/sirach/32#v17)**  *[[2:12:24](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7944s)]*
+**[Sirach 32:17](/bible/sirach/32#v17)**  *[[2:12:53](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=7973s)]*
 
 > <sup>[17](/bible/sirach/32#v17)</sup> A sinful man will not be reproved, but findeth an excuse according to his will.
 
@@ -428,11 +428,11 @@ Reading from Contumacious and insolent, the definitions, on screen  *[[1:27:06](
 - But findeth an excuse according to his will: According to his agenda. That's not God's agenda. The Bible says the wages of sin is death, so ain't no escaping that thing. The only escape is repentance, period.
 
 
-*[[2:14:10](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8050s)]* **Defiance and ADHD** — Is defiance a trait of ADHD? They say that about our kids, our sons, in the schools, and then they put them in special ed, and they put them in situations where they end up going from the school to prison, all by design. We as the watchmen have to understand that.
+*[[2:14:42](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8082s)]* **Defiance and ADHD** — Is defiance a trait of ADHD? They say that about our kids, our sons, in the schools, and then they put them in special ed, and they put them in situations where they end up going from the school to prison, all by design. We as the watchmen have to understand that.
 
 <div class="reading">
 
-Reading from *Countering the Conspiracy to Destroy Black Boys* by Jawanza Kunjufu  *[[2:16:01](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8161s)]*
+Reading from *Countering the Conspiracy to Destroy Black Boys* by Jawanza Kunjufu  *[[2:16:51](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8211s)]*
 
 > Fourth grade failure syndrome.
 
@@ -445,13 +445,13 @@ Reading from *Countering the Conspiracy to Destroy Black Boys* by Jawanza Kunjuf
 </div>
 
 
-*[[2:20:04](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8404s)]* **Teacher expectations** — I remember watching an episode of Phil Donahue. There was a teacher in the New York City public school system who stood up and he was speaking about teacher expectations. The teacher pointed out that the school teaches negatively and subtly let the black male know that he's not really going to make it in this society. A good example of that was what was said to Malcolm X. The white teacher said, oh no, Malcolm. You'd be much better as a carpenter. When people don't have that expectation of you, you will succumb to their expectation of yourself.
+*[[2:19:59](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8399s)]* **Teacher expectations** — I remember watching an episode of Phil Donahue. There was a teacher in the New York City public school system who stood up and he was speaking about teacher expectations. The teacher pointed out that the school teaches negatively and subtly let the black male know that he's not really going to make it in this society. A good example of that was what was said to Malcolm X. The white teacher said, oh no, Malcolm. You'd be much better as a carpenter. When people don't have that expectation of you, you will succumb to their expectation of yourself.
 
 I do not tolerate mediocrity, I do not tolerate slothfulness, because I expect the absolute best out of you. Maybe nobody's really had enough confidence in you to tell you that you could be greater than what you see yourselves as. Dig deep within yourself and bring up the greatness that has been buried up underneath doubt. If I believe in you, you better believe in yourselves. God made you. If he made you, that means he has a purpose for you.
 
 If they speak up or challenge the negative indoctrination, these same black males get labeled ADHD. They call him a troublemaker, because he's refusing to allow them to put him to sleep. If he has no self-esteem he will resort to drugs, he will resort to crime, and then they got the cells waiting for him. These are the things that we as men have to fix in our communities, and we have to be defiant in fixing those problems. As defiant, righteous men of God, we must act now, before we are totally destroyed.
 
-**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[2:28:36](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8916s)]*
+**[Proverbs 29:18](/bible/proverbs/29#v18)**  *[[2:29:06](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=8946s)]*
 
 > <sup>[18](/bible/proverbs/29#v18)</sup> Where there is no vision, the people perish: but he that keepeth the law, happy is he.
 
@@ -469,13 +469,13 @@ If they speak up or challenge the negative indoctrination, these same black male
 - Maketh the heart sick: He's been relegated his whole life to his dump truck and his football. That's basically us grown men: video games, basketball, cars and rims. And then when I feel like I'm not a man because I can't do manly things, give me a gun so I can get my manhood that way. That's the pain and labor that we got to bring to this fight. How does he drown that voice out? Drugs, alcohol. We get into bad behavior because we're trying to silence that voice that's saying what we should be doing but we're not doing. That's the reason why this Bible is here. It's the solution to our people's problems.
 
 
-*[[2:37:45](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=9465s)]* **Fix your people** — I come from a broken home. I've seen what drugs have done to Harlem. I've seen what alcohol has done to people. How dare we not apply these solutions to fix our people? You say you love your people, fix them. Somebody sought to hand the rope down to me to pull me up. Why can't I do that to my brothers and to my sisters?
+*[[2:38:14](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=9494s)]* **Fix your people** — I come from a broken home. I've seen what drugs have done to Harlem. I've seen what alcohol has done to people. How dare we not apply these solutions to fix our people? You say you love your people, fix them. Somebody sought to hand the rope down to me to pull me up. Why can't I do that to my brothers and to my sisters?
 
-*[[2:39:41](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=9581s)]* **Empathy and our dollars** — We allowed certain levels of violence to happen to different brothers and sisters: Sandra Bland, Trayvon Martin, Rasheem Carter, Emmett Till, Yusuf Hawkins, Alton Sterling, and the list goes on and on. How do we get to a point where our people can be killed and murdered with no outcry? Basically because we're not organized. And when I say we're not organized, I'm not talking about picking up a gun. How much money do we give to the American economy? Trillions of dollars. We give our money to celebrate these wicked holidays. The scriptures tell you that our high holy days are in the Bible. Follow that. You'll be pleasing the Lord by following his holy days as the Israelites, and you'll be putting some pressure on these people that kill our people with impunity. There's no violence in that.
+*[[2:40:11](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=9611s)]* **Empathy and our dollars** — We allowed certain levels of violence to happen to different brothers and sisters: Sandra Bland, Trayvon Martin, Rasheem Carter, Emmett Till, Yusuf Hawkins, Alton Sterling, and the list goes on and on. How do we get to a point where our people can be killed and murdered with no outcry? Basically because we're not organized. And when I say we're not organized, I'm not talking about picking up a gun. How much money do we give to the American economy? Trillions of dollars. We give our money to celebrate these wicked holidays. The scriptures tell you that our high holy days are in the Bible. Follow that. You'll be pleasing the Lord by following his holy days as the Israelites, and you'll be putting some pressure on these people that kill our people with impunity. There's no violence in that.
 
 <div class="reading">
 
-Reading from Black consumer spending and the nominal GDP ranking by country, on screen  *[[2:44:57](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=9897s)]*
+Reading from Black consumer spending and the nominal GDP ranking by country, on screen  *[[2:45:16](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=9916s)]*
 
 > Black households spend an estimated 835 billion in 2019, and are projected to reach a buying power of 1.8 trillion by 2024.
 >
@@ -486,7 +486,7 @@ Reading from Black consumer spending and the nominal GDP ranking by country, on 
 </div>
 
 
-**[Matthew 7:12](/bible/matthew/7#v12)**  *[[2:50:49](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=10249s)]*
+**[Matthew 7:12](/bible/matthew/7#v12)**  *[[2:51:07](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=10267s)]*
 
 > <sup>[12](/bible/matthew/7#v12)</sup> Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets.
 
@@ -501,14 +501,14 @@ Reading from Black consumer spending and the nominal GDP ranking by country, on 
 
 *[[3:00:33](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=10833s)]* **In The News: The forensic witness at the trial: "While being dragged, Mr. Byrd was attempting to relieve the pain and injuries he was receiving."** — As the pain is just getting more and more intense, he's trying to move over to the side to try to relieve the pain, and it's causing another one. That's the terror that happened to us. Talking about a hate group? You got to be kidding me. So that man was alive while he was being dragged. When you see your brothers and sisters on drugs, we should have empathy for those brothers and sisters, and try to organize within ourselves to help alleviate these problems. All of this is biblical.
 
-**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[3:04:33](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11073s)]*
+**[Zephaniah 2:1](/bible/zephaniah/2#v1)**  *[[3:04:57](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11097s)]*
 
 > <sup>[1](/bible/zephaniah/2#v1)</sup> Gather yourselves together, yea, gather together, O nation not desired;
 
 - Gather yourselves together: The whole world hates us, and we supposed to unite together and understand that if one of us is hated, we're all hated.
 
 
-**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[3:05:22](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11122s)]*
+**[Zephaniah 3:8](/bible/zephaniah/3#v8)**  *[[3:05:28](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11128s)]*
 
 > <sup>[8](/bible/zephaniah/3#v8)</sup> Therefore wait ye upon me, saith the Lord, until the day that I rise up to the prey: for my determination is to gather the nations, that I may assemble the kingdoms, to pour upon them mine indignation, even all my fierce anger: for all the earth shall be devoured with the fire of my jealousy.
 
@@ -519,7 +519,7 @@ Reading from Black consumer spending and the nominal GDP ranking by country, on 
 - For all the earth shall be devoured with the fire of my jealousy: You're such a beautiful people. We have to carry ourselves in being defiant and keeping God's commandments, and that love for each other, in that ordered discipline that the Lord has lined up for us.
 
 
-**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[3:10:34](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11434s)]*
+**[Deuteronomy 28:41](/bible/deuteronomy/28#v41)**  *[[3:10:43](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11443s)]*
 
 > <sup>[41](/bible/deuteronomy/28#v41)</sup> Thou shalt beget sons and daughters, but thou shalt not enjoy them; for they shall go into captivity.
 
@@ -528,7 +528,7 @@ Reading from Black consumer spending and the nominal GDP ranking by country, on 
 
 ## In Closing
 
-*[[3:12:25](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11545s)]* When one of us hurt, we all hurt, and that's what we have to remember. Once again, brothers and sisters, Happy Sabbath.
+*[[3:12:26](https://www.youtube.com/watch?v=vIlNt5QvVAs&t=11546s)]* When one of us hurt, we all hurt, and that's what we have to remember. Once again, brothers and sisters, Happy Sabbath.
 
 ---
 

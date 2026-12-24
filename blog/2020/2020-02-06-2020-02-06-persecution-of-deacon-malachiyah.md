@@ -21,13 +21,13 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "greece", "perse
 
 ## Scriptures Opened
 
-*[[0:45](https://www.youtube.com/watch?v=LXJByqnTNfc&t=45s)]* I don't know if any of you all know this book right here. I put a picture up of this book. The one on the screen is called The Time of the Gentiles. It was written by Bishop Nathanyel about 17 years ago. When he just gave it for us, he wrote on it, only for real disciples. But it was a study guide that he put together and he gave to us so we could learn the history, the time of the Gentiles. So most of you all don't have it. I have it. And it is a good study guide. As you could see, you got the Babylonian Empire. And it starts with the Babylonian Empire, then the Persians and the Medes Empire, the Greek Empire, and then you got the Roman Empire.
+*[[1:20](https://www.youtube.com/watch?v=LXJByqnTNfc&t=80s)]* I don't know if any of you all know this book right here. I put a picture up of this book. The one on the screen is called The Time of the Gentiles. It was written by Bishop Nathanyel about 17 years ago. When he just gave it for us, he wrote on it, only for real disciples. But it was a study guide that he put together and he gave to us so we could learn the history, the time of the Gentiles. So most of you all don't have it. I have it. And it is a good study guide. As you could see, you got the Babylonian Empire. And it starts with the Babylonian Empire, then the Persians and the Medes Empire, the Greek Empire, and then you got the Roman Empire.
 
-*[[3:56](https://www.youtube.com/watch?v=LXJByqnTNfc&t=236s)]* Brothers, I'm gonna try to make this book available. We gonna revise it and add some more stuff to it. But the bishop, he wrote this book about 16, 17 years ago. So we're gonna try to revise it and give it and make it accessible for all of y'all. It was a good studying tool that I used when I was young in the truth, and he helped me to understand a lot of the history. The fourth Kingdom, and we are living today in an extension of the fourth Kingdom, which is Rome.
+*[[3:59](https://www.youtube.com/watch?v=LXJByqnTNfc&t=239s)]* Brothers, I'm gonna try to make this book available. We gonna revise it and add some more stuff to it. But the bishop, he wrote this book about 16, 17 years ago. So we're gonna try to revise it and give it and make it accessible for all of y'all. It was a good studying tool that I used when I was young in the truth, and he helped me to understand a lot of the history. The fourth Kingdom, and we are living today in an extension of the fourth Kingdom, which is Rome.
 
 <div class="reading">
 
-Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[4:52](https://www.youtube.com/watch?v=LXJByqnTNfc&t=292s)]*
+Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[4:56](https://www.youtube.com/watch?v=LXJByqnTNfc&t=296s)]*
 
 > Roman captivity, 64 BC to 193 AD. Originally the people of Rome were the descendants of Kittim, the son of Javan, 4th son of Japheth.
 
@@ -38,16 +38,16 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[4:52](https://ww
 </div>
 
 
-**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[6:00](https://www.youtube.com/watch?v=LXJByqnTNfc&t=360s)]*
+**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[6:22](https://www.youtube.com/watch?v=LXJByqnTNfc&t=382s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 
 - Alexander son of Philip, the Macedonian, who came out of the land of Chettiim: So Alexander the Edomite, he came out, the white man, he came out of the land of Chittim. So it says that he came out from the land of Chittim.
 
 
-*[[6:51](https://www.youtube.com/watch?v=LXJByqnTNfc&t=411s)]* I'm showing you all where the doctrine comes from, where they say that the white man is Japheth. That doctrine come from this right here, because Rome and the Greeks, they are referred to as Chittim or Kittim. That's why the doctrine come from. This is what they use.
+*[[6:57](https://www.youtube.com/watch?v=LXJByqnTNfc&t=417s)]* I'm showing you all where the doctrine comes from, where they say that the white man is Japheth. That doctrine come from this right here, because Rome and the Greeks, they are referred to as Chittim or Kittim. That's why the doctrine come from. This is what they use.
 
-**[Genesis 10:4](/bible/genesis/10#v4)**  *[[6:51](https://www.youtube.com/watch?v=LXJByqnTNfc&t=411s)]*
+**[Genesis 10:4](/bible/genesis/10#v4)**  *[[7:36](https://www.youtube.com/watch?v=LXJByqnTNfc&t=456s)]*
 
 > <sup>[4](/bible/genesis/10#v4)</sup> And the sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.
 
@@ -56,7 +56,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[4:52](https://ww
 
 <div class="reading">
 
-Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[7:52](https://www.youtube.com/watch?v=LXJByqnTNfc&t=472s)]*
+Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[8:11](https://www.youtube.com/watch?v=LXJByqnTNfc&t=491s)]*
 
 > Esau conquered them as the Greeks.
 
@@ -65,7 +65,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[7:52](https://ww
 </div>
 
 
-**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[7:52](https://www.youtube.com/watch?v=LXJByqnTNfc&t=472s)]*
+**[Genesis 27:38-40](/bible/genesis/27#v38)**  *[[8:39](https://www.youtube.com/watch?v=LXJByqnTNfc&t=519s)]*
 
 > <sup>[38](/bible/genesis/27#v38)</sup> And Esau said unto his father, Hast thou but one blessing, my father? bless me, even me also, O my father. And Esau lifted up his voice, and wept.
 
@@ -84,7 +84,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[7:52](https://ww
 
 <div class="reading">
 
-Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[10:56](https://www.youtube.com/watch?v=LXJByqnTNfc&t=656s)]*
+Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[11:15](https://www.youtube.com/watch?v=LXJByqnTNfc&t=675s)]*
 
 > Esau conquered them as the Greeks and became the Romans.
 
@@ -99,7 +99,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[10:56](https://w
 
 *[[12:00](https://www.youtube.com/watch?v=LXJByqnTNfc&t=720s)]* Let me show you what Esau does, what the white man does, what the Bible says.
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[12:00](https://www.youtube.com/watch?v=LXJByqnTNfc&t=720s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[12:22](https://www.youtube.com/watch?v=LXJByqnTNfc&t=742s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
@@ -108,7 +108,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[10:56](https://w
 
 <div class="reading">
 
-Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://www.youtube.com/watch?v=LXJByqnTNfc&t=720s)]*
+Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:50](https://www.youtube.com/watch?v=LXJByqnTNfc&t=770s)]*
 
 > The legend of Romulus and Remus. According to legend, the Greeks had laid siege to the city of Troy near the coast of modern Turkey and killed almost everyone.
 
@@ -131,9 +131,9 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 </div>
 
 
-*[[15:47](https://www.youtube.com/watch?v=LXJByqnTNfc&t=947s)]* The myth behind it is that them two boys was left. I don't believe in that crap. Some of it might be true, some of it might be fabricated bullcrap. The part concerning Troy and all of that, I believe that part.
+*[[16:33](https://www.youtube.com/watch?v=LXJByqnTNfc&t=993s)]* The myth behind it is that them two boys was left. I don't believe in that crap. Some of it might be true, some of it might be fabricated bullcrap. The part concerning Troy and all of that, I believe that part.
 
-**[1 Maccabees 8:1-7](/bible/1-maccabees/8#v1)**  *[[16:46](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1006s)]*
+**[1 Maccabees 8:1-7](/bible/1-maccabees/8#v1)**  *[[17:14](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1034s)]*
 
 > <sup>[1](/bible/1-maccabees/8#v1)</sup> Now Judas had heard of the fame of the Romans, that they were mighty and valiant men, and such as would lovingly accept all that joined themselves unto them, and make a league of amity with all that came unto them;
 
@@ -162,7 +162,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 - and that which was agreed upon: Nations had to pay tribute, man. Everybody had to pay tribute to Rome. Even when they conquered us, we had to pay tribute. That's why Christ said what he said. You all know the parable.
 
 
-**[Matthew 17:24-26](/bible/matthew/17#v24)**  *[[20:25](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1225s)]*
+**[Matthew 17:24-26](/bible/matthew/17#v24)**  *[[21:00](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1260s)]*
 
 > <sup>[24](/bible/matthew/17#v24)</sup> And when they were come to Capernaum, they that received tribute money came to Peter, and said, Doth not your master pay tribute?
 
@@ -175,7 +175,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 - Then are the children free: When you pay tribute to another nation, you are in captive or bondage to that other nation. So at that time, when you read the scripture, at that time when Christ was speaking, we was paying tribute. So we were servants to Rome.
 
 
-**[1 Maccabees 8:8-17](/bible/1-maccabees/8#v8)**  *[[22:08](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1328s)]*
+**[1 Maccabees 8:8-17](/bible/1-maccabees/8#v8)**  *[[22:47](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1367s)]*
 
 > <sup>[8](/bible/1-maccabees/8#v8)</sup> And the country of India, and Media, and Lydia, and of the goodliest countries, which they took of him, and gave to king Eumenes:
 
@@ -214,11 +214,11 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 
 *[[29:24](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1764s)]* So this was the rise of Rome. This was when Rome was just in the making, in the horizon. At this time they had already conquered a lot of nations, and a lot of nations was paying them tributes and so forth. That's why when you read the history books is called the Greco-Roman Empire. Because the reason why the Romans was able to absorb the Greek, because most of the customs the Romans had, they took it from the Greeks, and they were the same people: Chittim, Kittim, Edom. They were the same people. You never hear the Greeks get conquered or none of that, right, or destroyed. Why? Because they was absorbed in the Roman culture. Thus when you read the history books, you read about the Greco-Roman Empire.
 
-*[[30:23](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1823s)]* I'm going to show you all Rome in the Bible also. Rome in the Bible.
+*[[31:02](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1862s)]* I'm going to show you all Rome in the Bible also. Rome in the Bible.
 
-*[[31:31](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1891s)]* And what we reading about here is this right here, this image right here.
+*[[31:24](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1884s)]* And what we reading about here is this right here, this image right here.
 
-**[Daniel 2:31-43](/bible/daniel/2#v31)**  *[[31:31](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1891s)]*
+**[Daniel 2:31-43](/bible/daniel/2#v31)**  *[[31:36](https://www.youtube.com/watch?v=LXJByqnTNfc&t=1896s)]*
 
 > <sup>[31](/bible/daniel/2#v31)</sup> Thou, O king, sawest, and behold a great image. This great image, whose brightness was excellent, stood before thee; and the form thereof was terrible.
 >
@@ -271,7 +271,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 - but they shall not cleave one to another: Because they don't cleave one to another. That's what you see happening in this country today. That's how you know the feet is talking about America. They don't cleave one to another. You got the white people in one place, you got the Chinese people, Chinatown, you got the Arabs here, you got the East Indian in Queens. They did segregation. Then the Negroes, the slaves, they put all of them in the ghetto, in certain areas to live. That's why this country is not strong. Why? Because Rome have mixed himself with the seed of men. They got them living amongst them now. They got them in a government and so forth. That's why it says what it says.
 
 
-**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[41:14](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2474s)]*
+**[Daniel 7:7-8](/bible/daniel/7#v7)**  *[[42:14](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2534s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -288,9 +288,9 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 - before whom there were three of the first horns plucked up by the roots: Was France, Spain and what? And Britain.
 
 
-*[[43:14](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2594s)]* But what I really want to focus on is the part that's talking about Rome. I want you all to see Rome and the prophecy, Rome in the Bible, because first you got to see that. I'm gonna touch on a couple more scriptures, and I'm gonna continue the lesson next week.
+*[[43:59](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2639s)]* But what I really want to focus on is the part that's talking about Rome. I want you all to see Rome and the prophecy, Rome in the Bible, because first you got to see that. I'm gonna touch on a couple more scriptures, and I'm gonna continue the lesson next week.
 
-**[2 Esdras 11:39-42](/bible/2-esdras/11#v39)**  *[[44:08](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2648s)]*
+**[2 Esdras 11:39-42](/bible/2-esdras/11#v39)**  *[[44:55](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2695s)]*
 
 > <sup>[39](/bible/2-esdras/11#v39)</sup> Art not thou it that remainest of the four beasts, whom I made to reign in my world, that the end of their times might come through them?
 
@@ -313,7 +313,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 
 *[[47:18](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2838s)]* I'm gonna close it down here, man.
 
-**[Deuteronomy 28:49-50](/bible/deuteronomy/28#v49)**  *[[47:18](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2838s)]*
+**[Deuteronomy 28:49-50](/bible/deuteronomy/28#v49)**  *[[47:46](https://www.youtube.com/watch?v=LXJByqnTNfc&t=2866s)]*
 
 > <sup>[49](/bible/deuteronomy/28#v49)</sup> The Lord shall bring a nation against thee from far, from the end of the earth, as swift as the eagle flieth; a nation whose tongue thou shalt not understand;
 
@@ -332,7 +332,7 @@ Reading from *The Time of the Gentiles* by Bishop Nathanyel  *[[12:00](https://w
 
 ## In Closing
 
-*[[51:29](https://www.youtube.com/watch?v=LXJByqnTNfc&t=3089s)]* So to hell with all you that's against the Bible, saying it's not a true book. It's crazy evidence. Even though Esau hide a lot of the evidence from us, but with the little evidence we have, we could dispute all that foolishness, man.
+*[[51:57](https://www.youtube.com/watch?v=LXJByqnTNfc&t=3117s)]* So to hell with all you that's against the Bible, saying it's not a true book. It's crazy evidence. Even though Esau hide a lot of the evidence from us, but with the little evidence we have, we could dispute all that foolishness, man.
 
 ---
 

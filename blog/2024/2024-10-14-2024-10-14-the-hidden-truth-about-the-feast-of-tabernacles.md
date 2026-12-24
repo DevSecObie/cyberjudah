@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 
 ## Scriptures Opened
 
-**[Leviticus 23:34-40](/bible/leviticus/23#v34)**  *[[0:10](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=10s)]*
+**[Leviticus 23:34-40](/bible/leviticus/23#v34)**  *[[0:55](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=55s)]*
 
 > <sup>[34](/bible/leviticus/23#v34)</sup> Speak unto the children of Israel, saying, The fifteenth day of this seventh month shall be the feast of tabernacles for seven days unto the Lord.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
     I just want to show you a different name. So they kept it on the roof of their house, or in the courts if they had a big courtyard. It's also called the Feast of Booths. Booths is another name for Tabernacles.
 
 
-**[Leviticus 23:40-43](/bible/leviticus/23#v40)**  *[[4:45](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=285s)]*
+**[Leviticus 23:40-43](/bible/leviticus/23#v40)**  *[[5:17](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=317s)]*
 
 > <sup>[40](/bible/leviticus/23#v40)</sup> And ye shall take you on the first day the boughs of goodly trees, branches of palm trees, and the boughs of thick trees, and willows of the brook; and ye shall rejoice before the Lord your God seven days.
 >
@@ -79,7 +79,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - That your generations may know that I made the children of Israel to dwell in booths, when I brought them out of the land of Egypt: So now that's from that time to now we're keeping. We're rehearsing the righteous acts. We are dwelling in booths, which are temporary houses, temporary.
 
 
-**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[6:24](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=384s)]*
+**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[6:36](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=396s)]*
 
 > <sup>[16](/bible/zechariah/14#v16)</sup> And it shall come to pass, that every one that is left of all the nations which came against Jerusalem shall even go up from year to year to worship the King, the Lord of hosts, and to keep the feast of tabernacles.
 
@@ -104,9 +104,9 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
     So y'all see that: from one new moon to another, everybody's going to have to celebrate the new moon, everybody's going to have to celebrate the Sabbath as well. And we just read Zechariah 14 about the Feast of Tabernacles. So that's three examples where all the nations are going to be full forced to honor God's laws. Everybody understand that? It ain't going to be no nation, I'll do what I want to do. No, it ain't going to happen that way. Everyone will be forced to honor the king.
 
 
-*[[9:06](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=546s)]* What does this High Holy Day represent? Pay close attention, pay close attention, pay close attention: what does the Feast of Tabernacles represent?
+*[[9:17](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=557s)]* What does this High Holy Day represent? Pay close attention, pay close attention, pay close attention: what does the Feast of Tabernacles represent?
 
-**[2 Esdras 2:10-11](/bible/2-esdras/2#v10)**  *[[9:06](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=546s)]*
+**[2 Esdras 2:10-11](/bible/2-esdras/2#v10)**  *[[10:02](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=602s)]*
 
 > <sup>[10](/bible/2-esdras/2#v10)</sup> Thus saith the Lord unto Esdras, Tell my people that I will give them the kingdom of Jerusalem, which I would have given unto Israel.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - And give these the everlasting tabernacles, which I had prepared for them: He said he's going to give us the everlasting tabernacles which I have prepared for them. Now what is that talking about? What are the everlasting tabernacles?
 
 
-**[2 Corinthians 5:1-4](/bible/2-corinthians/5#v1)**  *[[10:12](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=612s)]*
+**[2 Corinthians 5:1-4](/bible/2-corinthians/5#v1)**  *[[11:02](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=662s)]*
 
 > <sup>[1](/bible/2-corinthians/5#v1)</sup> For we know that if our earthly house of this tabernacle were dissolved, we have a building of God, an house not made with hands, eternal in the heavens.
 
@@ -146,7 +146,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - That mortality might be swallowed up of life: Mortality might be swallowed up of immortality. That's what it's talking about.
 
 
-**[2 Esdras 2:11-13](/bible/2-esdras/2#v11)**  *[[13:03](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=783s)]*
+**[2 Esdras 2:11-13](/bible/2-esdras/2#v11)**  *[[13:43](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=823s)]*
 
 > <sup>[11](/bible/2-esdras/2#v11)</sup> Their glory also will I take unto me, and give these the everlasting tabernacles, which I had prepared for them.
 
@@ -161,7 +161,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - The kingdom is already prepared for you: So the angel told Esdras the kingdom is already prepared for you.
 
 
-**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[14:00](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=840s)]*
+**[Wisdom of Solomon 9:14-15](/bible/wisdom-of-solomon/9#v14)**  *[[14:48](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=888s)]*
 
 > <sup>[14](/bible/wisdom-of-solomon/9#v14)</sup> For the thoughts of mortal men are miserable, and our devices are but uncertain.
 
@@ -174,7 +174,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - The earthy tabernacle weigheth down the mind that museth upon many things: The mind that museth upon many things is sin. Our mind is everywhere.
 
 
-**[2 Peter 1:13-14](/bible/2-peter/1#v13)**  *[[15:01](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=901s)]*
+**[2 Peter 1:13-14](/bible/2-peter/1#v13)**  *[[15:50](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=950s)]*
 
 > <sup>[13](/bible/2-peter/1#v13)</sup> Yea, I think it meet, as long as I am in this tabernacle, to stir you up by putting you in remembrance;
 
@@ -187,7 +187,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - Even as our Lord Jesus Christ hath shewed me: Christ showed Peter that he was going to get put to death by Rome.
 
 
-**[John 21:15-17](/bible/john/21#v15)**  *[[17:02](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1022s)]*
+**[John 21:15-17](/bible/john/21#v15)**  *[[17:24](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1044s)]*
 
 > <sup>[15](/bible/john/21#v15)</sup> So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs.
 >
@@ -204,7 +204,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 > <sup>[17](/bible/john/21#v17)</sup> He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep.
 
 
-**[John 21:18-19](/bible/john/21#v18)**  *[[18:04](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1084s)]*
+**[John 21:18-19](/bible/john/21#v18)**  *[[18:49](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1129s)]*
 
 > <sup>[18](/bible/john/21#v18)</sup> Verily, verily, I say unto thee, When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou wouldest not.
 
@@ -219,7 +219,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - This spake he, signifying by what death he should glorify God: Imagine that, Peter's a young man here. Christ is telling him when you grow old you're going to die this way. Rome is going to kill you. They will arrest you and kill you.
 
 
-**[2 Peter 1:13-15](/bible/2-peter/1#v13)**  *[[19:53](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1193s)]*
+**[2 Peter 1:13-15](/bible/2-peter/1#v13)**  *[[20:02](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1202s)]*
 
 > <sup>[13](/bible/2-peter/1#v13)</sup> Yea, I think it meet, as long as I am in this tabernacle, to stir you up by putting you in remembrance;
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - After my decease: He said after my decease, meaning after I die. He made it plain: when I'm dead I want you to remember what I've told you about.
 
 
-**[Romans 8:21-29](/bible/romans/8#v21)**  *[[20:44](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1244s)]*
+**[Romans 8:21-29](/bible/romans/8#v21)**  *[[21:51](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1311s)]*
 
 > <sup>[21](/bible/romans/8#v21)</sup> Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God.
 
@@ -283,7 +283,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - For whom he did foreknow: Meaning from the past. And I don't mean that's from the past from Moses' time. I'm talking about from the beginning, meaning in the beginning. That's whom he did foreknow.
 
 
-**[Ephesians 1:4-5](/bible/ephesians/1#v4)**  *[[26:08](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1568s)]*
+**[Ephesians 1:4-5](/bible/ephesians/1#v4)**  *[[26:12](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1572s)]*
 
 > <sup>[4](/bible/ephesians/1#v4)</sup> According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love:
 
@@ -294,7 +294,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - Having predestinated us unto the adoption of children: So don't let nobody tell you there's no such thing as predestination. It's all in the Bible. Christ spoke that thing. So we were predestined to repent. All the souls that repented, endure, were predestined from the beginning of time, before, in the beginning.
 
 
-**[2 Esdras 9:18-19](/bible/2-esdras/9#v18)**  *[[27:04](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1624s)]*
+**[2 Esdras 9:18-19](/bible/2-esdras/9#v18)**  *[[28:02](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1682s)]*
 
 > <sup>[18](/bible/2-esdras/9#v18)</sup> And now when I prepared the world, which was not yet made, even for them to dwell in that now live, no man spake against me.
 
@@ -311,7 +311,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - And by a law which is unsearchable rid themselves: And we rid ourselves of God's unsearchable law.
 
 
-**[Romans 8:29-30](/bible/romans/8#v29)**  *[[29:09](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1749s)]*
+**[Romans 8:29-30](/bible/romans/8#v29)**  *[[29:13](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1753s)]*
 
 > <sup>[29](/bible/romans/8#v29)</sup> For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren.
 
@@ -340,7 +340,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
     In the Lord shall all the seed of Israel be justified. So he ain't justifying all nations that believe in Jesus. He's only justifying the Israelites that believe on the Son of God.
 
 
-**[Romans 8:30-35](/bible/romans/8#v30)**  *[[31:07](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1867s)]*
+**[Romans 8:30-35](/bible/romans/8#v30)**  *[[31:16](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=1876s)]*
 
 > <sup>[30](/bible/romans/8#v30)</sup> Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified.
 
@@ -375,7 +375,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - Or distress, or persecution, or famine: Can distress separate us from the love of Christ? No. Can persecution separate us from the love of Christ? No. If you in the midst of famine, does that separate you from the love of Christ? The answer is no.
 
 
-**[Hebrews 11:36-40](/bible/hebrews/11#v36)**  *[[34:37](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2077s)]*
+**[Hebrews 11:36-40](/bible/hebrews/11#v36)**  *[[35:59](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2159s)]*
 
 > <sup>[36](/bible/hebrews/11#v36)</sup> And others had trial of cruel mockings and scourgings, yea, moreover of bonds and imprisonment:
 
@@ -404,7 +404,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - That they without us should not be made perfect: That they, meaning our forefathers and foremothers, without us today, should not be made perfect. They could not be made perfect, 'cause guess what: we are our forefathers and foremothers. We are them. Now we're back again.
 
 
-**[Romans 8:35-39](/bible/romans/8#v35)**  *[[38:11](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2291s)]*
+**[Romans 8:35-39](/bible/romans/8#v35)**  *[[38:37](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2317s)]*
 
 > <sup>[35](/bible/romans/8#v35)</sup> Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword?
 
@@ -429,9 +429,9 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - Shall be able to separate us from the love of God, which is in Christ Jesus: Because we think that when we go through these things God don't love us. We go through: God don't love us, that's why we suffer. That's the total opposite, 100% opposite. You tell Satan whispering in your ear: you're wrong. Nothing can separate us.
 
 
-*[[47:16](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2836s)]* 1 Corinthians 15, add to this where says we equal unto the angels, which coincides what we read about our new Celestial Tabernacles that are prepared and awaiting for us in the heavenly realm.
+*[[47:51](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2871s)]* 1 Corinthians 15, add to this where says we equal unto the angels, which coincides what we read about our new Celestial Tabernacles that are prepared and awaiting for us in the heavenly realm.
 
-**[1 Corinthians 15:50-52](/bible/1-corinthians/15#v50)**  *[[47:16](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2836s)]*
+**[1 Corinthians 15:50-52](/bible/1-corinthians/15#v50)**  *[[48:11](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2891s)]*
 
 > <sup>[50](/bible/1-corinthians/15#v50)</sup> Now this I say, brethren, that flesh and blood cannot inherit the kingdom of God; neither doth corruption inherit incorruption.
 
@@ -454,7 +454,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 > <sup>[52](/bible/1-corinthians/15#v52)</sup> In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.
 
 
-**[1 Corinthians 15:52-57](/bible/1-corinthians/15#v52)**  *[[49:53](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=2993s)]*
+**[1 Corinthians 15:52-57](/bible/1-corinthians/15#v52)**  *[[50:01](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3001s)]*
 
 > <sup>[52](/bible/1-corinthians/15#v52)</sup> In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.
 >
@@ -483,7 +483,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - But thanks be to God, which giveth us the victory through our Lord Jesus Christ: Y'all see that, we men and women get the victory through our Lord Jesus Christ. It's not of ourselves, it's through our Lord Jesus the Christ. Everybody understand that?
 
 
-**[Revelation 12:11](/bible/revelation/12#v11)**  *[[51:35](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3095s)]*
+**[Revelation 12:11](/bible/revelation/12#v11)**  *[[52:31](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3151s)]*
 
 > <sup>[11](/bible/revelation/12#v11)</sup> And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.
 
@@ -494,7 +494,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - And they loved not their lives unto the death: See that: these men and women are willing to sacrifice themselves for the gospel of Christ. That's what the Lord is looking for: who's willing to sacrifice their life for the word of God. That's what he's looking for from all of us. Some of you like, I don't know about that, I don't know. Well then, Lord, you ain't built up yet. That's what we're trying to build up, your spirit.
 
 
-**[1 Corinthians 15:57-58](/bible/1-corinthians/15#v57)**  *[[53:24](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3204s)]*
+**[1 Corinthians 15:57-58](/bible/1-corinthians/15#v57)**  *[[53:40](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3220s)]*
 
 > <sup>[57](/bible/1-corinthians/15#v57)</sup> But thanks be to God, which giveth us the victory through our Lord Jesus Christ.
 >
@@ -507,16 +507,16 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - Your labour is not in vain in the Lord: Your labor, whatever we do in this work, it's not in vain. There is a reward, no matter what it is. Even if it's just giving us coffee, there's a reward for that.
 
 
-**[Mark 9:41](/bible/mark/9#v41)**  *[[55:10](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3310s)]*
+**[Mark 9:41](/bible/mark/9#v41)**  *[[55:49](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3349s)]*
 
 > <sup>[41](/bible/mark/9#v41)</sup> For whosoever shall give you a cup of water to drink in my name, because ye belong to Christ, verily I say unto you, he shall not lose his reward.
 
 - He shall not lose his reward: Y'all see that? He shall not lose his reward, even for a cup of water. 'Cause Christ said when you did it to the least of them.
 
 
-*[[56:15](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3375s)]* We all got to understand it. We all of us are still growing, still understanding, still trying to get our lives together. Don't think the Bishops and deacons got it all together, and the Caps. No, we sit down, we go over scriptures, we struggle trying to get understanding, trying to make ourselves better, try to get you better, so that we can help one another.
+*[[56:12](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3372s)]* We all got to understand it. We all of us are still growing, still understanding, still trying to get our lives together. Don't think the Bishops and deacons got it all together, and the Caps. No, we sit down, we go over scriptures, we struggle trying to get understanding, trying to make ourselves better, try to get you better, so that we can help one another.
 
-**[Matthew 25:37-40](/bible/matthew/25#v37)**  *[[56:15](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3375s)]*
+**[Matthew 25:37-40](/bible/matthew/25#v37)**  *[[56:37](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3397s)]*
 
 > <sup>[37](/bible/matthew/25#v37)</sup> Then shall the righteous answer him, saying, Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink?
 
@@ -537,7 +537,7 @@ tags: ["IUIC in the ClassRoom", "christ", "endurance", "passover-feasts", "perse
 - Ye have done it unto me: Christ said you did it to me. Wow, that's some heavy stuff right there.
 
 
-**[Ezekiel 3:20](/bible/ezekiel/3#v20)**  *[[1:03:14](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3794s)]*
+**[Ezekiel 3:20](/bible/ezekiel/3#v20)**  *[[1:03:41](https://www.youtube.com/watch?v=P3SqX9IVCxw&t=3821s)]*
 
 > <sup>[20](/bible/ezekiel/3#v20)</sup> Again, When a righteous man doth turn from his righteousness, and commit iniquity, and I lay a stumblingblock before him, he shall die: because thou hast not given him warning, he shall die in his sin, and his righteousness which he hath done shall not be remembered; but his blood will I require at thine hand.
 

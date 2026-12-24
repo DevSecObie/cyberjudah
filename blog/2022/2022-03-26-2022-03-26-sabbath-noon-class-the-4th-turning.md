@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 
 ## Introduction
 
-*[[3:06](https://www.youtube.com/watch?v=LlPecnliZjE&t=186s)]* Israel, I hope you're all having a happy Sabbath. Hope you're having a blessed Sabbath. A lot of things going on in the world right now. I'm going to go into a couple things.
+*[[4:22](https://www.youtube.com/watch?v=LlPecnliZjE&t=262s)]* Israel, I hope you're all having a happy Sabbath. Hope you're having a blessed Sabbath. A lot of things going on in the world right now. I'm going to go into a couple things.
 
 ## Scriptures Opened
 
-*[[4:29](https://www.youtube.com/watch?v=LlPecnliZjE&t=269s)]* **In The News: A news report: "The mass exodus in Ukraine reaching historic levels, now the fastest growing refugee crisis since World War II."** — It's been going on almost a month that this war is taking place in Ukraine, and what I want you all to understand is that stuff like this is not going to stop. Stuff like this is not going to stop, and the Bible prophesy that these things is going to happen.
+*[[5:01](https://www.youtube.com/watch?v=LlPecnliZjE&t=301s)]* **In The News: A news report: "The mass exodus in Ukraine reaching historic levels, now the fastest growing refugee crisis since World War II."** — It's been going on almost a month that this war is taking place in Ukraine, and what I want you all to understand is that stuff like this is not going to stop. Stuff like this is not going to stop, and the Bible prophesy that these things is going to happen.
 
 **[Matthew 24:6-8](/bible/matthew/24#v6)**  *[[7:23](https://www.youtube.com/watch?v=LlPecnliZjE&t=443s)]*
 
@@ -38,9 +38,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - All these are the beginning of sorrows: So the Bible says when you see these things, it's the beginning of sorrows. That's what it is. It's the beginning. What you all see happening on the earth today, it's just the beginning. A plague just hit. Millions of people just dropped dead from a virus. We had a epidemic on the earth. War pop off in Ukraine. The Bible says these is the beginning of sorrows.
 
 
-*[[9:13](https://www.youtube.com/watch?v=LlPecnliZjE&t=553s)]* A lot of us living here in America, we here and no war going on here. Some of you all in certain parts of the world, no war going on, everything is good and dandy. But remember the scripture says these are the beginning of sorrows. But let me show you all the state of mind that our people have here in Babylon.
+*[[10:06](https://www.youtube.com/watch?v=LlPecnliZjE&t=606s)]* A lot of us living here in America, we here and no war going on here. Some of you all in certain parts of the world, no war going on, everything is good and dandy. But remember the scripture says these are the beginning of sorrows. But let me show you all the state of mind that our people have here in Babylon.
 
-**[Isaiah 32:9](/bible/isaiah/32#v9)**  *[[10:17](https://www.youtube.com/watch?v=LlPecnliZjE&t=617s)]*
+**[Isaiah 32:9](/bible/isaiah/32#v9)**  *[[10:53](https://www.youtube.com/watch?v=LlPecnliZjE&t=653s)]*
 
 > <sup>[9](/bible/isaiah/32#v9)</sup> Rise up, ye women that are at ease; hear my voice, ye careless daughters; give ear unto my speech.
 
@@ -49,9 +49,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - give ear unto my speech: Things could get crazy just like that. My point is this: you cannot be complacent when things get crazy. You sisters gotta be willing to follow your husband. Your husband say, "Yo babe, let's go, man, it's going down." "But what about the house?" The house gonna be burned, man. That house that you all got, that you also love, it's gonna burn.
 
 
-*[[12:52](https://www.youtube.com/watch?v=LlPecnliZjE&t=772s)]* This is just my mind. I'm not telling you how to do it, but this is just me. Now if I get a house, I'm putting it on a 30-40 year mortgage, because I don't see this place get more than 20 years, man. I see 20 and less, because the prophecies is being fulfilled. You all see how the labor pains is speeding up, right? Every couple months bad things is taking place on this earth. Six day war took place in Israel. You had the Palestinians and the Israeli firing rockets at each other, man. That was last year.
+*[[13:26](https://www.youtube.com/watch?v=LlPecnliZjE&t=806s)]* This is just my mind. I'm not telling you how to do it, but this is just me. Now if I get a house, I'm putting it on a 30-40 year mortgage, because I don't see this place get more than 20 years, man. I see 20 and less, because the prophecies is being fulfilled. You all see how the labor pains is speeding up, right? Every couple months bad things is taking place on this earth. Six day war took place in Israel. You had the Palestinians and the Israeli firing rockets at each other, man. That was last year.
 
-**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[16:29](https://www.youtube.com/watch?v=LlPecnliZjE&t=989s)]*
+**[Matthew 6:19-21](/bible/matthew/6#v19)**  *[[16:44](https://www.youtube.com/watch?v=LlPecnliZjE&t=1004s)]*
 
 > <sup>[19](/bible/matthew/6#v19)</sup> Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal:
 
@@ -66,19 +66,19 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - For where your treasure is, there will your heart be also: That's saying wherever your treasure is. You woman that's at ease, that keeps stressing out your husband, "I want a house," you wanna live like the Joneses and so forth, your treasure is here in America. This life and the things of this world, that's what you care about. That's where your mind is at. So if your treasure is for the kingdom of heaven that's gonna come, your mind gonna be like, "I need to do this to get my spirit right. I'm laying up treasures in heaven." That's the way you got to program your mind to think. The things I'm doing in this truth, the things I'm doing, I'm laying up treasures in heaven. These are my treasures. The things I got on this earth is just temporarily. It's gonna rust.
 
 
-*[[22:46](https://www.youtube.com/watch?v=LlPecnliZjE&t=1366s)]* **The fourth turning** — Now let me go into the topic now. The topic I'm going over is the fourth turning. So basically this dude wrote a book, he called a book The Fourth Turning. You know Esau be looking at history and time, and you know they deep. So basically he divide every generation into 80 years, and every 80 to 100 years he said it does be a fourth turning. You got the first, second, third and the fourth turning, which is destruction or crisis, that changed the way how society is and so forth. They say the last fourth turning took place in the 1940s, in World War II. That was the last fourth turning.
+*[[23:09](https://www.youtube.com/watch?v=LlPecnliZjE&t=1389s)]* **The fourth turning** — Now let me go into the topic now. The topic I'm going over is the fourth turning. So basically this dude wrote a book, he called a book The Fourth Turning. You know Esau be looking at history and time, and you know they deep. So basically he divide every generation into 80 years, and every 80 to 100 years he said it does be a fourth turning. You got the first, second, third and the fourth turning, which is destruction or crisis, that changed the way how society is and so forth. They say the last fourth turning took place in the 1940s, in World War II. That was the last fourth turning.
 
 *[[24:40](https://www.youtube.com/watch?v=LlPecnliZjE&t=1480s)]* **In The News: A video on the fourth turning: "Hard times create strong men, strong men create good times, good times create weak men, and weak men create hard times."** — So this is basically the fourth turning. Hard times is the time of crisis. Hard times create strong men and strong men create good times and good times create weak men and weak men create hard times. So that's how they generalize the fourth turning. The first turning is the strong man, the second is the good time, the third is the weak men, and then we back to what? The hard time, which is crisis. So what Esau is saying is basically that the weak men in society today is creating bad time, just creating a crisis.
 
-*[[27:43](https://www.youtube.com/watch?v=LlPecnliZjE&t=1663s)]* **In The News: The same video: "The whole circle seems to last for around 80 years to a century."** — Every 80 to 100 years that cycle take place. It's like four cycles. You got the high, the awakening, the unraveling and the crisis. The crisis is when is the hard time that creates strong men.
+*[[27:33](https://www.youtube.com/watch?v=LlPecnliZjE&t=1653s)]* **In The News: The same video: "The whole circle seems to last for around 80 years to a century."** — Every 80 to 100 years that cycle take place. It's like four cycles. You got the high, the awakening, the unraveling and the crisis. The crisis is when is the hard time that creates strong men.
 
-*[[31:19](https://www.youtube.com/watch?v=LlPecnliZjE&t=1879s)]* **In The News: The same video: "This led to a period of awakening."** — This awakening that they talking about, they thinking this is just talking about people waking up to social justice and so forth, but there's more to it than that. Esau understand and you all understand that the awakening is the Israelites waking up to the truth that they are the Israelites. We're waking up to the truth that we are the 12 tribes of Israel.
+*[[30:55](https://www.youtube.com/watch?v=LlPecnliZjE&t=1855s)]* **In The News: The same video: "This led to a period of awakening."** — This awakening that they talking about, they thinking this is just talking about people waking up to social justice and so forth, but there's more to it than that. Esau understand and you all understand that the awakening is the Israelites waking up to the truth that they are the Israelites. We're waking up to the truth that we are the 12 tribes of Israel.
 
-*[[32:10](https://www.youtube.com/watch?v=LlPecnliZjE&t=1930s)]* **In The News: The same video: "The era of unraveling saw a polar shift in politics."** — This is when they start bringing crack cocaine in the black community. This is the unraveling. The society that they build start to unravel. And this happened every 80 to 100 years. Esau studied it, and every 80 to 100 years there's always some crisis. Something bad always happened.
+*[[32:31](https://www.youtube.com/watch?v=LlPecnliZjE&t=1951s)]* **In The News: The same video: "The era of unraveling saw a polar shift in politics."** — This is when they start bringing crack cocaine in the black community. This is the unraveling. The society that they build start to unravel. And this happened every 80 to 100 years. Esau studied it, and every 80 to 100 years there's always some crisis. Something bad always happened.
 
-*[[33:55](https://www.youtube.com/watch?v=LlPecnliZjE&t=2035s)]* **In The News: The same video: "The good news is that as with each season this too shall pass."** — Everything gonna go back to regular, everything gonna be good again. They're gonna restructure society and then America gonna go back to its high. What it's saying is that the crisis that's going on here going to create strong men, and the men that's left after that great crisis, they're going to rebuild society, and society can go back to its great high. That's how they might think. America is not going back to its all-time high.
+*[[33:59](https://www.youtube.com/watch?v=LlPecnliZjE&t=2039s)]* **In The News: The same video: "The good news is that as with each season this too shall pass."** — Everything gonna go back to regular, everything gonna be good again. They're gonna restructure society and then America gonna go back to its high. What it's saying is that the crisis that's going on here going to create strong men, and the men that's left after that great crisis, they're going to rebuild society, and society can go back to its great high. That's how they might think. America is not going back to its all-time high.
 
-**[Isaiah 14:12-15](/bible/isaiah/14#v12)**  *[[34:46](https://www.youtube.com/watch?v=LlPecnliZjE&t=2086s)]*
+**[Isaiah 14:12-15](/bible/isaiah/14#v12)**  *[[35:34](https://www.youtube.com/watch?v=LlPecnliZjE&t=2134s)]*
 
 > <sup>[12](/bible/isaiah/14#v12)</sup> How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!
 >
@@ -97,11 +97,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - Yet thou shalt be brought down to hell: So the Lord said when they do these things, they gonna be brought down to hell. And when we say hell there, it's talking about captivity. They're gonna be brought down to the pit.
 
 
-*[[37:18](https://www.youtube.com/watch?v=LlPecnliZjE&t=2238s)]* Millenniums is weak as hell, man. You millenniums, you all ain't going to be ruling nothing after this. The kingdom going to belong to the Lord, and I will show you all that. After this fourth turning, which is that great crisis that coming, gonna take place, that's it, man. His rulership is up.
+*[[37:37](https://www.youtube.com/watch?v=LlPecnliZjE&t=2257s)]* Millenniums is weak as hell, man. You millenniums, you all ain't going to be ruling nothing after this. The kingdom going to belong to the Lord, and I will show you all that. After this fourth turning, which is that great crisis that coming, gonna take place, that's it, man. His rulership is up.
 
-*[[38:04](https://www.youtube.com/watch?v=LlPecnliZjE&t=2284s)]* Z is the last letter in the alphabet. This is the last generation right here, man. This generation, generation Z. It's not a coincidence they call it generation Z, man. That's the last letter in the alphabet. Most of these kids, they gonna die in the nuclear fallout. A lot of these generations, whoever left over is going into slavery. They're gonna serve the Israelites.
+*[[38:45](https://www.youtube.com/watch?v=LlPecnliZjE&t=2325s)]* Z is the last letter in the alphabet. This is the last generation right here, man. This generation, generation Z. It's not a coincidence they call it generation Z, man. That's the last letter in the alphabet. Most of these kids, they gonna die in the nuclear fallout. A lot of these generations, whoever left over is going into slavery. They're gonna serve the Israelites.
 
-**[Ezekiel 28:3](/bible/ezekiel/28#v3)**  *[[41:41](https://www.youtube.com/watch?v=LlPecnliZjE&t=2501s)]*
+**[Ezekiel 28:3](/bible/ezekiel/28#v3)**  *[[42:14](https://www.youtube.com/watch?v=LlPecnliZjE&t=2534s)]*
 
 > <sup>[3](/bible/ezekiel/28#v3)</sup> Behold, thou art wiser than Daniel; there is no secret that they can hide from thee:
 
@@ -110,7 +110,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - there is no secret that they can hide from thee: So Esau is wiser than Daniel. The phone you all have, guess what, he could tap into that and listen to your conversation. This big TV screen you're looking at, he could tap into that and watch at me right now speaking. How is he wiser? Through his technology. His science is on another level.
 
 
-**[Psalms 64:6-7](/bible/psalms/64#v6)**  *[[45:56](https://www.youtube.com/watch?v=LlPecnliZjE&t=2756s)]*
+**[Psalms 64:6-7](/bible/psalms/64#v6)**  *[[46:11](https://www.youtube.com/watch?v=LlPecnliZjE&t=2771s)]*
 
 > <sup>[6](/bible/psalms/64#v6)</sup> They search out iniquities; they accomplish a diligent search: both the inward thought of every one of them, and the heart, is deep.
 
@@ -121,7 +121,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 > <sup>[7](/bible/psalms/64#v7)</sup> But God shall shoot at them with an arrow; suddenly shall they be wounded.
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[47:49](https://www.youtube.com/watch?v=LlPecnliZjE&t=2869s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[48:34](https://www.youtube.com/watch?v=LlPecnliZjE&t=2914s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
@@ -130,11 +130,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - that their houses shall continue for ever: So this is why Elon Musk talking about, "I want to move to space and live on Mars." The inward thought is that their house, that they gonna live forever. When they say the house, it's also going into their descendants. That's why these cannot turn around and say, "Oh, I didn't do that to you, my forefathers did that to you. We didn't enslave you." No, the things your forefathers did, they did it to make sure that their future is secure, that their descendants is secure. Esau and all the nations, they do what they do because they want to be the supreme race on the earth. Just you negroes want to be equal to everybody, when everybody is not equal to you. All of them fighting for supremacy, and here you negro sit down, "Can we all get along? We all equal in Jesus."
 
 
-*[[52:14](https://www.youtube.com/watch?v=LlPecnliZjE&t=3134s)]* **In The News: A Gravitas report: "Amazon founder Jeff Bezos is trying to live forever."** — Jeff Bezos, that's one of the richest man in the world, a Edomite. He want to live forever. Adam was immortal. And his sons was immortal too, because they had that. We the Israelites, we have a god-like gene in us, dormant. The reason why you brothers could open this Bible and understand it, because you got that god gene inside of you.
+*[[52:28](https://www.youtube.com/watch?v=LlPecnliZjE&t=3148s)]* **In The News: A Gravitas report: "Amazon founder Jeff Bezos is trying to live forever."** — Jeff Bezos, that's one of the richest man in the world, a Edomite. He want to live forever. Adam was immortal. And his sons was immortal too, because they had that. We the Israelites, we have a god-like gene in us, dormant. The reason why you brothers could open this Bible and understand it, because you got that god gene inside of you.
 
-*[[56:46](https://www.youtube.com/watch?v=LlPecnliZjE&t=3406s)]* **In The News: The same report: "In the past he won notoriety for mixing human embryo with monkey embryo."** — Did he makes human embryos with monkeys? Yo, these people is a devil, man. I'm telling you, Esau is a damn devil, man. Spain is white people, man. You brothers and sisters in Puerto Rico and Dominica, you all speak Spanish because they came over there and conquer you and they force that language on you. Before they came over here and conquered, you spoke Hebrew, man.
+*[[57:06](https://www.youtube.com/watch?v=LlPecnliZjE&t=3426s)]* **In The News: The same report: "In the past he won notoriety for mixing human embryo with monkey embryo."** — Did he makes human embryos with monkeys? Yo, these people is a devil, man. I'm telling you, Esau is a damn devil, man. Spain is white people, man. You brothers and sisters in Puerto Rico and Dominica, you all speak Spanish because they came over there and conquer you and they force that language on you. Before they came over here and conquered, you spoke Hebrew, man.
 
-**[Isaiah 14:14](/bible/isaiah/14#v14)**  *[[1:01:29](https://www.youtube.com/watch?v=LlPecnliZjE&t=3689s)]*
+**[Isaiah 14:14](/bible/isaiah/14#v14)**  *[[1:02:20](https://www.youtube.com/watch?v=LlPecnliZjE&t=3740s)]*
 
 > <sup>[14](/bible/isaiah/14#v14)</sup> I will ascend above the heights of the clouds; I will be like the most High.
 
@@ -143,14 +143,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - I will be like the most High: He's going to use his science and his technology to try to create things. The Lord says let there be life, and he created animals. He created a monkey. Esau say, "You know what, I'll create a human monkey," crossbreed it. This is how evil this man is. This man want to be like the Most High.
 
 
-**[Psalms 49:11](/bible/psalms/49#v11)**  *[[1:02:22](https://www.youtube.com/watch?v=LlPecnliZjE&t=3742s)]*
+**[Psalms 49:11](/bible/psalms/49#v11)**  *[[1:03:07](https://www.youtube.com/watch?v=LlPecnliZjE&t=3787s)]*
 
 > <sup>[11](/bible/psalms/49#v11)</sup> Their inward thought is, that their houses shall continue for ever, and their dwelling places to all generations; they call their lands after their own names.
 
 - Their inward thought is, that their houses shall continue for ever: They think they really think that they gonna continue forever. They gonna come and rebuild society and so forth, but that ain't happening.
 
 
-**[1 Samuel 18:6-7](/bible/1-samuel/18#v6)**  *[[1:04:07](https://www.youtube.com/watch?v=LlPecnliZjE&t=3847s)]*
+**[1 Samuel 18:6-7](/bible/1-samuel/18#v6)**  *[[1:04:24](https://www.youtube.com/watch?v=LlPecnliZjE&t=3864s)]*
 
 > <sup>[6](/bible/1-samuel/18#v6)</sup> And it came to pass as they came, when David was returned from the slaughter of the Philistine, that the women came out of all cities of Israel, singing and dancing, to meet king Saul, with tabrets, with joy, and with instruments of musick.
 
@@ -161,14 +161,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - Saul hath slain his thousands, and David his ten thousands: So David killed tens of thousands of people with his hands. The way how you all was taught the Bible in the Christian church is like a fairytale, man. David was not playing no games. So David was in the time of war, and the war that David been through, in that crisis time, it made David strong.
 
 
-**[Psalms 144:1](/bible/psalms/144#v1)**  *[[1:06:57](https://www.youtube.com/watch?v=LlPecnliZjE&t=4017s)]*
+**[Psalms 144:1](/bible/psalms/144#v1)**  *[[1:07:49](https://www.youtube.com/watch?v=LlPecnliZjE&t=4069s)]*
 
 > <sup>[1](/bible/psalms/144#v1)</sup> Blessed be the Lord my strength, which teacheth my hands to war, and my fingers to fight:
 
 - Blessed be the Lord my strength, which teacheth my hands to war: David was taught to war by God.
 
 
-**[1 Chronicles 28:4-5](/bible/1-chronicles/28#v4)**  *[[1:07:56](https://www.youtube.com/watch?v=LlPecnliZjE&t=4076s)]*
+**[1 Chronicles 28:4-5](/bible/1-chronicles/28#v4)**  *[[1:08:54](https://www.youtube.com/watch?v=LlPecnliZjE&t=4134s)]*
 
 > <sup>[4](/bible/1-chronicles/28#v4)</sup> Howbeit the Lord God of Israel chose me before all the house of my father to be king over Israel for ever: for he hath chosen Judah to be the ruler; and of the house of Judah, the house of my father; and among the sons of my father he liked me to make me king over all Israel:
 
@@ -179,7 +179,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - he hath chosen Solomon my son to sit upon the throne of the kingdom: So who know the history behind Solomon? After David passed, Solomon came into power, right? Solomon built the temple. He was living in the high time, or the good times. His father was living in the time of crisis. In that time of crisis, it made King David a strong warrior. When Solomon was set up, that was a good time. So he says that strong men create good times. Solomon rule was a good time. He was living the time at the height of Israel.
 
 
-**[1 Kings 12:6-8](/bible/1-kings/12#v6)**  *[[1:15:49](https://www.youtube.com/watch?v=LlPecnliZjE&t=4549s)]*
+**[1 Kings 12:6-8](/bible/1-kings/12#v6)**  *[[1:17:35](https://www.youtube.com/watch?v=LlPecnliZjE&t=4655s)]*
 
 > <sup>[6](/bible/1-kings/12#v6)</sup> And king Rehoboam consulted with the old men, that stood before Solomon his father while he yet lived, and said, How do ye advise that I may answer this people?
 
@@ -196,16 +196,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - and consulted with the young men that were grown up with him: He went to his friends, his peers. Some of you brothers, you're like listening to your peers.
 
 
-**[1 Kings 12:11](/bible/1-kings/12#v11)**  *[[1:19:06](https://www.youtube.com/watch?v=LlPecnliZjE&t=4746s)]*
+**[1 Kings 12:11](/bible/1-kings/12#v11)**  *[[1:19:41](https://www.youtube.com/watch?v=LlPecnliZjE&t=4781s)]*
 
 > <sup>[11](/bible/1-kings/12#v11)</sup> And now whereas my father did lade you with a heavy yoke, I will add to your yoke: my father hath chastised you with whips, but I will chastise you with scorpions.
 
 - my father hath chastised you with whips, but I will chastise you with scorpions: So this dude was an idiot, man. He was an idiot. Good times create weak men.
 
 
-*[[1:20:00](https://www.youtube.com/watch?v=LlPecnliZjE&t=4800s)]* When you look in a lot of our history, you had crisis that took place. The crisis that took place in the time of Mattathias and his sons, in the time of the Maccabees. Mattathias and his sons rose up and they fought off the Greeks. That crisis created a lot of strong men. Simon was the last one left alive, and he had kids, and his kids had kids. So Simon created good times. Even in the time of the Maccabees, you had the crisis, you had the bad times, which create strong men, and you have the strong men that create good times, and that good times create weak men, and the weak men created hard times. And you all know what happened. Rome came and Rome conquer us. That's why the scripture said never trust your enemies, man. Know who you get in your circle.
+*[[1:20:09](https://www.youtube.com/watch?v=LlPecnliZjE&t=4809s)]* When you look in a lot of our history, you had crisis that took place. The crisis that took place in the time of Mattathias and his sons, in the time of the Maccabees. Mattathias and his sons rose up and they fought off the Greeks. That crisis created a lot of strong men. Simon was the last one left alive, and he had kids, and his kids had kids. So Simon created good times. Even in the time of the Maccabees, you had the crisis, you had the bad times, which create strong men, and you have the strong men that create good times, and that good times create weak men, and the weak men created hard times. And you all know what happened. Rome came and Rome conquer us. That's why the scripture said never trust your enemies, man. Know who you get in your circle.
 
-**[Sirach 2:1-4](/bible/sirach/2#v1)**  *[[1:22:44](https://www.youtube.com/watch?v=LlPecnliZjE&t=4964s)]*
+**[Sirach 2:1-4](/bible/sirach/2#v1)**  *[[1:22:59](https://www.youtube.com/watch?v=LlPecnliZjE&t=4979s)]*
 
 > <sup>[1](/bible/sirach/2#v1)</sup> My son, if thou come to serve the Lord, prepare thy soul for temptation.
 
@@ -228,11 +228,11 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 
 *[[1:33:29](https://www.youtube.com/watch?v=LlPecnliZjE&t=5609s)]* **In The News: A video of Esau, and of our men playing video games** — So basically Esau talking about controlling. They talking about conquering and so forth, and negroes playing video games. Our men, we as a nation of people, we are weak. Our mothers have brought us up to be weak and dependent on a woman. Our mothers taught us to be weak men, and our mothers taught our sisters to be what? Masculine, to be independent. They don't need no man. "I'm not depending on no man." You sisters, you all have to break that cycle. You gotta stop growing up your sons to be weak. The white men know what's coming. It's just us negroes don't know what's coming. Esau said there is a fourth turning. Esau building bomb shelters and all of that to protect himself for when that time take place. You don't see the seriousness of what's about to take place on this earth. We are clueless as a people.
 
-*[[1:36:08](https://www.youtube.com/watch?v=LlPecnliZjE&t=5768s)]* **In The News: Pictures of black men in dresses** — That's Young Thug. That's the black man today, man. This is what's going on. The Bible says, yo, this is what is talking about. Good times create weak men. That's Russell Westbrook over there, the basketball player. The black man is becoming effeminate. Will Smith live in good times and he created a weak son. This is what we see, man. Men wearing skirts and dresses. Black men being emasculated. This is what we're seeing, man.
+*[[1:36:56](https://www.youtube.com/watch?v=LlPecnliZjE&t=5816s)]* **In The News: Pictures of black men in dresses** — That's Young Thug. That's the black man today, man. This is what's going on. The Bible says, yo, this is what is talking about. Good times create weak men. That's Russell Westbrook over there, the basketball player. The black man is becoming effeminate. Will Smith live in good times and he created a weak son. This is what we see, man. Men wearing skirts and dresses. Black men being emasculated. This is what we're seeing, man.
 
-*[[1:38:06](https://www.youtube.com/watch?v=LlPecnliZjE&t=5886s)]* When you brothers come up in this truth and you learning that you are Israelite, you got to change, man. Some of your brothers is weak. Some of you brothers, your wife is ruling over you. She tells you, "Shut up and sit down," and you go in the corner. You coming to the truth, you got to take your throne as a king, man, and rule your house, and get rid of that weak nature. Do not allow this society to morph your mind. Don't watch at it as normal. It's not normal for a man to wear a dress. But you Israelites wear garments that look like a dress. No, that's not a dress.
+*[[1:38:23](https://www.youtube.com/watch?v=LlPecnliZjE&t=5903s)]* When you brothers come up in this truth and you learning that you are Israelite, you got to change, man. Some of your brothers is weak. Some of you brothers, your wife is ruling over you. She tells you, "Shut up and sit down," and you go in the corner. You coming to the truth, you got to take your throne as a king, man, and rule your house, and get rid of that weak nature. Do not allow this society to morph your mind. Don't watch at it as normal. It's not normal for a man to wear a dress. But you Israelites wear garments that look like a dress. No, that's not a dress.
 
-**[2 Esdras 14:14](/bible/2-esdras/14#v14)**  *[[1:38:57](https://www.youtube.com/watch?v=LlPecnliZjE&t=5937s)]*
+**[2 Esdras 14:14](/bible/2-esdras/14#v14)**  *[[1:41:00](https://www.youtube.com/watch?v=LlPecnliZjE&t=6060s)]*
 
 > <sup>[14](/bible/2-esdras/14#v14)</sup> Let go from thee mortal thoughts, cast away the burdens of man, put off now the weak nature,
 
@@ -241,16 +241,16 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - put off now the weak nature: So brothers, the Bible says to put off the weak nature. Once you come into this truth and you repent, you are an Israelite, you got to get rid of that weak nature, man. That weak nature is the inside of you. That's that, you know, that, that dude that just can't get along with nobody. That dude that just want to have sex with every woman he meet and don't want to take on no responsibility. That's that weak nature. We gotta shake that off. You wake up to the truth that you are an Israelite, you following after Christ, the Bible say put off that weak nature, man. Put it off.
 
 
-*[[1:41:35](https://www.youtube.com/watch?v=LlPecnliZjE&t=6095s)]* All sisters descended from Eve, right? You all know what that Eve spirit is, right? She tried to rule over him. That's why the Bible said, if a man cannot rule his house, how can he take care of the church of God? So in repentance, guess what you got to do, brothers? You got to rule your house. You got to put off that weak nature. You got to play your role as a man in your home. I'm talking about you being a man.
+*[[1:41:42](https://www.youtube.com/watch?v=LlPecnliZjE&t=6102s)]* All sisters descended from Eve, right? You all know what that Eve spirit is, right? She tried to rule over him. That's why the Bible said, if a man cannot rule his house, how can he take care of the church of God? So in repentance, guess what you got to do, brothers? You got to rule your house. You got to put off that weak nature. You got to play your role as a man in your home. I'm talking about you being a man.
 
-**[1 Maccabees 2:64](/bible/1-maccabees/2#v64)**  *[[1:42:48](https://www.youtube.com/watch?v=LlPecnliZjE&t=6168s)]*
+**[1 Maccabees 2:64](/bible/1-maccabees/2#v64)**  *[[1:43:49](https://www.youtube.com/watch?v=LlPecnliZjE&t=6229s)]*
 
 > <sup>[64](/bible/1-maccabees/2#v64)</sup> Wherefore, ye my sons, be valiant, and shew yourselves men in the behalf of the law; for by it shall ye obtain glory.
 
 - be valiant, and shew yourselves men in the behalf of the law: You got to show yourself men. On the behalf of the law you got to show yourself men. You got to be strong, and you got to show yourself man. And the only time you could become strong as hell, you got to go to hard times. If you don't go through nothing, you're not going to become stronger.
 
 
-**[Romans 5:3](/bible/romans/5#v3)**  *[[1:43:58](https://www.youtube.com/watch?v=LlPecnliZjE&t=6238s)]*
+**[Romans 5:3](/bible/romans/5#v3)**  *[[1:45:02](https://www.youtube.com/watch?v=LlPecnliZjE&t=6302s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -266,7 +266,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - and acceptable men in the furnace of adversity: You gotta go to adversity. Whatever adversity that is. Some of you might lose your kids. Some of you all might get locked up wrongfully. Some of you all, your family members don't mess with you no more. Some of you all might lose your job. You're gonna get to the level where the government is gonna take away some of your house. That's the kind of fear that's going to be coming in the future. But right now some of y'all might lose your job. Your wife might leave you. If you are acceptable by God, you got to go to that adversity, no matter what it is. We all got to go to adversities, man.
 
 
-**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:48:20](https://www.youtube.com/watch?v=LlPecnliZjE&t=6500s)]*
+**[Romans 5:3-5](/bible/romans/5#v3)**  *[[1:48:46](https://www.youtube.com/watch?v=LlPecnliZjE&t=6526s)]*
 
 > <sup>[3](/bible/romans/5#v3)</sup> And not only so, but we glory in tribulations also: knowing that tribulation worketh patience;
 
@@ -290,23 +290,23 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - all things work together for good: You're choosing them over the Lord, and the Lord will put us in them situations to see what we're going to do. A lot of us got losses in this truth. That's your burden you got to carry.
 
 
-**[2 Timothy 2:3](/bible/2-timothy/2#v3)**  *[[1:56:59](https://www.youtube.com/watch?v=LlPecnliZjE&t=7019s)]*
+**[2 Timothy 2:3](/bible/2-timothy/2#v3)**  *[[1:57:24](https://www.youtube.com/watch?v=LlPecnliZjE&t=7044s)]*
 
 > <sup>[3](/bible/2-timothy/2#v3)</sup> Thou therefore endure hardness, as a good soldier of Jesus Christ.
 
 - Thou therefore endure hardness, as a good soldier of Jesus Christ: So we must endure hardness, brothers, in this walk. If you're a soldier, when a soldier go to war, he might not come back from that war. He might lose a hand. He might lose a foot. When you go to war, you could lose anything. Paul is telling Timothy what? He says you got to endure the hardness. The hardness is the tribulation. The hardness is the affliction. The hardness is the bad things that's going to take place because you are following after Christ. "I can't take this no more, I'm going back to Christianity." "Everybody hate me because I say the white man the devil, you know he's Esau, because I say Christ is black." No, I'm telling you, the Bible says endure hardness as a good soldier of who? Jesus Christ. But it's to make you stronger. Is to make you better and stronger, to make you a soldier in Jesus Christ.
 
 
-*[[2:01:51](https://www.youtube.com/watch?v=LlPecnliZjE&t=7311s)]* This is what the fourth turning really is. The fourth turning that is about to take place is the end of Esau world.
+*[[2:01:54](https://www.youtube.com/watch?v=LlPecnliZjE&t=7314s)]* This is what the fourth turning really is. The fourth turning that is about to take place is the end of Esau world.
 
-**[Daniel 12:1](/bible/daniel/12#v1)**  *[[2:01:51](https://www.youtube.com/watch?v=LlPecnliZjE&t=7311s)]*
+**[Daniel 12:1](/bible/daniel/12#v1)**  *[[2:02:18](https://www.youtube.com/watch?v=LlPecnliZjE&t=7338s)]*
 
 > <sup>[1](/bible/daniel/12#v1)</sup> And at that time shall Michael stand up, the great prince which standeth for the children of thy people: and there shall be a time of trouble, such as never was since there was a nation even to that same time: and at that time thy people shall be delivered, every one that shall be found written in the book.
 
 - and there shall be a time of trouble, such as never was since there was a nation: So there gonna be a time of trouble. It gonna be real bad. A time of trouble that there never was, even till that time.
 
 
-**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[2:02:43](https://www.youtube.com/watch?v=LlPecnliZjE&t=7363s)]*
+**[2 Esdras 6:9](/bible/2-esdras/6#v9)**  *[[2:03:22](https://www.youtube.com/watch?v=LlPecnliZjE&t=7402s)]*
 
 > <sup>[9](/bible/2-esdras/6#v9)</sup> For Esau is the end of the world, and Jacob is the beginning of it that followeth.
 
@@ -315,9 +315,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - and Jacob is the beginning of it that followeth: So after the fourth turning, the next kingdom to rule this earth is not going to be China. The next superpower gonna be you so-called blacks and Hispanics. You Israelites, you are the real Israelite descendants of Jacob. You're gonna be the new rulers on this earth. But guess what we got to do? We got to endure the hardness as a good soldier Jesus Christ, meaning bad times is going to come. Hard times is going to come, and every last one of you brothers and sisters have to endure. Jacob is what? The 12 tribes of Israel. You so-called blacks and Hispanics and West Indian, the children of the slave trade, we are the Israelites.
 
 
-*[[2:05:27](https://www.youtube.com/watch?v=LlPecnliZjE&t=7527s)]* Now Esau divide each generation into four parts, right? He call it the high, the awakening, the unraveling, the crisis. In the time of Daniel he divide the world into four parts, the same way how Esau tried to divide a generation into four parts. And them times he called it the times of the Gentiles, meaning the time the Gentiles gonna have to rule this earth. It starts with Nebuchadnezzar. What I'm showing you all is that there will be no more Esau ruling after this. The kingdom gonna belong to the Israelites.
+*[[2:05:43](https://www.youtube.com/watch?v=LlPecnliZjE&t=7543s)]* Now Esau divide each generation into four parts, right? He call it the high, the awakening, the unraveling, the crisis. In the time of Daniel he divide the world into four parts, the same way how Esau tried to divide a generation into four parts. And them times he called it the times of the Gentiles, meaning the time the Gentiles gonna have to rule this earth. It starts with Nebuchadnezzar. What I'm showing you all is that there will be no more Esau ruling after this. The kingdom gonna belong to the Israelites.
 
-**[Daniel 2:44](/bible/daniel/2#v44)**  *[[2:07:30](https://www.youtube.com/watch?v=LlPecnliZjE&t=7650s)]*
+**[Daniel 2:44](/bible/daniel/2#v44)**  *[[2:08:12](https://www.youtube.com/watch?v=LlPecnliZjE&t=7692s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -328,7 +328,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - but it shall break in pieces and consume all these kingdoms: Meaning we ain't gonna be playing, man. So the scripture says that this kingdom that God is going to set up is going to break in pieces and consume all the kingdoms, all the other kingdoms of the earth. You got them Chinese, they gonna be consumed. You got Russia, they're gonna be consumed. You got Europe, they're gonna be consumed. All these kingdoms on the earth, they gon be consumed.
 
 
-**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[2:12:08](https://www.youtube.com/watch?v=LlPecnliZjE&t=7928s)]*
+**[Revelation 2:26-27](/bible/revelation/2#v26)**  *[[2:12:31](https://www.youtube.com/watch?v=LlPecnliZjE&t=7951s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -341,14 +341,14 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - as the vessels of a potter shall they be broken to shivers: Meaning you gonna break them in pieces. Everybody got to fall in line, and anybody that don't, they're going to be broken with a rod of iron. Christ said he's going to give us power over the nations, not with the nations. The nations is not going to be with us ruling with us. They're going to be our servants and handmaids. That's it. This is the gospel, man. This is the good news. God created us to rule this earth. All this exile right now, all this suffering and all this pain and all this struggling, because we sin against our God, man. That's why we was brought here in captivity. It's because of the sins of our forefathers. We need to acknowledge them sins and we got to repent of them, and guess what, we gotta endure hardness, and the Lord says he's gonna give us power over the nations.
 
 
-**[Revelation 19:11](/bible/revelation/19#v11)**  *[[2:18:58](https://www.youtube.com/watch?v=LlPecnliZjE&t=8338s)]*
+**[Revelation 19:11](/bible/revelation/19#v11)**  *[[2:19:02](https://www.youtube.com/watch?v=LlPecnliZjE&t=8342s)]*
 
 > <sup>[11](/bible/revelation/19#v11)</sup> And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war.
 
 - and in righteousness he doth judge and make war: So Christ coming back to judge and make war on this earth, man. He gonna be making war with America. He's gonna be making war with China. He gonna be making war with all these nations that enslaved his people and hiding the truth. This kingdom gonna be done, and no Esau coming back and ruled and rebuilding nothing. These Christians is dumb as hell. Leave the Christian church alone. Come out of them Christian church.
 
 
-**[Daniel 2:44-45](/bible/daniel/2#v44)**  *[[2:20:37](https://www.youtube.com/watch?v=LlPecnliZjE&t=8437s)]*
+**[Daniel 2:44-45](/bible/daniel/2#v44)**  *[[2:20:34](https://www.youtube.com/watch?v=LlPecnliZjE&t=8434s)]*
 
 > <sup>[44](/bible/daniel/2#v44)</sup> And in the days of these kings shall the God of heaven set up a kingdom, which shall never be destroyed: and the kingdom shall not be left to other people, but it shall break in pieces and consume all these kingdoms, and it shall stand for ever.
 
@@ -363,7 +363,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - the great God hath made known to the king what shall come to pass hereafter: Meaning in the future. What we're reading here is what's going to happen in the future. That going to take place in the fourth turning, that great crisis that's about to take place on this earth, World War III. In the midst of that, Christ is going to come and destroy these nations.
 
 
-**[Daniel 7:19-25](/bible/daniel/7#v19)**  *[[2:24:25](https://www.youtube.com/watch?v=LlPecnliZjE&t=8665s)]*
+**[Daniel 7:19-25](/bible/daniel/7#v19)**  *[[2:24:47](https://www.youtube.com/watch?v=LlPecnliZjE&t=8687s)]*
 
 > <sup>[19](/bible/daniel/7#v19)</sup> Then I would know the truth of the fourth beast, which was diverse from all the others, exceeding dreadful, whose teeth were of iron, and his nails of brass; which devoured, brake in pieces, and stamped the residue with his feet;
 
@@ -406,9 +406,9 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 - and shall wear out the saints of the most High: And he wear us out. We're in slavery. We are being wear out even till today here in America, man.
 
 
-*[[2:32:34](https://www.youtube.com/watch?v=LlPecnliZjE&t=9154s)]* **In The News: A news report: "They're looking to make daylight saving time permanent as soon as next year."** — So brothers and sisters, you'll see prophecy being fulfilled. The white men have done it again. We see who this Bible is talking about, right?
+*[[2:24:47](https://www.youtube.com/watch?v=LlPecnliZjE&t=8687s)]* **In The News: A news report: "They're looking to make daylight saving time permanent as soon as next year."** — So brothers and sisters, you'll see prophecy being fulfilled. The white men have done it again. We see who this Bible is talking about, right?
 
-**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:33:54](https://www.youtube.com/watch?v=LlPecnliZjE&t=9234s)]*
+**[Daniel 7:25](/bible/daniel/7#v25)**  *[[2:31:51](https://www.youtube.com/watch?v=LlPecnliZjE&t=9111s)]*
 
 > <sup>[25](/bible/daniel/7#v25)</sup> And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws: and they shall be given into his hand until a time and times and the dividing of time.
 
@@ -422,7 +422,7 @@ tags: ["IUIC in the ClassRoom", "adversity", "edom-esau", "endurance", "sabbath"
 
 ## In Closing
 
-*[[2:35:39](https://www.youtube.com/watch?v=LlPecnliZjE&t=9339s)]* So brothers and sisters, Esau think after the fourth turning, and he said after that great crisis, you think he gonna rebuild society again, and them kids that are gonna be rebuilding the society. But that ain't happening, man. After this war take place, the kingdom gonna belong to the Lord, man. All right, so brothers, y'all stay strong.
+*[[2:36:13](https://www.youtube.com/watch?v=LlPecnliZjE&t=9373s)]* So brothers and sisters, Esau think after the fourth turning, and he said after that great crisis, you think he gonna rebuild society again, and them kids that are gonna be rebuilding the society. But that ain't happening, man. After this war take place, the kingdom gonna belong to the Lord, man. All right, so brothers, y'all stay strong.
 
 ---
 

@@ -17,25 +17,25 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "satan", "wisdom", "women"]
 
 ## Introduction
 
-*[[14:29](https://www.youtube.com/watch?v=5KDBuAraS4M&t=869s)]* No walking with the giants today. I'm not doing that today. Class is called Being Held Accountable.
+*[[15:04](https://www.youtube.com/watch?v=5KDBuAraS4M&t=904s)]* No walking with the giants today. I'm not doing that today. Class is called Being Held Accountable.
 
 ## Scriptures Opened
 
-**[Genesis 1:22](/bible/genesis/1#v22)**  *[[16:33](https://www.youtube.com/watch?v=5KDBuAraS4M&t=993s)]*
+**[Genesis 1:22](/bible/genesis/1#v22)**  *[[18:55](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1135s)]*
 
 > <sup>[22](/bible/genesis/1#v22)</sup> And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth.
 
 - Be fruitful, and multiply: God bless the creatures and said be fruitful and multiply. That's a blessing, to reproduce. Anything outside of that, same sex, is not a blessing. That's a cursing.
 
 
-**[Genesis 1:28](/bible/genesis/1#v28)**  *[[18:10](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1090s)]*
+**[Genesis 1:28](/bible/genesis/1#v28)**  *[[18:55](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1135s)]*
 
 > <sup>[28](/bible/genesis/1#v28)</sup> And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion over the fish of the sea, and over the fowl of the air, and over every living thing that moveth upon the earth.
 
 - Be fruitful, and multiply, and replenish the earth: Again, be fruitful. God bless them, but the ability to reproduce, anything outside of that is not a blessing of God.
 
 
-**[Genesis 2:7](/bible/genesis/2#v7)**  *[[19:32](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1172s)]*
+**[Genesis 2:7](/bible/genesis/2#v7)**  *[[20:01](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1201s)]*
 
 > <sup>[7](/bible/genesis/2#v7)</sup> And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "marriage-family", "satan", "wisdom", "women"]
 
 <div class="reading">
 
-Reading from An excerpt on the name Adam, on screen  *[[20:21](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1221s)]*
+Reading from An excerpt on the name Adam, on screen  *[[21:36](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1296s)]*
 
 > Adam. This term means red or ruddy,
 
@@ -84,16 +84,16 @@ Strong's Hebrew dictionary
 
 *[[22:44](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1364s)]* **In The News: The National Geographic video on Adam: "It's been passed down the line from father to son over thousands of generations and ultimately traces back to one man who lived in Africa around sixty thousand years ago. Call him scientific Adam."** — Scientific Adam. I say biblical Adam, because the Bible's true. So the white man knows that all men derive, Y chromosome goes back to one main Y chromosome. Go back to Adam. And he said in Africa, on top of that. Not Europe. Africa.
 
-*[[26:03](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1563s)]* **In The News: The National Geographic video: "Africa is where the journey begins for everyone alive today."** — They highlighted northeast Africa on the map. Then you know where they was at. So Esau knows where man comes from: come from a black man and woman. My point is that they were real. Adam and Eve were real. Not the years they say ago, but they were very, very real. Not a parable. They lived. They were alive and well. They are the origin of all men, men and women living today.
+*[[26:00](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1560s)]* **In The News: The National Geographic video: "Africa is where the journey begins for everyone alive today."** — They highlighted northeast Africa on the map. Then you know where they was at. So Esau knows where man comes from: come from a black man and woman. My point is that they were real. Adam and Eve were real. Not the years they say ago, but they were very, very real. Not a parable. They lived. They were alive and well. They are the origin of all men, men and women living today.
 
-**[2 Esdras 16:61](/bible/2-esdras/16#v61)**  *[[26:47](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1607s)]*
+**[2 Esdras 16:61](/bible/2-esdras/16#v61)**  *[[26:52](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1612s)]*
 
 > <sup>[61](/bible/2-esdras/16#v61)</sup> He made man, and put his heart in the midst of the body, and gave him breath, life, and understanding.
 
 - And gave him breath, life, and understanding: Gave Adam breath, life and understanding. So he educated Adam. Adam was taught by God, pretty much. Wisdom was put inside of him. So the breath is not breath. This is wisdom.
 
 
-**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[26:47](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1607s)]*
+**[Wisdom of Solomon 7:25](/bible/wisdom-of-solomon/7#v25)**  *[[27:39](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1659s)]*
 
 > <sup>[25](/bible/wisdom-of-solomon/7#v25)</sup> For she is the breath of the power of God, and a pure influence flowing from the glory of the Almighty: therefore can no defiled thing fall into her.
 
@@ -102,14 +102,14 @@ Strong's Hebrew dictionary
 - Therefore can no defiled thing fall into her: So she's a pure influence. Wisdom is the breath of the power of God. That's what was placed into Adam: wisdom. What do you do with that wisdom? We're going to find out.
 
 
-**[Proverbs 3:18](/bible/proverbs/3#v18)**  *[[28:31](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1711s)]*
+**[Proverbs 3:18](/bible/proverbs/3#v18)**  *[[28:46](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1726s)]*
 
 > <sup>[18](/bible/proverbs/3#v18)</sup> She is a tree of life to them that lay hold upon her: and happy is every one that retaineth her.
 
 - She is a tree of life: Wisdom is a tree of life. Same thing you read about in Genesis. That's what wisdom is, going into God's laws, these commandments that Adam was allowed to eat of. That's the laws of God, the commandments. Of course you had the other side of that, which is a tree of good and evil.
 
 
-**[Proverbs 3:21-22](/bible/proverbs/3#v21)**  *[[28:31](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1711s)]*
+**[Proverbs 3:21-22](/bible/proverbs/3#v21)**  *[[29:13](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1753s)]*
 
 > <sup>[21](/bible/proverbs/3#v21)</sup> My son, let not them depart from thine eyes: keep sound wisdom and discretion:
 >
@@ -118,7 +118,7 @@ Strong's Hebrew dictionary
 - So shall they be life unto thy soul: Wisdom and discretion, or wisdom, is life unto thy soul. He became a living soul, Genesis 2. So what did he get? He received wisdom. Adam received wisdom.
 
 
-**[Genesis 2:5](/bible/genesis/2#v5)**  *[[29:16](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1756s)]*
+**[Genesis 2:5](/bible/genesis/2#v5)**  *[[29:55](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1795s)]*
 
 > <sup>[5](/bible/genesis/2#v5)</sup> And every plant of the field before it was in the earth, and every herb of the field before it grew: for the Lord God had not caused it to rain upon the earth, and there was not a man to till the ground.
 
@@ -127,21 +127,21 @@ Strong's Hebrew dictionary
 - And there was not a man to till the ground: There was no man to till the ground. So there was a job that was vacant during this time.
 
 
-**[Genesis 2:8](/bible/genesis/2#v8)**  *[[30:10](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1810s)]*
+**[Genesis 2:8](/bible/genesis/2#v8)**  *[[30:27](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1827s)]*
 
 > <sup>[8](/bible/genesis/2#v8)</sup> And the Lord God planted a garden eastward in Eden; and there he put the man whom he had formed.
 
 - And there he put the man whom he had formed: He put Adam in that area, the man whom he had formed back in Genesis 1 and Genesis 2:7.
 
 
-**[Genesis 2:15](/bible/genesis/2#v15)**  *[[30:10](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1810s)]*
+**[Genesis 2:15](/bible/genesis/2#v15)**  *[[30:27](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1827s)]*
 
 > <sup>[15](/bible/genesis/2#v15)</sup> And the Lord God took the man, and put him into the garden of Eden to dress it and to keep it.
 
 - To dress it and to keep it: That's what he do. He gave Adam wisdom, and then he gave Adam a job and a place to live. Wisdom, a place to live, and a job, in that order. The Lord, his father, taught him, then he placed him in the final place to live, put him there, and then he gave him a job. So man is given at this point accountability, responsibility. This is what man is given in the very beginning. Remember earlier in verse five, there was not a man to till the ground. He said, okay, I'm gonna make a man. Adam has it. Now he has responsibility, now, with the wisdom he was given back in verse seven.
 
 
-**[Genesis 2:18](/bible/genesis/2#v18)**  *[[31:52](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1912s)]*
+**[Genesis 2:18](/bible/genesis/2#v18)**  *[[32:36](https://www.youtube.com/watch?v=5KDBuAraS4M&t=1956s)]*
 
 > <sup>[18](/bible/genesis/2#v18)</sup> And the Lord God said, It is not good that the man should be alone; I will make him an help meet for him.
 
@@ -150,7 +150,7 @@ Strong's Hebrew dictionary
 - I will make him an help meet for him: When something is for you, it is for you. It's not equal to you. It's not next to you. It's no 50/50. If someone says this car is for you, is the car equal to me? No, the car serves me. This house is for you. The house is for me. You understand? For. Not with, not equal to, not above. For him. Help suitable for Adam. This is before the Lord told Eve, desire to husband. She was made for that purpose to begin with: for Adam, for him.
 
 
-**[Wisdom of Solomon 10:1-2](/bible/wisdom-of-solomon/10#v1)**  *[[35:22](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2122s)]*
+**[Wisdom of Solomon 10:1-2](/bible/wisdom-of-solomon/10#v1)**  *[[36:12](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2172s)]*
 
 > <sup>[1](/bible/wisdom-of-solomon/10#v1)</sup> She preserved the first formed father of the world, that was created alone, and brought him out of his fall,
 
@@ -168,14 +168,14 @@ Strong's Hebrew dictionary
 - And so was Adam above every living thing in the creation: Adam was above every living thing in the creation in honor, meaning everything and everyone went to Adam for wisdom, just as they did with Solomon. Same exact thing. He was a god on the earth. Can't stress it enough.
 
 
-**[Wisdom of Solomon 9:3](/bible/wisdom-of-solomon/9#v3)**  *[[37:54](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2274s)]*
+**[Wisdom of Solomon 9:3](/bible/wisdom-of-solomon/9#v3)**  *[[38:44](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2324s)]*
 
 > <sup>[3](/bible/wisdom-of-solomon/9#v3)</sup> And order the world according to equity and righteousness, and execute judgment with an upright heart:
 
 - And order the world according to equity and righteousness: So God ordered man to order the world according to equity, righteousness, and execute judgment with an upright heart. Esau's the complete opposite of that. He orders the world in chaos, confusion. All this here is opposite what Esau does. So man was given power to order the world. Man, not woman. James Brown says it's a man's world; that song was very true, very accurate. It's not an insult to say men rule the world. They do. They built the world we live in.
 
 
-**[Genesis 2:20-23](/bible/genesis/2#v20)**  *[[38:43](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2323s)]*
+**[Genesis 2:20-23](/bible/genesis/2#v20)**  *[[39:42](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2382s)]*
 
 > <sup>[20](/bible/genesis/2#v20)</sup> And Adam gave names to all cattle, and to the fowl of the air, and to every beast of the field; but for Adam there was not found an help meet for him.
 
@@ -190,7 +190,7 @@ Strong's Hebrew dictionary
 - She shall be called Woman: So Adam named a woman. He says she shall be called a woman, and God said, fine. Now she's a woman. Woman means out of man. Because she was taken out of me, I'll call her a woman.
 
 
-**[Genesis 3:4-7](/bible/genesis/3#v4)**  *[[40:35](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2435s)]*
+**[Genesis 3:4-7](/bible/genesis/3#v4)**  *[[41:50](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2510s)]*
 
 > <sup>[4](/bible/genesis/3#v4)</sup> And the serpent said unto the woman, Ye shall not surely die:
 
@@ -211,7 +211,7 @@ Strong's Hebrew dictionary
 - And they knew that they were naked: They both gained enlightenment. They knew they f'ed up. That's what that mean. They came to their senses now, after they messed up.
 
 
-**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[44:21](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2661s)]*
+**[Wisdom of Solomon 2:23-24](/bible/wisdom-of-solomon/2#v23)**  *[[44:58](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2698s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/2#v23)</sup> For God created man to be immortal, and made him to be an image of his own eternity.
 
@@ -224,14 +224,14 @@ Strong's Hebrew dictionary
 - Nevertheless through envy of the devil came death into the world: Whose envy? Satan's an angel. So whose envy came into the world through the devil? Eve's. Eve wanted to be equal to Adam. She said, damn, why can't I be a god like that? Why can't I be a god too? Feminism. Satan said, I'm gonna use that. I got something.
 
 
-**[Wisdom of Solomon 14:12](/bible/wisdom-of-solomon/14#v12)**  *[[45:54](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2754s)]*
+**[Wisdom of Solomon 14:12](/bible/wisdom-of-solomon/14#v12)**  *[[46:14](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2774s)]*
 
 > <sup>[12](/bible/wisdom-of-solomon/14#v12)</sup> For the devising of idols was the beginning of spiritual fornication, and the invention of them the corruption of life.
 
 - The invention of them the corruption of life: Remember, Adam was immortal. His immortality was corrupted. He was made mortal. That's what happened.
 
 
-**[Wisdom of Solomon 14:26-27](/bible/wisdom-of-solomon/14#v26)**  *[[46:47](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2807s)]*
+**[Wisdom of Solomon 14:26-27](/bible/wisdom-of-solomon/14#v26)**  *[[46:57](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2817s)]*
 
 > <sup>[26](/bible/wisdom-of-solomon/14#v26)</sup> Disquieting of good men, forgetfulness of good turns, defiling of souls, changing of kind, disorder in marriages, adultery, and shameless uncleanness.
 
@@ -242,7 +242,7 @@ Strong's Hebrew dictionary
 - For the worshipping of idols not to be named is the beginning: So that's what came, and that was introduced to Eve. Idolatry. That's that tree that made her wise. Idolatry. That made Adam lose his mortality, made him mortal.
 
 
-**[Genesis 3:9-10](/bible/genesis/3#v9)**  *[[48:33](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2913s)]*
+**[Genesis 3:9-10](/bible/genesis/3#v9)**  *[[48:42](https://www.youtube.com/watch?v=5KDBuAraS4M&t=2922s)]*
 
 > <sup>[9](/bible/genesis/3#v9)</sup> And the Lord God called unto Adam, and said unto him, Where art thou?
 
@@ -255,14 +255,14 @@ Strong's Hebrew dictionary
 - Because I was naked: Why would he say that? Didn't God know that already? Wouldn't God known he was naked already? So why would he say to the Lord, I was naked? It was referring to him sinning, him going into idolatry. People think he was walking around naked in the damn forest. Well, he wasn't doing that.
 
 
-**[Exodus 32:25](/bible/exodus/32#v25)**  *[[50:02](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3002s)]*
+**[Exodus 32:25](/bible/exodus/32#v25)**  *[[50:34](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3034s)]*
 
 > <sup>[25](/bible/exodus/32#v25)</sup> And when Moses saw that the people were naked; (for Aaron had made them naked unto their shame among their enemies:)
 
 - For Aaron had made them naked unto their shame: Because Aaron introduced idols to the people. So Adam and Aaron introduced idols to the people and made them naked to their shame. So the nakedness goes into idolatry.
 
 
-**[Genesis 3:11-13](/bible/genesis/3#v11)**  *[[50:46](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3046s)]*
+**[Genesis 3:11-13](/bible/genesis/3#v11)**  *[[51:03](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3063s)]*
 
 > <sup>[11](/bible/genesis/3#v11)</sup> And he said, Who told thee that thou wast naked? Hast thou eaten of the tree, whereof I commanded thee that thou shouldest not eat?
 
@@ -277,7 +277,7 @@ Strong's Hebrew dictionary
 - The serpent beguiled me: So Eve goes, the serpent got me. The serpent did it.
 
 
-**[Genesis 3:16-19](/bible/genesis/3#v16)**  *[[52:19](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3139s)]*
+**[Genesis 3:16-19](/bible/genesis/3#v16)**  *[[52:35](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3155s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
@@ -294,9 +294,9 @@ Strong's Hebrew dictionary
 - For dust thou art, and unto dust shalt thou return: Immortality is gone. Now you're a regular man, a regular Negro walking the earth, when you were once a god.
 
 
-*[[55:43](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3343s)]* **Kevin Samuels** — There's a brother on YouTube, he's causing a lot of controversy, and I watch his videos occasionally, and I agree with the things he says when it's biblical. His name is Kevin Samuels. I know who he is. Some of y'all don't. Some of you women here despise him. Some of you simps despise him too.
+*[[55:58](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3358s)]* **Kevin Samuels** — There's a brother on YouTube, he's causing a lot of controversy, and I watch his videos occasionally, and I agree with the things he says when it's biblical. His name is Kevin Samuels. I know who he is. Some of y'all don't. Some of you women here despise him. Some of you simps despise him too.
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[57:17](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3437s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[57:52](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3472s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -311,11 +311,11 @@ Strong's Hebrew dictionary
 
 *[[1:05:41](https://www.youtube.com/watch?v=5KDBuAraS4M&t=3941s)]* **In The News: From the Kevin Samuels clip: "Women these days, particularly modern narcissistic women, they make the egregious mistake of believing that the court of public opinion is going to be the same thing as the court of law."** — You run to Facebook, you run to Instagram, you post a bunch of nonsense, because you want public opinion. I can't use the Bible, because I'm wrong with that, so I'll use the people to defend me. I'm a woman, I'm right, never wrong. That's the modern woman's way of thinking. If I get enough viewers, now I'll feel justified, continue feeling how I feel. Not biblically, but how I feel. My emotions.
 
-*[[1:09:20](https://www.youtube.com/watch?v=5KDBuAraS4M&t=4160s)]* **Narcissist** — The word narcissist comes from a mythical person that didn't really exist. It comes from a man named Narcissus, a man that fell in love with his own reflection. That's what a narcissist is. So we're going to read the symptoms of the personality disorder. Let's see if it fits you.
+*[[1:09:37](https://www.youtube.com/watch?v=5KDBuAraS4M&t=4177s)]* **Narcissist** — The word narcissist comes from a mythical person that didn't really exist. It comes from a man named Narcissus, a man that fell in love with his own reflection. That's what a narcissist is. So we're going to read the symptoms of the personality disorder. Let's see if it fits you.
 
 <div class="reading">
 
-Reading from Narcissistic personality disorder, signs and symptoms, on screen  *[[1:10:08](https://www.youtube.com/watch?v=5KDBuAraS4M&t=4208s)]*
+Reading from Narcissistic personality disorder, signs and symptoms, on screen  *[[1:10:28](https://www.youtube.com/watch?v=5KDBuAraS4M&t=4228s)]*
 
 > People with the disorder can:
 >
@@ -354,7 +354,7 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 
 *[[1:24:40](https://www.youtube.com/watch?v=5KDBuAraS4M&t=5080s)]* **In The News: The caller, in the clip: "Well, how many women at that point of time had degrees and education?"** — Do y'all hear what's happening here? Everything that he's saying, she should be like, you know what, he's right. She's not taking accountability for none of that at all. The graveyard, mother and all of the children, no husband. She should stop right there, say, you know what, you're right, let me get off this line and accept the fact that something's really wrong with us. But no accountability at all.
 
-**[Isaiah 3:1-5](/bible/isaiah/3#v1)**  *[[1:42:57](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6177s)]*
+**[Isaiah 3:1-5](/bible/isaiah/3#v1)**  *[[1:43:01](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6181s)]*
 
 > <sup>[1](/bible/isaiah/3#v1)</sup> For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water,
 >
@@ -377,7 +377,7 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 - And the people shall be oppressed, every one by another: By the children and babes. That's the violence in the communities, the crimes. Everyone by their own people. Ghettos and slums, shootouts everywhere. Chicago bloodbath, Cali bloodbath, from young children. Even in the Bronx recently, this is almost worse than the 80s. Young boys 13 to 15 shooting people up. We oppress each other.
 
 
-**[Isaiah 3:8-9](/bible/isaiah/3#v8)**  *[[1:45:15](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6315s)]*
+**[Isaiah 3:8-9](/bible/isaiah/3#v8)**  *[[1:45:58](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6358s)]*
 
 > <sup>[8](/bible/isaiah/3#v8)</sup> For Jerusalem is ruined, and Judah is fallen: because their tongue and their doings are against the Lord, to provoke the eyes of his glory.
 
@@ -388,7 +388,7 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 - They declare their sin as Sodom: So the Most High removed the men. Men start being homosexual. Women start doing homosexuality.
 
 
-**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:46:41](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6401s)]*
+**[Isaiah 3:12](/bible/isaiah/3#v12)**  *[[1:47:32](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6452s)]*
 
 > <sup>[12](/bible/isaiah/3#v12)</sup> As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths.
 
@@ -397,7 +397,7 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 - And women rule over them: Women rule over them because the men are gone, back in verse one, two, three. The real men were removed. Jerusalem is ruined. Now the women have taken the place.
 
 
-**[Isaiah 3:16-18](/bible/isaiah/3#v16)**  *[[1:48:31](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6511s)]*
+**[Isaiah 3:16-18](/bible/isaiah/3#v16)**  *[[1:48:46](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6526s)]*
 
 > <sup>[16](/bible/isaiah/3#v16)</sup> Moreover the Lord saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet:
 
@@ -414,9 +414,9 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 - The Lord will take away the bravery of their tinkling ornaments: So the Lord said, I'm going to take those things away. Why? Because you had them all. That's why women are so obsessed with buying a bunch of stuff, a bunch of dresses, a bunch of shoes. I want a walk-in closet. Why? I just want to walk in and see everything. Shoes everywhere, bags.
 
 
-*[[1:51:24](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6684s)]* So what I showed in Isaiah real quick was to show that the men fell first, and because the men fell, the women fell behind, right after that. Once the man falls, it's inevitable women are gonna fail, because the man is the head of the nation, period. That's why I started from Isaiah 3:1. We usually go to verse 12 and just blast the hell out of y'all, but I start from verse one to show that that came from the men leaders failing the people. The Lord took away the leaders, and women start to rule, children start to rule and oppress each other and kill. The women are raising those babies that are oppressing the people. These young boys terrorizing neighborhoods, they're more than likely, most of the time, raised in single mother households. 70% of the prison population of black and brown people are raised by mothers and grandmothers. And the ones who commit the worst crimes, the murderers, the rapists, raised by mothers and grandmothers.
+*[[1:52:16](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6736s)]* So what I showed in Isaiah real quick was to show that the men fell first, and because the men fell, the women fell behind, right after that. Once the man falls, it's inevitable women are gonna fail, because the man is the head of the nation, period. That's why I started from Isaiah 3:1. We usually go to verse 12 and just blast the hell out of y'all, but I start from verse one to show that that came from the men leaders failing the people. The Lord took away the leaders, and women start to rule, children start to rule and oppress each other and kill. The women are raising those babies that are oppressing the people. These young boys terrorizing neighborhoods, they're more than likely, most of the time, raised in single mother households. 70% of the prison population of black and brown people are raised by mothers and grandmothers. And the ones who commit the worst crimes, the murderers, the rapists, raised by mothers and grandmothers.
 
-**[Esther 4:13-14](/bible/esther/4#v13)**  *[[1:54:17](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6857s)]*
+**[Esther 4:13-14](/bible/esther/4#v13)**  *[[1:54:57](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6897s)]*
 
 > <sup>[13](/bible/esther/4#v13)</sup> Then Mordecai commanded to answer Esther, Think not with thyself that thou shalt escape in the king’s house, more than all the Jews.
 
@@ -429,7 +429,7 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 - Arise to the Jews from another place: God will use somebody else to save them rather than you. He'll replace you.
 
 
-**[Ephesians 5:22-29](/bible/ephesians/5#v22)**  *[[1:56:35](https://www.youtube.com/watch?v=5KDBuAraS4M&t=6995s)]*
+**[Ephesians 5:22-29](/bible/ephesians/5#v22)**  *[[1:57:03](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7023s)]*
 
 > <sup>[22](/bible/ephesians/5#v22)</sup> Wives, submit yourselves unto your own husbands, as unto the Lord.
 
@@ -456,7 +456,7 @@ Reading from Narcissistic personality disorder, signs and symptoms, on screen  *
 
 <div class="reading">
 
-Reading from Reverence, a dictionary on screen  *[[2:00:47](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7247s)]*
+Reading from Reverence, a dictionary on screen  *[[2:01:08](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7268s)]*
 
 > Reverence: deep respect for someone or something.
 
@@ -467,7 +467,7 @@ Reading from Reverence, a dictionary on screen  *[[2:00:47](https://www.youtube.
 </div>
 
 
-**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[2:03:43](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7423s)]*
+**[1 Corinthians 11:3](/bible/1-corinthians/11#v3)**  *[[2:04:33](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7473s)]*
 
 > <sup>[3](/bible/1-corinthians/11#v3)</sup> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
 
@@ -476,7 +476,7 @@ Reading from Reverence, a dictionary on screen  *[[2:00:47](https://www.youtube.
 - And the head of the woman is the man: The head of the woman is the man. Man, not just your husband. Man.
 
 
-**[1 Corinthians 11:8-10](/bible/1-corinthians/11#v8)**  *[[2:05:16](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7516s)]*
+**[1 Corinthians 11:8-10](/bible/1-corinthians/11#v8)**  *[[2:05:56](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7556s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
@@ -491,7 +491,7 @@ Reading from Reverence, a dictionary on screen  *[[2:00:47](https://www.youtube.
 - To have power on her head: She should have her head covered because of men. When you examine the Bible, women had a male over them all their lives. I'm gonna say it again: in the Bible, women had a man over them all their lives. Was supposed to have a man over them all their lives. Their father, then their husband, then the leaders, the elders, leaders of the church, then she died. There was no, I'm independent, I'd do my own thing by myself. That's not biblical. Even Judith: her man was dead and gone, went to the elders. Deborah, a judge, her heart was to the governors. There's no instance where women were saying, I'm independent, I need no man, I could do me, I'm good. You're a narcissist. It's a narcissist behavior. The women in the Bible had a man over them. Their head was always wrapped, because they had a man over them. The head wrap symbolizes a man's authority over you. That's what it represents.
 
 
-**[1 Corinthians 11:11-12](/bible/1-corinthians/11#v11)**  *[[2:08:30](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7710s)]*
+**[1 Corinthians 11:11-12](/bible/1-corinthians/11#v11)**  *[[2:08:52](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7732s)]*
 
 > <sup>[11](/bible/1-corinthians/11#v11)</sup> Nevertheless neither is the man without the woman, neither the woman without the man, in the Lord.
 >
@@ -500,7 +500,7 @@ Reading from Reverence, a dictionary on screen  *[[2:00:47](https://www.youtube.
 - For as the woman is of the man, even so is the man also by the woman: Woman came of man, out of man. Even so is the man also by the woman, because we come into the world by you. So you made of us, we coming into the world by you, coming out of your womb, but you're still made of us regardless. That's what he's saying there. In other words, we need each other. The man needs a woman, woman needs a man, but the man is the head. He keeps stressing that you come out of us. We need each other; however, the man is the head, because Adam was made first. So he's not saying we don't need women. That's not what he's saying.
 
 
-**[1 Corinthians 14:34](/bible/1-corinthians/14#v34)**  *[[2:10:00](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7800s)]*
+**[1 Corinthians 14:34](/bible/1-corinthians/14#v34)**  *[[2:10:25](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7825s)]*
 
 > <sup>[34](/bible/1-corinthians/14#v34)</sup> Let your women keep silence in the churches: for it is not permitted unto them to speak; but they are commanded to be under obedience, as also saith the law.
 
@@ -509,11 +509,11 @@ Reading from Reverence, a dictionary on screen  *[[2:00:47](https://www.youtube.
 - But they are commanded to be under obedience: Commanded to be under obedience, as also saith the law.
 
 
-*[[2:11:40](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7900s)]* For you feminists who are on the chat, on our own comment board here: I explained from the very beginning of class that the Most High made it so that man was held accountable. He gave man wisdom, and with that wisdom he gave man a place to live, a job, then he gave him a wife to lead over, to rule over. That was the order of operations. He gave man accountability first. What's woman's accountability? In Ephesians: reverence your husband. That's your job.
+*[[2:11:39](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7899s)]* For you feminists who are on the chat, on our own comment board here: I explained from the very beginning of class that the Most High made it so that man was held accountable. He gave man wisdom, and with that wisdom he gave man a place to live, a job, then he gave him a wife to lead over, to rule over. That was the order of operations. He gave man accountability first. What's woman's accountability? In Ephesians: reverence your husband. That's your job.
 
 <div class="reading">
 
-Reading from Obedience and accountability, a dictionary on screen  *[[2:11:40](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7900s)]*
+Reading from Obedience and accountability, a dictionary on screen  *[[2:12:09](https://www.youtube.com/watch?v=5KDBuAraS4M&t=7929s)]*
 
 > Obedience: compliance with an order, request, or law, or submission to another's authority.
 
@@ -530,7 +530,7 @@ Reading from Obedience and accountability, a dictionary on screen  *[[2:11:40](h
 </div>
 
 
-**[1 Timothy 2:11-14](/bible/1-timothy/2#v11)**  *[[2:17:22](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8242s)]*
+**[1 Timothy 2:11-14](/bible/1-timothy/2#v11)**  *[[2:17:39](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8259s)]*
 
 > <sup>[11](/bible/1-timothy/2#v11)</sup> Let the woman learn in silence with all subjection.
 
@@ -553,7 +553,7 @@ Reading from Obedience and accountability, a dictionary on screen  *[[2:11:40](h
 - But the woman being deceived was in the transgression: She got deceived, because it's very, very easy to deceive women. That's why the white man uses y'all most of the time. You're the biggest consumers. We would destroy this kingdom if y'all women stop buying their clothes, their fashion, stop taking their kids to church. Y'all be the main ones doing it. Stop buying them wigs and weaves.
 
 
-**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:21:10](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8470s)]*
+**[1 Timothy 2:15](/bible/1-timothy/2#v15)**  *[[2:21:38](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8498s)]*
 
 > <sup>[15](/bible/1-timothy/2#v15)</sup> Notwithstanding she shall be saved in childbearing, if they continue in faith and charity and holiness with sobriety.
 
@@ -566,7 +566,7 @@ Reading from Obedience and accountability, a dictionary on screen  *[[2:11:40](h
 
 <div class="reading">
 
-Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8514s)]*
+Reading from Sobriety and sober, a dictionary on screen  *[[2:22:31](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8551s)]*
 
 > Sobriety: the state of being sober.
 
@@ -577,7 +577,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 </div>
 
 
-**[Judith 8:7-8](/bible/judith/8#v7)**  *[[2:26:22](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8782s)]*
+**[Judith 8:7-8](/bible/judith/8#v7)**  *[[2:26:41](https://www.youtube.com/watch?v=5KDBuAraS4M&t=8801s)]*
 
 > <sup>[7](/bible/judith/8#v7)</sup> She was also of a goodly countenance, and very beautiful to behold: and her husband Manasses had left her gold, and silver, and menservants, and maidservants, and cattle, and lands; and she remained upon them.
 
@@ -592,7 +592,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - For she feared God greatly: This is a righteous sister. She was blameless.
 
 
-**[Proverbs 31:15-17](/bible/proverbs/31#v15)**  *[[2:32:56](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9176s)]*
+**[Proverbs 31:15-17](/bible/proverbs/31#v15)**  *[[2:33:12](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9192s)]*
 
 > <sup>[15](/bible/proverbs/31#v15)</sup> She riseth also while it is yet night, and giveth meat to her household, and a portion to her maidens.
 
@@ -609,14 +609,14 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - She girdeth her loins with strength: She's farming. You get stronger. That's why women back in the past weren't big like this, because back then they was constantly working the land. They're carrying things in their head. Over here, Esau fattened us up and ruined us.
 
 
-**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[2:36:44](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9404s)]*
+**[Proverbs 31:26](/bible/proverbs/31#v26)**  *[[2:37:16](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9436s)]*
 
 > <sup>[26](/bible/proverbs/31#v26)</sup> She openeth her mouth with wisdom; and in her tongue is the law of kindness.
 
 - And in her tongue is the law of kindness: She's kind. She's pleasant to be around. She's nice. She's not phony, giving fake smiles. You want to be around her, not regret being around her.
 
 
-**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[2:37:40](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9460s)]*
+**[Proverbs 31:30](/bible/proverbs/31#v30)**  *[[2:37:47](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9467s)]*
 
 > <sup>[30](/bible/proverbs/31#v30)</sup> Favour is deceitful, and beauty is vain: but a woman that feareth the Lord, she shall be praised.
 
@@ -627,7 +627,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - But a woman that feareth the Lord, she shall be praised: So the point I wanted out of that was favor is deceitful and beauty is vain, because it doesn't last forever. You narcissist women out there, you modern women out there, and in this room, and on the damn chat rooms.
 
 
-**[2 Esdras 7:46-48](/bible/2-esdras/7#v46)**  *[[2:44:07](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9847s)]*
+**[2 Esdras 7:46-48](/bible/2-esdras/7#v46)**  *[[2:45:04](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9904s)]*
 
 > <sup>[46](/bible/2-esdras/7#v46)</sup> I answered then and said, This is my first and last saying, that it had been better not to have given the earth unto Adam: or else, when it was given him, to have restrained him from sinning.
 
@@ -644,7 +644,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - O thou Adam, what hast thou done: O Adam, what have you done? You messed up. We all fall now.
 
 
-**[2 Esdras 3:21-22](/bible/2-esdras/3#v21)**  *[[2:46:28](https://www.youtube.com/watch?v=5KDBuAraS4M&t=9988s)]*
+**[2 Esdras 3:21-22](/bible/2-esdras/3#v21)**  *[[2:47:21](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10041s)]*
 
 - Adam was given wisdom. Man was a wise man, but he had, like Solomon. Solomon was a wise man too, but what they have in common? Flaws.
 
@@ -657,7 +657,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - So that the good departed away, and the evil abode still: The law was passed down, but along with that law being passed down, sin was passed down too. So the law was corrupted after a while because of Adam.
 
 
-**[Romans 5:12-15](/bible/romans/5#v12)**  *[[2:48:03](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10083s)]*
+**[Romans 5:12-15](/bible/romans/5#v12)**  *[[2:48:29](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10109s)]*
 
 - So what's the whole point of the Lord giving Adam all that power, only for his woman to come along and take it away? What's the purpose?
 
@@ -674,7 +674,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - Hath abounded unto many: So Adam, well, Eve, through Adam's messing up, brought death into the world, but that leads up to the one that was brought into the world that gave Christ a reason to come to the earth and to die. So what Paul is saying is sin had to be introduced into the world to give the Messiah a reason to be sent, to rule on the earth. That's why Adam did all that stuff.
 
 
-**[Romans 5:18](/bible/romans/5#v18)**  *[[2:50:26](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10226s)]*
+**[Romans 5:18](/bible/romans/5#v18)**  *[[2:50:18](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10218s)]*
 
 > <sup>[18](/bible/romans/5#v18)</sup> Therefore as by the offence of one judgment came upon all men to condemnation; even so by the righteousness of one the free gift came upon all men unto justification of life.
 
@@ -687,7 +687,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
     Justification for all men. Who's that? That's all men there: all men of Israel be justified. And shall glory: we get the glory. The sons of God get justification, and we get the glory. That's what he's alluding to.
 
 
-**[1 Corinthians 15:42-45](/bible/1-corinthians/15#v42)**  *[[2:52:46](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10366s)]*
+**[1 Corinthians 15:42-45](/bible/1-corinthians/15#v42)**  *[[2:53:37](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10417s)]*
 
 > <sup>[42](/bible/1-corinthians/15#v42)</sup> So also is the resurrection of the dead. It is sown in corruption; it is raised in incorruption:
 
@@ -710,7 +710,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 - The last Adam was made a quickening spirit: The last Adam, Christ, is the quickening spirit. Quickening means he gave us life.
 
 
-**[Wisdom of Solomon 2:23](/bible/wisdom-of-solomon/2#v23)**  *[[2:56:28](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10588s)]*
+**[Wisdom of Solomon 2:23](/bible/wisdom-of-solomon/2#v23)**  *[[2:56:53](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10613s)]*
 
 > <sup>[23](/bible/wisdom-of-solomon/2#v23)</sup> For God created man to be immortal, and made him to be an image of his own eternity.
 
@@ -737,7 +737,7 @@ Reading from Sobriety and sober, a dictionary on screen  *[[2:21:54](https://www
 
 ## In Closing
 
-*[[2:58:07](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10687s)]* So the whole purpose of Adam falling, along with his listening to his woman, was the lead up to Christ granting us a chance to repent and get the kingdom, and be gods on the earth once again, and have power over our nation, especially over our women. I'll wrap it up with that. Thank you. All praise to the Most High.
+*[[2:58:38](https://www.youtube.com/watch?v=5KDBuAraS4M&t=10718s)]* So the whole purpose of Adam falling, along with his listening to his woman, was the lead up to Christ granting us a chance to repent and get the kingdom, and be gods on the earth once again, and have power over our nation, especially over our women. I'll wrap it up with that. Thank you. All praise to the Most High.
 
 ---
 

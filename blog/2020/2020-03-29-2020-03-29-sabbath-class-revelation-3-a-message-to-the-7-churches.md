@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 ## Introduction
 
-*[[17:09](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1029s)]* All right, so we're gonna continue in the lesson we've been going over in the book of Revelation. We are in chapter three, and this is the message to the seven churches, part two. And we're gonna open up with a little history regarding the seven churches in the book of Acts. We often tell you brothers and sisters, if you have never read the book of Acts, you're not going to understand the epistles of Paul; in fact, you're not going to understand the opening chapters of Revelation either. So what we're going to discuss right now is the establishing of the seven churches of Asia Minor. We're gonna find out who established them.
+*[[17:40](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1060s)]* All right, so we're gonna continue in the lesson we've been going over in the book of Revelation. We are in chapter three, and this is the message to the seven churches, part two. And we're gonna open up with a little history regarding the seven churches in the book of Acts. We often tell you brothers and sisters, if you have never read the book of Acts, you're not going to understand the epistles of Paul; in fact, you're not going to understand the opening chapters of Revelation either. So what we're going to discuss right now is the establishing of the seven churches of Asia Minor. We're gonna find out who established them.
 
 ## Scriptures Opened
 
-**[Acts 20:4](/bible/acts/20#v4)**  *[[22:44](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1364s)]*
+**[Acts 20:4](/bible/acts/20#v4)**  *[[23:22](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1402s)]*
 
 > <sup>[4](/bible/acts/20#v4)</sup> And there accompanied him into Asia Sopater of Berea; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timotheus; and of Asia, Tychicus and Trophimus.
 
@@ -54,7 +54,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     Jews and Greeks. So now I want to touch on the term Greeks. Let's see what the Bible says about the Greeks.
 
 
-**[2 Maccabees 4:7-10](/bible/2-maccabees/4#v7)**  *[[29:47](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1787s)]*
+**[2 Maccabees 4:7-10](/bible/2-maccabees/4#v7)**  *[[30:31](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1831s)]*
 
 > <sup>[7](/bible/2-maccabees/4#v7)</sup> But after the death of Seleucus, when Antiochus, called Epiphanes, took the kingdom, Jason the brother of Onias laboured underhand to be high priest,
 
@@ -73,7 +73,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 - he forthwith brought his own nation to Greekish fashion: So he brought the Israelites to the Greekish fashion. This is what the Protestants didn't want us to understand: that you had wicked men who made a covenant with the Greeks to bring the Israelites to the Greekish fashion. So this was the origin of the Olympics. So the Israelites started to follow the customs of the Greeks. We dressed Greek, we spoke Greek, we ate Greek, we started to worship the Greek gods.
 
 
-**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[33:11](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=1991s)]*
+**[2 Maccabees 6:6-9](/bible/2-maccabees/6#v6)**  *[[33:43](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2023s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 <div class="reading">
 
-Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Culture*, edited by M. Avrum Ehrlich, volume one, pp. 12-14  *[[37:14](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2234s)]*
+Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Culture*, edited by M. Avrum Ehrlich, volume one, pp. 12-14  *[[39:00](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2340s)]*
 
 > In spite of attempts to show that Jews in the Western Diaspora knew Hebrew, it is common knowledge that basically they knew only Greek. The Jews of the West knew neither Hebrew nor Aramaic, and their religious lives, including the reading of the Torah and prayer, were conducted solely in Greek.
 
@@ -109,7 +109,7 @@ Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Cul
 </div>
 
 
-**[Galatians 3:28](/bible/galatians/3#v28)**  *[[42:29](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2549s)]*
+**[Galatians 3:28](/bible/galatians/3#v28)**  *[[43:06](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2586s)]*
 
 > <sup>[28](/bible/galatians/3#v28)</sup> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
 
@@ -118,11 +118,11 @@ Reading from *Encyclopedia of the Jewish Diaspora: Origins, Experiences, and Cul
 - for ye are all one in Christ Jesus: So what is Paul talking about? Unity. He is unifying the nation of Israel once again. It's the same mission that we're on today.
 
 
-*[[44:11](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2651s)]* So now the seven churches were all following the teachings of the twelve apostles. Did they start going off? Yes, some of them started going to hell off, just like today. If you look at the various IUIC camps, I see which schools are weaker than others, which ones are more advanced in terms of teaching and understanding. So likewise here: this is why Christ said to John, send these letters unto the seven churches of Asia.
+*[[44:00](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2640s)]* So now the seven churches were all following the teachings of the twelve apostles. Did they start going off? Yes, some of them started going to hell off, just like today. If you look at the various IUIC camps, I see which schools are weaker than others, which ones are more advanced in terms of teaching and understanding. So likewise here: this is why Christ said to John, send these letters unto the seven churches of Asia.
 
 <div class="reading">
 
-Reading from Bible Hub, on the word angel in Revelation 3:1  *[[44:54](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2694s)]*
+Reading from Bible Hub, on the word angel in Revelation 3:1  *[[46:25](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2785s)]*
 
 > Angel, from aggelos: a messenger, especially an angel; by implication, a pastor.
 
@@ -140,7 +140,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Revelation 3:1](/bible/revelation/3#v1)**  *[[46:48](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2808s)]*
+**[Revelation 3:1](/bible/revelation/3#v1)**  *[[47:00](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=2820s)]*
 
 > <sup>[1](/bible/revelation/3#v1)</sup> And unto the angel of the church in Sardis write; These things saith he that hath the seven Spirits of God, and the seven stars; I know thy works, that thou hast a name that thou livest, and art dead.
 
@@ -157,7 +157,7 @@ Strong's Greek dictionary
     So likewise today you have men who appear like they have the wisdom and understanding of God, but within there's no rain, there's no water, there's no truth. Carried about of winds means any time a doctrine come, that brother or sister goes with it. Twice dead, because before you heard the gospel you were dead in the world. You repented of your sin, you came into the truth, then somewhere along the line you allowed something to interfere with your walk with the Lord, and now you're dead all over again.
 
 
-**[Revelation 3:2](/bible/revelation/3#v2)**  *[[50:08](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=3008s)]*
+**[Revelation 3:2](/bible/revelation/3#v2)**  *[[50:22](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=3022s)]*
 
 > <sup>[2](/bible/revelation/3#v2)</sup> Be watchful, and strengthen the things which remain, that are ready to die: for I have not found thy works perfect before God.
 
@@ -190,7 +190,7 @@ Strong's Greek dictionary
 - that are ready to die: Notice he said the little bit you got left, it's about to die. When you first come, you joyous, love coming to the school, love going to camp, love doing the work. But after a while you get disenchanted, because it starts to become a burden. That's the first sign of death creeping in.
 
 
-**[Revelation 3:3](/bible/revelation/3#v3)**  *[[57:44](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=3464s)]*
+**[Revelation 3:3](/bible/revelation/3#v3)**  *[[57:41](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=3461s)]*
 
 > <sup>[3](/bible/revelation/3#v3)</sup> Remember therefore how thou hast received and heard, and hold fast, and repent. If therefore thou shalt not watch, I will come on thee as a thief, and thou shalt not know what hour I will come upon thee.
 
@@ -221,7 +221,7 @@ Strong's Greek dictionary
 - I will come on thee as a thief: So they already understood that Christ wasn't coming at that time. So what was he talking about? In the last days, after the twelve tribes of Israel fall, after the man of sin is being revealed. So the spirit of Sardis is alive today.
 
 
-**[Revelation 3:4](/bible/revelation/3#v4)**  *[[1:03:49](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=3829s)]*
+**[Revelation 3:4](/bible/revelation/3#v4)**  *[[1:03:56](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=3836s)]*
 
 > <sup>[4](/bible/revelation/3#v4)</sup> Thou hast a few names even in Sardis which have not defiled their garments; and they shall walk with me in white: for they are worthy.
 
@@ -248,7 +248,7 @@ Strong's Greek dictionary
 - for they are worthy: He doesn't mention no names, so the whole church needs to do self-examination: is this me? But you know the danger with black and brown people: we never want to take the bad, that it goes for us. We always: oh, I'm the good one, I'm good. Really? Did you ever think for a second to consider that you might not be right in the eyesight of God? And this is something we're always afraid to do. Rather than say, is this me, let me examine myself: no, not black people. I wonder who he's talking about. And you know damn well that was you.
 
 
-**[Revelation 3:5](/bible/revelation/3#v5)**  *[[1:07:51](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4071s)]*
+**[Revelation 3:5](/bible/revelation/3#v5)**  *[[1:08:28](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4108s)]*
 
   Precepts:
   - **[Revelation 12:11](/bible/revelation/12#v11)**
@@ -269,7 +269,7 @@ Strong's Greek dictionary
     Confess who? That Christ, the black Messiah, is that God, is the Lord, the King of the nation of Israel, who died for our sins. They talked about there's a white man with yellow hair and blue eyes, and he just loves everybody. You're insane. But whosoever shall deny me before men: that's you, brothers and sisters in the Christian church. You're denying the black Messiah, Christ, who died for the nation of Israel.
 
 
-**[Revelation 3:6](/bible/revelation/3#v6)**  *[[1:11:20](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4280s)]*
+**[Revelation 3:6](/bible/revelation/3#v6)**  *[[1:11:41](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4301s)]*
 
 > <sup>[6](/bible/revelation/3#v6)</sup> He that hath an ear, let him hear what the Spirit saith unto the churches.
 
@@ -282,7 +282,7 @@ Strong's Greek dictionary
     So the Lord is that spirit.
 
 
-**[Revelation 3:7](/bible/revelation/3#v7)**  *[[1:12:09](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4329s)]*
+**[Revelation 3:7](/bible/revelation/3#v7)**  *[[1:12:38](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4358s)]*
 
 > <sup>[7](/bible/revelation/3#v7)</sup> And to the angel of the church in Philadelphia write; These things saith he that is holy, he that is true, he that hath the key of David, he that openeth, and no man shutteth; and shutteth, and no man openeth;
 
@@ -307,7 +307,7 @@ Strong's Greek dictionary
     The strait gate is Israel keeping the commandments. If the Lord opens the door, no man can forbid you to enter in; once he shuts the door, no man can change that thing. That's brothers and sisters who at one time were in the truth, and right now they're sitting on YouTube or Facebook, disgruntled, because they did some evil but they don't want to repent. We have eaten and drunk in thy presence: we break bread, we kept the Passover with you, Lord. And thou hast taught in our streets: we used to go to the street with the brothers and listen and teach and learn. Depart from me, all ye workers of iniquity: all you traitors, depart from me. So don't get mad at me; I'm just the messenger.
 
 
-**[Revelation 3:8](/bible/revelation/3#v8)**  *[[1:18:01](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4681s)]*
+**[Revelation 3:8](/bible/revelation/3#v8)**  *[[1:18:32](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4712s)]*
 
 > <sup>[8](/bible/revelation/3#v8)</sup> I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.
 
@@ -324,7 +324,7 @@ Strong's Greek dictionary
 - hast kept my word, and hast not denied my name: So so far the church of Philadelphia is doing okay. The spirit of the church of Philadelphia is here today.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:22:05](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4925s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:22:29](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=4949s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -339,7 +339,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from *The Compact Zondervan Bible Dictionary*, on Idumea, with a chart of the Idumean rulers of Palestine on screen  *[[1:23:58](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5038s)]*
+Reading from *The Compact Zondervan Bible Dictionary*, on Idumea, with a chart of the Idumean rulers of Palestine on screen  *[[1:25:29](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5129s)]*
 
 > Idumea: pertaining to Edom. Greek and Roman name for Edom.
 
@@ -352,21 +352,21 @@ Reading from *The Compact Zondervan Bible Dictionary*, on Idumea, with a chart o
 </div>
 
 
-**[Luke 1:5](/bible/luke/1#v5)**  *[[1:26:07](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5167s)]*
+**[Luke 1:5](/bible/luke/1#v5)**  *[[1:26:52](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5212s)]*
 
 > <sup>[5](/bible/luke/1#v5)</sup> There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of Aaron, and her name was Elisabeth.
 
 - There was in the days of Herod, the king of Judea: Did it say the king of Palestine? The king of Judea. They won't put Judah or Judea; they put Palestine, 'cause people go, the Palestinians, gonna make you think Arab. No: these are Caucasians. Herod the Great is an Edomite.
 
 
-**[Matthew 2:8](/bible/matthew/2#v8)**  *[[1:27:02](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5222s)]*
+**[Matthew 2:8](/bible/matthew/2#v8)**  *[[1:28:09](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5289s)]*
 
 > <sup>[8](/bible/matthew/2#v8)</sup> And he sent them to Bethlehem, and said, Go and search diligently for the young child; and when ye have found him, bring me word again, that I may come and worship him also.
 
 - that I may come and worship him also: So Herod the Edomite was a deceitful liar.
 
 
-**[Revelation 12:4](/bible/revelation/12#v4)**  *[[1:28:11](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5291s)]*
+**[Revelation 12:4](/bible/revelation/12#v4)**  *[[1:29:33](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5373s)]*
 
 > <sup>[4](/bible/revelation/12#v4)</sup> And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born.
 
@@ -375,7 +375,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, on Idumea, with a chart o
 
 <div class="reading">
 
-Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean rulers (continued)  *[[1:30:10](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5410s)]*
+Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean rulers (continued)  *[[1:30:49](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5449s)]*
 
 > Herod Antipas, tetrarch of Galilee and Perea, 4 BC to AD 39. Luke 3:1. Called a fox by Jesus Christ, Luke 13:31-33.
 
@@ -384,21 +384,21 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
 </div>
 
 
-**[Acts 26:3](/bible/acts/26#v3)**  *[[1:33:44](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5624s)]*
+**[Acts 26:3](/bible/acts/26#v3)**  *[[1:33:47](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5627s)]*
 
 > <sup>[3](/bible/acts/26#v3)</sup> Especially because I know thee to be expert in all customs and questions which are among the Jews: wherefore I beseech thee to hear me patiently.
 
 - Especially because I know thee to be expert in all customs and questions which are among the Jews: Now see that? They were well learned in all the customs of the Jews.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:33:44](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5624s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:34:17](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5657s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
 - which had been brought up with Herod the tetrarch, and Saul: So notice: which had been brought up with Herod the tetrarch, to the same school system that was set up back then. That's how Herod had learned all the customs of Israel. They went to school with us.
 
 
-**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:37:36](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5856s)]*
+**[Revelation 3:9](/bible/revelation/3#v9)**  *[[1:37:43](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=5863s)]*
 
 > <sup>[9](/bible/revelation/3#v9)</sup> Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee.
 
@@ -415,7 +415,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
 - and to know that I have loved thee: So the church of Philadelphia: now, we all pray that we are part of that church. So you got to do what? Self-examination. You got to go through all these seven churches and say, what are my characteristics? Where do I fall? There's a spirit in all these congregations. And the leaders of the congregations, you gotta examine the flock.
 
 
-**[Revelation 3:10](/bible/revelation/3#v10)**  *[[1:43:30](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=6210s)]*
+**[Revelation 3:10](/bible/revelation/3#v10)**  *[[1:44:18](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=6258s)]*
 
 > <sup>[10](/bible/revelation/3#v10)</sup> Because thou hast kept the word of my patience, I also will keep thee from the hour of temptation, which shall come upon all the world, to try them that dwell upon the earth.
 
@@ -436,7 +436,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
     That's this third world war, that's Armageddon that's coming on this planet Earth, and America's gonna be in the heart of it. How long? In one hour.
 
 
-**[Revelation 3:11](/bible/revelation/3#v11)**  *[[1:48:43](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=6523s)]*
+**[Revelation 3:11](/bible/revelation/3#v11)**  *[[1:48:49](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=6529s)]*
 
 > <sup>[11](/bible/revelation/3#v11)</sup> Behold, I come quickly: hold that fast which thou hast, that no man take thy crown.
 
@@ -498,7 +498,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
     See, Israelites don't believe that. They say, no, we know the name. It says that no man knew but he himself.
 
 
-**[Revelation 3:14](/bible/revelation/3#v14)**  *[[2:07:41](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=7661s)]*
+**[Revelation 3:14](/bible/revelation/3#v14)**  *[[2:07:52](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=7672s)]*
 
   Precepts:
   - **[Colossians 4:16](/bible/colossians/4#v16)**
@@ -511,7 +511,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
 - the beginning of the creation of God: That's Proverbs 8:22 on down. Write that down in your notebooks.
 
 
-**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[2:09:25](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=7765s)]*
+**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[2:09:35](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=7775s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 
@@ -534,7 +534,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
     The people answered him not a word. They were lukewarm. They didn't want to choose God, they didn't want to choose Baal.
 
 
-**[Revelation 3:17](/bible/revelation/3#v17)**  *[[2:11:54](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=7914s)]*
+**[Revelation 3:17](/bible/revelation/3#v17)**  *[[2:12:36](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=7956s)]*
 
 > <sup>[17](/bible/revelation/3#v17)</sup> Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked:
 
@@ -569,7 +569,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
     You better have your spiritual clothes on, unless you walk naked and they see his shame.
 
 
-**[Revelation 3:18](/bible/revelation/3#v18)**  *[[2:20:52](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=8452s)]*
+**[Revelation 3:18](/bible/revelation/3#v18)**  *[[2:21:00](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=8460s)]*
 
   Precepts:
   - **[Psalms 119:72](/bible/psalms/119#v72)**
@@ -598,7 +598,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
     A natural man is the sinful man. The Bible can only be spiritually discerned.
 
 
-**[Revelation 3:19](/bible/revelation/3#v19)**  *[[2:25:31](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=8731s)]*
+**[Revelation 3:19](/bible/revelation/3#v19)**  *[[2:25:43](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=8743s)]*
 
 > <sup>[19](/bible/revelation/3#v19)</sup> As many as I love, I rebuke and chasten: be zealous therefore, and repent.
 
@@ -629,7 +629,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
 - be zealous therefore, and repent: You might not feel zealous at the moment, but Christ commands, be zealous therefore, and repent.
 
 
-**[Revelation 3:20](/bible/revelation/3#v20)**  *[[2:33:37](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=9217s)]*
+**[Revelation 3:20](/bible/revelation/3#v20)**  *[[2:33:48](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=9228s)]*
 
 > <sup>[20](/bible/revelation/3#v20)</sup> Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.
 
@@ -642,7 +642,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
     That means the Lord is in your heart, in your soul, in your spirit.
 
 
-**[Revelation 3:21](/bible/revelation/3#v21)**  *[[2:34:24](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=9264s)]*
+**[Revelation 3:21](/bible/revelation/3#v21)**  *[[2:35:02](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=9302s)]*
 
 > <sup>[21](/bible/revelation/3#v21)</sup> To him that overcometh will I grant to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne.
 
@@ -657,7 +657,7 @@ Reading from *The Compact Zondervan Bible Dictionary*, the chart of the Idumean 
 
 ## In Closing
 
-*[[2:36:03](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=9363s)]* All praises to the Lord. So that will conclude Revelation the third chapter. I pray that you brothers and sisters glean something from it. We all got to self-examine. Don't take it personal if I've called out your congregation. I love you, but there's some things we have to work on. It's all love. We do gotta fix situations and make them that much better.
+*[[2:36:18](https://www.youtube.com/watch?v=cNSLT6v4X9U&t=9378s)]* All praises to the Lord. So that will conclude Revelation the third chapter. I pray that you brothers and sisters glean something from it. We all got to self-examine. Don't take it personal if I've called out your congregation. I love you, but there's some things we have to work on. It's all love. We do gotta fix situations and make them that much better.
 
 ---
 

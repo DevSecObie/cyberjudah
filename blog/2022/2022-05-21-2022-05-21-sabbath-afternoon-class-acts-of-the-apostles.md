@@ -21,21 +21,21 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 
 ## Scriptures Opened
 
-**[Job 16:19](/bible/job/16#v19)**  *[[1:42](https://www.youtube.com/watch?v=1KJctCOZskI&t=102s)]*
+**[Job 16:19](/bible/job/16#v19)**  *[[2:14](https://www.youtube.com/watch?v=1KJctCOZskI&t=134s)]*
 
 > <sup>[19](/bible/job/16#v19)</sup> Also now, behold, my witness is in heaven, and my record is on high.
 
 - my witness is in heaven, and my record is on high: So, his witness is in heaven and his record is on high. This is what Job said. Believe it or not, everything that we do on this earth, that record is on high. It's in heaven. Everything that you brothers do, every mighty works that you brothers do on this earth, it is recorded in heaven. So, our record is on high.
 
 
-**[Matthew 24:14](/bible/matthew/24#v14)**  *[[2:39](https://www.youtube.com/watch?v=1KJctCOZskI&t=159s)]*
+**[Matthew 24:14](/bible/matthew/24#v14)**  *[[3:11](https://www.youtube.com/watch?v=1KJctCOZskI&t=191s)]*
 
 > <sup>[14](/bible/matthew/24#v14)</sup> And this gospel of the kingdom shall be preached in all the world for a witness unto all nations; and then shall the end come.
 
 - And this gospel of the kingdom shall be preached in all the world for a witness unto all nations: This is what Christ commanded the 12, right? He commanded his apostles to go into all nations and teach all nations. Why does the Lord command the disciples, his apostles, to go into all nations?
 
 
-**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[4:43](https://www.youtube.com/watch?v=1KJctCOZskI&t=283s)]*
+**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[5:12](https://www.youtube.com/watch?v=1KJctCOZskI&t=312s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -48,7 +48,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
     So I want you all to understand is we are still living in the Acts of the Apostles. Why? Because have the end came as yet? No, the end have not came. Christ said, "Go forth and teach all nation, and then the end will come." The end have not come as yet. So we are still living in the Acts of the Apostles. Now when it says the Acts of the Apostles, it meaning the things that the Apostles did while they on this earth.
 
 
-**[Matthew 19:27-28](/bible/matthew/19#v27)**  *[[6:26](https://www.youtube.com/watch?v=1KJctCOZskI&t=386s)]*
+**[Matthew 19:27-28](/bible/matthew/19#v27)**  *[[6:34](https://www.youtube.com/watch?v=1KJctCOZskI&t=394s)]*
 
 > <sup>[27](/bible/matthew/19#v27)</sup> Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?
 
@@ -61,14 +61,14 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - ye also shall sit upon twelve thrones, judging the twelve tribes of Israel: What is Christ promising the 12?
 
 
-**[Revelation 2:26](/bible/revelation/2#v26)**  *[[8:20](https://www.youtube.com/watch?v=1KJctCOZskI&t=500s)]*
+**[Revelation 2:26](/bible/revelation/2#v26)**  *[[9:34](https://www.youtube.com/watch?v=1KJctCOZskI&t=574s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
 - to him will I give power over the nations: This is what Christ is promising you and every last one of you brothers that gave up everything to follow after him. Christ is promising you power, brother. And that power is going into what? Rulership. Power over the nations. Christ is offering you rulership. Rulership of what? Of this planet Earth.
 
 
-**[Matthew 19:27-28](/bible/matthew/19#v27)**  *[[10:07](https://www.youtube.com/watch?v=1KJctCOZskI&t=607s)]*
+**[Matthew 19:27-28](/bible/matthew/19#v27)**  *[[12:01](https://www.youtube.com/watch?v=1KJctCOZskI&t=721s)]*
 
 > <sup>[27](/bible/matthew/19#v27)</sup> Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?
 >
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - judging the twelve tribes of Israel: So, we understand that the apostles and them, they going to regenerate. That they come back. And they come back and they going to do the same thing that they did in the past. And I'm going to show you all that, too.
 
 
-**[Revelation 10:11](/bible/revelation/10#v11)**  *[[17:37](https://www.youtube.com/watch?v=1KJctCOZskI&t=1057s)]*
+**[Revelation 10:11](/bible/revelation/10#v11)**  *[[18:26](https://www.youtube.com/watch?v=1KJctCOZskI&t=1106s)]*
 
 > <sup>[11](/bible/revelation/10#v11)</sup> And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - before many peoples, and nations, and tongues, and kings: Peoples: he going to be teaching a lot of people the Bible. Nations: he going to be teaching the Bible in different nations. Tongues: and he going to be teaching the Bible in different language. And kings: and he's going to be teaching before dignitaries. That's what John the Revelator, when he come back, he going to have to do this again.
 
 
-**[Ecclesiastes 1:9-11](/bible/ecclesiastes/1#v9)**  *[[21:08](https://www.youtube.com/watch?v=1KJctCOZskI&t=1268s)]*
+**[Ecclesiastes 1:9-11](/bible/ecclesiastes/1#v9)**  *[[21:40](https://www.youtube.com/watch?v=1KJctCOZskI&t=1300s)]*
 
 > <sup>[9](/bible/ecclesiastes/1#v9)</sup> The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.
 
@@ -131,7 +131,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 
 *[[29:05](https://www.youtube.com/watch?v=1KJctCOZskI&t=1745s)]* You all heard about that new doctrine that the little Chinese boy is spreading amongst the camp. He's spreading a doctrine that we teach that Bishop Nathanyel is Elijah. I'm like, "Yo, is crazy and is lying." And everybody that believe the Chinese boy, you all stupid and crazy, too. We never taught that in IUIC. That Bishop Nathanyel is Elijah. That's some new doctrine right there. So the Chinese boy doing what he got to do. That's what he was ordained to do.
 
-**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[29:50](https://www.youtube.com/watch?v=1KJctCOZskI&t=1790s)]*
+**[Malachi 4:5-6](/bible/malachi/4#v5)**  *[[31:51](https://www.youtube.com/watch?v=1KJctCOZskI&t=1911s)]*
 
 > <sup>[5](/bible/malachi/4#v5)</sup> Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the Lord:
 
@@ -152,9 +152,9 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
     Elijah had a role to play in the spirit of life of God entering into us. Meaning, Elijah came and he taught that we are the Israelites, and his teachings is why we are all here today. He will come and he will start teaching and so forth. And what he start is going to be a mustard seed, but he going to create something big, and that's where we all come from today. We all come from Elijah teachings. So you all stop listening to the Chinese boy, that lying little Chinese boy. That dude caused a lot of confusion, man. And you got these dumb camps be following after him.
 
 
-*[[35:44](https://www.youtube.com/watch?v=1KJctCOZskI&t=2144s)]* So the bishop, we don't teach he's Elijah, right? But do we teach he's a prophet? Yes. What prophet he is we don't know. But we know he's a prophet. Cuz there's no way we all would have been here if he's not a prophet. There's no way you could be a regular man and do the things that you see he's doing. Neither should you all put titles on him. Cuz our enemies out there and they're watching. They're all watching. Like I got my own opinion who Bishop might be, but I'm not going to say it.
+*[[36:15](https://www.youtube.com/watch?v=1KJctCOZskI&t=2175s)]* So the bishop, we don't teach he's Elijah, right? But do we teach he's a prophet? Yes. What prophet he is we don't know. But we know he's a prophet. Cuz there's no way we all would have been here if he's not a prophet. There's no way you could be a regular man and do the things that you see he's doing. Neither should you all put titles on him. Cuz our enemies out there and they're watching. They're all watching. Like I got my own opinion who Bishop might be, but I'm not going to say it.
 
-**[Daniel 12:13](/bible/daniel/12#v13)**  *[[37:21](https://www.youtube.com/watch?v=1KJctCOZskI&t=2241s)]*
+**[Daniel 12:13](/bible/daniel/12#v13)**  *[[38:06](https://www.youtube.com/watch?v=1KJctCOZskI&t=2286s)]*
 
 > <sup>[13](/bible/daniel/12#v13)</sup> But go thou thy way till the end be: for thou shalt rest, and stand in thy lot at the end of the days.
 
@@ -163,7 +163,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - for thou shalt rest, and stand in thy lot at the end of the days: He going to rest and he going to stand in his lot at the end. What is Daniel's lot? Daniel's lot is a prophet. That's why the scripture says the thing that which was done is the same thing which shall be done. Daniel going to come back in the last days and he's going to stand in his lot. The prophets they don't die, they regenerate.
 
 
-**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[38:21](https://www.youtube.com/watch?v=1KJctCOZskI&t=2301s)]*
+**[Jeremiah 17:4](/bible/jeremiah/17#v4)**  *[[39:12](https://www.youtube.com/watch?v=1KJctCOZskI&t=2352s)]*
 
 > <sup>[4](/bible/jeremiah/17#v4)</sup> And thou, even thyself, shalt discontinue from thine heritage that I gave thee; and I will cause thee to serve thine enemies in the land which thou knowest not: for ye have kindled a fire in mine anger, which shall burn for ever.
 
@@ -172,7 +172,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - and I will cause thee to serve thine enemies in the land which thou knowest not: So, it's not just that Jeremiah he forgot who he was, and he was serving his enemy in the land that he know not. The land that he know not is where? It's talking about the Americas here. Jeremiah is here in America serving his enemy. That's talking about when Jeremiah regenerated. Jeremiah regenerated probably in slavery. I'm talking about when we was getting our ass whooping so forth. But what I also know is that he regenerated in the last days. And Jeremiah might be here today or he came and he died. I don't know.
 
 
-**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[42:59](https://www.youtube.com/watch?v=1KJctCOZskI&t=2579s)]*
+**[2 Esdras 2:18](/bible/2-esdras/2#v18)**  *[[43:17](https://www.youtube.com/watch?v=1KJctCOZskI&t=2597s)]*
 
 > <sup>[18](/bible/2-esdras/2#v18)</sup> For thy help will I send my servants Esay and Jeremy, after whose counsel I have sanctified and prepared for thee twelve trees laden with divers fruits,
 
@@ -181,7 +181,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - prepared for thee twelve trees laden with divers fruits: Jeremiah and Isaiah, they going to have a very important role to play in raising up the 12 tribes. So Jeremiah have regenerated. And the 12 fruits ain't just talking about the 12 tribes. It's talking about the 12 disciples.
 
 
-**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[44:50](https://www.youtube.com/watch?v=1KJctCOZskI&t=2690s)]*
+**[Revelation 11:8-11](/bible/revelation/11#v8)**  *[[45:00](https://www.youtube.com/watch?v=1KJctCOZskI&t=2700s)]*
 
 > <sup>[8](/bible/revelation/11#v8)</sup> And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.
 
@@ -212,7 +212,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
     We in the 11th hour, brother. We in the end of the 11th hour. So the reason why is because he going to send Elijah the prophet. Elijah have come and he going to teach his gospel. That's how Jeremiah or Jeremy going to remember who he is.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[49:11](https://www.youtube.com/watch?v=1KJctCOZskI&t=2951s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[50:38](https://www.youtube.com/watch?v=1KJctCOZskI&t=3038s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -223,7 +223,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - he shall teach you all things, and bring all things to your remembrance: So, it says that the Holy Ghost going teach us all things. Going to bring all things to the apostles and them remembrance. This is saying that the Holy Ghost or the Holy Spirit going bring all things to the 12 apostles remembrance. Why do it need to be brought to their remembrance? Because they will forget. You see right now what we reading right here? The 12 is reading this and be like, "Damn. Yeah, Christ said that." They ain't going to say Christ said that, but they going to understand what he's saying. They going to fully understand what he's saying. Why? Because these men is of a different caliber. They walk with Christ.
 
 
-**[Ephesians 1:13-14](/bible/ephesians/1#v13)**  *[[55:12](https://www.youtube.com/watch?v=1KJctCOZskI&t=3312s)]*
+**[Ephesians 1:13-14](/bible/ephesians/1#v13)**  *[[55:23](https://www.youtube.com/watch?v=1KJctCOZskI&t=3323s)]*
 
 > <sup>[13](/bible/ephesians/1#v13)</sup> In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise,
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - Which is the earnest of our inheritance: So, they get the Holy Spirit.
 
 
-**[Titus 3:5](/bible/titus/3#v5)**  *[[56:05](https://www.youtube.com/watch?v=1KJctCOZskI&t=3365s)]*
+**[Titus 3:5](/bible/titus/3#v5)**  *[[56:27](https://www.youtube.com/watch?v=1KJctCOZskI&t=3387s)]*
 
 > <sup>[5](/bible/titus/3#v5)</sup> Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;
 
@@ -247,7 +247,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - Not by works of righteousness which we have done: So, you ain't getting saved by no works of righteousness that you have done, But by according to God mercy, he saved you, by the washing of regeneration and renewing of the Holy Ghost. Every time you come back in every generation, you are washed and the Holy Ghost is renewed in you. All of you brothers in Zion and sisters, every last one of you all have been washed in the regeneration. The Holy Ghost have been renewed in you.
 
 
-**[John 14:26](/bible/john/14#v26)**  *[[58:31](https://www.youtube.com/watch?v=1KJctCOZskI&t=3511s)]*
+**[John 14:26](/bible/john/14#v26)**  *[[58:47](https://www.youtube.com/watch?v=1KJctCOZskI&t=3527s)]*
 
 > <sup>[26](/bible/john/14#v26)</sup> But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.
 
@@ -262,7 +262,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - whatsoever I have said unto you: We might have a couple here in our IUIC and couple out there still, you never know. One of them might be a baby right now. But I know the 12 is not going to be here teaching no dumb doctrines. The 12 ain't going to be here disrespecting John the Baptist. The 12 and them they're going to be here and they're going to be teaching the proper understanding of the Bible.
 
 
-**[Psalms 19:3-4](/bible/psalms/19#v3)**  *[[1:04:25](https://www.youtube.com/watch?v=1KJctCOZskI&t=3865s)]*
+**[Psalms 19:3-4](/bible/psalms/19#v3)**  *[[1:04:56](https://www.youtube.com/watch?v=1KJctCOZskI&t=3896s)]*
 
 > <sup>[3](/bible/psalms/19#v3)</sup> There is no speech nor language, where their voice is not heard.
 
@@ -273,7 +273,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - Their line is gone out through all the earth: So, their line is talking about who? The 12 apostles. It's talking about their teachings. Their teachings have gone out throughout the ends of the earth. So that's who teachings is going to grow and go all over this earth. If you are not one of them, the Most High, you ain't going to grow, you're not going to go nowhere. Your teachings going to stay right here in Bronx, New York. Right there in Harlem. Because guess what? That's not the teachings of Christ. That's not the gospel.
 
 
-**[Luke 8:10](/bible/luke/8#v10)**  *[[1:05:52](https://www.youtube.com/watch?v=1KJctCOZskI&t=3952s)]*
+**[Luke 8:10](/bible/luke/8#v10)**  *[[1:06:49](https://www.youtube.com/watch?v=1KJctCOZskI&t=4009s)]*
 
 > <sup>[10](/bible/luke/8#v10)</sup> And he said, Unto you it is given to know the mysteries of the kingdom of God: but to others in parables; that seeing they might not see, and hearing they might not understand.
 
@@ -286,7 +286,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - but to others in parables: They going to be here today and they going to be reading the scripture and the spirit of the Lord going to show them, "Damn. This is what this scripture talking about. Damn. This precept with this. Damn. This is what Christ really saying." Why they able to understand that? Because the Holy Spirit is bringing to their remembrance what Christ told to them. And what they going to do? They going to teach it to you. And you going to teach it to the people. That's how the Lord work in order.
 
 
-**[Matthew 10:27](/bible/matthew/10#v27)**  *[[1:09:52](https://www.youtube.com/watch?v=1KJctCOZskI&t=4192s)]*
+**[Matthew 10:27](/bible/matthew/10#v27)**  *[[1:10:57](https://www.youtube.com/watch?v=1KJctCOZskI&t=4257s)]*
 
 > <sup>[27](/bible/matthew/10#v27)</sup> What I tell you in darkness, that speak ye in light: and what ye hear in the ear, that preach ye upon the housetops.
 
@@ -295,7 +295,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - and what ye hear in the ear, that preach ye upon the housetops: And that which you hear in the ear, meaning I tell you, "Yo, this is what this really mean." The things he told them in secret when they was by they self, that he didn't reveal unto everybody. Christ said, "Listen, I want you to reveal it on the housetop. Go on the housetop and say, 'Thus says the Lord.'" This is what Christ commanded his disciples.
 
 
-**[Acts 2:38-42](/bible/acts/2#v38)**  *[[1:11:36](https://www.youtube.com/watch?v=1KJctCOZskI&t=4296s)]*
+**[Acts 2:38-42](/bible/acts/2#v38)**  *[[1:12:17](https://www.youtube.com/watch?v=1KJctCOZskI&t=4337s)]*
 
 > <sup>[38](/bible/acts/2#v38)</sup> Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.
 
@@ -314,7 +314,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - And they continued stedfastly in the apostles' doctrine: In the apostles' doctrines. Meaning what was taught to them by the apostles. That's why I tell you all they're going to be many different teachings out there, but the teachings of the apostles is going to be different.
 
 
-**[Revelation 14:2-4](/bible/revelation/14#v2)**  *[[1:14:18](https://www.youtube.com/watch?v=1KJctCOZskI&t=4458s)]*
+**[Revelation 14:2-4](/bible/revelation/14#v2)**  *[[1:15:39](https://www.youtube.com/watch?v=1KJctCOZskI&t=4539s)]*
 
 > <sup>[2](/bible/revelation/14#v2)</sup> And I heard a voice from heaven, as the voice of many waters, and as the voice of a great thunder: and I heard the voice of harpers harping with their harps:
 >
@@ -339,7 +339,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - being the firstfruits unto God and to the Lamb: So, these are the first fruits. The 144. So, you got them and then you got the mixed multitude that no man could number. That's the general population of brothers and sisters that made they self white, that repented. But the 144, that's the government.
 
 
-**[Acts 2:38-41](/bible/acts/2#v38)**  *[[1:22:00](https://www.youtube.com/watch?v=1KJctCOZskI&t=4920s)]*
+**[Acts 2:38-41](/bible/acts/2#v38)**  *[[1:22:52](https://www.youtube.com/watch?v=1KJctCOZskI&t=4972s)]*
 
 > <sup>[38](/bible/acts/2#v38)</sup> Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.
 >
@@ -356,7 +356,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 - and the same day there were added unto them about three thousand souls: So as the apostles and them teaches gospel, souls going to be added unto the church. They going to be doing work on waking up people all over the world as they rise up. Whoever they are.
 
 
-*[[1:23:45](https://www.youtube.com/watch?v=1KJctCOZskI&t=5025s)]* **The Pharisees today** — Who are the Pharisees today? Because remember it's nothing new under the sun, right? The Pharisees is back on the earth today. The black Christian churches is considered the Pharisees today. Because that's where our people supposed to go to learn about God, right? But guess what? It's a lot of hypocrites up inside there. Because sometimes people say, "Oh, IUIC, y'all is the Pharisees." No, we are not the Pharisees. Why? Because we wear fringes? That's who the Pharisees are. They are the one that leading our people. IUIC just start growing. Don't get me wrong. We going to grow, because it tell you that the number of disciples was multiplied. And when you keep reading the scripture, it keep telling you when the apostles and them keep doing the work, it tell you that Israel keep repenting and waking up and following after Christ. So, it's going to be the same thing that's going to happen in these last days. Now, as we proclaim war on these lying pastors, Pharisees, a lot of brothers and sisters going be going repent. And that's when things going to get turned up on us. And I'm going to touch on that Lord's will next time I teach. The Acts of the Apostles.
+*[[1:24:15](https://www.youtube.com/watch?v=1KJctCOZskI&t=5055s)]* **The Pharisees today** — Who are the Pharisees today? Because remember it's nothing new under the sun, right? The Pharisees is back on the earth today. The black Christian churches is considered the Pharisees today. Because that's where our people supposed to go to learn about God, right? But guess what? It's a lot of hypocrites up inside there. Because sometimes people say, "Oh, IUIC, y'all is the Pharisees." No, we are not the Pharisees. Why? Because we wear fringes? That's who the Pharisees are. They are the one that leading our people. IUIC just start growing. Don't get me wrong. We going to grow, because it tell you that the number of disciples was multiplied. And when you keep reading the scripture, it keep telling you when the apostles and them keep doing the work, it tell you that Israel keep repenting and waking up and following after Christ. So, it's going to be the same thing that's going to happen in these last days. Now, as we proclaim war on these lying pastors, Pharisees, a lot of brothers and sisters going be going repent. And that's when things going to get turned up on us. And I'm going to touch on that Lord's will next time I teach. The Acts of the Apostles.
 
 ## Class Questions
 
@@ -368,7 +368,7 @@ tags: ["IUIC in the ClassRoom", "christ", "prophecy", "repentance"]
 
 ## In Closing
 
-*[[1:26:18](https://www.youtube.com/watch?v=1KJctCOZskI&t=5178s)]* Because remember the scripture say, "Many are called, but what?" This isn't many as yet, brothers and sisters. So, a lot of brothers and sisters going to be called to this work. Everybody's not going to be chosen, but a lot of people going to be called to this work. Lord's will, next time I teach, I'm going to go into the Acts. The literal Acts. You brothers and sisters, y'all stay in the spirit. Don't let no man take your crown. You all enduring this truth. No matter what come your way, man. Endure your own personal trials and tribulation. And endure all the wiles and attacks by Satan, too, man. But know that it's not going to be an easy road for none of us. With that, Israel, shalom. Most High in Christ bless. Stay tuned. Bishop going to be coming next.
+*[[1:26:46](https://www.youtube.com/watch?v=1KJctCOZskI&t=5206s)]* Because remember the scripture say, "Many are called, but what?" This isn't many as yet, brothers and sisters. So, a lot of brothers and sisters going to be called to this work. Everybody's not going to be chosen, but a lot of people going to be called to this work. Lord's will, next time I teach, I'm going to go into the Acts. The literal Acts. You brothers and sisters, y'all stay in the spirit. Don't let no man take your crown. You all enduring this truth. No matter what come your way, man. Endure your own personal trials and tribulation. And endure all the wiles and attacks by Satan, too, man. But know that it's not going to be an easy road for none of us. With that, Israel, shalom. Most High in Christ bless. Stay tuned. Bishop going to be coming next.
 
 ---
 

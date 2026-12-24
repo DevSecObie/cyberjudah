@@ -17,21 +17,21 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "false-religion"
 
 ## Introduction
 
-*[[7:44](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=464s)]* Honorable mothers, daughters and women of Israel, united in Christ, we say shalom. All praises to the Most High. How are you sisters doing this Sabbath day? Brothers, how are you doing? We're about to enter into the Feast of Tabernacles, and give all praises to the Most High God. That's right, all praises. So today we want to go over a lesson entitled: To hear God you must leave the Christian church. To hear God you must leave the church. I'm gonna open up with a video on our dear brother named TD Jakes, and the reason I want to open up with him is because he attempted to break down Jacob and Esau. I know some of your mothers and fathers are in the Potter's House; I know some of you came out of the Potter's House.
+*[[8:27](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=507s)]* Honorable mothers, daughters and women of Israel, united in Christ, we say shalom. All praises to the Most High. How are you sisters doing this Sabbath day? Brothers, how are you doing? We're about to enter into the Feast of Tabernacles, and give all praises to the Most High God. That's right, all praises. So today we want to go over a lesson entitled: To hear God you must leave the Christian church. To hear God you must leave the church. I'm gonna open up with a video on our dear brother named TD Jakes, and the reason I want to open up with him is because he attempted to break down Jacob and Esau. I know some of your mothers and fathers are in the Potter's House; I know some of you came out of the Potter's House.
 
 ## Scriptures Opened
 
 *[[10:39](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=639s)]* **In The News: TD Jakes preaching Genesis 25:19-34 from the NIV, "Grasping the moment"** — Okay, stop right there. I know a little spittle came up as I was watching this. You know I can't stomach too much of these Christian preachers, but I said to myself, you know what, he may be getting, gaining some understanding.
 
-*[[17:31](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1051s)]* **In The News: TD Jakes: "So why does God describe the baby, why take the time to tell us that the baby is born hairy and red?"** — Some of y'all got goosebumps now, and he ain't said nothing. So now we ain't finished, we got a little more vomit to go; y'all just bear with me.
+*[[17:53](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1073s)]* **In The News: TD Jakes: "So why does God describe the baby, why take the time to tell us that the baby is born hairy and red?"** — Some of y'all got goosebumps now, and he ain't said nothing. So now we ain't finished, we got a little more vomit to go; y'all just bear with me.
 
-*[[23:37](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1417s)]* **In The News: TD Jakes: "This is the moment that all of heaven is peeking over the balcony to see the choice, because the choice determines the change."** — Nobody knows what he's talking about. Anybody got an aspirin? I'm getting a headache.
+*[[23:53](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1433s)]* **In The News: TD Jakes: "This is the moment that all of heaven is peeking over the balcony to see the choice, because the choice determines the change."** — Nobody knows what he's talking about. Anybody got an aspirin? I'm getting a headache.
 
-*[[27:49](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1669s)]* **In The News: TD Jakes, at the end of the sermon: "God is going to give you a moment, and what you do with that moment is up to you."** — What the hell was that? Go back, I missed it. I didn't understand what he's talking about. Oh, he's speaking in tongues, that's what that is.
+*[[28:01](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1681s)]* **In The News: TD Jakes, at the end of the sermon: "God is going to give you a moment, and what you do with that moment is up to you."** — What the hell was that? Go back, I missed it. I didn't understand what he's talking about. Oh, he's speaking in tongues, that's what that is.
 
-*[[29:23](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1763s)]* Okay, all right, we could get rid of TD now. The entire sermon, he deals with Jacob grasping the heel of Esau represents us grasping a moment that comes once in a lifetime. That's not what the message of Jacob and Esau is about. Understand that he never tells us that we are the descendants, the sons and daughters of Jacob: the black man, black woman, Latin man, Latin woman, Native American Indian man, Native American woman. He never reveals that to us. Neither does he reveal that Esau, whose name became Edom, is the father of all Caucasians. He does not explain that Genesis 25 is the origin of two major nations in the earth. What does it mean when Jacob grabbed the heel of Esau? The Bible explains what it represented. It does not represent grasping the moment in your life; that's not what it's talking about.
+*[[30:34](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1834s)]* Okay, all right, we could get rid of TD now. The entire sermon, he deals with Jacob grasping the heel of Esau represents us grasping a moment that comes once in a lifetime. That's not what the message of Jacob and Esau is about. Understand that he never tells us that we are the descendants, the sons and daughters of Jacob: the black man, black woman, Latin man, Latin woman, Native American Indian man, Native American woman. He never reveals that to us. Neither does he reveal that Esau, whose name became Edom, is the father of all Caucasians. He does not explain that Genesis 25 is the origin of two major nations in the earth. What does it mean when Jacob grabbed the heel of Esau? The Bible explains what it represented. It does not represent grasping the moment in your life; that's not what it's talking about.
 
-**[2 Esdras 6:7-9](/bible/2-esdras/6#v7)**  *[[32:04](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1924s)]*
+**[2 Esdras 6:7-9](/bible/2-esdras/6#v7)**  *[[32:21](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=1941s)]*
 
 > <sup>[7](/bible/2-esdras/6#v7)</sup> Then answered I and said, What shall be the parting asunder of the times? or when shall be the end of the first, and the beginning of it that followeth?
 
@@ -46,7 +46,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "false-religion"
 - For Esau is the end of the world: Esau is the last ruling Gentile nation on the earth, and Jacob is the beginning of it that following. Does everybody understand that? He don't reveal it. TD don't understand what the scriptures talking about. That was a motivational, feel-good speech with no spiritual understanding, no biblical revelation. So that's what the grasping of the heel represented.
 
 
-**[Obadiah 1:1-5](/bible/obadiah/1#v1)**  *[[33:49](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2029s)]*
+**[Obadiah 1:1-5](/bible/obadiah/1#v1)**  *[[34:27](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2067s)]*
 
 > <sup>[1](/bible/obadiah/1#v1)</sup> The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.
 
@@ -87,7 +87,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "false-religion"
 - if the grapegatherers came to thee, would they not leave some grapes?: Regular thieves would leave some grapes, but not Esau. Esau will take everything. They'll take the vine, the stem, they'll take the earth around the roots of the vine. Okay, so likewise they take a man's culture, his heritage. He takes everything.
 
 
-**[Obadiah 1:7](/bible/obadiah/1#v7)**  *[[41:04](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2464s)]*
+**[Obadiah 1:7](/bible/obadiah/1#v7)**  *[[41:35](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2495s)]*
 
 > <sup>[7](/bible/obadiah/1#v7)</sup> All the men of thy confederacy have brought thee even to the border: the men that were at peace with thee have deceived thee, and prevailed against thee; they that eat thy bread have laid a wound under thee: there is none understanding in him.
 
@@ -98,7 +98,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "false-religion"
 - they that eat thy bread have laid a wound under thee: there is none understanding in him: So God is saying this particular group of is not going to have understanding that the men of his confederacy, his allies, are going to turn on him. Watch this. Here's the prophetic proof.
 
 
-**[Revelation 17:16-18](/bible/revelation/17#v16)**  *[[42:46](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2566s)]*
+**[Revelation 17:16-18](/bible/revelation/17#v16)**  *[[43:15](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2595s)]*
 
 > <sup>[16](/bible/revelation/17#v16)</sup> And the ten horns which thou sawest upon the beast, these shall hate the whore, and shall make her desolate and naked, and shall eat her flesh, and burn her with fire.
 
@@ -119,7 +119,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "false-religion"
 - And the woman which thou sawest is that great city: That's the United States of America, which reigneth over the kings of the earth. That's the proof. That is the United States of America. There's no other kingdom on earth that's ruling except America. It ain't the Vatican, it's the United States of America, and the EU is going to turn on the United States of America.
 
 
-**[Obadiah 1:8-10](/bible/obadiah/1#v8)**  *[[46:23](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2783s)]*
+**[Obadiah 1:8-10](/bible/obadiah/1#v8)**  *[[46:47](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2807s)]*
 
 > <sup>[8](/bible/obadiah/1#v8)</sup> Shall I not in that day, saith the Lord, even destroy the wise men out of Edom, and understanding out of the mount of Esau?
 
@@ -138,7 +138,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "edom-esau", "false-religion"
 
 <div class="reading">
 
-Reading from A book of classical biblical baby names, under Esau, shown on screen · read by Captain Amaziah  *[[47:52](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2872s)]*
+Reading from A book of classical biblical baby names, under Esau, shown on screen · read by Captain Amaziah  *[[48:42](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2922s)]*
 
 > According to the commentaries on Hebrew Scripture, Esau is considered a significant character in world history, and the forefather of the Roman Empire.
 
@@ -147,7 +147,7 @@ Reading from A book of classical biblical baby names, under Esau, shown on scree
 </div>
 
 
-**[Isaiah 34:2-5](/bible/isaiah/34#v2)**  *[[49:52](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=2992s)]*
+**[Isaiah 34:2-5](/bible/isaiah/34#v2)**  *[[50:11](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3011s)]*
 
 > <sup>[2](/bible/isaiah/34#v2)</sup> For the indignation of the Lord is upon all nations, and his fury upon all their armies: he hath utterly destroyed them, he hath delivered them to the slaughter.
 
@@ -178,7 +178,7 @@ Reading from A book of classical biblical baby names, under Esau, shown on scree
 
 <div class="reading">
 
-Reading from The Bible dictionary (Zondervan), under Idumea, shown on screen  *[[53:42](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3222s)]*
+Reading from The Bible dictionary (Zondervan), under Idumea, shown on screen  *[[53:56](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3236s)]*
 
 > Idumea: Greek and Roman name for Edom.
 
@@ -189,7 +189,7 @@ Reading from The Bible dictionary (Zondervan), under Idumea, shown on screen  *[
 
 <div class="reading">
 
-Reading from *Dr. William Smith's Dictionary of the Bible* (a reprint), under Obadiah · read by Captain Amaziah  *[[58:02](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3482s)]*
+Reading from *Dr. William Smith's Dictionary of the Bible* (a reprint), under Obadiah · read by Captain Amaziah  *[[58:32](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3512s)]*
 
 > The book of Obadiah is a favorite study of the modern Jews. It is here especially that they read the future fate of their own nation and of the Christian.
 
@@ -211,16 +211,16 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 </div>
 
 
-**[2 Esdras 12:10](/bible/2-esdras/12#v10)**  *[[1:02:05](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3725s)]*
+**[2 Esdras 12:10](/bible/2-esdras/12#v10)**  *[[1:02:16](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3736s)]*
 
 > <sup>[10](/bible/2-esdras/12#v10)</sup> And he said unto me, This is the interpretation of the vision:
 
 - This is the interpretation of the vision: Remember what you read in the book of Obadiah concerning Edom: though thou exalt thyself as what? The eagle. So now here Ezra is talking about the last great empire on earth. This symbol would be the eagle. Let's go over to Daniel to see what Ezra is making reference to.
 
 
-*[[1:03:15](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3795s)]* **The four beasts of Daniel 7, on screen** — The four beasts: the first empire that you read about in Daniel 7 was Babylon. The second great kingdom on earth was Persia-Media, which is the bear, which had the ribs in his mouth. The third, after Persia-Media, was the Greeks, symbolized by the leopard with four heads and four wings. And a fourth one, which is the last and greatest: they got a dinosaur. Y'all see that?
+*[[1:02:52](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3772s)]* **The four beasts of Daniel 7, on screen** — The four beasts: the first empire that you read about in Daniel 7 was Babylon. The second great kingdom on earth was Persia-Media, which is the bear, which had the ribs in his mouth. The third, after Persia-Media, was the Greeks, symbolized by the leopard with four heads and four wings. And a fourth one, which is the last and greatest: they got a dinosaur. Y'all see that?
 
-**[Daniel 7:7](/bible/daniel/7#v7)**  *[[1:04:12](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3852s)]*
+**[Daniel 7:7](/bible/daniel/7#v7)**  *[[1:04:15](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3855s)]*
 
 > <sup>[7](/bible/daniel/7#v7)</sup> After this I saw in the night visions, and behold a fourth beast, dreadful and terrible, and strong exceedingly; and it had great iron teeth: it devoured and brake in pieces, and stamped the residue with the feet of it: and it was diverse from all the beasts that were before it; and it had ten horns.
 
@@ -229,7 +229,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - and it had ten horns: Remember we read about ten horns where? In Revelation 17, about the ten horns shall hate the and turn on her. So this last kingdom, it said it had ten horns.
 
 
-**[Daniel 7:19-20](/bible/daniel/7#v19)**  *[[1:05:12](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3912s)]*
+**[Daniel 7:19-20](/bible/daniel/7#v19)**  *[[1:05:02](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3902s)]*
 
 > <sup>[19](/bible/daniel/7#v19)</sup> Then I would know the truth of the fourth beast, which was diverse from all the others, exceeding dreadful, whose teeth were of iron, and his nails of brass; which devoured, brake in pieces, and stamped the residue with his feet;
 
@@ -240,7 +240,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - and before whom three fell: Three great empires fell with this last kingdom: that's the Spanish, the French and the British. That's your Spanish-American War, that's your French American war, and a War of Independence between Britain and America. You notice he didn't give the animal symbol.
 
 
-**[2 Esdras 12:11-15](/bible/2-esdras/12#v11)**  *[[1:06:00](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3960s)]*
+**[2 Esdras 12:11-15](/bible/2-esdras/12#v11)**  *[[1:06:23](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=3983s)]*
 
 > <sup>[11](/bible/2-esdras/12#v11)</sup> The eagle, whom thou sawest come up from the sea, is the kingdom which was seen in the vision of thy brother Daniel.
 
@@ -261,7 +261,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - Whereof the second shall begin to reign, and shall have more time than any of the twelve: So here in the twelfth chapter he talks about the second feather. So the second feather would have a longer time than any of the other. Number two: Octavius, Augustus Caesar.
 
 
-**[2 Esdras 11:12-13](/bible/2-esdras/11#v12)**  *[[1:08:49](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4129s)]*
+**[2 Esdras 11:12-13](/bible/2-esdras/11#v12)**  *[[1:09:42](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4182s)]*
 
 > <sup>[12](/bible/2-esdras/11#v12)</sup> And I looked, and, behold, on the right side there arose one feather, and reigned over all the earth;
 
@@ -272,7 +272,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - so the next following stood up, and reigned, and had a great time: So the second one came up, which is who? Octavian, Augustus Caesar. These are all, these are all Idumeans. Everybody with me so far? So how come our brother TD Jakes and other Christian ministers either don't know this or won't reveal this information to our people?
 
 
-**[Isaiah 28:14-19](/bible/isaiah/28#v14)**  *[[1:09:48](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4188s)]*
+**[Isaiah 28:14-19](/bible/isaiah/28#v14)**  *[[1:10:50](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4250s)]*
 
 > <sup>[14](/bible/isaiah/28#v14)</sup> Wherefore hear the word of the Lord, ye scornful men, that rule this people which is in Jerusalem.
 
@@ -319,7 +319,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - and it shall be a vexation only to understand the report: Because as we prophesy and teach this, it's a vexation not to us, but to the nations, and to the blacks and Latinos who have made an agreement with death and hell. Why? They've been teaching us nothing but motivational speakers, feel-good religions, money and prosperity.
 
 
-**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:18:20](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4700s)]*
+**[Isaiah 29:13](/bible/isaiah/29#v13)**  *[[1:18:45](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4725s)]*
 
 > <sup>[13](/bible/isaiah/29#v13)</sup> Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
 
@@ -330,7 +330,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - and their fear toward me is taught by the precept of men: The white man, Idumea, Edom. That's who TD Jakes learned from, that's who Creflo learned from. I don't care what black scholar, black or Latin, you got out there: these Christians, they learned from the so-called white man. How do we know that? There was laws implicated in society: we were forbidden to what? Read and write. If we cannot read and write, who taught us Christ was a European? Who taught us that? Who taught us Christ was born on December 25th? Who taught us about Mother's Day and Father's Day?
 
 
-**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[1:19:55](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4795s)]*
+**[Isaiah 65:2](/bible/isaiah/65#v2)**  *[[1:20:09](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4809s)]*
 
 > <sup>[2](/bible/isaiah/65#v2)</sup> I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts;
 
@@ -339,16 +339,16 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - which walketh in a way that was not good: They're walking in the ways of modern-day Christianity, modern-day Judaism, modern-day Islam. The Lord said those ways are not good.
 
 
-**[Matthew 15:3](/bible/matthew/15#v3)**  *[[1:20:47](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4847s)]*
+**[Matthew 15:3](/bible/matthew/15#v3)**  *[[1:21:13](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4873s)]*
 
 > <sup>[3](/bible/matthew/15#v3)</sup> But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?
 
 - Why do ye also transgress the commandment of God by your tradition?: All these Christian churches teach nothing but traditions that were passed down from the time of slavery, and it's become tradition today. See that? When you follow the traditions of men, which have been taught by the precepts of men, you transgress the commandments of God. Why? Because they say you don't have to keep God's commandments, it's not required today.
 
 
-*[[1:21:44](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4904s)]* So to hear the voice of God, you must leave the Christian church. You can't hear the understanding of the Lord sitting in there with goosebumps, feeling tingly and warm inside. You got to come out of those churches to hear the understanding.
+*[[1:21:46](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4906s)]* So to hear the voice of God, you must leave the Christian church. You can't hear the understanding of the Lord sitting in there with goosebumps, feeling tingly and warm inside. You got to come out of those churches to hear the understanding.
 
-**[John 9:22-34](/bible/john/9#v22)**  *[[1:21:44](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4904s)]*
+**[John 9:22-34](/bible/john/9#v22)**  *[[1:22:20](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=4940s)]*
 
 > <sup>[22](/bible/john/9#v22)</sup> These words spake his parents, because they feared the Jews: for the Jews had agreed already, that if any man did confess that he was Christ, he should be put out of the synagogue.
 
@@ -397,7 +397,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - And they cast him out: You see that? They cast him out of the church. Here we are today: many brothers and many sisters are afraid to go through this thing here, by confessing that they're the Israelites, that Christ is of the tribe of Judah, our people, our commander, our leader. They're afraid to be cast out of the church. That's why his parents didn't want to say nothing. This brother wasn't afraid. He said I'm gonna stand up for righteousness. We can't be afraid of being cast out of the church. You afraid? Don't be afraid no more. They cast you out, they've marked themselves.
 
 
-**[John 12:42](/bible/john/12#v42)**  *[[1:27:38](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5258s)]*
+**[John 12:42](/bible/john/12#v42)**  *[[1:28:15](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5295s)]*
 
 > <sup>[42](/bible/john/12#v42)</sup> Nevertheless among the chief rulers also many believed on him; but because of the Pharisees they did not confess him, lest they should be put out of the synagogue:
 
@@ -406,7 +406,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 - but because of the Pharisees they did not confess him, lest they should be put out of the synagogue: The synagogues are like our modern-day churches: places of quote-unquote honour, prestige, well established, for some of them almost 100 years now. You don't want to be thrown out. You gonna get us thrown out with some black Jesus stuff, with this Israelite stuff? Israelites, don't be afraid to be cast out. Don't be afraid.
 
 
-**[John 16:2](/bible/john/16#v2)**  *[[1:28:32](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5312s)]*
+**[John 16:2](/bible/john/16#v2)**  *[[1:29:14](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5354s)]*
 
 > <sup>[2](/bible/john/16#v2)</sup> They shall put you out of the synagogues: yea, the time cometh, that whosoever killeth you will think that he doeth God service.
 
@@ -415,7 +415,7 @@ Reading from An article on the first twelve Roman emperors, shown on screen  *[[
 
 <div class="reading">
 
-Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:55](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5515s)]*
+Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:33:21](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5601s)]*
 
 > Many of the discourses were preached in camps and courts, in streets, schools, cities, villages, sometimes with great composure and coolness, at other times with vehement action and rapturous energy.
 
@@ -434,7 +434,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 </div>
 
 
-**[John 7:14-15](/bible/john/7#v14)**  *[[1:37:01](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5821s)]*
+**[John 7:14-15](/bible/john/7#v14)**  *[[1:38:01](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5881s)]*
 
 > <sup>[14](/bible/john/7#v14)</sup> Now about the midst of the feast Jesus went up into the temple, and taught.
 
@@ -454,7 +454,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - yet brought up in this city at the feet of Gamaliel: So Paul learned at the feet of Gamaliel. But Christ, he did not go to these schools of learning.
 
 
-**[Acts 13:1](/bible/acts/13#v1)**  *[[1:39:11](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5951s)]*
+**[Acts 13:1](/bible/acts/13#v1)**  *[[1:39:56](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=5996s)]*
 
 > <sup>[1](/bible/acts/13#v1)</sup> Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul.
 
@@ -463,7 +463,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - which had been brought up with Herod the tetrarch, and Saul: See that? That's what I wanted. They went to schools of learning. These men were well educated. Here Saul went to these schools with Herod. Okay, schools of learning. But Christ did not.
 
 
-**[Acts 4:13](/bible/acts/4#v13)**  *[[1:40:12](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6012s)]*
+**[Acts 4:13](/bible/acts/4#v13)**  *[[1:41:14](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6074s)]*
 
 > <sup>[13](/bible/acts/4#v13)</sup> Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus.
 
@@ -474,7 +474,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - and they took knowledge of them, that they had been with Jesus: You see that? And that's what they say about us. This is what the scholars say about us: how these guys know this stuff? They didn't go to our schools of theology. These dumb theology schools: schools of deceit, cemetery schools, schools of the dead.
 
 
-**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:42:38](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6158s)]*
+**[Malachi 4:4-6](/bible/malachi/4#v4)**  *[[1:42:59](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6179s)]*
 
 > <sup>[4](/bible/malachi/4#v4)</sup> Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.
 
@@ -489,7 +489,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - and the heart of the children to their fathers: Your fathers Abraham, Isaac and Jacob. What? We're not African American, we're not Puerto Rican, we're not Native. No, you're the Israelites the Bible speaks of. He was doing what? Teaching the law. Remember ye the law of Moses: you got into this mess because we broke the law.
 
 
-**[Proverbs 1:20-23](/bible/proverbs/1#v20)**  *[[1:44:29](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6269s)]*
+**[Proverbs 1:20-23](/bible/proverbs/1#v20)**  *[[1:44:44](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6284s)]*
 
 > <sup>[20](/bible/proverbs/1#v20)</sup> Wisdom crieth without; she uttereth her voice in the streets:
 
@@ -510,7 +510,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - I will make known my words unto you: That's when you start to get understanding. That's when you get the Holy Spirit down within you. Everybody understand that?
 
 
-**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:47:12](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6432s)]*
+**[Isaiah 13:2](/bible/isaiah/13#v2)**  *[[1:47:40](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6460s)]*
 
 > <sup>[2](/bible/isaiah/13#v2)</sup> Lift ye up a banner upon the high mountain, exalt the voice unto them, shake the hand, that they may go into the gates of the nobles.
 
@@ -523,28 +523,28 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - that they may go into the gates of the nobles: See that? The Lord is telling us we gotta bug the people so much with the Word of God, they get sick of us, and they gonna go to the gates of the nobles: go to the governors, go to the presidents, go to the Christian leaders.
 
 
-**[Revelation 7:4](/bible/revelation/7#v4)**  *[[1:49:00](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6540s)]*
+**[Revelation 7:4](/bible/revelation/7#v4)**  *[[1:49:13](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6553s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
 - an hundred and forty and four thousand of all the tribes of the children of Israel: That's the number the Lord is looking for, of the leaders in all Israel. He said I need them sealed with this understanding: 12,000 of each of the 12 tribes of Israel, to cover this globe and teach the gospel and raise up that great number in verse 9.
 
 
-**[Revelation 7:9](/bible/revelation/7#v9)**  *[[1:49:00](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6540s)]*
+**[Revelation 7:9](/bible/revelation/7#v9)**  *[[1:49:44](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6584s)]*
 
 > <sup>[9](/bible/revelation/7#v9)</sup> After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands;
 
 - a great multitude, which no man could number, of all nations: How people like to forget about the slave trade, when we were scattered in all nations.
 
 
-**[Acts 2:5](/bible/acts/2#v5)**  *[[1:49:56](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6596s)]*
+**[Acts 2:5](/bible/acts/2#v5)**  *[[1:50:20](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6620s)]*
 
 > <sup>[5](/bible/acts/2#v5)</sup> And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven.
 
 - Jews, devout men, out of every nation under heaven: How did it get in every nation? It's called slavery. Our people have been taught to ignore the history we've gone through, that we suffered, like we don't exist. But they'll talk about World War Two every year. So when you do that, your spiritual eyes are closed.
 
 
-**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:50:49](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6649s)]*
+**[Deuteronomy 4:27](/bible/deuteronomy/4#v27)**  *[[1:51:06](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6666s)]*
 
 > <sup>[27](/bible/deuteronomy/4#v27)</sup> And the Lord shall scatter you among the nations, and ye shall be left few in number among the heathen, whither the Lord shall lead you.
 
@@ -553,14 +553,14 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - and ye shall be left few in number: They were killing us by the millions. The Christian church is the biggest cult on earth, but they're gonna call us the bad guys; we're the cult.
 
 
-**[Revelation 7:14](/bible/revelation/7#v14)**  *[[1:52:33](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6753s)]*
+**[Revelation 7:14](/bible/revelation/7#v14)**  *[[1:52:46](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6766s)]*
 
 > <sup>[14](/bible/revelation/7#v14)</sup> And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb.
 
 - These are they which came out of great tribulation: These are they that came out of slavery. That's what that's talking about. Always love to ignore our history, like we never existed, we are of no consequence in the earth. The Bible says Esau is the end of the world, but Jacob, the Israelites, are the beginning of it to come after.
 
 
-**[Deuteronomy 4:28-31](/bible/deuteronomy/4#v28)**  *[[1:53:26](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6806s)]*
+**[Deuteronomy 4:28-31](/bible/deuteronomy/4#v28)**  *[[1:53:52](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6832s)]*
 
 > <sup>[28](/bible/deuteronomy/4#v28)</sup> And there ye shall serve gods, the work of men’s hands, wood and stone, which neither see, nor hear, nor eat, nor smell.
 
@@ -581,7 +581,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - nor forget the covenant of thy fathers which he sware unto them: Neither will he forget the agreement that he made with Abraham, with Isaac and with Jacob.
 
 
-**[John 7:1-2](/bible/john/7#v1)**  *[[1:55:02](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6902s)]*
+**[John 7:1-2](/bible/john/7#v1)**  *[[1:56:03](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6963s)]*
 
 > <sup>[1](/bible/john/7#v1)</sup> After these things Jesus walked in Galilee: for he would not walk in Jewry, because the Jews sought to kill him.
 
@@ -598,7 +598,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
     You can read about it in Leviticus 23:34. So they were keeping it.
 
 
-**[John 7:10-13](/bible/john/7#v10)**  *[[1:56:06](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6966s)]*
+**[John 7:10-13](/bible/john/7#v10)**  *[[1:56:28](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=6988s)]*
 
 > <sup>[10](/bible/john/7#v10)</sup> But when his brethren were gone up, then went he also up unto the feast, not openly, but as it were in secret.
 
@@ -619,25 +619,25 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - Howbeit no man spake openly of him for fear of the Jews: People are afraid of the Jews, so they didn't want to confess the black Messiah openly.
 
 
-**[John 7:16](/bible/john/7#v16)**  *[[1:57:00](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7020s)]*
+**[John 7:16](/bible/john/7#v16)**  *[[1:57:38](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7058s)]*
 
 > <sup>[16](/bible/john/7#v16)</sup> Jesus answered them, and said, My doctrine is not mine, but his that sent me.
 
 - My doctrine is not mine, but his that sent me: See that? Christ: I didn't come down here and make up my own doctrine. What I teach you, I learned of my Father. You can read about that from the time of Genesis.
 
 
-*[[1:57:48](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7068s)]* So let me show you something. This is what our people tend to do. When you come out of these Christian religions, you start to learn about the righteousness of the Most High God. You remember the laws of Moses that was given in Horeb. You learn the laws and the testimony. Then for some ungodly reason you get offended. Some of you men and women, you get offended because the Lord allows something to come through here to try you. Now you leave. And like we always make this statement: you learn this truth here, when you leave, the Most High gonna judge you. Why? Because there's no one who has left this truth and kept this gospel being taught. They've all resorted to some form of heresy and Christianity. What scripture says the Feast of Tabernacles is not required? Every time men and women leave this truth, they go back to some form of heretic Christian doctrine: you don't have to do it, you don't have to keep the commandments.
+*[[1:57:57](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7077s)]* So let me show you something. This is what our people tend to do. When you come out of these Christian religions, you start to learn about the righteousness of the Most High God. You remember the laws of Moses that was given in Horeb. You learn the laws and the testimony. Then for some ungodly reason you get offended. Some of you men and women, you get offended because the Lord allows something to come through here to try you. Now you leave. And like we always make this statement: you learn this truth here, when you leave, the Most High gonna judge you. Why? Because there's no one who has left this truth and kept this gospel being taught. They've all resorted to some form of heresy and Christianity. What scripture says the Feast of Tabernacles is not required? Every time men and women leave this truth, they go back to some form of heretic Christian doctrine: you don't have to do it, you don't have to keep the commandments.
 
-**[1 Peter 2:21](/bible/1-peter/2#v21)**  *[[2:02:00](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7320s)]*
+**[1 Peter 2:21](/bible/1-peter/2#v21)**  *[[1:57:57](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7077s)]*
 
 > <sup>[21](/bible/1-peter/2#v21)</sup> For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps:
 
 - leaving us an example, that ye should follow his steps: Jesus Christ is our example. He's our commander, he's our witness, he's a leader. This is for those that say, oh, the Feast of Tabernacles is not required. So for anybody to say it's not required, you're a heretic. Now the Spirit has left the building.
 
 
-*[[2:02:00](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7320s)]* So if you men and women get deceived, shame on you. You get offended, shame on you. We showed you the proper way. We've given you proof upon proof, scripture upon scripture. Shame on you.
+*[[2:01:56](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7316s)]* So if you men and women get deceived, shame on you. You get offended, shame on you. We showed you the proper way. We've given you proof upon proof, scripture upon scripture. Shame on you.
 
-**[Judges 5:11](/bible/judges/5#v11)**  *[[2:02:57](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7377s)]*
+**[Judges 5:11](/bible/judges/5#v11)**  *[[2:03:10](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7390s)]*
 
 > <sup>[11](/bible/judges/5#v11)</sup> They that are delivered from the noise of archers in the places of drawing water, there shall they rehearse the righteous acts of the Lord, even the righteous acts toward the inhabitants of his villages in Israel: then shall the people of the Lord go down to the gates.
 
@@ -648,7 +648,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 - even the righteous acts toward the inhabitants of his villages in Israel: So when you rehearse something, you're rehearsing for the big day.
 
 
-**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[2:03:48](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7428s)]*
+**[Zechariah 14:16-19](/bible/zechariah/14#v16)**  *[[2:04:14](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7454s)]*
 
 > <sup>[16](/bible/zechariah/14#v16)</sup> And it shall come to pass, that every one that is left of all the nations which came against Jerusalem shall even go up from year to year to worship the King, the Lord of hosts, and to keep the feast of tabernacles.
 
@@ -678,7 +678,7 @@ Reading from *A Biblical and Theological Dictionary* by Richard Watson  *[[1:31:
 
 ## In Closing
 
-*[[2:06:33](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7593s)]* We're rehearsing, brothers and sisters, we're rehearsing. All praises to the Messiah. I'm gonna close it out right there.
+*[[2:06:57](https://www.youtube.com/watch?v=HwqYh7V4PPA&t=7617s)]* We're rehearsing, brothers and sisters, we're rehearsing. All praises to the Messiah. I'm gonna close it out right there.
 
 ---
 

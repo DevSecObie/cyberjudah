@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 
 ## Introduction
 
-*[[26:35](https://www.youtube.com/watch?v=9HSw6gCRENU&t=1595s)]* Shalom, shalom, Israel. Happy Sabbath. For those of you who may be new to my channel and seeing this for the first time, I wanna announce Israel United in Christ is not affiliated with any other Israelite group. There's many Israelite groups on YouTube with many different views and opinions, and the division is because they don't share the same understanding of the scriptures, and you may be watching some of them. So I always let the people know: if you come here with that understanding that we're all the same, we're not all the same. They're still our brothers, even though we don't share the same ideologies and the same belief system, but they're still our brothers, and we're not gonna speak evil. If I do mention anybody here, it's for defense of the gospel, my brothers, my family and myself. Every last Friday of the month we fast; we've been doing it 10 years. We had to do Feast of Unleavened Bread, so I couldn't tell y'all to fast last week Friday, cuz Feast of Unleavened Bread ended Monday. So we got to explain fasting, because I'm hearing a lot of confusion.
+*[[28:59](https://www.youtube.com/watch?v=9HSw6gCRENU&t=1739s)]* Shalom, shalom, Israel. Happy Sabbath. For those of you who may be new to my channel and seeing this for the first time, I wanna announce Israel United in Christ is not affiliated with any other Israelite group. There's many Israelite groups on YouTube with many different views and opinions, and the division is because they don't share the same understanding of the scriptures, and you may be watching some of them. So I always let the people know: if you come here with that understanding that we're all the same, we're not all the same. They're still our brothers, even though we don't share the same ideologies and the same belief system, but they're still our brothers, and we're not gonna speak evil. If I do mention anybody here, it's for defense of the gospel, my brothers, my family and myself. Every last Friday of the month we fast; we've been doing it 10 years. We had to do Feast of Unleavened Bread, so I couldn't tell y'all to fast last week Friday, cuz Feast of Unleavened Bread ended Monday. So we got to explain fasting, because I'm hearing a lot of confusion.
 
 ## Scriptures Opened
 
-**[Jonah 3:3-10](/bible/jonah/3#v3)**  *[[36:09](https://www.youtube.com/watch?v=9HSw6gCRENU&t=2169s)]*
+**[Jonah 3:3-10](/bible/jonah/3#v3)**  *[[36:48](https://www.youtube.com/watch?v=9HSw6gCRENU&t=2208s)]*
 
 > <sup>[3](/bible/jonah/3#v3)</sup> So Jonah arose, and went unto Nineveh, according to the word of the Lord. Now Nineveh was an exceeding great city of three days’ journey.
 
@@ -76,7 +76,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 - And God repented of the evil, that he had said that he would do unto them; and he did it not: But some of you, you're evil and you slander and you're gossipers and you're liars, and you wasted your time.
 
 
-**[Jonah 4:1-5](/bible/jonah/4#v1)**  *[[57:10](https://www.youtube.com/watch?v=9HSw6gCRENU&t=3430s)]*
+**[Jonah 4:1-5](/bible/jonah/4#v1)**  *[[57:46](https://www.youtube.com/watch?v=9HSw6gCRENU&t=3466s)]*
 
 > <sup>[1](/bible/jonah/4#v1)</sup> But it displeased Jonah exceedingly, and he was very angry.
 
@@ -97,7 +97,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 - Till he might see what would become of the city: He was in his feelings when he saw that they did change. And God is not like man. If you honor his agreement and his sayings, he will be merciful unto you. They want to see you die. They take pleasure when you die. They're happy to see bad things happen to you. That's how man is.
 
 
-**[Proverbs 24:17-18](/bible/proverbs/24#v17)**  *[[1:02:56](https://www.youtube.com/watch?v=9HSw6gCRENU&t=3776s)]*
+**[Proverbs 24:17-18](/bible/proverbs/24#v17)**  *[[1:03:18](https://www.youtube.com/watch?v=9HSw6gCRENU&t=3798s)]*
 
 > <sup>[17](/bible/proverbs/24#v17)</sup> Rejoice not when thine enemy falleth, and let not thine heart be glad when he stumbleth:
 
@@ -112,7 +112,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 - And he turn away his wrath from him: He says, you know what, he's already dead, now it's time to check you. Just don't play with this God. Don't play with the Most High God. Don't go saying how happy you are.
 
 
-**[Leviticus 23:27-29](/bible/leviticus/23#v27)**  *[[1:08:24](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4104s)]*
+**[Leviticus 23:27-29](/bible/leviticus/23#v27)**  *[[1:09:09](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4149s)]*
 
 > <sup>[27](/bible/leviticus/23#v27)</sup> Also on the tenth day of this seventh month there shall be a day of atonement: it shall be an holy convocation unto you; and ye shall afflict your souls, and offer an offering made by fire unto the Lord.
 
@@ -133,7 +133,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 - He shall be cut off from among his people: We shown you this is in the scriptures. So that fast must be for everyone who's supposed to be in this truth. So prepare yourself for the next six to seven months. The fast is coming up and you have to do it, if we still here. If America survives the next six to seven months, you got to do it.
 
 
-**[Matthew 6:16-18](/bible/matthew/6#v16)**  *[[1:15:20](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4520s)]*
+**[Matthew 6:16-18](/bible/matthew/6#v16)**  *[[1:16:09](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4569s)]*
 
 > <sup>[16](/bible/matthew/6#v16)</sup> Moreover when ye fast, be not, as the hypocrites, of a sad countenance: for they disfigure their faces, that they may appear unto men to fast. Verily I say unto you, They have their reward.
 
@@ -154,7 +154,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 - But unto thy Father which is in secret: You're doing it to connect with the Most High. It's a spiritual connection to the Most High. And your father would see it in secret, will reward you openly.
 
 
-**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[1:20:14](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4814s)]*
+**[1 Corinthians 7:5](/bible/1-corinthians/7#v5)**  *[[1:20:54](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4854s)]*
 
 > <sup>[5](/bible/1-corinthians/7#v5)</sup> Defraud ye not one the other, except it be with consent for a time, that ye may give yourselves to fasting and prayer; and come together again, that Satan tempt you not for your incontinency.
 
@@ -165,7 +165,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 - That Satan tempt you not: Because if you withhold sex for a long time in a relationship, that opens the door for the devil to come in. So when you're on a fast, y'all know now, no sexual relations.
 
 
-**[Isaiah 58:3-7](/bible/isaiah/58#v3)**  *[[1:22:37](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4957s)]*
+**[Isaiah 58:3-7](/bible/isaiah/58#v3)**  *[[1:23:19](https://www.youtube.com/watch?v=9HSw6gCRENU&t=4999s)]*
 
 > <sup>[3](/bible/isaiah/58#v3)</sup> Wherefore have we fasted, say they, and thou seest not? wherefore have we afflicted our soul, and thou takest no knowledge? Behold, in the day of your fast ye find pleasure, and exact all your labours.
 
@@ -220,7 +220,7 @@ tags: ["IUIC in the ClassRoom", "anger", "health", "prayer"]
 
 <div class="reading">
 
-Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/watch?v=9HSw6gCRENU&t=6262s)]*
+Reading from A definition shown on screen  *[[1:44:31](https://www.youtube.com/watch?v=9HSw6gCRENU&t=6271s)]*
 
 > Consumption of the body's own tissue as a metabolic process occurring in starvation and in certain diseases.
 
@@ -235,7 +235,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 </div>
 
 
-**[Isaiah 58:8-9](/bible/isaiah/58#v8)**  *[[1:51:43](https://www.youtube.com/watch?v=9HSw6gCRENU&t=6703s)]*
+**[Isaiah 58:8-9](/bible/isaiah/58#v8)**  *[[1:51:53](https://www.youtube.com/watch?v=9HSw6gCRENU&t=6713s)]*
 
 > <sup>[8](/bible/isaiah/58#v8)</sup> Then shall thy light break forth as the morning, and thine health shall spring forth speedily: and thy righteousness shall go before thee; the glory of the Lord shall be thy rereward.
 
@@ -254,7 +254,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - Thou shalt cry, and he shall say, Here I am: We're crying out to the Lord now in hunger while we're fasting. Fasting is not for everybody. Some of you wasted your time.
 
 
-**[Jeremiah 14:10-14](/bible/jeremiah/14#v10)**  *[[1:54:57](https://www.youtube.com/watch?v=9HSw6gCRENU&t=6897s)]*
+**[Jeremiah 14:10-14](/bible/jeremiah/14#v10)**  *[[1:55:42](https://www.youtube.com/watch?v=9HSw6gCRENU&t=6942s)]*
 
 > <sup>[10](/bible/jeremiah/14#v10)</sup> Thus saith the Lord unto this people, Thus have they loved to wander, they have not refrained their feet, therefore the Lord doth not accept them; he will now remember their iniquity, and visit their sins.
 
@@ -295,7 +295,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - And the deceit of their heart: Because you got people who are on social networks and teaching, it's for their gain. That's why they won't stop. They will not stop.
 
 
-**[Luke 5:33-35](/bible/luke/5#v33)**  *[[2:05:15](https://www.youtube.com/watch?v=9HSw6gCRENU&t=7515s)]*
+**[Luke 5:33-35](/bible/luke/5#v33)**  *[[2:06:15](https://www.youtube.com/watch?v=9HSw6gCRENU&t=7575s)]*
 
 > <sup>[33](/bible/luke/5#v33)</sup> And they said unto him, Why do the disciples of John fast often, and make prayers, and likewise the disciples of the Pharisees; but thine eat and drink?
 
@@ -312,7 +312,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - And then shall they fast in those days: And then when things go bad for you, you have to fast. You have to fast. Things are gonna get bad, that he's not here on the earth, so we have to fast for blessings, for grace, for mercy, for help, to get sin off of us, so we can learn to love each other. We're not supposed to be in fear of what these people are doing, because they trying to instill fear in us. They're trying to make us so afraid that we turn away from our power. How could you be an Israelite and not believe that God is gonna defend you? Now is the time you're supposed to be crying out. You should be examining yourself, whether you be in the faith, as Paul says.
 
 
-**[James 5:14-18](/bible/james/5#v14)**  *[[2:12:01](https://www.youtube.com/watch?v=9HSw6gCRENU&t=7921s)]*
+**[James 5:14-18](/bible/james/5#v14)**  *[[2:12:15](https://www.youtube.com/watch?v=9HSw6gCRENU&t=7935s)]*
 
 > <sup>[14](/bible/james/5#v14)</sup> Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord:
 
@@ -351,18 +351,18 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 
 *[[2:30:48](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9048s)]* **In The News: A news report on the Netflix drama *My Secret Terrius*: "the doctor tells her we must do more research but it looks like a mutant coronavirus"** — Some of you may not have watched the bishop. He showed you this was a special on Netflix that was pulled. It was done in 2018, and they were talking about a plan to reduce the Earth's population and kill a lot of people. Before I saw this I told you that it's all the same thing. They're all different strains of the flu, and that's what these Chinese people are saying in 2018.
 
-*[[2:35:24](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9324s)]* **In The News: The same report: "the doctor says the corona virus attacks the respiratory system during the 2015 MERS epidemic the mortality rate was over 25%"** — Here you have rich, important Chinese people on the other side of the world talking about what's happening right now, two years ago, and did a movie about it. If they released the movie in 2018, that means they filmed it in 2017. There was a movie about what's taking place now. Now we have proof over the course of years that it was already forecast. That's why the bishop pointed out that there's a patent on this, meaning someone controls this, and someone engineered it to kill instead of 20%, 90% fatality of whoever comes in contact with it. So understand, this is not by chance. Someone did this to us knowing that this was going to happen.
+*[[2:35:56](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9356s)]* **In The News: The same report: "the doctor says the corona virus attacks the respiratory system during the 2015 MERS epidemic the mortality rate was over 25%"** — Here you have rich, important Chinese people on the other side of the world talking about what's happening right now, two years ago, and did a movie about it. If they released the movie in 2018, that means they filmed it in 2017. There was a movie about what's taking place now. Now we have proof over the course of years that it was already forecast. That's why the bishop pointed out that there's a patent on this, meaning someone controls this, and someone engineered it to kill instead of 20%, 90% fatality of whoever comes in contact with it. So understand, this is not by chance. Someone did this to us knowing that this was going to happen.
 
-*[[2:38:14](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9494s)]* I'm not saying that there's no virus. I'm saying it is there, and what I'm saying, with it being there, it wasn't by accident. And the cause of it being engineered to make us sick and kill some of us, meaning that there's people who are above our pay grade who want us dead and want to disrupt the economy. They don't care that you can't pay your bills. And I'm telling you, according to the Bible and according to the information that we gather, this is bad. It's man-made. Then you got other people saying, no, it's not coronavirus, it's 5G. I'm not looking into that. All I'm showing y'all is this was engineered to cause harm to us.
+*[[2:38:39](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9519s)]* I'm not saying that there's no virus. I'm saying it is there, and what I'm saying, with it being there, it wasn't by accident. And the cause of it being engineered to make us sick and kill some of us, meaning that there's people who are above our pay grade who want us dead and want to disrupt the economy. They don't care that you can't pay your bills. And I'm telling you, according to the Bible and according to the information that we gather, this is bad. It's man-made. Then you got other people saying, no, it's not coronavirus, it's 5G. I'm not looking into that. All I'm showing y'all is this was engineered to cause harm to us.
 
-**[Job 9:24](/bible/job/9#v24)**  *[[2:40:09](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9609s)]*
+**[Job 9:24](/bible/job/9#v24)**  *[[2:40:33](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9633s)]*
 
 > <sup>[24](/bible/job/9#v24)</sup> The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?
 
 - The earth is given into the hand of the wicked: So I don't care. God gave the earth into the hands of wicked people, whether they're using 5G or they're using corona. God gave it to them knowing that they would do these things. So as we fast and we pray to God, it's while the wicked are doing these things. God gave it to the wicked so that they could punish us who are wicked. So don't get it twisted.
 
 
-**[2 Timothy 1:7-9](/bible/2-timothy/1#v7)**  *[[2:42:49](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9769s)]*
+**[2 Timothy 1:7-9](/bible/2-timothy/1#v7)**  *[[2:43:43](https://www.youtube.com/watch?v=9HSw6gCRENU&t=9823s)]*
 
 > <sup>[7](/bible/2-timothy/1#v7)</sup> For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.
 
@@ -393,7 +393,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - But according to his own purpose and grace: So he has a purpose, that he wants this to happen, brothers and sisters. He wants this to happen, and we got to see that this is here. We gotta believe it, and we gotta follow his instructions. We got to cry out to him in prayer. We gotta cry out to him in fasting. Satan disrupted us so that we can't come together and congregate. They tried to break our spirit. They separated us. So if I'm them, I'm gonna do just what they doing now. I'ma stop y'all from congregating. I'm a mess with your money. I'm a mess with your faith. I'm a mess with your teachers. I'm a mess with your leaders. I'm gonna send slanders. I'm gonna send liars, because y'all keep growing, y'all keep multiplying.
 
 
-**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:56:15](https://www.youtube.com/watch?v=9HSw6gCRENU&t=10575s)]*
+**[Revelation 12:17](/bible/revelation/12#v17)**  *[[2:56:32](https://www.youtube.com/watch?v=9HSw6gCRENU&t=10592s)]*
 
 > <sup>[17](/bible/revelation/12#v17)</sup> And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
 
@@ -406,11 +406,11 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - And have the testimony of Jesus Christ: That's who they're worried about. That's who they worried about. Don't let that fear come over you. Don't let that fear take grips on you and break you down and reduce you to nothing. Now you got to have your A-game.
 
 
-*[[2:58:17](https://www.youtube.com/watch?v=9HSw6gCRENU&t=10697s)]* **In The News: An article, "New York City hospital worker beats coronavirus and returns to work": "the native of Jamaica said that in addition to Tylenol he treated himself with traditional Caribbean home remedies made with turmeric garlic and ginger"** — The man is back at work in three days. I told y'all this last month, I told y'all this last year. Now I'm showing you it's in the news. They put it in the news.
+*[[2:59:12](https://www.youtube.com/watch?v=9HSw6gCRENU&t=10752s)]* **In The News: An article, "New York City hospital worker beats coronavirus and returns to work": "the native of Jamaica said that in addition to Tylenol he treated himself with traditional Caribbean home remedies made with turmeric garlic and ginger"** — The man is back at work in three days. I told y'all this last month, I told y'all this last year. Now I'm showing you it's in the news. They put it in the news.
 
-*[[3:04:19](https://www.youtube.com/watch?v=9HSw6gCRENU&t=11059s)]* **The drink** — So we got ginger, we got garlic, we got honey, we got lemon. 90 percent of the honey on your shelves is fake. If it don't say 100 percent, is not real. Pay the extra money for it. And most of its strength is in the peel. So leave the peel on. Now, even if you don't feel sick, do it from now, because it's an immune system booster. It keeps your immune system strong.
+*[[3:04:25](https://www.youtube.com/watch?v=9HSw6gCRENU&t=11065s)]* **The drink** — So we got ginger, we got garlic, we got honey, we got lemon. 90 percent of the honey on your shelves is fake. If it don't say 100 percent, is not real. Pay the extra money for it. And most of its strength is in the peel. So leave the peel on. Now, even if you don't feel sick, do it from now, because it's an immune system booster. It keeps your immune system strong.
 
-**[Ecclesiastes 9:13-16](/bible/ecclesiastes/9#v13)**  *[[3:09:41](https://www.youtube.com/watch?v=9HSw6gCRENU&t=11381s)]*
+**[Ecclesiastes 9:13-16](/bible/ecclesiastes/9#v13)**  *[[3:10:05](https://www.youtube.com/watch?v=9HSw6gCRENU&t=11405s)]*
 
 > <sup>[13](/bible/ecclesiastes/9#v13)</sup> This wisdom have I seen also under the sun, and it seemed great unto me:
 
@@ -437,7 +437,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - Nevertheless the poor man's wisdom is despised, and his words are not heard: My words are not heard. Nobody don't care what I have to say. So I was happy when I said, wow, I told this to my audience two years ago, and I told y'all when it was coming to keep this in your system. Now you got a doctor come and say, look, this works.
 
 
-**[Matthew 24:3-7](/bible/matthew/24#v3)**  *[[3:26:17](https://www.youtube.com/watch?v=9HSw6gCRENU&t=12377s)]*
+**[Matthew 24:3-7](/bible/matthew/24#v3)**  *[[3:26:49](https://www.youtube.com/watch?v=9HSw6gCRENU&t=12409s)]*
 
 > <sup>[3](/bible/matthew/24#v3)</sup> And as he sat upon the mount of Olives, the disciples came unto him privately, saying, Tell us, when shall these things be? and what shall be the sign of thy coming, and of the end of the world?
 >
@@ -456,9 +456,9 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 - And there shall be famines, and pestilences, and earthquakes, in divers places: So nobody want to be hungry while all this is going on. So like the bishop said, get some extra stuff in your house, cuz we don't know what's gonna happen. How long can people go without working?
 
 
-*[[3:41:30](https://www.youtube.com/watch?v=9HSw6gCRENU&t=13290s)]* I don't want your mind on conspiracy theories. I want your mind to understand this is not a game no more. From one day to the next, anything could change. I don't want to come with speculations. I just want to tell you, we got to use the power we have. The only power we have is God. The only answers I have is not how to fix it, because the scriptures say these things must come to pass. So I'm not gonna tell you this is what we do to fix it. I'm gonna tell you this is what we do to survive it: we gotta fast, we gotta pray, we can't let fear move us. Stop filling your ears with gossip and slander. Nothing else should matter now but delivering your soul.
+*[[3:41:26](https://www.youtube.com/watch?v=9HSw6gCRENU&t=13286s)]* I don't want your mind on conspiracy theories. I want your mind to understand this is not a game no more. From one day to the next, anything could change. I don't want to come with speculations. I just want to tell you, we got to use the power we have. The only power we have is God. The only answers I have is not how to fix it, because the scriptures say these things must come to pass. So I'm not gonna tell you this is what we do to fix it. I'm gonna tell you this is what we do to survive it: we gotta fast, we gotta pray, we can't let fear move us. Stop filling your ears with gossip and slander. Nothing else should matter now but delivering your soul.
 
-**[Psalms 106:29](/bible/psalms/106#v29)**  *[[3:49:53](https://www.youtube.com/watch?v=9HSw6gCRENU&t=13793s)]*
+**[Psalms 106:29](/bible/psalms/106#v29)**  *[[3:50:15](https://www.youtube.com/watch?v=9HSw6gCRENU&t=13815s)]*
 
 > <sup>[29](/bible/psalms/106#v29)</sup> Thus they provoked him to anger with their inventions: and the plague brake in upon them.
 
@@ -477,7 +477,7 @@ Reading from A definition shown on screen  *[[1:44:22](https://www.youtube.com/w
 
 ## In Closing
 
-*[[3:49:53](https://www.youtube.com/watch?v=9HSw6gCRENU&t=13793s)]* So we ending it there. I'm gonna be praying for you, brothers and sisters, my faithful audience. I thank you, I love you, I'm gonna keep you in prayer.
+*[[3:50:37](https://www.youtube.com/watch?v=9HSw6gCRENU&t=13837s)]* So we ending it there. I'm gonna be praying for you, brothers and sisters, my faithful audience. I thank you, I love you, I'm gonna keep you in prayer.
 
 ---
 

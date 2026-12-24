@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 ## Scriptures Opened
 
-**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[9:12](https://www.youtube.com/watch?v=BuHEXERuOKU&t=552s)]*
+**[Ephesians 6:12](/bible/ephesians/6#v12)**  *[[9:10](https://www.youtube.com/watch?v=BuHEXERuOKU&t=550s)]*
 
 > <sup>[12](/bible/ephesians/6#v12)</sup> For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 - Films carry messages, so watch them with spiritual eyes instead of for entertainment.
 
 
-**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[11:10](https://www.youtube.com/watch?v=BuHEXERuOKU&t=670s)]*
+**[Lamentations 4:17](/bible/lamentations/4#v17)**  *[[11:43](https://www.youtube.com/watch?v=BuHEXERuOKU&t=703s)]*
 
 > <sup>[17](/bible/lamentations/4#v17)</sup> As for us, our eyes as yet failed for our vain help: in our watching we have watched for a nation that could not save us.
 
@@ -45,7 +45,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     They were all ashamed of a people that could not profit them.
 
 
-**[Daniel 4:17](/bible/daniel/4#v17)**  *[[13:59](https://www.youtube.com/watch?v=BuHEXERuOKU&t=839s)]*
+**[Daniel 4:17](/bible/daniel/4#v17)**  *[[13:44](https://www.youtube.com/watch?v=BuHEXERuOKU&t=824s)]*
 
 > <sup>[17](/bible/daniel/4#v17)</sup> This matter is by the decree of the watchers, and the demand by the word of the holy ones: to the intent that the living may know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will, and setteth up over it the basest of men.
 
@@ -64,7 +64,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 *[[21:50](https://www.youtube.com/watch?v=BuHEXERuOKU&t=1310s)]* **In The News: A famous rapper praising the president on stage at a conservative youth festival.** — People who forget where they are call this land's president 'our president.'
 
-**[Deuteronomy 7:3](/bible/deuteronomy/7#v3)**  *[[26:36](https://www.youtube.com/watch?v=BuHEXERuOKU&t=1596s)]*
+**[Deuteronomy 7:3](/bible/deuteronomy/7#v3)**  *[[26:39](https://www.youtube.com/watch?v=BuHEXERuOKU&t=1599s)]*
 
 > <sup>[3](/bible/deuteronomy/7#v3)</sup> Neither shalt thou make marriages with them; thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.
 
@@ -85,7 +85,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 *[[27:22](https://www.youtube.com/watch?v=BuHEXERuOKU&t=1642s)]* **In The News: Reports that a champion tennis player married a white man, and her father's disappointment.** — God forbade marriages with the nations because they turn Israel's children away.
 
-**[Revelation 13:11](/bible/revelation/13#v11)**  *[[39:50](https://www.youtube.com/watch?v=BuHEXERuOKU&t=2390s)]*
+**[Revelation 13:11](/bible/revelation/13#v11)**  *[[39:53](https://www.youtube.com/watch?v=BuHEXERuOKU&t=2393s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -94,7 +94,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 - America follows the first beast and is the extension of Rome.
 
 
-**[Malachi 1:3](/bible/malachi/1#v3)**  *[[40:33](https://www.youtube.com/watch?v=BuHEXERuOKU&t=2433s)]*
+**[Malachi 1:3](/bible/malachi/1#v3)**  *[[41:10](https://www.youtube.com/watch?v=BuHEXERuOKU&t=2470s)]*
 
 > <sup>[3](/bible/malachi/1#v3)</sup> And I hated Esau, and laid his mountains and his heritage waste for the dragons of the wilderness.
 
@@ -117,7 +117,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 *[[54:43](https://www.youtube.com/watch?v=BuHEXERuOKU&t=3283s)]* **In The News: Footage of men spitting at Christians in Jerusalem and defending the practice.** — The nation America says it protects despises Christians, which exposes the hypocrisy.
 
-**[Micah 2:1](/bible/micah/2#v1)**  *[[1:00:30](https://www.youtube.com/watch?v=BuHEXERuOKU&t=3630s)]*
+**[Micah 2:1](/bible/micah/2#v1)**  *[[1:00:56](https://www.youtube.com/watch?v=BuHEXERuOKU&t=3656s)]*
 
 > <sup>[1](/bible/micah/2#v1)</sup> Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand.
 
@@ -136,7 +136,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     He hath oppressed the poor and violently taken away an house which he builded not.
 
 
-**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[1:09:47](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4187s)]*
+**[1 Thessalonians 5:3](/bible/1-thessalonians/5#v3)**  *[[1:10:44](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4244s)]*
 
 > <sup>[3](/bible/1-thessalonians/5#v3)</sup> For when they shall say, Peace and safety; then sudden destruction cometh upon them, as travail upon a woman with child; and they shall not escape.
 
@@ -147,7 +147,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 *[[1:13:15](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4395s)]* **In The News: A fact box showing more US air strikes in the first months of the new term than across the prior four years.** — When they say peace and safety, sudden destruction is coming.
 
-**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:16:20](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4580s)]*
+**[Isaiah 14:21](/bible/isaiah/14#v21)**  *[[1:17:23](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4643s)]*
 
 > <sup>[21](/bible/isaiah/14#v21)</sup> Prepare slaughter for his children for the iniquity of their fathers; that they do not rise, nor possess the land, nor fill the face of the world with cities.
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     God created the smith who brings forth the weapon and the waster to destroy.
 
 
-**[Luke 4:5](/bible/luke/4#v5)**  *[[1:21:23](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4883s)]*
+**[Luke 4:5](/bible/luke/4#v5)**  *[[1:21:38](https://www.youtube.com/watch?v=BuHEXERuOKU&t=4898s)]*
 
 > <sup>[5](/bible/luke/4#v5)</sup> And the devil, taking him up into an high mountain, shewed unto him all the kingdoms of the world in a moment of time.
 
@@ -177,7 +177,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     The earth is given into the hand of the wicked.
 
 
-**[Job 20:4](/bible/job/20#v4)**  *[[1:25:58](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5158s)]*
+**[Job 20:4](/bible/job/20#v4)**  *[[1:27:04](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5224s)]*
 
 > <sup>[4](/bible/job/20#v4)</sup> Knowest thou not this of old, since man was placed upon earth,
 
@@ -190,7 +190,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     He shall flee from the iron weapon, and the bow of steel shall strike him through.
 
 
-**[Isaiah 13:15](/bible/isaiah/13#v15)**  *[[1:28:09](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5289s)]*
+**[Isaiah 13:15](/bible/isaiah/13#v15)**  *[[1:28:34](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5314s)]*
 
 > <sup>[15](/bible/isaiah/13#v15)</sup> Every one that is found shall be thrust through; and every one that is joined unto them shall fall by the sword.
 
@@ -199,7 +199,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 - Everyone found joined to the enemy shall be thrust through.
 
 
-**[Isaiah 10:1](/bible/isaiah/10#v1)**  *[[1:30:56](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5456s)]*
+**[Isaiah 10:1](/bible/isaiah/10#v1)**  *[[1:31:26](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5486s)]*
 
 > <sup>[1](/bible/isaiah/10#v1)</sup> Woe unto them that decree unrighteous decrees, and that write grievousness which they have prescribed;
 
@@ -208,7 +208,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 - Only those with power to pass laws against a whole people can be called oppressors in this sense.
 
 
-**[Revelation 18:8](/bible/revelation/18#v8)**  *[[1:34:58](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5698s)]*
+**[Revelation 18:8](/bible/revelation/18#v8)**  *[[1:35:37](https://www.youtube.com/watch?v=BuHEXERuOKU&t=5737s)]*
 
 > <sup>[8](/bible/revelation/18#v8)</sup> Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire: for strong is the Lord God who judgeth her.
 
@@ -217,7 +217,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 - The kings of the earth stand afar off for fear of her torment.
 
 
-**[Daniel 2:30](/bible/daniel/2#v30)**  *[[1:40:52](https://www.youtube.com/watch?v=BuHEXERuOKU&t=6052s)]*
+**[Daniel 2:30](/bible/daniel/2#v30)**  *[[1:40:24](https://www.youtube.com/watch?v=BuHEXERuOKU&t=6024s)]*
 
 > <sup>[30](/bible/daniel/2#v30)</sup> But as for me, this secret is not revealed to me for any wisdom that I have more than any living, but for their sakes that shall make known the interpretation to the king, and that thou mightest know the thoughts of thy heart.
 
@@ -234,7 +234,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     Christ was sent only to the lost sheep of the house of Israel.
 
 
-**[Revelation 2:26](/bible/revelation/2#v26)**  *[[1:46:30](https://www.youtube.com/watch?v=BuHEXERuOKU&t=6390s)]*
+**[Revelation 2:26](/bible/revelation/2#v26)**  *[[1:46:55](https://www.youtube.com/watch?v=BuHEXERuOKU&t=6415s)]*
 
 > <sup>[26](/bible/revelation/2#v26)</sup> And he that overcometh, and keepeth my works unto the end, to him will I give power over the nations:
 
@@ -255,7 +255,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 *[[1:55:28](https://www.youtube.com/watch?v=BuHEXERuOKU&t=6928s)]* **In The News: A map showing the strike landed near Nigeria's border with Niger, where no ISIL-linked cells are known to operate.** — The strike is a pretext to reach the Sahel and its resources.
 
-**[Daniel 7:18](/bible/daniel/7#v18)**  *[[2:00:02](https://www.youtube.com/watch?v=BuHEXERuOKU&t=7202s)]*
+**[Daniel 7:18](/bible/daniel/7#v18)**  *[[1:59:53](https://www.youtube.com/watch?v=BuHEXERuOKU&t=7193s)]*
 
 > <sup>[18](/bible/daniel/7#v18)</sup> But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
@@ -278,7 +278,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
     Of the increase of his government and peace there shall be no end.
 
 
-**[Isaiah 1:21](/bible/isaiah/1#v21)**  *[[2:03:26](https://www.youtube.com/watch?v=BuHEXERuOKU&t=7406s)]*
+**[Isaiah 1:21](/bible/isaiah/1#v21)**  *[[2:03:57](https://www.youtube.com/watch?v=BuHEXERuOKU&t=7437s)]*
 
 > <sup>[21](/bible/isaiah/1#v21)</sup> How is the faithful city become an harlot! it was full of judgment; righteousness lodged in it; but now murderers.
 
@@ -297,7 +297,7 @@ tags: ["IUIC in the ClassRoom", "false-religion"]
 
 ## In Closing
 
-*[[2:05:20](https://www.youtube.com/watch?v=BuHEXERuOKU&t=7520s)]* God is restoring Israel's judges little by little. Stay in the scriptures, overcome, and wait for the power he will give, for the kingdom of the saints shall never be destroyed.
+*[[2:05:34](https://www.youtube.com/watch?v=BuHEXERuOKU&t=7534s)]* God is restoring Israel's judges little by little. Stay in the scriptures, overcome, and wait for the power he will give, for the kingdom of the saints shall never be destroyed.
 
 ---
 

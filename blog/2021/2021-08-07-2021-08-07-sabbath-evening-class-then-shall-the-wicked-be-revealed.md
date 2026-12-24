@@ -17,7 +17,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "money", "prid
 
 ## Introduction
 
-*[[1:20](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=80s)]* Think about it: Revelation 13, signs and lying wonders, working of Satan with all power. That power comes from Satan. America's young and new, and she's the most powerful freaking empire on the planet. You remember all the scientists that come from Germany? They hired them. They were war crime dudes. They hired them and giving them free home, they're giving money, everything. Look at these viruses that he's creating.
+*[[0:00](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=0s)]* Think about it: Revelation 13, signs and lying wonders, working of Satan with all power. That power comes from Satan. America's young and new, and she's the most powerful freaking empire on the planet. You remember all the scientists that come from Germany? They hired them. They were war crime dudes. They hired them and giving them free home, they're giving money, everything. Look at these viruses that he's creating.
 
 ## Scriptures Opened
 
@@ -34,7 +34,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "money", "prid
 - signs and lying wonders: That's his technology, that's his science. That is sorcery, witchcraft, it's madness. Signs and lying wonders: technology, social media, your touch, your damn cell phone, touch screen, flat screen, GPS, space travel, that's all lying wonders. It's all technology. It's common, so we're like, ah, it's just a phone. No, that's sorcery. It's a thin line between science and sorcery, thin line, very thin. His technology gonna be so, so amazing. You see how I'm holding the phone? I'm able to see you from the other end.
 
 
-**[Revelation 13:1-4](/bible/revelation/13#v1)**  *[[2:55](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=175s)]*
+**[Revelation 13:1-4](/bible/revelation/13#v1)**  *[[3:13](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=193s)]*
 
 > <sup>[1](/bible/revelation/13#v1)</sup> And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy.
 
@@ -61,7 +61,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "money", "prid
 - who is able to make war with him: Who can beat them? It's the same thing, same exact thing.
 
 
-**[Revelation 13:11-14](/bible/revelation/13#v11)**  *[[4:39](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=279s)]*
+**[Revelation 13:11-14](/bible/revelation/13#v11)**  *[[5:30](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=330s)]*
 
 > <sup>[11](/bible/revelation/13#v11)</sup> And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon.
 
@@ -90,9 +90,9 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "money", "prid
 - which had the wound by a sword, and did live: That's letting you know that this beast that we're dealing with now came out of Rome.
 
 
-*[[10:12](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=612s)]* Daniel 12 and 4. The technological advancements they have with Einstein, the Manhattan Project, that goes into this here. I mentioned the satellites, the cell phone, the space travel, the space stations, the GPS.
+*[[10:52](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=652s)]* Daniel 12 and 4. The technological advancements they have with Einstein, the Manhattan Project, that goes into this here. I mentioned the satellites, the cell phone, the space travel, the space stations, the GPS.
 
-**[Daniel 12:4](/bible/daniel/12#v4)**  *[[11:01](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=661s)]*
+**[Daniel 12:4](/bible/daniel/12#v4)**  *[[11:23](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=683s)]*
 
 > <sup>[4](/bible/daniel/12#v4)</sup> But thou, O Daniel, shut up the words, and seal the book, even to the time of the end: many shall run to and fro, and knowledge shall be increased.
 
@@ -105,7 +105,7 @@ tags: ["IUIC in the ClassRoom", "america-babylon", "heaven-hell", "money", "prid
 
 <div class="reading">
 
-Reading from The definition of science, shown on screen  *[[11:55](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=715s)]*
+Reading from The definition of science, shown on screen  *[[12:18](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=738s)]*
 
 > Science: the intellectual and practical activity encompassing the systematic study of the structure and behavior of the physical and natural world through observation and experiment.
 
@@ -116,7 +116,7 @@ Reading from The definition of science, shown on screen  *[[11:55](https://www.y
 </div>
 
 
-**[Daniel 1:4](/bible/daniel/1#v4)**  *[[13:44](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=824s)]*
+**[Daniel 1:4](/bible/daniel/1#v4)**  *[[13:48](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=828s)]*
 
 > <sup>[4](/bible/daniel/1#v4)</sup> Children in whom was no blemish, but well favoured, and skilful in all wisdom, and cunning in knowledge, and understanding science, and such as had ability in them to stand in the king’s palace, and whom they might teach the learning and the tongue of the Chaldeans.
 
@@ -129,21 +129,21 @@ Reading from The definition of science, shown on screen  *[[11:55](https://www.y
 - to stand in the king's palace: Nebuchadnezzar's palace.
 
 
-**[Daniel 1:6](/bible/daniel/1#v6)**  *[[13:44](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=824s)]*
+**[Daniel 1:6](/bible/daniel/1#v6)**  *[[14:26](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=866s)]*
 
 > <sup>[6](/bible/daniel/1#v6)</sup> Now among these were of the children of Judah, Daniel, Hananiah, Mishael, and Azariah:
 
 - Daniel, Hananiah, Mishael, and Azariah: That's them.
 
 
-**[Daniel 1:17](/bible/daniel/1#v17)**  *[[14:35](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=875s)]*
+**[Daniel 1:17](/bible/daniel/1#v17)**  *[[14:44](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=884s)]*
 
 > <sup>[17](/bible/daniel/1#v17)</sup> As for these four children, God gave them knowledge and skill in all learning and wisdom: and Daniel had understanding in all visions and dreams.
 
 - As for these four children, God gave them knowledge and skill in all learning and wisdom: See, so Daniel and his three brothers, even those three brothers, as friends of his, were wise, wise, wise.
 
 
-**[Ezekiel 28:1-3](/bible/ezekiel/28#v1)**  *[[14:35](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=875s)]*
+**[Ezekiel 28:1-3](/bible/ezekiel/28#v1)**  *[[15:13](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=913s)]*
 
 > <sup>[1](/bible/ezekiel/28#v1)</sup> The word of the Lord came again unto me, saying,
 >
@@ -156,7 +156,7 @@ Reading from The definition of science, shown on screen  *[[11:55](https://www.y
 > <sup>[3](/bible/ezekiel/28#v3)</sup> Behold, thou art wiser than Daniel; there is no secret that they can hide from thee:
 
 
-**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[15:41](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=941s)]*
+**[2 Thessalonians 2:3-4](/bible/2-thessalonians/2#v3)**  *[[16:25](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=985s)]*
 
 > <sup>[3](/bible/2-thessalonians/2#v3)</sup> Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;
 
@@ -167,11 +167,11 @@ Reading from The definition of science, shown on screen  *[[11:55](https://www.y
 - so that he as God sitteth in the temple of God: The seed of God. Same thing we just read.
 
 
-*[[16:32](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=992s)]* Let's see. Is it referring to just Tyrus alone, because Tyrus is arrogant? But is it just referring to this Tyrus? Is that what he was referring to?
+*[[17:10](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1030s)]* Let's see. Is it referring to just Tyrus alone, because Tyrus is arrogant? But is it just referring to this Tyrus? Is that what he was referring to?
 
 <div class="reading">
 
-Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[17:31](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1051s)]*
+Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[18:03](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1083s)]*
 
 > Verse 2. I am a God. We are reminded of Isaiah's words, Isaiah chapter 14 verse 13 to 14, as to the king of Babylon.
 
@@ -180,11 +180,11 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[17:31](http
 </div>
 
 
-*[[19:13](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1153s)]* Let's see if Esau knows that this is prophetic to America.
+*[[19:40](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1180s)]* Let's see if Esau knows that this is prophetic to America.
 
 <div class="reading">
 
-Reading from Ellicott's Commentary for English Readers on Ezekiel 28:2, on Bible Hub  *[[19:13](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1153s)]*
+Reading from Ellicott's Commentary for English Readers on Ezekiel 28:2, on Bible Hub  *[[20:01](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1201s)]*
 
 > Ellicott's Commentary for English Readers. 2. I am a God. The arraignment of the prince occupies Ezekiel 28, 2 to 5; his consequent doom, Ezekiel 28, 6 to 10.
 
@@ -223,7 +223,7 @@ Reading from Ellicott's Commentary for English Readers on Ezekiel 28:2, on Bible
 
 <div class="reading">
 
-Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1389s)]*
+Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[24:06](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1446s)]*
 
 > For like examples, see the boast of Hophra in Ezekiel 29 verse 3, and the praise given to Herod Agrippa by the Tyrians, Acts 12 21. It is noticeable that Saint Paul's description of the man of sin in 2 Thessalonians 2 and 4 presents the same picture in nearly the same words: I sit in the seat of God, etc.
 
@@ -238,7 +238,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 </div>
 
 
-**[Revelation 12:9](/bible/revelation/12#v9)**  *[[25:06](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1506s)]*
+**[Revelation 12:9](/bible/revelation/12#v9)**  *[[25:32](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1532s)]*
 
 > <sup>[9](/bible/revelation/12#v9)</sup> And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
 
@@ -253,7 +253,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 - his angels were cast out with him: His confederates were cast out along with him. They fell along with him, fighting against the Lord.
 
 
-**[Ezekiel 28:4-5](/bible/ezekiel/28#v4)**  *[[27:48](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1668s)]*
+**[Ezekiel 28:4-5](/bible/ezekiel/28#v4)**  *[[28:31](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1711s)]*
 
 > <sup>[4](/bible/ezekiel/28#v4)</sup> With thy wisdom and with thine understanding thou hast gotten thee riches, and hast gotten gold and silver into thy treasures:
 
@@ -272,7 +272,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 - thine heart is lifted up because of thy riches: Because of their wealth and power, they say that they are God. I'm Jesus now, I'm the Lord now, as they say, now I'm the Messiah now.
 
 
-**[Revelation 17:18](/bible/revelation/17#v18)**  *[[28:39](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1719s)]*
+**[Revelation 17:18](/bible/revelation/17#v18)**  *[[29:34](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1774s)]*
 
 > <sup>[18](/bible/revelation/17#v18)</sup> And the woman which thou sawest is that great city, which reigneth over the kings of the earth.
 
@@ -281,7 +281,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 - which reigneth over the kings of the earth: That's the woman.
 
 
-**[Revelation 18:3-7](/bible/revelation/18#v3)**  *[[29:36](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1776s)]*
+**[Revelation 18:3-7](/bible/revelation/18#v3)**  *[[30:00](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1800s)]*
 
 > <sup>[3](/bible/revelation/18#v3)</sup> For all nations have drunk of the wine of the wrath of her fornication, and the kings of the earth have committed fornication with her, and the merchants of the earth are waxed rich through the abundance of her delicacies.
 
@@ -310,7 +310,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 - I sit a queen, and am no widow, and shall see no sorrow: See that? I mean, going back to what? I am a god. I am. That's what she's saying, the same thing.
 
 
-**[Isaiah 47:1-8](/bible/isaiah/47#v1)**  *[[31:09](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1869s)]*
+**[Isaiah 47:1-8](/bible/isaiah/47#v1)**  *[[31:44](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=1904s)]*
 
 > <sup>[1](/bible/isaiah/47#v1)</sup> Come down, and sit in the dust, O virgin daughter of Babylon, sit on the ground: there is no throne, O daughter of the Chaldeans: for thou shalt no more be called tender and delicate.
 
@@ -343,7 +343,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 - I shall not sit as a widow, neither shall I know the loss of children: Right, same thing.
 
 
-**[Revelation 18:8](/bible/revelation/18#v8)**  *[[33:57](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2037s)]*
+**[Revelation 18:8](/bible/revelation/18#v8)**  *[[34:31](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2071s)]*
 
 > <sup>[8](/bible/revelation/18#v8)</sup> Therefore shall her plagues come in one day, death, and mourning, and famine; and she shall be utterly burned with fire: for strong is the Lord God who judgeth her.
 
@@ -363,7 +363,7 @@ Reading from The Pulpit Commentary on Ezekiel 28:2, on Bible Hub  *[[23:09](http
 
 <div class="reading">
 
-Reading from A book on the origin of the American Indian, page 61 (title not clear on air)  *[[36:54](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2214s)]*
+Reading from A book on the origin of the American Indian, page 61 (title not clear on air)  *[[36:47](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2207s)]*
 
 > Before discussing the various opinions on origins, Garcia explained the conditions which governed the developments of his treatise. First, it was necessary to accept three things as fundamentals on which to base the structure and the argument of the book. The first deal with the Catholic faith, that all men and women had, and have since the beginning of the world, preceded and taken their beginning and origin from our first parents, Adam and Eve,
 
@@ -388,7 +388,7 @@ Reading from A book on the origin of the American Indian, page 61 (title not cle
 </div>
 
 
-**[Revelation 6:8](/bible/revelation/6#v8)**  *[[38:31](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2311s)]*
+**[Revelation 6:8](/bible/revelation/6#v8)**  *[[39:12](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2352s)]*
 
 > <sup>[8](/bible/revelation/6#v8)</sup> And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth.
 
@@ -403,9 +403,9 @@ Reading from A book on the origin of the American Indian, page 61 (title not cle
 - with the beasts of the earth: Viruses, viruses, technology, germicidal warfare, that's what it is. Vaccines, that's the same thing. When we say viruses, they are taking animal DNA and they manipulated it and creating these viruses; that's why it says beast of the earth. They are mixing it with human tissue and so forth, and they are making viruses, and they're making it where animal viruses is being infected in humans and so forth. That's why it says that we are going to be killed with the beast of the earth.
 
 
-*[[41:19](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2479s)]* Also, I misspoke. Go back up, versus the Catholic faith. Because this guy Garcia, he was basing his understanding of the Native Americans being Israelites based upon the Catholic faith, or the Bible. Whenever explorers do their traveling and so forth, they will usually base their travels and the people they encountered in their travels off of the Bible, only when they had the Illuminati and so forth, the Age of Enlightenment came into existence, where they started pushing everything with science, this science that earth is billions of years old, to trump the Bible. So he was saying, based upon the Catholic faith, you know, that we all come from Adam and Eve, focused upon the Bible: we come from Adam and Eve, and Noah and sons, and of course the great flood, and the earth is divided into four parts. You know that's biblical. That's what that says. And so this beast, this man that rode upon this pale horse, gained dominion over it. It's going into Rome as well, but it's talking about America. Rome didn't have dominion over America, but with the extension of Rome, America does. You understand?
+*[[41:30](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2490s)]* Also, I misspoke. Go back up, versus the Catholic faith. Because this guy Garcia, he was basing his understanding of the Native Americans being Israelites based upon the Catholic faith, or the Bible. Whenever explorers do their traveling and so forth, they will usually base their travels and the people they encountered in their travels off of the Bible, only when they had the Illuminati and so forth, the Age of Enlightenment came into existence, where they started pushing everything with science, this science that earth is billions of years old, to trump the Bible. So he was saying, based upon the Catholic faith, you know, that we all come from Adam and Eve, focused upon the Bible: we come from Adam and Eve, and Noah and sons, and of course the great flood, and the earth is divided into four parts. You know that's biblical. That's what that says. And so this beast, this man that rode upon this pale horse, gained dominion over it. It's going into Rome as well, but it's talking about America. Rome didn't have dominion over America, but with the extension of Rome, America does. You understand?
 
-**[Habakkuk 2:3-9](/bible/habakkuk/2#v3)**  *[[42:40](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2560s)]*
+**[Habakkuk 2:3-9](/bible/habakkuk/2#v3)**  *[[43:00](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2580s)]*
 
 > <sup>[3](/bible/habakkuk/2#v3)</sup> For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.
 
@@ -462,18 +462,18 @@ Reading from A book on the origin of the American Indian, page 61 (title not cle
 - that he may be delivered from the power of evil: From Christ's return. To escape. He's trying to get out of here. Ask Elon Musk.
 
 
-*[[49:25](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2965s)]* I'm so glad you brought that out, Bishop. To all you white people watching that get mad when we say the white man is a devil: you're going to find out your own self, because there's so much of the devil, they're going to kill you too. They hate you too; they hate their own kind. That's what January 6 was all about: they realized that government was turning on them.
+*[[49:36](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=2976s)]* I'm so glad you brought that out, Bishop. To all you white people watching that get mad when we say the white man is a devil: you're going to find out your own self, because there's so much of the devil, they're going to kill you too. They hate you too; they hate their own kind. That's what January 6 was all about: they realized that government was turning on them.
 
 *[[51:31](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3091s)]* Just real quick on that point, what I was talking about when I said that January 6: because Esau is, like you say, he's just destroying every damn thing. He's just going out with a bang, and he's always got to have some new. White folks, the have lost homes, lost businesses and all that, closing down restaurants. They're losing things left and right. So they're like, wait a minute, I thought we was all white supremacy together. They would like, to hell with you, we going out of space, and the rest of y'all go catch hell. So this is what they did. Look at this: they were so angry, this is what they did. Black people ain't got nothing to do with this; it's all white folks. They went down there to the Capitol, and they put those gallows outside the U.S. Capitol. White people did this. They said, we're the new. Well, this is how we gonna act. Some crazy stuff going on.
 
-**[Jeremiah 51:1](/bible/jeremiah/51#v1)**  *[[52:17](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3137s)]*
+**[Jeremiah 51:1](/bible/jeremiah/51#v1)**  *[[52:47](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3167s)]*
 
 > <sup>[1](/bible/jeremiah/51#v1)</sup> Thus saith the Lord; Behold, I will raise up against Babylon, and against them that dwell in the midst of them that rise up against me, a destroying wind;
 
 - a destroying wind: Nuclear fire.
 
 
-**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[52:17](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3137s)]*
+**[Jeremiah 51:25](/bible/jeremiah/51#v25)**  *[[53:04](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3184s)]*
 
 > <sup>[25](/bible/jeremiah/51#v25)</sup> Behold, I am against thee, O destroying mountain, saith the Lord, which destroyest all the earth: and I will stretch out mine hand upon thee, and roll thee down from the rocks, and will make thee a burnt mountain.
 
@@ -486,7 +486,7 @@ Reading from A book on the origin of the American Indian, page 61 (title not cle
 - will make thee a burnt mountain: I will burn you. Go back to what? Revelation 18 verse 8, when it said she was utterly burned with fire. I will make Babylon a burnt mountain. It's not ancient Babylon. It was overrun by Persians; they got new landlords. They didn't touch it and burn it; they infiltrated it and took it over, never burned it. But the new Babylon will be burnt.
 
 
-**[Revelation 11:18](/bible/revelation/11#v18)**  *[[54:40](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3280s)]*
+**[Revelation 11:18](/bible/revelation/11#v18)**  *[[55:38](https://www.youtube.com/watch?v=nLcJjxHB7C8&t=3338s)]*
 
 > <sup>[18](/bible/revelation/11#v18)</sup> And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest give reward unto thy servants the prophets, and to the saints, and them that fear thy name, small and great; and shouldest destroy them which destroy the earth.
 

@@ -17,11 +17,11 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 
 ## Introduction
 
-*[[1:47](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=107s)]* This is for you Northern Kingdom brothers and sisters out there. A lot of them have a issue with Northern Kingdom, and I'll keep addressing it every other month. It all comes from Edom. The doctrine comes from Edom, and I have to bring it out in more detail once again. People think that all Israel has to look like Sidney Poitier, has to resemble Wesley Snipes. Today's topic is called Israel Speckled and Unturned. That's today's topic: Israel Speckled and Unturned. We're gonna open up with Genesis 38.
+*[[1:04](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=64s)]* This is for you Northern Kingdom brothers and sisters out there. A lot of them have a issue with Northern Kingdom, and I'll keep addressing it every other month. It all comes from Edom. The doctrine comes from Edom, and I have to bring it out in more detail once again. People think that all Israel has to look like Sidney Poitier, has to resemble Wesley Snipes. Today's topic is called Israel Speckled and Unturned. That's today's topic: Israel Speckled and Unturned. We're gonna open up with Genesis 38.
 
 ## Scriptures Opened
 
-**[Genesis 38:2-5](/bible/genesis/38#v2)**  *[[5:05](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=305s)]*
+**[Genesis 38:2-5](/bible/genesis/38#v2)**  *[[5:16](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=316s)]*
 
 > <sup>[2](/bible/genesis/38#v2)</sup> And Judah saw there a daughter of a certain Canaanite, whose name was Shuah; and he took her, and went in unto her.
 
@@ -38,7 +38,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - The lineage comes from the father. Judah had a Canaanite woman, had three sons. Out of those three, two died, one survived, and that one that had children became part of the lineage of Judah. When you reading Chronicles, the Shelanites, all right, that's Judah's, Shelah's children.
 
 
-**[Genesis 39:9-10](/bible/genesis/39#v9)**  *[[8:50](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=530s)]*
+**[Genesis 39:9-10](/bible/genesis/39#v9)**  *[[8:43](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=523s)]*
 
 > <sup>[9](/bible/genesis/39#v9)</sup> There is none greater in this house than I; neither hath he kept back any thing from me but thee, because thou art his wife: how then can I do this great wickedness, and sin against God?
 
@@ -49,7 +49,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - that he hearkened not unto her, to lie by her, or to be with her: He was like no, cuz he know what that will lead to. He wasn't stupid.
 
 
-**[Genesis 39:12](/bible/genesis/39#v12)**  *[[9:38](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=578s)]*
+**[Genesis 39:12](/bible/genesis/39#v12)**  *[[9:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=576s)]*
 
 > <sup>[12](/bible/genesis/39#v12)</sup> And she caught him by his garment, saying, Lie with me: and he left his garment in her hand, and fled, and got him out.
 
@@ -58,14 +58,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - So at that point Joseph gets locked up because she lied on him. So he gets locked up for this false accusation.
 
 
-**[Genesis 41:44](/bible/genesis/41#v44)**  *[[10:26](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=626s)]*
+**[Genesis 41:44](/bible/genesis/41#v44)**  *[[10:56](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=656s)]*
 
 > <sup>[44](/bible/genesis/41#v44)</sup> And Pharaoh said unto Joseph, I am Pharaoh, and without thee shall no man lift up his hand or foot in all the land of Egypt.
 
 - And Pharaoh said unto Joseph, I am Pharaoh: I put you second in command. You'll be the Vizier, the governor.
 
 
-**[Genesis 48:8-9](/bible/genesis/48#v8)**  *[[11:14](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=674s)]*
+**[Genesis 48:8-9](/bible/genesis/48#v8)**  *[[11:57](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=717s)]*
 
 > <sup>[8](/bible/genesis/48#v8)</sup> And Israel beheld Joseph’s sons, and said, Who are these?
 
@@ -78,7 +78,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - and I will bless them: He blessed them and made them part of the tribes.
 
 
-**[Exodus 2:21-22](/bible/exodus/2#v21)**  *[[12:45](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=765s)]*
+**[Exodus 2:21-22](/bible/exodus/2#v21)**  *[[13:04](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=784s)]*
 
 > <sup>[21](/bible/exodus/2#v21)</sup> And Moses was content to dwell with the man: and he gave Moses Zipporah his daughter.
 
@@ -89,14 +89,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - for he said, I have been a stranger in a strange land: Just like Joseph was a stranger in a strange land.
 
 
-**[Exodus 18:4](/bible/exodus/18#v4)**  *[[13:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=816s)]*
+**[Exodus 18:4](/bible/exodus/18#v4)**  *[[14:38](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=878s)]*
 
 > <sup>[4](/bible/exodus/18#v4)</sup> And the name of the other was Eliezer; for the God of my father, said he, was mine help, and delivered me from the sword of Pharaoh:
 
 - for the God of my father, said he, was mine help: So Gershom and Eliezer in a strange land, the same way Joseph had Ephraim and Manasseh in a strange land.
 
 
-**[Numbers 12:1](/bible/numbers/12#v1)**  *[[15:16](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=916s)]*
+**[Numbers 12:1](/bible/numbers/12#v1)**  *[[15:32](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=932s)]*
 
 > <sup>[1](/bible/numbers/12#v1)</sup> And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman.
 
@@ -107,7 +107,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - But Moses was already away from his people for 40 years. He was gone for 40 years. Now he's 80 years old, but she went to run her mouth.
 
 
-**[Genesis 49:22](/bible/genesis/49#v22)**  *[[17:01](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1021s)]*
+**[Genesis 49:22](/bible/genesis/49#v22)**  *[[17:19](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1039s)]*
 
 > <sup>[22](/bible/genesis/49#v22)</sup> Joseph is a fruitful bough, even a fruitful bough by a well; whose branches run over the wall:
 
@@ -118,7 +118,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - George Zimmerman's mom, Northern Kingdom. Shakira's mom, Northern Kingdom. Salma Hayek's mom, Northern Kingdom. You find numerous accounts of Northern Kingdom women marrying heathen men all the time.
 
 
-**[2 Samuel 5:11](/bible/2-samuel/5#v11)**  *[[18:37](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1117s)]*
+**[2 Samuel 5:11](/bible/2-samuel/5#v11)**  *[[18:44](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1124s)]*
 
 > <sup>[11](/bible/2-samuel/5#v11)</sup> And Hiram king of Tyre sent messengers to David, and cedar trees, and carpenters, and masons: and they built David an house.
 
@@ -127,14 +127,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - Now Hiram was a king of Tyre. The Tyrians are the Canaanites. Sidonians are Canaanites. Tyrians, Sidonians, Canaanites, all one. This guy Hiram was a king of the Tyrians, or the Sidonians.
 
 
-**[1 Kings 5:1](/bible/1-kings/5#v1)**  *[[19:26](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1166s)]*
+**[1 Kings 5:1](/bible/1-kings/5#v1)**  *[[19:43](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1183s)]*
 
 > <sup>[1](/bible/1-kings/5#v1)</sup> And Hiram king of Tyre sent his servants unto Solomon; for he had heard that they had anointed him king in the room of his father: for Hiram was ever a lover of David.
 
 - for Hiram was ever a lover of David: He loved David. He lived from David's death over into Solomon, and he helped Solomon as well.
 
 
-**[1 Kings 7:13-14](/bible/1-kings/7#v13)**  *[[21:50](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1310s)]*
+**[1 Kings 7:13-14](/bible/1-kings/7#v13)**  *[[22:03](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1323s)]*
 
 > <sup>[13](/bible/1-kings/7#v13)</sup> And king Solomon sent and fetched Hiram out of Tyre.
 
@@ -145,7 +145,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - and his father was a man of Tyre: So his mother was Northern Kingdom. So I'm showing you that Ephraim had a habit of mingling with the nations they were not supposed to mingle with, especially the sisters. They were not supposed to do that.
 
 
-**[1 Kings 11:1-3](/bible/1-kings/11#v1)**  *[[23:34](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1414s)]*
+**[1 Kings 11:1-3](/bible/1-kings/11#v1)**  *[[23:37](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1417s)]*
 
 > <sup>[1](/bible/1-kings/11#v1)</sup> But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites;
 
@@ -162,7 +162,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - And he had seven hundred wives, princesses, and three hundred concubines: How much is that? A thousand. Keep that number in mind. A thousand women, Solomon had a thousand women.
 
 
-*[[25:23](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1523s)]* Because the doctrine is that Song of Solomon was written by his woman. It says I am black. It's not Solomon saying he's black, it's his woman saying that she's black.
+*[[25:34](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1534s)]* Because the doctrine is that Song of Solomon was written by his woman. It says I am black. It's not Solomon saying he's black, it's his woman saying that she's black.
 
 **[Ecclesiastes 7:25-28](/bible/ecclesiastes/7#v25)**  *[[26:28](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1588s)]*
 
@@ -189,14 +189,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - but a woman among all those have I not found: All the thousand women he had were idiots. All of thousand was stupid. So how do they write Song of Solomon, being stupid?
 
 
-**[Song of Solomon 1:1](/bible/song-of-solomon/1#v1)**  *[[29:37](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1777s)]*
+**[Song of Solomon 1:1](/bible/song-of-solomon/1#v1)**  *[[30:29](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1829s)]*
 
 > <sup>[1](/bible/song-of-solomon/1#v1)</sup> The song of songs, which is Solomon’s.
 
 - The song of songs, which is Solomon's: The first one makes it very clear who song it is.
 
 
-**[1 Kings 4:32](/bible/1-kings/4#v32)**  *[[31:31](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1891s)]*
+**[1 Kings 4:32](/bible/1-kings/4#v32)**  *[[32:19](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1939s)]*
 
 > <sup>[32](/bible/1-kings/4#v32)</sup> And he spake three thousand proverbs: and his songs were a thousand and five.
 
@@ -205,7 +205,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - When you marry the nations, you gain relations with the other nations, because back then kings would seal alliances by marrying their daughters to each other.
 
 
-**[Sirach 47:19-20](/bible/sirach/47#v19)**  *[[32:24](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=1944s)]*
+**[Sirach 47:19-20](/bible/sirach/47#v19)**  *[[34:28](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2068s)]*
 
 > <sup>[19](/bible/sirach/47#v19)</sup> Thou didst bow thy loins unto women, and by thy body thou wast brought into subjection.
 
@@ -218,14 +218,14 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - so that thou broughtest wrath upon thy children: Wisdom is given to you for you to feed your people, not for yourself, but Solomon get it messed up. He was a selfish man. He didn't care about these people. That's why the kingdom was divided.
 
 
-**[1 Kings 14:21](/bible/1-kings/14#v21)**  *[[36:42](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2202s)]*
+**[1 Kings 14:21](/bible/1-kings/14#v21)**  *[[37:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2240s)]*
 
 > <sup>[21](/bible/1-kings/14#v21)</sup> And Rehoboam the son of Solomon reigned in Judah. Rehoboam was forty and one years old when he began to reign, and he reigned seventeen years in Jerusalem, the city which the Lord did choose out of all the tribes of Israel, to put his name there. And his mother’s name was Naamah an Ammonitess.
 
 - And his mother's name was Naamah an Ammonitess: But he was still the tribe of Judah. He was simple as hell.
 
 
-**[Jeremiah 50:17](/bible/jeremiah/50#v17)**  *[[38:18](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2298s)]*
+**[Jeremiah 50:17](/bible/jeremiah/50#v17)**  *[[38:25](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2305s)]*
 
 > <sup>[17](/bible/jeremiah/50#v17)</sup> Israel is a scattered sheep; the lions have driven him away: first the king of Assyria hath devoured him; and last this Nebuchadrezzar king of Babylon hath broken his bones.
 
@@ -236,7 +236,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - Imma show you that the treatment of our people was very vicious among these people. But Assyria was the worst.
 
 
-**[2 Kings 17:5-6](/bible/2-kings/17#v5)**  *[[39:13](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2353s)]*
+**[2 Kings 17:5-6](/bible/2-kings/17#v5)**  *[[39:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2360s)]*
 
 > <sup>[5](/bible/2-kings/17#v5)</sup> Then the king of Assyria came up throughout all the land, and went up to Samaria, and besieged it three years.
 
@@ -251,7 +251,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - and in the cities of the Medes: So they put Ephraim into the cities of the Medes, which would be upper Iran, north, northern Iran.
 
 
-**[2 Chronicles 30:1](/bible/2-chronicles/30#v1)**  *[[42:34](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2554s)]*
+**[2 Chronicles 30:1](/bible/2-chronicles/30#v1)**  *[[43:02](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2582s)]*
 
 > <sup>[1](/bible/2-chronicles/30#v1)</sup> And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of the Lord at Jerusalem, to keep the passover unto the Lord God of Israel.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 - The Most High gave him 15 more years of life.
 
 
-**[2 Chronicles 30:6-7](/bible/2-chronicles/30#v6)**  *[[45:02](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2702s)]*
+**[2 Chronicles 30:6-7](/bible/2-chronicles/30#v6)**  *[[45:25](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2725s)]*
 
 > <sup>[6](/bible/2-chronicles/30#v6)</sup> So the posts went with the letters from the king and his princes throughout all Israel and Judah, and according to the commandment of the king, saying, Ye children of Israel, turn again unto the Lord God of Abraham, Isaac, and Israel, and he will return to the remnant of you, that are escaped out of the hand of the kings of Assyria.
 
@@ -277,7 +277,7 @@ tags: ["IUIC in the ClassRoom", "africa-moors", "women"]
 
 <div class="reading">
 
-Reading from the Jewish Virtual Library, on the history of the Assyrians  *[[47:17](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2837s)]*
+Reading from the Jewish Virtual Library, on the history of the Assyrians  *[[48:15](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=2895s)]*
 
 > The Assyrians would force the people they conquer to migrate in large numbers to other areas of the Empire.
 
@@ -298,9 +298,9 @@ Reading from the Jewish Virtual Library, on the history of the Assyrians  *[[47:
 </div>
 
 
-*[[53:23](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3203s)]* You had Zimri, who Phinehas stabbed. He took the Midianite woman, and the plague took place. You had Samson, the Danite. That was his fault also.
+*[[54:03](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3243s)]* You had Zimri, who Phinehas stabbed. He took the Midianite woman, and the plague took place. You had Samson, the Danite. That was his fault also.
 
-**[Leviticus 24:10-11](/bible/leviticus/24#v10)**  *[[54:12](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3252s)]*
+**[Leviticus 24:10-11](/bible/leviticus/24#v10)**  *[[54:28](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3268s)]*
 
 > <sup>[10](/bible/leviticus/24#v10)</sup> And the son of an Israelitish woman, whose father was an Egyptian, went out among the children of Israel: and this son of the Israelitish woman and a man of Israel strove together in the camp;
 
@@ -311,7 +311,7 @@ Reading from the Jewish Virtual Library, on the history of the Assyrians  *[[47:
 - of the tribe of Dan: She was a Danite, just like Samson was.
 
 
-**[Leviticus 24:16](/bible/leviticus/24#v16)**  *[[55:50](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3350s)]*
+**[Leviticus 24:16](/bible/leviticus/24#v16)**  *[[55:55](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3355s)]*
 
 > <sup>[16](/bible/leviticus/24#v16)</sup> And he that blasphemeth the name of the Lord, he shall surely be put to death, and all the congregation shall certainly stone him: as well the stranger, as he that is born in the land, when he blasphemeth the name of the Lord, shall be put to death.
 
@@ -320,7 +320,7 @@ Reading from the Jewish Virtual Library, on the history of the Assyrians  *[[47:
 - So that Danite woman had an Egyptian child. Ephraim was known to do this.
 
 
-**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[56:37](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3397s)]*
+**[Ezekiel 20:32](/bible/ezekiel/20#v32)**  *[[57:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3440s)]*
 
 > <sup>[32](/bible/ezekiel/20#v32)</sup> And that which cometh into your mind shall not be at all, that ye say, We will be as the heathen, as the families of the countries, to serve wood and stone.
 
@@ -329,7 +329,7 @@ Reading from the Jewish Virtual Library, on the history of the Assyrians  *[[47:
 
 <div class="reading">
 
-Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3507s)]*
+Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3516s)]*
 
 > Ancient Assyrian policy was to deport defeated nations and lead them captive to other lands. This would destroy their sense of nationalism.
 
@@ -352,23 +352,23 @@ Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](
 </div>
 
 
-**[Hosea 9:14](/bible/hosea/9#v14)**  *[[1:02:47](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3767s)]*
+**[Hosea 9:14](/bible/hosea/9#v14)**  *[[1:03:01](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3781s)]*
 
 > <sup>[14](/bible/hosea/9#v14)</sup> Give them, O Lord: what wilt thou give? give them a miscarrying womb and dry breasts.
 
 - give them a miscarrying womb and dry breasts: Those children will not survive. When even Spaniards would lay with the native women, they didn't treat them right. And they were go in the field and work hard and drop their pregnant. Didn't care.
 
 
-**[Hosea 9:16](/bible/hosea/9#v16)**  *[[1:04:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3860s)]*
+**[Hosea 9:16](/bible/hosea/9#v16)**  *[[1:04:30](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=3870s)]*
 
 > <sup>[16](/bible/hosea/9#v16)</sup> Ephraim is smitten, their root is dried up, they shall bear no fruit: yea, though they bring forth, yet will I slay even the beloved fruit of their womb.
 
 - yet will I slay even the beloved fruit of their womb: I will kill their kids. Oftentimes they will take the babies and smash them against the stones. It was indiscriminate death over there on the side of the world.
 
 
-*[[1:10:28](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4228s)]* So where Assyria was conquered, it took what Assyria had. Same building, same hood, same ghetto, new landlords. The same practice of multiculturalism continued. They didn't change.
+*[[1:10:31](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4231s)]* So where Assyria was conquered, it took what Assyria had. Same building, same hood, same ghetto, new landlords. The same practice of multiculturalism continued. They didn't change.
 
-**[Ezra 9:1-2](/bible/ezra/9#v1)**  *[[1:11:14](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4274s)]*
+**[Ezra 9:1-2](/bible/ezra/9#v1)**  *[[1:11:55](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4315s)]*
 
 > <sup>[1](/bible/ezra/9#v1)</sup> Now when these things were done, the princes came to me, saying, The people of Israel, and the priests, and the Levites, have not separated themselves from the people of the lands, doing according to their abominations, even of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
 
@@ -379,14 +379,14 @@ Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](
 - so that the holy seed have mingled themselves with the people of those lands: Because Assyria ruled those lands, and Babylon ruled over those lands, and we mingle with them during those times.
 
 
-**[Ezra 9:12](/bible/ezra/9#v12)**  *[[1:13:43](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4423s)]*
+**[Ezra 9:12](/bible/ezra/9#v12)**  *[[1:13:32](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4412s)]*
 
 > <sup>[12](/bible/ezra/9#v12)</sup> Now therefore give not your daughters unto their sons, neither take their daughters unto your sons, nor seek their peace or their wealth for ever: that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever.
 
 - nor seek their peace or their wealth for ever: Don't mingle with them.
 
 
-**[Ezra 9:14](/bible/ezra/9#v14)**  *[[1:13:43](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4423s)]*
+**[Ezra 9:14](/bible/ezra/9#v14)**  *[[1:14:10](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4450s)]*
 
 > <sup>[14](/bible/ezra/9#v14)</sup> Should we again break thy commandments, and join in affinity with the people of these abominations? wouldest not thou be angry with us till thou hadst consumed us, so that there should be no remnant nor escaping?
 
@@ -395,7 +395,7 @@ Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](
 - wouldest not thou be angry with us till thou hadst consumed us: The answer is yes, they will piss him off.
 
 
-**[Ezra 10:3](/bible/ezra/10#v3)**  *[[1:14:30](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4470s)]*
+**[Ezra 10:3](/bible/ezra/10#v3)**  *[[1:15:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4520s)]*
 
 > <sup>[3](/bible/ezra/10#v3)</sup> Now therefore let us make a covenant with our God to put away all the wives, and such as are born of them, according to the counsel of my lord, and of those that tremble at the commandment of our God; and let it be done according to the law.
 
@@ -408,7 +408,7 @@ Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](
 - You got Jakes today saying you're a Manasseh, you're a bastard. Where is your records, genealogy from back then? Where is it? How do you know?
 
 
-**[Ezra 10:17-18](/bible/ezra/10#v17)**  *[[1:21:49](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4909s)]*
+**[Ezra 10:17-18](/bible/ezra/10#v17)**  *[[1:22:01](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=4921s)]*
 
 > <sup>[17](/bible/ezra/10#v17)</sup> And they made an end with all the men that had taken strange wives by the first day of the first month.
 
@@ -419,7 +419,7 @@ Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](
 - namely, of the sons of Jeshua the son of Jozadak: So Joshua, the same brother that helped Zerubbabel, his sons are guilty of this.
 
 
-**[1 Esdras 8:69-70](/bible/1-esdras/8#v69)**  *[[1:23:34](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5014s)]*
+**[1 Esdras 8:69-70](/bible/1-esdras/8#v69)**  *[[1:23:54](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5034s)]*
 
 > <sup>[69](/bible/1-esdras/8#v69)</sup> The nation of Israel, the princes, the priests and Levites, have not put away from them the strange people of the land, nor the pollutions of the Gentiles, to wit, of the Canaanites, Hittites, Pheresites, Jebusites, and the Moabites, Egyptians, and Edomites.
 
@@ -434,7 +434,7 @@ Reading from bible-history.com, on the archeology of ancient Assyria  *[[58:27](
 
 <div class="reading">
 
-Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 250  *[[1:25:59](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5159s)]*
+Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 250  *[[1:26:29](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5189s)]*
 
 > They certainly originated from somewhere. Current studies indicate multiracial origins for the Indians of the Americas.
 
@@ -457,23 +457,23 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 </div>
 
 
-*[[1:34:16](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5656s)]* It's a low self-esteem doctrine, and dumb men coming supporting it. Our people are diverse in features. We have five different mothers. People don't understand that. What did Jacob's wives look like? And he had two heathen maidservants. We don't know. Five different mothers, if you include Joseph's wife. Remnants of Ephraim returned with Judah during exile and stay with us.
+*[[1:34:30](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5670s)]* It's a low self-esteem doctrine, and dumb men coming supporting it. Our people are diverse in features. We have five different mothers. People don't understand that. What did Jacob's wives look like? And he had two heathen maidservants. We don't know. Five different mothers, if you include Joseph's wife. Remnants of Ephraim returned with Judah during exile and stay with us.
 
-**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[1:35:57](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5757s)]*
+**[Nehemiah 9:2](/bible/nehemiah/9#v2)**  *[[1:36:07](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5767s)]*
 
 > <sup>[2](/bible/nehemiah/9#v2)</sup> And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.
 
 - And the seed of Israel separated themselves from all strangers: They were contemporaries. They're on the same exact time. Nehemiah was the physical advisor, Ezra was a spiritual advisor.
 
 
-**[Nehemiah 10:29](/bible/nehemiah/10#v29)**  *[[1:36:47](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5807s)]*
+**[Nehemiah 10:29](/bible/nehemiah/10#v29)**  *[[1:36:53](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5813s)]*
 
 > <sup>[29](/bible/nehemiah/10#v29)</sup> They clave to their brethren, their nobles, and entered into a curse, and into an oath, to walk in God’s law, which was given by Moses the servant of God, and to observe and do all the commandments of the Lord our Lord, and his judgments and his statutes;
 
 - They clave to their brethren: Stuck to their own. They gained nationalism, a sense of nationalism that was destroyed during the Assyrian and Babylonian captivity. They stuck to their own kind.
 
 
-**[Nehemiah 13:3-4](/bible/nehemiah/13#v3)**  *[[1:37:35](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5855s)]*
+**[Nehemiah 13:3-4](/bible/nehemiah/13#v3)**  *[[1:37:40](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5860s)]*
 
 > <sup>[3](/bible/nehemiah/13#v3)</sup> Now it came to pass, when they had heard the law, that they separated from Israel all the mixed multitude.
 
@@ -484,7 +484,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 - was allied unto Tobiah: He was friends with an Ammonite who hated our guts. Eliashib was friends, or an ally, with Tobiah the Ammonite, who was friends with Sanballat the Horonite, who was trying to kill Nehemiah.
 
 
-**[Nehemiah 13:24-26](/bible/nehemiah/13#v24)**  *[[1:38:26](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5906s)]*
+**[Nehemiah 13:24-26](/bible/nehemiah/13#v24)**  *[[1:38:49](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=5929s)]*
 
 > <sup>[24](/bible/nehemiah/13#v24)</sup> And their children spake half in the speech of Ashdod, and could not speak in the Jews’ language, but according to the language of each people.
 
@@ -501,21 +501,21 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 - nevertheless even him did outlandish women cause to sin: Women who were outside of our land are called outlandish women.
 
 
-**[Nehemiah 13:28](/bible/nehemiah/13#v28)**  *[[1:40:01](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6001s)]*
+**[Nehemiah 13:28](/bible/nehemiah/13#v28)**  *[[1:40:07](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6007s)]*
 
 > <sup>[28](/bible/nehemiah/13#v28)</sup> And one of the sons of Joiada, the son of Eliashib the high priest, was son in law to Sanballat the Horonite: therefore I chased him from me.
 
 - therefore I chased him from me: He chased that dude. So Nehemiah was beating people up and chasing him out. Nehemiah did not play games.
 
 
-**[Esther 2:10](/bible/esther/2#v10)**  *[[1:41:45](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6105s)]*
+**[Esther 2:10](/bible/esther/2#v10)**  *[[1:41:53](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6113s)]*
 
 > <sup>[10](/bible/esther/2#v10)</sup> Esther had not shewed her people nor her kindred: for Mordecai had charged her that she should not shew it.
 
 - Esther had not shewed her people nor her kindred: So Esther had the kind of features that she was ambiguous in the face. So she did not look like a Jew, she looked like something else. Showing you that Esther had diverse features. Because our people were diverse in features even then. We had five different women as our mothers. Rachel, Leah had handmaids. They were concubines. Those are not Hebrew women.
 
 
-**[Judith 10:19](/bible/judith/10#v19)**  *[[1:43:29](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6209s)]*
+**[Judith 10:19](/bible/judith/10#v19)**  *[[1:44:08](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6248s)]*
 
 > <sup>[19](/bible/judith/10#v19)</sup> And they wondered at her beauty, and admired the children of Israel because of her, and every one said to his neighbour, Who would despise this people, that have among them such women? surely it is not good that one man of them be left, who being let go might deceive the whole earth.
 
@@ -526,7 +526,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 
 <div class="reading">
 
-Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman  *[[1:45:06](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6306s)]*
+Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman  *[[1:45:41](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6341s)]*
 
 > Some of the old people of Yucatan say that they have heard from their ancestors that this land was occupied by a race of people who came from the east and whom God had delivered by opening 12 paths to the sea. If this were true, it necessarily follows that all the inhabitants of the Indies are descendants of the Jews.
 
@@ -553,7 +553,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 
 <div class="reading">
 
-Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 170  *[[1:50:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6620s)]*
+Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 170  *[[1:51:05](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6665s)]*
 
 > In his own writings Dr. Cyrus Gordon elaborates on a stone found in Paraiba, Brazil, in 1872.
 
@@ -566,7 +566,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 </div>
 
 
-**[2 Esdras 13:40](/bible/2-esdras/13#v40)**  *[[1:53:13](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6793s)]*
+**[2 Esdras 13:40](/bible/2-esdras/13#v40)**  *[[1:53:29](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6809s)]*
 
 > <sup>[40](/bible/2-esdras/13#v40)</sup> Those are the ten tribes, which were carried away prisoners out of their own land in the time of Osea the king, whom Salmanasar the king of Assyria led away captive, and he carried them over the waters, and so came they into another land.
 
@@ -575,7 +575,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 
 <div class="reading">
 
-Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 170  *[[1:55:08](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6908s)]*
+Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 170  *[[1:54:58](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=6898s)]*
 
 > We voyage with ten ships, and we're at sea together two years around Africa. So we have come here, twelve men and three women, into "Island of Iron." Dr. Gordon believes the voyage began in 534 BC and ended in Brazil in 531 BC.
 
@@ -586,7 +586,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 </div>
 
 
-**[2 Esdras 13:44-45](/bible/2-esdras/13#v44)**  *[[1:59:26](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7166s)]*
+**[2 Esdras 13:44-45](/bible/2-esdras/13#v44)**  *[[2:00:10](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7210s)]*
 
 > <sup>[44](/bible/2-esdras/13#v44)</sup> For the most High then shewed signs for them, and held still the flood, till they were passed over.
 
@@ -599,7 +599,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 
 <div class="reading">
 
-Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 171  *[[2:01:17](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7277s)]*
+Reading from *Ancient American Indians: Their Origins, Civilizations and Old World Connections* by Paul and Millie Cheesman, p. 171  *[[2:01:27](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7287s)]*
 
 > It is interesting to note the word for iron in most Semitic languages is barzel.
 
@@ -608,9 +608,9 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 </div>
 
 
-*[[2:01:17](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7277s)]* So why is Brazil called Brazil?
+*[[2:02:17](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7337s)]* So why is Brazil called Brazil?
 
-**[Deuteronomy 33:24-25](/bible/deuteronomy/33#v24)**  *[[2:02:31](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7351s)]*
+**[Deuteronomy 33:24-25](/bible/deuteronomy/33#v24)**  *[[2:02:57](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7377s)]*
 
 > <sup>[24](/bible/deuteronomy/33#v24)</sup> And of Asher he said, Let Asher be blessed with children; let him be acceptable to his brethren, and let him dip his foot in oil.
 
@@ -621,14 +621,14 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 - Thy shoes shall be iron and brass: That is Brazil.
 
 
-**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[2:03:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7416s)]*
+**[1 Maccabees 1:1](/bible/1-maccabees/1#v1)**  *[[2:04:11](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7451s)]*
 
 > <sup>[1](/bible/1-maccabees/1#v1)</sup> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,
 
 - that he reigned in his stead, the first over Greece: First king over Greece. Daniel prophesied up in Daniel 8 verse 20 and 21.
 
 
-**[1 Maccabees 1:6](/bible/1-maccabees/1#v6)**  *[[2:04:39](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7479s)]*
+**[1 Maccabees 1:6](/bible/1-maccabees/1#v6)**  *[[2:05:05](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7505s)]*
 
 > <sup>[6](/bible/1-maccabees/1#v6)</sup> Wherefore he called his servants, such as were honourable, and had been brought up with him from his youth, and parted his kingdom among them, while he was yet alive.
 
@@ -637,7 +637,7 @@ Reading from *Ancient American Indians: Their Origins, Civilizations and Old Wor
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:05:29](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7529s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:05:55](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7555s)]*
 
 > In the year 331 Alexander the Great defeated the Persian Emperor Darius at the Battle of Gaugamela, correctly spelled Arbela. A new master emerged on the world stage and transformed the history and culture of three continents. However, Alexander died in the prime of his life at the age of 32.
 
@@ -663,7 +663,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:05:29
 - that all should be one people: Same as the Assyrians.
 
 
-**[1 Maccabees 1:49](/bible/1-maccabees/1#v49)**  *[[2:08:45](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7725s)]*
+**[1 Maccabees 1:49](/bible/1-maccabees/1#v49)**  *[[2:08:56](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7736s)]*
 
 > <sup>[49](/bible/1-maccabees/1#v49)</sup> To the end they might forget the law, and change all the ordinances.
 
@@ -672,7 +672,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:05:29
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:08:45](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7725s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:10:20](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7820s)]*
 
 > When Antiochus IV Epiphanes usurped the throne in Syria, 175 to 163 BC, he entertained the thought of uniting Alexander's empire.
 
@@ -689,14 +689,14 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:08:45
 </div>
 
 
-**[2 Maccabees 4:7](/bible/2-maccabees/4#v7)**  *[[2:11:25](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7885s)]*
+**[2 Maccabees 4:7](/bible/2-maccabees/4#v7)**  *[[2:12:15](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=7935s)]*
 
 > <sup>[7](/bible/2-maccabees/4#v7)</sup> But after the death of Seleucus, when Antiochus, called Epiphanes, took the kingdom, Jason the brother of Onias laboured underhand to be high priest,
 
 - Jason the brother of Onias laboured underhand to be high priest: Jason, brother of a high priest named Onias, Levite. And he wanted to be a high priest, and he sold his soul among the souls of his own people to gain that position over his brother.
 
 
-**[2 Maccabees 4:13-16](/bible/2-maccabees/4#v13)**  *[[2:14:05](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8045s)]*
+**[2 Maccabees 4:13-16](/bible/2-maccabees/4#v13)**  *[[2:14:34](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8074s)]*
 
 > <sup>[13](/bible/2-maccabees/4#v13)</sup> Now such was the height of Greek fashions, and increase of heathenish manners, through the exceeding profaneness of Jason, that ungodly wretch, and no high priest;
 
@@ -719,7 +719,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 83  *[[2:08:45
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 123  *[[2:16:27](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8187s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 123  *[[2:17:08](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8228s)]*
 
 > Some of the Jews of Guinea don't remember their original nationality. This deplorable ignorance is attributed to various causes.
 
@@ -738,7 +738,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 123  *[[2:16:2
 </div>
 
 
-**[Psalms 106:35](/bible/psalms/106#v35)**  *[[2:21:05](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8465s)]*
+**[Psalms 106:35](/bible/psalms/106#v35)**  *[[2:21:34](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8494s)]*
 
 > <sup>[35](/bible/psalms/106#v35)</sup> But were mingled among the heathen, and learned their works.
 
@@ -747,7 +747,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 123  *[[2:16:2
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, pp. 28-29 and 107-109  *[[2:22:05](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8525s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, pp. 28-29 and 107-109  *[[2:22:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=8556s)]*
 
 > The Phoenicians spoke a Hamitic-Semitic language so closely allied to the Hebrew that the Phoenician and Hebrew, through different dialects, may practically be regarded as the same language.
 
@@ -774,7 +774,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, pp. 28-29 and 107
 
 <div class="reading">
 
-Reading from *Nature Knows No Color-Line* by J. A. Rogers, p. 55  *[[2:32:51](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9171s)]*
+Reading from *Nature Knows No Color-Line* by J. A. Rogers, p. 55  *[[2:33:14](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9194s)]*
 
 > Racial intermixture in Spain and Portugal. While white Vandals were pouring into Africa in the fourth and fifth centuries, Africans continue to arrive in southern Europe chiefly as slaves. But in 711 AD they came in as conquerors.
 
@@ -789,7 +789,7 @@ Reading from *Nature Knows No Color-Line* by J. A. Rogers, p. 55  *[[2:32:51](ht
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 109  *[[2:34:42](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9282s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 109  *[[2:35:23](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9323s)]*
 
 > Here is a vivid account of the conquering Moors described by a writer who sympathized with Christian Spain: The reins of their horses were as fire, their faces black as pitch, their eyes shone like burning candles.
 
@@ -800,7 +800,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, p. 109  *[[2:34:4
 
 <div class="reading">
 
-Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, pp. 115-117  *[[2:37:17](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9437s)]*
+Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, pp. 115-117  *[[2:38:29](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9509s)]*
 
 > It is estimated that over 100,000 Jews departed from Spain and Portugal during the persecutions and the expulsion. Some of the Jews went to northern Europe, Italy and Turkey, but most of them went to Muslim countries of northern and western Africa. These black Jews would naturally go to African countries.
 
@@ -813,7 +813,7 @@ Reading from *From Babylon to Timbuktu* by Rudolph R. Windsor, pp. 115-117  *[[2
 </div>
 
 
-**[Jeremiah 12:9](/bible/jeremiah/12#v9)**  *[[2:43:21](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9801s)]*
+**[Jeremiah 12:9](/bible/jeremiah/12#v9)**  *[[2:44:18](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=9858s)]*
 
 > <sup>[9](/bible/jeremiah/12#v9)</sup> Mine heritage is unto me as a speckled bird, the birds round about are against her; come ye, assemble all the beasts of the field, come to devour.
 
@@ -844,11 +844,11 @@ Strong's Hebrew dictionary
 </div>
 
 
-*[[2:48:21](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=10101s)]* You had a movie called Imitation of Life, 1934 version, 1960 version. This is a black woman, Fredi Washington. She said I am black, I'm proud to be black, I don't hide it. She married a black man as well. Speckled bird. Sidney Poitier: we must all look like him. We must all be him to be Jake. Sidney Poitier, his daughter, I guess she failed the test. Her hair is fine, her skin is lighter. I guess she ain't Jake. In the kingdom she's not gonna look like that. They're not gonna look like that.
+*[[2:48:50](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=10130s)]* You had a movie called Imitation of Life, 1934 version, 1960 version. This is a black woman, Fredi Washington. She said I am black, I'm proud to be black, I don't hide it. She married a black man as well. Speckled bird. Sidney Poitier: we must all look like him. We must all be him to be Jake. Sidney Poitier, his daughter, I guess she failed the test. Her hair is fine, her skin is lighter. I guess she ain't Jake. In the kingdom she's not gonna look like that. They're not gonna look like that.
 
 <div class="reading">
 
-Reading from Wikipedia, "Blanqueamiento"  *[[3:02:44](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=10964s)]*
+Reading from Wikipedia, "Blanqueamiento"  *[[3:04:21](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11061s)]*
 
 > Blanqueamiento policies emerged in the aftermath of the abolition era and in the beginning of Brazil's First Republic. Brazil executed public measures to increase European immigration, where more than 1 million Europeans arrived in Sao Paulo between 1890 and 1914.
 
@@ -863,7 +863,7 @@ Reading from Wikipedia, "Blanqueamiento"  *[[3:02:44](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from Cathleen D. Cahill, "You Think It Strange That I Can Love an Indian: Native Men, White Women, and Marriage in the Indian Service"  *[[3:08:52](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11332s)]*
+Reading from Cathleen D. Cahill, "You Think It Strange That I Can Love an Indian: Native Men, White Women, and Marriage in the Indian Service"  *[[3:08:54](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11334s)]*
 
 > The history of intermarriage between whites and American Indians is a half-told tale.
 
@@ -882,7 +882,7 @@ Reading from Cathleen D. Cahill, "You Think It Strange That I Can Love an Indian
 </div>
 
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:13:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11616s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[3:13:23](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11603s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -891,7 +891,7 @@ Reading from Cathleen D. Cahill, "You Think It Strange That I Can Love an Indian
 
 <div class="reading">
 
-Reading from the Willie Lynch letter, pp. 8-9  *[[3:13:36](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11616s)]*
+Reading from the Willie Lynch letter, pp. 8-9  *[[3:13:56](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=11636s)]*
 
 > I have outlined a number of differences among the slaves, and I take these differences and make them bigger. I use fear, distrust and envy for control purposes. These methods have worked on my modest plantation in the West Indies and it will work throughout the South.
 
@@ -921,7 +921,7 @@ Reading from Wikipedia, "Afro-Germans"  *[[3:15:19](https://www.youtube.com/watc
 </div>
 
 
-**[Jeremiah 48:11](/bible/jeremiah/48#v11)**  *[[3:20:31](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=12031s)]*
+**[Jeremiah 48:11](/bible/jeremiah/48#v11)**  *[[3:20:50](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=12050s)]*
 
 > <sup>[11](/bible/jeremiah/48#v11)</sup> Moab hath been at ease from his youth, and he hath settled on his lees, and hath not been emptied from vessel to vessel, neither hath he gone into captivity: therefore his taste remained in him, and his scent is not changed.
 
@@ -930,7 +930,7 @@ Reading from Wikipedia, "Afro-Germans"  *[[3:15:19](https://www.youtube.com/watc
 - therefore his taste remained in him, and his scent is not changed: You take orange juice and you have apple juice, and you pour some of that orange juice into that, usually it's not gonna be fully apple juice. You taste a bit of the apple juice, but it's still mingled. So Israel likewise. But amongst us you have mixtures. You have us looking diverse.
 
 
-**[Sirach 3:24](/bible/sirach/3#v24)**  *[[3:22:56](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=12176s)]*
+**[Sirach 3:24](/bible/sirach/3#v24)**  *[[3:23:12](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=12192s)]*
 
 > <sup>[24](/bible/sirach/3#v24)</sup> For many are deceived by their own vain opinion; and an evil suspicion hath overthrown their judgment.
 
@@ -953,7 +953,7 @@ Reading from Wikipedia, "Afro-Germans"  *[[3:15:19](https://www.youtube.com/watc
 
 ## In Closing
 
-*[[3:23:56](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=12236s)]* You can't escape numerous examples. All right, so I'm gonna end on that. Shalom.
+*[[3:24:27](https://www.youtube.com/watch?v=Pd1QQCdV0ws&t=12267s)]* You can't escape numerous examples. All right, so I'm gonna end on that. Shalom.
 
 ---
 

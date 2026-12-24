@@ -21,7 +21,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 
 ## Scriptures Opened
 
-**[Exodus 22:16](/bible/exodus/22#v16)**  *[[3:33](https://www.youtube.com/watch?v=dCk9NaScR8A&t=213s)]*
+**[Exodus 22:16](/bible/exodus/22#v16)**  *[[3:50](https://www.youtube.com/watch?v=dCk9NaScR8A&t=230s)]*
 
 > <sup>[16](/bible/exodus/22#v16)</sup> And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife.
 
@@ -30,7 +30,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - That's why when I was young, when girls would disappear and go down south for long periods of time, we found out later that they got pregnant. We said, oh, that's why they went down south. Down south was the safety hub to hide your indiscretions, because the parents up north did not want to be embarrassed.
 
 
-**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[5:20](https://www.youtube.com/watch?v=dCk9NaScR8A&t=320s)]*
+**[Deuteronomy 22:28-29](/bible/deuteronomy/22#v28)**  *[[5:23](https://www.youtube.com/watch?v=dCk9NaScR8A&t=323s)]*
 
 > <sup>[28](/bible/deuteronomy/22#v28)</sup> If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 
@@ -45,16 +45,16 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - because he hath humbled her, he may not put her away all his days: That was the next judgment. Not only did you have to pay fifty shekels, which is about $450, you could not put her away all your days. There's nothing she could do. Now you better pray she wasn't a demon. There's nothing she could do for you to put her away, nothing. So why don't the BHI, the Black Hebrew Israelites, who practice allegedly all these sexual indiscretions out there, why don't they apply that law? You got to give the damsel's father fifty shekels and you may not put her away all your days. They don't believe in the Bible, a lot of them. I'd say about eight out of ten of them are not sincere. I won't say all; I'll say about eight out of ten of them are not sincere. All that polygamy stuff is garbage, 'cause they pass women around. That's why they don't want to get the paperwork.
 
 
-*[[7:03](https://www.youtube.com/watch?v=dCk9NaScR8A&t=423s)]* So let's discuss the importance of proving a friend. Proving a friend and trying spirits is the same thing. Say it again: proving a friend and trying spirits is the same thing.
+*[[7:28](https://www.youtube.com/watch?v=dCk9NaScR8A&t=448s)]* So let's discuss the importance of proving a friend. Proving a friend and trying spirits is the same thing. Say it again: proving a friend and trying spirits is the same thing.
 
-**[Sirach 6:7](/bible/sirach/6#v7)**  *[[7:57](https://www.youtube.com/watch?v=dCk9NaScR8A&t=477s)]*
+**[Sirach 6:7](/bible/sirach/6#v7)**  *[[7:54](https://www.youtube.com/watch?v=dCk9NaScR8A&t=474s)]*
 
 > <sup>[7](/bible/sirach/6#v7)</sup> If thou wouldest get a friend, prove him first, and be not hasty to credit him.
 
 - If thou wouldest get a friend, prove him first: You brothers, you want a friend, you better prove him. Sisters, you want a friend, you better prove her. The same principles that apply for a platonic relationship also apply for a romantic relationship involving marriage. Prove him, prove her, prove them. It's the same principle.
 
 
-**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[7:57](https://www.youtube.com/watch?v=dCk9NaScR8A&t=477s)]*
+**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[7:54](https://www.youtube.com/watch?v=dCk9NaScR8A&t=474s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -71,23 +71,23 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - and even now already is it in the world: So John was explaining to us that spirit of Antichrist is already in the world at his time. So just like you got to try spirits to prove whether or not they are false prophets, you got to do the same principles for a platonic or romantic relationship as it is with a so-called prophet. You got to try them; you must prove them.
 
 
-**[Sirach 6:7](/bible/sirach/6#v7)**  *[[9:41](https://www.youtube.com/watch?v=dCk9NaScR8A&t=581s)]*
+**[Sirach 6:7](/bible/sirach/6#v7)**  *[[7:54](https://www.youtube.com/watch?v=dCk9NaScR8A&t=474s)]*
 
 > <sup>[7](/bible/sirach/6#v7)</sup> If thou wouldest get a friend, prove him first, and be not hasty to credit him.
 
 - If thou wouldest get a friend, prove him first: And you know why you got to prove and try them? Who knows why you got to prove these spirits, try these spirits? Why do you got to prove a friend? People lie. People lie, so you gotta try them.
 
 
-*[[10:30](https://www.youtube.com/watch?v=dCk9NaScR8A&t=630s)]* Let me tell you men and you women something: everybody puts on an act when it comes to relationships.
+*[[11:16](https://www.youtube.com/watch?v=dCk9NaScR8A&t=676s)]* Let me tell you men and you women something: everybody puts on an act when it comes to relationships.
 
-**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[10:30](https://www.youtube.com/watch?v=dCk9NaScR8A&t=630s)]*
+**[2 Corinthians 6:14](/bible/2-corinthians/6#v14)**  *[[11:52](https://www.youtube.com/watch?v=dCk9NaScR8A&t=712s)]*
 
 > <sup>[14](/bible/2-corinthians/6#v14)</sup> Be ye not unequally yoked together with unbelievers: for what fellowship hath righteousness with unrighteousness? and what communion hath light with darkness?
 
 - Be ye not unequally yoked together with unbelievers: I hope you sisters understand. Some brothers come in the doors, not that they believe, but they look at the videos and they go, wow, sisters at IUIC is lovely, I want to get one of them. And a sister sitting there, and she wants a good revolutionary man, but you find out he's not revolutionary at all. He's a dud, he's a lump on a log. You get with him, he has no inspiration to go to camp. Now sister, you stuck with that lump on a log.
 
 
-**[Sirach 37:12](/bible/sirach/37#v12)**  *[[13:23](https://www.youtube.com/watch?v=dCk9NaScR8A&t=803s)]*
+**[Sirach 37:12](/bible/sirach/37#v12)**  *[[13:42](https://www.youtube.com/watch?v=dCk9NaScR8A&t=822s)]*
 
 > <sup>[12](/bible/sirach/37#v12)</sup> But be continually with a godly man, whom thou knowest to keep the commandments of the Lord, whose mind is according to thy mind, and will sorrow with thee, if thou shalt miscarry.
 
@@ -145,11 +145,11 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - for as he is, so shall his neighbour be also: As I said, I want you to understand, although it's written for a platonic friendship, the guidelines are the same for a romantic marriage relationship. It's the same principles. So you wanna meditate on what we just went over, so that way when you meet somebody you have an interest in, you'll be able to do that.
 
 
-*[[32:13](https://www.youtube.com/watch?v=dCk9NaScR8A&t=1933s)]* **Mania love** — I want to talk about a certain type of love. It's called, write this down, mania love. Mania love, sisters and brothers, in case you didn't know, is an obsessive love. It's a paranoid love, it's a tainted love. It leaves the spouse into a type of madness brought on by psychological imbalance. The signs that this person was crazy has always been there, but you did one of two things: you either a, did not prove the person thoroughly. Let's get married in three months. Three months, you know you can hold yourself together in three months. So either didn't prove the person thoroughly, or you ignored all the warning signs. You saw that when you talked to him, he had that switch in the face. Those are crazy signs. His hands start to tremble when you talk to him, like he want to bust you in the face but he's holding himself. These are little signs.
+*[[32:57](https://www.youtube.com/watch?v=dCk9NaScR8A&t=1977s)]* **Mania love** — I want to talk about a certain type of love. It's called, write this down, mania love. Mania love, sisters and brothers, in case you didn't know, is an obsessive love. It's a paranoid love, it's a tainted love. It leaves the spouse into a type of madness brought on by psychological imbalance. The signs that this person was crazy has always been there, but you did one of two things: you either a, did not prove the person thoroughly. Let's get married in three months. Three months, you know you can hold yourself together in three months. So either didn't prove the person thoroughly, or you ignored all the warning signs. You saw that when you talked to him, he had that switch in the face. Those are crazy signs. His hands start to tremble when you talk to him, like he want to bust you in the face but he's holding himself. These are little signs.
 
-*[[34:01](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2041s)]* I'm gonna show y'all the video that occurred to a young lady back, I believe was 2012. Her name was Deanna Cook. Her case changed the entire 9-1-1 system. A woman named Deanna Cook, a sister, she married a young man named Delvecchio Patrick. You know how some of these women are, they so hard up and desperate: I can change him, and he loves me, I can change him. She didn't want to give him up because he was cute, his hair was fried and laid to the side. She liked that thing. He was fashionable.
+*[[34:44](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2084s)]* I'm gonna show y'all the video that occurred to a young lady back, I believe was 2012. Her name was Deanna Cook. Her case changed the entire 9-1-1 system. A woman named Deanna Cook, a sister, she married a young man named Delvecchio Patrick. You know how some of these women are, they so hard up and desperate: I can change him, and he loves me, I can change him. She didn't want to give him up because he was cute, his hair was fried and laid to the side. She liked that thing. He was fashionable.
 
-**[Sirach 11:2](/bible/sirach/11#v2)**  *[[35:36](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2136s)]*
+**[Sirach 11:2](/bible/sirach/11#v2)**  *[[36:07](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2167s)]*
 
 > <sup>[2](/bible/sirach/11#v2)</sup> Commend not a man for his beauty; neither abhor a man for his outward appearance.
 
@@ -160,9 +160,9 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 
 *[[36:35](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2195s)]* **In The News: Fox 4 report, "Chilling 911": the murder trial of Delvecchio Patrick, who killed his ex-wife Deanna Cook while she was on the phone with 911** — So hard for that. Okay, volatile relationship, crazy obsessive. They had already been divorced. When you watched the whole thing, he would follow her to work, he'd be outside her house; he stalked her 'cause he thought she was messing with somebody else. Remember, I'm saying they were already divorced. That crazy obsessive person, there's nothing you could do.
 
-*[[41:12](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2472s)]* **In The News: "9-1-1 murder trial, day one": the same case** — Volatile relationships, beware of. Okay, when you start a relationship and you're already fussing and fighting, no, no, that's not for you. That's not for you. The dispatcher was very nonchalant. You ever hear the expression about the boy who cried wolf? She had called so many times people got immune to it. You know, it's the same woman calling about a husband outside the house again. But this time it was serious and nobody took it serious. Also they didn't have a tracking system back then, and they didn't let the police listen or give them the urgency of the 9-1-1 call. So when a cop went to the house, she just looked in the window and didn't see anything, but everything was happening upstairs. That's to let us know the importance of proving a friend. You don't want that crazy obsessed person. When you go to the police you get an order of protection, a restraining order. Listen, the cops are not there 24/7. Most of the women get jacked up by the time the cops get there.
+*[[41:14](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2474s)]* **In The News: "9-1-1 murder trial, day one": the same case** — Volatile relationships, beware of. Okay, when you start a relationship and you're already fussing and fighting, no, no, that's not for you. That's not for you. The dispatcher was very nonchalant. You ever hear the expression about the boy who cried wolf? She had called so many times people got immune to it. You know, it's the same woman calling about a husband outside the house again. But this time it was serious and nobody took it serious. Also they didn't have a tracking system back then, and they didn't let the police listen or give them the urgency of the 9-1-1 call. So when a cop went to the house, she just looked in the window and didn't see anything, but everything was happening upstairs. That's to let us know the importance of proving a friend. You don't want that crazy obsessed person. When you go to the police you get an order of protection, a restraining order. Listen, the cops are not there 24/7. Most of the women get jacked up by the time the cops get there.
 
-**[Sirach 3:24](/bible/sirach/3#v24)**  *[[46:05](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2765s)]*
+**[Sirach 3:24](/bible/sirach/3#v24)**  *[[46:02](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2762s)]*
 
 > <sup>[24](/bible/sirach/3#v24)</sup> For many are deceived by their own vain opinion; and an evil suspicion hath overthrown their judgment.
 
@@ -171,7 +171,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - and an evil suspicion hath overthrown their judgment: When you got that manic obsessive lover, always got an evil suspicion about you. I hope you sisters are listening good. I really, really do.
 
 
-**[Proverbs 22:24](/bible/proverbs/22#v24)**  *[[47:52](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2872s)]*
+**[Proverbs 22:24](/bible/proverbs/22#v24)**  *[[47:57](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2877s)]*
 
 > <sup>[24](/bible/proverbs/22#v24)</sup> Make no friendship with an angry man; and with a furious man thou shalt not go:
 
@@ -180,21 +180,21 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - and with a furious man thou shalt not go: Now this is the Lord speaking here.
 
 
-**[Proverbs 14:17](/bible/proverbs/14#v17)**  *[[47:52](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2872s)]*
+**[Proverbs 14:17](/bible/proverbs/14#v17)**  *[[48:40](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2920s)]*
 
 > <sup>[17](/bible/proverbs/14#v17)</sup> He that is soon angry dealeth foolishly: and a man of wicked devices is hated.
 
 - He that is soon angry dealeth foolishly: You gotta watch out for the brothers that soon angry.
 
 
-**[Proverbs 29:22](/bible/proverbs/29#v22)**  *[[48:51](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2931s)]*
+**[Proverbs 29:22](/bible/proverbs/29#v22)**  *[[49:12](https://www.youtube.com/watch?v=dCk9NaScR8A&t=2952s)]*
 
 > <sup>[22](/bible/proverbs/29#v22)</sup> An angry man stirreth up strife, and a furious man aboundeth in transgression.
 
 - An angry man stirreth up strife: Sisters, you ever notice some brothers, they will start an argument for no reason? What are we arguing about? He just walked through the door, he mad about something you did, he brings it up. Watch these crazy people. Take your time. Take your time.
 
 
-**[Proverbs 6:12-13](/bible/proverbs/6#v12)**  *[[50:32](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3032s)]*
+**[Proverbs 6:12-13](/bible/proverbs/6#v12)**  *[[51:05](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3065s)]*
 
 > <sup>[12](/bible/proverbs/6#v12)</sup> A naughty person, a wicked man, walketh with a froward mouth.
 
@@ -207,7 +207,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - he teacheth with his fingers: He's teaching you a lesson, right upside your head. I'm gonna teach you something; that's what he's doing. The Bible said that's a wicked man, a naughty person, and some sisters unfortunately get hooked up with people like that. The only advice we can give you: you get a dude like that, you're gonna separate. Don't stay. If you stay in the same city with a dude like that, my advice, 'cause y'all grown, you women grown: leave, someplace else where nobody knows your name. I'm telling you sisters, you gotta watch these crazy Hebrews out there.
 
 
-*[[53:02](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3182s)]* You sisters that call or email or come up to the table and say, is it okay if I talk to another brother that's not in IUIC: all we can do is suggest and give our advice. Our suggestion is that you not do that, 'cause you don't know what you're gonna get involved with.
+*[[53:32](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3212s)]* You sisters that call or email or come up to the table and say, is it okay if I talk to another brother that's not in IUIC: all we can do is suggest and give our advice. Our suggestion is that you not do that, 'cause you don't know what you're gonna get involved with.
 
 **[Sirach 28:11](/bible/sirach/28#v11)**  *[[54:50](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3290s)]*
 
@@ -218,14 +218,14 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - and an hasty fighting sheddeth blood: That's what we saw on the video, on the case, and that's what happens in some marriages, some relationships.
 
 
-**[James 4:2](/bible/james/4#v2)**  *[[55:33](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3333s)]*
+**[James 4:2](/bible/james/4#v2)**  *[[56:05](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3365s)]*
 
 > <sup>[2](/bible/james/4#v2)</sup> Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not.
 
 - ye kill, and desire to have: When it says kill, it's going into hate. The first emotional thought is what? Hate.
 
 
-**[Matthew 5:21-22](/bible/matthew/5#v21)**  *[[56:28](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3388s)]*
+**[Matthew 5:21-22](/bible/matthew/5#v21)**  *[[56:46](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3406s)]*
 
 > <sup>[21](/bible/matthew/5#v21)</sup> Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:
 
@@ -240,7 +240,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - but whosoever shall say, Thou fool, shall be in danger of hell fire: Because the brother was never reconcile. He never made up with his brother; he kept the hatred going.
 
 
-**[James 4:2-3](/bible/james/4#v2)**  *[[57:13](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3433s)]*
+**[James 4:2-3](/bible/james/4#v2)**  *[[57:37](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3457s)]*
 
 > <sup>[2](/bible/james/4#v2)</sup> Ye lust, and have not: ye kill, and desire to have, and cannot obtain: ye fight and war, yet ye have not, because ye ask not.
 >
@@ -249,7 +249,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - Ye ask, and receive not, because ye ask amiss, that ye may consume it upon your lusts: We pray for things, but we ask amiss, meaning we're praying for the wrong reason. Many of us, we pray for a spouse. You're not praying because you want to grow old with somebody; you're praying to satisfy your sexual appetite, a lot of you. Inside you never really changed; you just want to fulfill that lust.
 
 
-*[[58:04](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3484s)]* **Revenge love** — Back in the 90s, early 2000, there was a young lady, sister named D'atra Hicks. Like a Beyonce type back in the day, but she could sing, lovely voice. She's been on Divorce Court twice. Let me tell about the next kind of love, and it's called revenge love. Revenge love is tainted love. It's vindictive. Each argument turns into an opportunity: I'ma pay you back what you did to me, I'm gonna pay you back what you said to me, I'm gonna get you back. That's that vindictive love, that revenge type of love. Revenge love produces blame and rejection. When y'all get married, brothers and sisters, when you have trouble in the flesh, you're supposed to learn from the trouble, heal from the problem, and move on. But that revenge love is a love: I'ma hold on to it, I'm gonna get you back. Be mindful of that type of love.
+*[[58:32](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3512s)]* **Revenge love** — Back in the 90s, early 2000, there was a young lady, sister named D'atra Hicks. Like a Beyonce type back in the day, but she could sing, lovely voice. She's been on Divorce Court twice. Let me tell about the next kind of love, and it's called revenge love. Revenge love is tainted love. It's vindictive. Each argument turns into an opportunity: I'ma pay you back what you did to me, I'm gonna pay you back what you said to me, I'm gonna get you back. That's that vindictive love, that revenge type of love. Revenge love produces blame and rejection. When y'all get married, brothers and sisters, when you have trouble in the flesh, you're supposed to learn from the trouble, heal from the problem, and move on. But that revenge love is a love: I'ma hold on to it, I'm gonna get you back. Be mindful of that type of love.
 
 *[[59:46](https://www.youtube.com/watch?v=dCk9NaScR8A&t=3586s)]* **In The News: Divorce Court: the case against the singer D'atra Hicks** — I want you to notice the things that the man says, and notice the woman. There's so much you could cover on that little clip alone: between his drunkenness, his lying, his stealing, and then he blames all his problems on the woman. Now sisters, there's a man code from back in the day: never hit a woman. I don't think this new generation follows that code. Sisters, some brothers will knock the taste out your mouth, I'm just gonna tell you.
 
@@ -260,7 +260,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - A wicked woman abateth the courage: We touched on his drunkenness and lying and stealing, but when a woman has a wicked demeanor about her, she can abate your courage, meaning she's angry about everything, and it makes him sometimes say, you know what, give me another woman. In some cases, not all cases. Sometimes just no damn good.
 
 
-**[Isaiah 58:9](/bible/isaiah/58#v9)**  *[[1:08:34](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4114s)]*
+**[Isaiah 58:9](/bible/isaiah/58#v9)**  *[[1:09:11](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4151s)]*
 
 > <sup>[9](/bible/isaiah/58#v9)</sup> Then shalt thou call, and the Lord shall answer; thou shalt cry, and he shall say, Here I am. If thou take away from the midst of thee the yoke, the putting forth of the finger, and speaking vanity;
 
@@ -269,7 +269,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - and speaking vanity: The Lord hates putting forth of the finger, meaning accusing others of your own shortcomings, and speaking lies. He hates that thing. Notice of many of these marriages we are always blaming the other person for what the marriage problem is. It's never, let me do self-examination.
 
 
-**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:10:15](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4215s)]*
+**[2 Corinthians 13:5](/bible/2-corinthians/13#v5)**  *[[1:11:46](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4306s)]*
 
 > <sup>[5](/bible/2-corinthians/13#v5)</sup> Examine yourselves, whether ye be in the faith; prove your own selves. Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?
 
@@ -280,7 +280,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - except ye be reprobates: You come in this truth as a new creature, you should be able to self-examine. You should know all your social hang-ups or your psychological dysfunctions. You should know you. I know me. Back down south there was an expression: you smell you before anybody else smells you. You know you funk you first yourself: what the hell is wrong with me?
 
 
-**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[1:12:52](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4372s)]*
+**[1 Corinthians 7:28](/bible/1-corinthians/7#v28)**  *[[1:12:57](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4377s)]*
 
 > <sup>[28](/bible/1-corinthians/7#v28)</sup> But and if thou marry, thou hast not sinned; and if a virgin marry, she hath not sinned. Nevertheless such shall have trouble in the flesh: but I spare you.
 
@@ -289,14 +289,14 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - Nevertheless such shall have trouble in the flesh: Paul was warning them. When you get married, for you single brothers and sisters, you're going to have trouble in the flesh. Once you've got two different people, two spirits coming together as one, your problems in your relationship is meant to grow the relationship, not undo the relationship, but to grow the relationship. You're trying to know that spirit; that spirit is trying to get to know you.
 
 
-**[1 Corinthians 7:9](/bible/1-corinthians/7#v9)**  *[[1:13:40](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4420s)]*
+**[1 Corinthians 7:9](/bible/1-corinthians/7#v9)**  *[[1:13:53](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4433s)]*
 
 > <sup>[9](/bible/1-corinthians/7#v9)</sup> But if they cannot contain, let them marry: for it is better to marry than to burn.
 
 - for it is better to marry than to burn: Here's the question for that verse, because this is what some of y'all do. You say, I'm burning, I got to get marry. Remember we read earlier about prove a friend; remember we read earlier about try the spirits. Why do you think that those two scriptures are voided based on First Corinthians 7? Do you still got to prove the person? You better believe you do. If you rush it into a relationship, that means you better prove them still. Wait. You might get yourself a STD spiritually: a spiritually transmitted demon. It's better to marry than to burn, yeah, that's true, but don't forget, you still best to prove that person.
 
 
-**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:15:32](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4532s)]*
+**[1 Peter 3:7](/bible/1-peter/3#v7)**  *[[1:16:10](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4570s)]*
 
 > <sup>[7](/bible/1-peter/3#v7)</sup> Likewise, ye husbands, dwell with them according to knowledge, giving honour unto the wife, as unto the weaker vessel, and as being heirs together of the grace of life; that your prayers be not hindered.
 
@@ -325,14 +325,14 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - that your prayers be not hindered: Your marriage is falling apart because God's not answering your prayers. He's not answering your prayers because you're not dealing with her according to knowledge. Okay, she's a demon: put her in order. Set your house in order. That's what Jacob did with Rachel and Leah; he set that whole thing in order.
 
 
-**[1 Peter 3:8](/bible/1-peter/3#v8)**  *[[1:19:28](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4768s)]*
+**[1 Peter 3:8](/bible/1-peter/3#v8)**  *[[1:19:53](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4793s)]*
 
 > <sup>[8](/bible/1-peter/3#v8)</sup> Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous:
 
 - Finally, be ye all of one mind: So the same thing that deals with the platonic friendship, like we discussed at the beginning, goes with the marriage.
 
 
-**[Sirach 40:23](/bible/sirach/40#v23)**  *[[1:20:22](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4822s)]*
+**[Sirach 40:23](/bible/sirach/40#v23)**  *[[1:20:38](https://www.youtube.com/watch?v=dCk9NaScR8A&t=4838s)]*
 
 > <sup>[23](/bible/sirach/40#v23)</sup> A friend and companion never meet amiss: but above both is a wife with her husband.
 
@@ -364,7 +364,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - Let him eschew evil, and do good: Meaning avoid evil, and do good.
 
 
-**[Sirach 26:26-27](/bible/sirach/26#v26)**  *[[1:24:38](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5078s)]*
+**[Sirach 26:26-27](/bible/sirach/26#v26)**  *[[1:24:53](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5093s)]*
 
 > <sup>[26](/bible/sirach/26#v26)</sup> A woman that honoureth her husband shall be judged wise of all; but she that dishonoureth him in her pride shall be counted ungodly of all.
 
@@ -377,13 +377,13 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - A loud crying woman and a scold shall be sought out to drive away the enemies: So the only use for a bigmouth woman is to drive out your enemy.
 
 
-*[[1:25:35](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5135s)]* So next I'd like to address the religious hypocrite woman, that Jezebel type, one who used the scriptures but does not believe the scripture. This is the Christian woman.
+*[[1:26:04](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5164s)]* So next I'd like to address the religious hypocrite woman, that Jezebel type, one who used the scriptures but does not believe the scripture. This is the Christian woman.
 
 *[[1:27:17](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5237s)]* **In The News: A judge to a Christian wife before her marriage: "You said, I want my spouse to be the leader of our family, a good one, and in return I will give him submission."** — Pause right there. Now when you initially heard that she wants a man to be in charge, she will give submission, that all sounds good, brother. And believe me, that's what the majority of them will say. Majority of the sisters in the truth will say that; that's the right thing to say. Notice the follow-up. And as we watch this, notice the countenance on the man: he's very soft-spoken, he's very shy and introverted. You shy introvert brothers, watch the loud sisters that want you. The reason she want you, it's not 'cause you the most handsomest man on earth; so that she can control you, make you shut up, sit down, go over there.
 
 *[[1:31:26](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5486s)]* **In The News: The judge, in the clip: "Nobody wants to kiss the drill sergeant on the neck."** — Right there. So nobody wants to kiss a drill sergeant, sisters. So you sisters that are large and in charge, brothers don't like that thing. You want to be treated softly and kindly, well, you got to be a little soft. In other words, you got to be a little, what's the word, feminine. Some of you need to go to charm school and learn that thing, how to be feminine. Some of you don't know that thing.
 
-**[Proverbs 31:1-3](/bible/proverbs/31#v1)**  *[[1:31:26](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5486s)]*
+**[Proverbs 31:1-3](/bible/proverbs/31#v1)**  *[[1:32:45](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5565s)]*
 
 > <sup>[1](/bible/proverbs/31#v1)</sup> The words of king Lemuel, the prophecy that his mother taught him.
 
@@ -396,7 +396,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - Give not thy strength unto women: That's what some of you brothers do. The Bible says give not your strength unto women.
 
 
-**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[1:33:05](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5585s)]*
+**[1 Corinthians 11:8-9](/bible/1-corinthians/11#v8)**  *[[1:33:53](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5633s)]*
 
 > <sup>[8](/bible/1-corinthians/11#v8)</sup> For the man is not of the woman; but the woman of the man.
 
@@ -418,7 +418,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - Give not thy strength unto women: It's saying the same thing. Give not your strength to women. Don't give yourself over. Your strength belongs to the Lord. You will follow the Lord; she's supposed to follow you. But for some reason it gets twisted: now you're following her. Shut up, Tyrone, go over and sit down. So when you go on, you live with a woman, you given her your strength. You understand, you can't say nothing.
 
 
-**[Proverbs 31:10-13](/bible/proverbs/31#v10)**  *[[1:38:09](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5889s)]*
+**[Proverbs 31:10-13](/bible/proverbs/31#v10)**  *[[1:38:23](https://www.youtube.com/watch?v=dCk9NaScR8A&t=5903s)]*
 
 > <sup>[10](/bible/proverbs/31#v10)</sup> Who can find a virtuous woman? for her price is far above rubies.
 
@@ -437,9 +437,9 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - She seeketh wool, and flax, and worketh willingly with her hands: And guess what? She got skills. Some of you brothers marry these women who got no skills. You get sick, Lord forbid, and can't work, she can't help you. She has no skills to bring no type of income into the house. What you want a woman like that for? And I thought to myself, Lord forbid I get in a situation like that where I can't do for myself and got to depend on a wife. But guess what? My wife got skills, so I'm not worried about it. But what about you? If something happened to you, she can say, I got this, I got you, babe, and she ain't running out on you.
 
 
-*[[1:40:38](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6038s)]* So the drill sergeant wife, she always looks for that weak, misunderstood, mealy-mouthed brother. And that's a Jezebel spirit, and a Jezebel generally looks for an Ahab. Jezebel is a type of drill sergeant. She's quick on the draw. Ahab is always very soft and shy and an introvert.
+*[[1:40:53](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6053s)]* So the drill sergeant wife, she always looks for that weak, misunderstood, mealy-mouthed brother. And that's a Jezebel spirit, and a Jezebel generally looks for an Ahab. Jezebel is a type of drill sergeant. She's quick on the draw. Ahab is always very soft and shy and an introvert.
 
-**[1 Kings 21:4-7](/bible/1-kings/21#v4)**  *[[1:40:38](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6038s)]*
+**[1 Kings 21:4-7](/bible/1-kings/21#v4)**  *[[1:41:52](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6112s)]*
 
 > <sup>[4](/bible/1-kings/21#v4)</sup> And Ahab came into his house heavy and displeased because of the word which Naboth the Jezreelite had spoken to him: for he had said, I will not give thee the inheritance of my fathers. And he laid him down upon his bed, and turned away his face, and would eat no bread.
 
@@ -460,16 +460,16 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - I will give thee the vineyard of Naboth the Jezreelite: She says, I will give you his vineyard. And when you read the entire history on this, this was a wicked woman. She set that brother up as a wicked man and had him put to death. That's the type of women some of you are married: that drill-sergeant woman. She don't take no for an answer. She looks through the congregation: who's the weak brothers in here? You gotta watch sisters like that. She don't want the brother that says no, shut up, sit down, go over there. No, no, he too rough, I don't want him. I want the brother that talks like this: Shalom, sister, how you doing? That's who she want. So every Jezebel looks for an Ahab.
 
 
-**[Sirach 25:20](/bible/sirach/25#v20)**  *[[1:44:55](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6295s)]*
+**[Sirach 25:20](/bible/sirach/25#v20)**  *[[1:44:58](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6298s)]*
 
 > <sup>[20](/bible/sirach/25#v20)</sup> As the climbing up a sandy way is to the feet of the aged, so is a wife full of words to a quiet man.
 
 - so is a wife full of words to a quiet man: She looks for that quiet brother, and she's gonna destroy your spirit. You can't get her to shut up. There's no such thing as quiet in the house, no such thing. And some of you get married and you regret that. She's the type of woman, she'll go out someplace and say, when I get back I want you to wash the dishes, do the laundry. Are you kidding me? You ain't Mr. Mom.
 
 
-*[[1:45:42](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6342s)]* My first answer is hell no. That's my first. And my second one is, that ain't my business. But she want to ask you, share the housework with me? Sister, that's your job. Are you a male chauvinist? No, sister, you're a feminist. I'm not a chauvinist at all. I'm gonna give you a scripture; that's all I can give you.
+*[[1:45:58](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6358s)]* My first answer is hell no. That's my first. And my second one is, that ain't my business. But she want to ask you, share the housework with me? Sister, that's your job. Are you a male chauvinist? No, sister, you're a feminist. I'm not a chauvinist at all. I'm gonna give you a scripture; that's all I can give you.
 
-**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[1:46:33](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6393s)]*
+**[1 Timothy 5:14](/bible/1-timothy/5#v14)**  *[[1:46:57](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6417s)]*
 
 > <sup>[14](/bible/1-timothy/5#v14)</sup> I will therefore that the younger women marry, bear children, guide the house, give none occasion to the adversary to speak reproachfully.
 
@@ -480,7 +480,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - guide the house: Take care of the house; that's what that means. You're a misogynist, you hate what? No, we don't hate women. We love women. We're trying to set the nation back in order, 'cause the white man turned everything upside down. Now brothers, I will say this: if your wife is sick and or ailing, she has a newborn, she cannot do certain things. You can pay the sister some money to take care of house, cook the food. The choice is yours. But I generally tried to stay out of that. I don't like getting involved in male-female relationships when it comes to that. Sister, if you want more money, try speaking nice, try being kind to him, try be loving, try being feminine. I gave you sisters a secret right there: treat the man right, he's gonna say take what you want, take what you need.
 
 
-**[Sirach 26:14](/bible/sirach/26#v14)**  *[[1:52:09](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6729s)]*
+**[Sirach 26:14](/bible/sirach/26#v14)**  *[[1:52:02](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6722s)]*
 
 > <sup>[14](/bible/sirach/26#v14)</sup> A silent and loving woman is a gift of the Lord; and there is nothing so much worth as a mind well instructed.
 
@@ -489,7 +489,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 - and there is nothing so much worth as a mind well instructed: She's been instructed in the scriptures not to be a drill sergeant. She's been instructed in the Word of God to be quiet, meek and loving. That's the type of woman you want. You want that type of woman who got skills. That's what we've given you brothers and you sisters: keys on things to look for.
 
 
-**[Sirach 33:18-23](/bible/sirach/33#v18)**  *[[1:53:01](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6781s)]*
+**[Sirach 33:18-23](/bible/sirach/33#v18)**  *[[1:53:24](https://www.youtube.com/watch?v=dCk9NaScR8A&t=6804s)]*
 
 > <sup>[18](/bible/sirach/33#v18)</sup> Hear me, O ye great men of the people, and hearken with your ears, ye rulers of the congregation.
 >
@@ -518,7 +518,7 @@ tags: ["IUIC in the ClassRoom", "anger", "marriage-family", "women"]
 
 *[[2:00:41](https://www.youtube.com/watch?v=dCk9NaScR8A&t=7241s)]* **Selfish love** — So next, as we close out, I'd like to discuss the selfish type of love, which is a narcissistic, me-me-me type of love: that type of love where I have three best friends, me, myself and I, and to hell with you.
 
-**[Sirach 22:4](/bible/sirach/22#v4)**  *[[2:06:47](https://www.youtube.com/watch?v=dCk9NaScR8A&t=7607s)]*
+**[Sirach 22:4](/bible/sirach/22#v4)**  *[[2:07:13](https://www.youtube.com/watch?v=dCk9NaScR8A&t=7633s)]*
 
 > <sup>[4](/bible/sirach/22#v4)</sup> A wise daughter shall bring an inheritance to her husband: but she that liveth dishonestly is her father’s heaviness.
 

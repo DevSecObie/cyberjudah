@@ -17,13 +17,13 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "idolatry", "prophecy", "sab
 
 ## Introduction
 
-*[[9:26](https://www.youtube.com/watch?v=SZLzr-d54KI&t=566s)]* How your sister's doing this Sabbath, really? I just heard Bishop Kani's class, and he asked the question, what are you looking for, and nobody could answer. I was shocked. Brothers, how y'all doing in Sabbath?
+*[[9:52](https://www.youtube.com/watch?v=SZLzr-d54KI&t=592s)]* How your sister's doing this Sabbath, really? I just heard Bishop Kani's class, and he asked the question, what are you looking for, and nobody could answer. I was shocked. Brothers, how y'all doing in Sabbath?
 
 ## Scriptures Opened
 
-*[[12:02](https://www.youtube.com/watch?v=SZLzr-d54KI&t=722s)]* **Yay** — This is uh Yay, he changed his name from Kanye West to Yay. So the music industry is a corrupt industry ran by Amalek. So Kanye, I mean excuse me, Yay said that the real Jews are black.
+*[[12:09](https://www.youtube.com/watch?v=SZLzr-d54KI&t=729s)]* **Yay** — This is uh Yay, he changed his name from Kanye West to Yay. So the music industry is a corrupt industry ran by Amalek. So Kanye, I mean excuse me, Yay said that the real Jews are black.
 
-**[Ecclesiastes 7:27-28](/bible/ecclesiastes/7#v27)**  *[[18:05](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1085s)]*
+**[Ecclesiastes 7:27-28](/bible/ecclesiastes/7#v27)**  *[[18:19](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1099s)]*
 
 > <sup>[27](/bible/ecclesiastes/7#v27)</sup> Behold, this have I found, saith the preacher, counting one by one, to find out the account:
 >
@@ -34,11 +34,11 @@ tags: ["IUIC in the ClassRoom", "christ", "deceit", "idolatry", "prophecy", "sab
 - but a woman among all those have I not found: Oh, so wait a minute. I see a lot of women in here, so what does Solomon mean by that? Y'all, if y'all didn't hear Bishop Kani's class, when he's asking questions you heard crickets on that side of the room. That's what Solomon's talking about. That's what he's talking about when it comes to study, pray, apply.
 
 
-*[[25:55](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1555s)]* So today's lesson, today's lesson is Christian apostasy and prophecy. We're going to open up with First Maccabees chapter one. Let's look up the word apostasy first, because that's not a black word; we really don't use that word.
+*[[26:29](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1589s)]* So today's lesson, today's lesson is Christian apostasy and prophecy. We're going to open up with First Maccabees chapter one. Let's look up the word apostasy first, because that's not a black word; we really don't use that word.
 
 <div class="reading">
 
-Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1610s)]*
+Reading from Apostasy, looked up on screen  *[[27:13](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1633s)]*
 
 > Apostasy: the abandonment or renunciation of a religious or political belief.
 
@@ -62,7 +62,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - and evils were multiplied in the earth: This is one of the many reasons they took the Apocrypha out of the school system back in the days. Why? Because they were starting to teach us, the slaves, civilization started with the Greeks. But once we were emancipated, if this was still in there and we come across things like and evils were multiplied in the earth, there's no way civilization started with these people. Civilization began from the time of Genesis, before the white man came in power.
 
 
-**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[29:39](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1779s)]*
+**[2 Esdras 5:2](/bible/2-esdras/5#v2)**  *[[30:03](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1803s)]*
 
 > <sup>[2](/bible/2-esdras/5#v2)</sup> But iniquity shall be increased above that which now thou seest, or that thou hast heard long ago.
 
@@ -71,14 +71,14 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - or that thou hast heard long ago: What you heard about the Greeks, what you heard about Nimrod during the time of Genesis: you ain't seen nothing yet.
 
 
-**[Matthew 24:12](/bible/matthew/24#v12)**  *[[31:29](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1889s)]*
+**[Matthew 24:12](/bible/matthew/24#v12)**  *[[31:25](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1885s)]*
 
 > <sup>[12](/bible/matthew/24#v12)</sup> And because iniquity shall abound, the love of many shall wax cold.
 
 - And because iniquity shall abound, the love of many shall wax cold: Christ is saying the same thing the angel told Ezra. And because iniquity, that means sin, evil, shall abound, meaning increase, the love of many shall wax cold, meaning you Israelites that's keeping the Commandments, there's going to come a time a lot of you going to fall away. You ain't gonna keep no Commandments. This is what the Son of God is saying to us.
 
 
-**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[32:24](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1944s)]*
+**[Revelation 3:15-16](/bible/revelation/3#v15)**  *[[32:58](https://www.youtube.com/watch?v=SZLzr-d54KI&t=1978s)]*
 
 > <sup>[15](/bible/revelation/3#v15)</sup> I know thy works, that thou art neither cold nor hot: I would thou wert cold or hot.
 
@@ -91,7 +91,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - So then because thou art lukewarm: Because you're in the middle. Some of y'all in here, men and women, some of you are in the middle. You got one foot in the world and one foot in the truth.
 
 
-**[1 John 4:1-2](/bible/1-john/4#v1)**  *[[34:04](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2044s)]*
+**[1 John 4:1-2](/bible/1-john/4#v1)**  *[[34:45](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2085s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -112,7 +112,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - Every spirit that confesseth that Jesus Christ is come in the flesh is of God: Now you'll get a lot of Christians that say they believe in Jesus, but then when you ask them what kind of flesh did he have, you hear the stupidest, most evil answers. He didn't have flesh, he was invisible, he's a spirit, he was multi-colored. Someone even say white, but none of them will ever say he was a black man. That is an offense to them.
 
 
-**[Daniel 10:6](/bible/daniel/10#v6)**  *[[41:20](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2480s)]*
+**[Daniel 10:6](/bible/daniel/10#v6)**  *[[41:34](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2494s)]*
 
 > <sup>[6](/bible/daniel/10#v6)</sup> His body also was like the beryl, and his face as the appearance of lightning, and his eyes as lamps of fire, and his arms and his feet like in colour to polished brass, and the voice of his words like the voice of a multitude.
 
@@ -123,14 +123,14 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - and his arms and his feet like in colour to polished brass: This is what I want to hit now. It describes his flesh, his arms and his feet. Brass burned in a furnace: that's what polished brass is, brass burned in a furnace. I mean, he's a black man, and this is what the apostate Church refuses to acknowledge. Christians refuse to acknowledge.
 
 
-**[Matthew 19:17](/bible/matthew/19#v17)**  *[[42:12](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2532s)]*
+**[Matthew 19:17](/bible/matthew/19#v17)**  *[[42:43](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2563s)]*
 
 > <sup>[17](/bible/matthew/19#v17)</sup> And he said unto him, Why callest thou me good? there is none good but one, that is, God: but if thou wilt enter into life, keep the commandments.
 
 - but if thou wilt enter into life, keep the commandments: This is very important, very important, because Christians say it's not about what he says, it's about his message. Now Christians, oh hell no, they never pushed that as the doctrine of Christ. They never pushed that as the teachings of Christ, that that's how you get salvation. They'd rather go with the apostasy of traditions. Christ said keep the Commandments. That's what he taught; that's what we must teach.
 
 
-**[1 John 2:4](/bible/1-john/2#v4)**  *[[43:09](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2589s)]*
+**[1 John 2:4](/bible/1-john/2#v4)**  *[[43:49](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2629s)]*
 
 > <sup>[4](/bible/1-john/2#v4)</sup> He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him.
 
@@ -141,7 +141,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - and the truth is not in him: The truth is not in him. That Shirley Caesar is a liar. Hezekiah Walker's a liar. Mary Mary's a liar. Kirk Franklin's a liar. And they all say they got a personal relationship with Jesus.
 
 
-**[1 John 2:19](/bible/1-john/2#v19)**  *[[48:46](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2926s)]*
+**[1 John 2:19](/bible/1-john/2#v19)**  *[[49:48](https://www.youtube.com/watch?v=SZLzr-d54KI&t=2988s)]*
 
 > <sup>[19](/bible/1-john/2#v19)</sup> They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us.
 
@@ -150,14 +150,14 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - that they might be made manifest that they were not all of us: You know what's heavy about that? The Bible only gives you brief glimpses into what happened in the past. Then you got to search in the book of Acts and go, okay, these guys said they were with the apostles, but they were teaching something different.
 
 
-**[Exodus 20:3](/bible/exodus/20#v3)**  *[[50:31](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3031s)]*
+**[Exodus 20:3](/bible/exodus/20#v3)**  *[[51:23](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3083s)]*
 
 > <sup>[3](/bible/exodus/20#v3)</sup> Thou shalt have no other gods before me.
 
 - Thou shalt have no other gods before me: That's the first commandment.
 
 
-**[Jeremiah 2:11](/bible/jeremiah/2#v11)**  *[[51:27](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3087s)]*
+**[Jeremiah 2:11](/bible/jeremiah/2#v11)**  *[[51:43](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3103s)]*
 
 > <sup>[11](/bible/jeremiah/2#v11)</sup> Hath a nation changed their gods, which are yet no gods? but my people have changed their glory for that which doth not profit.
 
@@ -168,7 +168,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - This is what we changed our glory to. God is white, he has little naked floating around him. This is what we got: God is white, the angels are white, Adam was white. God's the only one with a skirt; he's got a woman's dress on. You got butt naked angels around God. What the hell is this? But we've changed what the Bible says for this. This is Christianity.
 
 
-**[1 Kings 7:25](/bible/1-kings/7#v25)**  *[[56:06](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3366s)]*
+**[1 Kings 7:25](/bible/1-kings/7#v25)**  *[[56:12](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3372s)]*
 
 > <sup>[25](/bible/1-kings/7#v25)</sup> It stood upon twelve oxen, three looking toward the north, and three looking toward the west, and three looking toward the south, and three looking toward the east: and the sea was set above upon them, and all their hinder parts were inward.
 
@@ -177,7 +177,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - and all their hinder parts were inward: So the hinder parts were inward. So why did the Lord say that? I'm confused. You're not confused, you're just stupid and evil.
 
 
-**[2 Chronicles 3:13](/bible/2-chronicles/3#v13)**  *[[58:40](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3520s)]*
+**[2 Chronicles 3:13](/bible/2-chronicles/3#v13)**  *[[59:40](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3580s)]*
 
 > <sup>[13](/bible/2-chronicles/3#v13)</sup> The wings of these cherubims spread themselves forth twenty cubits: and they stood on their feet, and their faces were inward.
 
@@ -186,7 +186,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 - This was the Ark of the Covenant, when God told Moses to tell Bezaleel: I want images of angels with their faces facing each other. But you just said no images of anything in Heaven above.
 
 
-**[Exodus 20:5-6](/bible/exodus/20#v5)**  *[[1:00:34](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3634s)]*
+**[Exodus 20:5-6](/bible/exodus/20#v5)**  *[[1:00:48](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3648s)]*
 
 > <sup>[5](/bible/exodus/20#v5)</sup> Thou shalt not bow down thyself to them, nor serve them: for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me;
 
@@ -207,7 +207,7 @@ Reading from Apostasy, looked up on screen  *[[26:50](https://www.youtube.com/wa
 
 <div class="reading">
 
-Reading from Graven image, looked up on screen  *[[1:02:31](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3751s)]*
+Reading from Graven image, looked up on screen  *[[1:03:18](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3798s)]*
 
 > Representation of a god used as an object of worship.
 
@@ -216,7 +216,7 @@ Reading from Graven image, looked up on screen  *[[1:02:31](https://www.youtube.
 </div>
 
 
-**[Habakkuk 2:18](/bible/habakkuk/2#v18)**  *[[1:03:42](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3822s)]*
+**[Habakkuk 2:18](/bible/habakkuk/2#v18)**  *[[1:03:47](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3827s)]*
 
 > <sup>[18](/bible/habakkuk/2#v18)</sup> What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?
 
@@ -225,7 +225,7 @@ Reading from Graven image, looked up on screen  *[[1:02:31](https://www.youtube.
 
 <div class="reading">
 
-Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washington Post  *[[1:04:30](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3870s)]*
+Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washington Post  *[[1:04:58](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3898s)]*
 
 > A satanic idol goes to the Arkansas Capitol building.
 
@@ -238,7 +238,7 @@ Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washing
 </div>
 
 
-**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:06:22](https://www.youtube.com/watch?v=SZLzr-d54KI&t=3982s)]*
+**[Wisdom of Solomon 14:27](/bible/wisdom-of-solomon/14#v27)**  *[[1:07:15](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4035s)]*
 
 > <sup>[27](/bible/wisdom-of-solomon/14#v27)</sup> For the worshipping of idols not to be named is the beginning, the cause, and the end, of all evil.
 
@@ -247,7 +247,7 @@ Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washing
 - and the end, of all evil: It's telling you the last sins in the last days will be idolatry. The beginning, that's Genesis; the cause; and the end, that's Revelation, the Book of Revelation, of all evil. It's telling you the last thing is going to be idolatry, worship.
 
 
-**[Revelation 14:9-11](/bible/revelation/14#v9)**  *[[1:08:09](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4089s)]*
+**[Revelation 14:9-11](/bible/revelation/14#v9)**  *[[1:08:22](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4102s)]*
 
 > <sup>[9](/bible/revelation/14#v9)</sup> And the third angel followed them, saying with a loud voice, If any man worship the beast and his image, and receive his mark in his forehead, or in his hand,
 
@@ -262,14 +262,14 @@ Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washing
 - and whosoever receiveth the mark of his name: Going into his policies. Understand, the last sin that's going to lead to damnation goes into the worship of the Beast, worship of idols. There must be some form of worship.
 
 
-**[Exodus 20:7](/bible/exodus/20#v7)**  *[[1:09:53](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4193s)]*
+**[Exodus 20:7](/bible/exodus/20#v7)**  *[[1:10:34](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4234s)]*
 
 > <sup>[7](/bible/exodus/20#v7)</sup> Thou shalt not take the name of the Lord thy God in vain; for the Lord will not hold him guiltless that taketh his name in vain.
 
 - Thou shalt not take the name of the Lord thy God in vain: Another word for vain is lies. A lot of your mothers and fathers believe that Christ was born December; all that came from the Roman Catholic Church. It's vain, it's a lie.
 
 
-**[Jeremiah 10:1-3](/bible/jeremiah/10#v1)**  *[[1:10:44](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4244s)]*
+**[Jeremiah 10:1-3](/bible/jeremiah/10#v1)**  *[[1:11:06](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4266s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -286,9 +286,9 @@ Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washing
 - For the customs of the people are vain: Y'all see that word? The customs of the people are vain: lies. Didn't we just read don't take the name of the Lord thy God in vain? It means lies. Jesus Christ was born December 25th: that's a lie.
 
 
-*[[1:11:38](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4298s)]* **The hexagram** — Hexagram. This is for you Black Hebrew Israelites, and I could speak like that because I used to follow them; I used to be with them. You got to grow in this truth. Anytime you have Black Hebrew Israelites say God gave King David that symbol, ask them what scripture is that. It ain't in the Bible. It's in the Kabbalah, book of witchcraft; is in the Talmud, but it's not in the Bible. So stop taking the name of the Lord in vain when you say God gave King David that. That's how you prove spirits.
+*[[1:12:16](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4336s)]* **The hexagram** — Hexagram. This is for you Black Hebrew Israelites, and I could speak like that because I used to follow them; I used to be with them. You got to grow in this truth. Anytime you have Black Hebrew Israelites say God gave King David that symbol, ask them what scripture is that. It ain't in the Bible. It's in the Kabbalah, book of witchcraft; is in the Talmud, but it's not in the Bible. So stop taking the name of the Lord in vain when you say God gave King David that. That's how you prove spirits.
 
-**[Exodus 16:23](/bible/exodus/16#v23)**  *[[1:15:45](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4545s)]*
+**[Exodus 16:23](/bible/exodus/16#v23)**  *[[1:16:21](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4581s)]*
 
 > <sup>[23](/bible/exodus/16#v23)</sup> And he said unto them, This is that which the Lord hath said, To morrow is the rest of the holy sabbath unto the Lord: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.
 
@@ -305,7 +305,7 @@ Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washing
     Cause on the Sabbath day you could not cook, so you had to bake and boil before the Sabbath. This is how you remember the Sabbath day to keep it holy.
 
 
-**[Matthew 15:3-6](/bible/matthew/15#v3)**  *[[1:18:19](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4699s)]*
+**[Matthew 15:3-6](/bible/matthew/15#v3)**  *[[1:18:54](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4734s)]*
 
 > <sup>[3](/bible/matthew/15#v3)</sup> But he answered and said unto them, Why do ye also transgress the commandment of God by your tradition?
 
@@ -324,7 +324,7 @@ Reading from *A satanic idol goes to the Arkansas Capitol building*, The Washing
 
 <div class="reading">
 
-Reading from Court-ordered emancipation, on screen  *[[1:20:11](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4811s)]*
+Reading from Court-ordered emancipation, on screen  *[[1:20:57](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4857s)]*
 
 > A minor may petition the court seeking to divorce his parents.
 
@@ -337,14 +337,14 @@ Reading from Court-ordered emancipation, on screen  *[[1:20:11](https://www.yout
 </div>
 
 
-**[Exodus 20:13](/bible/exodus/20#v13)**  *[[1:22:37](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4957s)]*
+**[Exodus 20:13](/bible/exodus/20#v13)**  *[[1:23:03](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4983s)]*
 
 > <sup>[13](/bible/exodus/20#v13)</sup> Thou shalt not kill.
 
 - Thou shalt not kill: Now we go into the New Testament. Christ spoke on that law.
 
 
-**[Matthew 5:21-22](/bible/matthew/5#v21)**  *[[1:22:37](https://www.youtube.com/watch?v=SZLzr-d54KI&t=4957s)]*
+**[Matthew 5:21-22](/bible/matthew/5#v21)**  *[[1:23:31](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5011s)]*
 
 > <sup>[21](/bible/matthew/5#v21)</sup> Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:
 
@@ -361,7 +361,7 @@ Reading from Court-ordered emancipation, on screen  *[[1:20:11](https://www.yout
 
 <div class="reading">
 
-Reading from *Abortion: the overlooked tragedy for black Americans*, Arizona Capitol Times  *[[1:24:21](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5061s)]*
+Reading from *Abortion: the overlooked tragedy for black Americans*, Arizona Capitol Times  *[[1:24:47](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5087s)]*
 
 > Abortion: the overlooked tragedy for black Americans.
 
@@ -374,7 +374,7 @@ Reading from *Abortion: the overlooked tragedy for black Americans*, Arizona Cap
 </div>
 
 
-**[Exodus 20:14](/bible/exodus/20#v14)**  *[[1:28:28](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5308s)]*
+**[Exodus 20:14](/bible/exodus/20#v14)**  *[[1:28:39](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5319s)]*
 
 > <sup>[14](/bible/exodus/20#v14)</sup> Thou shalt not commit adultery.
 
@@ -383,7 +383,7 @@ Reading from *Abortion: the overlooked tragedy for black Americans*, Arizona Cap
 
 <div class="reading">
 
-Reading from *Why happy people cheat*, The Atlantic  *[[1:28:28](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5308s)]*
+Reading from *Why happy people cheat*, The Atlantic  *[[1:29:04](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5344s)]*
 
 > Why happy people cheat.
 
@@ -403,7 +403,7 @@ Reading from *Same-sex marriage support inches up to new high*, Gallup  *[[1:31:
 </div>
 
 
-**[Genesis 2:23](/bible/genesis/2#v23)**  *[[1:31:25](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5485s)]*
+**[Genesis 2:23](/bible/genesis/2#v23)**  *[[1:32:07](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5527s)]*
 
 > <sup>[23](/bible/genesis/2#v23)</sup> And Adam said, This is now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man.
 
@@ -412,7 +412,7 @@ Reading from *Same-sex marriage support inches up to new high*, Gallup  *[[1:31:
 
 *[[1:33:24](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5604s)]* **In The News: A television interview with a gay rights activist: "Why are you gay?"** — The hell is this?
 
-**[Exodus 20:15](/bible/exodus/20#v15)**  *[[1:35:36](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5736s)]*
+**[Exodus 20:15](/bible/exodus/20#v15)**  *[[1:35:39](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5739s)]*
 
 > <sup>[15](/bible/exodus/20#v15)</sup> Thou shalt not steal.
 
@@ -421,7 +421,7 @@ Reading from *Same-sex marriage support inches up to new high*, Gallup  *[[1:31:
 
 <div class="reading">
 
-Reading from *Why shoplifting is now de facto legal in California*, Hoover Institution  *[[1:38:34](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5914s)]*
+Reading from *Why shoplifting is now de facto legal in California*, Hoover Institution  *[[1:38:38](https://www.youtube.com/watch?v=SZLzr-d54KI&t=5918s)]*
 
 > Why shoplifting is now de facto legal in California.
 
@@ -434,14 +434,14 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 </div>
 
 
-**[Exodus 20:16](/bible/exodus/20#v16)**  *[[1:41:09](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6069s)]*
+**[Exodus 20:16](/bible/exodus/20#v16)**  *[[1:41:17](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6077s)]*
 
 > <sup>[16](/bible/exodus/20#v16)</sup> Thou shalt not bear false witness against thy neighbour.
 
 - Thou shalt not bear false witness against thy neighbour: Don't lie. Brothers, don't lie against your neighbor. Sister, stop the lies, stop the blood clot lies, always lying. And if you lie about little things, you're gonna lie about big things.
 
 
-**[Exodus 20:17](/bible/exodus/20#v17)**  *[[1:42:55](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6175s)]*
+**[Exodus 20:17](/bible/exodus/20#v17)**  *[[1:43:25](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6205s)]*
 
 > <sup>[17](/bible/exodus/20#v17)</sup> Thou shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is thy neighbour’s.
 
@@ -450,7 +450,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - thou shalt not covet thy neighbour's wife: Don't covet your neighbor's wife. You single brothers, you see your brother get a nice looking wife, don't desire to have her.
 
 
-**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:43:46](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6226s)]*
+**[Colossians 3:5](/bible/colossians/3#v5)**  *[[1:44:16](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6256s)]*
 
 > <sup>[5](/bible/colossians/3#v5)</sup> Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry:
 
@@ -459,7 +459,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - and covetousness, which is idolatry: Covetousness is idolatry. Why? Because you put your lust, you put what you desire, above the one true God. It's I want my neighbor's wife, how could I get her. It's I want my neighbor's car, how can I get it. When you covet, that's putting whatever you desire above the most high God.
 
 
-**[Ezekiel 14:3-4](/bible/ezekiel/14#v3)**  *[[1:44:57](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6297s)]*
+**[Ezekiel 14:3-4](/bible/ezekiel/14#v3)**  *[[1:45:44](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6344s)]*
 
 > <sup>[3](/bible/ezekiel/14#v3)</sup> Son of man, these men have set up their idols in their heart, and put the stumblingblock of their iniquity before their face: should I be enquired of at all by them?
 
@@ -474,7 +474,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - according to the multitude of his idols: Meaning some of us got more than one idolatrous thought, covetousness.
 
 
-**[2 Thessalonians 2:9-11](/bible/2-thessalonians/2#v9)**  *[[1:48:27](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6507s)]*
+**[2 Thessalonians 2:9-11](/bible/2-thessalonians/2#v9)**  *[[1:49:45](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6585s)]*
 
 > <sup>[9](/bible/2-thessalonians/2#v9)</sup> Even him, whose coming is after the working of Satan with all power and signs and lying wonders,
 
@@ -501,7 +501,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - And for this cause God shall send them strong delusion: The Lord is going to be involved in that. Because they reject the truth, the Lord said, you know what I'm going to do? I'm going to give them their delusion.
 
 
-**[Isaiah 66:4](/bible/isaiah/66#v4)**  *[[1:51:03](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6663s)]*
+**[Isaiah 66:4](/bible/isaiah/66#v4)**  *[[1:51:36](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6696s)]*
 
 > <sup>[4](/bible/isaiah/66#v4)</sup> I also will choose their delusions, and will bring their fears upon them; because when I called, none did answer; when I spake, they did not hear: but they did evil before mine eyes, and chose that in which I delighted not.
 
@@ -512,7 +512,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - and chose that in which I delighted not: Breaking God's law.
 
 
-**[2 Thessalonians 2:11-12](/bible/2-thessalonians/2#v11)**  *[[1:52:01](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6721s)]*
+**[2 Thessalonians 2:11-12](/bible/2-thessalonians/2#v11)**  *[[1:52:27](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6747s)]*
 
 > <sup>[11](/bible/2-thessalonians/2#v11)</sup> And for this cause God shall send them strong delusion, that they should believe a lie:
 
@@ -523,7 +523,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - That they all might be damned: Now what is the damning? We read it early, at the beginning of the lesson, Revelation 14:9. It talks about damnation.
 
 
-**[Titus 3:3](/bible/titus/3#v3)**  *[[1:55:19](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6919s)]*
+**[Titus 3:3](/bible/titus/3#v3)**  *[[1:56:11](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6971s)]*
 
 > <sup>[3](/bible/titus/3#v3)</sup> For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.
 
@@ -532,14 +532,14 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 - hateful, and hating one another: Oh, see that part: we were all hateful, and hating one another. Paul, he brought a truth; he became transparent regarding his own life, but then he did what? Repented. That's what all of us were called to do.
 
 
-**[1 John 3:15](/bible/1-john/3#v15)**  *[[1:56:18](https://www.youtube.com/watch?v=SZLzr-d54KI&t=6978s)]*
+**[1 John 3:15](/bible/1-john/3#v15)**  *[[1:57:06](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7026s)]*
 
 > <sup>[15](/bible/1-john/3#v15)</sup> Whosoever hateth his brother is a murderer: and ye know that no murderer hath eternal life abiding in him.
 
 - Whosoever hateth his brother is a murderer: Remember, your brother is the people of your race; that's what it's talking about. Whosoever hated his brother is a murderer: you've broken the sixth Commandment that read thou shalt not kill. Christ explained that to you.
 
 
-**[Genesis 9:6](/bible/genesis/9#v6)**  *[[1:58:55](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7135s)]*
+**[Genesis 9:6](/bible/genesis/9#v6)**  *[[1:59:14](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7154s)]*
 
 > <sup>[6](/bible/genesis/9#v6)</sup> Whoso sheddeth man’s blood, by man shall his blood be shed: for in the image of God made he man.
 
@@ -550,7 +550,7 @@ Reading from *Why shoplifting is now de facto legal in California*, Hoover Insti
 
 <div class="reading">
 
-Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7248s)]*
+Reading from A list of rappers who died, on screen  *[[2:01:33](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7293s)]*
 
 > A wave of shocking events has struck the music industry this year, and that also includes the hip-hop community.
 
@@ -559,7 +559,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 </div>
 
 
-**[2 Samuel 19:24](/bible/2-samuel/19#v24)**  *[[2:12:28](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7948s)]*
+**[2 Samuel 19:24](/bible/2-samuel/19#v24)**  *[[2:12:31](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7951s)]*
 
 > <sup>[24](/bible/2-samuel/19#v24)</sup> And Mephibosheth the son of Saul came down to meet the king, and had neither dressed his feet, nor trimmed his beard, nor washed his clothes, from the day the king departed until the day he came again in peace.
 
@@ -570,14 +570,14 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - nor washed his clothes: In other words, he was a bum. You are a bum, and you don't deserve a wife, and this is why you can't keep a job.
 
 
-**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[2:13:19](https://www.youtube.com/watch?v=SZLzr-d54KI&t=7999s)]*
+**[Leviticus 19:29](/bible/leviticus/19#v29)**  *[[2:13:57](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8037s)]*
 
 > <sup>[29](/bible/leviticus/19#v29)</sup> Do not prostitute thy daughter, to cause her to be a whore; lest the land fall to whoredom, and the land become full of wickedness.
 
 - Do not prostitute thy daughter: Yes you would, sister. Anytime you let your daughter walk out the house like this, you are prostituting your daughter. This is filthy, this is disgusting. This is why you can't get a man or keep a man. No, you can get a man; you can't keep a man.
 
 
-**[Isaiah 57:4](/bible/isaiah/57#v4)**  *[[2:16:06](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8166s)]*
+**[Isaiah 57:4](/bible/isaiah/57#v4)**  *[[2:16:38](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8198s)]*
 
 > <sup>[4](/bible/isaiah/57#v4)</sup> Against whom do ye sport yourselves? against whom make ye a wide mouth, and draw out the tongue? are ye not children of transgression, a seed of falsehood,
 
@@ -586,7 +586,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - and draw out the tongue: Hang out your tongue. The Bible got everything. So use that on your cousin and your sister that always got her mouth opening her tongue out.
 
 
-**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[2:17:10](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8230s)]*
+**[Deuteronomy 22:5](/bible/deuteronomy/22#v5)**  *[[2:17:29](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8249s)]*
 
 > <sup>[5](/bible/deuteronomy/22#v5)</sup> The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so are abomination unto the Lord thy God.
 
@@ -595,14 +595,14 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - And if anybody in here is excited over these images, something's wrong with you. You better repent; go check yourself before you erect yourself. When you cross-dress it puts a spirit on you. Understand, it puts a masculine spirit on a woman and a feminine spirit on the man.
 
 
-**[Romans 7:14](/bible/romans/7#v14)**  *[[2:20:02](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8402s)]*
+**[Romans 7:14](/bible/romans/7#v14)**  *[[2:20:53](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8453s)]*
 
 > <sup>[14](/bible/romans/7#v14)</sup> For we know that the law is spiritual: but I am carnal, sold under sin.
 
 - For we know that the law is spiritual: I want you to meditate on that. There's a spiritual cause and effect. When a man wears women's clothes, when a woman wears man's clothes, there's a spiritual cause and effect. The man begins to transform spiritually and towards feminism, and a woman begins to transform her mind towards masculinity.
 
 
-**[1 Corinthians 2:14-15](/bible/1-corinthians/2#v14)**  *[[2:20:57](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8457s)]*
+**[1 Corinthians 2:14-15](/bible/1-corinthians/2#v14)**  *[[2:21:48](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8508s)]*
 
 > <sup>[14](/bible/1-corinthians/2#v14)</sup> But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned.
 
@@ -619,7 +619,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - yet he himself is judged of no man: Why? Because you're in tune with God's laws. No man can jump up and say hey, you hate your brother. No I don't. Hey, you're wearing women's clothes. No I don't. I'm in tune with God's laws.
 
 
-**[Wisdom of Solomon 14:22-26](/bible/wisdom-of-solomon/14#v22)**  *[[2:22:39](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8559s)]*
+**[Wisdom of Solomon 14:22-26](/bible/wisdom-of-solomon/14#v22)**  *[[2:23:19](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8599s)]*
 
 > <sup>[22](/bible/wisdom-of-solomon/14#v22)</sup> Moreover this was not enough for them, that they erred in the knowledge of God; but whereas they lived in the great war of ignorance, those so great plagues called they peace.
 
@@ -644,7 +644,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 
 *[[2:29:48](https://www.youtube.com/watch?v=SZLzr-d54KI&t=8988s)]* **In The News: A rap song, shown on screen and not played** — This is the rap world. This is what the rap world is coming to. You can't make this stuff up.
 
-**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:30:45](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9045s)]*
+**[2 Esdras 7:18](/bible/2-esdras/7#v18)**  *[[2:31:18](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9078s)]*
 
 > <sup>[18](/bible/2-esdras/7#v18)</sup> Nevertheless the righteous shall suffer strait things, and hope for wide: for they that have done wickedly have suffered the strait things, and yet shall not see the wide.
 
@@ -657,7 +657,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - and yet shall not see the wide: They ain't gonna see the kingdom. They gonna suffer like we gonna suffer, but we gonna get the kingdom in our end; they will not.
 
 
-**[Revelation 19:11-13](/bible/revelation/19#v11)**  *[[2:32:16](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9136s)]*
+**[Revelation 19:11-13](/bible/revelation/19#v11)**  *[[2:32:52](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9172s)]*
 
 > <sup>[11](/bible/revelation/19#v11)</sup> And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war.
 
@@ -672,7 +672,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - and his name is called The Word of God: That's his name.
 
 
-**[Sirach 43:7-8](/bible/sirach/43#v7)**  *[[2:33:48](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9228s)]*
+**[Sirach 43:7-8](/bible/sirach/43#v7)**  *[[2:34:26](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9266s)]*
 
 > <sup>[7](/bible/sirach/43#v7)</sup> From the moon is the sign of feasts, a light that decreaseth in her perfection.
 
@@ -683,14 +683,14 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 - being an instrument of the armies above: The Moon is used as an instrument for God's armies.
 
 
-**[Revelation 19:14](/bible/revelation/19#v14)**  *[[2:34:42](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9282s)]*
+**[Revelation 19:14](/bible/revelation/19#v14)**  *[[2:34:55](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9295s)]*
 
 > <sup>[14](/bible/revelation/19#v14)</sup> And the armies which were in heaven followed him upon white horses, clothed in fine linen, white and clean.
 
 - And the armies which were in heaven followed him upon white horses: You got some of God's armies on the moon. And this is what the Bible is saying.
 
 
-**[Revelation 19:19-20](/bible/revelation/19#v19)**  *[[2:35:33](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9333s)]*
+**[Revelation 19:19-20](/bible/revelation/19#v19)**  *[[2:37:15](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9435s)]*
 
 > <sup>[19](/bible/revelation/19#v19)</sup> And I saw the beast, and the kings of the earth, and their armies, gathered together to make war against him that sat on the horse, and against his army.
 
@@ -715,7 +715,7 @@ Reading from A list of rappers who died, on screen  *[[2:00:48](https://www.yout
 
 <div class="reading">
 
-Reading from The roots of the Roman Catholic Church, on screen  *[[2:38:49](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9529s)]*
+Reading from The roots of the Roman Catholic Church, on screen  *[[2:39:41](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9581s)]*
 
 > Eastern, Western Orthodox, Jehovah's Witness, Presbyterian, Lutheran, Charismatic, World Council of Churches, Born Again, Methodist, Mormon, Episcopalian, Evangelical, Pentecostal, Baptist, Adventist, Protestant, Anglican, Calvinist, Hinduism, Buddhism, Islamic.
 
@@ -724,7 +724,7 @@ Reading from The roots of the Roman Catholic Church, on screen  *[[2:38:49](http
 </div>
 
 
-**[Revelation 12:3](/bible/revelation/12#v3)**  *[[2:40:41](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9641s)]*
+**[Revelation 12:3](/bible/revelation/12#v3)**  *[[2:40:44](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9644s)]*
 
 > <sup>[3](/bible/revelation/12#v3)</sup> And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
 
@@ -751,7 +751,7 @@ Reading from The roots of the Roman Catholic Church, on screen  *[[2:38:49](http
 - and seven crowns upon his heads: Meaning leadership, dominion.
 
 
-**[Revelation 17:3](/bible/revelation/17#v3)**  *[[2:45:16](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9916s)]*
+**[Revelation 17:3](/bible/revelation/17#v3)**  *[[2:45:46](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9946s)]*
 
 > <sup>[3](/bible/revelation/17#v3)</sup> So he carried me away in the spirit into the wilderness: and I saw a woman sit upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.
 
@@ -762,7 +762,7 @@ Reading from The roots of the Roman Catholic Church, on screen  *[[2:38:49](http
 
 <div class="reading">
 
-Reading from Eugenics, on screen  *[[2:46:13](https://www.youtube.com/watch?v=SZLzr-d54KI&t=9973s)]*
+Reading from Eugenics, on screen  *[[2:46:49](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10009s)]*
 
 > Eugenics is the self-direction of human evolution.
 
@@ -775,7 +775,7 @@ Reading from Eugenics, on screen  *[[2:46:13](https://www.youtube.com/watch?v=SZ
 </div>
 
 
-**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[2:48:05](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10085s)]*
+**[Wisdom of Solomon 2:10-11](/bible/wisdom-of-solomon/2#v10)**  *[[2:48:59](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10139s)]*
 
 > <sup>[10](/bible/wisdom-of-solomon/2#v10)</sup> Let us oppress the poor righteous man, let us not spare the widow, nor reverence the ancient gray hairs of the aged.
 
@@ -788,7 +788,7 @@ Reading from Eugenics, on screen  *[[2:46:13](https://www.youtube.com/watch?v=SZ
 - for that which is feeble: That's us.
 
 
-**[Matthew 24:11-12](/bible/matthew/24#v11)**  *[[2:51:36](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10296s)]*
+**[Matthew 24:11-12](/bible/matthew/24#v11)**  *[[2:52:14](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10334s)]*
 
 > <sup>[11](/bible/matthew/24#v11)</sup> And many false prophets shall rise, and shall deceive many.
 
@@ -814,7 +814,7 @@ Reading from *Head of Christ*, Wikipedia  *[[2:56:54](https://www.youtube.com/wa
 </div>
 
 
-**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[2:58:42](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10722s)]*
+**[Revelation 13:13-15](/bible/revelation/13#v13)**  *[[2:58:50](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10730s)]*
 
 > <sup>[13](/bible/revelation/13#v13)</sup> And he doeth great wonders, so that he maketh fire come down from heaven on the earth in the sight of men,
 
@@ -839,9 +839,9 @@ Reading from *Head of Christ*, Wikipedia  *[[2:56:54](https://www.youtube.com/wa
 - and cause that as many as would not worship the image of the beast should be killed: Today they say oh, you're going to hell if you don't worship that image. Back in the day, during a time of the Conquistadors, in a time of slavery, they literally put us to death for not worshiping that image.
 
 
-*[[3:00:01](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10801s)]* **The false prophet** — Although the Roman Catholic Church is the major apostasy of Christianity, those branches run deep and long. All those different Christian branches fall under this church right here. This is the false prophet and all his harlots that follow under him. So America works in conjunction with them, those religions.
+*[[3:00:33](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10833s)]* **The false prophet** — Although the Roman Catholic Church is the major apostasy of Christianity, those branches run deep and long. All those different Christian branches fall under this church right here. This is the false prophet and all his harlots that follow under him. So America works in conjunction with them, those religions.
 
-**[2 Esdras 13:8](/bible/2-esdras/13#v8)**  *[[3:01:43](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10903s)]*
+**[2 Esdras 13:8](/bible/2-esdras/13#v8)**  *[[3:02:28](https://www.youtube.com/watch?v=SZLzr-d54KI&t=10948s)]*
 
 > <sup>[8](/bible/2-esdras/13#v8)</sup> And after this I beheld, and, lo, all they which were gathered together to subdue him were sore afraid, and yet durst fight.
 
@@ -850,7 +850,7 @@ Reading from *Head of Christ*, Wikipedia  *[[2:56:54](https://www.youtube.com/wa
 - and yet durst fight: But the demon within them is still going to want to fight.
 
 
-**[2 Esdras 13:11](/bible/2-esdras/13#v11)**  *[[3:03:26](https://www.youtube.com/watch?v=SZLzr-d54KI&t=11006s)]*
+**[2 Esdras 13:11](/bible/2-esdras/13#v11)**  *[[3:03:32](https://www.youtube.com/watch?v=SZLzr-d54KI&t=11012s)]*
 
 > <sup>[11](/bible/2-esdras/13#v11)</sup> And they were all mixed together; the blast of fire, the flaming breath, and the great tempest; and fell with violence upon the multitude which was prepared to fight, and burned them up every one, so that upon a sudden of an innumerable multitude nothing was to be perceived, but only dust and smell of smoke: when I saw this I was afraid.
 
@@ -867,7 +867,7 @@ Reading from *Head of Christ*, Wikipedia  *[[2:56:54](https://www.youtube.com/wa
 
 ## In Closing
 
-*[[3:03:26](https://www.youtube.com/watch?v=SZLzr-d54KI&t=11006s)]* Brothers, never give up. With that we say shalom.
+*[[3:04:19](https://www.youtube.com/watch?v=SZLzr-d54KI&t=11059s)]* Brothers, never give up. With that we say shalom.
 
 ---
 
