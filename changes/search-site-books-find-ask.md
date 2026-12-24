@@ -1,0 +1,2 @@
+- Notes pages: Find on this page marks every match and steps through them; Ask AI about this class answers from that class's own notes and links each source to its moment.
+- Books: a Books section with the library's books to read in full by chapter, and every book and Wikipedia page read in the classes with the moments it was read, each playing on the page.

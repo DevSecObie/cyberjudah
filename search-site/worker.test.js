@@ -60,3 +60,29 @@ test("ask streams lines of JSON from either event shape", async () => {
   const lines = out.trim().split("\n").map((l) => JSON.parse(l));
   assert.deepEqual(lines, [{ sources: [] }, { t: "Edom " }, { t: "is Esau" }, { done: true }]);
 });
+
+import { chunksOf, aboutSources, ask } from "./ask.js";
+
+const NOTE = { title: "A Class", teacher: "Bishop Nathanyel", date: "2026-01-01", kind: "class", videoId: "abcdefghijk",
+  body: "## Introduction\n\n[*[1:05](https://www.youtube.com/watch?v=abcdefghijk&t=65s)*] The opening words about Edom.\n\nMore said in the same moment.\n\n## Scriptures Opened\n\n[2:10](https://www.youtube.com/watch?v=abcdefghijk&t=130s) **Obadiah 1:8** wisdom perished from Teman." };
+
+test("a class is cut into passages with their section and moment", () => {
+  const c = chunksOf(NOTE.body);
+  assert.deepEqual(c.map((x) => [x.section, x.t]), [["Introduction", 65], ["Scriptures Opened", 130]]);
+  assert.equal(c[0].text, "[1:05] The opening words about Edom. More said in the same moment.");
+});
+
+test("asking about a class links each source to its moment in that class", () => {
+  const { sources, passages } = aboutSources(NOTE, "/classes/2026/a-class", "What about Teman?");
+  assert.equal(sources.find((s) => s.title.startsWith("Scriptures Opened")).url, "/classes/2026/a-class?t=130");
+  assert.match(passages, /all from one class: "A Class", taught by Bishop Nathanyel/);
+  assert.ok(sources.every((s) => !("text" in s)));
+});
+
+test("asking about anything but a note's own address is refused", async () => {
+  const json = (b, s = 200) => ({ b, s });
+  for (const about of ["https://example.com/x", "/classes/../../secret", "/api/index", "/bible/john/3"]) {
+    const r = await ask(new Request("https://x/api/ask", { method: "POST", body: JSON.stringify({ q: "hello there", about }) }), { AI: {}, ASK_KV: {} }, json);
+    assert.equal(r.s, 400, about);
+  }
+});

@@ -37,6 +37,51 @@ export function sourcesOf(results) {
   return { sources: sources.map(({ text, ...s }) => s), passages };
 }
 
+const ABOUT = /^\/(classes|captains|study|history|encyclopedia)\/[a-z0-9][a-z0-9/_-]{0,200}$/i;
+const DATA = "https://data.cyberjudah.io";
+const stamp = (t) => { const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60; return `${h ? `${h}:${String(m).padStart(2, "0")}` : m}:${String(s).padStart(2, "0")}`; };
+
+/** One note cut into passages in its own order, each with its section and the moment it was said. */
+export function chunksOf(md) {
+  const blocks = String(md || "").replace(/<!--[\s\S]*?-->/g, "").split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
+  const chunks = [];
+  let section = "", cur = null, last = 0;
+  const flush = () => { if (cur && cur.text.trim()) chunks.push(cur); cur = null; };
+  for (const b of blocks) {
+    const h = /^#{1,4}\s+(.+)$/.exec(b);
+    if (h) { flush(); section = h[1].replace(/[*_`]/g, "").trim(); continue; }
+    const at = /[?&]t=(\d+)/.exec(b);
+    // Links and markup are dropped: the model reads the words.
+    const text = b.replace(/<[^>]+>/g, " ").replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*_`>#]/g, "").replace(/\s+/g, " ").trim();
+    if (!text) continue;
+    if (cur && cur.text.length + text.length > 1100) flush();
+    // A passage with no time of its own belongs to the moment before it.
+    if (at) last = Number(at[1]);
+    if (!cur) cur = { section, t: last, text: "" };
+    cur.text += (cur.text ? " " : "") + text;
+    if (cur.text.length > 1100) flush();
+  }
+  flush();
+  return chunks;
+}
+
+/** The passages of one note that bear on the question (or a spread of the whole note), as numbered sources. */
+export function aboutSources(note, path, q, budget = 11000) {
+  const chunks = chunksOf(note.body);
+  const words = keywordsOf(q).split(" ").filter((w) => w.length > 2 && !["summarize", "summary", "main", "points", "point", "class", "note", "notes", "opened", "remember"].includes(w));
+  const scored = chunks.map((c, i) => { const low = c.text.toLowerCase(); return { c, i, score: words.reduce((n, w) => n + (low.split(w).length - 1), 0) }; });
+  let pick = scored.filter((x) => x.score > 0).sort((a, b) => b.score - a.score || a.i - b.i);
+  // A question about the class as a whole, or words it never says: an even spread from start to end.
+  if (pick.length < 3) { const n = Math.min(chunks.length, 12), step = chunks.length / (n || 1); pick = [...pick, ...Array.from({ length: n }, (_, k) => scored[Math.floor(k * step)]).filter((x) => !pick.includes(x))]; }
+  const kept = []; let size = 0;
+  for (const x of pick) { if (size + x.c.text.length > budget) continue; kept.push(x); size += x.c.text.length; if (kept.length >= 14) break; }
+  kept.sort((a, b) => a.i - b.i);
+  const sources = kept.map((x, k) => ({ n: k + 1, kind: note.kind || "class", title: [x.c.section, x.c.t ? stamp(x.c.t) : ""].filter(Boolean).join(" · ") || note.title, url: x.c.t ? `${path}?t=${x.c.t}` : path, teacher: "", date: "", video: note.videoId || "", text: x.c.text }));
+  const head = `These passages are all from one class: "${note.title}"${note.teacher ? `, taught by ${note.teacher}` : ""}${note.date ? `, ${note.date}` : ""}. Answer only from this class.`;
+  const passages = `${head}\n\n${sources.map((s) => `[${s.n}] ${s.title}: ${s.text}`).join("\n\n")}`;
+  return { sources: sources.map(({ text, ...s }) => s), passages };
+}
+
 export function messagesFor(q, passages, history = []) {
   const turns = history.slice(-4).flatMap((t) => [{ role: "user", content: String(t.q).slice(0, 300) }, { role: "assistant", content: String(t.a).slice(0, 2000) }]);
   return [
@@ -70,11 +115,15 @@ export function toLines(stream, first) {
 const day = () => new Date().toISOString().slice(0, 10);
 
 export async function ask(request, env, json) {
-  if (!env.AI || !env.ASK_KV || !env.MEILI_URL || !env.MEILI_SEARCH_KEY) return json({ error: "off" }, 503);
+  if (!env.AI || !env.ASK_KV) return json({ error: "off" }, 503);
   let body; try { body = await request.json(); } catch { return json({ error: "bad request" }, 400); }
   const q = String(body?.q || "").trim().slice(0, 300);
   if (q.length < 2) return json({ error: "empty" }, 400);
   const history = Array.isArray(body?.history) ? body.history.filter((t) => t && t.q && t.a) : [];
+  // A question about one class reads that class's own notes; any other address is refused.
+  const about = body?.about === undefined ? "" : String(body.about).replace(/\/$/, "");
+  if (about && (!ABOUT.test(about) || about.includes(".."))) return json({ error: "bad request" }, 400);
+  if (!about && (!env.MEILI_URL || !env.MEILI_SEARCH_KEY)) return json({ error: "off" }, 503);
 
   const ip = request.headers.get("cf-connecting-ip") || "local";
   if (env.ASK_LIMIT) { const { success } = await env.ASK_LIMIT.limit({ key: ip }); if (!success) return json({ error: "slow" }, 429); }
@@ -85,7 +134,13 @@ export async function ask(request, env, json) {
   await env.ASK_KV.put(key, String(used + 1), { expirationTtl: 3 * 86400 });
 
   let found;
-  try {
+  if (about) {
+    try {
+      const res = await fetch(`${DATA}/api/notes${about}.json`, { signal: AbortSignal.timeout(4000) });
+      if (!res.ok) throw new Error(String(res.status));
+      found = aboutSources(await res.json(), about, q);
+    } catch { return json({ error: "search" }, 503); }
+  } else try {
     const res = await fetch(`${env.MEILI_URL.replace(/\/$/, "")}/multi-search`, {
       method: "POST", signal: AbortSignal.timeout(3000),
       headers: { authorization: `Bearer ${env.MEILI_SEARCH_KEY}`, "content-type": "application/json" },

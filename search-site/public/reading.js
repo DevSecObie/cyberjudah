@@ -5,6 +5,9 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const ICON = {
   list: `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>`,
   up: `<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>`,
+  find: `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>`,
+  ai: `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7z"/></svg>`,
+  chev: (d) => `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d === "up" ? "m6 15 6-6 6 6" : "m6 9 6 6 6-6"}"/></svg>`,
   back: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>`,
 };
 const KEY = (path) => `cj-place:${path}`;
@@ -23,9 +26,10 @@ const headroom = () => (innerWidth >= 1024 ? 84 : 68);
 /**
  * @param {HTMLElement} article the note, already drawn
  * @param {string} path the note's address, the key its place is kept under
- * @param {{resume?: boolean}} opts resume: offer the place kept from an earlier visit
+ * @param {{resume?: boolean, title?: string, ask?: boolean}} opts resume: offer the place kept from an earlier visit;
+ *   title and ask: the note's name, and whether CyberJudah AI can be asked about it
  */
-export function readingAids(article, path, { resume = true } = {}) {
+export function readingAids(article, path, { resume = true, title = "", ask = false } = {}) {
   live?.abort(); live = new AbortController();
   const { signal } = live, body = article.querySelector(".pg-main");
   if (!body) return;
@@ -39,7 +43,12 @@ export function readingAids(article, path, { resume = true } = {}) {
   const aids = document.createElement("div");
   aids.className = "ra";
   aids.innerHTML = `<div class="ra-bar" aria-hidden="true"><i></i></div>
-    ${hasList ? `<button type="button" class="ra-open" aria-haspopup="dialog">${ICON.list}<span>Contents</span></button>` : ""}
+    <div class="ra-tools">
+      <button type="button" class="ra-tool ra-find-open" aria-label="Find on this page">${ICON.find}<span>Find</span></button>
+      ${ask ? `<button type="button" class="ra-tool ra-ask" aria-label="Ask CyberJudah AI about this class">${ICON.ai}<span>Ask AI about this class</span></button>` : ""}
+      ${hasList ? `<button type="button" class="ra-tool ra-open" aria-haspopup="dialog">${ICON.list}<span>Contents</span></button>` : ""}
+    </div>
+    <form class="ra-find" role="search" hidden><span class="ra-find-i">${ICON.find}</span><input type="search" aria-label="Find on this page" placeholder="Find on this page" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span class="ra-find-none" hidden>No matches</span><button type="button" class="ra-find-prev" aria-label="Previous match">${ICON.chev("up")}</button><button type="button" class="ra-find-next" aria-label="Next match">${ICON.chev("down")}</button><button type="button" class="ra-find-x" aria-label="Close find">✕</button></form>
     <button type="button" class="ra-top" aria-label="Back to top" hidden>${ICON.up}</button>
     <div class="ra-place" role="status" hidden><button type="button" class="ra-place-go">${ICON.back}<span></span></button><button type="button" class="ra-place-x" aria-label="Dismiss">✕</button></div>
     ${hasList ? `<dialog class="pg-sheet ra-sheet" aria-labelledby="ra-title"><div class="pg-sheet-in"><header class="pg-sheet-head"><span class="pg-sheet-grab" aria-hidden="true"></span><h2 id="ra-title">On this page</h2><button type="button" class="pg-sheet-x" data-close aria-label="Close">✕</button></header><nav class="ra-list" aria-label="On this page">${rows}</nav></div></dialog>` : ""}`;
@@ -50,10 +59,11 @@ export function readingAids(article, path, { resume = true } = {}) {
   gone.observe(article.parentNode, { childList: true });
   // Computer: the list stays beside the notes, under the recording.
   const side = article.querySelector(".pg-side");
-  if (hasList && side) {
+  if (side) {
     const stick = document.createElement("div"); stick.className = "ra-stick";
     const vid = side.querySelector(".pg-video"); if (vid) stick.append(vid);
-    stick.insertAdjacentHTML("beforeend", `<nav class="ra-toc" aria-label="On this page"><h2>On this page</h2><div class="ra-list">${rows}</div></nav>`);
+    stick.insertAdjacentHTML("beforeend", `<div class="ra-row"><button type="button" class="ra-btn ra-find-open">${ICON.find}<span>Find on this page</span></button>${ask ? `<button type="button" class="ra-btn ra-ask">${ICON.ai}<span>Ask AI about this class</span></button>` : ""}</div>`
+      + (hasList ? `<nav class="ra-toc" aria-label="On this page"><h2>On this page</h2><div class="ra-list">${rows}</div></nav>` : ""));
     side.prepend(stick);
   }
   const $ = (s) => aids.querySelector(s), bar = $(".ra-bar i"), top = $(".ra-top"), place = $(".ra-place"), sheet = $(".ra-sheet"), open = $(".ra-open");
@@ -65,11 +75,51 @@ export function readingAids(article, path, { resume = true } = {}) {
   const section = (y = nowY()) => { let cur = null; for (const h of heads) { if (topOf(h) - headroom() - 12 <= y) cur = h; else break; } return cur; };
   const jump = (id) => { const h = document.getElementById(id); if (!h) return; keep(); goY(topOf(h) - headroom()); };
 
+  // Find on this page: every match is marked, the arrows step through them.
+  const find = $(".ra-find"), field = find.querySelector("input"), none = $(".ra-find-none");
+  let hits = [], at = -1, findTimer = 0;
+  const clearHits = () => { for (const m of body.querySelectorAll("mark.ra-hit")) { const p = m.parentNode; p.replaceChild(document.createTextNode(m.textContent), m); p.normalize(); } hits = []; at = -1; };
+  const show = (i) => {
+    if (!hits.length) return;
+    hits[at]?.classList.remove("cur"); at = (i + hits.length) % hits.length; hits[at].classList.add("cur");
+    goY(topOf(hits[at]) - innerHeight / 2 + 40, false);
+  };
+  const search = () => {
+    clearHits();
+    const q = field.value.trim().toLowerCase();
+    none.hidden = true;
+    if (q.length < 2) return;
+    const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement.closest("script, style, button.pg-time") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
+    const nodes = []; for (let n = walker.nextNode(); n; n = walker.nextNode()) if (n.nodeValue.toLowerCase().includes(q)) nodes.push(n);
+    for (const n of nodes) {
+      const text = n.nodeValue, low = text.toLowerCase(), frag = document.createDocumentFragment();
+      let from = 0;
+      for (let i = low.indexOf(q); i !== -1 && hits.length < 500; i = low.indexOf(q, from)) {
+        frag.append(text.slice(from, i));
+        const m = document.createElement("mark"); m.className = "ra-hit"; m.textContent = text.slice(i, i + q.length); frag.append(m); hits.push(m);
+        from = i + q.length;
+      }
+      frag.append(text.slice(from)); n.parentNode.replaceChild(frag, n);
+    }
+    none.hidden = hits.length > 0;
+    if (hits.length) { const y = nowY(); show(Math.max(0, hits.findIndex((m) => topOf(m) >= y))); }
+  };
+  const openFind = () => { keep(); find.hidden = false; aids.classList.add("finding"); field.focus(); field.select(); if (field.value) search(); };
+  const closeFind = () => { find.hidden = true; aids.classList.remove("finding"); clearHits(); none.hidden = true; };
+  field.addEventListener("input", () => { clearTimeout(findTimer); findTimer = setTimeout(search, 160); }, { signal });
+  find.addEventListener("submit", (e) => { e.preventDefault(); if (hits.length) show(at + 1); else search(); }, { signal });
+  find.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); closeFind(); } else if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); show(at - 1); } }, { signal });
+
   const lists = () => [...aids.querySelectorAll(".ra-list a"), ...article.querySelectorAll(".ra-list a")];
   document.addEventListener("click", (e) => {
     if (!e.target.closest?.(".ra, .pg-note")) return;
     const row = e.target.closest(".ra-list a");
     if (row) { e.preventDefault(); e.stopPropagation(); if (sheet?.open) sheet.close(); jump(row.dataset.sec); return; }
+    if (e.target.closest(".ra-find-open")) { openFind(); return; }
+    if (e.target.closest(".ra-find-x")) { closeFind(); return; }
+    if (e.target.closest(".ra-find-next")) { show(at + 1); return; }
+    if (e.target.closest(".ra-find-prev")) { show(at - 1); return; }
+    if (e.target.closest(".ra-ask")) { dispatchEvent(new CustomEvent("cj-ask-about", { detail: { path, title } })); return; }
     if (e.target.closest(".ra-open")) { sheet.showModal(); sheet.querySelector(".on")?.scrollIntoView({ block: "center" }); return; }
     if (sheet && (e.target === sheet || e.target.closest(".ra-sheet [data-close]"))) { sheet.close(); return; }
     if (e.target.closest(".ra-top")) { keep(); goY(0); return; }
