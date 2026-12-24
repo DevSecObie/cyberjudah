@@ -124,12 +124,59 @@ async function note(el, path, params) {
   whereIn(where, d.body).then(() => { if (where.children.length) where.parentElement.hidden = false; }).catch(() => {});
   // Arriving at a moment, a section or a place Back remembers is not the time to offer an older place.
   readingAids(el.querySelector(".pg-note"), path.replace(/\/$/, ""), { resume: !t && !location.hash && history.state?.y == null, title: d.title, ask: true });
+  const api = `&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
   el.querySelector(".pg-main").addEventListener("click", (e) => {
     const b = e.target.closest(".pg-time"); if (!b) return;
     const f = el.querySelector(".pg-video iframe"); if (!f) return;
-    f.src = yt(d.videoId, Number(b.dataset.t), true);
+    f.src = yt(d.videoId, Number(b.dataset.t), true) + api;
     f.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
+  if (d.videoId) followVideo(el, api);
+}
+
+// While the recording plays, the notes know where it is. Read ahead, or scroll back, and a button
+// offers the way to the part being taught now.
+function followVideo(el, api) {
+  const f = el.querySelector(".pg-video iframe"), main = el.querySelector(".pg-main");
+  const marks = [...main.querySelectorAll(".pg-time")].map((b) => ({ b, t: Number(b.dataset.t) })).sort((x, y) => x.t - y.t);
+  if (!f || !marks.length) return;
+  if (!f.src.includes("enablejsapi")) f.src += api;
+  const chip = document.createElement("button");
+  chip.type = "button"; chip.className = "pg-now"; chip.hidden = true;
+  chip.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span></span>`;
+  el.querySelector(".pg-note").append(chip);
+  let now = 0, playing = false, at = null;
+  const clock = (s) => { const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = Math.floor(s % 60); return `${h ? `${h}:${String(m).padStart(2, "0")}` : m}:${String(x).padStart(2, "0")}`; };
+  const show = () => {
+    at = null; for (const m of marks) { if (m.t <= now + 1) at = m; else break; }
+    if (!at || !playing) { chip.hidden = true; return; }
+    const r = at.b.getBoundingClientRect(), off = r.bottom < 80 || r.top > innerHeight - 120;
+    chip.hidden = !off;
+    if (off) { chip.querySelector("span").textContent = `Jump to where the video is · ${clock(now)}`; chip.classList.toggle("up", r.bottom < 80); }
+  };
+  chip.addEventListener("click", () => {
+    if (!at) return;
+    const line = at.b.closest("p, li, h2, h3, blockquote") || at.b;
+    line.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    line.classList.add("pg-now-at"); setTimeout(() => line.classList.remove("pg-now-at"), 2400);
+    chip.hidden = true;
+  });
+  const listen = () => { try { f.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*"); } catch {} };
+  const scroller = () => (innerWidth >= 1024 ? document.getElementById("main") : window) || window;
+  const onScroll = () => { if (!f.isConnected) { off(); return; } if (playing) show(); };
+  const onMsg = (e) => {
+    if (!f.isConnected) { off(); return; }
+    if (e.source !== f.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
+    let m; try { m = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch { return; }
+    const ct = m?.info?.currentTime, ps = m?.info?.playerState;
+    if (typeof ct === "number" && ct > 0) now = ct;
+    if (typeof ps === "number") playing = ps === 1 || ps === 3;
+    show();
+  };
+  const sc = scroller();
+  function off() { removeEventListener("message", onMsg); sc.removeEventListener("scroll", onScroll); }
+  addEventListener("message", onMsg); sc.addEventListener("scroll", onScroll, { passive: true });
+  f.addEventListener("load", listen); listen();
 }
 
 // ---------- the Bible ----------

@@ -1,0 +1,1 @@
+- Search site: on a note page a "Jump to where the video is" button appears while the recording plays and the part being taught is off screen. Scrolling over the side column now moves the page when the column has nothing more to scroll.

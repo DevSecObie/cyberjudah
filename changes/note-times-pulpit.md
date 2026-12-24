@@ -1,0 +1,1 @@
+- Notes: the time links in The Pulpit and the Politics of Lost Identity now land on the caption line where each line is said. Only the times changed.

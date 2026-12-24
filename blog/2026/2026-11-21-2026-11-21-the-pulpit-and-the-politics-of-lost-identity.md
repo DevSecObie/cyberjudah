@@ -17,17 +17,17 @@ tags: ["IUIC in the ClassRoom", "false-religion", "mercy", "repentance", "the-am
 
 ## Introduction
 
-*[[7:59](https://www.youtube.com/watch?v=rZik9UiFyCo&t=479s)]* Sons of God, patient saints, sons of God. Hand salute. Salute down. To the honorable daughters of Sarah, we say shalom. We in this building. All praises to the Most High. Today's class is entitled The Pulpit and the Politics of Lost Identity. That title right there. See that? It's not as long as Bishop Yawasap's. It's kind of short, but it gets to the point. The pulpit and the politics of lost identity. I like that thing right there.
+*[[8:07](https://www.youtube.com/watch?v=rZik9UiFyCo&t=487s)]* Sons of God, patient saints, sons of God. Hand salute. Salute down. To the honorable daughters of Sarah, we say shalom. We in this building. All praises to the Most High. Today's class is entitled The Pulpit and the Politics of Lost Identity. That title right there. See that? It's not as long as Bishop Yawasap's. It's kind of short, but it gets to the point. The pulpit and the politics of lost identity. I like that thing right there.
 
 ## Scriptures Opened
 
-*[[9:30](https://www.youtube.com/watch?v=rZik9UiFyCo&t=570s)]* **In The News: The class thumbnail video, "The Pulpit and the Politics of Lost Identity": "For there shall arise false Christs and false prophets and shall show great signs and wonders insomuch that if it were possible they shall deceive the very elect." "Jesus was not a black man. Stop making skin color an idol. You are a child of God."** — All praises.
+*[[10:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=600s)]* **In The News: The class thumbnail video, "The Pulpit and the Politics of Lost Identity": "For there shall arise false Christs and false prophets and shall show great signs and wonders insomuch that if it were possible they shall deceive the very elect." "Jesus was not a black man. Stop making skin color an idol. You are a child of God."** — All praises.
 
 *[[13:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=793s)]* **In The News: Al Sharpton, on the stage at the funeral: "I thought about this because if this had been a racial killing we'd have been rioting. But I didn't see a lot of us that should be here today."** — Can somebody tell Al the IUIC was there? From the first day. Al knew he was there. He knew you couldn't miss us. We was there. He lying. He's a liar.
 
-*[[14:23](https://www.youtube.com/watch?v=rZik9UiFyCo&t=863s)]* But I tell you Christians, they are really something else. The Christian church is a coven of witches. That's what I call it. They are a brood of antichrist.
+*[[15:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=928s)]* But I tell you Christians, they are really something else. The Christian church is a coven of witches. That's what I call it. They are a brood of antichrist.
 
-**[1 John 2:18-19](/bible/1-john/2#v18)**  *[[15:41](https://www.youtube.com/watch?v=rZik9UiFyCo&t=941s)]*
+**[1 John 2:18-19](/bible/1-john/2#v18)**  *[[16:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=961s)]*
 
 > <sup>[18](/bible/1-john/2#v18)</sup> Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time.
 
@@ -42,7 +42,7 @@ tags: ["IUIC in the ClassRoom", "false-religion", "mercy", "repentance", "the-am
 - but they were not of us; for if they had been of us, they would no doubt have continued with us: You know why? This goes for a lot of you brothers and sisters. Sometimes when people get corrected they decide to leave this truth. What would you have continued to do? Though correction comes what would you do?
 
 
-*[[17:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1051s)]* Another scripture Christ said strive to enter the strait gate. The word strive means what? To fight. If you're not going to fight to stay in this truth, then you were never of us. That's all you men and women. Correction comes, oh I'm mad. I'm Israelite hurt, butt hurt. Church hurt, is that it?
+*[[17:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1054s)]* Another scripture Christ said strive to enter the strait gate. The word strive means what? To fight. If you're not going to fight to stay in this truth, then you were never of us. That's all you men and women. Correction comes, oh I'm mad. I'm Israelite hurt, butt hurt. Church hurt, is that it?
 
 <div class="reading">
 
@@ -53,7 +53,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[1 John 2:19-22](/bible/1-john/2#v19)**  *[[18:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1093s)]*
+**[1 John 2:19-22](/bible/1-john/2#v19)**  *[[18:05](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1085s)]*
 
 > <sup>[19](/bible/1-john/2#v19)</sup> They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us.
 
@@ -68,7 +68,7 @@ Strong's Greek dictionary
 > <sup>[22](/bible/1-john/2#v22)</sup> Who is a liar but he that denieth that Jesus is the Christ? He is antichrist, that denieth the Father and the Son.
 
 
-**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[18:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1138s)]*
+**[1 John 4:1-3](/bible/1-john/4#v1)**  *[[19:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1149s)]*
 
 > <sup>[1](/bible/1-john/4#v1)</sup> Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world.
 
@@ -99,7 +99,7 @@ Strong's Greek dictionary
 - and this is that spirit of antichrist: Some of your mothers and fathers are antichrist. Some of your friends in the world, your associates in the world, people at work are antichrist.
 
 
-**[2 John 1:5-7](/bible/2-john/1#v5)**  *[[21:16](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1276s)]*
+**[2 John 1:5-7](/bible/2-john/1#v5)**  *[[22:04](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1324s)]*
 
 > <sup>[5](/bible/2-john/1#v5)</sup> And now I beseech thee, lady, not as though I wrote a new commandment unto thee, but that which we had from the beginning, that we love one another.
 
@@ -114,7 +114,7 @@ Strong's Greek dictionary
 - This is a deceiver and an antichrist: This antichrist spirit would reject God's commandments, would reject Christ came in the flesh, the flesh of a black man. They would deny that. That is an antichrist spirit.
 
 
-*[[23:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1418s)]* Now, in this coven of witches that they call the church today, the church is in the biblical context, the church is only the 12 tribes of Israel. It is not a Baptist congregation, a Catholic congregation, Lutheran, Mormon, Episcopalian. Those are not churches. The word church is Greek meaning assembly. So, when the Bible uses the word church like the Church at Rome, the Church at Thyatira, the Church of Ephesus, those were Israelite assemblies.
+*[[23:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1419s)]* Now, in this coven of witches that they call the church today, the church is in the biblical context, the church is only the 12 tribes of Israel. It is not a Baptist congregation, a Catholic congregation, Lutheran, Mormon, Episcopalian. Those are not churches. The word church is Greek meaning assembly. So, when the Bible uses the word church like the Church at Rome, the Church at Thyatira, the Church of Ephesus, those were Israelite assemblies.
 
 <div class="reading">
 
@@ -125,7 +125,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Acts 7:37-38](/bible/acts/7#v37)**  *[[23:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1418s)]*
+**[Acts 7:37-38](/bible/acts/7#v37)**  *[[24:26](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1466s)]*
 
 > <sup>[37](/bible/acts/7#v37)</sup> This is that Moses, which said unto the children of Israel, A prophet shall the Lord your God raise up unto you of your brethren, like unto me; him shall ye hear.
 >
@@ -136,22 +136,22 @@ Strong's Greek dictionary
 - who received the lively oracles to give unto us: So the only church according to the Bible are the 12 tribes of Israel that was with Moses in the wilderness. Everybody understands that? There's no Catholic church. I mean, we use the word church loosely because of today's society, but in terms of teaching properly, church is only the 12 tribes of Israel.
 
 
-*[[25:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1515s)]* **In The News: "The making of an apostle today": the installation of Michael Alexander Todd as apostle of Transformation Church: "We affirm and install you as apostle Michael Alexander Todd."** — Stop. Not only do you got there, you have sodomites anointing him. And women.
+*[[25:21](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1521s)]* **In The News: "The making of an apostle today": the installation of Michael Alexander Todd as apostle of Transformation Church: "We affirm and install you as apostle Michael Alexander Todd."** — Stop. Not only do you got there, you have sodomites anointing him. And women.
 
 *[[25:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1515s)]* **In The News: The installation, in the clip: "We the clergy and the people assembled support and confirm this apostolic affirmation."** — Stop. Pause it. Now you see that little white collar, the black, a lot of them yesterday was dressed like that. It's Roman Catholicism. But now they'll tell you they're not Catholic, showing you that the Protestant church follows the Catholic church primarily a lot of things.
 
 *[[28:29](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1709s)]* **In The News: A commentator on the installation: "Just when we thought Mike Todd couldn't get any worse, he did. Mike Todd, the same guy who spit in his hand and rubbed it on his congregation's face during a sermon."** — Esau had to comment on this. I had to laugh. That's some sodomite stuff. You know what sodomites, they spit on each other. They were urinating on each other. Some of them like are into defecating on each other.
 
-*[[30:04](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1804s)]* **In The News: The commentator: Mike Todd was anointed by "a guy named Tim Ross, who said that Jesus was his favorite stripper", and the clip of Tim Ross: "The only stripper I'm in love with is Jesus."** — I tell you, you know Esau said some harsh things. Remember the said black churches need to close down. They do cuz they're the worst. Black churches are the worst.
+*[[29:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1787s)]* **In The News: The commentator: Mike Todd was anointed by "a guy named Tim Ross, who said that Jesus was his favorite stripper", and the clip of Tim Ross: "The only stripper I'm in love with is Jesus."** — I tell you, you know Esau said some harsh things. Remember the said black churches need to close down. They do cuz they're the worst. Black churches are the worst.
 
-**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[31:23](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1883s)]*
+**[Isaiah 22:14](/bible/isaiah/22#v14)**  *[[32:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1921s)]*
 
 > <sup>[14](/bible/isaiah/22#v14)</sup> And it was revealed in mine ears by the Lord of hosts, Surely this iniquity shall not be purged from you till ye die, saith the Lord God of hosts.
 
 - Surely this iniquity shall not be purged from you till ye die: Some men, some women have to die. God must remove them off the planet Earth because they're too damn wicked. Jesus was a stripper. You can't make this stuff up.
 
 
-**[2 Corinthians 11:13-14](/bible/2-corinthians/11#v13)**  *[[32:07](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1927s)]*
+**[2 Corinthians 11:13-14](/bible/2-corinthians/11#v13)**  *[[32:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1959s)]*
 
 > <sup>[13](/bible/2-corinthians/11#v13)</sup> For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ.
 
@@ -166,7 +166,7 @@ Strong's Greek dictionary
 - for Satan himself is transformed into an angel of light: The devil himself. And that verse 14 lets you know that in the garden it was not a snake that came to Eve. Satan came to her as an angel of light. A subtile angel of light. That's how he came.
 
 
-*[[33:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1980s)]* The angel that's over these churches were the lead bishops that was over the church. John was not writing letters and emailing them to Michael or Gabriel. The angels there were the men over the church. The word angel means messenger.
+*[[33:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2011s)]* The angel that's over these churches were the lead bishops that was over the church. John was not writing letters and emailing them to Michael or Gabriel. The angels there were the men over the church. The word angel means messenger.
 
 <div class="reading">
 
@@ -177,7 +177,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Revelation 2:1-2](/bible/revelation/2#v1)**  *[[33:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=1980s)]*
+**[Revelation 2:1-2](/bible/revelation/2#v1)**  *[[33:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2008s)]*
 
 > <sup>[1](/bible/revelation/2#v1)</sup> Unto the angel of the church of Ephesus write; These things saith he that holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks;
 
@@ -190,7 +190,7 @@ Strong's Greek dictionary
 - and thou hast tried them which say they are apostles, and are not, and hast found them liars: Yes, see that. So you had even back then, you had men trying to establish themselves as apostles back then. I'm going to show you that in second Corinthians. Paul had to address that.
 
 
-**[2 Corinthians 11:12](/bible/2-corinthians/11#v12)**  *[[34:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2077s)]*
+**[2 Corinthians 11:12](/bible/2-corinthians/11#v12)**  *[[35:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2110s)]*
 
 > <sup>[12](/bible/2-corinthians/11#v12)</sup> But what I do, that I will do, that I may cut off occasion from them which desire occasion; that wherein they glory, they may be found even as we.
 
@@ -205,19 +205,19 @@ Strong's Greek dictionary
 
 *[[36:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2207s)]* **In The News: Phillip Anthony Mitchell, in an older video: "You want to be careful not to treat your salvation as common and ordinary because your salvation came at a high price."** — What happened to the Batman voice he had? He don't have it now. That's the real him. I'm Batman, damn it. I'm Batman. He didn't talk like that. Now, this is the real him here.
 
-*[[36:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2207s)]* Now, I know people say why y'all get on Phillip Anthony Mitchell. Now, we would have left that negro alone had he shut his mouth. But he kept running his lips about the Israelites. Okay, you want to play around? You going to F around and find out. Y'all better leave us alone. This is the real Phillip Anthony Mitchell. This is him.
+*[[37:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2235s)]* Now, I know people say why y'all get on Phillip Anthony Mitchell. Now, we would have left that negro alone had he shut his mouth. But he kept running his lips about the Israelites. Okay, you want to play around? You going to F around and find out. Y'all better leave us alone. This is the real Phillip Anthony Mitchell. This is him.
 
 *[[40:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2438s)]* **In The News: Phillip Anthony Mitchell, in the older video, again: "You want to be careful not to treat your salvation as common and ordinary."** — So what happened? 2018 he went to Israel. He met with some Christian Zionists. They gave him a whole new look, told him how to dress, how to talk, how to act. He came back as Batman. Black Batman. He came back like this. I'm Batman.
 
 *[[40:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2438s)]* **In The News: Cam Newton asks Phillip Anthony Mitchell, "Are homosexuals going to heaven?" Mitchell: "Holiness and purity does not mean I don't have struggles. It just means I yield to them just a little bit less."** — You playing around with the answer. The answer's no.
 
-*[[43:11](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2591s)]* **In The News: Cam Newton: "So being homosexual is not of God." Mitchell: "What do you mean by that?"** — Wait, he's confused now? The negro is confused?
+*[[43:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2593s)]* **In The News: Cam Newton: "So being homosexual is not of God." Mitchell: "What do you mean by that?"** — Wait, he's confused now? The negro is confused?
 
-*[[44:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2678s)]* **In The News: Mitchell: "We can take that and we can beat people who are struggling with homosexuality over their head and condemn them for their practice."** — Why is it beating people over the head if you read that Scripture to them? It says what it says. And a whole list of things. So why is that, because he's trying to say that's abuse.
+*[[44:35](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2675s)]* **In The News: Mitchell: "We can take that and we can beat people who are struggling with homosexuality over their head and condemn them for their practice."** — Why is it beating people over the head if you read that Scripture to them? It says what it says. And a whole list of things. So why is that, because he's trying to say that's abuse.
 
-*[[45:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2717s)]* For one, this was happened to Christian church for those that don't read the Bible or don't think the Bible holds any value. We all clear that he danced around the scripture. Listen to what God has to say.
+*[[45:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2737s)]* For one, this was happened to Christian church for those that don't read the Bible or don't think the Bible holds any value. We all clear that he danced around the scripture. Listen to what God has to say.
 
-**[2 Corinthians 4:2](/bible/2-corinthians/4#v2)**  *[[45:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2717s)]*
+**[2 Corinthians 4:2](/bible/2-corinthians/4#v2)**  *[[45:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2751s)]*
 
 > <sup>[2](/bible/2-corinthians/4#v2)</sup> But have renounced the hidden things of dishonesty, not walking in craftiness, nor handling the word of God deceitfully; but by manifestation of the truth commending ourselves to every man’s conscience in the sight of God.
 
@@ -228,7 +228,7 @@ Strong's Greek dictionary
 - commending ourselves to every man's conscience in the sight of God: The priest lip should keep the laws of God. That's what the scripture says. Nobody understands what you're saying. Is it right or wrong? Cam Newton don't understand. So can you do it or not?
 
 
-**[Jeremiah 48:10](/bible/jeremiah/48#v10)**  *[[46:54](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2814s)]*
+**[Jeremiah 48:10](/bible/jeremiah/48#v10)**  *[[46:57](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2817s)]*
 
 > <sup>[10](/bible/jeremiah/48#v10)</sup> Cursed be he that doeth the work of the Lord deceitfully, and cursed be he that keepeth back his sword from blood.
 
@@ -237,9 +237,9 @@ Strong's Greek dictionary
 - and cursed be he that keepeth back his sword from blood: Cursed is the man that keepeth back his sword from blood. Meaning, you refuse to say that if you continue in that lifestyle, you're condemned of God. You will not inherit the kingdom of heaven. Plain and simple. And it's back to what you were saying, deacon. It's because this congregation is full of homosexuals that's unrepentant. That Edomite that spoke was right. You are serving of the devil.
 
 
-*[[47:36](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2856s)]* **In The News: A video: "Pastor cuts off guest pastor for telling congregation it's important they read the Bible and understand it for themselves, 'stay in the word'"; the guest: "Stay in the word." The pastor: "This is a Joshua generation."** — Now, the sister, she invites the brother to preach at her church. Then when he starts preaching, watch what she does. When the pastor is narcissistic, so she cuts off the guest preacher after he told people read the word. You see all the damn confusion in that church? Huh?
+*[[48:05](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2885s)]* **In The News: A video: "Pastor cuts off guest pastor for telling congregation it's important they read the Bible and understand it for themselves, 'stay in the word'"; the guest: "Stay in the word." The pastor: "This is a Joshua generation."** — Now, the sister, she invites the brother to preach at her church. Then when he starts preaching, watch what she does. When the pastor is narcissistic, so she cuts off the guest preacher after he told people read the word. You see all the damn confusion in that church? Huh?
 
-**[1 Corinthians 14:33-34](/bible/1-corinthians/14#v33)**  *[[49:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=2950s)]*
+**[1 Corinthians 14:33-34](/bible/1-corinthians/14#v33)**  *[[50:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3002s)]*
 
 > <sup>[33](/bible/1-corinthians/14#v33)</sup> For God is not the author of confusion, but of peace, as in all churches of the saints.
 
@@ -254,14 +254,14 @@ Strong's Greek dictionary
 - as also saith the law: What law? Get that law in Genesis 3:16. This is the law.
 
 
-**[Genesis 3:16](/bible/genesis/3#v16)**  *[[50:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3051s)]*
+**[Genesis 3:16](/bible/genesis/3#v16)**  *[[50:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3058s)]*
 
 > <sup>[16](/bible/genesis/3#v16)</sup> Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire shall be to thy husband, and he shall rule over thee.
 
 - and he shall rule over thee: So the law says she must be subject to her husband. And he shall rule over her.
 
 
-**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[50:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3051s)]*
+**[1 Corinthians 14:34-35](/bible/1-corinthians/14#v34)**  *[[50:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3033s)]*
 
 > <sup>[34](/bible/1-corinthians/14#v34)</sup> Let your women keep silence in the churches: for it is not permitted unto them to speak; but they are commanded to be under obedience, as also saith the law.
 >
@@ -274,7 +274,7 @@ Strong's Greek dictionary
 - for it is a shame for women to speak in the church: Now what is so hard about following that? Women just hate that. Why? Because that spirit of feminism is running rampant throughout the earth.
 
 
-**[Numbers 27:16](/bible/numbers/27#v16)**  *[[51:44](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3104s)]*
+**[Numbers 27:16](/bible/numbers/27#v16)**  *[[52:07](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3127s)]*
 
 > <sup>[16](/bible/numbers/27#v16)</sup> Let the Lord, the God of the spirits of all flesh, set a man over the congregation,
 
@@ -283,7 +283,7 @@ Strong's Greek dictionary
 
 *[[52:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3154s)]* **In The News: A video of a prophetess: "I don't need to feel God to preach, just like I don't need to feel God to prophesy. My sister will tell you. She has watched me prophesy accurately drunk."** — Didn't we just read no drunkards?
 
-**[Titus 2:3-4](/bible/titus/2#v3)**  *[[52:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3154s)]*
+**[Titus 2:3-4](/bible/titus/2#v3)**  *[[52:45](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3165s)]*
 
 > <sup>[3](/bible/titus/2#v3)</sup> The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;
 >
@@ -292,9 +292,9 @@ Strong's Greek dictionary
 - That they may teach the young women: See that? So, women can teach. But that's what they teach the young women.
 
 
-*[[53:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3211s)]* **In The News: The prophetess: "Came out the restaurant so drunk that they had to kick me out of a ditch. And they dragged me to the car, and I was accurate. Drunk."** — You can't make this stuff up. And you know these people get millions of followers. People follow these mental messy minded people. Homiletic, that's a real word? What does it mean? I never heard of it. I thought a drunk behind made it up.
+*[[54:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3240s)]* **In The News: The prophetess: "Came out the restaurant so drunk that they had to kick me out of a ditch. And they dragged me to the car, and I was accurate. Drunk."** — You can't make this stuff up. And you know these people get millions of followers. People follow these mental messy minded people. Homiletic, that's a real word? What does it mean? I never heard of it. I thought a drunk behind made it up.
 
-**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[54:27](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3267s)]*
+**[Ezekiel 13:17](/bible/ezekiel/13#v17)**  *[[55:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3309s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 
@@ -303,14 +303,14 @@ Strong's Greek dictionary
 - set thy face against the daughters of thy people: Now, that's what God said.
 
 
-**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[55:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3317s)]*
+**[Jeremiah 31:22](/bible/jeremiah/31#v22)**  *[[55:36](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3336s)]*
 
 > <sup>[22](/bible/jeremiah/31#v22)</sup> How long wilt thou go about, O thou backsliding daughter? for the Lord hath created a new thing in the earth, A woman shall compass a man.
 
 - A woman shall compass a man: That came with the feminist movement. Most High allowed that thing to go down. So now that it's gone down and women are feeling themselves, they want to rule a man, dominate man, and when they do that, they lose the man. Notice they don't do that with the white man. They don't do that with the Asian man. They only try to rule the black man.
 
 
-**[Ezekiel 13:17-23](/bible/ezekiel/13#v17)**  *[[56:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3366s)]*
+**[Ezekiel 13:17-23](/bible/ezekiel/13#v17)**  *[[56:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3370s)]*
 
 > <sup>[17](/bible/ezekiel/13#v17)</sup> Likewise, thou son of man, set thy face against the daughters of thy people, which prophesy out of their own heart; and prophesy thou against them,
 
@@ -359,7 +359,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from On-screen post: Bishop Yvette Flunder · read by Captain Uri  *[[1:01:30](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3690s)]*
+Reading from On-screen post: Bishop Yvette Flunder · read by Captain Uri  *[[1:02:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3722s)]*
 
 > Bishop Yvette Flunder of the City of Refuge United Church of Christ, UCC in Oakland, USA, suggests that a third testament is needed in the Bible to address what she calls the problematic parts in the Old and New Testaments which pander to modern life.
 
@@ -370,7 +370,7 @@ Reading from On-screen post: Bishop Yvette Flunder · read by Captain Uri  *[[1:
 </div>
 
 
-*[[1:02:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3742s)]* So Thyatira is Greek. It means daughter.
+*[[1:02:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3759s)]* So Thyatira is Greek. It means daughter.
 
 <div class="reading">
 
@@ -381,7 +381,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Revelation 2:18-20](/bible/revelation/2#v18)**  *[[1:02:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3742s)]*
+**[Revelation 2:18-20](/bible/revelation/2#v18)**  *[[1:02:36](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3756s)]*
 
 > <sup>[18](/bible/revelation/2#v18)</sup> And unto the angel of the church in Thyatira write; These things saith the Son of God, who hath his eyes like unto a flame of fire, and his feet are like fine brass;
 
@@ -398,9 +398,9 @@ Strong's Greek dictionary
 - and to eat things sacrificed unto idols: Into idolatry. Women, like Bishop says, women are subject to idolatry. They are more prone to it than men. They love things that they can see. Okay?
 
 
-*[[1:04:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3842s)]* Yeah, here's the two wives thing. Those two women, I've heard several videos where women spoke about them and said they are in a lesbian relationship. Okay? Show me the one where the woman's kissing the cross. Well, that's a baby girl. Yep, right there. They love idols. Women are prone to it. More so than men.
+*[[1:04:32](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3872s)]* Yeah, here's the two wives thing. Those two women, I've heard several videos where women spoke about them and said they are in a lesbian relationship. Okay? Show me the one where the woman's kissing the cross. Well, that's a baby girl. Yep, right there. They love idols. Women are prone to it. More so than men.
 
-**[Revelation 2:21](/bible/revelation/2#v21)**  *[[1:04:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3891s)]*
+**[Revelation 2:21](/bible/revelation/2#v21)**  *[[1:05:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3915s)]*
 
 > <sup>[21](/bible/revelation/2#v21)</sup> And I gave her space to repent of her fornication; and she repented not.
 
@@ -409,7 +409,7 @@ Strong's Greek dictionary
 
 <div class="reading">
 
-Reading from On-screen definition: repent · read by Captain Uri  *[[1:04:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3891s)]*
+Reading from On-screen definition: repent · read by Captain Uri  *[[1:05:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=3937s)]*
 
 > Repent is a verb meaning to feel deep regret or sorrow for a past action, mistake or sin, and often to change one's mind or behavior as a result.
 
@@ -433,7 +433,7 @@ Reading from On-screen definition: repent · read by Captain Uri  *[[1:04:51](ht
 
 <div class="reading">
 
-Reading from On-screen text: core elements of repentance · read by Captain Uri  *[[1:06:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4013s)]*
+Reading from On-screen text: core elements of repentance · read by Captain Uri  *[[1:07:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4037s)]*
 
 > Core elements of repentance. Changed behavior.
 
@@ -458,7 +458,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 </div>
 
 
-**[Proverbs 1:22-23](/bible/proverbs/1#v22)**  *[[1:08:24](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4104s)]*
+**[Proverbs 1:22-23](/bible/proverbs/1#v22)**  *[[1:08:56](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4136s)]*
 
 > <sup>[22](/bible/proverbs/1#v22)</sup> How long, ye simple ones, will ye love simplicity? and the scorners delight in their scorning, and fools hate knowledge?
 >
@@ -467,7 +467,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - Turn you at my reproof: See that part right there? Turn you at my reproof. Why you got to turn? What is God's reproof?
 
 
-**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[1:09:21](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4161s)]*
+**[2 Timothy 3:16-17](/bible/2-timothy/3#v16)**  *[[1:09:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4177s)]*
 
 > <sup>[16](/bible/2-timothy/3#v16)</sup> All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
 
@@ -476,7 +476,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 > <sup>[17](/bible/2-timothy/3#v17)</sup> That the man of God may be perfect, throughly furnished unto all good works.
 
 
-**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[1:09:21](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4161s)]*
+**[Proverbs 1:23](/bible/proverbs/1#v23)**  *[[1:09:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4146s)]*
 
 > <sup>[23](/bible/proverbs/1#v23)</sup> Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.
 
@@ -487,7 +487,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - I will make known my words unto you: You know what that's saying? The same thing as John 14:15. Saying the same exact thing. About receiving the Holy Spirit.
 
 
-**[John 14:15-18](/bible/john/14#v15)**  *[[1:10:14](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4214s)]*
+**[John 14:15-18](/bible/john/14#v15)**  *[[1:10:49](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4249s)]*
 
 > <sup>[15](/bible/john/14#v15)</sup> If ye love me, keep my commandments.
 
@@ -525,9 +525,9 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - and which have not known the depths of Satan: I always like that right there, which have not known the depths of Satan. Meaning that is what, brothers? There's levels. There's levels to evil. Some of you brothers, you let your wife manipulate you a little bit. Some brothers go headstrong into following anything a woman says.
 
 
-*[[1:13:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4395s)]* You brothers, you know who you are. Your wife tell you anything, you believe everything she says. Some of you know your wife is a damn liar. But she has that Jezebel spirit, and you believe her.
+*[[1:13:24](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4404s)]* You brothers, you know who you are. Your wife tell you anything, you believe everything she says. Some of you know your wife is a damn liar. But she has that Jezebel spirit, and you believe her.
 
-**[1 Esdras 4:26-27](/bible/1-esdras/4#v26)**  *[[1:13:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4395s)]*
+**[1 Esdras 4:26-27](/bible/1-esdras/4#v26)**  *[[1:13:41](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4421s)]*
 
 > <sup>[26](/bible/1-esdras/4#v26)</sup> Yea, many there be that have run out of their wits for women, and become servants for their sakes.
 
@@ -538,7 +538,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - Many also have perished, have erred, and sinned, for women: See that? Cuz many of these women, not all of them, they have that Jezebel spirit. I will rule you, I will dominate you. Find me the one in Isaiah about the imperious Oh, it's Ezekiel. That imperious, she's real, that's a evil woman.
 
 
-**[Ezekiel 16:30-32](/bible/ezekiel/16#v30)**  *[[1:14:59](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4499s)]*
+**[Ezekiel 16:30-32](/bible/ezekiel/16#v30)**  *[[1:15:08](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4508s)]*
 
 > <sup>[30](/bible/ezekiel/16#v30)</sup> How weak is thine heart, saith the Lord God, seeing thou doest all these things, the work of an imperious whorish woman;
 
@@ -559,14 +559,14 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - which taketh strangers instead of her husband: Take the white man. She don't want that black man. She wants that white man. You can't make this stuff up.
 
 
-**[Revelation 2:23](/bible/revelation/2#v23)**  *[[1:15:48](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4548s)]*
+**[Revelation 2:23](/bible/revelation/2#v23)**  *[[1:16:12](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4572s)]*
 
 > <sup>[23](/bible/revelation/2#v23)</sup> And I will kill her children with death; and all the churches shall know that I am he which searcheth the reins and hearts: and I will give unto every one of you according to your works.
 
 - And I will kill her children with death: All her followers. It just popped in my mind. Remember Athaliah killed all the king's sons except one. And they said take that BI and kill her. And whoever follows her, kill them too.
 
 
-**[2 Kings 11:15](/bible/2-kings/11#v15)**  *[[1:16:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4599s)]*
+**[2 Kings 11:15](/bible/2-kings/11#v15)**  *[[1:16:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4611s)]*
 
 > <sup>[15](/bible/2-kings/11#v15)</sup> But Jehoiada the priest commanded the captains of the hundreds, the officers of the host, and said unto them, Have her forth without the ranges: and him that followeth her kill with the sword. For the priest had said, Let her not be slain in the house of the Lord.
 
@@ -577,7 +577,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - Let her not be slain in the house of the Lord: The Lord cannot use a man that follows a woman. Have no value to the Lord. You are weak. You are disturbed. You are destroyed mentally.
 
 
-**[Revelation 2:23-25](/bible/revelation/2#v23)**  *[[1:17:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4648s)]*
+**[Revelation 2:23-25](/bible/revelation/2#v23)**  *[[1:17:57](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4677s)]*
 
 > <sup>[23](/bible/revelation/2#v23)</sup> And I will kill her children with death; and all the churches shall know that I am he which searcheth the reins and hearts: and I will give unto every one of you according to your works.
 
@@ -596,13 +596,13 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 > <sup>[25](/bible/revelation/2#v25)</sup> But that which ye have already hold fast till I come.
 
 
-*[[1:18:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4695s)]* From there, speaking of women, speaking of women, one of my favorite topics. Brother said, Bishop, you ain't taught a marriage class in a long time. I said, let the creepy deacon handle that. I haven't gone over that in a long time. But speaking of women, there's a Mexican sister pissed at dumb Mexicans that side with white man.
+*[[1:18:44](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4724s)]* From there, speaking of women, speaking of women, one of my favorite topics. Brother said, Bishop, you ain't taught a marriage class in a long time. I said, let the creepy deacon handle that. I haven't gone over that in a long time. But speaking of women, there's a Mexican sister pissed at dumb Mexicans that side with white man.
 
-*[[1:19:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4740s)]* **In The News: A Mexican woman's video: "You siding with the oppressor. We were in chains too, Know your history."** — Now y'all got to give a hand for that. I know y'all didn't like her at first. She talked a lot of F bombs, but she's not in the truth. I just got to keep it real with y'all.
+*[[1:19:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4793s)]* **In The News: A Mexican woman's video: "You siding with the oppressor. We were in chains too, Know your history."** — Now y'all got to give a hand for that. I know y'all didn't like her at first. She talked a lot of F bombs, but she's not in the truth. I just got to keep it real with y'all.
 
 *[[1:20:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4833s)]* **In The News: A video on the lynching of Mexicans: "From Texas to California, hundreds of Mexicans and Mexican Americans were lynched between 1848 and 1928." "In 1918, the Porvenir massacre wiped out 15 Mexican men and boys, some as young as 12."** — So a lot of our Mexican brothers and sisters don't know their history. And believe it or not, a lot of northern kingdom don't know their history. That's in Hosea 7 and 8.
 
-**[Hosea 7:8](/bible/hosea/7#v8)**  *[[1:21:23](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4883s)]*
+**[Hosea 7:8](/bible/hosea/7#v8)**  *[[1:22:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4935s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -611,14 +611,14 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 - Ephraim is a cake not turned: Ephraim, some of them are light, cake not turned, some are light skin, some are very dark. Because I hear some idiots say that doesn't mean they were doing interracial mixing. Yes, it does. Mixed means exactly what it's saying.
 
 
-**[1 Esdras 8:70](/bible/1-esdras/8#v70)**  *[[1:22:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4935s)]*
+**[1 Esdras 8:70](/bible/1-esdras/8#v70)**  *[[1:22:46](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4966s)]*
 
 > <sup>[70](/bible/1-esdras/8#v70)</sup> For both they and their sons have married with their daughters, and the holy seed is mixed with the strange people of the land; and from the beginning of this matter the rulers and the great men have been partakers of this iniquity.
 
 - the holy seed is mixed with the strange people of the land: That word is what? You see that? So when it talks about mixed, it means exactly what it's saying. Interracial relationships.
 
 
-**[Hosea 7:8-9](/bible/hosea/7#v8)**  *[[1:23:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4980s)]*
+**[Hosea 7:8-9](/bible/hosea/7#v8)**  *[[1:23:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=4997s)]*
 
 > <sup>[8](/bible/hosea/7#v8)</sup> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
 
@@ -637,7 +637,7 @@ Reading from On-screen text: core elements of repentance · read by Captain Uri 
 
 <div class="reading">
 
-Reading from On-screen images: signs · read by Captain Uri  *[[1:23:41](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5021s)]*
+Reading from On-screen images: signs · read by Captain Uri  *[[1:24:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5062s)]*
 
 > No dogs, no negroes, no Mexicans.
 
@@ -664,28 +664,28 @@ Reading from On-screen images: signs · read by Captain Uri  *[[1:23:41](https:/
 </div>
 
 
-**[Deuteronomy 27:1](/bible/deuteronomy/27#v1)**  *[[1:25:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5117s)]*
+**[Deuteronomy 27:1](/bible/deuteronomy/27#v1)**  *[[1:25:41](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5141s)]*
 
 > <sup>[1](/bible/deuteronomy/27#v1)</sup> And Moses with the elders of Israel commanded the people, saying, Keep all the commandments which I command you this day.
 
 - And Moses with the elders of Israel commanded the people: Now when you bring out Deuteronomy, I always like to stress this. So, Moses with the elders of Israel are speaking. To who? The 12 tribes. I wanted that because I saw a video, one of the brothers was teaching. And there was a Asian lady saying Moses was speaking to everybody on the planet, all races. She said Deuteronomy 28 pertains to everybody. I said nope, not at all. Talking to Israel.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:26:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5173s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:26:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5175s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - a proverb, and a byword, among all nations: So, what does it mean a proverb and a byword? To make it simple, we would be called Gentile names. To make it simple, we would be called Gentiles. That's what that's saying. To be called a proverb and a byword is we would be called a Gentile.
 
 
-**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:26:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5173s)]*
+**[2 Maccabees 6:6](/bible/2-maccabees/6#v6)**  *[[1:26:56](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5216s)]*
 
 > <sup>[6](/bible/2-maccabees/6#v6)</sup> Neither was it lawful for a man to keep sabbath days or ancient feasts, or to profess himself at all to be a Jew.
 
 - or to profess himself at all to be a Jew: They made laws we cannot call ourselves a Jew.
 
 
-**[2 Maccabees 6:9](/bible/2-maccabees/6#v9)**  *[[1:27:07](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5227s)]*
+**[2 Maccabees 6:9](/bible/2-maccabees/6#v9)**  *[[1:27:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5229s)]*
 
 > <sup>[9](/bible/2-maccabees/6#v9)</sup> And whoso would not conform themselves to the manners of the Gentiles should be put to death. Then might a man have seen the present misery.
 
@@ -694,23 +694,23 @@ Reading from On-screen images: signs · read by Captain Uri  *[[1:23:41](https:/
 - Then might a man have seen the present misery: Cuz at that time they was putting us to death if we didn't conform to becoming Gentiles.
 
 
-**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:27:07](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5227s)]*
+**[Deuteronomy 28:37](/bible/deuteronomy/28#v37)**  *[[1:27:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5251s)]*
 
 > <sup>[37](/bible/deuteronomy/28#v37)</sup> And thou shalt become an astonishment, a proverb, and a byword, among all nations whither the Lord shall lead thee.
 
 - a proverb, and a byword: So when we go back to Deuteronomy 28:37, that proverb and byword. So, again to make it simple, we would be called Gentiles, Gentile names. African American, Mexican, Jamaican, Pan... Those are Gentile names.
 
 
-**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:27:52](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5272s)]*
+**[Deuteronomy 32:26](/bible/deuteronomy/32#v26)**  *[[1:28:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5280s)]*
 
 > <sup>[26](/bible/deuteronomy/32#v26)</sup> I said, I would scatter them into corners, I would make the remembrance of them to cease from among men:
 
 - I would make the remembrance of them to cease from among men: So the remembrance that we are the Israelites would cease from among men. You're not the Israelites. You're African Americans. You're Jamaicans. You're Mexicans. You're Puerto Ricans. He would make our remembrance to cease from among men.
 
 
-*[[1:27:52](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5272s)]* Now, these are examples, racial slurs, proverbs and bywords, but I like to get to the point cuz some of these terms some of us never heard before. Gentile everybody heard. African American everybody heard. Puerto Rican everybody heard. Mexican everybody heard. But these are various proverbs and bywords, slanders, cuz that's what a proverb and byword is, a slander. Clever saying, boy. So why is boy?
+*[[1:28:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5311s)]* Now, these are examples, racial slurs, proverbs and bywords, but I like to get to the point cuz some of these terms some of us never heard before. Gentile everybody heard. African American everybody heard. Puerto Rican everybody heard. Mexican everybody heard. But these are various proverbs and bywords, slanders, cuz that's what a proverb and byword is, a slander. Clever saying, boy. So why is boy?
 
-**[2 Esdras 2:7](/bible/2-esdras/2#v7)**  *[[1:28:45](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5325s)]*
+**[2 Esdras 2:7](/bible/2-esdras/2#v7)**  *[[1:29:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5355s)]*
 
 > <sup>[7](/bible/2-esdras/2#v7)</sup> Let them be scattered abroad among the heathen, let their names be put out of the earth: for they have despised my covenant.
 
@@ -719,7 +719,7 @@ Reading from On-screen images: signs · read by Captain Uri  *[[1:23:41](https:/
 - for they have despised my covenant: Because we despise the covenant of God. That's what Moses was saying in Deuteronomy 28 verse 37. Would be a proverb and a byword among all nations.
 
 
-**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[1:29:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5378s)]*
+**[Isaiah 65:15](/bible/isaiah/65#v15)**  *[[1:30:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5402s)]*
 
 > <sup>[15](/bible/isaiah/65#v15)</sup> And ye shall leave your name for a curse unto my chosen: for the Lord God shall slay thee, and call his servants by another name:
 
@@ -730,7 +730,7 @@ Reading from On-screen images: signs · read by Captain Uri  *[[1:23:41](https:/
 - and call his servants by another name: Yeah, now we call African Americans, Puerto Ricans, Jamaicans, Haitians. That's what we call. Now these five scriptures we just touched on are all saying the same thing.
 
 
-**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[1:29:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5378s)]*
+**[Psalms 83:1-3](/bible/psalms/83#v1)**  *[[1:30:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5439s)]*
 
 > <sup>[1](/bible/psalms/83#v1)</sup> Keep not thou silence, O God: hold not thy peace, and be not still, O God.
 >
@@ -747,7 +747,7 @@ Reading from On-screen images: signs · read by Captain Uri  *[[1:23:41](https:/
 
 <div class="reading">
 
-Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:32:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5529s)]*
+Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:32:25](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5545s)]*
 
 > Anatomy, physiology, biology, psychology, genetics, mental testing, anthropology, history, geology.
 
@@ -762,7 +762,7 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 </div>
 
 
-**[Psalms 71:10-13](/bible/psalms/71#v10)**  *[[1:33:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5581s)]*
+**[Psalms 71:10-13](/bible/psalms/71#v10)**  *[[1:33:55](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5635s)]*
 
 > <sup>[10](/bible/psalms/71#v10)</sup> For mine enemies speak against me; and they that lay wait for my soul take counsel together,
 
@@ -779,7 +779,7 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - let them be covered with reproach and dishonour that seek my hurt: Right. Anybody that seeks our hurt, let them be dishonored and covered with reproach.
 
 
-**[Psalms 83:4](/bible/psalms/83#v4)**  *[[1:33:56](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5636s)]*
+**[Psalms 83:4](/bible/psalms/83#v4)**  *[[1:34:46](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5686s)]*
 
 > <sup>[4](/bible/psalms/83#v4)</sup> They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
@@ -788,7 +788,7 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - that the name of Israel may be no more in remembrance: Now how do they do that? How do they cut us off from being a nation, meaning one mighty nation?
 
 
-**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:34:46](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5686s)]*
+**[Deuteronomy 28:64](/bible/deuteronomy/28#v64)**  *[[1:35:11](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5711s)]*
 
 > <sup>[64](/bible/deuteronomy/28#v64)</sup> And the Lord shall scatter thee among all people, from the one end of the earth even unto the other; and there thou shalt serve other gods, which neither thou nor thy fathers have known, even wood and stone.
 
@@ -797,7 +797,7 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - even wood and stone: Once we were scattering these nations, what did these nations do? They taught us their religions. They taught us their false gods, wood gods, the wooden cross of Jesus, and a stone god, the Kaaba stone, Allah. That's what they did. Those are the two main bloodiest religions that destroyed our race, our people, our once mighty nation. And we shall be so again, a mighty nation in this earth. Thus saith the Lord.
 
 
-**[Psalms 83:4-18](/bible/psalms/83#v4)**  *[[1:35:35](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5735s)]*
+**[Psalms 83:4-18](/bible/psalms/83#v4)**  *[[1:36:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5775s)]*
 
 > <sup>[4](/bible/psalms/83#v4)</sup> They have said, Come, and let us cut them off from being a nation; that the name of Israel may be no more in remembrance.
 
@@ -872,9 +872,9 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - whose name alone is Jehovah, art the most high over all the earth: That's Jehovah. Art the most high over all the earth. And that Jehovah is Christ. Everybody got that, right? That's what he's talking about.
 
 
-*[[1:39:12](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5952s)]* I heard a Negro on Clubhouse. I was mad, I had to cut off a Clubhouse. I couldn't listen to it no more. It was last week. Arguing with Deacon Asaph and I think it was Jaddan, I can't remember. Saying you don't know who the 12 tribes of Israel are. No, Negro, you don't know. We know.
+*[[1:39:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5977s)]* I heard a Negro on Clubhouse. I was mad, I had to cut off a Clubhouse. I couldn't listen to it no more. It was last week. Arguing with Deacon Asaph and I think it was Jaddan, I can't remember. Saying you don't know who the 12 tribes of Israel are. No, Negro, you don't know. We know.
 
-**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[1:39:55](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5995s)]*
+**[Hosea 1:10-11](/bible/hosea/1#v10)**  *[[1:39:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=5998s)]*
 
 > <sup>[10](/bible/hosea/1#v10)</sup> Yet the number of the children of Israel shall be as the sand of the sea, which cannot be measured nor numbered; and it shall come to pass, that in the place where it was said unto them, Ye are not my people, there it shall be said unto them, Ye are the sons of the living God.
 
@@ -893,7 +893,7 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - and they shall come up out of the land: That's our deliverance.
 
 
-**[Revelation 7:4-8](/bible/revelation/7#v4)**  *[[1:40:40](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6040s)]*
+**[Revelation 7:4-8](/bible/revelation/7#v4)**  *[[1:41:20](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6080s)]*
 
 > <sup>[4](/bible/revelation/7#v4)</sup> And I heard the number of them which were sealed: and there were sealed an hundred and forty and four thousand of all the tribes of the children of Israel.
 
@@ -912,7 +912,7 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - Of the tribe of Benjamin were sealed twelve thousand: Now we going to pause it right there. So how could all these tribes be sealed if we don't know who they are or where they are? How do you get sealed?
 
 
-**[Ephesians 1:13](/bible/ephesians/1#v13)**  *[[1:42:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6133s)]*
+**[Ephesians 1:13](/bible/ephesians/1#v13)**  *[[1:42:44](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6164s)]*
 
 > <sup>[13](/bible/ephesians/1#v13)</sup> In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise,
 
@@ -921,11 +921,11 @@ Reading from On-screen image: the tree of eugenics · read by Captain Uri  *[[1:
 - in whom also after that ye believed, ye were sealed: After that ye believed. Ye were sealed. After you believed you were sealed. So how could they be sealed if we don't know who they are or where they are? We're just confused. No. Negro, you're confused. What the hell is this?
 
 
-*[[1:43:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6186s)]* These people get problems with this northern kingdom. It makes no sense. Oh, their hair is not like ours. It's not the wool cuz they mixed in amongst other nations. The Esau white man, that's why. Some of them even mixed in amongst the Chinese. Cuz remember like in California and Texas they had the railroad. And you had a lot of Chinese Asians over there. Moab and Ammon were there. And you had Gad was there. Mexicans were there and it was all mixing. So that's why some of them got that funny look.
+*[[1:43:20](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6200s)]* These people get problems with this northern kingdom. It makes no sense. Oh, their hair is not like ours. It's not the wool cuz they mixed in amongst other nations. The Esau white man, that's why. Some of them even mixed in amongst the Chinese. Cuz remember like in California and Texas they had the railroad. And you had a lot of Chinese Asians over there. Moab and Ammon were there. And you had Gad was there. Mexicans were there and it was all mixing. So that's why some of them got that funny look.
 
 <div class="reading">
 
-Reading from *Origin of the American Indians, European Concepts 1492 to 1729* by Lee E. Huddleston · read by Captain Uri  *[[1:43:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6233s)]*
+Reading from *Origin of the American Indians, European Concepts 1492 to 1729* by Lee E. Huddleston · read by Captain Uri  *[[1:44:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6273s)]*
 
 > The Mexicans are originally of the 10 tribes captured by Shalmaneser and of the family of Issachar, whom the Indians recognized as their special ancestors.
 
@@ -936,7 +936,7 @@ Reading from *Origin of the American Indians, European Concepts 1492 to 1729* by
 
 <div class="reading">
 
-Reading from *History of the American Indians* by James Adair (on-screen summary) · read by Captain Uri  *[[1:44:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6291s)]*
+Reading from *History of the American Indians* by James Adair (on-screen summary) · read by Captain Uri  *[[1:45:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6310s)]*
 
 
 
@@ -964,16 +964,16 @@ Strong's Hebrew dictionary
 </div>
 
 
-*[[1:47:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6467s)]* I refuse to argue with a dumb We know what we know cuz the Holy Spirit gave it to us. You don't believe it, I can't force you. Remember Captain Zakar almost had a damn stroke arguing on Clubhouse. Argue, remember Moses didn't get into the promised land. Argue with these dumb I'm sorry.
+*[[1:48:42](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6522s)]* I refuse to argue with a dumb We know what we know cuz the Holy Spirit gave it to us. You don't believe it, I can't force you. Remember Captain Zakar almost had a damn stroke arguing on Clubhouse. Argue, remember Moses didn't get into the promised land. Argue with these dumb I'm sorry.
 
-**[Genesis 49:1](/bible/genesis/49#v1)**  *[[1:48:46](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6526s)]*
+**[Genesis 49:1](/bible/genesis/49#v1)**  *[[1:49:18](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6558s)]*
 
 > <sup>[1](/bible/genesis/49#v1)</sup> And Jacob called unto his sons, and said, Gather yourselves together, that I may tell you that which shall befall you in the last days.
 
 - that which shall befall you in the last days: The key you want out of that, brothers, is what? In the last days. That's what you want.
 
 
-**[Genesis 49:14-15](/bible/genesis/49#v14)**  *[[1:49:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6571s)]*
+**[Genesis 49:14-15](/bible/genesis/49#v14)**  *[[1:49:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6573s)]*
 
 > <sup>[14](/bible/genesis/49#v14)</sup> Issachar is a strong ass couching down between two burdens:
 
@@ -986,12 +986,12 @@ Strong's Hebrew dictionary
 - and bowed his shoulder to bear, and became a servant unto tribute: He bowed his shoulder to bear, their hard workers, and became a servant to tribute. So Mexicans, that's how we know who they are. And Deuteronomy 33 will confirm it further.
 
 
-**[Deuteronomy 33:1](/bible/deuteronomy/33#v1)**  *[[1:50:18](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6618s)]*
+**[Deuteronomy 33:1](/bible/deuteronomy/33#v1)**  *[[1:50:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6637s)]*
 
 > <sup>[1](/bible/deuteronomy/33#v1)</sup> And this is the blessing, wherewith Moses the man of God blessed the children of Israel before his death.
 
 
-**[Deuteronomy 33:18-19](/bible/deuteronomy/33#v18)**  *[[1:50:18](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6618s)]*
+**[Deuteronomy 33:18-19](/bible/deuteronomy/33#v18)**  *[[1:50:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6647s)]*
 
 > <sup>[18](/bible/deuteronomy/33#v18)</sup> And of Zebulun he said, Rejoice, Zebulun, in thy going out; and, Issachar, in thy tents.
 
@@ -1010,11 +1010,11 @@ Strong's Hebrew dictionary
 
 *[[1:51:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6713s)]* **In The News: Khalid Muhammad, in an interview: "They are the so-called Jews because we are the true Jews, the true Hebrews, the true and real Israelites whose birthright has been stolen by them."** — That's right. Farrakhan kicked him out of Nation of Islam. He was too militant. Amalek gave him a call and said get rid of Khalid Muhammad. Now we met Khalid Muhammad back in '94, '93. He said you brothers you got the truth and I believe what y'all saying out of that Bible. He said you just too damn brutish with it. So that was stuck in my mind about being brutish with the scriptures. And Nation of Islam, Farrakhan would send students every week, like five students every week to learn the scripture. I was there. Bishop Yawasap was there.
 
-*[[1:51:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6713s)]* **On the map** — Yeah, Aztec, Mayan, y'all see it was next to each other right there. Mexico's and then you had Central America right there. And the Incas were South America. Those are the Middle Age names right there.
+*[[1:51:55](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6715s)]* **On the map** — Yeah, Aztec, Mayan, y'all see it was next to each other right there. Mexico's and then you had Central America right there. And the Incas were South America. Those are the Middle Age names right there.
 
 <div class="reading">
 
-Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey (1930, Duke University) · read by Captain Uri  *[[1:54:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6857s)]*
+Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew History* by Allen H. Godbey (1930, Duke University) · read by Captain Uri  *[[1:54:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=6877s)]*
 
 > These facts have a peculiar significance when the presence of Judaism among American Negroes is to be considered.
 >
@@ -1051,14 +1051,14 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 </div>
 
 
-**[Genesis 49:8](/bible/genesis/49#v8)**  *[[1:56:43](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7003s)]*
+**[Genesis 49:8](/bible/genesis/49#v8)**  *[[1:57:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7058s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
 - Judah, thou art he whom thy brethren shall praise: Now the question is why? I'm going to show you.
 
 
-**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:57:41](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7061s)]*
+**[Deuteronomy 33:7](/bible/deuteronomy/33#v7)**  *[[1:58:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7086s)]*
 
 > <sup>[7](/bible/deuteronomy/33#v7)</sup> And this is the blessing of Judah: and he said, Hear, Lord, the voice of Judah, and bring him unto his people: let his hands be sufficient for him; and be thou an help to him from his enemies.
 
@@ -1071,9 +1071,9 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 - and be thou an help to him from his enemies: Help Judah from his enemies. Why? Cuz Judah would be living with his enemies. Judah would live with Esau.
 
 
-*[[1:58:29](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7109s)]* You know, there's a little Colombian boy. I call him little Colombian boy. He said the Colombians are Judah. I said, really? The Colombians are Judah? He said, yeah. I said, when did the Colombians travel worldwide to gather the 12? I have never seen it. I've never heard it. Show me. I want to see their teachings. You hear crickets. Crickets.
+*[[1:59:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7146s)]* You know, there's a little Colombian boy. I call him little Colombian boy. He said the Colombians are Judah. I said, really? The Colombians are Judah? He said, yeah. I said, when did the Colombians travel worldwide to gather the 12? I have never seen it. I've never heard it. Show me. I want to see their teachings. You hear crickets. Crickets.
 
-**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[1:59:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7162s)]*
+**[Zechariah 2:6-7](/bible/zechariah/2#v6)**  *[[1:59:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7173s)]*
 
 > <sup>[6](/bible/zechariah/2#v6)</sup> Ho, ho, come forth, and flee from the land of the north, saith the Lord: for I have spread you abroad as the four winds of the heaven, saith the Lord.
 
@@ -1086,21 +1086,21 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 - Deliver thyself, O Zion: Zion here is the tribe of Judah. How do I know?
 
 
-**[Psalms 78:68](/bible/psalms/78#v68)**  *[[2:00:05](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7205s)]*
+**[Psalms 78:68](/bible/psalms/78#v68)**  *[[2:00:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7228s)]*
 
 > <sup>[68](/bible/psalms/78#v68)</sup> But chose the tribe of Judah, the mount Zion which he loved.
 
 - But chose the tribe of Judah, the mount Zion which he loved: See that? Judah's called mount Zion.
 
 
-**[Zechariah 2:7](/bible/zechariah/2#v7)**  *[[2:00:05](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7205s)]*
+**[Zechariah 2:7](/bible/zechariah/2#v7)**  *[[2:00:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7237s)]*
 
 > <sup>[7](/bible/zechariah/2#v7)</sup> Deliver thyself, O Zion, that dwellest with the daughter of Babylon.
 
 - that dwellest with the daughter of Babylon: So, O Zion would dwell with the daughter of Babylon. Who's the daughter of Babylon in the land of the north?
 
 
-**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[2:00:05](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7205s)]*
+**[Psalms 137:7-8](/bible/psalms/137#v7)**  *[[2:00:59](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7259s)]*
 
 > <sup>[7](/bible/psalms/137#v7)</sup> Remember, O Lord, the children of Edom in the day of Jerusalem; who said, Rase it, rase it, even to the foundation thereof.
 >
@@ -1117,7 +1117,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
     And that precept with Obadiah 18.
 
 
-**[Zechariah 2:7](/bible/zechariah/2#v7)**  *[[2:01:04](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7264s)]*
+**[Zechariah 2:7](/bible/zechariah/2#v7)**  *[[2:00:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7237s)]*
 
 > <sup>[7](/bible/zechariah/2#v7)</sup> Deliver thyself, O Zion, that dwellest with the daughter of Babylon.
 
@@ -1126,7 +1126,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 - that dwellest with the daughter of Babylon: With Edom. That dwells with the That's those North American blacks over here.
 
 
-**[Genesis 49:8-10](/bible/genesis/49#v8)**  *[[2:04:19](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7459s)]*
+**[Genesis 49:8-10](/bible/genesis/49#v8)**  *[[2:04:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7498s)]*
 
 > <sup>[8](/bible/genesis/49#v8)</sup> Judah, thou art he whom thy brethren shall praise: thy hand shall be in the neck of thine enemies; thy father’s children shall bow down before thee.
 
@@ -1153,7 +1153,7 @@ Reading from *The Lost Tribes a Myth: Suggestions Towards Rewriting Hebrew Histo
 - from between his feet: So out of what's between your feet, brothers? Your rod, your penis. From between Judah's feet. Nor the high priesthood from between his feet.
 
 
-*[[2:06:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7588s)]* Until Shiloh come. Shiloh means peaceful one comes. And unto Shiloh, which is Christ, the peaceful one. Shall the gathering of the people be: the people can only gather under Christ of the tribe of Judah.
+*[[2:07:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7630s)]* Until Shiloh come. Shiloh means peaceful one comes. And unto Shiloh, which is Christ, the peaceful one. Shall the gathering of the people be: the people can only gather under Christ of the tribe of Judah.
 
 <div class="reading">
 
@@ -1164,14 +1164,14 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[2:07:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7642s)]*
+**[2 Thessalonians 2:1](/bible/2-thessalonians/2#v1)**  *[[2:07:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7671s)]*
 
 > <sup>[1](/bible/2-thessalonians/2#v1)</sup> Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,
 
 - and by our gathering together unto him: See that? Our gathering together unto him, unto Christ. Everybody see that, right? So don't let no man say, oh, only man can gather it. Nope. Christ is the only one.
 
 
-**[Genesis 49:10-11](/bible/genesis/49#v10)**  *[[2:07:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7642s)]*
+**[Genesis 49:10-11](/bible/genesis/49#v10)**  *[[2:07:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7621s)]*
 
 > <sup>[10](/bible/genesis/49#v10)</sup> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the people be.
 >
@@ -1180,7 +1180,7 @@ Strong's Hebrew dictionary
 - Binding his foal unto the vine, and his ass's colt unto the choice vine: Get that Mark 11 verse 2.
 
 
-**[Mark 11:2-3](/bible/mark/11#v2)**  *[[2:08:19](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7699s)]*
+**[Mark 11:2-3](/bible/mark/11#v2)**  *[[2:08:50](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7730s)]*
 
 > <sup>[2](/bible/mark/11#v2)</sup> And saith unto them, Go your way into the village over against you: and as soon as ye be entered into it, ye shall find a colt tied, whereon never man sat; loose him, and bring him.
 
@@ -1189,14 +1189,14 @@ Strong's Hebrew dictionary
 > <sup>[3](/bible/mark/11#v3)</sup> And if any man say unto you, Why do ye this? say ye that the Lord hath need of him; and straightway he will send him hither.
 
 
-**[Genesis 49:11](/bible/genesis/49#v11)**  *[[2:08:19](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7699s)]*
+**[Genesis 49:11](/bible/genesis/49#v11)**  *[[2:08:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7708s)]*
 
 > <sup>[11](/bible/genesis/49#v11)</sup> Binding his foal unto the vine, and his ass’s colt unto the choice vine; he washed his garments in wine, and his clothes in the blood of grapes:
 
 - he washed his garments in wine, and his clothes in the blood of grapes: So he washed his garments in wine and his clothes in the blood of grapes. Isaiah 63:2 and 3. What does it mean?
 
 
-**[Isaiah 63:2-3](/bible/isaiah/63#v2)**  *[[2:09:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7762s)]*
+**[Isaiah 63:2-3](/bible/isaiah/63#v2)**  *[[2:09:45](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7785s)]*
 
 > <sup>[2](/bible/isaiah/63#v2)</sup> Wherefore art thou red in thine apparel, and thy garments like him that treadeth in the winefat?
 
@@ -1211,16 +1211,16 @@ Strong's Hebrew dictionary
 - and I will stain all my raiment: That's it. That's what Moses was prophesying about.
 
 
-**[Genesis 49:12](/bible/genesis/49#v12)**  *[[2:10:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7809s)]*
+**[Genesis 49:12](/bible/genesis/49#v12)**  *[[2:10:23](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7823s)]*
 
 > <sup>[12](/bible/genesis/49#v12)</sup> His eyes shall be red with wine, and his teeth white with milk.
 
 
-*[[2:10:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7809s)]* **The painting of Spain** — Notice how the slave is dressed. Just like the Moors dressed. That's how the Jews dressed, just like the Moors. During those medieval Renaissance garments. See the puffy sleeves and all that. And they chained us up so we could not run. That chain that goes from the waist to the leg was a shorter chain. You couldn't get a full stride. This was in Spain. This was on the Iberian Peninsula.
+*[[2:10:42](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7842s)]* **The painting of Spain** — Notice how the slave is dressed. Just like the Moors dressed. That's how the Jews dressed, just like the Moors. During those medieval Renaissance garments. See the puffy sleeves and all that. And they chained us up so we could not run. That chain that goes from the waist to the leg was a shorter chain. You couldn't get a full stride. This was in Spain. This was on the Iberian Peninsula.
 
 <div class="reading">
 
-Reading from On-screen article: "Why do school books hide Spain's slave past in America?" · read by Captain Uri  *[[2:11:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7860s)]*
+Reading from On-screen article: "Why do school books hide Spain's slave past in America?" · read by Captain Uri  *[[2:11:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=7891s)]*
 
 > Why do school books hide Spain's slave past in America?
 
@@ -1239,7 +1239,7 @@ Reading from On-screen article: "Why do school books hide Spain's slave past in 
 
 <div class="reading">
 
-Reading from *Before the Mayflower: A History of Black America* by Lerone Bennett Jr. · read by Captain Uri  *[[2:14:44](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8084s)]*
+Reading from *Before the Mayflower: A History of Black America* by Lerone Bennett Jr. · read by Captain Uri  *[[2:15:16](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8116s)]*
 
 > The most important of these events was the European discovery of America and the opening of the New World. It is a point of paradoxical interest that descendants of the first black captives, black Christians born in Spain and Portugal, were with the first European explorers and settlers. Black explorers, servants, slaves, and freemen accompanied Spanish and Portuguese explorers in their expeditions in North and South America.
 
@@ -1266,7 +1266,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 </div>
 
 
-**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[2:18:00](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8280s)]*
+**[Isaiah 11:13](/bible/isaiah/11#v13)**  *[[2:18:20](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8300s)]*
 
 > <sup>[13](/bible/isaiah/11#v13)</sup> The envy also of Ephraim shall depart, and the adversaries of Judah shall be cut off: Ephraim shall not envy Judah, and Judah shall not vex Ephraim.
 
@@ -1283,7 +1283,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
     Leviticus 19 verse 17, 18, the two great commandments of Matthew 22. Love the Lord your God with all your heart, mind, and love your neighbor as you love yourself. Has to be taught to all the 12 tribes. You see that hatred with the FBI stuff? It goes back to the hatred. It goes right back to the hatred.
 
 
-**[Romans 10:16-18](/bible/romans/10#v16)**  *[[2:18:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8333s)]*
+**[Romans 10:16-18](/bible/romans/10#v16)**  *[[2:19:18](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8358s)]*
 
 > <sup>[16](/bible/romans/10#v16)</sup> But they have not all obeyed the gospel. For Esaias saith, Lord, who hath believed our report?
 
@@ -1302,42 +1302,42 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - and their words unto the ends of the world: That's why it's important for us to travel. It's important for us to make sure this word goes out. Cuz you see they put a shadow ban on IUIC. Paul was quoting Psalms 19:4. First he quotes Isaiah in verse 16. Then verse 18 he quotes David in Psalms 19:4.
 
 
-**[Psalms 19:4](/bible/psalms/19#v4)**  *[[2:20:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8433s)]*
+**[Psalms 19:4](/bible/psalms/19#v4)**  *[[2:20:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8447s)]*
 
 > <sup>[4](/bible/psalms/19#v4)</sup> Their line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,
 
 - Their line is gone out through all the earth: Meaning their line of teaching. Their line of teaching has gone out throughout all the earth.
 
 
-**[Romans 10:18-19](/bible/romans/10#v18)**  *[[2:20:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8433s)]*
+**[Romans 10:18-19](/bible/romans/10#v18)**  *[[2:21:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8469s)]*
 
 > <sup>[18](/bible/romans/10#v18)</sup> But I say, Have they not heard? Yes verily, their sound went into all the earth, and their words unto the ends of the world.
 >
 > <sup>[19](/bible/romans/10#v19)</sup> But I say, Did not Israel know? First Moses saith, I will provoke you to jealousy by them that are no people, and by a foolish nation I will anger you.
 
 
-**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[2:21:19](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8479s)]*
+**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[2:21:50](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8510s)]*
 
 > <sup>[21](/bible/deuteronomy/32#v21)</sup> They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.
 
 - and I will move them to jealousy with those which are not a people: Now that right there, that whole chapter of Deuteronomy is a very difficult chapter.
 
 
-**[1 Peter 1:1](/bible/1-peter/1#v1)**  *[[2:22:20](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8540s)]*
+**[1 Peter 1:1](/bible/1-peter/1#v1)**  *[[2:22:21](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8541s)]*
 
 > <sup>[1](/bible/1-peter/1#v1)</sup> Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,
 
 - to the strangers scattered: So these strangers here, get that precept. There's one in Obadiah 12, but I want the one in Chronicles.
 
 
-**[2 Chronicles 15:9](/bible/2-chronicles/15#v9)**  *[[2:22:20](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8540s)]*
+**[2 Chronicles 15:9](/bible/2-chronicles/15#v9)**  *[[2:22:50](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8570s)]*
 
 > <sup>[9](/bible/2-chronicles/15#v9)</sup> And he gathered all Judah and Benjamin, and the strangers with them out of Ephraim and Manasseh, and out of Simeon: for they fell to him out of Israel in abundance, when they saw that the Lord his God was with him.
 
 - and the strangers with them out of Ephraim: Out of the strangers came out of Ephraim.
 
 
-**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[2:23:11](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8591s)]*
+**[1 Peter 2:1-2](/bible/1-peter/2#v1)**  *[[2:23:29](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8609s)]*
 
 > <sup>[1](/bible/1-peter/2#v1)</sup> Wherefore laying aside all malice, and all guile, and hypocrisies, and envies, and all evil speakings,
 >
@@ -1346,7 +1346,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - that ye may grow thereby: So these strangers, now go back to Peter. That's the only way we can grow.
 
 
-**[1 Peter 2:7-9](/bible/1-peter/2#v7)**  *[[2:23:11](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8591s)]*
+**[1 Peter 2:7-9](/bible/1-peter/2#v7)**  *[[2:23:49](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8629s)]*
 
 > <sup>[7](/bible/1-peter/2#v7)</sup> Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner,
 
@@ -1377,7 +1377,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - a peculiar people: He calls them a peculiar people. What the hell is this, God? Wait, wait. Who's that?
 
 
-**[Deuteronomy 14:2](/bible/deuteronomy/14#v2)**  *[[2:24:49](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8689s)]*
+**[Deuteronomy 14:2](/bible/deuteronomy/14#v2)**  *[[2:25:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8731s)]*
 
 > <sup>[2](/bible/deuteronomy/14#v2)</sup> For thou art an holy people unto the Lord thy God, and the Lord hath chosen thee to be a peculiar people unto himself, above all the nations that are upon the earth.
 
@@ -1386,7 +1386,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - above all the nations that are upon the earth: So wait a minute. So the strangers in 1 Peter is Northern Kingdom.
 
 
-**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[2:25:42](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8742s)]*
+**[1 Peter 2:9-10](/bible/1-peter/2#v9)**  *[[2:25:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8758s)]*
 
 > <sup>[9](/bible/1-peter/2#v9)</sup> But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
 >
@@ -1397,28 +1397,28 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - but are now the people of God: Wait a minute. Hold on. Go back to Deuteronomy 32 and 21. That's what Moses was talking about.
 
 
-**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[2:25:42](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8742s)]*
+**[Deuteronomy 32:21](/bible/deuteronomy/32#v21)**  *[[2:26:32](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8792s)]*
 
 > <sup>[21](/bible/deuteronomy/32#v21)</sup> They have moved me to jealousy with that which is not God; they have provoked me to anger with their vanities: and I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.
 
 - and I will move them to jealousy with those which are not a people: So now when you look at it, that's a dark saying. So he's really telling Judah, I'm going to move the kingdom of Judah to jealousy against those which are not a people, Northern Kingdom. He already prophesied there was going to be a split. So when we go back to Peter, it helps clearing it up for us.
 
 
-**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[2:26:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8794s)]*
+**[Isaiah 7:8](/bible/isaiah/7#v8)**  *[[2:27:30](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8850s)]*
 
 > <sup>[8](/bible/isaiah/7#v8)</sup> For the head of Syria is Damascus, and the head of Damascus is Rezin; and within threescore and five years shall Ephraim be broken, that it be not a people.
 
 - shall Ephraim be broken, that it be not a people: More proof, more evidence. See that? The Ephraim be not a people. The apostle Peter was clearing it up for us.
 
 
-**[1 Peter 2:10](/bible/1-peter/2#v10)**  *[[2:27:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8837s)]*
+**[1 Peter 2:10](/bible/1-peter/2#v10)**  *[[2:27:13](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8833s)]*
 
 > <sup>[10](/bible/1-peter/2#v10)</sup> Which in time past were not a people, but are now the people of God: which had not obtained mercy, but now have obtained mercy.
 
 - which had not obtained mercy, but now have obtained mercy: That's right. Exactly.
 
 
-**[Titus 3:3](/bible/titus/3#v3)**  *[[2:27:17](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8837s)]*
+**[Titus 3:3](/bible/titus/3#v3)**  *[[2:28:16](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8896s)]*
 
 > <sup>[3](/bible/titus/3#v3)</sup> For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.
 
@@ -1431,9 +1431,9 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - hateful, and hating one another: We hated one another. We hated northern kingdom. Northern kingdom hated us. Says y'all got to end that, must be ended.
 
 
-*[[2:28:19](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8899s)]* From there I want to go to Jeremiah 10. I want to continue with Christmas. I want to talk on that for a second. We touched on it last week. I think I'm just going to touch on it again. Damn Christmas. I hear jingle bells all in my head. The hell is this? Thanksgiving is next week. The hell is this? Back-to-back abomination.
+*[[2:28:59](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8939s)]* From there I want to go to Jeremiah 10. I want to continue with Christmas. I want to talk on that for a second. We touched on it last week. I think I'm just going to touch on it again. Damn Christmas. I hear jingle bells all in my head. The hell is this? Thanksgiving is next week. The hell is this? Back-to-back abomination.
 
-**[Jeremiah 10:1-4](/bible/jeremiah/10#v1)**  *[[2:29:04](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8944s)]*
+**[Jeremiah 10:1-4](/bible/jeremiah/10#v1)**  *[[2:29:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=8971s)]*
 
 > <sup>[1](/bible/jeremiah/10#v1)</sup> Hear ye the word which the Lord speaketh unto you, O house of Israel:
 >
@@ -1459,7 +1459,7 @@ Reading from *Before the Mayflower: A History of Black America* by Lerone Bennet
 - the stock is a doctrine of vanities: Is a doctrine of lies. Doctrine of lies.
 
 
-*[[2:30:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9034s)]* That's what brutish means, stupid as hell. The tree, the word stock means tree.
+*[[2:30:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9037s)]* That's what brutish means, stupid as hell. The tree, the word stock means tree.
 
 <div class="reading">
 
@@ -1472,7 +1472,7 @@ Strong's Hebrew dictionary
 </div>
 
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[2:30:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9034s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[2:31:05](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9065s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -1483,7 +1483,7 @@ Strong's Hebrew dictionary
 - and make merry: And they made merry. Meaning they made holidays. Holidays rejoicing over our demise, over our downfall.
 
 
-**[Lamentations 2:15-16](/bible/lamentations/2#v15)**  *[[2:31:21](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9081s)]*
+**[Lamentations 2:15-16](/bible/lamentations/2#v15)**  *[[2:32:08](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9128s)]*
 
 > <sup>[15](/bible/lamentations/2#v15)</sup> All that pass by clap their hands at thee; they hiss and wag their head at the daughter of Jerusalem, saying, Is this the city that men call The perfection of beauty, The joy of the whole earth?
 
@@ -1498,7 +1498,7 @@ Strong's Hebrew dictionary
 - they say, We have swallowed her up: We conquered her. We overthrew her.
 
 
-**[Revelation 11:10](/bible/revelation/11#v10)**  *[[2:32:26](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9146s)]*
+**[Revelation 11:10](/bible/revelation/11#v10)**  *[[2:32:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9171s)]*
 
 > <sup>[10](/bible/revelation/11#v10)</sup> And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.
 
@@ -1511,7 +1511,7 @@ Strong's Hebrew dictionary
 
 <div class="reading">
 
-Reading from On-screen search: "What year was Christmas celebrated in the Netherlands and in America?"  *[[2:33:07](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9187s)]*
+Reading from On-screen search: "What year was Christmas celebrated in the Netherlands and in America?"  *[[2:33:43](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9223s)]*
 
 > Christmas was first celebrated in the Netherlands in the 8th century
 
@@ -1554,7 +1554,7 @@ Reading from On-screen search: "What year was Christmas celebrated in the Nether
 
 <div class="reading">
 
-Reading from On-screen article: Zwarte Piet · read by Captain Uri  *[[2:36:47](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9407s)]*
+Reading from On-screen article: Zwarte Piet · read by Captain Uri  *[[2:37:42](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9462s)]*
 
 
 
@@ -1587,11 +1587,11 @@ Reading from On-screen article: Zwarte Piet · read by Captain Uri  *[[2:36:47](
 </div>
 
 
-*[[2:42:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9742s)]* **The images of Zwarte Piet** — And they still celebrate this today just like this. Make a mockery. Put your gift down your chimney. Look at that. If you were naughty, Zwarte Piet would put the little white kids in a bag and beat the hell out of them. So if you were good, Zwarte Piet and Pope Nicholas would give you a treat for the good kids. This is recent stuff now. It's a f your feelings. That's how they are.
+*[[2:42:54](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9774s)]* **The images of Zwarte Piet** — And they still celebrate this today just like this. Make a mockery. Put your gift down your chimney. Look at that. If you were naughty, Zwarte Piet would put the little white kids in a bag and beat the hell out of them. So if you were good, Zwarte Piet and Pope Nicholas would give you a treat for the good kids. This is recent stuff now. It's a f your feelings. That's how they are.
 
 <div class="reading">
 
-Reading from On-screen article: Zwarte Piet, a children's book and other names · read by Captain Uri  *[[2:44:34](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9874s)]*
+Reading from On-screen article: Zwarte Piet, a children's book and other names · read by Captain Uri  *[[2:44:48](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9888s)]*
 
 > A children's book from 1915 titled In the Bag. The Grave Fate of Naughty Greicht and Peicht.
 >
@@ -1612,7 +1612,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 </div>
 
 
-**[Romans 1:25](/bible/romans/1#v25)**  *[[2:46:18](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9978s)]*
+**[Romans 1:25](/bible/romans/1#v25)**  *[[2:46:32](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9992s)]*
 
 > <sup>[25](/bible/romans/1#v25)</sup> Who changed the truth of God into a lie, and worshipped and served the creature more than the Creator, who is blessed for ever. Amen.
 
@@ -1625,22 +1625,22 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - who is blessed for ever. Amen: Christ is blessed forever. Amen.
 
 
-**[2 Timothy 4:4](/bible/2-timothy/4#v4)**  *[[2:46:18](https://www.youtube.com/watch?v=rZik9UiFyCo&t=9978s)]*
+**[2 Timothy 4:4](/bible/2-timothy/4#v4)**  *[[2:47:09](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10029s)]*
 
 > <sup>[4](/bible/2-timothy/4#v4)</sup> And they shall turn away their ears from the truth, and shall be turned unto fables.
 
 - and shall be turned unto fables: The fables is Christianity. Under Christianity you have Christmas.
 
 
-*[[2:47:15](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10035s)]* So what America did, they didn't want to show Zwarte Piet, the little Black Moor, and they didn't want to show Krampus. They said, let's make them little elves. That way the Negroes in America, the house of David, will never wake up to our evil. So in America you see an elf and you don't relate this to the history of what happened with us ruling Europe for a thousand years. But if you go to the Netherlands, over there in Amsterdam, the Low Countries, you'll see the truth of it all. This is racist. They hate us. Black people had protests against that holiday over there, and the white cops was beating the hell out of them.
+*[[2:47:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10058s)]* So what America did, they didn't want to show Zwarte Piet, the little Black Moor, and they didn't want to show Krampus. They said, let's make them little elves. That way the Negroes in America, the house of David, will never wake up to our evil. So in America you see an elf and you don't relate this to the history of what happened with us ruling Europe for a thousand years. But if you go to the Netherlands, over there in Amsterdam, the Low Countries, you'll see the truth of it all. This is racist. They hate us. Black people had protests against that holiday over there, and the white cops was beating the hell out of them.
 
 *[[2:48:14](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10094s)]* **In The News: A news report on the campaign against Zwarte Piet: "This man who has been fighting it for 15 years now says he has won the battle." The activist: "When I say Zwarte Piet, they say Piet, because we have changed Zwarte Piet to Piet."** — And then Black people are dumb. The whole thing is about the destruction of black people. They say, well, let's just call them Piet. Don't call them Zwarte Piet. Our people are real stupid.
 
-*[[2:50:30](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10230s)]* **In The News: The report: "In most schools and many parades and on TV, Black Petes have been replaced by so-called chimney Petes. Their faces are dirtied with soot resulting from their trips through the chimney to deliver presents."** — What they started doing now are just putting like black streaks on their face, the white folks. They didn't want to be too racist to black people over there.
+*[[2:50:38](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10238s)]* **In The News: The report: "In most schools and many parades and on TV, Black Petes have been replaced by so-called chimney Petes. Their faces are dirtied with soot resulting from their trips through the chimney to deliver presents."** — What they started doing now are just putting like black streaks on their face, the white folks. They didn't want to be too racist to black people over there.
 
-*[[2:52:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10330s)]* **The Dutch pictures of Black Pete** — See, yeah, he's always a slave. He's a servant. He's the helper, the assistant, which is a slave. Nicer words for slave. Look at them big red lips, lips. Those are the elves. Now they said, well give him pointy ears and let's take away all that melanin they got so people don't pick up on it. This is your Christmas. Still carrying, still that slave. Carry them boxes, boy. Yes, massa. Always making us look stupid. They putting the bad kids in the bag so they beat the hell out of them. I don't want to go with the I don't want to go with the
+*[[2:52:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10359s)]* **The Dutch pictures of Black Pete** — See, yeah, he's always a slave. He's a servant. He's the helper, the assistant, which is a slave. Nicer words for slave. Look at them big red lips, lips. Those are the elves. Now they said, well give him pointy ears and let's take away all that melanin they got so people don't pick up on it. This is your Christmas. Still carrying, still that slave. Carry them boxes, boy. Yes, massa. Always making us look stupid. They putting the bad kids in the bag so they beat the hell out of them. I don't want to go with the I don't want to go with the
 
-**[Titus 1:14](/bible/titus/1#v14)**  *[[2:55:45](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10545s)]*
+**[Titus 1:14](/bible/titus/1#v14)**  *[[2:57:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10621s)]*
 
 > <sup>[14](/bible/titus/1#v14)</sup> Not giving heed to Jewish fables, and commandments of men, that turn from the truth.
 
@@ -1649,14 +1649,14 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - and commandments of men, that turn from the truth: Following their holidays, those are commandments of men and it turn you from God's truth. God gave us high holidays. We don't want those. We want Christmas. We want Kwanzaa. We want some other foolishness. It turns you from the truth.
 
 
-**[2 Peter 1:16](/bible/2-peter/1#v16)**  *[[2:57:04](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10624s)]*
+**[2 Peter 1:16](/bible/2-peter/1#v16)**  *[[2:57:44](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10664s)]*
 
 > <sup>[16](/bible/2-peter/1#v16)</sup> For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty.
 
 - but were eyewitnesses of his majesty: So Peter says what we've been teaching you and telling you, we were actual eye witnesses to the resurrection and power of the Lord and Savior Jesus Christ. Stop following these cunningly devised fables, okay? Christmas, New Year's Eve, Thanksgiving. Stop it.
 
 
-**[Romans 9:1-4](/bible/romans/9#v1)**  *[[2:58:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10681s)]*
+**[Romans 9:1-4](/bible/romans/9#v1)**  *[[2:58:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10711s)]*
 
 > <sup>[1](/bible/romans/9#v1)</sup> I say the truth in Christ, I lie not, my conscience also bearing me witness in the Holy Ghost,
 
@@ -1679,21 +1679,21 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - to whom pertaineth the adoption: The word pertaineth means belongs to. What is the adoption?
 
 
-**[Galatians 4:5](/bible/galatians/4#v5)**  *[[2:58:50](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10730s)]*
+**[Galatians 4:5](/bible/galatians/4#v5)**  *[[2:59:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10779s)]*
 
 > <sup>[5](/bible/galatians/4#v5)</sup> To redeem them that were under the law, that we might receive the adoption of sons.
 
 - that we might receive the adoption of sons: Adoption of sons only pertains to the Israelites, to redeem them that were under the law. That's the Israelites. That's not all nations on the earth.
 
 
-**[Romans 9:4](/bible/romans/9#v4)**  *[[2:59:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10779s)]*
+**[Romans 9:4](/bible/romans/9#v4)**  *[[2:59:56](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10796s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
 - and the glory: The glory. What is the glory?
 
 
-**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[2:59:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10779s)]*
+**[Psalms 149:5-9](/bible/psalms/149#v5)**  *[[3:00:21](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10821s)]*
 
 > <sup>[5](/bible/psalms/149#v5)</sup> Let the saints be joyful in glory: let them sing aloud upon their beds.
 
@@ -1716,14 +1716,14 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - this honour have all his saints. Praise ye the Lord: That's glory. That is the glory.
 
 
-**[Romans 9:4](/bible/romans/9#v4)**  *[[3:00:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10833s)]*
+**[Romans 9:4](/bible/romans/9#v4)**  *[[3:01:03](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10863s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
 - and the covenants: The covenant.
 
 
-**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[3:00:33](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10833s)]*
+**[Hebrews 8:8-10](/bible/hebrews/8#v8)**  *[[3:01:22](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10882s)]*
 
 > <sup>[8](/bible/hebrews/8#v8)</sup> For finding fault with them, he saith, Behold, the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:
 
@@ -1740,31 +1740,31 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - and they shall be to me a people: So the old covenant and new covenant only pertains to Israelites.
 
 
-**[Romans 9:4](/bible/romans/9#v4)**  *[[3:02:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10926s)]*
+**[Romans 9:4](/bible/romans/9#v4)**  *[[3:02:28](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10948s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
 
-**[Psalms 78:5](/bible/psalms/78#v5)**  *[[3:02:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10926s)]*
+**[Psalms 78:5](/bible/psalms/78#v5)**  *[[3:02:50](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10970s)]*
 
 > <sup>[5](/bible/psalms/78#v5)</sup> For he established a testimony in Jacob, and appointed a law in Israel, which he commanded our fathers, that they should make them known to their children:
 
 - and appointed a law in Israel: The law only pertains to the Israelites, the 12 tribes.
 
 
-**[Romans 9:4](/bible/romans/9#v4)**  *[[3:02:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10978s)]*
+**[Romans 9:4](/bible/romans/9#v4)**  *[[3:03:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10982s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
 
-**[Leviticus 25:55](/bible/leviticus/25#v55)**  *[[3:02:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10978s)]*
+**[Leviticus 25:55](/bible/leviticus/25#v55)**  *[[3:03:25](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11005s)]*
 
 > <sup>[55](/bible/leviticus/25#v55)</sup> For unto me the children of Israel are servants; they are my servants whom I brought forth out of the land of Egypt: I am the Lord your God.
 
 - For unto me the children of Israel are servants: The children of Israel are servants.
 
 
-**[Romans 9:4-5](/bible/romans/9#v4)**  *[[3:02:58](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10978s)]*
+**[Romans 9:4-5](/bible/romans/9#v4)**  *[[3:03:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=10982s)]*
 
 > <sup>[4](/bible/romans/9#v4)</sup> Who are Israelites; to whom pertaineth the adoption, and the glory, and the covenants, and the giving of the law, and the service of God, and the promises;
 
@@ -1773,7 +1773,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 > <sup>[5](/bible/romans/9#v5)</sup> Whose are the fathers, and of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Amen.
 
 
-**[Acts 7:32](/bible/acts/7#v32)**  *[[3:03:56](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11036s)]*
+**[Acts 7:32](/bible/acts/7#v32)**  *[[3:04:08](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11048s)]*
 
 > <sup>[32](/bible/acts/7#v32)</sup> Saying, I am the God of thy fathers, the God of Abraham, and the God of Isaac, and the God of Jacob. Then Moses trembled, and durst not behold.
 
@@ -1789,14 +1789,14 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - For they are not all Israel, which are of Israel: Meaning what? All Israel will not repent. Two thirds of us will not repent.
 
 
-**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[3:04:59](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11099s)]*
+**[Zechariah 13:8-9](/bible/zechariah/13#v8)**  *[[3:05:02](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11102s)]*
 
 > <sup>[8](/bible/zechariah/13#v8)</sup> And it shall come to pass, that in all the land, saith the Lord, two parts therein shall be cut off and die; but the third shall be left therein.
 >
 > <sup>[9](/bible/zechariah/13#v9)</sup> And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people: and they shall say, The Lord is my God.
 
 
-**[Romans 9:6-7](/bible/romans/9#v6)**  *[[3:04:59](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11099s)]*
+**[Romans 9:6-7](/bible/romans/9#v6)**  *[[3:04:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11077s)]*
 
 > <sup>[6](/bible/romans/9#v6)</sup> Not as though the word of God hath taken none effect. For they are not all Israel, which are of Israel:
 
@@ -1809,7 +1809,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - but, In Isaac shall thy seed be called: Remember Abraham had a son from, what's her name? Hagar. He had Ishmael, then Keturah. Isaac came from his wife Sarah. So that cuts out Ishmael who came from Hagar and that cuts out the other six that came from Keturah.
 
 
-**[Genesis 25:1-5](/bible/genesis/25#v1)**  *[[3:05:46](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11146s)]*
+**[Genesis 25:1-5](/bible/genesis/25#v1)**  *[[3:06:41](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11201s)]*
 
 > <sup>[1](/bible/genesis/25#v1)</sup> Then again Abraham took a wife, and her name was Keturah.
 >
@@ -1826,7 +1826,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - And Abraham gave all that he had unto Isaac: Isaac was the chosen.
 
 
-**[Romans 9:7-8](/bible/romans/9#v7)**  *[[3:06:39](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11199s)]*
+**[Romans 9:7-8](/bible/romans/9#v7)**  *[[3:06:08](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11168s)]*
 
 > <sup>[7](/bible/romans/9#v7)</sup> Neither, because they are the seed of Abraham, are they all children: but, In Isaac shall thy seed be called.
 >
@@ -1839,7 +1839,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - but the children of the promise are counted for the seed: We are the children of the promise. We are counted for the seed of God.
 
 
-**[1 John 3:1-2](/bible/1-john/3#v1)**  *[[3:07:37](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11257s)]*
+**[1 John 3:1-2](/bible/1-john/3#v1)**  *[[3:08:26](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11306s)]*
 
 > <sup>[1](/bible/1-john/3#v1)</sup> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
 
@@ -1854,14 +1854,14 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - we shall be like him: We shall be transformed and be like Him.
 
 
-**[Exodus 4:22](/bible/exodus/4#v22)**  *[[3:09:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11346s)]*
+**[Exodus 4:22](/bible/exodus/4#v22)**  *[[3:09:16](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11356s)]*
 
 > <sup>[22](/bible/exodus/4#v22)</sup> And thou shalt say unto Pharaoh, Thus saith the Lord, Israel is my son, even my firstborn:
 
 - Israel is my son, even my firstborn: So we're the sons of God.
 
 
-**[Romans 9:8-15](/bible/romans/9#v8)**  *[[3:09:06](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11346s)]*
+**[Romans 9:8-15](/bible/romans/9#v8)**  *[[3:09:31](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11371s)]*
 
 > <sup>[8](/bible/romans/9#v8)</sup> That is, They which are the children of the flesh, these are not the children of God: but the children of the promise are counted for the seed.
 
@@ -1904,7 +1904,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 > <sup>[15](/bible/romans/9#v15)</sup> For he saith to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.
 
 
-**[2 Esdras 7:66](/bible/2-esdras/7#v66)**  *[[3:11:32](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11492s)]*
+**[2 Esdras 7:66](/bible/2-esdras/7#v66)**  *[[3:12:10](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11530s)]*
 
 > <sup>[66](/bible/2-esdras/7#v66)</sup> And that he is of great mercy, for he multiplieth more and more mercies to them that are present, and that are past, and also to them which are to come.
 
@@ -1913,7 +1913,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - and also to them which are to come: That's to your bad kids that you got. We need mercy, brothers.
 
 
-**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[3:12:23](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11543s)]*
+**[Isaiah 14:1-2](/bible/isaiah/14#v1)**  *[[3:13:04](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11584s)]*
 
 > <sup>[1](/bible/isaiah/14#v1)</sup> For the Lord will have mercy on Jacob, and will yet choose Israel, and set them in their own land: and the strangers shall be joined with them, and they shall cleave to the house of Jacob.
 
@@ -1930,7 +1930,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 - and they shall rule over their oppressors: You get Christians that say that already happened already. That didn't happen yet. Are you stupid?
 
 
-**[Romans 9:13-23](/bible/romans/9#v13)**  *[[3:13:51](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11631s)]*
+**[Romans 9:13-23](/bible/romans/9#v13)**  *[[3:14:01](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11641s)]*
 
 > <sup>[13](/bible/romans/9#v13)</sup> As it is written, Jacob have I loved, but Esau have I hated.
 >
@@ -1993,7 +1993,7 @@ Reading from On-screen article: Zwarte Piet, a children's book and other names �
 > <sup>[23](/bible/romans/9#v23)</sup> And that he might make known the riches of his glory on the vessels of mercy, which he had afore prepared unto glory,
 
 
-*[[3:18:43](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11923s)]* Fitted means created for destruction. Created to be destroyed.
+*[[3:18:53](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11933s)]* Fitted means created for destruction. Created to be destroyed.
 
 <div class="reading">
 
@@ -2004,7 +2004,7 @@ Strong's Greek dictionary
 </div>
 
 
-**[Romans 9:23](/bible/romans/9#v23)**  *[[3:18:43](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11923s)]*
+**[Romans 9:23](/bible/romans/9#v23)**  *[[3:19:03](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11943s)]*
 
 > <sup>[23](/bible/romans/9#v23)</sup> And that he might make known the riches of his glory on the vessels of mercy, which he had afore prepared unto glory,
 
@@ -2023,7 +2023,7 @@ Strong's Greek dictionary
 
 ## In Closing
 
-*[[3:18:43](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11923s)]* So with that, 12 tribes. And with that we say shalom. You are all one in Christ Jesus.
+*[[3:19:29](https://www.youtube.com/watch?v=rZik9UiFyCo&t=11969s)]* So with that, 12 tribes. And with that we say shalom. You are all one in Christ Jesus.
 
 ---
 
