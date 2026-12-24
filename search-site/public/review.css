@@ -2,8 +2,6 @@
    sources, scripture set apart from commentary, roomier study sheets. */
 
 /* Secondary text: larger and darker than before (WCAG AA on both themes) */
-.tg.site { --gs-snip: #3c4043; --gs-cite: #4d5156; }
-@media (prefers-color-scheme: dark) { .tg.site { --gs-snip: #d0d2d4; --gs-cite: #bdc1c6; } }
 .tg.site .gs-snip { font-size: 15px; line-height: 24px; }
 .tg.site .gs-site cite { font-size: 13px; }
 .tg.site .gs-kjv { font-size: 16px; }
@@ -25,23 +23,23 @@
 .tg.site .sr-srcs-h { margin: 14px 0 6px; font: 600 13px/18px var(--hig-font); letter-spacing: 0.04em; text-transform: uppercase; color: var(--hig-label2); }
 .tg.site .sr-srcs { margin: 0; padding: 0; list-style: none; background: none; border-radius: 0; font: inherit; }
 .tg.site .sr-srcs li { margin: 0; }
-.tg.site .sr-srcs li a { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; margin: 0 0 6px; border-radius: 12px; background: var(--hig-fill); color: var(--hig-label); text-decoration: none; }
+.tg.site .sr-srcs li a { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; margin: 0 0 6px; border-radius: var(--cj-r); background: var(--hig-fill); color: var(--hig-label); text-decoration: none; }
 .tg.site .sr-srcs li a:hover { background: color-mix(in srgb, var(--hig-blue) 14%, var(--hig-fill)); }
-.tg.site .sr-srcs-n { flex: none; display: grid; place-items: center; min-width: 22px; height: 22px; border-radius: 999px; background: var(--hig-blue); color: #fff; font: 600 12.5px/1 var(--hig-font); }
+.tg.site .sr-srcs-n { flex: none; display: grid; place-items: center; min-width: 22px; height: 22px; border-radius: var(--cj-r); background: var(--hig-blue); color: var(--cj-void); font: 600 12.5px/1 var(--hig-font); }
 .tg.site .sr-srcs-t { display: grid; gap: 2px; min-width: 0; }
 .tg.site .sr-srcs-t b { font: 600 15px/20px var(--hig-font); }
 .tg.site .sr-srcs-t small { font: 400 13.5px/18px var(--hig-font); color: var(--hig-label2); }
 .tg.site .sr-ans .prose { min-height: 1.5em; }
 
 /* Scripture apart from commentary: the verse's words in the reading serif and gold */
-.tg.site q.pg-scr { quotes: "“" "”"; font-family: var(--read-serif, Georgia, serif); font-style: italic; color: #8a5f0a; }
-@media (prefers-color-scheme: dark) { .tg.site q.pg-scr { color: #e6bd5c; } }
+.tg.site q.pg-scr { quotes: "“" "”"; font-family: var(--read-serif, Georgia, serif); font-style: italic; color: var(--cj-ink-2); }
+@media all { .tg.site q.pg-scr { color: var(--cj-ink-2); } }
 .tg.site .pg-point p { font: 400 16px/1.6 var(--hig-font); color: var(--hig-label); }
 .tg.site .pg-cite { font-size: 14.5px; }
 .tg.site .pg-cite small { color: var(--hig-label2); }
 
 /* The Bible reader: a linked verse is marked; Strong's and study sheets get room */
-.tg.site .bb-v.hl .bb-t { background: color-mix(in srgb, #e0b44c 26%, transparent); border-radius: 4px; }
+.tg.site .bb-v.hl .bb-t { background: color-mix(in srgb, var(--cj-cyan) 26%, transparent); border-radius: var(--cj-r); }
 .tg.site .bb-back { width: auto; min-width: 36px; padding: 0 10px 0 6px; gap: 2px; font: 500 15px/1 var(--hig-font); }
 .tg.site .bb-back span:empty { display: none; }
 .tg.site .bb-sg { font-size: 16px; line-height: 1.55; }

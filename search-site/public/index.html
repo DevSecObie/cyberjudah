@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CyberJudah · Search</title>
 <meta name="description" content="Search the King James Bible with the Apocrypha and what the classes taught on it: class notes, precepts, laws, cases and more.">
-<meta name="theme-color" content="#efeff4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1621" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#05070f">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/tg.css">
@@ -14,7 +14,6 @@
 <link rel="stylesheet" href="/uiverse.css">
 <link rel="stylesheet" href="/polish.css">
 <link rel="stylesheet" href="/hig.css">
-<link rel="stylesheet" href="/liquid-glass.css">
 <link rel="stylesheet" href="/pages.css">
 <link rel="stylesheet" href="/search.css">
 <link rel="stylesheet" href="/nav.css">
@@ -27,10 +26,11 @@
 <link rel="stylesheet" href="/reading.css">
 <link rel="stylesheet" href="/books.css">
 <link rel="stylesheet" href="/export.css">
+<link rel="stylesheet" href="/brand.css">
 </head>
 <body>
 <div class="tg site at-home" id="app">
-  <a class="sr-brand" href="/" aria-label="CyberJudah, home"><img src="/lion.webp" alt="" width="34" height="34"><span>CyberJudah</span></a>
+  <a class="sr-brand" href="/" aria-label="CyberJudah, home"><img src="/lion.webp" alt="" width="30" height="30"><span class="cj-wm" aria-hidden="true"><i>[</i> cyberjudah <i>]</i></span></a>
   <nav class="sr-nav" aria-label="Sections"><a href="/bible">The Bible</a><a href="/people">People</a><a href="/places">Places</a><a href="/law">The Law</a><a href="/precepts">Precepts</a><a href="/cases">Cases</a><a href="/books">Books</a><a href="/library">More</a></nav>
   <button type="button" class="sr-back" id="back" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button>
   <div class="tg-modebar">
@@ -45,12 +45,14 @@
   <main class="tg-body" id="main">
     <div class="tg-home hm" id="home">
       <section class="hm-hero" aria-labelledby="hm-title">
-        <h1 class="hm-mark" id="hm-title"><img src="/lion.webp" alt="" width="64" height="64"><span>CyberJudah</span></h1>
+        <h1 class="hm-mark" id="hm-title"><img src="/lion.webp" alt="" width="72" height="72"><span class="tg-sr">CyberJudah</span><span class="cj-wm" aria-hidden="true"><i>[</i> cyberjudah <i>]</i></span></h1>
         <p class="hm-tag">The King James Bible with the Apocrypha, and what the classes taught on every verse.</p>
+        <div class="hm-console">
+        <p class="hm-console-bar" aria-hidden="true"><i></i><span>~/cyberjudah</span><b>search</b></p>
         <div class="hm-slot" id="home-slot"></div>
         <p class="hm-how">Search a verse, a name or a subject. Use Ask AI for an answer in plain words from the classes.</p>
         <div class="hm-try" aria-label="Try a search">
-          <span class="hm-try-label" id="hm-try-label">Try</span>
+          <span class="hm-try-label" id="hm-try-label">try</span>
           <ul aria-labelledby="hm-try-label">
             <li><button type="button" data-q="Genesis 49:10"><small>Verse</small>Genesis 49:10</button></li>
             <li><button type="button" data-q="Moses"><small>Person</small>Moses</button></li>
@@ -59,6 +61,8 @@
             <li><button type="button" data-q="Edom"><small>Nation</small>Edom</button></li>
           </ul>
         </div>
+        </div>
+        <dl class="hm-hud" id="hud" hidden></dl>
       </section>
       <nav class="hm-browse" aria-label="Browse the library">
         <a href="/bible"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.3 5 7.9 4.5 4 4.5v14c3.9 0 6.3.5 8 2 1.7-1.5 4.1-2 8-2v-14c-3.9 0-6.3.5-8 2Zm0 0v14"/></svg><span>The Bible</span></a>
@@ -89,7 +93,7 @@
     <div class="tg-home" id="ask" hidden>
       <header class="tg-hero rise">
         <div class="tg-hero-art"><img src="/lion.webp" alt=""></div>
-        <h1>CyberJudah AI</h1>
+        <h1><span class="tg-sr">CyberJudah AI</span><span class="cj-wm" aria-hidden="true"><i>[</i> cyberjudah ai <i>]</i></span></h1>
         <p>Answers in plain words from the classes, with a link to each source.</p>
       </header>
       <div data-chat></div>

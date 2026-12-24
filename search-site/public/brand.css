@@ -1,0 +1,257 @@
+/* The CyberJudah look, the same as cyberjudah.io (site/design-brief.md): a terminal session on a
+   near-black HUD with a faint grid. Cyan is the chrome, magenta the brackets and prompt glyphs,
+   amber the scripture reference. JetBrains Mono for chrome, headings and counts; Newsreader for
+   scripture and long reading. Corners are 4px. One theme, dark.
+
+   Loaded last. The palette lives here only: every older sheet names its colours through its own
+   variables (--tg-theme-*, --hig-*, --pl-*, --hm-*, --rs-*, --gs-*), and they are all set below. */
+
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 100 800; font-display: swap; src: url("/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2-variations"); }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 200 800; font-display: swap; src: url("/fonts/newsreader-latin-wght-normal.woff2") format("woff2-variations"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 200 800; font-display: swap; src: url("/fonts/newsreader-latin-wght-italic.woff2") format("woff2-variations"); }
+
+html:root {
+  color-scheme: dark;
+  --cj-void: #05070f; --cj-panel: #0b1020; --cj-panel-2: #101833; --cj-well: #03050b;
+  --cj-ink: #dbe5f0; --cj-ink-2: #f2f6fb; --cj-muted: #8298b4;
+  --cj-cyan: #00e5ff; --cj-cyan-2: #80f4ff; --cj-cyan-dim: #00b8cc; --cj-magenta: #ff2d78; --cj-amber: #fcee0a;
+  --cj-hair: #1b2740; --cj-hair-2: #2a3a5c;
+  --cj-grid: rgba(0, 229, 255, 0.055); --cj-tint: rgba(0, 229, 255, 0.09); --cj-glow: rgba(0, 229, 255, 0.55);
+  --cj-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --cj-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --cj-r: 4px;
+  --cj-bar: 60px;
+
+  /* the mini app's theme colours (tg.css reads these) */
+  --tg-theme-bg-color: var(--cj-panel); --tg-theme-secondary-bg-color: var(--cj-void); --tg-theme-section-bg-color: var(--cj-panel);
+  --tg-theme-text-color: var(--cj-ink); --tg-theme-hint-color: var(--cj-muted); --tg-theme-link-color: var(--cj-cyan);
+  --tg-theme-button-color: var(--cj-cyan); --tg-theme-button-text-color: var(--cj-void); --tg-theme-accent-text-color: var(--cj-cyan);
+  --tg-theme-section-header-text-color: var(--cj-muted); --tg-theme-subtitle-text-color: var(--cj-muted);
+  --tg-theme-destructive-text-color: var(--cj-magenta); --tg-theme-section-separator-color: var(--cj-hair); --tg-theme-bottom-bar-bg-color: var(--cj-well);
+
+  /* hig.css, polish.css */
+  --hig-blue: var(--cj-cyan); --hig-label: var(--cj-ink); --hig-label2: var(--cj-muted); --hig-label3: #6b7f9e;
+  --hig-bg: var(--cj-void); --hig-cell: var(--cj-panel); --hig-sep: var(--cj-hair); --hig-fill: var(--cj-panel-2);
+  --hig-glass: rgba(5, 7, 15, 0.86); --hig-glass-edge: var(--cj-hair-2);
+  --hig-font: var(--cj-serif); --hig-display: var(--cj-mono);
+  --pl-page: var(--cj-void); --pl-card: var(--cj-panel); --pl-ink: var(--cj-ink); --pl-blue: var(--cj-cyan); --pl-gold: var(--cj-cyan-dim); --pl-line: var(--cj-hair);
+
+  /* home.css */
+  --hm-bg: var(--cj-void); --hm-ink: var(--cj-ink); --hm-sub: var(--cj-muted); --hm-line: var(--cj-hair-2); --hm-soft: var(--cj-panel-2);
+  --hm-card: var(--cj-panel); --hm-gold: var(--cj-cyan); --hm-focus: var(--cj-cyan); --hm-shadow: 0 0 0 1px var(--cj-cyan), 0 0 28px -8px var(--cj-glow);
+
+  /* results.css, search.css, review.css */
+  --rs-surface: var(--cj-void); --rs-card: var(--cj-panel); --rs-line: var(--cj-hair); --rs-on: var(--cj-ink); --rs-on-var: var(--cj-muted);
+  --rs-primary: var(--cj-cyan); --rs-tonal: var(--cj-panel-2); --rs-state: var(--cj-tint); --rs-scr: var(--cj-ink-2);
+  --gs-bg: var(--cj-void); --gs-link: var(--cj-cyan); --gs-visited: var(--cj-cyan-dim); --gs-ink: var(--cj-ink); --gs-cite: var(--cj-muted);
+  --gs-snip: #b6c4d6; --gs-line: var(--cj-hair); --gs-soft: var(--cj-panel-2);
+
+  /* tg.css corners: every one of them is the small corner, the grab handles and hairlines aside */
+  --r-4: var(--cj-r); --r-5: var(--cj-r); --r-6: var(--cj-r); --r-7: var(--cj-r); --r-8: var(--cj-r); --r-9: var(--cj-r); --r-10: var(--cj-r);
+  --r-11: var(--cj-r); --r-12: var(--cj-r); --r-13: var(--cj-r); --r-14: var(--cj-r); --r-15: var(--cj-r); --r-16: var(--cj-r); --r-17: var(--cj-r);
+  --r-18: var(--cj-r); --r-19: var(--cj-r); --r-20: var(--cj-r); --r-22: var(--cj-r); --r-23: var(--cj-r); --r-26: var(--cj-r); --r-28: var(--cj-r);
+  --r-99: var(--cj-r); --r-pill: var(--cj-r); --r-round: var(--cj-r);
+}
+
+/* On screen only: a printed page (the PDF export, export.css) is black on white. */
+@media screen {
+  html:has(#app) {
+    background-color: var(--cj-void) !important;
+    background-image:
+      radial-gradient(60rem 30rem at 15% -10%, rgba(0, 229, 255, 0.07), transparent 60%),
+      linear-gradient(var(--cj-grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--cj-grid) 1px, transparent 1px) !important;
+    background-size: auto, 48px 48px, 48px 48px !important;
+    background-attachment: fixed !important;
+  }
+  html:has(#app) body, #app.tg.site, #app.tg.site .tg-body { background: none !important; }
+}
+::selection { background: var(--cj-cyan); color: var(--cj-void); }
+
+#app.tg.site {
+  --sans: var(--cj-serif); --display: var(--cj-mono); --read-serif: var(--cj-serif); --read: var(--cj-serif);
+  --soft: var(--cj-panel-2); --brand: var(--cj-cyan);
+  --card-shadow: 0 0 0 1px var(--cj-hair);
+  --glass: rgba(5, 7, 15, 0.86); --glass-thick: var(--cj-void); --glass-blur: blur(14px) saturate(1.4);
+  --glass-edge: inset 0 0 0 1px var(--cj-hair-2); --glass-lift: 0 0 0 0 transparent; --glass-rim: var(--cj-hair-2);
+  --sheet-radius: 6px;
+  color: var(--cj-ink); font-family: var(--cj-serif);
+}
+#app.tg.site .bb { --bb-gold: var(--cj-cyan); --bb-serif: var(--cj-serif); }
+#app :focus-visible { outline: 2px solid var(--cj-cyan); outline-offset: 2px; }
+
+/* ── Type: mono for chrome, headings, controls and counts; the serif for everything read ── */
+#app :is(button, input, textarea, select, kbd, h1, h2, h3, summary, label, th, time, cite),
+#app :is(.sr-nav, .sr-back, .tg-header, .tg-chips, .rs-head, .hm-head, .hm-try, .hm-browse, .hm-recent, .gs-sh, .meta, .gs-site, .gs-date, .pg-kicker) {
+  font-family: var(--cj-mono); letter-spacing: 0;
+}
+#app :is(h1, h2, h3) { letter-spacing: -0.02em; }
+
+/* The wordmark: [ cyberjudah ] */
+.cj-wm { font: 700 15px/1 var(--cj-mono); letter-spacing: 0.14em; text-transform: lowercase; white-space: nowrap; color: var(--cj-cyan); text-shadow: 0 0 18px var(--cj-glow); }
+.cj-wm i { font-style: normal; color: var(--cj-magenta); text-shadow: none; }
+
+/* A kicker: small mono capitals in cyan after a magenta prompt */
+#app :is(.hm-head h2, .rs-head h2, .tg-header, .gs-sh) {
+  font: 500 12px/18px var(--cj-mono) !important; letter-spacing: 0.16em !important; text-transform: uppercase !important; color: var(--cj-cyan) !important;
+}
+#app :is(.hm-head h2, .rs-head h2, .tg-header)::before { content: "$ "; color: var(--cj-magenta); }
+#app .tg-header { justify-content: flex-start; gap: 0.7em; }
+#app .tg-header > :last-child:not(:first-child) { margin-left: auto; }
+
+/* ── Top bar (computer) ── */
+#app .sr-brand { gap: 10px; text-decoration: none; }
+#app .sr-brand img { border-radius: var(--cj-r); }
+@media (min-width: 1024px) {
+  #app.tg.site.at-home:not(.at-ask)::after { display: none !important; }
+  #app.tg.site:not(.at-home)::after, #app.tg.site.at-ask::after {
+    content: ""; display: block !important; position: fixed; inset: 0 0 auto 0; height: var(--cj-bar); z-index: 9; pointer-events: none;
+    background: rgba(5, 7, 15, 0.82) !important; -webkit-backdrop-filter: blur(14px) saturate(1.4) !important; backdrop-filter: blur(14px) saturate(1.4) !important;
+    border-bottom: 1px solid var(--cj-hair) !important;
+  }
+  #app .sr-nav { top: 0; right: 20px; height: var(--cj-bar); gap: 2px; }
+  #app .sr-nav a { padding: 8px 10px; border-radius: var(--cj-r); font: 500 12px/16px var(--cj-mono); letter-spacing: 0.06em; text-transform: lowercase; color: var(--cj-muted); opacity: 1; transition: color 0.15s; }
+  #app .sr-nav a::before { content: "/"; color: var(--cj-hair-2); margin-right: 1px; }
+  #app .sr-nav a:hover { background: none; color: var(--cj-ink-2); }
+  #app .sr-nav a[aria-current] { background: none; color: var(--cj-cyan); text-shadow: 0 0 14px var(--cj-glow); }
+  #app .sr-nav a[aria-current]::before { color: var(--cj-magenta); text-shadow: none; }
+}
+
+/* Back */
+#app .sr-back { height: 32px; padding: 0 12px 0 6px; border: 1px solid var(--cj-hair-2); border-radius: var(--cj-r); background: rgba(5, 7, 15, 0.86); box-shadow: none; color: var(--cj-cyan); font: 500 12px/16px var(--cj-mono); letter-spacing: 0.06em; text-transform: lowercase; }
+#app .sr-back:hover { border-color: var(--cj-cyan); }
+#app .sr-back svg { width: 16px; height: 16px; }
+
+/* ── The search field: a prompt ── */
+#app .tg-input {
+  border: 1px solid var(--cj-hair-2) !important; border-radius: var(--cj-r) !important; background: var(--cj-well) !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-shadow: none !important; scale: none !important;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+#app .tg-input::before {
+  content: "$"; flex: none; width: auto; height: auto; margin: 0 10px 0 0; background: none; -webkit-mask: none; mask: none;
+  font: 700 16px/1 var(--cj-mono); color: var(--cj-magenta);
+}
+#app .tg-input:hover { border-color: var(--cj-cyan-dim) !important; }
+#app .tg-input:focus-within, #app .tg-composer.open .tg-input { border-color: var(--cj-cyan) !important; box-shadow: 0 0 0 1px var(--cj-cyan), 0 0 28px -10px var(--cj-glow) !important; }
+#app .tg-input input { font: 400 15px/22px var(--cj-mono) !important; letter-spacing: 0 !important; color: var(--cj-ink-2); caret-color: var(--cj-cyan); }
+#app .tg-input input::placeholder { color: var(--cj-muted); }
+#app .tg-input .tg-round { border: 1px solid var(--cj-hair-2); border-radius: var(--cj-r); background: none !important; color: var(--cj-cyan) !important; box-shadow: none; }
+#app .tg-input:focus-within .tg-round, #app .tg-input .tg-round:hover { border-color: var(--cj-cyan); background: var(--cj-cyan) !important; color: var(--cj-void) !important; }
+#app .tg-input .tg-round svg { color: inherit; }
+#app .hm-key { border: 1px solid var(--cj-hair-2); border-radius: 3px; background: none; color: var(--cj-muted); font: 500 11px/1 var(--cj-mono); }
+#app .gs-ai { border: 1px solid var(--cj-hair-2); border-radius: var(--cj-r); background: none; color: var(--cj-cyan); font: 500 12px/1 var(--cj-mono); letter-spacing: 0.06em; text-transform: lowercase; }
+#app .gs-ai:hover { border-color: var(--cj-cyan); background: var(--cj-tint); }
+
+/* Suggestions */
+#app .gs-sugg { border: 1px solid var(--cj-cyan); border-top: 0; border-radius: 0 0 var(--cj-r) var(--cj-r); background: var(--cj-well); box-shadow: 0 24px 48px -20px #000; clip-path: none; }
+#app .gs-s { color: var(--cj-ink); }
+#app .gs-s.on { background: var(--cj-tint); box-shadow: inset 2px 0 0 var(--cj-cyan); }
+#app .gs-s-tile { border: 1px solid var(--cj-hair); background: var(--cj-panel); color: var(--cj-cyan); }
+
+/* ── Home: the console ── */
+#app .hm { max-width: 1040px; }
+#app .hm-hero { padding-top: clamp(40px, 11vh, 110px); }
+#app .hm-mark { flex-direction: column; gap: 22px; }
+#app .hm-mark img { width: clamp(64px, 8vw, 84px); border-radius: var(--cj-r); filter: drop-shadow(0 0 26px rgba(0, 229, 255, 0.35)); }
+#app .hm-mark .cj-wm { font-size: clamp(22px, 4.2vw, 34px); }
+#app .hm-tag { max-width: 36rem; margin: 18px 0 30px; font: 400 19px/1.5 var(--cj-serif); color: var(--cj-ink); text-wrap: balance; }
+#app .hm-console { width: min(720px, 100%); border: 1px solid var(--cj-hair-2); border-radius: 6px; background: rgba(11, 16, 32, 0.86); text-align: left; }
+#app .hm-console-bar { display: flex; align-items: center; gap: 10px; margin: 0; padding: 10px 14px; border-bottom: 1px solid var(--cj-hair); font: 500 11px/1 var(--cj-mono); letter-spacing: 0.1em; color: var(--cj-muted); }
+#app .hm-console-bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--cj-cyan); box-shadow: 0 0 10px var(--cj-glow); }
+#app .hm-console-bar span { color: var(--cj-cyan); }
+#app .hm-console-bar b { margin-left: auto; font-weight: 500; text-transform: uppercase; letter-spacing: 0.16em; }
+#app .hm-slot { width: auto; margin: 14px 14px 0; }
+#app .hm-slot .tg-input { min-height: 54px; padding: 0 8px 0 16px; }
+#app .hm-slot .tg-composer.open .tg-input { border-radius: var(--cj-r) var(--cj-r) 0 0 !important; }
+#app .hm-slot .gs-sugg::after { display: none; }
+#app .hm-how { margin: 12px 16px 0; font: 400 12px/1.6 var(--cj-mono); color: var(--cj-muted); }
+#app .hm-how::before { content: "// "; color: var(--cj-magenta); }
+#app .hm-try { justify-content: flex-start; gap: 6px 18px; margin: 10px 16px 16px; }
+#app .hm-try-label { font: 500 12px/1 var(--cj-mono); color: var(--cj-muted); }
+#app .hm-try-label::before { content: "> "; color: var(--cj-magenta); }
+#app .hm-try button { height: 28px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--cj-cyan); font: 500 12.5px/1 var(--cj-mono); box-shadow: inset 0 -1px 0 var(--cj-hair-2); transition: box-shadow 0.2s; }
+#app .hm-try button small { margin-right: 6px; font: inherit; color: var(--cj-muted); text-transform: lowercase; }
+#app .hm-try button:hover { background: none; box-shadow: inset 0 -1px 0 var(--cj-magenta); }
+
+/* Counters */
+#app .hm-hud { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 40px; margin: 30px 0 0; }
+#app .hm-hud[hidden] { display: none; }
+#app .hm-hud div { display: flex; flex-direction: column-reverse; align-items: center; gap: 4px; }
+#app .hm-hud dt { font: 500 10.5px/1 var(--cj-mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--cj-muted); }
+#app .hm-hud dd { margin: 0; font: 700 22px/1 var(--cj-mono); font-variant-numeric: tabular-nums; color: var(--cj-ink-2); }
+
+/* The library's sections: cells */
+#app .hm-browse { grid-template-columns: repeat(3, 1fr); gap: 8px; max-width: none; margin-top: 44px; }
+@media (min-width: 900px) { #app .hm-browse { grid-template-columns: repeat(9, 1fr); } }
+#app .hm-browse a { align-items: flex-start; justify-content: space-between; min-height: 92px; padding: 12px; border: 1px solid var(--cj-hair); border-radius: 6px; background: rgba(11, 16, 32, 0.86); color: var(--cj-ink); font: 500 12px/1.3 var(--cj-mono); text-transform: lowercase; transition: border-color 0.2s, box-shadow 0.2s, color 0.2s; }
+#app .hm-browse a svg { color: var(--cj-cyan); }
+#app .hm-browse a:hover { border-color: var(--cj-cyan); background: rgba(11, 16, 32, 0.86); color: var(--cj-cyan); box-shadow: 0 0 24px -10px var(--cj-glow), inset 0 0 24px -16px var(--cj-glow); }
+
+#app .hm-cols, #app .hm-block { max-width: none; }
+#app .hm-block { margin-top: 44px; }
+#app .hm-head { align-items: center; padding-bottom: 10px; border-bottom: 1px solid var(--cj-hair); }
+#app .hm-head :is(button, a) { font: 500 12px/1 var(--cj-mono); color: var(--cj-cyan); }
+#app .hm-recent .tg-recent { border: 1px solid var(--cj-hair); border-radius: var(--cj-r); background: var(--cj-panel); }
+#app .hm-recent .tg-recent button { font: 400 12.5px/1 var(--cj-mono); color: var(--cj-ink); }
+#app .hm-latest .thumb { border: 1px solid var(--cj-hair); border-radius: var(--cj-r) !important; transition: border-color 0.2s; }
+#app .hm-latest .tg-hit.class:hover .thumb { border-color: var(--cj-cyan); }
+#app .hm-latest .lines b { font: 500 16px/1.3 var(--cj-serif); color: var(--cj-ink-2); }
+#app .hm-latest .tg-hit.class:hover b { text-decoration: none; color: var(--cj-cyan); }
+#app .hm-latest .lines small { font: 400 11.5px/1.5 var(--cj-mono); color: var(--cj-muted); }
+#app .hm-foot { max-width: none; border-top: 1px solid var(--cj-hair); font: 400 11.5px/1.6 var(--cj-mono); color: var(--cj-muted); }
+
+/* ── Cards, lists, chips ── */
+#app :is(.tg-section, .rs-card, .sr-chat, .tg-ref) { border: 1px solid var(--cj-hair) !important; border-radius: 6px !important; background: rgba(11, 16, 32, 0.86) !important; box-shadow: none !important; }
+#app .sr-rail .tg-section { border: 0 !important; background: none !important; }
+#app .tg-chips button { border: 1px solid var(--cj-hair); border-radius: var(--cj-r); background: none; color: var(--cj-muted); font: 500 12px/1 var(--cj-mono); box-shadow: none; }
+#app .tg-chips button.on { border-color: var(--cj-cyan); background: var(--cj-tint); color: var(--cj-cyan); }
+#app .rs-head h2 + * { border: 0; background: none; color: var(--cj-muted); font: 500 12px/18px var(--cj-mono); }
+#app .rs-head h2 + *::before { content: "// "; color: var(--cj-magenta); }
+#app .sr-chat-ideas button { font: 400 15px/1.35 var(--cj-serif); text-align: left; }
+#app mark { background: var(--cj-tint); color: var(--cj-cyan-2); border-radius: 2px; }
+
+/* ── Phone: a dock along the bottom, the prompt just above it ── */
+@media (max-width: 1023px) {
+  #app .tg-modebar { left: 0; right: 0; bottom: 0; translate: none; padding: 0 0 env(safe-area-inset-bottom); background: rgba(3, 5, 11, 0.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--cj-hair); }
+  #app .tg-modebar .tg-seg { width: 100% !important; max-width: 520px; height: 56px; margin: 0 auto; padding: 0; border: 0; border-radius: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+  #app .tg-seg .tg-seg-thumb { top: -1px; bottom: auto; left: 0; width: calc(100% / 3) !important; height: 2px; border-radius: 0; background: var(--cj-cyan); box-shadow: 0 0 14px var(--cj-glow); }
+  #app .tg-seg button { gap: 4px; border-radius: 0; color: var(--cj-muted); font: 500 10px/12px var(--cj-mono); letter-spacing: 0.1em; text-transform: lowercase; }
+  #app .tg-seg button svg { width: 20px; height: 20px; }
+  #app .tg-seg button.on, #app .tg-seg button[aria-selected="true"] { color: var(--cj-cyan); }
+  #app .tg-composer { bottom: calc(66px + env(safe-area-inset-bottom)); }
+  #app.tg.site::after { height: calc(150px + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--cj-void) 50%, rgba(5, 7, 15, 0)) !important; }
+  #app.tg.site.at-page:not(.at-bible):not(.at-ask)::before { background: rgba(5, 7, 15, 0.86); border-bottom: 1px solid var(--cj-hair); }
+}
+
+@media (prefers-reduced-motion: reduce) { #app *, #app *::before, #app *::after { transition-duration: 0.01ms !important; } }
+
+/* The top bar holds three things: brand, prompt, sections. The prompt takes what the other two leave. */
+@media (min-width: 1024px) {
+  #app { --cj-nav: 700px; }
+  #app.tg.site:not(.at-home) .tg-composer, #app.tg.site.at-ask .tg-composer { top: 8px !important; width: min(600px, 100vw - var(--gs-x) - var(--cj-nav)) !important; }
+  #app.tg.site:not(.at-home) .tg-composer .tg-input, #app.tg.site.at-ask .tg-composer .tg-input { min-height: 44px; height: 44px; padding-top: 0; padding-bottom: 0; }
+}
+@media (min-width: 1024px) and (max-width: 1339px) {
+  #app { --cj-nav: 500px; }
+  #app .sr-nav { right: 12px; gap: 0; }
+  #app .sr-nav a { padding: 8px 6px; font-size: 11px; letter-spacing: 0; }
+  #app .gs-ai span { display: none; }
+}
+
+/* Page heads */
+#app .pg-eyebrow { font: 500 11px/1 var(--cj-mono); letter-spacing: 0.16em; text-transform: uppercase; color: var(--cj-cyan); }
+#app .pg-eyebrow::before { content: "$ "; color: var(--cj-magenta); }
+#app .bb h1 { font-family: var(--cj-serif); letter-spacing: 0; }
+#app .tg-input input:focus-visible, #app textarea:focus-visible { outline: 0; }
+
+/* Print and Save as PDF: the same tokens, as ink on paper */
+@media print {
+  html:root {
+    color-scheme: light;
+    --cj-void: #fff; --cj-panel: #fff; --cj-panel-2: #f2f2f2; --cj-well: #fff; --cj-ink: #000; --cj-ink-2: #000; --cj-muted: #444;
+    --cj-cyan: #005a66; --cj-cyan-2: #005a66; --cj-cyan-dim: #005a66; --cj-magenta: #a3003c; --cj-amber: #5a4300;
+    --cj-hair: #ccc; --cj-hair-2: #bbb; --cj-grid: transparent; --cj-tint: transparent; --cj-glow: transparent;
+  }
+  .cj-wm { text-shadow: none; }
+}

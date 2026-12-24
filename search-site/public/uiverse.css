@@ -4,29 +4,28 @@
 /* Search bar and chat field: one white pill with a thin blue-to-gold gradient edge, the button inside it.
    Edge from Uiverse.io by vinodjangid07 (Inputs/modern-tiger-48) */
 .tg.site .tg-input {
-  gap: 8px; padding: 5px 5px 5px 18px; border: 1.5px solid transparent; border-radius: 30px;
+  gap: 8px; padding: 5px 5px 5px 18px; border: 1.5px solid transparent; border-radius: var(--cj-r);
   backdrop-filter: none; -webkit-backdrop-filter: none;
   background: linear-gradient(var(--tg-theme-bg-color), var(--tg-theme-bg-color)) padding-box,
-              linear-gradient(120deg, color-mix(in srgb, var(--tg-theme-link-color) 55%, #fff), #e8c983) border-box;
+              linear-gradient(120deg, color-mix(in srgb, var(--tg-theme-link-color) 55%, #fff), var(--cj-cyan-dim)) border-box;
   box-shadow: 0 10px 30px -16px rgba(20, 40, 90, 0.35);
 }
 .tg.site .tg-input::after { display: none; }
-.tg.site .tg-input > input, .tg.site .tg-input > textarea { caret-color: #c8912e; background: none; }
+.tg.site .tg-input > input, .tg.site .tg-input > textarea { caret-color: var(--cj-cyan); background: none; }
 .tg.site .tg-input:focus-within, .tg.site .tg-input:has(input:focus-visible) {
   box-shadow: 0 10px 30px -16px rgba(20, 40, 90, 0.35), 0 0 0 4px color-mix(in srgb, var(--tg-theme-link-color) 14%, transparent);
 }
-.tg.site .sr-chat-input { padding: 5px 5px 5px 16px; border-radius: 24px; }
-@media (prefers-color-scheme: dark) {
-  .tg.site .tg-input { background: linear-gradient(var(--tg-theme-bg-color), var(--tg-theme-bg-color)) padding-box, linear-gradient(120deg, #3d6ea8, #8a6a2c) border-box; }
+.tg.site .sr-chat-input { padding: 5px 5px 5px 16px; border-radius: var(--cj-r); }
+@media all {
+  .tg.site .tg-input { background: linear-gradient(var(--tg-theme-bg-color), var(--tg-theme-bg-color)) padding-box, linear-gradient(120deg, var(--cj-hair-2), var(--cj-hair-2)) border-box; }
 }
 
 /* Search and send buttons: a blue round button whose icon takes off on hover.
    From Uiverse.io by adamgiebl (Buttons/smart-moth-68) */
 .tg.site .tg-input .tg-round {
-  width: 40px; height: 40px; overflow: hidden; border-radius: 50%;
-  background: linear-gradient(145deg, #3b82f6, royalblue) !important; color: #fff !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 4px 12px -4px rgba(65, 105, 225, 0.7);
-  transition: transform 0.2s, box-shadow 0.2s;
+  width: 40px; height: 40px; overflow: hidden; border-radius: var(--cj-r);
+  background: none; color: var(--cj-cyan);
+  transition: transform 0.2s, background-color 0.15s, color 0.15s, border-color 0.15s;
 }
 .tg.site .tg-input .tg-round svg { transform-origin: center; transition: transform 0.3s ease-in-out; }
 @media (hover: hover) {
@@ -42,13 +41,13 @@
    From Uiverse.io by Admin12121 (Radio-buttons/cold-bobcat-20) */
 .tg.site .tg-seg {
   --ease: linear(0, 0.1641 3.52%, 0.311 7.18%, 0.4413 10.99%, 0.5553 14.96%, 0.6539 19.12%, 0.738 23.5%, 0.8086 28.15%, 0.8662 33.12%, 0.9078 37.92%, 0.9405 43.12%, 0.965 48.84%, 0.9821 55.28%, 0.992 61.97%, 0.9976 70.09%, 1);
-  height: 48px; padding: 0; border: 4px solid hsl(0 0% 0%); border-radius: 12px; background: hsl(0 0% 0%); box-shadow: none;
+  height: 48px; padding: 0; border: 4px solid hsl(0 0% 0%); border-radius: var(--cj-r); background: hsl(0 0% 0%); box-shadow: none;
 }
-.tg.site .tg-seg button { position: relative; z-index: 0; border-radius: 8px; color: hsl(0 0% 100% / 0.5); background: none; transition: background 0.25s var(--ease), color 0.25s var(--ease); }
+.tg.site .tg-seg button { position: relative; z-index: 0; border-radius: var(--cj-r); color: hsl(0 0% 100% / 0.5); background: none; transition: background 0.25s var(--ease), color 0.25s var(--ease); }
 .tg.site .tg-seg button.on, .tg.site .tg-seg button[aria-selected="true"] { color: hsl(0 0% 100%); }
 .tg.site .tg-seg button:not(.on):hover { color: hsl(0 0% 100% / 0.85); background: hsl(0 0% 20%); }
 .tg.site .tg-seg-thumb {
-  top: 0; bottom: 0; left: 0; height: 100%; width: 50%; z-index: 1; pointer-events: none; border-radius: 8px;
+  top: 0; bottom: 0; left: 0; height: 100%; width: 50%; z-index: 1; pointer-events: none; border-radius: var(--cj-r);
   background: hsl(0 0% 100%); mix-blend-mode: difference; box-shadow: none;
   transition: translate 0.25s var(--ease);
 }
@@ -56,16 +55,16 @@
 /* Loading: pulsing dots.
    From Uiverse.io by adamgiebl (loaders/thin-lionfish-5) */
 .uv-dots { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 18px 0; }
-.uv-dots i { width: 14px; height: 14px; border-radius: 10px; background: #b3d4fc; animation: uv-pulse 1.5s infinite ease-in-out; }
+.uv-dots i { width: 14px; height: 14px; border-radius: var(--cj-r); background: var(--cj-cyan-dim); animation: uv-pulse 1.5s infinite ease-in-out; }
 .uv-dots i:nth-child(1) { animation-delay: -0.3s; }
 .uv-dots i:nth-child(2) { animation-delay: -0.1s; }
 .uv-dots i:nth-child(3) { animation-delay: 0.1s; }
 .sr-chat .uv-dots { justify-content: flex-start; padding: 8px 2px; gap: 7px; }
 .sr-chat .uv-dots i { width: 10px; height: 10px; }
 @keyframes uv-pulse {
-  0% { transform: scale(0.8); background: #b3d4fc; box-shadow: 0 0 0 0 rgba(178, 212, 252, 0.7); }
-  50% { transform: scale(1.2); background: #6793fb; box-shadow: 0 0 0 10px rgba(178, 212, 252, 0); }
-  100% { transform: scale(0.8); background: #b3d4fc; box-shadow: 0 0 0 0 rgba(178, 212, 252, 0.7); }
+  0% { transform: scale(0.8); background: var(--cj-cyan-dim); box-shadow: 0 0 0 0 rgba(0, 229, 255, 0.5); }
+  50% { transform: scale(1.2); background: var(--cj-cyan); box-shadow: 0 0 0 10px rgba(0, 229, 255, 0); }
+  100% { transform: scale(0.8); background: var(--cj-cyan-dim); box-shadow: 0 0 0 0 rgba(0, 229, 255, 0.5); }
 }
 @media (prefers-reduced-motion: reduce) { .uv-dots i { animation: none; } }
 
@@ -86,11 +85,11 @@
 @media (min-width: 1024px) {
   .tg.site .sr.cards .sr-main .tg-section { row-gap: 34px; padding-top: 22px; background: none; box-shadow: none; overflow: visible; }
   .tg.site .sr.cards .sr-main .tg-hit.class {
-    overflow: visible; border-radius: 8px; background: var(--tg-theme-section-bg-color);
+    overflow: visible; border-radius: var(--cj-r); background: var(--tg-theme-section-bg-color);
     box-shadow: rgba(50, 50, 93, 0.25) 0 30px 60px -30px, rgba(0, 0, 0, 0.3) 0 18px 36px -24px;
   }
   .tg.site .sr.cards .sr-main .tg-hit.class .thumb {
-    position: relative; top: -20px; width: 90%; margin: 0 auto -8px; border-radius: 8px;
+    position: relative; top: -20px; width: 90%; margin: 0 auto -8px; border-radius: var(--cj-r);
     box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px; transition: transform 0.5s;
   }
   .tg.site .sr.cards .sr-main .tg-hit.class:hover .thumb { transform: translateY(-4px); }
@@ -100,39 +99,39 @@
    From Uiverse.io by sandeepgopan (Radio-buttons/fluffy-catfish-36) */
 .tg.site .sr-rail .tg-row { transition: box-shadow 0.3s; }
 .tg.site .sr-rail .uv-radio {
-  content: ""; flex: none; width: 18px; height: 18px; margin-right: 12px; border-radius: 50%;
+  content: ""; flex: none; width: 18px; height: 18px; margin-right: 12px; border-radius: var(--cj-r);
   border: 2px solid var(--tg-theme-section-separator-color); box-sizing: border-box; transition: border 0.2s, background 0.2s;
 }
 .tg.site .sr-rail .tg-row[aria-pressed="true"] .uv-radio { border: 5px solid var(--tg-theme-link-color); }
 .tg.site .sr-rail .tg-row .tg-check { display: none; }
 .tg.site .sr-rail .tg-row[aria-pressed="true"] .tg-row-text { color: var(--tg-theme-link-color); }
 @media (hover: hover) {
-  .tg.site .sr-rail .tg-row:hover { box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.08), inset -3px -3px 8px rgba(255, 255, 255, 0.6); }
+  .tg.site .sr-rail .tg-row:hover { box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.08), inset 0 0 0 0 transparent; }
 }
 
 /* AI chat box: a rounded prompt card, the question on top and its actions in a row below,
    the send button lighting up once there is something to ask.
    Structure from 21st.dev "AI prompt Box" by jahed (21st.dev/@jahed/components/ai-prompt-box), in the page's colours. */
 .tg.site .pb {
-  display: block; padding: 8px; border: 1px solid color-mix(in srgb, var(--tg-theme-hint-color) 35%, transparent); border-radius: 24px;
+  display: block; padding: 8px; border: 1px solid color-mix(in srgb, var(--tg-theme-hint-color) 35%, transparent); border-radius: var(--cj-r);
   background: var(--tg-theme-bg-color); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08); transition: border-color 0.3s, box-shadow 0.3s;
 }
 .tg.site .pb:focus-within { border-color: color-mix(in srgb, var(--tg-theme-link-color) 55%, transparent); box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1), 0 0 0 4px color-mix(in srgb, var(--tg-theme-link-color) 10%, transparent); }
-.tg.site .pb.busy { border-color: color-mix(in srgb, #c8912e 70%, transparent); }
+.tg.site .pb.busy { border-color: color-mix(in srgb, var(--cj-cyan) 70%, transparent); }
 .tg.site .pb textarea {
   display: block; width: 100%; min-height: 44px; max-height: 200px; padding: 10px 12px; border: 0; outline: 0; resize: none;
-  background: none; color: var(--tg-theme-text-color); font: var(--fs-16, 16px)/22px var(--sans); caret-color: #c8912e;
+  background: none; color: var(--tg-theme-text-color); font: var(--fs-16, 16px)/22px var(--sans); caret-color: var(--cj-cyan);
 }
 .tg.site .pb textarea::placeholder { color: var(--tg-theme-hint-color); }
 .tg.site .pb textarea::-webkit-scrollbar { width: 6px; }
 .tg.site .pb textarea::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--tg-theme-hint-color) 50%, transparent); border-radius: 3px; }
 .tg.site .pb-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 2px 0 10px; }
 .tg.site .pb-tip { display: flex; align-items: center; gap: 4px; min-width: 0; color: var(--tg-theme-hint-color); font: 12px/16px var(--sans); white-space: nowrap; overflow: hidden; }
-.tg.site .pb-tip kbd { padding: 1px 5px; border: 1px solid color-mix(in srgb, var(--tg-theme-hint-color) 35%, transparent); border-radius: 5px; font: inherit; }
+.tg.site .pb-tip kbd { padding: 1px 5px; border: 1px solid color-mix(in srgb, var(--tg-theme-hint-color) 35%, transparent); border-radius: var(--cj-r); font: inherit; }
 .tg.site .pb-bar { width: 1.5px; height: 16px; margin: 0 4px; border-radius: 1px; background: linear-gradient(to top, transparent, color-mix(in srgb, var(--tg-theme-link-color) 70%, transparent), transparent); }
 @media (hover: none) { .tg.site .pb-tip { visibility: hidden; } }
 .tg.site .pb-send {
-  flex: none; display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 50%;
+  flex: none; display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: var(--cj-r);
   background: transparent; color: var(--tg-theme-hint-color); cursor: pointer; transition: background 0.2s, color 0.2s, transform 0.2s;
 }
 .tg.site .pb.has .pb-send { background: var(--tg-theme-text-color); color: var(--tg-theme-bg-color); }
@@ -144,7 +143,7 @@
 @media (prefers-reduced-motion: reduce) { .tg.site .pb-stop { animation: none; } }
 
 /* Fit for the narrow side column: smaller type, tighter padding, no key hints, a visible send button. */
-.tg.site .pb { padding: 6px; border-radius: 20px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); }
+.tg.site .pb { padding: 6px; border-radius: var(--cj-r); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); }
 .tg.site .pb textarea { min-height: 36px; padding: 8px 10px 4px; font-size: 15px; line-height: 20px; }
 .tg.site .pb-actions { padding: 2px 0 0 10px; }
 .tg.site .pb-send { width: 30px; height: 30px; background: color-mix(in srgb, var(--tg-theme-hint-color) 16%, transparent); }

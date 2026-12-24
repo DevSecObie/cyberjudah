@@ -1,18 +1,18 @@
 /* Export: the button on each page, its sheet, and the layout a page prints (or saves as PDF) in. */
-.tg.site .pg-export { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-top: 12px; padding: 0 14px; border: 0; border-radius: 18px; background: var(--hig-fill); color: var(--hig-blue); font: 600 14px/18px var(--hig-font); cursor: pointer; }
+.tg.site .pg-export { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin-top: 12px; padding: 0 14px; border: 0; border-radius: var(--cj-r); background: var(--hig-fill); color: var(--hig-blue); font: 600 14px/18px var(--hig-font); cursor: pointer; }
 .tg.site .bkr-bar .pg-export, .tg.site .bb-bar .pg-export { margin-top: 0; }
 .tg.site .bkr-bar .pg-export span, .tg.site .bb-bar .pg-export span { display: none; }
-.tg.site .bb-bar .pg-export { width: 36px; padding: 0; justify-content: center; border-radius: 50%; }
+.tg.site .bb-bar .pg-export { width: 36px; padding: 0; justify-content: center; border-radius: var(--cj-r); }
 .tg.site .pg-export:hover { background: color-mix(in srgb, var(--hig-blue) 14%, transparent); }
 .tg.site .pg-export:focus-visible, .tg.site .ex-row:focus-visible { outline: 2px solid var(--hig-blue); outline-offset: 2px; }
 .tg.site .ex-list { display: flex; flex-direction: column; padding: 8px 12px 4px; overflow: auto; }
-.tg.site .ex-row { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 8px 10px; border: 0; border-radius: 14px; background: none; color: var(--hig-label); text-align: left; cursor: pointer; }
+.tg.site .ex-row { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 8px 10px; border: 0; border-radius: var(--cj-r); background: none; color: var(--hig-label); text-align: left; cursor: pointer; }
 .tg.site .ex-row:hover { background: var(--hig-fill); }
 .tg.site .ex-row svg { flex: none; color: var(--hig-blue); }
 .tg.site .ex-row b { display: block; font: 600 16px/21px var(--hig-font); }
 .tg.site .ex-row small { display: block; font: 400 13px/18px var(--hig-font); color: var(--hig-label2); }
 .tg.site .ex-said { min-height: 20px; margin: 0; padding: 0 22px calc(14px + env(safe-area-inset-bottom)); font: 500 14px/20px var(--hig-font); color: var(--hig-label2); }
-@media (min-width: 1024px) { .pg-sheet.ex-sheet[open] { align-items: center; } .tg.site .ex-sheet .pg-sheet-in { max-width: 460px; border-radius: 22px; } }
+@media (min-width: 1024px) { .pg-sheet.ex-sheet[open] { align-items: center; } .tg.site .ex-sheet .pg-sheet-in { max-width: 460px; border-radius: var(--cj-r); } }
 
 @media print {
   @page { margin: 18mm 16mm; }
